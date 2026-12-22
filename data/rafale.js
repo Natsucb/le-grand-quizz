@@ -263,7 +263,6 @@ Auteur du « Petit Prince » ?|Saint-Exupéry
 Auteur de « Notre-Dame de Paris » ?|Victor Hugo
 Sport de Zinédine Zidane ?|Le football
 Sport de Léon Marchand ?|La natation
-Sport d'Antoine Dupont ?|Le rugby
 « Chien » en espagnol ?|Perro
 « Eau » en italien ?|Acqua
 « Au revoir » en allemand ?|Auf Wiedersehen (ou Tschüss)
