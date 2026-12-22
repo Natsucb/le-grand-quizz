@@ -197,7 +197,6 @@ Synonyme de « content », en 7 lettres ?|Heureux
 « Merci » en espagnol ?|Gracias
 « Bonjour » en italien ?|Buongiorno (ou ciao)
 « Un » en allemand ?|Eins
-Capitale de la Hongrie ?|Budapest
 Capitale de la Turquie ?|Ankara
 Capitale de la Colombie ?|Bogota
 Capitale de la Finlande ?|Helsinki
