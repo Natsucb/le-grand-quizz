@@ -40,10 +40,15 @@ const H = {
   puceEq: (e, a, v, txt) => `<${a ? `button data-a="${a}" data-v="${v}"` : 'span'} class="puce-eq" style="${teinte(e.c)}">${h(e.n)}${txt !== '' ? ` <b>${txt}</b>` : ''}</${a ? 'button' : 'span'}>`,
   fin() { H.fond(null); tic(false); G.phase = 'scores'; G.R = null; sonner('applaudissements'); }
 };
-let extraitUrl = null, source = null;
+let extraitUrl = null, source = null, chargement = null;
 async function jouerExtrait(cmd, m) {
-  if (cmd === 'charger') { essai = {}; extraitUrl = null; source = await son.sources(m); extraitUrl = source.immediat || await source.suivant(essai); if (extraitUrl) diffuser('charger'); return; }
+  if (cmd === 'charger') {
+    essai = {}; extraitUrl = null; source = null; const moi = chargement = (async () => { const src = await son.sources(m), url = src.immediat || await src.suivant(essai); if (chargement !== moi && chargement) return; source = src; extraitUrl = url; if (url) diffuser('charger'); })();
+    return moi.catch(() => {});
+  }
   if (cmd === 'stop') { diffuser('stop'); return; }
+  if (extraitUrl) return diffuser(cmd); // sans attente : l'iPad n'accepte le son que dans la foulée du geste
+  const c = chargement; await c?.catch(() => {}); if (c !== chargement || !G.R?.son) return; // touché avant la fin du chargement, puis arrêté ou passé au suivant
   if (!extraitUrl && source) extraitUrl = await source.suivant(essai);
   if (extraitUrl) return diffuser(cmd);
   panneExtrait();
