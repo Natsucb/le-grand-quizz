@@ -1,6 +1,6 @@
 // Écran du maître du jeu : il détient l'état de la partie et l'envoie aux autres écrans.
-import { h, ico, logo, decor, COULEURS, teinte, pl, pts, scene, resultats, minuteur, battre, podium, classement, confettis, garderEveille, mel } from './ui.js';
-import { EPREUVES, FORMULES, duree } from './epreuves.js';
+import { h, ico, logo, decor, COULEURS, teinte, pl, pts, scene, resultats, badgeMode, minuteur, battre, podium, classement, confettis, garderEveille, mel } from './ui.js';
+import { EPREUVES, FORMULES, duree, parole, carton, MODES, mode } from './epreuves.js';
 import { THEMES, STYLES, ECRANS, tirer, total, nbVues, oublierVues } from './contenu.js';
 import { creerHote } from './net.js'; import * as son from './audio.js'; import qrcode from '../vendor/qrcode.mjs';
 
@@ -50,8 +50,8 @@ const roles = {}; const clients = r => Object.keys(roles).filter(c => roles[c] =
 function vue(cid) {
   const e = G.eq.find(x => x.cid === cid), R = G.R, ep = R && EPREUVES[R.k];
   const v = { t: 'vue', seq: G.seq = Math.max((G.seq || 0) + 1, Date.now()), phase: G.phase, code: G.code, moi: e ? e.id : null, eq: G.eq.map(x => ({ id: x.id, n: x.n, c: x.c, s: x.s, b: x.b, on: !!enLigne(x) })), fond: G.sonTv ? G.fond : null };
-  if (G.phase === 'intro' || G.phase === 'jeu') { const p = G.prog[G.ri], x = EPREUVES[p.k]; v.ep = { k: p.k, nom: x.nom, coul: x.coul, regle: x.regle, no: G.ri + 1, sur: G.prog.length }; }
-  if (R && ep) { v.ep.i = R.i + 1; v.ep.n = R.items.length; v.cle = `${G.ri}.${R.i}.${R.etape}`; v.sc = ep.m.scene(R, e ? e.id : null, H); v.chrono = R.chrono; }
+  if (G.phase === 'intro' || G.phase === 'jeu') { const p = G.prog[G.ri], x = EPREUVES[p.k]; v.ep = { k: p.k, nom: x.nom, coul: x.coul, regle: x.regle, mode: MODES[mode(p.k)], no: G.ri + 1, sur: G.prog.length }; }
+  if (R && ep) { v.ep.i = R.i + 1; v.ep.n = R.items.length; v.cle = `${G.ri}.${R.i}.${R.etape}`; v.sc = ep.m.scene(R, e ? e.id : null, H); v.par = parole(R); v.chrono = R.chrono; }
   if (G.phase === 'scores') { v.suiv = G.prog[G.ri + 1] ? EPREUVES[G.prog[G.ri + 1].k].nom : null; }
   return v;
 }
@@ -108,20 +108,20 @@ function salon() {
   ${G.eq.length < 8 && dispo ? `<form data-f="eq" class="ajout"><input name="n" maxlength="18" placeholder="Équipe sans téléphone" aria-label="Nom d’une équipe sans téléphone" autocomplete="off"><button class="b petit">${ico('plus')}<span>Ajouter</span></button></form>` : ''}
   <p class="tv-lien">${ico('tv')}<span>${clients('tv').length ? 'Écran TV connecté.' : `Une TV ? Ouvrez l’adresse ci-dessus sur l’ordinateur relié, choisissez « Écran TV » et entrez <b>${G.code}</b>.`}</span></p></section>
   <section class="bloc programme"><h2>Le programme <small>environ ${duréeTxt(minutes())}</small></h2><div class="formules">${Object.entries(FORMULES).map(([k, f]) => `<button data-g="formule" data-v="${k}" class="${G.formule === k ? 'on' : ''}">${f.nom}</button>`).join('')}</div>
-  <ol class="prog">${G.prog.map((p, i) => { const e = EPREUVES[p.k]; return `<li style="${teinte(e.coul)}"><span class="pastille">${ico(p.k)}</span><div><b>${h(e.nom)}</b><small>${e.court}</small></div><span class="pas"><button data-g="n" data-v="${i}:-1" aria-label="Moins">−</button><b>${p.n}</b><button data-g="n" data-v="${i}:1" aria-label="Plus">+</button><small>${e.u}${e.tour ? ' par équipe' : ''}</small></span><span class="ord"><button data-g="monte" data-v="${i}" aria-label="Monter ${h(e.nom)}" ${i ? '' : 'disabled'}>${ico('up')}</button><button data-g="desc" data-v="${i}" aria-label="Descendre ${h(e.nom)}" ${i < G.prog.length - 1 ? '' : 'disabled'}>${ico('down')}</button><button data-g="oter" data-v="${i}" aria-label="Retirer ${h(e.nom)}">${ico('trash')}</button></span></li>`; }).join('')}</ol>
+  <ol class="prog">${G.prog.map((p, i) => { const e = EPREUVES[p.k]; return `<li style="${teinte(e.coul)}"><span class="pastille">${ico(p.k)}</span><div><b>${h(e.nom)}</b>${badgeMode(MODES[mode(p.k)])}<small>${e.court}</small></div><span class="pas"><button data-g="n" data-v="${i}:-1" aria-label="Moins">−</button><b>${p.n}</b><button data-g="n" data-v="${i}:1" aria-label="Plus">+</button><small>${e.u}${e.tour ? ' par équipe' : ''}</small></span><span class="ord"><button data-g="monte" data-v="${i}" aria-label="Monter ${h(e.nom)}" ${i ? '' : 'disabled'}>${ico('up')}</button><button data-g="desc" data-v="${i}" aria-label="Descendre ${h(e.nom)}" ${i < G.prog.length - 1 ? '' : 'disabled'}>${ico('down')}</button><button data-g="oter" data-v="${i}" aria-label="Retirer ${h(e.nom)}">${ico('trash')}</button></span></li>`; }).join('')}</ol>
   <button class="b large" data-g="catalogue">${ico('plus')}<span>Ajouter une épreuve</span></button></section>
   <footer class="salon-pied"><button class="b go enorme" data-g="partir" ${G.eq.length < 2 || !G.prog.length ? 'disabled' : ''}>${ico('play')}<span>${G.eq.length < 2 ? 'En attente de deux équipes' : 'Lancer la partie'}</span></button></footer></div>`;
 }
 const outil = (g, i, l) => `<button class="outil" data-g="${g}" aria-label="${l}" title="${l}">${ico(i)}</button>`;
 const rail = () => `<aside class="rail"><h2>Scores</h2><ul>${classement(G.eq).map(e => `<li style="${teinte(e.c)}" class="${G.R && ((G.R.etape === 'main' && G.R.main === e.id) || sceneTour() === e.id) ? 'actif' : ''}"><span class="etat ${e.cid ? (enLigne(e) ? 'on' : 'off') : 'sans'}"></span><b>${h(e.n)}</b><strong>${e.s}</strong><span class="pm"><button data-g="pt" data-v="${e.id}:-1" aria-label="Retirer un point à ${h(e.n)}">−</button><button data-g="pt" data-v="${e.id}:1" aria-label="Donner un point à ${h(e.n)}">+</button></span></li>`).join('')}</ul></aside>`;
-const sceneTour = () => { const R = G.R; return R && EPREUVES[R.k].tour ? R.items[R.i] : R.k === 'encheres' ? R.eq : null; };
-const barre = (t, s) => `<header class="mj-barre"><div class="mj-titre">${t}<small>${s}</small></div><div class="outils">${outil('boite', 'mega', 'Boîte à sons')}${outil('annuler', 'undo', 'Annuler les derniers points')}${outil('son', G.muet ? 'muet' : 'son', 'Son')}${outil('inviter', 'qr', 'Code de la partie')}${outil('menu', 'list', 'Menu de la partie')}</div></header>`;
+const sceneTour = () => { const R = G.R; return R && EPREUVES[R.k].tour ? (R.k === 'echelle' && (R.etape === 'ouvert' || R.etape === 'main') ? null : R.items[R.i]) : R.k === 'encheres' ? R.eq : null; };
+const barre = (t, s) => `<header class="mj-barre"><div class="mj-titre">${t}<small>${s}</small></div><div class="outils">${G.phase === 'jeu' ? outil('carton', 'chut', 'Carton : une équipe parle sans la main') : ''}${outil('boite', 'mega', 'Boîte à sons')}${outil('annuler', 'undo', 'Annuler les derniers points')}${outil('son', G.muet ? 'muet' : 'son', 'Son')}${outil('inviter', 'qr', 'Code de la partie')}${outil('menu', 'list', 'Menu de la partie')}</div></header>`;
 
 function rendre() {
   const col = G.phase === 'intro' || G.phase === 'jeu' ? EPREUVES[G.prog[G.ri].k].coul : 'bleu'; let c = '';
   document.body.className = 'mj ph-' + G.phase; document.body.dataset.sc = col; document.body.style.cssText = teinte(col).replace('--eq:', '--sc:').replace('--eqt:', '--sct:');
   if (G.phase === 'salon') c = salon();
-  if (G.phase === 'intro') { const p = G.prog[G.ri], e = EPREUVES[p.k]; c = barre(`Épreuve ${G.ri + 1} sur ${G.prog.length}`, '') + `<main class="intro">${decor()}<span class="grosse-ico">${ico(p.k)}</span><h1>${h(e.nom)}</h1><ul class="regles">${e.regle.map(r => `<li>${r}</li>`).join('')}</ul><div class="mj-btns"><button class="b" data-g="passer">${ico('skip')}<span>Sauter</span></button><button class="b go" data-g="demarrer">${ico('play')}<span>C’est parti</span></button></div></main>`; }
+  if (G.phase === 'intro') { const p = G.prog[G.ri], e = EPREUVES[p.k]; c = barre(`Épreuve ${G.ri + 1} sur ${G.prog.length}`, '') + `<main class="intro">${decor()}<span class="grosse-ico">${ico(p.k)}</span><h1>${h(e.nom)}</h1>${badgeMode(MODES[mode(p.k)])}<ul class="regles">${e.regle.map(r => `<li>${r}</li>`).join('')}</ul><div class="mj-btns"><button class="b" data-g="passer">${ico('skip')}<span>Sauter</span></button><button class="b go" data-g="demarrer">${ico('play')}<span>C’est parti</span></button></div></main>`; }
   if (G.phase === 'jeu') {
     const R = G.R, e = EPREUVES[R.k], s = e.m.scene(R, null, H), m = e.m.mj(R, H), g = R.etape === 'main' && H.team(R.main);
     c = barre(h(e.nom), `${R.i + 1} sur ${R.items.length}`) + `<main class="mj-jeu"><section class="mj-scene">${g ? `<div class="main-a" style="${teinte(g.c)}">${ico('buzz')}<span>La main : ${h(g.n)}</span></div>` : ''}${minuteur(R.chrono)}${m.lire ? `<h2 class="question">${h(m.lire)}</h2>` : scene({ ...s, rep: null, note: null }, 'mj')}</section>
@@ -137,8 +137,9 @@ function rendre() {
 }
 function volet() {
   let t = '', c = '';
-  if (panneau === 'catalogue') { t = 'Ajouter une épreuve'; c = `<div class="catalogue">${Object.entries(EPREUVES).map(([k, e]) => `<button data-g="ajouter" data-v="${k}" style="${teinte(e.coul)}">${ico(k)}<b>${h(e.nom)}</b><small>${e.court}</small></button>`).join('')}</div>`; }
+  if (panneau === 'catalogue') { t = 'Ajouter une épreuve'; c = Object.entries(MODES).map(([m, x]) => `<h3 class="mode-t">${ico(x[0])}${x[1]}</h3><p class="mode-d">${x[2]}</p><div class="catalogue">${Object.entries(EPREUVES).filter(([k]) => mode(k) === m).map(([k, e]) => `<button data-g="ajouter" data-v="${k}" style="${teinte(e.coul)}">${ico(k)}<b>${h(e.nom)}</b><small>${e.court}</small></button>`).join('')}</div>`).join(''); }
   if (panneau === 'boite') { t = 'Boîte à sons'; c = `<div class="boite">${Object.entries(son.BOITE).map(([k, n]) => `<button data-g="bruit" data-v="${k}">${n}</button>`).join('')}</div>`; }
+  if (panneau === 'carton') { t = 'Carton silence'; c = `<p>Quelle équipe a parlé sans avoir la main ? Elle perd 1 point et, si on joue au buzzer, ne peut plus répondre à cette question.</p><div class="cartons">${G.eq.map(e => `<button class="b" data-g="punir" data-v="${e.id}" style="--f:${COULEURS[e.c][1]};--t:${COULEURS[e.c][2]}"><span>${h(e.n)}</span></button>`).join('')}</div>`; }
   if (panneau === 'inviter') { t = 'Rejoindre la partie'; c = `<div class="invite grand">${carteQr()}<div><p class="url">${h((location.host + location.pathname).replace(/\/$/, ''))}</p><p class="code">${G.code}</p><p>Un téléphone rechargé ou remplacé retrouve son équipe avec ce code.</p></div></div>`; }
   if (panneau === 'menu') { t = 'Menu de la partie'; c = `<div class="menu"><button class="b" data-g="regler">${ico('gear')}<span>Réglages</span></button>${G.phase === 'jeu' || G.phase === 'intro' ? `<button class="b" data-g="passer">${ico('skip')}<span>Arrêter cette épreuve</span></button>` : ''}<button class="b" data-g="finir">${ico('trophy')}<span>Terminer et voir le podium</span></button><button class="b no" data-g="quitter">${ico('door')}<span>Abandonner la partie</span></button></div>`; }
   if (panneau === 'regler') { t = 'Réglages'; const puces = o => Object.entries(o).map(([k, n]) => `<button data-g="theme" data-v="${k}" class="choixp ${G.exclus.includes(k) ? '' : 'on'}" aria-pressed="${!G.exclus.includes(k)}">${n}</button>`).join('');
@@ -156,6 +157,7 @@ const gestes = {
   monte(v) { v = +v; [G.prog[v - 1], G.prog[v]] = [G.prog[v], G.prog[v - 1]]; G.formule = ''; }, desc(v) { gestes.monte(+v + 1); }, oter(v) { G.prog.splice(+v, 1); G.formule = ''; },
   catalogue() { panneau = 'catalogue'; }, boite() { panneau = 'boite'; }, inviter() { panneau = 'inviter'; }, menu() { panneau = 'menu'; }, regler() { panneau = 'regler'; }, fermer() { panneau = null; },
   ajouter(k) { G.prog.push({ k, n: EPREUVES[k].n }); G.formule = ''; panneau = null; mel(`${EPREUVES[k].nom} ajoutée au programme`); if (G.phase === 'final') G.phase = 'scores'; },
+  carton() { panneau = 'carton'; }, punir(v) { panneau = null; const R = G.R; if (!R || !H.team(v)) return; H.team(v).s--; G.hist.push([v, -1]); sonner('faux'); R.carton = v; H.apres(4000, () => { if (R.carton === v) R.carton = null; }); carton(R, H, v); },
   bruit: v => sonner(v), partir() { G.ri = -1; panneau = null; G.eq.forEach(e => e.s = 0); G.hist = []; lancer(0); }, demarrer,
   passer() { panneau = null; if (G.R) H.extrait('stop'); H.fin(); }, aller(v) { v = +v; if (v > G.ri + 1) { const [p] = G.prog.splice(v, 1); G.prog.splice(G.ri + 1, 0, p); } lancer(G.ri + 1); },
   finir() { panneau = null; if (G.R) H.extrait('stop'); H.fond(null); tic(false); G.R = null; G.phase = 'final'; sonner('fanfare'); confettis(); },

@@ -15,6 +15,10 @@ On joue tous dans la même pièce ; le site sert de support.
 Les réponses ne s'affichent que chez le maître du jeu, jusqu'à ce qu'il les révèle.
 Les points se corrigent à tout moment avec les boutons − et + sous chaque équipe.
 
+### Une seule voix à la fois
+
+Aucune épreuve ne demande de répondre en même temps à voix haute. Selon l'épreuve, on buzze avant de parler, on répond en silence sur le téléphone, ou une seule équipe a la parole. Un bandeau le rappelle sur les téléphones et la TV. Si une équipe parle sans avoir la main, le bouton « Carton » du maître du jeu lui retire 1 point et, au buzzer, l'écarte de la question.
+
 ### À savoir avant la soirée
 
 - Il faut **Internet** sur tous les appareils (Wi-Fi ou 4G, pas forcément le même réseau).

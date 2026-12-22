@@ -5,7 +5,7 @@ import { h, pl } from './ui.js';
 const nettoie = s => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
 const B = (a, l, k = '', i = '', v = '') => ({ a, l, k, i, v });
 const sansTel = H => H.eq().filter(e => !e.cid);
-const manuelles = (R, H, p, txt = 'Bonne réponse') => { const l = sansTel(H).filter(e => !R.res.some(r => r.id === e.id)); return l.length ? `<div class="mj-ligne"><span>Sans téléphone, ont-elles juste ?</span>${l.map(e => H.puceEq(e, 'manuel', `${e.id}`, `+${p}`)).join('')}</div>` : ''; };
+const manuelles = (R, H, p, txt = 'Bonne réponse') => { const l = sansTel(H).filter(e => !R.res.some(r => r.id === e.id)); return l.length ? `<div class="mj-ligne"><span>Sans téléphone, réponse écrite sur papier. Juste ?</span>${l.map(e => H.puceEq(e, 'manuel', `${e.id}`, `+${p}`)).join('')}</div>` : ''; };
 const suite = (R) => R.i + 1 >= R.items.length ? B('suivant', 'Fin de l’épreuve', 'go', 'trophy') : B('suivant', 'Question suivante', 'go', 'next');
 const avancer = (R, H, prep) => { H.stop(); H.extrait('stop'); R.i++; if (R.i >= R.items.length) return H.fin(); prep(R, H); };
 const suiviRep = (R, H) => { const l = H.eq().filter(e => e.cid); return l.length ? `<div class="mj-ligne"><span>Réponses reçues</span>${l.map(e => H.puceEq(e, '', '', R.rep[e.id] ? '✓' : '…')).join('')}</div>` : ''; };
@@ -181,17 +181,19 @@ const tours = (H, n) => Array.from({ length: n }, () => H.eq().map(e => e.id)).f
 const suiteTour = (R, H) => { let j = R.i + 1; while (j < R.items.length && !H.team(R.items[j])) j++; return j < R.items.length ? B('suivant', `À suivre : ${H.team(R.items[j]).n}`, 'go', 'next') : B('suivant', 'Fin de l’épreuve', 'go', 'trophy'); };
 const avancerTour = (R, H, prep) => { H.stop(); H.fond(null); do R.i++; while (R.i < R.items.length && !H.team(R.items[R.i])); if (R.i >= R.items.length) return H.fin(); prep(R, H); };
 
+const vol = R => Math.ceil(R.niv / 2);
 const echelle = {
   init(R, H, n) { R.items = tours(H, n); R.pris = []; echelle.prep(R, H); },
-  prep(R, H) { R.res = []; R.etape = 'theme'; R.niv = 0; const l = H.tirer('echelle', 2, false, R.pris); R.th = l.map(x => x.q); },
+  prep(R, H) { R.res = []; R.etape = 'theme'; R.niv = 0; const l = H.tirer('echelle', 2, false, R.pris); R.th = l.map(x => x.q); R.hors = []; R.main = null; },
   g: R => BANQUES.echelle.find(x => x.q === R.choisi),
   scene(R, t, H) {
     const e = R.items[R.i], n = H.team(e)?.n || '', moi = t === e, s = { tour: e, lab: `À vous, ${n}` };
     if (R.etape === 'theme') { s.q = 'Quel thème choisissez-vous ?'; s.puces = R.th.map(x => [x, 0]); if (moi) { delete s.puces; s.in = { k: 'liste', l: R.th }; } }
     if (R.etape === 'niveau') { s.big = R.choisi; s.info = 'De 1 à 10, quel échelon tentez-vous ?'; if (moi) s.in = { k: 'niveau' }; }
-    if (R.etape === 'question' || R.etape === 'reveal') { s.lab = `${R.choisi}, échelon ${R.niv}`; s.q = echelle.g(R).l[R.niv - 1][0]; }
+    if (R.etape === 'question' || R.etape === 'ouvert' || R.etape === 'main' || R.etape === 'reveal') { s.lab = `${R.choisi}, échelon ${R.niv}`; s.q = echelle.g(R).l[R.niv - 1][0]; }
+    if (R.etape === 'ouvert' || R.etape === 'main') { s.tour = null; s.main = R.main; if (!R.main) s.info = `À reprendre au buzzer pour ${pl(vol(R), 'point')}`; if (t) s.in = { k: 'buzz', main: R.main, ouvert: R.etape === 'ouvert', hors: R.hors.includes(t) }; }
     if (R.etape === 'reveal') { s.rep = echelle.g(R).l[R.niv - 1][1]; s.res = R.res; }
-    if (t && !s.in) s.in = { k: 'attente', t: moi ? 'Répondez à voix haute !' : `${n} sur l’échelle…` };
+    if (t && !s.in) s.in = { k: 'attente', t: moi ? 'Mettez-vous d’accord, puis une seule voix répond' : '' };
     return s;
   },
   mj(R, H) {
@@ -200,17 +202,24 @@ const echelle = {
     if (R.etape === 'niveau') o.plus = `<div class="echelons">${Array.from({ length: 10 }, (_, i) => `<button data-a="niveau" data-v="${i + 1}">${i + 1}</button>`).join('')}</div>`;
     if (q) o.sec = h(q[1]);
     if (R.etape === 'question') o.btns = [B('faux', 'Faux', 'no', 'no'), B('juste', `Juste +${R.niv}`, 'ok', 'ok')];
+    if (R.etape === 'ouvert') { o.btns = [B('reveler', 'Personne ne reprend', 'go', 'eye')]; o.plus = `<div class="mj-ligne"><span>Donner la main</span>${H.eq().filter(e => !R.hors.includes(e.id)).map(e => H.puceEq(e, 'donner', e.id, '')).join('')}</div>`; }
+    if (R.etape === 'main') o.btns = [B('faux', 'Faux', 'no', 'no'), B('juste', `Juste +${vol(R)}`, 'ok', 'ok')];
     if (R.etape === 'reveal') o.btns = [suiteTour(R, H)];
     return o;
   },
+  reprise(R, H) { R.main = null; if (H.eq().every(e => R.hors.includes(e.id))) return echelle.act(R, H, 'reveler'); R.etape = 'ouvert'; H.ouvrir(); H.chrono(12); },
+  buzz(R, H, t) { if (R.etape !== 'ouvert' || R.hors.includes(t)) return; R.etape = 'main'; R.main = t; H.sfx('buzz-' + (H.team(t)?.b || 'klaxon')); H.chrono(10); },
   act(R, H, a, v) {
+    if (a === 'donner') echelle.buzz(R, H, v);
+    if (a === 'reveler' && R.etape === 'ouvert') { H.stop(); R.etape = 'reveal'; H.sfx('revele'); }
+    if ((a === 'juste' || a === 'faux') && R.etape === 'main') { H.stop(); if (a === 'faux') { H.sfx('faux'); R.hors.push(R.main); return echelle.reprise(R, H); } H.gagne(R.main, vol(R), 'Main reprise'); R.etape = 'reveal'; H.sfx('juste'); return; }
     if (a === 'theme' && R.etape === 'theme' && R.th.includes(v)) { R.choisi = v; R.pris.push(v); marquerVue('echelle', { q: v }); R.etape = 'niveau'; H.sfx('revele'); }
     if (a === 'niveau' && R.etape === 'niveau' && +v >= 1 && +v <= 10) { R.niv = +v; R.etape = 'question'; H.sfx('roulement'); H.chrono(30); }
-    if ((a === 'juste' || a === 'faux') && R.etape === 'question') { H.stop(); H.gagne(R.items[R.i], a === 'juste' ? R.niv : 0, `Échelon ${R.niv}`); R.etape = 'reveal'; H.sfx(a === 'juste' ? (R.niv >= 8 ? 'hourra' : 'juste') : 'faux'); }
+    if ((a === 'juste' || a === 'faux') && R.etape === 'question') { H.stop(); H.gagne(R.items[R.i], a === 'juste' ? R.niv : 0, `Échelon ${R.niv}`); if (a === 'faux') { H.sfx('faux'); R.hors = [R.items[R.i]]; return echelle.reprise(R, H); } R.etape = 'reveal'; H.sfx(R.niv >= 8 ? 'hourra' : 'juste'); }
     if (a === 'suivant') avancerTour(R, H, echelle.prep);
   },
   msg(R, H, t, m) { if (t === R.items[R.i] && (m.k === 'theme' || m.k === 'niveau')) echelle.act(R, H, m.k, m.v); },
-  temps(R, H) { H.sfx('temps'); }
+  temps(R, H) { H.sfx('temps'); if (R.etape === 'ouvert') echelle.act(R, H, 'reveler'); }
 };
 
 const CARTES = { interdit: ['Devinettes', 'Faites deviner le mot sans prononcer les mots interdits.'], mime: ['Mime', 'Mimez, sans parler ni faire de bruit.'], gribouille: ['Dessin', 'Dessinez, sans lettres ni chiffres.'], fredonne: ['Mélodie', 'Fredonnez, sans dire les paroles.'] };
@@ -267,32 +276,37 @@ const rafale = {
 
 const encheres = {
   init(R, H, n) { R.items = H.tirer('encheres', n); encheres.prep(R); },
-  prep(R) { R.res = []; R.etape = 'annonce'; R.eq = null; R.nb = 3; R.ok = []; R.autres = 0; },
+  prep(R) { R.res = []; R.etape = 'annonce'; R.eq = null; R.nb = 3; R.ok = []; R.autres = 0; R.rep = {}; },
+  offre(R, id, n) { n = Math.round(n); if (n >= 1) R.rep[id] = { v: Math.min(30, n), t: Date.now() }; else delete R.rep[id]; },
   fait: R => R.ok.length + R.autres,
   scene(R, t, H) {
     const x = R.items[R.i], s = { lab: THEMES[x.th], q: x.q[0].toUpperCase() + x.q.slice(1) };
-    if (R.etape === 'annonce') s.info = '« Je peux en citer… » Enchérissez à voix haute !';
+    if (R.etape === 'annonce') { s.info = 'Combien pouvez-vous en citer en 45 secondes ? Offre secrète !'; if (t) s.in = { k: 'nombre', unite: 'réponses', fait: R.rep[t]?.v }; return s; }
+    if (R.etape === 'offres') { s.puces = H.eq().filter(e => R.rep[e.id]).sort((a, b) => R.rep[b.id].v - R.rep[a.id].v).map(e => [`${e.n} : ${R.rep[e.id].v}`, e.id === R.eq]); s.info = R.eq ? `${H.team(R.eq)?.n} remporte l’enchère` : 'Aucune offre'; }
     else { s.tour = R.eq; s.lab = `${H.team(R.eq)?.n}, pari sur ${R.nb}`; s.big = `${encheres.fait(R)} / ${R.nb}`; s.puces = R.ok.map(i => [x.l[i], 1]); }
     if (R.etape === 'fin') s.res = R.res; if (t) s.in = { k: 'attente', t: '' }; return s;
   },
   mj(R, H) {
     const x = R.items[R.i], o = { btns: [], plus: '' };
-    if (R.etape === 'annonce') { o.plus = `<div class="mj-ligne"><span>Qui remporte l’enchère ?</span>${H.eq().map(e => H.puceEq(e, 'eq', e.id, R.eq === e.id ? '✓' : '')).join('')}</div><div class="mj-ligne"><span>Avec combien de réponses ?</span><span class="pas"><button data-a="nb" data-v="-1" aria-label="Moins">−</button><b>${R.nb}</b><button data-a="nb" data-v="1" aria-label="Plus">+</button></span></div>`; o.btns = [{ ...B('partir', 'Lancer les 45 secondes', 'go', 'timer'), off: !R.eq }]; }
-    if (R.etape !== 'annonce') o.plus = `<div class="reps">${x.l.map((r, i) => `<button data-a="coche" data-v="${i}" class="${R.ok.includes(i) ? 'on' : ''}">${h(r)}</button>`).join('')}</div>`;
+    if (R.etape === 'annonce') { o.plus = suiviRep(R, H) + sansTel(H).map(e => `<label class="mj-num" style="--eq:0">${h(e.n)} <input type="number" inputmode="numeric" data-num="${e.id}" value="${R.rep[e.id]?.v ?? ''}"></label>`).join(''); o.btns = [B('devoiler', 'Dévoiler les offres', 'go', 'eye')]; }
+    if (R.etape === 'offres') { o.plus = `<div class="mj-ligne"><span>Qui remporte l’enchère ?</span>${H.eq().map(e => H.puceEq(e, 'eq', e.id, R.eq === e.id ? '✓' : '')).join('')}</div><div class="mj-ligne"><span>Avec combien de réponses ?</span><span class="pas"><button data-a="nb" data-v="-1" aria-label="Moins">−</button><b>${R.nb}</b><button data-a="nb" data-v="1" aria-label="Plus">+</button></span></div>`; o.btns = [{ ...B('partir', 'Lancer les 45 secondes', 'go', 'timer'), off: !R.eq }]; }
+    if (R.etape === 'jeu' || R.etape === 'fin') o.plus = `<div class="reps">${x.l.map((r, i) => `<button data-a="coche" data-v="${i}" class="${R.ok.includes(i) ? 'on' : ''}">${h(r)}</button>`).join('')}</div>`;
     if (R.etape === 'jeu') { if (x.plus) o.plus += `<p class="mj-aide">Liste non exhaustive : utilisez « Autre réponse valable » si besoin.</p>`; o.btns = [B('temps', 'Arrêter', 'no', 'no'), ...(x.plus ? [B('autre', 'Autre réponse valable', 'ok', 'plus')] : [])]; }
     if (R.etape === 'fin') o.btns = [suite(R)];
     return o;
   },
   act(R, H, a, v) {
-    if (a === 'eq') R.eq = v; if (a === 'nb') R.nb = Math.max(1, Math.min(30, R.nb + +v));
-    if (a === 'partir' && R.eq) { R.etape = 'jeu'; H.chrono(45); H.fond('musique-reflexion'); }
+    if (a === 'num') { const [id, n] = v.split(':'); encheres.offre(R, id, +n); }
+    if (a === 'devoiler' && R.etape === 'annonce') { const l = Object.entries(R.rep).sort((p, q) => q[1].v - p[1].v || p[1].t - q[1].t); if (l.length) { R.eq = l[0][0]; R.nb = l[0][1].v; } R.etape = 'offres'; H.sfx('revele'); }
+    if (a === 'eq') { R.eq = v; R.nb = R.rep[v]?.v || R.nb; } if (a === 'nb') R.nb = Math.max(1, Math.min(30, R.nb + +v));
+    if (a === 'partir' && R.eq && R.etape === 'offres') { R.etape = 'jeu'; H.chrono(45); H.fond('musique-reflexion'); }
     if (R.etape === 'jeu' && a === 'coche') { const i = +v; if (R.ok.includes(i)) R.ok = R.ok.filter(j => j !== i); else { R.ok.push(i); H.sfx('points'); } }
     if (R.etape === 'jeu' && a === 'autre') { R.autres++; H.sfx('points'); }
     if (R.etape === 'jeu' && encheres.fait(R) >= R.nb) { H.stop(); H.fond(null); R.etape = 'fin'; H.gagne(R.eq, Math.min(10, R.nb), 'Pari tenu'); H.sfx('hourra'); }
     if (a === 'temps') encheres.temps(R, H);
     if (a === 'suivant') avancer(R, H, encheres.prep);
   },
-  msg() {}, temps(R, H) { if (R.etape !== 'jeu') return; H.stop(); H.fond(null); H.sfx('trombone'); R.etape = 'fin'; H.gagne(R.eq, 0, `${encheres.fait(R)} sur ${R.nb}`); H.eq().filter(e => e.id !== R.eq).forEach(e => H.gagne(e.id, 2, 'Profite de l’échec')); }
+  msg(R, H, t, m) { if (m.k !== 'nombre' || R.etape !== 'annonce' || R.rep[t] || !Number.isFinite(m.v)) return; encheres.offre(R, t, Math.max(1, m.v)); H.sfx('tap'); if (toutes(R, H)) encheres.act(R, H, 'devoiler'); }, temps(R, H) { if (R.etape !== 'jeu') return; H.stop(); H.fond(null); H.sfx('trombone'); R.etape = 'fin'; H.gagne(R.eq, 0, `${encheres.fait(R)} sur ${R.nb}`); H.eq().filter(e => e.id !== R.eq).forEach(e => H.gagne(e.id, 2, 'Profite de l’échec')); }
 };
 
 const bac = {
@@ -353,12 +367,38 @@ const marathon = {
   msg() {}, temps(R, H) { H.sfx('temps'); while (R.v.length < 8) R.v.push(0); const n = R.v.filter(Boolean).length; R.etape = 'fin'; H.gagne(R.items[R.i], n * 2, `${n} sur 8`); }
 };
 
+/** Modes de réponse, affichés dans le programme, le catalogue et l'annonce de chaque épreuve : [icône, nom, explication]. */
+export const MODES = {
+  buzz: ['buzz', 'Au buzzer', 'La première équipe qui buzze répond à voix haute.'],
+  ecrit: ['tel', 'Sur le téléphone', 'Toutes les équipes répondent en même temps, en silence.'],
+  tour: ['mega', 'Chacun son tour', 'Une seule équipe joue à voix haute, les autres se taisent.'],
+  mixte: ['anagrammes', 'Tour, puis reprise', 'Une seule équipe a la main. Si elle rate, les autres peuvent reprendre au buzzer.'],
+  offre: ['encheres', 'Offre secrète, puis un tour', 'Chaque équipe tape son offre en silence, puis la gagnante répond seule à voix haute.']
+};
+export const mode = k => k === 'echelle' ? 'mixte' : k === 'encheres' ? 'offre' : EPREUVES[k].m === buzzer ? 'buzz' : EPREUVES[k].tour ? 'tour' : 'ecrit';
+/* ---------- Une seule voix à la fois ---------- */
+// Dit à tous les écrans qui a la parole : une équipe, celle qui buzzera, ou personne (réponses écrites).
+export function parole(R) {
+  if (R.carton) return { k: 'carton', id: R.carton };
+  const m = EPREUVES[R.k].m, t = R.etape;
+  if (t === 'main') return { k: 'eq', id: R.main };
+  if (['reveal', 'fin', 'offres', 'lettre'].includes(t)) return null;
+  if (m === buzzer || (m === echelle && t === 'ouvert')) return { k: 'buzz' };
+  if (EPREUVES[R.k].tour) return t === 'lecture' ? { k: 'mj' } : { k: 'eq', id: R.items[R.i] };
+  if (m === encheres && t === 'jeu') return { k: 'eq', id: R.eq };
+  return { k: t === 'lire' || t === 'corrige' ? 'mj' : 'ecrit' };
+}
+/** Une équipe a parlé sans avoir la main : au buzzer, elle est aussi hors jeu pour cette question. */
+export function carton(R, H, id) {
+  const m = EPREUVES[R.k].m; if (!m.buzz || !['ouvert', 'main'].includes(R.etape) || R.main === id || R.hors.includes(id)) return;
+  R.hors.push(id); if (R.etape === 'ouvert' && H.eq().every(e => R.hors.includes(e.id))) m.act(R, H, 'reveler');
+}
 /* ---------- Catalogue ----------  n : quantité par défaut ; u : unité ; m : minutes par unité ; tour : multiplié par le nombre d'équipes */
-const E = (nom, m, coul, court, regle, n, u, min, tour) => ({ nom, m, coul, court, regle, n, u, min, tour });
+const E = (nom, m, coul, court, regle, n, u, min, tour) => ({ nom, m, coul, court, regle: [...regle, m === buzzer ? 'On buzze d’abord, on parle ensuite.' : m === encheres ? 'Pendant ce temps, les autres se taisent.' : tour ? 'Une seule équipe parle, les autres se taisent.' : 'Tout se joue en silence, sur le téléphone.'], n, u, min, tour });
 export const EPREUVES = {
   qcm: E('Le Grand Départ', choix, 'bleu', 'Quatre choix, tout le monde répond en même temps', ['Toutes les équipes répondent sur leur téléphone.', '2 points par bonne réponse.', '1 point de plus pour la plus rapide.'], 8, 'questions', .7),
   buzz: E('Buzz Éclair', buzzer, 'jaune', 'Culture générale au buzzer', ['Le maître du jeu lit, la première équipe qui buzze répond.', '2 points par bonne réponse.', 'Une erreur, et la main passe aux autres.'], 10, 'questions', .5),
-  echelle: E('L’Échelle', echelle, 'vert', 'Choisissez votre difficulté, de 1 à 10', ['À tour de rôle, choisissez un thème puis un échelon de 1 à 10.', 'Plus c’est haut, plus c’est dur.', 'L’échelon réussi donne autant de points.'], 2, 'tours', 1.2, true),
+  echelle: E('L’Échelle', echelle, 'vert', 'Choisissez votre difficulté, de 1 à 10', ['À tour de rôle, choisissez un thème puis un échelon de 1 à 10.', 'Plus c’est haut, plus c’est dur.', 'Échelon réussi : autant de points. Raté : les autres buzzent pour la moitié.'], 2, 'tours', 1.2, true),
   duel: E('L’un, l’autre ou les deux ?', buzzer, 'rose', 'Trois réponses possibles, un seul réflexe', ['Une proposition, trois réponses possibles.', 'Buzzez, puis tranchez.', '1 point par bonne réponse.'], 2, 'séries', 2.5),
   vf: E('Vrai ou Fou', choix, 'orange', 'Des affirmations improbables', ['Vrai, ou complètement fou ?', 'Toutes les équipes répondent sur leur téléphone.', '2 points par bonne réponse.'], 8, 'affirmations', .5),
   btm: E('Blind Test Musique', buzzer, 'violet', 'Des tubes de 1960 à aujourd’hui', ['Écoutez, buzzez, la musique s’arrête.', 'Titre : 1 point. Artiste : 1 point.', 'Les deux : 3 points.'], 10, 'extraits', .7),
@@ -368,9 +408,9 @@ export const EPREUVES = {
   emoji: E('Emojis en vrac', buzzer, 'jaune', 'Un film, une chanson ou une expression en emojis', ['Une œuvre ou une expression se cache dans les emojis.', 'Buzzez pour répondre.', '2 points par bonne réponse.'], 8, 'rébus', .5),
   ordre: E('Remets de l’ordre', saisie, 'vert', 'Quatre éléments à classer', ['Touchez les quatre éléments dans le bon ordre.', 'Ordre parfait : 3 points.', 'Deux bien placés : 1 point.'], 5, 'séries', 1.1),
   intrus: E('L’Intrus', choix, 'rose', 'Un des quatre n’a rien à faire là', ['Quatre propositions, un seul intrus.', '2 points par bonne réponse.', '1 point de plus pour la plus rapide.'], 6, 'questions', .7),
-  encheres: E('Qui dit mieux ?', encheres, 'orange', 'Annoncez combien vous pouvez en citer', ['Les équipes enchérissent sur le nombre de réponses.', 'La plus gourmande a 45 secondes pour tenir parole.', 'Réussi : le nombre annoncé en points (10 maximum). Raté : 2 points pour les autres.'], 3, 'enchères', 2),
+  encheres: E('Qui dit mieux ?', encheres, 'orange', 'Une enchère secrète, puis 45 secondes pour tenir parole', ['Chaque équipe tape son offre en secret : combien de réponses ?', 'La plus haute offre a 45 secondes pour tenir parole. Égalité : la plus rapide.', 'Réussi : le nombre annoncé en points (10 maximum). Raté : 2 points pour les autres.'], 3, 'enchères', 2),
   interdit: E('Mots interdits', cartes, 'rouge', 'Faites deviner sans dire les mots bannis', ['Une personne fait deviner, son équipe cherche.', 'Les mots interdits sont affichés sur la carte.', '60 secondes, 1 point par mot trouvé.'], 1, 'tours', 1.7, true),
-  mime: E('Mime Time', cartes, 'turquoise', 'Pas un mot, que des gestes', ['Une personne mime, son équipe cherche.', 'Ni parole ni bruitage.', '60 secondes, 1 point par mime trouvé.'], 1, 'tours', 1.7, true),
+  mime: E('Mime Time', cartes, 'turquoise', 'Pas un mot, que des gestes', ['Une personne mime, seule son équipe cherche.', 'Ni parole ni bruitage.', '60 secondes, 1 point par mime trouvé.'], 1, 'tours', 1.7, true),
   gribouille: E('Gribouille', cartes, 'jaune', 'Dessinez sur le téléphone', ['Une personne dessine sur le téléphone, son équipe cherche.', 'Ni lettres ni chiffres.', '60 secondes, 1 point par dessin trouvé.'], 1, 'tours', 1.7, true),
   fredonne: E('Fredonne', cartes, 'violet', 'La mélodie, sans les paroles', ['Une personne fredonne ou siffle, son équipe cherche.', 'Interdit de prononcer les paroles.', '60 secondes, 1 point par titre trouvé.'], 1, 'tours', 1.7, true),
   repliques: E('Culte !', buzzer, 'rouge', 'Des répliques à replacer', ['Une réplique de film, de série, de livre ou d’histoire.', 'Buzzez et donnez l’œuvre ou l’auteur.', '2 points par bonne réponse.'], 8, 'répliques', .5),
@@ -384,7 +424,7 @@ export const EPREUVES = {
   phrase: E('Finis ma phrase', buzzer, 'jaune', 'Proverbes et slogans à terminer', ['Le maître du jeu lit le début.', 'Buzzez et donnez la fin exacte, ou presque.', '2 points par bonne réponse.'], 8, 'phrases', .4),
   traduit: E('Traduit de travers', buzzer, 'rose', 'Des titres anglais traduits mot à mot', ['Un titre de chanson, de film, de série ou de jeu, traduit au pied de la lettre.', 'Buzzez et donnez le vrai titre.', '2 points par bonne réponse.'], 8, 'titres', .4),
   plusmoins: E('Le Match', choix, 'bleu', 'Deux candidats, un seul gagnant', ['Le plus grand, le plus vieux, le plus rapide… lequel des deux ?', 'Tout le monde répond en même temps.', '2 points par bonne réponse.'], 6, 'matchs', .5),
-  bac: E('Petit Bac Express', bac, 'rose', 'Une lettre, cinq catégories', ['Trouvez un mot par catégorie avec la lettre tirée.', 'Quand une équipe termine, il reste 15 secondes aux autres.', '1 point par réponse valable.'], 2, 'lettres', 2.5),
+  bac: E('Petit Bac Express', bac, 'rose', 'Une lettre, cinq catégories', ['Trouvez un mot par catégorie avec la lettre tirée.', 'Quand une équipe termine, il reste 15 secondes aux autres.', '1 point par réponse valable. Le maître du jeu tranche.'], 2, 'lettres', 2.5),
   marathon: E('Le Grand Huit', marathon, 'rouge', 'L’épreuve finale : huit questions à retenir', ['Un champion par équipe écoute huit questions à la suite.', 'Il répond ensuite aux huit, dans l’ordre, en 60 secondes.', '2 points par bonne réponse, 4 de bonus pour un sans-faute.'], 1, 'passage', 2.2, true)
 };
 export const duree = (k, n, nbEq) => { const e = EPREUVES[k]; return e.min * n * (e.tour ? Math.max(2, nbEq) : 1) + 1; };

@@ -29,6 +29,15 @@ export function scene(s, role) {
   if (s.info && !s.big) o += `<p class="info">${h(s.info)}</p>`;
   return o;
 }
+export const badgeMode = m => `<span class="mode">${ico(m[0])}${m[1]}</span>`;
+const PAROLE = { ecrit: ['tel', 'En silence, sur le téléphone'], buzz: ['buzz', 'On buzze avant de parler'], mj: ['mj', 'La parole est au maître du jeu'] };
+/** Bandeau « qui a la parole ? » ; moi : l'équipe qui regarde (rien pour la TV). */
+export function bandeauParole(p, eq, moi) {
+  if (!p) return ''; const e = p.id && eq.find(x => x.id === p.id); if (p.id && !e) return '';
+  if (p.k === 'carton') return `<p class="parole carton" role="status">${ico('chut')}<span>Carton pour ${e.id === moi ? 'vous' : h(e.n)} : −1 point</span></p>`;
+  if (p.k === 'eq') return e.id === moi ? `<p class="parole toi">${ico('mega')}<span>Vous avez la parole</span></p>` : `<p class="parole">${ico('chut')}<span>Silence, la parole est à ${h(e.n)}</span></p>`;
+  return `<p class="parole">${ico(PAROLE[p.k][0])}<span>${PAROLE[p.k][1]}</span></p>`;
+}
 export const resultats = (res, eq) => !res || !res.length ? '' : `<ul class="res">${res.map(r => { const e = eq.find(x => x.id === r.id); return e ? `<li style="${teinte(e.c)}"><b>${h(e.n)}</b><span>${h(r.txt)}</span><em class="${r.p > 0 ? 'plus' : r.p < 0 ? 'moins' : ''}">${pts(r.p)}</em></li>` : ''; }).join('')}</ul>`;
 export const minuteur = t => t ? `<div class="minuteur" data-fin="${t.fin}" data-dur="${t.dur}"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44"/><circle class="arc" cx="50" cy="50" r="44" pathLength="100"/></svg><b></b></div>` : '';
 export function battre(maintenant) {
