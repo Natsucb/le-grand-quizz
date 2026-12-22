@@ -1,6 +1,6 @@
 # Le grand Quizz
 
-Un jeu télé à la maison : un maître du jeu, des équipes, 24 épreuves, un buzzer sur chaque téléphone.
+Un jeu télé à la maison : un maître du jeu, des équipes, 30 épreuves, un buzzer sur chaque téléphone.
 On joue tous dans la même pièce ; le site sert de support.
 
 **Jouer : https://natsucb.github.io/le-grand-quizz/**
@@ -10,7 +10,7 @@ On joue tous dans la même pièce ; le site sert de support.
 1. **Maître du jeu** : ouvrez le site sur l'iPad (ou un ordinateur) et touchez « Maître du jeu ». Un code et un QR code s'affichent.
 2. **Équipes** : un téléphone par équipe scanne le QR code, puis choisit un nom, une couleur et un son de buzzer. De 2 à 8 équipes. Une équipe sans téléphone peut être ajoutée à la main.
 3. **TV (facultatif)** : sur l'ordinateur relié à la télé, ouvrez le site, choisissez « Écran TV », entrez le code et cliquez une fois sur la page pour autoriser le son.
-4. Choisissez une formule (Express, Classique, Grande soirée, Musique et écran) ou composez votre programme, puis « Lancer la partie ».
+4. Choisissez une formule (Express, Classique, Grande soirée, Mots et méninges, Musique et écran) ou composez votre programme, puis « Lancer la partie ».
 
 Les réponses ne s'affichent que chez le maître du jeu, jusqu'à ce qu'il les révèle.
 Les points se corrigent à tout moment avec les boutons − et + sous chaque équipe.
@@ -30,6 +30,8 @@ Tout est dans `data/`, un fichier par type, une ligne par question. La première
 geo|Quelle est la capitale de l'Australie ?|Canberra|Sydney|Melbourne|Perth
 ```
 
+Pour « Voyelles volées » et « Lettres en vrac », écrivez le mot normalement : le jeu retire les voyelles ou mélange les lettres tout seul.
+
 Vous pouvez modifier ces fichiers directement sur GitHub (icône crayon) ; le site se met à jour en une ou deux minutes.
 
 ### Blind tests
@@ -39,7 +41,10 @@ Les titres sont dans `tools/titres_musique.txt` et `tools/titres_ecran.txt`. Apr
 ```
 node tools/blindtest.mjs                # iTunes et Deezer
 node tools/blindtest.mjs --sans-itunes  # Deezer seulement
+node tools/blindtest.mjs --nouveaux     # garde les titres déjà trouvés, cherche les autres
 ```
+
+Un identifiant de morceau Deezer en fin de ligne impose la bonne version (4e champ pour la musique, 6e pour l'écran).
 
 Aucune musique n'est stockée ici : le site lit les extraits de 30 secondes proposés par Deezer, et à défaut par iTunes.
 

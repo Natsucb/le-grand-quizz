@@ -86,4 +86,48 @@ Bataille navale|bateau;jeu;coulé;grille
 Trampoline|sauter;rebondir;jardin;haut
 Champagne|bulle;fête;vin;bouchon
 Rond-point|voiture;tourner;route;priorité
+Crocs|chaussure;plastique;trous;moche
+Koh-Lanta|île;Denis;survivre;poteaux
+Belote|cartes;jouer;atout;annoncer
+Pique-nique|manger;herbe;nappe;panier
+Babysitter|enfant;garder;soir;parents
+Escape game|salle;énigme;enfermer;sortir
+Air fryer|frites;huile;cuire;friteuse
+Aspirateur|poussière;ménage;sol;bruit
+Coup de foudre|amour;tomber;orage;regard
+Permis de conduire|voiture;examen;moniteur;points
+Chandeleur|crêpe;février;sauter;poêle
+Galette des rois|fève;couronne;janvier;frangipane
+Botox|ride;visage;injecter;jeune
+Dracula|vampire;sang;comte;Transylvanie
+Couteau suisse|lame;poche;outil;rouge
+Boule à neige|secouer;souvenir;flocon;verre
+Machine à café|dosette;boire;matin;expresso
+Yoga|souplesse;tapis;respirer;position
+Vaccin|piqûre;maladie;bras;médecin
+Marathon|courir;42;kilomètres;fatigue
+Tour de magie|lapin;chapeau;baguette;carte
+Volcan|lave;éruption;montagne;feu
+Fer à repasser|chemise;vapeur;pli;chaud
+Embouteillage|voiture;route;attendre;vacances
+Bibliothèque|livre;lire;étagère;silence
+Cochon d'Inde|rongeur;cage;animal;poil
+Miroir|reflet;regarder;verre;salle de bains
+Cornichon|vinaigre;bocal;raclette;vert
+Hamac|dormir;arbre;suspendre;sieste
+Stagiaire|café;entreprise;étudiant;apprendre
+Lave-vaisselle|assiette;propre;ranger;machine
+Colocation|appartement;partager;loyer;chambre
+Grève|travail;train;manifester;syndicat
+Pyjama|dormir;nuit;lit;vêtement
+Tire-bouchon|vin;bouteille;ouvrir;liège
+Tarot|carte;jouer;avenir;atout
+Fossile|dinosaure;pierre;ancien;os
+Canicule|chaud;été;température;boire
+Paparazzi|photo;star;voler;magazine
+Labyrinthe|perdre;sortie;Minotaure;chemin
+Éclipse|Soleil;Lune;cacher;lunettes
+Boomerang|lancer;revenir;Australie;bois
+Sosie|ressembler;célèbre;identique;visage
+Bricolage|marteau;perceuse;réparer;magasin
 `;

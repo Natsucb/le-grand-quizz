@@ -17,12 +17,13 @@ export function scene(s, role) {
   if (s.img) o += s.img.dr ? `<div class="visuel drapeau"><img src="img/drapeaux/${h(s.img.dr)}.svg" alt="Drapeau à deviner"></div>` : `<div class="visuel pays"><svg viewBox="0 0 300 300" role="img" aria-label="Silhouette de pays à deviner"><path d="${PAYS[s.img.pays]?.[1] || ''}"/></svg></div>`;
   if (s.disque) o += `<div class="disque ${s.disque.on ? 'tourne' : ''} ${s.disque.cov ? 'pochette' : ''}">${s.disque.cov ? `<img src="${h(s.disque.cov)}" alt="" onerror="this.remove()">` : ''}<i></i></div>`;
   if (s.emo) o += `<div class="emo">${h(s.emo)}</div>`;
+  if (s.mot) o += `<div class="lettres">${h(s.mot)}</div>`;
   if (s.big) o += `<div class="geant">${h(s.big)}</div>${s.info ? `<p class="info">${h(s.info)}</p>` : ''}`;
   if (s.q) o += `<h2 class="question ${s.q.length > 95 ? 'longue' : ''}">${h(s.q)}</h2>`;
   if (s.ind) o += `<ol class="indices">${s.ind.map((x, i) => `<li class="${i === s.ind.length - 1 ? 'neuf' : ''}">${h(x)}</li>`).join('')}</ol>`;
   if (s.ch && role !== 'equipe') o += `<div class="tuiles n${s.ch.length}">${s.ch.map((c, i) => `<div class="tuile t${i} ${s.bon != null ? (i === s.bon ? 'bon' : 'terne') : ''}"><b>${LET[i]}</b><span>${h(c)}</span></div>`).join('')}</div>`;
   if (s.liste) o += `<ol class="ordre-l">${s.liste.map(x => `<li>${h(x)}</li>`).join('')}</ol>`;
-  if (s.puces) o += `<div class="puces">${s.puces.map(x => `<span class="${x[1] ? 'on' : ''}">${h(x[0])}</span>`).join('')}</div>`;
+  if (s.puces) o += `<div class="puces ${s.gros ? 'gros' : ''}">${s.puces.map(x => `<span class="${x[1] ? 'on' : ''}">${h(x[0])}</span>`).join('')}</div>`;
   if (s.rep && !(s.ch && role !== 'equipe')) o += `<div class="reponse"><small>Réponse</small><strong>${h(s.rep)}</strong></div>`;
   if (s.note) o += `<p class="note">${h(s.note)}</p>`;
   if (s.info && !s.big) o += `<p class="info">${h(s.info)}</p>`;

@@ -3,7 +3,7 @@ export default `
 # Les pizzas|food
 De quel pays vient la pizza ?|L'Italie
 Quel fromage à pâte filée met-on traditionnellement sur une pizza ?|La mozzarella
-Combien de fromages sur une « quattro formaggi » ?|Quatre
+Quel nom italien porte la pizza aux quatre fromages ?|Quattro formaggi
 Quelle pizza porte le prénom d'une reine d'Italie ?|La Margherita
 Quel fruit controversé trouve-t-on sur la pizza hawaïenne ?|L'ananas
 Quelle ville italienne est considérée comme le berceau de la pizza ?|Naples
@@ -25,7 +25,7 @@ Comment s'appelle l'elfe de maison de la famille Croupton ?|Winky
 # Les super-héros|cine
 De quelle ville imaginaire Batman est-il le protecteur ?|Gotham City
 Quel animal a mordu Peter Parker ?|Une araignée
-Quelle est la couleur de Hulk ?|Vert
+Quel colosse vert apparaît quand Bruce Banner s'énerve ?|Hulk
 Quelle matière affaiblit Superman ?|La kryptonite
 Quel est le vrai nom d'Iron Man ?|Tony Stark
 De quel pays imaginaire Black Panther est-il le roi ?|Le Wakanda
@@ -34,7 +34,7 @@ Combien de Pierres d'Infinité Thanos rassemble-t-il ?|Six
 Quel acteur incarne le Joker dans « The Dark Knight » ?|Heath Ledger
 Dans quel numéro de comics Spider-Man apparaît-il pour la première fois, en 1962 ?|Amazing Fantasy n° 15
 # Le corps humain|sci
-Combien de doigts avons-nous aux deux mains ?|Dix
+Quel organe sert à respirer ?|Les poumons
 Quel organe pompe le sang ?|Le cœur
 Combien de dents a un adulte, dents de sagesse comprises ?|32
 Quel est le plus grand organe du corps humain ?|La peau
@@ -60,7 +60,7 @@ Combien d'amis forment la bande ?|Six
 Dans quelle ville se passe la série ?|New York
 Quel est le métier de Joey ?|Acteur
 Comment s'appelle la sœur de Ross ?|Monica
-Quelle chanson de Phoebe parle d'un chat ?|« Smelly Cat » (« Tu pues le chat »)
+De quel animal malodorant parle la chanson la plus connue de Phoebe ?|Un chat (« Smelly Cat »)
 Combien de fois Ross a-t-il divorcé ?|Trois
 Comment s'appelle le barman du Central Perk, amoureux de Rachel ?|Gunther
 Quel est le prénom de la fille de Ross et Rachel ?|Emma
@@ -80,13 +80,13 @@ Quelle rivière la Grande Armée franchit-elle dans le désastre de novembre 181
 # Les fromages|food
 Avec quel lait fait-on le roquefort ?|Le lait de brebis
 Quel fromage à trous est célèbre en Suisse ?|L'emmental
-Quel fromage fondu racle-t-on sur des pommes de terre ?|La raclette
+Quel fromage sert-on avec un appareil au milieu de la table, l'hiver ?|La raclette
 Quel fromage normand est vendu dans une boîte ronde en bois ?|Le camembert
 De quel pays vient le gouda ?|Les Pays-Bas
 Avec quel fromage fait-on la tartiflette ?|Le reblochon
-De quel lait est faite la mozzarella di bufala ?|Le lait de bufflonne
+Quel fromage italien est à la base du tiramisu ?|Le mascarpone
 Quel fromage est traversé d'une fine ligne de cendre végétale ?|Le morbier
-Quel fromage auvergnat est l'autre grande tomme avec le cantal et le laguiole ?|Le salers
+Quel fromage du Cantal est fabriqué uniquement du 15 avril au 15 novembre ?|Le salers
 Quel fromage corse frais, au lactosérum, a une AOP ?|Le brocciu
 # Pokémon|jv
 Quel est le Pokémon jaune compagnon de Sacha ?|Pikachu
@@ -120,12 +120,12 @@ Sur quelle planète Luke a-t-il grandi ?|Tatooine
 Quel acteur incarne Han Solo dans la trilogie d'origine ?|Harrison Ford
 Quel personnage fait congeler Han Solo dans la carbonite pour le livrer ?|Dark Vador (il est remis à Boba Fett)
 Sur quelle lune vivent les Ewoks ?|Endor
-Quel ordre déclenche l'extermination des Jedi ?|L'Ordre 66
+Quel numéro porte l'ordre d'exterminer les Jedi ?|66
 # La cuisine française|food
 Quel est l'ingrédient principal d'une omelette ?|L'œuf
 Quel plat savoyard fait-on en trempant du pain dans du fromage fondu ?|La fondue
 De quelle région vient la quiche au lard la plus célèbre ?|La Lorraine
-Quel haricot trouve-t-on dans le cassoulet ?|Le haricot blanc (lingot ou tarbais)
+Quel légume sec est à la base du cassoulet ?|Le haricot blanc
 Quel dessert renversé doit son nom à deux sœurs ?|La tarte Tatin
 Quelle ville est associée à la bouillabaisse ?|Marseille
 Quel alcool flambe traditionnellement les crêpes Suzette ?|Le Grand Marnier (ou un curaçao)
@@ -138,10 +138,10 @@ Quel petit animal virtuel japonais fallait-il nourrir ?|Le Tamagotchi
 Quel groupe chantait « Wannabe » ?|Les Spice Girls
 Quelle brebis a été clonée en 1996 ?|Dolly
 Quel président sud-africain est élu en 1994 ?|Nelson Mandela
-Dans quel tunnel parisien Lady Diana est-elle morte ?|Le tunnel de l'Alma
+Près de quel pont parisien Lady Diana a-t-elle eu son accident ?|Le pont de l'Alma
 Quel ouvrage relie Calais à Folkestone depuis 1994 ?|Le tunnel sous la Manche
 Quel pays disparaît officiellement en décembre 1991 ?|L'URSS
-Quel traité crée l'Union européenne en 1992 ?|Le traité de Maastricht
+Dans quelle ville est signé en 1992 le traité qui crée l'Union européenne ?|Maastricht
 Sur quelle console a-t-on découvert « GoldenEye 007 » et « Ocarina of Time » ?|La Nintendo 64
 # Les animaux bizarres|nat
 Quel animal change de couleur et a une très longue langue ?|Le caméléon
@@ -163,7 +163,7 @@ Quel cimetière abrite la tombe de Jim Morrison ?|Le Père-Lachaise
 Quel ancien nom portait Paris à l'époque romaine ?|Lutèce
 Quelle basilique blanche domine Montmartre ?|Le Sacré-Cœur
 Quel architecte a construit l'Opéra au XIXe siècle ?|Charles Garnier
-Quel est le plus vieux pont de Paris encore debout ?|Le Pont-Neuf
+Quel pont, malgré son nom, est le plus vieux de Paris ?|Le Pont-Neuf
 En quelle année la première ligne de métro a-t-elle ouvert ?|1900
 # Disney et Pixar|disney
 Quelle souris est la mascotte de Disney ?|Mickey
@@ -284,12 +284,12 @@ Que peigne-t-on quand on ne fait rien d'utile ?|La girafe
 Quels légumes sont cuits quand tout est perdu ?|Les carottes
 Que découvre-t-on quand on révèle un secret ?|Le pot aux roses
 De quoi tombe-t-on quand on est très surpris ?|Des nues
-Quel poids met-on deux fois quand on n'est pas impartial ?|Deux poids, deux mesures
-Quel personnage enlève-t-on pour en habiller un autre, en vain ?|Saint Pierre (déshabiller Pierre pour habiller Paul)
+Que vend-on avant de l'avoir tué, quand on est trop sûr de soi ?|La peau de l'ours
+Qui déshabille-t-on pour habiller Paul ?|Pierre
 # Le vin et l'apéro|food
 De quel fruit est fait le vin ?|Le raisin
 Quelle boisson anisée est typique de Marseille ?|Le pastis
-Quelle région produit le champagne ?|La Champagne
+Quel vin à bulles est produit autour de Reims et d'Épernay ?|Le champagne
 Quel cocktail mélange vin blanc et crème de cassis ?|Le kir
 Avec quel alcool prépare-t-on une margarita ?|La tequila
 Comment s'appelle le spécialiste du vin au restaurant ?|Le sommelier
@@ -297,4 +297,136 @@ Quel ingrédient donne son amertume au gin tonic ?|La quinine
 Quelle bouteille contient 1,5 litre ?|Un magnum
 Quels sont les trois ingrédients d'un negroni ?|Gin, vermouth rouge et Campari
 Combien de bouteilles classiques contient un nabuchodonosor ?|Vingt
+# La Bretagne et la Normandie|region
+Avec quelle farine fait-on les galettes bretonnes ?|Le sarrasin (blé noir)
+Quelle boisson aux pommes accompagne les crêpes ?|Le cidre
+Quel événement a eu lieu sur les plages normandes le 6 juin 1944 ?|Le débarquement
+Quelle cité corsaire est entourée de remparts ?|Saint-Malo
+Quelles falaises normandes ont une célèbre aiguille ?|Étretat
+Quel est l'alcool de pomme normand ?|Le calvados
+Comment s'appelle la forêt légendaire de Merlin ?|Brocéliande
+Quelle station normande accueille un festival du cinéma américain ?|Deauville
+Quel dessert breton aux pruneaux ressemble à un flan ?|Le far
+Quel duc de Normandie a conquis l'Angleterre en 1066 ?|Guillaume le Conquérant
+# Le Sud|region
+Quel vent souffle fort dans la vallée du Rhône ?|Le mistral
+Quel insecte chante l'été en Provence ?|La cigale
+Dans quelle ville se déroule un célèbre festival de cinéma en mai ?|Cannes
+Quel monument romain à trois étages d'arches se visite près d'Uzès ?|Le pont du Gard
+Quelle fleur violette couvre le plateau de Valensole ?|La lavande
+Quelle ville est célèbre pour ses parfums ?|Grasse
+Quelle cité médiévale fortifiée de l'Aude a inspiré un jeu de société ?|Carcassonne
+Quels chevaux blancs vivent en liberté dans le delta du Rhône ?|Les camarguais
+Dans quelle ville se trouve le palais des Papes ?|Avignon
+Quel peintre a immortalisé la montagne Sainte-Victoire ?|Paul Cézanne
+# Les marques|marque
+Quelle marque de baskets a pour logo une virgule ?|Nike
+Quelle marque suédoise vend des meubles à monter ?|Ikea
+Quelle marque de sport porte le nom d'un félin ?|Puma
+De quel pays vient Zara ?|L'Espagne
+Quel moteur de recherche appartient à Microsoft ?|Bing
+Quelle marque japonaise a lancé le Walkman ?|Sony
+Quelle maison de couture a pour logo deux C entrelacés ?|Chanel
+Quelle entreprise possède Instagram et WhatsApp ?|Meta
+Quelle marque de luxe a pour initiales LV ?|Louis Vuitton
+Quel est le vrai prénom de Coco Chanel ?|Gabrielle
+# Retour en enfance|nostal
+Quel jeu consiste à se cacher pendant qu'un autre compte ?|Cache-cache
+Quel ours aime le miel et porte un petit T-shirt rouge ?|Winnie l'ourson
+Quels petits êtres bleus vivent dans des champignons ?|Les Schtroumpfs
+Quel jeu de société consiste à acheter la rue de la Paix ?|Le Monopoly
+Quel gros ours disait bonne nuit à Nicolas et Pimprenelle ?|Nounours
+Quel jeu fait dire « Colonel Moutarde, dans la bibliothèque » ?|Le Cluedo
+Quel détective maladroit aux bras extensibles a une nièce nommée Sophie ?|Inspecteur Gadget
+Quelle émission jeunesse de France 3 était animée par des marionnettes de stars ?|Les Minikeums
+Quelle collection de vignettes dégoûtantes a fait scandale à la fin des années 80 ?|Les Crados
+Quel dessin animé expliquait le corps humain avec Maestro ?|Il était une fois… la vie
+# La maison et le bricolage|quot
+Quel outil enfonce un clou ?|Un marteau
+Quel appareil garde les aliments au froid ?|Le réfrigérateur
+Avec quoi mesure-t-on la longueur d'un mur ?|Un mètre (ruban)
+Quel outil fait des trous dans les murs ?|Une perceuse
+Quel produit blanc se met entre les carreaux ?|Le joint
+Dans quelle unité mesure-t-on la puissance d'une ampoule ?|Le watt
+Quelle pièce protège les prises et coupe le courant en cas de problème ?|Le disjoncteur
+Comment appelle-t-on la clé pour vis à six pans creux ?|La clé Allen
+Quel tuyau coudé sous l'évier bloque les odeurs ?|Le siphon
+Quel outil sert à lisser le bois en retirant de fins copeaux ?|Le rabot
+# La médecine|corps
+Quel professionnel soigne les dents ?|Le dentiste
+Que prend-on avec un thermomètre ?|La température
+Quel liquide rouge donne-t-on pour sauver des vies ?|Le sang
+Quel examen utilise des rayons X ?|La radiographie
+Contre quoi agissent les antibiotiques ?|Les bactéries
+Quelle maladie touche la régulation du sucre dans le sang ?|Le diabète
+Que mesure un tensiomètre ?|La pression artérielle
+Quelle femme prix Nobel a découvert le radium ?|Marie Curie
+Quel serment prêtent les médecins ?|Le serment d'Hippocrate
+Quelle maladie a été la première déclarée éradiquée, en 1980 ?|La variole
+# La conquête spatiale|espace
+Quel pays a envoyé Neil Armstrong sur la Lune ?|Les États-Unis
+Quel astronaute français est aussi saxophoniste ?|Thomas Pesquet
+Que veut dire ISS en français ?|Station spatiale internationale
+Comment appelle-t-on un astronaute russe ?|Un cosmonaute
+Quel milliardaire a fondé SpaceX ?|Elon Musk
+Quel est le nom du premier satellite artificiel ?|Spoutnik
+Quelle a été la première femme dans l'espace ?|Valentina Terechkova
+Qui était resté en orbite pendant qu'Armstrong et Aldrin marchaient sur la Lune ?|Michael Collins
+Comment s'appelle la mission qui a frôlé la catastrophe en 1970 ?|Apollo 13
+Quelle sonde européenne a déposé Philae sur une comète en 2014 ?|Rosetta
+# James Bond|cine
+Pour quel pays travaille James Bond ?|Le Royaume-Uni
+Que boit-il « au shaker, pas à la cuillère » ?|Une vodka-martini
+Quelle marque de voiture britannique conduit-il souvent ?|Aston Martin
+Quelle chanteuse interprète « Skyfall » ?|Adele
+Quel acteur écossais l'a joué le premier au cinéma ?|Sean Connery
+Quelle lettre désigne son inventeur de gadgets ?|Q
+Qui a écrit les romans ?|Ian Fleming
+Quel est le premier film de la saga ?|James Bond 007 contre Dr No
+Quel méchant caresse un chat blanc ?|Blofeld
+Quel acteur ne l'a joué qu'une seule fois, en 1969 ?|George Lazenby
+# Les séries françaises|serie
+Dans quelle ville se passe « Plus belle la vie » ?|Marseille
+Quel acteur joue Assane Diop dans « Lupin » ?|Omar Sy
+Quel roi cherche le Graal dans « Kaamelott » ?|Arthur
+Quel est le métier des héros de « Dix pour cent » ?|Agents d'acteurs
+Quel commissaire de série est interprété par Roger Hanin ?|Navarro
+Quel enseignant à moto était joué par Gérard Klein ?|L'Instit
+Quelle série suit les avocats, juges et policiers autour de la capitaine Laure Berthaud ?|Engrenages
+Quelle série met en scène une femme de ménage au QI de 160 ?|HPI
+Quelle série de Kyan Khojandi dure une minute et demie ?|Bref
+Quel acteur joue Malotru dans « Le Bureau des légendes » ?|Mathieu Kassovitz
+# Les chiens et les chats|nat
+Quel cri pousse le chien ?|Il aboie
+Combien de vies prête-t-on au chat en France ?|Sept
+Quel chien secourt les gens en montagne avec un tonnelet ?|Le saint-bernard
+Quel chien tire les traîneaux ?|Le husky
+Quelle race a des taches noires sur un pelage blanc ?|Le dalmatien
+Quel chat a les yeux bleus et les pattes foncées ?|Le siamois
+Quelle race a la langue bleu-noir ?|Le chow-chow
+Quel est le plus petit chien du monde, venu du Mexique ?|Le chihuahua
+Quel chat géant à longs poils vient des États-Unis ?|Le maine coon
+Quel chien ne sait presque pas aboyer ?|Le basenji
+# Astérix|lit
+Qui est tombé dans la marmite quand il était petit ?|Obélix
+Que porte Obélix sur son dos ?|Un menhir
+Quel animal chasse-t-on dans la forêt ?|Le sanglier
+Que craignent les Gaulois plus que tout ?|Que le ciel leur tombe sur la tête
+Comment s'appelle le barde ?|Assurancetourix
+Comment s'appelle le chef du village ?|Abraracourcix
+Quels sont les prénoms des deux créateurs ?|René (Goscinny) et Albert (Uderzo)
+Complétez les quatre camps romains : Babaorum, Aquarium, Laudanum et… ?|Petibonum
+Comment s'appelle la femme du chef ?|Bonemine
+Quel est le tout premier album ?|Astérix le Gaulois
+# Le tennis|sport
+De quelle couleur est la balle ?|Jaune
+Quel Espagnol a gagné quatorze fois Roland-Garros ?|Rafael Nadal
+Dans quelle ville se joue Wimbledon ?|Londres
+Quel Suisse a gagné vingt tournois du Grand Chelem ?|Roger Federer
+Comment appelle-t-on un service gagnant que l'adversaire ne touche pas ?|Un ace
+Combien de tournois composent le Grand Chelem ?|Quatre
+Quel Français a gagné Roland-Garros en 1983 ?|Yannick Noah
+Quelle Française a gagné Wimbledon en 2013 ?|Marion Bartoli
+Quel score affiche-t-on quand les deux joueurs sont à 40 ?|Égalité
+Quelle Française a gagné Roland-Garros en 2000 ?|Mary Pierce
 `;

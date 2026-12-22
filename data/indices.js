@@ -43,4 +43,24 @@ serie|Homer Simpson|Mon deuxième prénom est Jay|J'ai eu plus de cent métiers|
 serie|Walter White|Mon nom de famille est une couleur|Je conduis une Pontiac Aztek|Je suis professeur de chimie|Mon associé s'appelle Jesse|Je suis Heisenberg
 impro|Le smartphone|On me touche plus de 100 fois par jour|Je contiens un peu d'or|J'ai plusieurs yeux|On me cherche partout, parfois en me tenant|Je sers aussi à téléphoner
 impro|Le papier toilette|Je suis né en Chine|J'ai créé des disputes sur mon sens de montage|J'ai été dévalisé en mars 2020|Je suis souvent en triple épaisseur|Je vis aux toilettes
+region|La Bretagne|Mon drapeau s'appelle le Gwenn ha Du|J'ai ma propre langue celtique|J'ai des alignements de pierres à Carnac|On me taquine sur ma météo|Je suis le pays des crêpes
+region|Le Mont-Saint-Michel|Une omelette fait ma renommée|J'ai servi de prison|Un archange me surveille|Ma baie a des sables mouvants|Je suis une abbaye normande sur un rocher
+corps|Le cœur|J'ai quatre pièces|Je commence avant la naissance|Je m'emballe quand on est amoureux|Je travaille sans jamais dormir|Je pompe le sang
+corps|La langue|J'ai des papilles|Mon empreinte est unique|On me donne au chat|On me tire pour se moquer|Je suis dans la bouche
+espace|La Lune|Je m'éloigne de la Terre d'environ 4 cm par an|Je fais bouger la mer|On m'a rapportée en petits morceaux|Je change de forme chaque nuit|Neil Armstrong m'a marché dessus
+espace|Mars|Ma journée dure un peu plus de 24 heures|J'ai deux petites lunes, Phobos et Déimos|J'ai le plus haut volcan du système solaire|Des robots se promènent sur moi|Je suis la planète rouge
+marque|Lego|Je viens du Danemark|Mon nom veut dire « joue bien »|J'ai mes parcs d'attractions|Je fais très mal sous un pied nu|Je suis une brique à emboîter
+marque|Coca-Cola|Un pharmacien d'Atlanta m'a inventé|Ma bouteille a des formes célèbres|Ma recette est secrète|On me sert souvent avec des glaçons|Je suis un soda brun
+nostal|Le Minitel|Je suis né dans les années 80|Je ne suis presque jamais sorti de France|On me branchait sur le téléphone|Les publicités 3615 m'ont rendu célèbre|Je suis l'ancêtre français d'Internet
+nostal|La cassette VHS|J'ai gagné la guerre contre Betamax|Je dure souvent deux ou trois heures|Je finis parfois mangée par l'appareil|On me rembobine|On me met dans un magnétoscope
+quot|Le parapluie|Je porte malheur à l'intérieur|Je suis sensible aux bourrasques|On m'oublie dans le train|On me trouve chez Mary Poppins|On m'ouvre quand il pleut
+quot|La télécommande|Je suis pleine de touches inutiles|On se bat pour moi|Je me cache entre les coussins|J'ai besoin de piles|Je change les chaînes
+hist|Napoléon|J'ai vendu la Louisiane|J'ai créé le lycée et le Code civil|J'ai été exilé deux fois|Je suis né en Corse|J'ai perdu à Waterloo
+hist|Marie-Antoinette|Je suis née à Vienne|Une affaire de collier m'a nui|J'avais un petit hameau à Versailles|On me prête une phrase sur la brioche|J'étais l'épouse de Louis XVI
+zik|Johnny Hallyday|Mon vrai nom est Jean-Philippe Smet|J'adorais les motos|J'ai chanté devant la tour Eiffel|Mes fans m'appelaient « le Taulier »|J'ai allumé le feu
+zik|Stromae|Mon père était rwandais|Mon nom de scène est du verlan|J'ai chanté en faisant semblant d'être ivre|Je suis belge|J'ai demandé « Papa, où t'es ? »
+cine|Indiana Jones|On m'a donné le nom d'un chien|J'enseigne à l'université|Je déteste les serpents|Harrison Ford m'incarne|Je suis archéologue avec un fouet
+lit|Harry Potter|Je suis né un 31 juillet|J'ai dormi dans un placard|Je parle aux serpents|Je vis des aventures avec Ron et Hermione|J'ai une cicatrice en forme d'éclair
+nat|Le dauphin|Je dors avec une moitié du cerveau|Je respire par le dessus de la tête|Je m'oriente grâce aux échos|J'ai un célèbre sourire|Je suis un mammifère marin qui saute
+food|Le croissant|Mon ancêtre est autrichien|On me trempe souvent|J'ai plusieurs couches|Je sème des miettes partout|Je suis en forme de lune et plein de beurre
 `;

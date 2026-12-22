@@ -1,4 +1,4 @@
-// Les 24 épreuves. Chaque moteur décrit : init, scène publique, commandes du maître du jeu, actions, messages des équipes.
+// Les 30 épreuves. Chaque moteur décrit : init, scène publique, commandes du maître du jeu, actions, messages des équipes.
 import { BANQUES, BAC, THEMES, STYLES, melange, tirer, marquerVue } from './contenu.js';
 import { h, pl } from './ui.js';
 
@@ -11,12 +11,15 @@ const avancer = (R, H, prep) => { H.stop(); H.extrait('stop'); R.i++; if (R.i >=
 const suiviRep = (R, H) => { const l = H.eq().filter(e => e.cid); return l.length ? `<div class="mj-ligne"><span>Réponses reçues</span>${l.map(e => H.puceEq(e, '', '', R.rep[e.id] ? '✓' : '…')).join('')}</div>` : ''; };
 const toutes = (R, H) => { const l = H.eq().filter(e => e.cid && H.enLigne(e)); return l.length > 0 && !sansTel(H).length && l.every(e => R.rep[e.id]); };
 
+// Drapeaux presque identiques : jamais proposés ensemble.
+const JUMEAUX = [['mc', 'id', 'pl', 'sg'], ['nl', 'lu'], ['ro', 'td'], ['ie', 'ci'], ['au', 'nz'], ['si', 'sk']];
+const jumeaux = (a, b) => JUMEAUX.some(g => g.includes(a) && g.includes(b));
 /* ---------- Réponses simultanées à choix ---------- */
 const choix = {
   init(R, H, n) {
     const k = R.k;
     if (k === 'drapeaux' || k === 'pays') {
-      R.items = H.tirer(k, n).map(x => { const f = melange(BANQUES[k].filter(y => y.nom !== x.nom)).slice(0, 3).map(y => y.nom); const ch = melange([x.nom, ...f]);
+      R.items = H.tirer(k, n).map(x => { const f = melange(BANQUES[k].filter(y => y.nom !== x.nom && !jumeaux(x.code, y.code))).slice(0, 3).map(y => y.nom); const ch = melange([x.nom, ...f]);
         return { q: k === 'pays' ? 'Quel est ce pays ?' : 'À quel pays appartient ce drapeau ?', img: k === 'pays' ? { pays: x.n } : { dr: x.code }, ch, bon: ch.indexOf(x.nom) }; });
     } else if (k === 'vf') R.items = H.tirer('vf', n).map(x => ({ th: x.th, q: x.q, ch: ['Vrai', 'Fou'], bon: x.v ? 0 : 1, note: x.note }));
     else R.items = H.tirer(k, n).map(x => { const ch = melange(x.c); return { th: x.th, q: x.q, ch, bon: ch.indexOf(x.c[0]), note: x.note, titre: x.titre }; });
@@ -45,12 +48,12 @@ const choix = {
     const x = R.items[R.i];
     if (a === 'mise') { const [id, d] = v.split(':'); R.mise[id] = Math.min(5, Math.max(1, (R.mise[id] || 1) + +d)); }
     if (a === 'question') { H.fond(null); R.etape = 'lire'; H.sfx('revele'); }
-    if (a === 'ouvrir') { R.etape = 'ouvert'; R.debut = Date.now(); H.chrono(R.k === 'vf' ? 12 : 20); H.fond('musique-reflexion'); }
+    if (a === 'ouvrir') { R.etape = 'ouvert'; R.debut = Date.now(); H.chrono(R.k === 'vf' || R.k === 'plusmoins' ? 12 : 20); H.fond('musique-reflexion'); }
     if (a === 'reveler' && R.etape === 'ouvert') {
       H.stop(); H.fond(null); R.etape = 'reveal'; const bons = Object.entries(R.rep).filter(([, r]) => r.v === x.bon).sort((p, q) => p[1].t - q[1].t);
       H.eq().filter(e => e.cid || R.rep[e.id]).forEach(e => { const r = R.rep[e.id], ok = r && r.v === x.bon;
         if (R.k === 'pari') { const m = R.mise[e.id] || 1; H.gagne(e.id, ok ? m : -m, r ? x.ch[r.v] : 'Pas de réponse'); }
-        else { const premier = ok && bons.length > 1 && bons[0][0] === e.id && R.k !== 'vf'; H.gagne(e.id, ok ? 2 + (premier ? 1 : 0) : 0, (r ? x.ch[r.v] : 'Pas de réponse') + (premier ? ' (le plus rapide)' : '')); } });
+        else { const premier = ok && bons.length > 1 && bons[0][0] === e.id && R.k !== 'vf' && R.k !== 'plusmoins'; H.gagne(e.id, ok ? 2 + (premier ? 1 : 0) : 0, (r ? x.ch[r.v] : 'Pas de réponse') + (premier ? ' (le plus rapide)' : '')); } });
       H.sfx(bons.length || !Object.keys(R.rep).length ? 'juste' : 'faux');
     }
     if (a === 'manuel') { H.gagne(v, R.k === 'pari' ? (R.mise[v] || 1) : 2, 'Bonne réponse'); H.sfx('points'); }
@@ -64,30 +67,38 @@ const choix = {
 };
 
 /* ---------- Buzzer ---------- */
-const VALEUR = { buzz: 2, emoji: 2, repliques: 2, bte: 2, duel: 1 };
+const VALEUR = { buzz: 2, emoji: 2, repliques: 2, bte: 2, duel: 1, voyelles: 2, anagrammes: 2, commun: 2, phrase: 2, traduit: 2 };
+const majus = s => s.toUpperCase().replace(/Œ/g, 'OE').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+const sansVoyelles = s => majus(s).replace(/[’'-]/g, ' ').replace(/[AEIOUY]/g, '').split(/\s+/).filter(Boolean).join('  ');
+const secouer = s => { const a = [...majus(s)]; let m; do m = melange(a); while (m.join('') === a.join('')); return m.join(' '); };
 const buzzer = {
   init(R, H, n) {
     const k = R.k;
     if (k === 'duel') { R.items = H.tirer('duel', n).flatMap(g => melange(g.items).slice(0, 8).map((x, j) => ({ lab: g.q, q: x.p, ch: g.ch, rep: g.ch[x.n], note: x.note, neuf: j === 0 }))); }
     else R.items = H.tirer(k, n).map(x => {
       if (k === 'btm') return { lab: STYLES[x.s], m: x, rep: `${x.w} — ${x.a}`, titre: x.w, art: x.a };
-      if (k === 'bte') return { lab: { Film: 'Quel film ?', 'Série': 'Quelle série ?', Disney: 'Quel Disney ?', Anime: 'Quel anime ?', 'Dessin animé': 'Quel dessin animé ?' }[x.s], m: x, rep: x.o, note: `« ${x.w} », ${x.a}` };
+      if (k === 'bte') return { lab: { Film: 'Quel film ?', 'Série': 'Quelle série ?', Disney: 'Quel Disney ?', Anime: 'Quel anime ?', 'Dessin animé': 'Quel dessin animé ?', 'Jeu vidéo': 'Quel jeu vidéo ?' }[x.s], m: x, rep: x.o, note: `« ${x.w} », ${x.a}` };
       if (k === 'indices') return { lab: 'Qui suis-je ?', ind: x.ind, rep: x.r };
       if (k === 'emoji') return { lab: { Film: 'Quel film ?', 'Série': 'Quelle série ?', Chanson: 'Quelle chanson ?', 'Jeu vidéo': 'Quel jeu vidéo ?', Anime: 'Quel anime ?', Expression: 'Quelle expression ?', Livre: 'Quel livre ?', Conte: 'Quel conte ?' }[x.type], emo: x.q, rep: x.r };
-      if (k === 'repliques') return { lab: 'D’où vient cette réplique ?', q: x.q, rep: x.r, note: x.note };
+      if (k === 'repliques') return { lab: { marque: 'De quelle marque est ce slogan ?', hist: 'Qui a dit ça ?' }[x.th] || 'D’où vient cette réplique ?', q: x.q, rep: x.r, note: x.note };
+      if (k === 'voyelles') return { lab: x.type + ' sans voyelles', mot: sansVoyelles(x.q), rep: x.q };
+      if (k === 'anagrammes') return { lab: x.type, mot: secouer(x.q), rep: x.q };
+      if (k === 'commun') return { lab: 'Quel est leur point commun ?', puces: melange(x.l).map(v => [v, 0]), rep: x.r, note: x.note };
+      if (k === 'phrase') return { lab: x.th === 'marque' ? 'Finissez le slogan' : 'Finissez la phrase', q: x.q, rep: x.r, voir: 1 };
+      if (k === 'traduit') return { lab: { Chanson: 'Quel est le vrai titre de cette chanson ?', Film: 'Quel est le vrai titre de ce film ?', 'Série': 'Quel est le vrai titre de cette série ?', 'Jeu vidéo': 'Quel est le vrai titre de ce jeu ?' }[x.type], q: `« ${x.q} »`, rep: x.r, note: x.note, voir: 1 };
       return { lab: THEMES[x.th], q: x.q, rep: x.r, note: x.note };
     });
     buzzer.prep(R, H);
   },
   prep(R, H) { R.res = []; R.hors = []; R.main = null; R.nb = 1; R.etape = 'ouvert'; R.son = false; const x = R.items[R.i]; if (x.m) H.extrait('charger', x.m); H.ouvrir(); },
   scene(R, t) {
-    const x = R.items[R.i], rev = R.etape === 'reveal', s = { lab: x.lab, q: x.q, emo: x.emo, ch: x.ch };
+    const x = R.items[R.i], rev = R.etape === 'reveal', s = { lab: x.lab, q: x.q, emo: x.emo, ch: x.ch, mot: x.mot, puces: x.puces, gros: !!x.puces };
     if (x.ind) s.ind = x.ind.slice(0, R.nb);
     if (x.ind && !rev) s.info = `${pl(6 - R.nb, 'point')} en jeu`;
     if (x.m) s.disque = { on: R.son, cov: rev ? x.m.c : null };
     if (rev) { s.rep = x.rep; s.note = x.note; s.res = R.res; if (x.ch) s.bon = x.ch.indexOf(x.rep); }
     s.main = R.etape === 'main' ? R.main : null;
-    if (t) { if (!x.ind && !x.ch && !x.emo) delete s.q; s.in = rev ? { k: 'attente', t: '' } : { k: 'buzz', main: R.main, ouvert: R.etape === 'ouvert', hors: R.hors.includes(t), ch: x.ch }; }
+    if (t) { if (!x.ind && !x.ch && !x.emo && !x.voir) delete s.q; s.in = rev ? { k: 'attente', t: '' } : { k: 'buzz', main: R.main, ouvert: R.etape === 'ouvert', hors: R.hors.includes(t), ch: x.ch }; }
     return s;
   },
   mj(R, H) {
@@ -351,7 +362,7 @@ export const EPREUVES = {
   duel: E('L’un, l’autre ou les deux ?', buzzer, 'rose', 'Trois réponses possibles, un seul réflexe', ['Une proposition, trois réponses possibles.', 'Buzzez, puis tranchez.', '1 point par bonne réponse.'], 2, 'séries', 2.5),
   vf: E('Vrai ou Fou', choix, 'orange', 'Des affirmations improbables', ['Vrai, ou complètement fou ?', 'Toutes les équipes répondent sur leur téléphone.', '2 points par bonne réponse.'], 8, 'affirmations', .5),
   btm: E('Blind Test Musique', buzzer, 'violet', 'Des tubes de 1960 à aujourd’hui', ['Écoutez, buzzez, la musique s’arrête.', 'Titre : 1 point. Artiste : 1 point.', 'Les deux : 3 points.'], 10, 'extraits', .7),
-  bte: E('Blind Test Écran', buzzer, 'rouge', 'Films, séries, Disney, animes', ['Une musique de film, de série, de Disney ou d’anime.', 'Donnez l’œuvre, pas le titre du morceau.', '2 points par bonne réponse.'], 10, 'extraits', .7),
+  bte: E('Blind Test Écran', buzzer, 'rouge', 'Films, séries, Disney, animes, jeux vidéo', ['Une musique de film, de jeu vidéo, de série, de Disney ou d’anime.', 'Donnez l’œuvre, pas le titre du morceau.', '2 points par bonne réponse.'], 10, 'extraits', .7),
   nombre: E('Au Pif', saisie, 'turquoise', 'Au plus près du bon nombre', ['Chaque équipe tape son estimation.', 'La plus proche gagne 3 points, la suivante 1.', 'Pile le bon nombre : 5 points.'], 6, 'questions', .9),
   indices: E('Qui suis-je ?', buzzer, 'bleu', 'Cinq indices, du plus flou au plus clair', ['Les indices tombent un par un.', 'Buzzez dès que vous avez trouvé.', 'De 5 points au premier indice à 1 point au dernier.'], 5, 'énigmes', 1.3),
   emoji: E('Emojis en vrac', buzzer, 'jaune', 'Un film, une chanson ou une expression en emojis', ['Une œuvre ou une expression se cache dans les emojis.', 'Buzzez pour répondre.', '2 points par bonne réponse.'], 8, 'rébus', .5),
@@ -367,6 +378,12 @@ export const EPREUVES = {
   rafale: E('La Rafale', rafale, 'orange', 'Une minute, un maximum de réponses', ['Une équipe à la fois, face au maître du jeu.', 'Vous pouvez passer.', '60 secondes, 1 point par bonne réponse.'], 1, 'tours', 1.6, true),
   drapeaux: E('Drapeaux', choix, 'bleu', 'À quel pays est ce drapeau ?', ['Un drapeau, quatre pays.', '2 points par bonne réponse.', '1 point de plus pour la plus rapide.'], 8, 'drapeaux', .5),
   pays: E('Silhouettes', choix, 'turquoise', 'Reconnaissez le pays à sa forme', ['Une silhouette, quatre pays.', '2 points par bonne réponse.', '1 point de plus pour la plus rapide.'], 6, 'silhouettes', .5),
+  voyelles: E('Voyelles volées', buzzer, 'orange', 'Des titres et des noms sans leurs voyelles', ['On a volé les voyelles : il ne reste que les consonnes.', 'Buzzez dès que vous reconnaissez le nom.', '2 points par bonne réponse.'], 8, 'mots', .4),
+  anagrammes: E('Lettres en vrac', buzzer, 'vert', 'Un mot secoué à remettre en ordre', ['Les lettres d’un mot sont mélangées.', 'Buzzez dès que vous l’avez reconstitué.', '2 points par bonne réponse.'], 6, 'mots', .5),
+  commun: E('Point commun', buzzer, 'violet', 'Quatre mots, un seul lien', ['Quatre mots s’affichent : qu’est-ce qui les réunit ?', 'Buzzez, le maître du jeu juge votre explication.', '2 points par bonne réponse.'], 6, 'séries', .5),
+  phrase: E('Finis ma phrase', buzzer, 'jaune', 'Proverbes et slogans à terminer', ['Le maître du jeu lit le début.', 'Buzzez et donnez la fin exacte, ou presque.', '2 points par bonne réponse.'], 8, 'phrases', .4),
+  traduit: E('Traduit de travers', buzzer, 'rose', 'Des titres anglais traduits mot à mot', ['Un titre de chanson, de film, de série ou de jeu, traduit au pied de la lettre.', 'Buzzez et donnez le vrai titre.', '2 points par bonne réponse.'], 8, 'titres', .4),
+  plusmoins: E('Le Match', choix, 'bleu', 'Deux candidats, un seul gagnant', ['Le plus grand, le plus vieux, le plus rapide… lequel des deux ?', 'Tout le monde répond en même temps.', '2 points par bonne réponse.'], 6, 'matchs', .5),
   bac: E('Petit Bac Express', bac, 'rose', 'Une lettre, cinq catégories', ['Trouvez un mot par catégorie avec la lettre tirée.', 'Quand une équipe termine, il reste 15 secondes aux autres.', '1 point par réponse valable.'], 2, 'lettres', 2.5),
   marathon: E('Le Grand Huit', marathon, 'rouge', 'L’épreuve finale : huit questions à retenir', ['Un champion par équipe écoute huit questions à la suite.', 'Il répond ensuite aux huit, dans l’ordre, en 60 secondes.', '2 points par bonne réponse, 4 de bonus pour un sans-faute.'], 1, 'passage', 2.2, true)
 };
@@ -374,6 +391,7 @@ export const duree = (k, n, nbEq) => { const e = EPREUVES[k]; return e.min * n *
 export const FORMULES = {
   express: { nom: 'Express', liste: [['qcm', 5], ['buzz', 6], ['btm', 6], ['vf', 5], ['marathon', 1]] },
   classique: { nom: 'Classique', liste: [['qcm', 6], ['echelle', 2], ['btm', 8], ['duel', 2], ['nombre', 4], ['bte', 8], ['mime', 1], ['buzz', 8], ['marathon', 1]] },
-  marathon: { nom: 'Grande soirée', liste: [['qcm', 8], ['echelle', 2], ['btm', 10], ['duel', 2], ['emoji', 8], ['interdit', 1], ['nombre', 5], ['bte', 10], ['ordre', 4], ['encheres', 3], ['indices', 5], ['bac', 2], ['pari', 5], ['rafale', 1], ['marathon', 1]] },
+  marathon: { nom: 'Grande soirée', liste: [['qcm', 8], ['echelle', 2], ['btm', 10], ['duel', 2], ['emoji', 8], ['interdit', 1], ['nombre', 5], ['bte', 10], ['ordre', 4], ['traduit', 8], ['encheres', 3], ['indices', 5], ['bac', 2], ['pari', 5], ['rafale', 1], ['marathon', 1]] },
+  lettres: { nom: 'Mots et méninges', liste: [['phrase', 8], ['voyelles', 8], ['plusmoins', 6], ['commun', 6], ['interdit', 1], ['anagrammes', 6], ['traduit', 8], ['ordre', 4], ['marathon', 1]] },
   musique: { nom: 'Musique et écran', liste: [['btm', 10], ['emoji', 8], ['fredonne', 1], ['bte', 12], ['repliques', 8], ['btm', 10]] }
 };

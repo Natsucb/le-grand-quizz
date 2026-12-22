@@ -4,11 +4,12 @@ import intrus from '../data/intrus.js'; import nombre from '../data/nombre.js'; 
 import ordre from '../data/ordre.js'; import repliques from '../data/repliques.js'; import encheres from '../data/encheres.js'; import interdit from '../data/interdit.js';
 import mime from '../data/mime.js'; import gribouille from '../data/gribouille.js'; import fredonne from '../data/fredonne.js'; import pari from '../data/pari.js';
 import bac from '../data/bac.js'; import marathon from '../data/marathon.js'; import rafale from '../data/rafale.js'; import echelle from '../data/echelle.js';
+import voyelles from '../data/voyelles.js'; import anagrammes from '../data/anagrammes.js'; import commun from '../data/commun.js'; import phrase from '../data/phrase.js'; import traduit from '../data/traduit.js'; import plusmoins from '../data/plusmoins.js';
 import drapeaux from '../data/drapeaux.js'; import pays from '../data/pays.js'; import musique from '../data/musique.js'; import ecran from '../data/ecran.js';
 
-export const THEMES = { geo: 'Géographie', hist: 'Histoire', sci: 'Sciences', nat: 'Animaux et nature', cine: 'Cinéma', serie: 'Séries', zik: 'Musique', art: 'Art', lit: 'Livres et BD', sport: 'Sport', food: 'Cuisine', jv: 'Jeux vidéo', anime: 'Manga et anime', disney: 'Disney et Pixar', impro: 'Improbable', lang: 'Mots et langues', myth: 'Mythologie', tech: 'Techno' };
-export const STYLES = { '60': 'Années 60', '70': 'Années 70', '80': 'Années 80', '90': 'Années 90', '2000': 'Années 2000', '2010': 'Années 2010', '2020': 'Années 2020', electro: 'Électro', fr: 'Chanson française', rapfr: 'Rap français' };
-export const ECRANS = { Film: 'Films', 'Série': 'Séries', Disney: 'Disney', Anime: 'Animes', 'Dessin animé': 'Dessins animés' };
+export const THEMES = { geo: 'Géographie', hist: 'Histoire', sci: 'Sciences', nat: 'Animaux et nature', cine: 'Cinéma', serie: 'Séries', zik: 'Musique', art: 'Art', lit: 'Livres et BD', sport: 'Sport', food: 'Cuisine', jv: 'Jeux vidéo', anime: 'Manga et anime', disney: 'Disney et Pixar', impro: 'Improbable', lang: 'Mots et langues', myth: 'Mythologie', tech: 'Techno', region: 'France et régions', corps: 'Corps et santé', espace: 'Espace', marque: 'Marques et pubs', nostal: 'Nostalgie', quot: 'Vie quotidienne' };
+export const STYLES = { '60': 'Années 60', '70': 'Années 70', '80': 'Années 80', '90': 'Années 90', '2000': 'Années 2000', '2010': 'Années 2010', '2020': 'Années 2020', electro: 'Électro', fr: 'Chanson française', rapfr: 'Rap français', rock: 'Rock', ete: 'Tubes de l’été' };
+export const ECRANS = { Film: 'Films', 'Série': 'Séries', Disney: 'Disney', Anime: 'Animes', 'Dessin animé': 'Dessins animés', 'Jeu vidéo': 'Jeux vidéo' };
 
 const L = t => t.split('\n').map(l => l.trim()).filter(l => l && !l.startsWith('//')).map(l => l.split('|').map(x => x.trim()));
 const mots = t => t.trim().split('|').map(m => ({ mot: m.trim() }));
@@ -32,6 +33,12 @@ export const BANQUES = {
   marathon: groupes(marathon).map(g => ({ q: g.tete[0], l: g.lignes })),
   rafale: L(rafale).map(([q, r]) => ({ q, r })),
   echelle: groupes(echelle).map(g => ({ q: g.tete[0], th: g.tete[1], l: g.lignes })),
+  voyelles: L(voyelles).map(([th, q, type]) => ({ th, q, type })),
+  anagrammes: L(anagrammes).map(([th, q, type]) => ({ th, q, type })),
+  commun: L(commun).map(([th, q, r, note]) => ({ th, q, l: q.split(';'), r, note })),
+  phrase: L(phrase).map(([th, q, r]) => ({ th, q, r })),
+  traduit: L(traduit).map(([type, q, r, note]) => ({ th: { Chanson: 'zik', Film: 'cine', 'Série': 'serie', 'Jeu vidéo': 'jv' }[type], type, q, r, note })),
+  plusmoins: L(plusmoins).map(([th, q, a, b, note]) => ({ th, q: q, c: [a, b], note })),
   drapeaux: drapeaux.map(([code, nom]) => ({ q: nom, code, nom })),
   pays: pays.map(([nom], n) => ({ q: nom, n, nom })),
   btm: musique.map(m => ({ ...m, q: m.w + m.a, th: m.s })),
@@ -41,7 +48,7 @@ export const BAC = bac;
 export const total = Object.values(BANQUES).reduce((n, b) => n + b.reduce((k, x) => k + (Array.isArray(x.items) ? x.items.length : Array.isArray(x.l) && Array.isArray(x.l[0]) ? x.l.length : 1), 0), 0);
 
 export const melange = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-const cle = x => (x.q || x.mot);
+const cle = x => (x.q || x.mot) + (x.c?.length === 2 ? x.c.join() : '');
 const lireVues = () => { try { return JSON.parse(localStorage.getItem('lgq-vues')) || {}; } catch { return {}; } };
 export const oublierVues = () => localStorage.removeItem('lgq-vues');
 export const nbVues = () => Object.values(lireVues()).reduce((n, v) => n + v.length, 0);

@@ -33,7 +33,7 @@ sci|Quel est le métal liquide à température ambiante ?|Le mercure|Le plomb|L'
 sci|Combien de côtés possède un dodécagone ?|12|10|20|22
 sci|Quel est le plus petit nombre premier ?|2|1|3|0
 sci|En combien de temps environ la lumière du Soleil atteint-elle la Terre ?|8 minutes|8 secondes|1 heure|1 journée
-sci|Quelle vitamine notre peau fabrique-t-elle grâce au soleil ?|La vitamine D|La vitamine C|La vitamine A|La vitamine B12
+sci|Que fabrique notre peau grâce au soleil ?|De la vitamine D|De la vitamine C|Du fer|Du calcium
 sci|Quel est l'os le plus long du corps humain ?|Le fémur|Le tibia|L'humérus|Le radius
 sci|Que mesure l'échelle de Beaufort ?|Le vent|Les séismes|Le piquant|La dureté
 nat|Combien de cœurs possède une pieuvre ?|3|1|2|8
@@ -45,7 +45,7 @@ nat|Quel est le plus grand animal ayant jamais vécu, à notre connaissance ?|La
 nat|Que mange presque exclusivement le panda géant ?|Du bambou|De l'eucalyptus|Des fourmis|Du poisson
 nat|Quel oiseau est capable de voler à reculons ?|Le colibri|Le martinet|L'hirondelle|Le faucon
 nat|Comment s'appelle le cri du chameau ?|Il blatère|Il brame|Il barrit|Il glapit
-nat|Quel animal est sur le logo de la marque Lacoste ?|Un crocodile|Un alligator|Un lézard|Un dragon
+nat|Quel animal est sur le logo de la marque Lacoste ?|Un crocodile|Une tortue|Un serpent|Un dragon
 cine|Qui a réalisé « Pulp Fiction » ?|Quentin Tarantino|Martin Scorsese|David Fincher|Guy Ritchie
 cine|Quel film a remporté l'Oscar du meilleur film en 2020 ?|Parasite|1917|Joker|Once Upon a Time… in Hollywood
 cine|Dans « Titanic », comment s'appelle le personnage de Leonardo DiCaprio ?|Jack Dawson|Cal Hockley|Jim Hawkins|John Smith
@@ -61,10 +61,10 @@ serie|Dans « Breaking Bad », quelle matière enseigne Walter White ?|La chimie
 serie|Comment s'appelle la ville des « Simpson » ?|Springfield|Quahog|South Park|Riverdale
 serie|Dans « Kaamelott », quel acteur incarne le roi Arthur ?|Alexandre Astier|Lionnel Astier|Franck Pitiot|Jean-Christophe Hembert
 serie|Dans « Game of Thrones », quelle est la devise de la maison Stark ?|L'hiver vient|Feu et sang|Entends-moi rugir|Nous ne semons pas
-serie|Dans « Stranger Things », comment s'appelle le monde parallèle ?|Le Monde à l'envers|Le Néant|L'Envers du décor|L'Autre Côté
+serie|Dans « Stranger Things », quel nom donne-t-on à la dimension parallèle ?|Le Monde à l'envers|Le Néant|L'Envers du décor|L'Autre Côté
 serie|Dans « La Casa de Papel », quel artiste inspire les masques ?|Salvador Dalí|Pablo Picasso|Joan Miró|Francisco de Goya
 serie|Dans « The Office » version US, quel produit vend Dunder Mifflin ?|Du papier|Des imprimantes|Des bureaux|Des assurances
-serie|Quel objet utilise le Doctor de « Doctor Who » pour voyager ?|Le TARDIS|Le DeLorean|Le Stargate|Le Faucon
+serie|Quel objet utilise le Doctor de « Doctor Who » pour voyager ?|Le TARDIS|La DeLorean|Le Stargate|Le Faucon Millenium
 serie|Dans « H », où travaillent Aymé, Jamel et Sabri ?|Dans un hôpital|Dans un hôtel|Dans un lycée|Dans une prison
 zik|Quel groupe a chanté « Bohemian Rhapsody » ?|Queen|The Beatles|Led Zeppelin|Pink Floyd
 zik|Combien de cordes possède un violon ?|4|5|6|3
@@ -89,14 +89,14 @@ art|Quel street-artiste a vu son œuvre se déchiqueter juste après sa vente ?|
 lit|Qui a écrit « Les Misérables » ?|Victor Hugo|Émile Zola|Honoré de Balzac|Alexandre Dumas
 lit|Quel est le métier d'Hercule Poirot ?|Détective privé|Médecin|Avocat|Journaliste
 lit|Qui a écrit « L'Étranger » ?|Albert Camus|Jean-Paul Sartre|André Gide|Boris Vian
-lit|Quelle planète habite le Petit Prince ?|L'astéroïde B 612|L'astéroïde A 113|La planète Mars|L'étoile Polaire
+lit|Quel est le numéro de l'astéroïde du Petit Prince ?|B 612|A 113|C 3|B 52
 lit|Quel animal est Milou dans « Tintin » ?|Un fox-terrier|Un caniche|Un westie|Un bichon
 lit|Dans « Le Seigneur des anneaux », où faut-il détruire l'Anneau ?|La Montagne du Destin|Le gouffre de Helm|La Moria|Minas Tirith
 lit|Qui a écrit « Le Malade imaginaire » ?|Molière|Racine|Corneille|Marivaux
 lit|Quel roman de George Orwell invente Big Brother ?|1984|Le Meilleur des mondes|Fahrenheit 451|La Ferme des animaux
 lit|Qui a créé Sherlock Holmes ?|Arthur Conan Doyle|Agatha Christie|Edgar Allan Poe|Maurice Leblanc
 lit|Quelle maison de Poudlard a pour emblème un blaireau ?|Poufsouffle|Serdaigle|Gryffondor|Serpentard
-sport|Combien de joueurs une équipe de rugby à XV aligne-t-elle ?|15|13|11|16
+sport|Combien de points vaut un essai au rugby à XV, sans la transformation ?|5|3|4|7
 sport|Qui a marqué deux buts de la tête en finale du Mondial 1998 ?|Zinédine Zidane|Emmanuel Petit|Didier Deschamps|Thierry Henry
 sport|Sur quelle surface joue-t-on Roland-Garros ?|Terre battue|Gazon|Dur|Moquette
 sport|Quelle distance parcourt-on dans un marathon ?|42,195 km|40 km|41,5 km|45,195 km
@@ -112,9 +112,9 @@ food|Quel fruit sec est caché dans le praliné, avec l'amande ?|La noisette|La 
 food|Quelle épice est la plus chère du monde au poids ?|Le safran|La vanille|La cardamome|Le poivre
 food|Avec quoi fabrique-t-on traditionnellement le saké ?|Du riz|Du blé|De l'orge|Des prunes
 food|Quelle ville a donné son nom à une salade avec thon, œuf et olives ?|Nice|Marseille|Lyon|Toulouse
-food|Quel est l'ingrédient du guacamole ?|L'avocat|Le concombre|Le kiwi|Le petit pois
+food|Quel est l'ingrédient principal du guacamole ?|L'avocat|Le concombre|Le kiwi|Le petit pois
 food|Quelles pâtes ont une forme de papillon ?|Les farfalle|Les penne|Les fusilli|Les orecchiette
-food|Quel fromage a des trous appelés « yeux » ?|L'emmental|Le comté jeune|Le reblochon|Le cantal
+food|Quel fromage a des trous appelés « yeux » ?|L'emmental|Le camembert|Le reblochon|Le roquefort
 food|Quel alcool est à la base du mojito ?|Le rhum|La tequila|Le gin|La vodka
 jv|Comment s'appelle le frère de Mario ?|Luigi|Wario|Toad|Yoshi
 jv|Quel est le jeu où l'on construit avec des blocs cubiques ?|Minecraft|Terraria|Roblox|Fortnite
@@ -132,19 +132,19 @@ anime|Dans « Death Note », que doit-on écrire pour tuer quelqu'un ?|Son nom|S
 anime|Quel est le métier de Nicky Larson ?|Garde du corps et détective|Policier|Pilote|Journaliste
 anime|Dans « L'Attaque des Titans », que protègent trois immenses murs ?|L'humanité|Un trésor|Un temple|Les Titans
 anime|Dans quel club joue Olive dans « Olive et Tom » au début de la série ?|La New Team|La Muppet|La Toho|Le Flynet
-disney|Comment s'appelle le lion père de Simba ?|Mufasa|Scar|Rafiki|Zazu
+disney|Comment s'appelle le père de Simba dans « Le Roi lion » ?|Mufasa|Scar|Rafiki|Zazu
 disney|Quel objet magique contient un génie dans « Aladdin » ?|Une lampe|Une bague|Un miroir|Un coffre
 disney|Combien de dalmatiens dans le célèbre film ?|101|99|100|111
-disney|Quel petit poisson cherche-t-on dans un film Pixar ?|Nemo|Dory|Marin|Polochon
+disney|Comment s'appelle le poisson-clown enlevé par un dentiste chez Pixar ?|Nemo|Dory|Marin|Polochon
 disney|Comment s'appelle le bonhomme de neige de « La Reine des neiges » ?|Olaf|Sven|Kristoff|Hans
 disney|Quel plat donne son nom à un film Pixar avec un rat cuisinier ?|Ratatouille|Bouillabaisse|Cassoulet|Blanquette
 disney|Dans « Vaiana », qui est le demi-dieu à l'hameçon ?|Maui|Tamatoa|Te Fiti|Tala
 disney|Quelle est l'arme de Raiponce ?|Une poêle|Un arc|Une épée|Un fouet
-impro|Quelle peur désigne l'hippopotomonstrosesquippedaliophobie ?|La peur des mots trop longs|La peur des hippopotames|La peur des monstres|La peur des lundis
+impro|De quoi a peur un hippopotomonstrosesquippedaliophobe ?|Des mots trop longs|Des hippopotames|Des monstres|Des lundis
 impro|Quel est l'animal national de l'Écosse ?|La licorne|Le chardon|Le mouton|Le monstre du Loch Ness
 impro|Quel objet a été envoyé dans l'espace par SpaceX en 2018 ?|Une voiture|Un piano|Une pizza|Un canapé
 impro|Au Japon, quel repas est devenu une tradition de Noël ?|Du poulet frit KFC|Une pizza|Des sushis géants|Un couscous
-impro|Comment s'appelle le point sur la lettre i ?|Un tittle|Un bitto|Un puncti|Un pixou
+impro|En anglais, comment s'appelle le point sur la lettre i ?|Un tittle|Un bitto|Un puncti|Un pixou
 impro|Quel légume était à l'origine le plus souvent violet ou jaune, bien avant d'être orange ?|La carotte|Le potiron|La patate douce|Le poivron
 impro|Quel animal a été maire honoraire de la ville de Talkeetna en Alaska ?|Un chat|Une chèvre|Un ours|Un élan
 impro|Que collectionne un tyrosémiophile ?|Les étiquettes de fromage|Les timbres|Les tire-bouchons|Les tyroliennes
@@ -161,9 +161,82 @@ myth|Quel dieu nordique possède le marteau Mjöllnir ?|Thor|Odin|Loki|Freyr
 myth|Quel dieu égyptien a une tête de chacal ?|Anubis|Horus|Rê|Thot
 myth|Combien de travaux Hercule a-t-il accomplis ?|12|7|10|13
 tech|Que signifie le « www » d'une adresse internet ?|World Wide Web|World Web Window|Wide Web World|Web World Wide
-tech|Qui a cofondé Apple avec Steve Wozniak ?|Steve Jobs|Bill Gates|Tim Cook|Larry Page
+tech|Quel patron au col roulé noir a cofondé Apple ?|Steve Jobs|Bill Gates|Tim Cook|Larry Page
 tech|Combien de bits dans un octet ?|8|10|16|4
 tech|Quelle entreprise a créé la PlayStation ?|Sony|Nintendo|Sega|Microsoft
 tech|En quelle année le premier iPhone est-il sorti ?|2007|2005|2009|2010
 tech|Quelle mathématicienne est vue comme la première programmeuse ?|Ada Lovelace|Grace Hopper|Hedy Lamarr|Emmy Noether
+region|Près de quelle ville se trouve le Futuroscope ?|Poitiers|Tours|Angers|Limoges
+region|Avec la Bretagne, quelle région est réputée pour son cidre ?|La Normandie|L'Alsace|La Corse|Le Centre-Val de Loire
+region|Quelle ville est célèbre pour sa Fête des Lumières en décembre ?|Lyon|Lille|Strasbourg|Nice
+region|Où se trouve la plus haute dune d'Europe, la dune du Pilat ?|Près d'Arcachon|Près de La Baule|En Camargue|Près du Touquet
+region|Quel département porte le numéro 29 ?|Le Finistère|Les Côtes-d'Armor|Le Morbihan|La Manche
+region|Quelle ville abrite le Parlement européen ?|Strasbourg|Lille|Metz|Paris
+region|Comment appelle-t-on les habitants de Saint-Étienne ?|Les Stéphanois|Les Étiennois|Les Stéphaniens|Les Saintois
+region|Dans quelle ville a lieu la grande braderie de septembre ?|Lille|Reims|Rouen|Amiens
+region|Quel viaduc de l'Aveyron dépasse la tour Eiffel avec ses 343 mètres ?|Le viaduc de Millau|Le viaduc de Garabit|Le pont du Gard|Le pont de Normandie
+region|Quel sommet domine Clermont-Ferrand ?|Le puy de Dôme|Le mont Ventoux|Le Canigou|Le ballon d'Alsace
+corps|Quel est le groupe sanguin dit « donneur universel » ?|O négatif|AB positif|A positif|B négatif
+corps|Combien de litres de sang circulent dans un adulte, environ ?|5 litres|2 litres|10 litres|15 litres
+corps|Quelle partie de l'œil lui donne sa couleur ?|L'iris|La rétine|La cornée|Le cristallin
+corps|Quel organe fabrique la bile ?|Le foie|L'estomac|La rate|Le rein
+corps|Quel muscle sert à serrer les dents ?|Le masséter|Le biceps|Le trapèze|Le quadriceps
+corps|Quelle carence provoque le scorbut, fléau des marins ?|La vitamine C|Le fer|Le calcium|La vitamine D
+corps|Que soigne un podologue ?|Les pieds|Les enfants|La peau|Les oreilles
+corps|Où se trouve le tympan ?|Dans l'oreille|Dans le nez|Dans la gorge|Dans l'œil
+espace|Quelle planète a une grande tache rouge ?|Jupiter|Mars|Vénus|Saturne
+espace|Quel est l'âge de l'Univers, environ ?|13,8 milliards d'années|4,5 milliards d'années|100 millions d'années|100 milliards d'années
+espace|Comment s'appelait la chienne envoyée en orbite en 1957 ?|Laïka|Belka|Strelka|Félicette
+espace|Quel Français a passé Noël 2016 à bord de la Station spatiale internationale ?|Thomas Pesquet|Jean-Loup Chrétien|Patrick Baudry|Philippe Perrin
+espace|Quelle planète est la plus chaude du système solaire ?|Vénus|Mercure|Mars|Jupiter
+espace|Quel télescope spatial a été lancé le 25 décembre 2021 ?|James-Webb|Hubble|Kepler|Euclid
+espace|Combien d'hommes ont marché sur la Lune ?|12|2|6|20
+espace|Quel astre s'interpose lors d'une éclipse totale de Soleil ?|La Lune|Vénus|Mars|Mercure
+marque|Quelle marque de voiture a pour logo quatre anneaux ?|Audi|Toyota|Opel|Volkswagen
+marque|Quelle marque a pour slogan « Parce que je le vaux bien » ?|L'Oréal|Nivea|Dove|Garnier
+marque|Quel animal est sur le logo de Ferrari ?|Un cheval|Un taureau|Un jaguar|Un lion
+marque|Quelle entreprise danoise vend des briques à emboîter ?|Lego|Playmobil|Meccano|Kapla
+marque|De quel pays vient la marque Samsung ?|La Corée du Sud|Le Japon|La Chine|Taïwan
+marque|Quelle marque promet de « donner des ailes » ?|Red Bull|Monster|Air France|Nike
+marque|Que signifie le nom de la marque Volkswagen ?|Voiture du peuple|Voiture rapide|Voiture solide|Voiture du roi
+marque|De quoi est fait le corps de Bibendum, la mascotte de Michelin ?|De pneus|De ballons|De bouées|De guimauve
+nostal|Quelles rondelles de carton empilait-on dans la cour de récré ?|Les pogs|Les billes|Les Crados|Les osselets
+nostal|Sur quelle chaîne passait le « Club Dorothée » ?|TF1|Antenne 2|La Cinq|M6
+nostal|Quel service en ligne français a précédé Internet dans les foyers ?|Le Minitel|Le Bi-Bop|Le Tam-Tam|Caramail
+nostal|Quelle peluche bavarde à grandes oreilles a envahi Noël 1998 ?|Furby|Bisounours|Popples|Kiki
+nostal|Combien de francs valait un euro lors du passage à la nouvelle monnaie ?|6,55957|10|5,5|7,12345
+nostal|Quel réseau social de blogs faisait lâcher des « com's » aux ados français ?|Skyblog|Myspace|Copains d'avant|MSN
+nostal|Quel jeu télé a pour gardien le père Fouras ?|Fort Boyard|Koh-Lanta|Intervilles|La Carte aux trésors
+nostal|Quel objet permettait de rembobiner une cassette à la main ?|Un crayon|Une cuillère|Une pince à linge|Une allumette
+quot|À quelle température lave-t-on généralement un pull en laine ?|30 °C ou à froid|60 °C|90 °C|50 °C
+quot|Que veut dire « DLC » sur un yaourt ?|Date limite de consommation|Date de lancement commercial|Dose lactée conseillée|Durée de lait cru
+quot|Quel produit de cuisine détartre une bouilloire ?|Le vinaigre blanc|L'huile|La farine|Le sucre
+quot|Quel numéro d'urgence fonctionne dans toute l'Union européenne ?|112|911|999|118
+quot|Dans quelle poubelle jette-t-on un verre à boire cassé ?|Les ordures ménagères|Le bac à verre|Le bac jaune|Le compost
+quot|Quel nœud sert à nouer une cravate ?|Le nœud Windsor|Le nœud de chaise|Le nœud plat|Le nœud de cabestan
+cine|Qui réalise « Avatar » ?|James Cameron|Peter Jackson|Steven Spielberg|George Lucas
+cine|Quel acteur incarne Jack Sparrow ?|Johnny Depp|Orlando Bloom|Brad Pitt|Tom Cruise
+cine|Dans « Le Père Noël est une ordure », qui offre un gilet tricoté main ?|Thérèse|Zézette|Madame Musquin|Katia
+serie|Dans « Le Bureau des légendes », quel est le nom de code de Guillaume Debailly ?|Malotru|Cyclone|Phénomène|Moule à gaufres
+serie|Dans « The Last of Us », qui Joel escorte-t-il ?|Ellie|Tess|Abby|Sarah
+serie|De quelle ville américaine vient Emily dans « Emily in Paris » ?|Chicago|New York|Boston|Los Angeles
+zik|Quel festival breton se tient à Carhaix ?|Les Vieilles Charrues|Les Eurockéennes|Le Hellfest|Solidays
+zik|Quel est l'instrument à vent métallique muni d'une coulisse ?|Le trombone|Le cor|Le tuba|La clarinette
+zik|Quel groupe suédois a gagné l'Eurovision avec « Waterloo » ?|ABBA|Roxette|Europe|Ace of Base
+art|Qui a conçu la coupole de la cathédrale de Florence ?|Brunelleschi|Michel-Ange|Bramante|Palladio
+art|Quel photographe a pris « Le Baiser de l'hôtel de ville » ?|Robert Doisneau|Henri Cartier-Bresson|Willy Ronis|Brassaï
+lit|Qui a écrit « Le Comte de Monte-Cristo » ?|Alexandre Dumas|Victor Hugo|Jules Verne|Stendhal
+lit|Quel est le métier de Gaston Lagaffe ?|Employé aux Éditions Dupuis|Inventeur|Facteur|Policier
+sport|Où s'est jouée la finale de la Coupe du monde 1998 ?|Le Stade de France|Le Parc des Princes|Le Vélodrome|Gerland
+sport|Au golf, que fait-on quand on termine un trou un coup sous le par ?|Un birdie|Un bogey|Un eagle|Un albatros
+food|Quel est le légume de base du tzatziki ?|Le concombre|La courgette|L'aubergine|Le poivron
+food|De quoi est faite la polenta ?|De maïs|De blé|De riz|De pois chiche
+nat|Quel est le plus grand félin du monde ?|Le tigre|Le lion|Le jaguar|Le léopard
+nat|Quel arbre perd ses aiguilles en automne ?|Le mélèze|Le sapin|Le pin|L'épicéa
+myth|Quel héros affronte le sphinx et résout son énigme ?|Œdipe|Persée|Thésée|Jason
+tech|Que signifie « USB » ?|Universal Serial Bus|United System Board|Ultra Speed Byte|Universal Storage Box
+lang|Laquelle de ces expressions est un oxymore ?|Un silence assourdissant|Monter en haut|Une grosse colère|Petit à petit
+lang|Que veut dire « procrastiner » ?|Remettre au lendemain|Parler trop|Dormir debout|Manger entre les repas
+hist|Quelle reine d'Angleterre était surnommée « la Reine vierge » ?|Élisabeth Ire|Victoria|Marie Tudor|Anne Boleyn
+hist|Quel traité met fin à la Première Guerre mondiale avec l'Allemagne ?|Le traité de Versailles|Le traité de Rome|Le traité de Vienne|Le traité de Verdun
 `;

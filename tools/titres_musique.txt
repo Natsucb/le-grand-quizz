@@ -130,3 +130,176 @@ rapfr|Désolé|Sexion d'Assaut
 rapfr|Ma philosophie|Amel Bent
 rapfr|Sapés comme jamais|Gims
 rapfr|La tribu de Dana|Manau
+60|These Boots Are Made for Walkin'|Nancy Sinatra
+60|Oh, Pretty Woman|Roy Orbison
+60|I Want You Back|The Jackson 5
+60|California Dreamin'|The Mamas & The Papas
+60|Paint It, Black|The Rolling Stones
+60|Stand by Me|Ben E. King
+60|Twist and Shout|The Beatles
+60|What a Wonderful World|Louis Armstrong
+70|Don't Stop 'Til You Get Enough|Michael Jackson
+70|Go Your Own Way|Fleetwood Mac
+70|Rasputin|Boney M.
+70|Daddy Cool|Boney M.
+70|Hot Stuff|Donna Summer
+70|Another Brick in the Wall, Pt. 2|Pink Floyd
+70|Heart of Glass|Blondie
+70|Gimme! Gimme! Gimme! (A Man After Midnight)|ABBA
+70|Imagine|John Lennon
+70|Walk on the Wild Side|Lou Reed
+70|Born to Be Alive|Patrick Hernandez
+70|Psycho Killer|Talking Heads
+70|No Woman, No Cry|Bob Marley & The Wailers
+80|Tainted Love|Soft Cell
+80|Karma Chameleon|Culture Club
+80|Let's Dance|David Bowie
+80|Every Breath You Take|The Police
+80|With or Without You|U2
+80|Another One Bites the Dust|Queen
+80|You Spin Me Round (Like a Record)|Dead or Alive
+80|Careless Whisper|George Michael
+80|Running Up That Hill|Kate Bush
+80|It's Raining Men|The Weather Girls
+80|Purple Rain|Prince
+80|Jump|Van Halen
+80|Beat It|Michael Jackson
+80|Time After Time|Cyndi Lauper
+80|Forever Young|Alphaville
+80|Just Can't Get Enough|Depeche Mode
+90|Torn|Natalie Imbruglia
+90|Everybody (Backstreet's Back)|Backstreet Boys
+90|Livin' la Vida Loca|Ricky Martin
+90|Killing Me Softly With His Song|Fugees
+90|Gangsta's Paradise|Coolio
+90|Bitter Sweet Symphony|The Verve
+90|Saturday Night|Whigfield
+90|Be My Lover|La Bouche
+90|Coco Jamboo|Mr. President
+90|Don't Speak|No Doubt
+90|All I Want for Christmas Is You|Mariah Carey
+90|Enjoy the Silence|Depeche Mode
+90|Vogue|Madonna
+90|U Can't Touch This|MC Hammer
+2000|Crazy|Gnarls Barkley
+2000|Bring Me to Life|Evanescence
+2000|Complicated|Avril Lavigne
+2000|Dragostea Din Tei|O-Zone
+2000|Whenever, Wherever|Shakira
+2000|Take Me Out|Franz Ferdinand
+2000|Sex on Fire|Kings of Leon
+2000|Feel Good Inc.|Gorillaz
+2000|Boulevard of Broken Dreams|Green Day
+2000|SexyBack|Justin Timberlake
+2000|Kids|MGMT
+2000|Single Ladies (Put a Ring on It)|Beyoncé
+2000|Don't Stop the Music|Rihanna
+2000|Yeah!|Usher
+2010|Counting Stars|OneRepublic
+2010|Royals|Lorde
+2010|Chandelier|Sia
+2010|Thrift Shop|Macklemore & Ryan Lewis
+2010|Firework|Katy Perry
+2010|Riptide|Vance Joy
+2010|Cheerleader (Felix Jaehn Remix)|OMI
+2010|Dance Monkey|Tones And I
+2010|Old Town Road|Lil Nas X
+2010|Waka Waka (This Time for Africa)|Shakira
+2010|Party Rock Anthem|LMFAO
+2010|Havana|Camila Cabello
+2010|Stressed Out|Twenty One Pilots
+2020|Heat Waves|Glass Animals
+2020|good 4 u|Olivia Rodrigo
+2020|Anti-Hero|Taylor Swift
+2020|Watermelon Sugar|Harry Styles
+2020|Beautiful Things|Benson Boone
+2020|Houdini|Dua Lipa
+2020|Unholy|Sam Smith
+2020|Good Luck, Babe!|Chappell Roan
+2020|Die With A Smile|Lady Gaga
+2020|TEXAS HOLD 'EM|Beyoncé
+2020|Save Your Tears|The Weeknd
+electro|Get Lucky|Daft Punk
+electro|Music Sounds Better with You|Stardust
+electro|Lady (Hear Me Tonight)|Modjo
+electro|We Are Your Friends|Justice
+electro|Satisfaction|Benny Benassi
+electro|Children|Robert Miles
+electro|Insomnia|Faithless
+electro|Levels|Avicii
+electro|Pump Up the Jam|Technotronic
+electro|Flat Beat|Mr. Oizo
+electro|Better Off Alone|Alice Deejay
+electro|Firestone|Kygo
+electro|Animals|Martin Garrix
+rock|Enter Sandman|Metallica
+rock|Back in Black|AC/DC
+rock|Paranoid|Black Sabbath
+rock|Should I Stay or Should I Go|The Clash
+rock|Born to Be Wild|Steppenwolf
+rock|Californication|Red Hot Chili Peppers
+rock|Song 2|Blur
+rock|Fortunate Son|Creedence Clearwater Revival
+rock|Basket Case|Green Day
+rock|Chop Suey!|System of a Down
+rock|Sultans of Swing|Dire Straits
+rock|Du hast|Rammstein
+rock|Killing in the Name|Rage Against the Machine
+rock|The Passenger|Iggy Pop
+rock|Sweet Child O' Mine|Guns N' Roses
+rock|London Calling|The Clash
+ete|La Bamba|Los Lobos
+ete|Lambada|Kaoma
+ete|Macarena|Los Del Rio
+ete|The Ketchup Song (Aserejé)|Las Ketchup
+ete|Vamos a la playa|Righeira
+ete|Danza Kuduro|Don Omar & Lucenzo|7600267
+ete|Bailando|Enrique Iglesias
+ete|Mambo No. 5|Lou Bega
+ete|Gasolina|Daddy Yankee
+ete|Ai Se Eu Te Pego|Michel Teló
+ete|Yé ké yé ké|Mory Kanté
+ete|Sarà perché ti amo|Ricchi E Poveri
+ete|L'été indien|Joe Dassin
+fr|Partenaire particulier|Partenaire Particulier
+fr|La groupie du pianiste|Michel Berger
+fr|Quand la musique est bonne|Jean-Jacques Goldman
+fr|Résiste|France Gall
+fr|Cette année-là|Claude François
+fr|Il est cinq heures, Paris s'éveille|Jacques Dutronc
+fr|La maladie d'amour|Michel Sardou
+fr|Siffler sur la colline|Joe Dassin
+fr|Sous le vent|Garou et Céline Dion
+fr|Tomber la chemise|Zebda
+fr|Week-end à Rome|Étienne Daho
+fr|Libertine|Mylène Farmer
+fr|Le Sud|Nino Ferrer
+fr|Capitaine abandonné|Gold
+fr|Cœur de loup|Philippe Lafontaine
+fr|Confidence pour confidence|Jean Schultheis
+fr|Toi + moi|Grégoire
+fr|Fous ta cagoule|Fatal Bazooka
+fr|Respire|Mickey 3D
+fr|Tout oublier|Angèle
+fr|Dommage|Bigflo & Oli
+fr|Voilà|Barbara Pravi
+fr|Makeba|Jain
+fr|Tous les garçons et les filles|Françoise Hardy
+fr|Non, je ne regrette rien|Édith Piaf
+fr|La mer|Charles Trenet
+fr|Formidable|Stromae
+fr|Ça m'énerve|Helmut Fritz
+fr|New York avec toi|Téléphone
+fr|Le jerk|Thierry Hazard
+rapfr|Petit frère|IAM
+rapfr|Caroline|MC Solaar
+rapfr|La fièvre|Suprême NTM
+rapfr|La quête|Orelsan
+rapfr|Tchikita|Jul
+rapfr|Réseaux|Niska
+rapfr|Θ. Macarena|Damso
+rapfr|Confessions nocturnes|Diam's
+rapfr|La boulette|Diam's
+rapfr|DKR|Booba
+rapfr|Gravé dans la roche|Sniper
+rapfr|Bella|GIMS

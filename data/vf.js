@@ -33,7 +33,7 @@ geo|Le Canada compte plus de lacs que tous les autres pays.|V|Il possède la maj
 geo|Istanbul est la capitale de la Turquie.|F|C'est Ankara.
 geo|Il existe une ville nommée Y en France.|V|Dans la Somme. Ses habitants sont les Ypsiloniens.
 geo|La Russie et les États-Unis sont séparés de moins de 5 km à un endroit.|V|Entre les deux îles Diomède, dans le détroit de Béring.
-geo|L'Afrique est un pays.|F|C'est un continent de 54 États reconnus par l'ONU.
+geo|L'Afrique compte plus de pays que l'Europe.|V|54 États reconnus par l'ONU, contre une quarantaine en Europe.
 geo|Le Sahara est le plus grand désert du monde.|F|C'est l'Antarctique, un désert froid.
 geo|Au Groenland, il n'y a aucune route reliant les villes entre elles.|V|On se déplace en avion, bateau ou traîneau.
 geo|Rome est plus au nord que New York.|V|D'un peu plus d'un degré de latitude.
@@ -75,10 +75,55 @@ impro|En Finlande, certaines amendes routières dépendent du salaire.|V|Des aut
 tech|La première souris d'ordinateur était en bois.|V|Créée par Douglas Engelbart dans les années 1960.
 tech|Google s'appelait d'abord BackRub.|V|C'était le nom du projet à Stanford.
 tech|Le bouton « J'aime » de Facebook existait dès sa création en 2004.|F|Il est arrivé en 2009.
-lang|« Oiseaux » contient toutes les voyelles sauf le y.|V|Et aucune de ses lettres ne se prononce seule comme on l'écrit.
+lang|« Oiseaux » contient toutes les voyelles sauf le y.|V|O, i, e, a, u : les cinq y sont, en sept lettres.
 lang|« Amour » est féminin au pluriel dans la langue littéraire.|V|Comme délice et orgue.
 lang|Le mot « bistro » vient à coup sûr du russe.|F|La légende est jolie, mais les linguistes la contestent.
 art|Van Gogh a vendu des centaines de toiles de son vivant.|F|On ne lui connaît que très peu de ventes.
 art|La Joconde n'a pas de sourcils visibles.|V|Ils ont peut-être disparu avec le temps ou les restaurations.
 art|« La Joconde » a été volée en 1911.|V|Par Vincenzo Peruggia, un vitrier italien.
+region|Il existe en France une commune qui s'appelle « Montéton ».|V|Elle se trouve dans le Lot-et-Garonne.
+region|La France compte plus de 300 fromages différents.|V|On en recense bien davantage selon les façons de compter.
+region|Marseille est plus ancienne que Paris.|V|Elle a été fondée par des Grecs vers 600 av. J.-C.
+region|La Corse est plus proche de Nice que de l'Italie.|F|L'Italie continentale est à moins de 90 km, Nice à plus de 150.
+corps|Un adulte a plus d'os qu'un bébé.|F|C'est l'inverse : certains os se soudent en grandissant.
+corps|Il est impossible d'éternuer les yeux ouverts.|F|C'est un réflexe, mais certaines personnes y arrivent.
+corps|Nos oreilles et notre nez continuent de changer de taille avec l'âge.|V|Le cartilage et la peau se relâchent avec les années.
+corps|Faire craquer ses doigts donne de l'arthrose.|F|Aucune étude ne l'a démontré.
+corps|L'estomac renouvelle régulièrement sa paroi.|V|Sinon, son acide l'attaquerait.
+corps|Lire dans le noir rend aveugle.|F|Cela fatigue les yeux, sans les abîmer durablement.
+espace|Il pleut des diamants sur Neptune, d'après certains scientifiques.|V|La pression y serait assez forte pour transformer le carbone.
+espace|La face cachée de la Lune est toujours dans le noir.|F|Elle reçoit autant de soleil que l'autre : on ne la voit simplement pas depuis la Terre.
+espace|Les astronautes de l'ISS voient environ 16 levers de Soleil par jour.|V|La station fait le tour de la Terre en 90 minutes.
+espace|Saturne flotterait sur l'eau, s'il existait un océan assez grand.|V|Sa densité moyenne est inférieure à celle de l'eau.
+espace|Le Soleil représente plus de 99 % de la masse du système solaire.|V|Jupiter prend l'essentiel du reste.
+espace|Des empreintes de pas de 1969 sont encore visibles sur la Lune.|V|Il n'y a ni vent ni pluie pour les effacer.
+marque|Lego fabrique plus de pneus par an que n'importe quel fabricant de pneus.|V|De tout petits pneus, mais par centaines de millions.
+marque|Le nom Adidas vient du nom de son fondateur, Adi Dassler.|V|Son frère Rudolf a fondé Puma.
+marque|La flèche du logo Amazon va du A au Z.|V|Pour dire qu'on y trouve tout.
+marque|Haribo est une marque française.|F|Elle est allemande : HAns RIegel BOnn.
+marque|Ikea est l'abréviation d'une phrase suédoise qui veut dire « monte-le toi-même ».|F|Ce sont les initiales du fondateur, de sa ferme et de son village.
+nostal|Le Minitel a fonctionné jusqu'en 2012.|V|Il a été débranché le 30 juin 2012.
+nostal|Le premier SMS disait « Merry Christmas ».|V|Il a été envoyé le 3 décembre 1992.
+nostal|Les Tamagotchi ont été inventés aux États-Unis.|F|Ils viennent du Japon.
+nostal|Le Rubik's Cube a été inventé par un professeur hongrois.|V|Ernő Rubik, en 1974.
+quot|Laver son jean au congélateur tue toutes les bactéries.|F|Beaucoup survivent très bien au froid.
+quot|Les oignons font pleurer à cause d'un gaz.|V|Il se forme quand on coupe les cellules de l'oignon.
+quot|Les pommes de terre se conservent mieux à la lumière.|F|Elles verdissent : gardez-les dans le noir.
+food|Le poivron vert est souvent un poivron pas encore mûr.|V|En mûrissant, il devient jaune, orange ou rouge.
+food|Les carottes permettent de voir dans le noir.|F|La vitamine A est utile à la vue, mais ne donne pas de superpouvoir.
+food|La fraise porte ses fruits à l'extérieur.|V|Ses vrais fruits sont les petits grains, les akènes.
+food|Le cheesecake existait déjà dans la Grèce antique.|V|On y préparait des gâteaux au fromage et au miel.
+nat|Les taureaux sont énervés par la couleur rouge.|F|Ils la distinguent mal : c'est le mouvement qui les excite.
+nat|Les fourmis dorment.|V|Par toutes petites siestes, des centaines de fois par jour.
+nat|Un groupe de flamants roses s'appelle une « flamboyance » en anglais.|V|Et c'est très mérité.
+hist|Il existait des toilettes publiques à plusieurs places dans la Rome antique.|V|Sans cloison : on y papotait.
+hist|La guerre de Cent Ans a duré exactement cent ans.|F|Elle a duré 116 ans, avec des pauses.
+hist|Jules César est né par césarienne.|F|Très improbable : sa mère a survécu longtemps à sa naissance.
+cine|Dans « Psychose », le sang de la scène de la douche est du sirop de chocolat.|V|En noir et blanc, il rendait très bien.
+cine|Le lion du logo de la MGM a tué deux personnes.|F|C'est une légende urbaine.
+sport|Le ballon de basket a toujours été orange.|F|Il était marron avant les années 1950.
+sport|Un marathonien olympique de 1912 a terminé sa course en 1967.|V|Le Japonais Shizo Kanakuri : 54 ans, 8 mois et quelques jours.
+tech|Le premier « bug » informatique noté dans un carnet était un vrai insecte.|V|Un papillon de nuit, dans un calculateur, en 1947.
+lang|« Anticonstitutionnellement » compte 25 lettres.|V|C'est l'un des plus longs mots du dictionnaire.
+lang|Le mot « avocat » a la même origine pour le fruit et le métier.|F|Le fruit vient du nahuatl, le métier du latin.
 `;

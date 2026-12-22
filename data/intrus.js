@@ -28,7 +28,7 @@ art|Qui n'est pas peintre ?|Auguste Rodin|Paul Gauguin|Edgar Degas|Édouard Mane
 art|Quelle Tortue Ninja n'existe pas ?|Botticelli|Donatello|Raphaël|Michelangelo|La quatrième s'appelle Leonardo.
 lit|Quel livre n'est pas de Victor Hugo ?|Germinal|Notre-Dame de Paris|Les Misérables|L'Homme qui rit|« Germinal » est d'Émile Zola.
 lit|Qui n'est pas un mousquetaire ?|Richelieu|Athos|Porthos|Aramis|C'est le cardinal.
-lit|Lequel n'est pas un Schtroumpf ?|Le Schtroumpf dentiste|Le Schtroumpf à lunettes|Le Schtroumpf grognon|Le Schtroumpf farceur|Pas connu au village !
+lit|Quelle bande dessinée n'est pas d'origine belge ?|Astérix|Tintin|Les Schtroumpfs|Gaston Lagaffe|Astérix est né en France, dans le journal « Pilote ».
 sport|Quel sport ne se joue pas avec une raquette ?|Le handball|Le squash|Le tennis de table|Le badminton|Tout est dans le nom.
 sport|Quelle course n'est pas un grand tour cycliste ?|Paris-Roubaix|Le Tour de France|Le Giro|La Vuelta|C'est une course d'un jour.
 sport|Quel club n'est pas anglais ?|Celtic|Arsenal|Everton|Aston Villa|Le Celtic est à Glasgow, en Écosse.
@@ -46,4 +46,25 @@ lang|Quel mot n'est pas un palindrome ?|Banane|Kayak|Radar|Ressasser|« Banane �
 lang|Quel mot ne vient pas de l'arabe ?|Fenêtre|Algèbre|Sucre|Magasin|« Fenêtre » vient du latin.
 tech|Lequel n'est pas un langage de programmation ?|Anaconda|Python|Java|Ruby|Le serpent, oui ; le langage, non.
 impro|Lequel n'est pas une vraie phobie recensée ?|La canapéphobie|La coulrophobie|L'arachnophobie|La nomophobie|Coulrophobie : peur des clowns. Nomophobie : peur d'être sans téléphone.
+region|Quelle ville n'est pas en Bretagne ?|Cherbourg|Brest|Vannes|Quimper|Cherbourg est en Normandie.
+region|Quelle ville n'est pas au bord de la Loire ?|Bordeaux|Tours|Orléans|Nantes|Bordeaux est au bord de la Garonne.
+corps|Lequel n'est pas un os ?|Le deltoïde|Le tibia|Le cubitus|Le sternum|Le deltoïde est un muscle de l'épaule.
+corps|Lequel n'est pas un organe digestif ?|La rate|L'estomac|L'intestin grêle|Le côlon|La rate filtre le sang.
+espace|Laquelle n'est pas une mission ou une fusée spatiale ?|Zeppelin|Apollo|Soyouz|Ariane|Le zeppelin est un dirigeable.
+espace|Laquelle n'est pas une constellation ?|La Voie lactée|La Grande Ourse|Orion|Cassiopée|La Voie lactée est notre galaxie.
+marque|Quelle marque n'est pas allemande ?|Volvo|BMW|Adidas|Haribo|Volvo est née en Suède.
+marque|Quelle marque n'est pas française ?|Nestlé|Danone|Michelin|Decathlon|Nestlé est suisse.
+nostal|Lequel n'est pas un jouet des années 80-90 ?|Le hand spinner|Le Tamagotchi|La Game Boy|Polly Pocket|Le hand spinner a tout envahi en 2017.
+quot|Lequel ne va pas au compost ?|Un pot de yaourt|Une épluchure|Du marc de café|Une coquille d'œuf|Le plastique ne s'y décompose pas.
+cine|Quel acteur n'a pas joué Batman au cinéma ?|Henry Cavill|Christian Bale|George Clooney|Robert Pattinson|Henry Cavill a joué Superman.
+cine|Quel film n'est pas d'animation ?|Avatar|Shrek|Persepolis|Kirikou et la Sorcière|« Avatar » mêle acteurs et images de synthèse.
+zik|Qui n'a jamais été dans un groupe célèbre avec ses frères ?|Phil Collins|Michael Jackson|Barry Gibb|Liam Gallagher|Les autres : Jackson 5, Bee Gees et Oasis.
+sport|Quelle épreuve n'est pas dans le décathlon ?|Le lancer du marteau|Le 100 m|La perche|Le javelot|On y lance le poids, le disque et le javelot.
+food|Lequel n'est pas un plat japonais ?|Le bibimbap|Le ramen|Le tempura|L'okonomiyaki|Le bibimbap est coréen.
+food|Lequel n'est pas une pâte ?|Le guanciale|Les linguine|Les paccheri|Les bucatini|Le guanciale est la joue de porc de la carbonara.
+nat|Lequel n'est pas un mammifère ?|Le manchot|La baleine|La chauve-souris|La loutre|Le manchot est un oiseau.
+jv|Quel jeu n'est pas un jeu de course ?|Fire Emblem|Gran Turismo|F-Zero|Forza Horizon|« Fire Emblem » est un jeu de stratégie.
+geo|Quel pays n'est pas une île ?|Le Qatar|Madagascar|L'Islande|Cuba|Le Qatar est une presqu'île : il touche l'Arabie saoudite.
+hist|Qui n'était pas une reine de France ?|Cléopâtre|Catherine de Médicis|Anne d'Autriche|Marie-Antoinette|Elle régnait sur l'Égypte.
+lang|Quel nom est féminin ?|Octave|Pétale|Haltère|Tentacule|On dit « une octave », mais « un pétale », « un haltère » et « un tentacule ».
 `;

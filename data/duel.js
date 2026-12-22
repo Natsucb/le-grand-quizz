@@ -11,7 +11,7 @@ Livarot|3
 Brive|2
 Saint-Agur|1
 Langres|3
-# Pokémon ou médicament ?|Pokémon|Médicament|Les deux
+# Pokémon ou médicament ?|Pokémon|Médicament|Ni l'un ni l'autre
 Doliprane|2
 Magicarpe|1
 Smecta|2
@@ -22,7 +22,9 @@ Miaouss|1
 Gaviscon|2
 Ronflex|1
 Voltorbe|1
-# Ikea ou groupe de metal ?|Meuble Ikea|Groupe de metal|Les deux
+Kevlar|3|Une fibre ultra-résistante
+Velociraptor|3|Un dinosaure
+# Ikea ou groupe de metal ?|Meuble Ikea|Groupe de metal|Ni l'un ni l'autre
 Billy|1
 Rammstein|2
 Kallax|1
@@ -33,6 +35,8 @@ Poäng|1
 Gojira|2|Un groupe français, des Landes
 Ektorp|1
 Opeth|2
+Smörgåsbord|3|Un buffet suédois
+Reykjavik|3|La capitale de l'Islande
 # Dessin animé Disney ou DreamWorks ?|Disney|DreamWorks|Aucun des deux
 Shrek|2
 Mulan|1
@@ -176,4 +180,71 @@ Bugne|1
 Escarmouche|3
 Canelé|1
 Truffade|2
+# Président ou station de métro parisien ?|Président de la République|Station de métro seulement|Les deux
+Charles de Gaulle|3|Charles de Gaulle–Étoile
+Bastille|2
+René Coty|1
+Oberkampf|2|C'était un industriel du textile
+Jacques Chirac|1
+Pigalle|2|C'était un sculpteur
+Georges Pompidou|1
+Barbès|2
+# Bière ou village belge ?|Bière|Village seulement|Les deux
+Chimay|3
+Duvel|1
+Westmalle|3
+Spa|2|La ville des eaux
+Leffe|3|Un quartier de Dinant
+Kwak|1
+Dinant|2|La ville d'Adolphe Sax
+Delirium Tremens|1
+# Fruit ou légume, pour un botaniste ?|Fruit|Légume seulement|Ni l'un ni l'autre
+Tomate|1
+Courgette|1
+Carotte|2|C'est une racine
+Aubergine|1
+Poireau|2
+Champignon|3|Ce n'est même pas une plante
+Concombre|1
+Épinard|2
+Haricot vert|1
+# Star Wars ou Star Trek ?|Star Wars|Star Trek|Aucun des deux
+Yoda|1
+Monsieur Spock|2
+Chewbacca|1
+L'Enterprise|2
+Les Klingons|2
+E.T.|3
+Le capitaine Kirk|2
+L'Étoile de la mort|1
+Le TARDIS|3|C'est « Doctor Who »
+# Stylo, voiture ou montre ?|Stylo|Voiture|Montre
+Bic|1
+Lancia|2
+Swatch|3
+Waterman|1
+Rolex|3
+Stabilo|1
+Saab|2
+Omega|3
+Lada|2
+# Film, chanson ou titre inventé ?|Film|Inventé|Chanson
+Sharknado|1|Une tornade pleine de requins
+L'Attaque de la moussaka géante|1|Un film grec de 1999
+Le Retour du grille-pain maudit|2
+Les Dents de la mer 2|1
+Le Fromage qui venait du froid|2
+Tomber la chemise|3|Zebda
+L'Attaque des tomates tueuses|1|1978
+La Vengeance de la tondeuse|2
+Femme libérée|3|Cookie Dingler
+# Plus vieux ou plus jeune que la tour Eiffel (1889) ?|Plus vieux|Plus jeune|Même année
+Le pantalon en jean Levi's|1|1873
+Le cinéma des frères Lumière|2|1895
+Le Moulin Rouge|3|Ouvert en octobre 1889
+Le Coca-Cola|1|1886
+La fermeture éclair moderne|2|Années 1910
+La statue de la Liberté|1|1886
+Le Tour de France|2|1903
+Le téléphone|1|1876
 `;

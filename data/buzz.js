@@ -2,7 +2,7 @@
 export default `
 geo|Quel est le plus long fleuve de France ?|La Loire
 geo|Quelle est la capitale de l'Égypte ?|Le Caire
-geo|Quel océan borde la côte ouest de la France ?|L'Atlantique
+geo|Quel est le plus grand océan du monde ?|Le Pacifique
 geo|Quel pays a pour drapeau une feuille d'érable ?|Le Canada
 geo|Dans quelle ville se trouve le Colisée ?|Rome
 geo|Quelle île française est surnommée l'île de Beauté ?|La Corse
@@ -30,22 +30,22 @@ hist|Quel mur séparait l'Angleterre romaine du nord de l'île ?|Le mur d'Hadrie
 sci|Quelle est la formule chimique de l'eau ?|H₂O
 sci|Quelle force nous retient au sol ?|La gravité
 sci|Qui a énoncé la théorie de la relativité ?|Albert Einstein
-sci|Quel appareil mesure la température ?|Le thermomètre
+sci|Quel appareil mesure la pression atmosphérique ?|Le baromètre
 sci|Quelle planète est la plus proche du Soleil ?|Mercure
-sci|Comment appelle-t-on un angle de 90 degrés ?|Un angle droit
+sci|Comment appelle-t-on un triangle dont les trois côtés sont égaux ?|Équilatéral
 sci|Quel savant aurait reçu une pomme sur la tête ?|Isaac Newton
 sci|Quel médicament a été découvert par Alexander Fleming ?|La pénicilline
 sci|Quel scientifique a mis au point le vaccin contre la rage ?|Louis Pasteur
 sci|Quel gaz fait flotter les ballons de fête ?|L'hélium
-sci|Combien de pattes a une araignée ?|Huit
+sci|Quelle unité mesure l'intensité d'un son ?|Le décibel
 sci|Quelle partie de la plante absorbe l'eau du sol ?|Les racines
-nat|Quel animal est le roi de la savane ?|Le lion
-nat|Comment s'appelle la femelle du cheval ?|La jument
-nat|Quel insecte fabrique le miel ?|L'abeille
-nat|Quel animal terrestre a le plus long cou ?|La girafe
-nat|Quel oiseau est le symbole de la paix ?|La colombe
+nat|Quel énorme herbivore africain passe ses journées dans l'eau ?|L'hippopotame
+nat|Comment appelle-t-on un groupe de loups ?|Une meute
+nat|Quel insecte dévore les charpentes en bois en colonie ?|Le termite
+nat|Quel est le seul grand singe d'Asie, au pelage roux ?|L'orang-outan
+nat|Quel rapace nocturne n'a pas d'aigrettes sur la tête, contrairement au hibou ?|La chouette
 nat|Quel animal construit des barrages ?|Le castor
-nat|Comment s'appelle le petit de la vache ?|Le veau
+nat|Quel serpent se dresse et déploie une coiffe quand il menace ?|Le cobra
 nat|Quel félin a des pinceaux de poils sur les oreilles ?|Le lynx
 nat|Comment s'appelle la maison du lapin sauvage ?|Le terrier
 nat|Quel oiseau pond dans le nid des autres ?|Le coucou
@@ -59,36 +59,36 @@ cine|Dans quel film Audrey Tautou travaille-t-elle dans un café de Montmartre ?
 cine|Quel acteur joue Obélix dans quatre films ?|Gérard Depardieu
 cine|Quelle saga raconte l'amour de Bella et Edward ?|Twilight
 cine|Quel acteur incarne Terminator ?|Arnold Schwarzenegger
-cine|Quelle famille vit dans un manoir avec une main nommée « La Chose » ?|La famille Addams
+cine|Dans quelle famille une main coupée nommée « La Chose » fait-elle le service ?|Les Addams
 cine|Quel réalisateur a signé « Le Grand Bleu » et « Léon » ?|Luc Besson
 cine|Quel clown tueur vit dans les égouts de Derry ?|Pennywise (Grippe-Sou)
 cine|Quel jeu de société libère Robin Williams et des animaux sauvages ?|Jumanji
 serie|Quel médecin de série marche avec une canne ?|Dr House
 serie|Quelle série raconte l'évasion de Michael Scofield ?|Prison Break
-serie|Quelle famille de mafieux suit-on avec Tommy Shelby ?|Les Peaky Blinders
-serie|Quel jeu mortel coréen commence par « 1, 2, 3, soleil » ?|Squid Game
+serie|Quelle série suit le gangster Tommy Shelby à Birmingham ?|Peaky Blinders
+serie|Quelle série coréenne commence par un « 1, 2, 3, soleil » mortel ?|Squid Game
 serie|Quelle série a pour héros un gentleman cambrioleur joué par Omar Sy ?|Lupin
 serie|Quelle série suit la famille royale britannique sur Netflix ?|The Crown
 serie|Dans quelle série une lycéenne de Sunnydale chasse-t-elle des vampires ?|Buffy contre les vampires
-serie|Quelle fille de la famille Addams a sa série ?|Mercredi
+serie|Quelle ado aux nattes noires a sa propre série signée Tim Burton ?|Mercredi
 serie|Quel feuilleton français se passe dans le quartier du Mistral à Marseille ?|Plus belle la vie
 serie|Dans quelle série trouve-t-on Sheldon Cooper ?|The Big Bang Theory
 zik|Qui est surnommé le roi de la pop ?|Michael Jackson
 zik|Quel chanteur était surnommé « l'idole des jeunes » ?|Johnny Hallyday
 zik|Quel groupe chantait « Smells Like Teen Spirit » ?|Nirvana
 zik|Quelle chanteuse a sorti « Désenchantée » ?|Mylène Farmer
-zik|Quel instrument a des touches noires et blanches ?|Le piano
+zik|Quel instrument jouait Jimi Hendrix ?|La guitare
 zik|Qui chante « Formidable » en 2013 ?|Stromae
-zik|Quel groupe vient de Liverpool ?|Les Beatles
+zik|Quel groupe de Liverpool chante « Let It Be » ?|Les Beatles
 zik|Qui chantait « La Vie en rose » ?|Édith Piaf
 zik|Quel artiste porte des lunettes extravagantes et chante « Rocket Man » ?|Elton John
-zik|Combien de musiciens dans un quatuor ?|Quatre
+zik|Quel chef mène les musiciens à la baguette ?|Le chef d'orchestre
 zik|Quelle chanteuse a fait la mi-temps du Super Bowl 2023 en étant enceinte ?|Rihanna
 zik|Quel chanteur belge chante « Ne me quitte pas » ?|Jacques Brel
 art|Dans quelle ville se trouve le musée du Prado ?|Madrid
 art|Quel peintre est célèbre pour ses nymphéas ?|Claude Monet
 art|Quelle statue sans bras est au Louvre ?|La Vénus de Milo
-art|Quel musée parisien est installé dans une gare ?|Le musée d'Orsay
+art|Quelle ancienne gare parisienne est devenue un musée ?|Orsay
 art|Quel dessinateur a créé Tintin ?|Hergé
 art|Quel sculpteur a réalisé la statue de la Liberté ?|Auguste Bartholdi
 art|Quel art japonais consiste à plier du papier ?|L'origami
@@ -100,10 +100,10 @@ lit|Qui a écrit « Roméo et Juliette » ?|William Shakespeare
 lit|Quel personnage de Hugo sonne les cloches de Notre-Dame ?|Quasimodo
 lit|Quel poète a écrit « Les Fleurs du mal » ?|Charles Baudelaire
 lit|Quel chevalier se bat contre des moulins ?|Don Quichotte
-lit|Quel gentleman cambrioleur a été créé par Maurice Leblanc ?|Arsène Lupin
+lit|Quel détective belge a de magnifiques moustaches ?|Hercule Poirot
 sport|Dans quel sport marque-t-on un essai ?|Le rugby
-sport|Quel pays a inventé le judo ?|Le Japon
-sport|Dans quel sport s'illustre Teddy Riner ?|Le judo
+sport|Dans quel sport marque-t-on un « touchdown » ?|Le football américain
+sport|Quel judoka français a gagné trois titres olympiques individuels ?|Teddy Riner
 sport|Combien de points vaut un panier marqué de loin au basket ?|Trois
 sport|Quel tennisman espagnol a gagné quatorze fois Roland-Garros ?|Rafael Nadal
 sport|Quel nageur français a brillé avec quatre titres olympiques à Paris 2024 ?|Léon Marchand
@@ -114,14 +114,14 @@ sport|Combien de trous compte un parcours de golf classique ?|18
 food|Quel fruit trouve-t-on dans une tarte Tatin ?|La pomme
 food|De quel pays viennent les sushis ?|Le Japon
 food|Quelle céréale est la base du risotto ?|Le riz
-food|Quel légume fait pleurer ?|L'oignon
+food|Quel aromate éloigne les vampires ?|L'ail
 food|Avec quoi fait-on le chocolat ?|Des fèves de cacao
 food|Quelle sauce verte se fait avec du basilic ?|Le pesto
 food|Quel gâteau breton est très, très riche en beurre ?|Le kouign-amann
 food|Quel plat espagnol se prépare avec du riz et du safran ?|La paella
 food|Quelle ville est associée à la moutarde ?|Dijon
 food|Quel légume est la star d'Halloween ?|La citrouille
-jv|Quel jeu se termine en « battle royale » avec un bus volant ?|Fortnite
+jv|Dans quel jeu saute-t-on d'un bus volant pour finir dernier survivant ?|Fortnite
 jv|Quel plombier moustachu saute sur des champignons ?|Mario
 jv|Quel jeu de simulation permet de retirer l'échelle de la piscine ?|Les Sims
 jv|Quel studio français a créé « Assassin's Creed » ?|Ubisoft
@@ -144,10 +144,10 @@ disney|Quelle princesse s'endort en se piquant le doigt ?|Aurore, la Belle au bo
 disney|Quel ours enseigne à Mowgli qu'il en faut peu pour être heureux ?|Baloo
 disney|Quel petit extraterrestre bleu est ami avec Lilo ?|Stitch
 disney|Quelle voiture rouge porte le numéro 95 ?|Flash McQueen
-disney|Quel ogre vert n'est PAS un Disney, mais un DreamWorks ?|Shrek
-impro|Quel légume lance-t-on à la Tomatina de Buñol ?|La tomate
-impro|Quelle couleur obtient-on en mélangeant du bleu et du jaune ?|Vert
-impro|Quel jour vient juste après avant-hier ?|Hier
+disney|Quel petit cochon est le meilleur ami de Winnie l'ourson ?|Porcinet
+impro|Que se jette-t-on dessus par tonnes à la fête de Buñol, en Espagne ?|Des tomates
+impro|Qu'est-ce qui a des dents mais ne mord pas ?|Un peigne (ou une scie, une fourchette)
+impro|Si après-demain est dimanche, quel jour était-on avant-hier ?|Mercredi
 impro|Combien de mois ont 28 jours ?|Tous (les douze !)
 impro|Qu'est-ce qui est plus lourd : un kilo de plumes ou un kilo de plomb ?|Aucun, c'est pareil
 impro|Quel est le prénom de la célèbre poupée née en 1959 ?|Barbie
@@ -156,16 +156,95 @@ impro|Quelle enseigne suédoise fait se disputer les couples autour d'une clé A
 myth|Qui est la déesse grecque de l'amour ?|Aphrodite
 myth|Quel héros tue le Minotaure ?|Thésée
 myth|Quel dieu nordique est le maître de la ruse ?|Loki
-myth|Quel cadeau en bois cachait des soldats grecs ?|Le cheval de Troie
+myth|Dans quelle ville les Grecs entrent-ils cachés dans un cheval de bois ?|Troie
 myth|Quelle ville a été fondée par Romulus ?|Rome
 tech|Quel réseau social avait un oiseau bleu ?|Twitter
-tech|Quel moteur de recherche est devenu un verbe ?|Google
-tech|Quel objet sert de souris sur un ordinateur portable ?|Le pavé tactile
+tech|Comment s'appelle l'assistant vocal d'Apple ?|Siri
+tech|Quelle combinaison de touches permet de coller ?|Ctrl + V (ou Cmd + V)
 tech|Que signifie Wi-Fi ? Attention, piège !|Rien : c'est un nom de marque
 tech|Quel milliardaire dirige Tesla et SpaceX ?|Elon Musk
-lang|Comment dit-on « bonjour » en espagnol ?|Hola
-lang|Quel est le contraire de « artificiel » ?|Naturel
-lang|Comment appelle-t-on l'accent de « forêt » ?|L'accent circonflexe
+lang|Que veut dire « carpe diem » ?|Cueille le jour (profite de l'instant)
+lang|Comment appelle-t-on deux mots qui veulent dire la même chose ?|Des synonymes
+lang|Comment s'appelle le petit crochet sous le « ç » ?|La cédille
 lang|Quelle est la lettre la plus utilisée en français ?|Le E
-lang|Dans quelle langue dit-on « danke » ?|En allemand
+lang|Dans quelle langue dit-on « spasiba » pour remercier ?|En russe
+region|Quelle ville est surnommée la Ville rose ?|Toulouse
+region|Quel massif sépare l'Alsace de la Lorraine ?|Les Vosges
+region|Quelle île est reliée à La Rochelle par un pont ?|L'île de Ré
+region|Quelle abbaye normande est entourée par la mer aux grandes marées ?|Le Mont-Saint-Michel
+region|Quelles gorges aux eaux turquoise admire-t-on en Provence ?|Les gorges du Verdon
+region|Dans quelle ville se trouve la place Stanislas ?|Nancy
+region|Quelle ville accueille un grand festival de théâtre en juillet ?|Avignon
+region|Dans quel département peut-on visiter Mont-de-Marsan et faire du surf ?|Les Landes
+region|Quelle ville a une promenade « des Anglais » ?|Nice
+corps|Quel os casse-t-on souvent en tombant sur l'épaule ?|La clavicule
+corps|Combien de sens compte-t-on traditionnellement ?|Cinq
+corps|Quel médecin s'occupe des enfants ?|Le pédiatre
+corps|Quelle maladie provoque des boutons qui grattent, surtout chez les enfants ?|La varicelle
+corps|Quel fruit donne son nom à la bosse que beaucoup d'hommes ont au cou ?|La pomme (d'Adam)
+corps|Quel médecin s'occupe du cœur ?|Le cardiologue
+espace|Quelle planète porte le nom de la déesse de l'amour ?|Vénus
+espace|Quel robot de la NASA roule sur Mars depuis 2021 ?|Perseverance
+espace|Comment s'appelle la fusée européenne ?|Ariane
+espace|Depuis quel département français d'Amérique du Sud décolle la fusée européenne ?|La Guyane
+espace|Quel astre a une queue et repasse parfois, comme celui de Halley ?|Une comète
+espace|Comment appelle-t-on un objet si dense que même la lumière n'en sort pas ?|Un trou noir
+marque|Quel bonhomme blanc est la mascotte de Michelin ?|Bibendum
+marque|Quelle marque de baskets porte le nom de la déesse grecque de la victoire ?|Nike
+marque|Quelle marque de chocolat a une vache violette ?|Milka
+marque|Quelle boisson a rendu célèbre un Père Noël en rouge et blanc dans ses pubs ?|Coca-Cola
+marque|Quelle marque de téléphone finlandaise était réputée incassable ?|Nokia
+marque|Quel hypermarché a pour logo une flèche rouge et une flèche bleue ?|Carrefour
+marque|Quel animal est la mascotte des céréales Frosties ?|Un tigre
+nostal|Quel jeu de cour demandait de sauter sur des cases à la craie ?|La marelle
+nostal|Quelle sitcom des années 90 suivait Nicolas, Christian et leurs copines à la cafétéria ?|Hélène et les garçons
+nostal|Quelle messagerie envoyait des « wizz » ?|MSN Messenger
+nostal|Quelle monnaie utilisait-on en France avant l'euro ?|Le franc
+nostal|Quel casse-tête coloré à six faces rend fou depuis les années 80 ?|Le Rubik's Cube
+nostal|Quel appareil de Sony permettait d'écouter ses cassettes en marchant ?|Le Walkman
+nostal|Quel jeu de cartes à collectionner a été interdit dans bien des cours de récré vers 2000 ?|Les cartes Pokémon
+quot|Quel ustensile sert à égoutter les pâtes ?|Une passoire
+quot|Quel objet perd toujours son jumeau dans la machine à laver ?|Une chaussette
+quot|Quel appareil cuit sans huile, ou presque, et envahit les cuisines ?|L'air fryer (friteuse à air)
+quot|Quelle poudre blanche fait gonfler les gâteaux et nettoie la maison ?|Le bicarbonate
+quot|Quel document faut-il pour voyager hors d'Europe ?|Un passeport
+quot|Quelle application de messagerie verte a deux coches bleues ?|WhatsApp
+geo|Quel pays a Bogota pour capitale ?|La Colombie
+geo|Quel canal relie la mer Rouge à la Méditerranée ?|Le canal de Suez
+geo|Quelle chaîne de montagnes sépare la France de l'Espagne ?|Les Pyrénées
+geo|Quel est le plus petit continent ?|L'Océanie
+geo|Dans quel pays se trouve Marrakech ?|Le Maroc
+hist|Quel empereur romain aurait fait consul son cheval ?|Caligula
+hist|Qui a dit « Paris vaut bien une messe » ?|Henri IV
+hist|Quelle espionne néerlandaise a été fusillée en 1917 ?|Mata Hari
+hist|Quel Premier ministre britannique promettait du sang, des larmes et de la sueur ?|Winston Churchill
+hist|Dans quelle ville le roi de France était-il sacré, le plus souvent ?|Reims
+sci|Quelle science étudie les séismes ?|La sismologie
+sci|Comment s'appelle la plus petite unité du vivant ?|La cellule
+sci|Quel métal précieux est noté Ag ?|L'argent
+cine|Quel film met en scène un hôtel isolé, des jumelles et une hache ?|Shining
+cine|Quelle réalisatrice néo-zélandaise a reçu la Palme d'or pour « La Leçon de piano » ?|Jane Campion
+cine|Dans quel film d'horreur un couple filme-t-il ses nuits hantées ?|Paranormal Activity
+cine|Quel acteur joue dans « OSS 117 : Le Caire, nid d'espions » ?|Jean Dujardin
+cine|Dans quel film Bill Murray revit-il sans cesse la même journée ?|Un jour sans fin
+cine|Quel dinosaure ouvre les portes dans « Jurassic Park » ?|Le vélociraptor
+serie|Quelle série suit quatre amies et leurs cocktails à New York ?|Sex and the City
+serie|Quel lieutenant à l'imperméable a toujours une dernière question ?|Columbo
+serie|Quelle famille se déchire pour un empire de médias dans « Succession » ?|Les Roy
+zik|Qui chante « Balance ton quoi » ?|Angèle
+zik|Quel rappeur caennais a sorti « Civilisation » ?|Orelsan
+zik|Quelle chanteuse a rempli les stades avec son « Eras Tour » ?|Taylor Swift
+zik|Quel groupe australien joue avec un guitariste en costume d'écolier ?|AC/DC
+art|Quel sculpteur compressait des voitures et a donné son nom à un trophée du cinéma ?|César
+art|Quel artiste a emballé l'Arc de Triomphe en 2021, à titre posthume ?|Christo (avec Jeanne-Claude)
+lit|Quel reporter à houppette voyage avec un capitaine barbu ?|Tintin
+lit|Quel roman raconte la chasse d'une baleine blanche ?|Moby Dick
+sport|Quel pays joue au rugby avec un haka ?|La Nouvelle-Zélande
+sport|Dans quel sport glisse-t-on une lourde pierre sur la glace ?|Le curling
+food|Quelle soupe froide andalouse se fait avec des tomates ?|Le gaspacho
+food|Quel pain plat indien cuit dans un four tandoor ?|Le naan
+food|Quel fromage chypriote couine sous la dent quand on le grille ?|Le halloumi
+nat|Quel champignon mortel est l'ennemi numéro un des cueilleurs ?|L'amanite phalloïde
+nat|Quel mammifère marin a une longue défense torsadée ?|Le narval
+nat|Quel animal peut dormir debout et courir le tiercé ?|Le cheval
 `;

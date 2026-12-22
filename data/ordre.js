@@ -44,4 +44,26 @@ jv|Consoles, de la plus ancienne à la plus récente|Game Boy|Nintendo 64|Wii|Sw
 jv|Du plus ancien au plus récent|Pong|Tetris|Les Sims|Fortnite|1972, 1984, 2000, 2017
 tech|Du plus ancien au plus récent|Facebook|iPhone|Instagram|TikTok|2004, 2007, 2010, 2016
 anime|Débuts du manga, du plus ancien au plus récent|Astro Boy|Dragon Ball|One Piece|Demon Slayer|1952, 1984, 1997, 2016
+region|D'ouest en est|Brest|Rennes|Paris|Strasbourg
+region|Du nord au sud|Calais|Dijon|Avignon|Bastia
+corps|Du plus haut au plus bas dans le corps|Crâne|Sternum|Rotule|Orteils
+corps|Dans l'ordre du trajet des aliments|Œsophage|Estomac|Intestin grêle|Côlon
+espace|De la plus petite à la plus grande planète|Mercure|Terre|Neptune|Jupiter
+espace|Conquête spatiale, dans l'ordre|Spoutnik|Gagarine en orbite|Armstrong sur la Lune|Première pièce de l'ISS|1957, 1961, 1969, 1998
+marque|De la plus ancienne à la plus récente marque|Peugeot|Coca-Cola|Nike|Google|1810, 1886, 1971, 1998
+nostal|Du plus ancien au plus récent|Minitel|Tamagotchi|MSN Messenger|Hand spinner|1980, 1996, 1999, 2017
+nostal|Émissions, de la plus ancienne à la plus récente|Des chiffres et des lettres|Le Juste Prix|Loft Story|The Voice en France|1972 (1965 sous un autre nom), 1987, 2001, 2012
+quot|Du lavage le plus froid au plus chaud|Laine|Couleurs fragiles|Linge de lit|Torchons très tachés|30, 40, 60, 90 °C
+hist|Du plus ancien au plus récent|Cléopâtre|Charlemagne|Christophe Colomb|Marie-Antoinette
+hist|Inventions, dans l'ordre|La roue|Le papier|La montgolfière|L'ampoule électrique|Préhistoire récente, Antiquité, 1783, vers 1879
+cine|Tarantino, du plus ancien au plus récent|Reservoir Dogs|Pulp Fiction|Kill Bill|Django Unchained|1992, 1994, 2003, 2012
+cine|Star Wars, dans l'ordre de sortie|Un nouvel espoir|L'Empire contre-attaque|La Menace fantôme|Le Réveil de la Force|1977, 1980, 1999, 2015
+geo|Du moins peuplé au plus peuplé|Islande|Belgique|France|Inde
+geo|Du plus petit au plus grand océan|Arctique|Indien|Atlantique|Pacifique
+zik|Naissance, du plus âgé au plus jeune|Elvis Presley|Madonna|Beyoncé|Billie Eilish|1935, 1958, 1981, 2001
+zik|Voix, de la plus grave à la plus aiguë|Basse|Baryton|Ténor|Soprano
+sport|Du plus petit au plus grand terrain|Table de ping-pong|Ring de boxe|Terrain de basket|Terrain de football
+food|Du plus court au plus long temps de cuisson|Œuf à la coque|Œuf dur|Poulet rôti|Bœuf bourguignon
+lit|Du plus ancien au plus récent livre|Don Quichotte|Les Misérables|Le Petit Prince|Harry Potter|1605, 1862, 1943, 1997
+jv|Zelda, du plus ancien au plus récent|Link's Awakening|Ocarina of Time|The Wind Waker|Breath of the Wild|1993, 1998, 2002, 2017
 `;

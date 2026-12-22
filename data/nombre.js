@@ -8,7 +8,7 @@ geo|Combien d'îles compte officiellement l'archipel japonais depuis le recompta
 geo|Quelle est la hauteur de la tour Burj Khalifa à Dubaï ?|828|mètres
 geo|Combien de communes compte la France au 1er janvier 2024 ?|34935|communes
 geo|Quelle est la longueur du tunnel sous la Manche ?|50|kilomètres|50,5 km.
-hist|En quelle année Christophe Colomb est-il né ?|1451|
+hist|En quelle année Christophe Colomb est-il né, d'après la plupart des historiens ?|1451|
 hist|Combien d'années a régné Louis XIV ?|72|ans|De 1643 à 1715.
 hist|En quelle année a eu lieu la bataille de Marignan ?|1515|
 hist|En quelle année le métro de Londres a-t-il ouvert ?|1863|
@@ -57,4 +57,32 @@ impro|Quel est le record du monde de hot-dogs mangés en 10 minutes par Joey Che
 impro|Combien de cartes porte un jeu de tarot français ?|78|cartes
 tech|Combien de caractères comptait un tweet à l'origine ?|140|caractères
 tech|En quelle année a été envoyé le premier SMS ?|1992|
+region|Combien de départements compte la France, outre-mer compris ?|101|départements
+region|Combien de kilomètres séparent Lille de Marseille par la route, environ ?|1000|kilomètres
+region|Quelle est la hauteur du viaduc de Millau ?|343|mètres
+corps|Combien de muscles compte environ le corps humain ?|640|muscles|Selon la façon de les compter.
+corps|Combien de fois le cœur bat-il en une journée, environ ?|100000|battements
+corps|Combien de fois cligne-t-on des yeux par minute, en moyenne ?|15|fois|Entre 12 et 20.
+espace|Combien de minutes met la Station spatiale internationale pour faire le tour de la Terre ?|90|minutes|Un peu plus de 90.
+espace|Quel est le diamètre de la Terre à l'équateur ?|12756|kilomètres
+espace|Combien de Terres peut-on aligner sur le diamètre du Soleil ?|109|fois
+espace|En quelle année le premier satellite artificiel, Spoutnik, a-t-il été lancé ?|1957|
+marque|En quelle année a été créé Coca-Cola ?|1886|
+marque|Combien de briques Lego de 2 × 4 plots faut-il empiler pour atteindre un mètre, environ ?|104|briques|Chaque brique mesure 9,6 mm.
+marque|De combien de façons peut-on assembler deux briques Lego de 2 × 4 plots de même couleur ?|24|façons
+nostal|En quelle année la Game Boy est-elle sortie au Japon ?|1989|
+nostal|En quelle année a été diffusé le premier « Loft Story » en France ?|2001|
+nostal|Combien de kilo-octets stockait une disquette classique ?|1440|Ko
+quot|Combien de litres d'eau utilise une chasse d'eau ancienne, sans double bouton ?|10|litres|Entre 9 et 12.
+quot|Combien de grammes pèse une pièce de 2 euros ?|8.5|grammes
+quot|Combien de feuilles dans une ramette de papier standard ?|500|feuilles
+hist|Combien de jours a vraiment duré le retour au pouvoir de Napoléon, dit les « Cent-Jours » ?|94|jours|Du 20 mars au 22 juin 1815.
+hist|En quelle année la peine de mort a-t-elle été abolie en France ?|1981|
+cine|Combien de films de James Bond officiels existent, de « Dr No » à « Mourir peut attendre » ?|25|films
+cine|En quelle année est sorti « Le Fabuleux Destin d'Amélie Poulain » ?|2001|
+sport|À quelle vitesse a été mesuré le service record de John Isner, en 2016 ?|253|km/h
+sport|Combien mesure le record du monde du saut en longueur, établi en 1991 par Mike Powell ?|895|centimètres
+food|Combien de baguettes mange-t-on en France chaque seconde, d'après les boulangers ?|320|baguettes
+nat|À quelle vitesse court un guépard en pointe, environ ?|110|km/h
+nat|Quel âge a fêté en 2022 Jonathan, la plus vieille tortue du monde ?|190|ans
 `;

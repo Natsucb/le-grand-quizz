@@ -106,3 +106,138 @@ Dessin animé|Inspecteur Gadget|Inspecteur Gadget|Jacques Cardona|Inspecteur Gad
 Dessin animé|Shrek|All Star|Smash Mouth|All Star Smash Mouth|1565010
 Dessin animé|Shrek|I'm a Believer|Smash Mouth|I'm a Believer Smash Mouth|1564993
 Dessin animé|Madagascar|I Like to Move It|Reel 2 Real|I Like to Move It Madagascar|3808592632
+Film|Kill Bill|Bang Bang (My Baby Shot Me Down)|Nancy Sinatra|Bang Bang My Baby Shot Me Down Nancy Sinatra
+Film|Psychose|The Murder|Bernard Herrmann|Psycho The Murder Bernard Herrmann
+Film|2001, l'Odyssée de l'espace|Also sprach Zarathustra|Richard Strauss|2001 A Space Odyssey Also sprach Zarathustra
+Film|Le Grand Bleu|The Big Blue Overture|Éric Serra|The Big Blue Overture Eric Serra
+Film|Le Professionnel|Chi Mai|Ennio Morricone|Chi Mai Ennio Morricone
+Film|Il était une fois dans l'Ouest|L'Homme à l'harmonica|Ennio Morricone|Man With A Harmonica Ennio Morricone
+Film|Le Dernier des Mohicans|Promentory|Trevor Jones|Promentory Last of the Mohicans
+Film|Edward aux mains d'argent|Ice Dance|Danny Elfman|Ice Dance Danny Elfman
+Film|L'Étrange Noël de monsieur Jack|This Is Halloween|Danny Elfman|This Is Halloween Nightmare Before Christmas
+Film|Superman|Theme from Superman|John Williams|Superman Main Title John Williams
+Film|La Liste de Schindler|Theme from Schindler's List|John Williams|Theme from Schindler's List John Williams
+Film|Twilight|Bella's Lullaby|Carter Burwell|Bella's Lullaby Carter Burwell
+Film|Requiem for a Dream|Lux Aeterna|Clint Mansell|Lux Aeterna Clint Mansell
+Film|Les Chariots de feu|Chariots of Fire|Vangelis|Chariots of Fire Vangelis
+Film|1492 : Christophe Colomb|Conquest of Paradise|Vangelis|Conquest of Paradise Vangelis
+Film|Barbie|What Was I Made For?|Billie Eilish|What Was I Made For Billie Eilish
+Film|Drive|Nightcall|Kavinsky|Nightcall Kavinsky
+Film|Men in Black|Men in Black|Will Smith|Men in Black Will Smith
+Film|Armageddon|I Don't Want to Miss a Thing|Aerosmith|I Don't Want to Miss a Thing Aerosmith
+Film|Pretty Woman|It Must Have Been Love|Roxette|It Must Have Been Love Roxette
+Film|The Blues Brothers|Everybody Needs Somebody to Love|The Blues Brothers|Everybody Needs Somebody to Love Blues Brothers
+Film|Fast and Furious 7|See You Again|Wiz Khalifa|See You Again Wiz Khalifa
+Film|Moulin Rouge !|Lady Marmalade|Christina Aguilera|Lady Marmalade Christina Aguilera
+Film|A Star Is Born|Shallow|Lady Gaga|Shallow Lady Gaga
+Film|The Greatest Showman|This Is Me|Keala Settle|This Is Me Keala Settle
+Film|Un homme et une femme|Un homme et une femme|Francis Lai|Un homme et une femme Francis Lai
+Film|Les Demoiselles de Rochefort|Chanson des jumelles|Michel Legrand|Chanson des jumelles Demoiselles de Rochefort
+Film|Rabbi Jacob|Les Aventures de Rabbi Jacob|Vladimir Cosma|Rabbi Jacob Vladimir Cosma
+Film|Le Grand Blond avec une chaussure noire|Le Grand Blond|Vladimir Cosma|Le grand blond avec une chaussure noire Vladimir Cosma
+Film|L'Exorciste|Tubular Bells|Mike Oldfield|Tubular Bells Mike Oldfield
+Film|Halloween|Halloween Theme|John Carpenter|Halloween Theme John Carpenter
+Film|Ghost|Unchained Melody|The Righteous Brothers|Unchained Melody Righteous Brothers
+Film|Oppenheimer|Can You Hear The Music|Ludwig Göransson|Can You Hear The Music Ludwig Goransson
+Film|Matrix|Clubbed to Death|Rob Dougan|Clubbed to Death Rob Dougan
+Film|Fight Club|Where Is My Mind?|Pixies|Where Is My Mind Pixies
+Film|Trainspotting|Born Slippy|Underworld|Born Slippy Nuxx Underworld
+Film|Reservoir Dogs|Stuck in the Middle with You|Stealers Wheel|Stuck in the Middle with You Stealers Wheel
+Film|Les Gardiens de la Galaxie|Hooked on a Feeling|Blue Swede|Hooked on a Feeling Blue Swede
+Film|Le Lauréat|Mrs. Robinson|Simon & Garfunkel|Mrs. Robinson Simon & Garfunkel
+Film|Rocky III|Eye of the Tiger|Survivor|Eye of the Tiger Survivor
+Série|Succession|Succession (Main Title Theme)|Nicholas Britell|Succession Main Title Theme Nicholas Britell
+Série|The Last of Us|The Last of Us|Gustavo Santaolalla|The Last of Us Gustavo Santaolalla
+Série|The White Lotus|Aloha!|Cristobal Tapia De Veer|Aloha White Lotus Cristobal Tapia De Veer
+Série|Dexter|Dexter Main Title|Rolfe Kent|Dexter Main Title Rolfe Kent
+Série|True Detective|Far from Any Road|The Handsome Family|Far from Any Road Handsome Family
+Série|Les Soprano|Woke Up This Morning|Alabama 3|Woke Up This Morning Alabama 3
+Série|Twin Peaks|Twin Peaks Theme|Angelo Badalamenti|Twin Peaks Theme Angelo Badalamenti
+Série|Le Prince de Bel-Air|The Fresh Prince of Bel-Air|DJ Jazzy Jeff & The Fresh Prince|Fresh Prince of Bel-Air Jazzy Jeff
+Série|L'Agence tous risques|The A-Team|Mike Post|The A-Team Mike Post
+Série|K 2000|Knight Rider|Stu Phillips|Knight Rider Stu Phillips
+Série|Magnum|Magnum P.I.|Mike Post|Magnum P.I. Mike Post
+Série|Happy Days|Happy Days|Pratt & McClain|Happy Days Pratt McClain
+Série|The Walking Dead|Theme from The Walking Dead|Bear McCreary|x|414308332
+Série|Westworld|Main Title Theme|Ramin Djawadi|Main Title Theme Westworld Ramin Djawadi
+Série|Arcane|Enemy|Imagine Dragons|Enemy Imagine Dragons Arcane
+Série|Grey's Anatomy|How to Save a Life|The Fray|How to Save a Life The Fray
+Série|Smallville|Save Me|Remy Zero|Save Me Remy Zero
+Série|Amicalement vôtre|The Persuaders!|John Barry|The Persuaders John Barry
+Série|Hawaï police d'État|Hawaii Five-O|The Ventures|Hawaii Five-O The Ventures
+Série|Vikings|If I Had a Heart|Fever Ray|If I Had a Heart Fever Ray
+Série|Suits|Greenback Boogie|Ima Robot|Greenback Boogie Ima Robot
+Série|Narcos|Tuyo|Rodrigo Amarante|Tuyo Rodrigo Amarante
+Série|Starsky et Hutch|Starsky et Hutch|Lionel Leroy|Starsky et Hutch générique
+Disney|Le Roi lion|Can You Feel the Love Tonight (L'amour brille sous les étoiles)|Elton John|Can You Feel the Love Tonight Elton John
+Disney|La Reine des neiges 2|Dans un autre monde|Charlotte Hervieux|Dans un autre monde Reine des neiges 2
+Disney|Vaiana|Pour les hommes|Anthony Kavanagh|Pour les hommes Vaiana Anthony Kavanagh
+Disney|La Belle et la Bête|Histoire éternelle|Lucie Dolène|Histoire éternelle|84363781
+Disney|Mulan|Réflexion|Marie Galey|Réflexion Mulan|85268732
+Disney|La Petite Sirène|Partir là-bas|Claire Guyot|Partir là-bas|84363853
+Disney|La Princesse et la Grenouille|Au bout du rêve|China Moses|Au bout du rêve|1287103712
+Disney|Pinocchio|When You Wish Upon a Star (Quand on prie la bonne étoile)|Cliff Edwards|When You Wish Upon a Star Cliff Edwards
+Disney|Mary Poppins|Supercalifragilisticexpialidocious|Julie Andrews|Supercalifragilisticexpialidocious Julie Andrews
+Disney|Là-haut|Married Life|Michael Giacchino|Married Life Michael Giacchino
+Disney|Les Indestructibles|The Incredits|Michael Giacchino|The Incredits Michael Giacchino
+Disney|Ratatouille|Le Festin|Camille|Le Festin Camille
+Disney|Zootopie|Try Everything|Shakira|Try Everything Shakira
+Disney|Lilo et Stitch|Hawaiian Roller Coaster Ride|Mark Keali'i Ho'omalu|Hawaiian Roller Coaster Ride
+Disney|Monstres et Cie|Monsters, Inc.|Randy Newman|Monsters Inc Randy Newman
+Disney|Les Aristochats|Les Aristochats|Maurice Chevalier|The Aristocats Maurice Chevalier
+Disney|Le Livre de la jungle|Aie confiance (Trust in Me)|Sterling Holloway|Trust in Me Sterling Holloway
+Anime|Jujutsu Kaisen|SPECIALZ|King Gnu|SPECIALZ King Gnu
+Anime|Spy × Family|Mixed Nuts|OFFICIAL HIGE DANDISM|Mixed Nuts Official Hige Dandism
+Anime|L'Attaque des Titans|The Rumbling|SiM|The Rumbling SiM
+Anime|Demon Slayer|Zankyosanka|Aimer|Zankyosanka Aimer
+Anime|Hunter × Hunter|departure!|Masatoshi Ono|departure! Masatoshi Ono
+Anime|Fairy Tail|Snow Fairy|FUNKIST|Snow Fairy Funkist
+Anime|Haikyū !!|Imagination|SPYAIR|Imagination SPYAIR
+Anime|Naruto Shippuden|Sign|FLOW|Sign FLOW Naruto
+Anime|Code Geass|COLORS|FLOW|COLORS FLOW
+Anime|Sword Art Online|crossing field|LiSA|crossing field LiSA
+Anime|Mob Psycho 100|99|MOB CHOIR|99 MOB CHOIR
+Anime|Frieren|The Brave|YOASOBI|The Brave YOASOBI
+Anime|Dandadan|Otonoke|Creepy Nuts|Otonoke Creepy Nuts
+Anime|Le Château ambulant|Merry-Go-Round of Life|Joe Hisaishi|Merry-Go-Round of Life Joe Hisaishi
+Anime|Princesse Mononoké|Princess Mononoke|Joe Hisaishi|Princess Mononoke Joe Hisaishi
+Anime|Kiki la petite sorcière|A Town with an Ocean View|Joe Hisaishi|A Town with an Ocean View Joe Hisaishi
+Anime|JoJo's Bizarre Adventure|BLOODY STREAM|Coda|Bloody Stream Coda
+Anime|Cyberpunk : Edgerunners|I Really Want to Stay at Your House|Rosa Walton|I Really Want to Stay at Your House Rosa Walton
+Anime|Pokémon|Pokémon Theme (générique américain)|Pokémon|x|3504033041
+Dessin animé|Albator|Albator, le corsaire de l'espace|Éric Charden|Albator Eric Charden
+Dessin animé|Candy|Candy|Dominique Poulain|Candy générique Dominique Poulain
+Dessin animé|Cat's Eyes|Cat's Eyes|Isabelle Guiard|Cat's Eyes générique Isabelle Guiard
+Dessin animé|Ulysse 31|Ulysse 31|Lionel Leroy|Ulysse 31 générique
+Dessin animé|Princesse Sarah|Princesse Sarah|Le Club des Juniors|x|84793893
+Dessin animé|Jeanne et Serge|Jeanne et Serge|Bernard Minet|x|872371062
+Dessin animé|Tom Sawyer|Tom Sawyer c'est l'Amérique|Elfie|Tom Sawyer c'est l'Amérique
+Dessin animé|Juliette, je t'aime|Juliette je t'aime|Bernard Minet|Juliette je t'aime Bernard Minet
+Dessin animé|Denver, le dernier dinosaure|Denver le dernier dinosaure|Peter Lorne|Denver le dernier dinosaure
+Dessin animé|Trolls|Can't Stop the Feeling!|Justin Timberlake|Can't Stop the Feeling Justin Timberlake
+Dessin animé|Dragons|Test Drive|John Powell|Test Drive John Powell
+Dessin animé|KPop Demon Hunters|Golden|HUNTR/X|x|3412534581
+Dessin animé|Moi, moche et méchant 2|Happy|Pharrell Williams|Happy Pharrell Williams
+Dessin animé|Il était une fois… la vie|Hymne à la vie|Michel Legrand|x|1181039152
+Jeu vidéo|Halo|Halo|Martin O'Donnell|Halo Theme Martin O'Donnell
+Jeu vidéo|Skyrim|Dragonborn|Jeremy Soule|Dragonborn Jeremy Soule
+Jeu vidéo|Assassin's Creed II|Ezio's Family|Jesper Kyd|Ezio's Family Jesper Kyd
+Jeu vidéo|Minecraft|Sweden|C418|Sweden C418
+Jeu vidéo|The Witcher 3|Silver for Monsters…|Percival Schuttenbach|x|448311922
+Jeu vidéo|Final Fantasy VII|One-Winged Angel|Nobuo Uematsu|One-Winged Angel Nobuo Uematsu
+Jeu vidéo|Undertale|MEGALOVANIA|Toby Fox|Megalovania Toby Fox
+Jeu vidéo|Tetris|Korobeiniki|air traditionnel russe|x|4454236301
+Jeu vidéo|Sonic|Green Hill Zone|Masato Nakamura|x|1402032692
+Jeu vidéo|League of Legends|Legends Never Die|Against The Current|Legends Never Die Against The Current
+Jeu vidéo|Portal|Still Alive|Aperture Science Psychoacoustic Laboratories|Still Alive Portal
+Jeu vidéo|God of War|God of War|Bear McCreary|God of War Bear McCreary
+Jeu vidéo|Red Dead Redemption 2|Unshaken|D'Angelo|Unshaken D'Angelo
+Jeu vidéo|Clair Obscur : Expedition 33|Alicia|Lorien Testard|Alicia Lorien Testard Clair Obscur
+Jeu vidéo|Super Mario Bros.|Super Mario Bros.|Koji Kondo|x|4454236181
+Jeu vidéo|Zelda|The Legend of Zelda|Koji Kondo|x|4454236241
+Jeu vidéo|Street Fighter II|Guile's Theme|Yoko Shimomura|x|618897712
+Jeu vidéo|Mortal Kombat|Techno Syndrome|The Immortals|x|441426162
+Jeu vidéo|Crash Bandicoot|Crash Bandicoot Main Theme|Vicarious Visions|x|1161330732
+Jeu vidéo|Baldur's Gate 3|Down by the River|Borislav Slavov|x|2435633395
+Jeu vidéo|Doom|At Doom's Gate|Mick Gordon|x|3905421501
+Jeu vidéo|Metal Gear Solid 3|Snake Eater|Cynthia Harrell|x|3669791872

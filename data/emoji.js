@@ -82,4 +82,54 @@ lit|🤴🌹🦊🪐|Le Petit Prince|Livre
 lit|⚔️⚔️⚔️🇫🇷|Les Trois Mousquetaires|Livre
 lit|🐺👵👧🔴|Le Petit Chaperon rouge|Conte
 lit|🌍🎈8️⃣0️⃣|Le Tour du monde en 80 jours|Livre
+cine|🐼🥋|Kung Fu Panda|Film
+cine|🦇👨🌃|Batman|Film
+cine|🤖👍🔥🏍️|Terminator|Film
+cine|🐧❄️🎶💃|Happy Feet|Film
+cine|🧑‍🚀🔴🥔|Seul sur Mars|Film
+cine|🎹💃🌃🎬|La La Land|Film
+cine|🧔🪓🏨❄️|Shining|Film
+cine|👠👸💳🛁|Pretty Woman|Film
+cine|🏜️🚗🔥🎸|Mad Max|Film
+disney|🧚‍♂️🐊⏰🏴‍☠️|Peter Pan|Film
+disney|🐘👂✈️|Dumbo|Film
+disney|🏹👧🐻🏴󠁧󠁢󠁳󠁣󠁴󠁿|Rebelle|Film
+disney|🌊👧🐔🪝|Vaiana|Film
+disney|👧🐇🎩☕|Alice au pays des merveilles|Film
+disney|🐇🦊🚓|Zootopie|Film
+serie|🧛‍♀️🪵👱‍♀️🏫|Buffy contre les vampires|Série
+serie|👨‍👩‍👧‍👦🟡🍩|Les Simpson|Série
+serie|☕🛋️👫👫👫|Friends|Série
+serie|🎩🐦‍⬛💎🇫🇷|Lupin|Série
+serie|🛥️🩸🔪👨‍🔬|Dexter|Série
+zik|💎💎☁️👩|Lucy in the Sky with Diamonds|Chanson
+zik|👨‍🚀📻🌍|Space Oddity|Chanson
+zik|💍💃👋|Single Ladies|Chanson
+zik|🌧️☂️👩|Umbrella|Chanson
+zik|🇫🇷🚶‍♂️🌳🛍️|Les Champs-Élysées|Chanson
+zik|🌹👓|La Vie en rose|Chanson
+zik|🧟‍♂️🌕🕺|Thriller|Chanson
+jv|🧱⬇️🟦🟥|Tetris|Jeu vidéo
+jv|🏝️🦝🏠🔔|Animal Crossing|Jeu vidéo
+jv|🚀🔪👨‍🚀❓|Among Us|Jeu vidéo
+jv|🚗💵🔫🌴|Grand Theft Auto|Jeu vidéo
+anime|🌙👧✨🐈‍⬛|Sailor Moon|Anime
+anime|🧪🦾👦👦|Fullmetal Alchemist|Anime
+anime|👹⚔️👧📦|Demon Slayer|Anime
+lang|🐺🐑🏠|Faire entrer le loup dans la bergerie|Expression
+lang|🧂➕|Ajouter son grain de sel|Expression
+lang|🦆🥶|Un froid de canard|Expression
+lang|🥖❌🍽️|Ça ne mange pas de pain|Expression
+lang|✋❤️|Avoir le cœur sur la main|Expression
+lang|🐟💧|Être comme un poisson dans l'eau|Expression
+lit|🐳⚪⛵|Moby Dick|Livre
+lit|🧛‍♂️🏰🦇|Dracula|Livre
+lit|🕵️‍♂️🔎🎻🇬🇧|Sherlock Holmes|Livre
+lit|👢🐱|Le Chat botté|Conte
+lit|🐷🐷🐷🐺💨|Les Trois Petits Cochons|Conte
+cine|🤫🐑🐑🐑|Le Silence des agneaux|Film
+disney|😀😢😡🤢😱🧠|Vice-versa|Film
+lang|🐱➡️👄🤧|Avoir un chat dans la gorge|Expression
+lang|😵⬇️🍎🍎🍎|Tomber dans les pommes|Expression
+lang|🐺⬜👀🗣️|Être connu comme le loup blanc|Expression
 `;

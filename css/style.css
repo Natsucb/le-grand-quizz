@@ -81,7 +81,7 @@ body.ph-jeu #app{display:grid;grid-template-columns:1fr 262px;grid-template-rows
 /* scène commune */
 .etiq{font-weight:700;background:var(--sct);color:var(--sc);border-radius:12px;padding:.25em .85em .3em}
 .question{font-size:clamp(28px,5.4vmin,52px);max-width:22em}.question.longue{font-size:clamp(23px,4.1vmin,38px)}
-.geant{font-size:clamp(54px,14vmin,150px);overflow-wrap:anywhere}.emo{font-size:clamp(54px,15vmin,170px);line-height:1.15;letter-spacing:.06em}
+.geant{font-size:clamp(54px,14vmin,150px);overflow-wrap:anywhere}.puces.gros span{font-size:clamp(20px,4.4vmin,54px)}.lettres{font-family:inherit;font-weight:800;font-size:clamp(32px,9vmin,120px);line-height:1.2;letter-spacing:.06em;white-space:pre-wrap;text-align:center}.emo{font-size:clamp(54px,15vmin,170px);line-height:1.15;letter-spacing:.06em}
 .info,.note{font-size:clamp(17px,2.5vmin,25px);max-width:34em;text-wrap:balance}.info{font-weight:700}
 .visuel.drapeau img{display:block;height:clamp(130px,26vh,340px);max-width:100%;border-radius:12px;box-shadow:0 0 0 6px #fff}.visuel.pays svg{height:clamp(170px,34vh,430px);max-width:80vw}.visuel.pays path{fill:var(--sct)}.mj .visuel.drapeau img{height:clamp(110px,19vh,200px)}.mj .visuel.pays svg{height:clamp(130px,22vh,240px)}
 [data-sc=jaune] :is(.mj-btns,.mj-plus,.tel) .b.go:not(:disabled){--f:var(--encre);--t:var(--jaune);--o:#000}[data-sc=rouge] .mj-btns .b.no{--f:var(--encre);--o:#000}[data-sc=jaune] .buzzer{background:#fff;box-shadow:0 14px 0 #C9CCE8}[data-sc=jaune] .minuteur .arc{stroke:#fff}[data-sc=jaune] .tuile.sel,[data-sc=jaune] .mises .on{box-shadow:0 0 0 5px var(--encre)}[data-sc=jaune] .mises .on{background:var(--encre);color:var(--jaune)}

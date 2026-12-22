@@ -1,7 +1,8 @@
 // Prépare data/musique.js et data/ecran.js. « node tools/blindtest.mjs » interroge iTunes puis Deezer
 // et vérifie titre et artiste ; « --hors-ligne » écrit seulement les listes,
 // « --sans-itunes » n'interroge que Deezer (iTunes refuse certains réseaux),
-// « --ecran » ne traite que les films, séries et dessins animés. Dans titres_ecran.txt, un 6e champ impose l'identifiant Deezer.
+// « --nouveaux » garde les titres déjà trouvés et ne cherche que les autres,
+// « --ecran » ne traite que les films, séries et dessins animés. Un dernier champ (4e pour la musique, 6e pour l'écran) impose l'identifiant Deezer.
 import fs from 'fs';
 const off = process.argv.includes('--hors-ligne'), sansIt = process.argv.includes('--sans-itunes'), dir = new URL('..', import.meta.url).pathname;
 const N = s => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/œ/g, 'oe').replace(/\(.*?\)|\[.*?\]/g, ' ').replace(/[^a-z0-9]+/g, ' ').trim();
@@ -26,10 +27,11 @@ async function resoudre(m) {
   if (d.x && d.s >= 3) { o.d = d.x.id; o.c = o.c || d.x.album?.cover_big; o.vd = `${d.x.title} / ${d.x.artist.name}`; }
   return o;
 }
-const mus = lire('titres_musique.txt').map(([s, w, a]) => ({ s, w, a, t: `${w.replace(/\(.*?\)/g, '')} ${a}` }));
+const mus = lire('titres_musique.txt').map(([s, w, a, force]) => ({ s, w, a, t: `${w.replace(/\(.*?\)/g, '')} ${a}`, ...(force && { force }) }));
 const ecr = lire('titres_ecran.txt').map(([s, o, w, a, t, force]) => ({ s, o, w, a, t, ...(force && { force }) }));
 for (const [nom, l] of [['musique', mus], ['ecran', ecr]].filter(([n]) => !process.argv.includes('--ecran') || n === 'ecran')) {
-  const out = []; for (const m of l) { const r = await resoudre(m); out.push(r); if (!off) console.log(nom, `${r.si}/${r.sd}`, m.o || '', '|', m.w, '-', m.a, '=>', r.vi || '∅', '||', r.vd || '∅'); }
+  const cle = m => `${m.o}|${m.w}|${m.a}`, deja = process.argv.includes('--nouveaux') ? new Map((await import(`../data/${nom}.js`)).default.map(m => [cle(m), m])) : new Map();
+  const out = []; for (const m of l) { if (deja.has(cle(m))) { out.push(deja.get(cle(m))); continue; } const r = await resoudre(m); out.push(r); if (!off) console.log(nom, `${r.si}/${r.sd}`, m.o || '', '|', m.w, '-', m.a, '=>', r.vi || '∅', '||', r.vd || '∅'); }
   const garde = off ? out : out.filter(m => m.p || m.d);
   fs.writeFileSync(`${dir}data/${nom}.js`, '// Généré par tools/blindtest.mjs. s : style, w : titre, a : artiste, o : œuvre, p/id : extrait et identifiant iTunes, d : identifiant Deezer, c : pochette\nexport default [\n' + garde.map(({ si, sd, vi, vd, force, ...m }) => JSON.stringify(m)).join(',\n') + '\n];\n');
   console.log(nom, garde.length, '/', l.length);

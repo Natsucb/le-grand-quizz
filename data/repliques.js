@@ -4,11 +4,11 @@ cine|« Je suis ton père. »|Star Wars : L'Empire contre-attaque|Dark Vador à 
 cine|« La vie, c'est comme une boîte de chocolats. »|Forrest Gump|Forrest, citant sa mère
 cine|« Je suis le roi du monde ! »|Titanic|Jack, à l'avant du bateau
 cine|« Hasta la vista, baby. »|Terminator 2|Le T-800
-cine|« E.T. téléphone maison. »|E.T. l'extraterrestre|E.T.
+cine|« Téléphone… maison… »|E.T. l'extraterrestre|E.T.
 cine|« Vous ne passerez pas ! »|Le Seigneur des anneaux|Gandalf face au Balrog
 cine|« Houston, on a un problème. »|Apollo 13|Jim Lovell, joué par Tom Hanks
 cine|« Mon précieux… »|Le Seigneur des anneaux|Gollum
-cine|« Bond. James Bond. »|James Bond|007
+cine|« Au shaker, pas à la cuillère. »|James Bond|007
 cine|« T'as d'beaux yeux, tu sais. »|Le Quai des brumes|Jean Gabin à Michèle Morgan
 cine|« Atmosphère, atmosphère… Est-ce que j'ai une gueule d'atmosphère ? »|Hôtel du Nord|Arletty
 cine|« Les cons, ça ose tout. »|Les Tontons flingueurs|Lino Ventura, dialogue de Michel Audiard
@@ -56,4 +56,47 @@ hist|« L'État, c'est moi. »|Louis XIV|Phrase probablement jamais prononcée
 hist|« C'est un petit pas pour l'homme… »|Neil Armstrong|Sur la Lune, en 1969
 hist|« Eurêka ! »|Archimède|Dans son bain, selon la légende
 sport|« Et un, et deux, et trois zéro ! »|La Coupe du monde 1998|France – Brésil
+cine|« Nom de Zeus ! »|Retour vers le futur|Doc Brown
+cine|« Là où on va, on n'a pas besoin de route. »|Retour vers le futur|Doc, à la toute fin
+cine|« Que la Force soit avec toi. »|Star Wars|Les Jedi
+cine|« Tu bluffes, Martoni ! »|La Cité de la peur|Une partie de poker très sérieuse
+marque|« Je l'aurai un jour, je l'aurai ! »|MAAF|Slogan
+cine|« C'est à moi que tu parles ? »|Taxi Driver|Robert De Niro devant son miroir
+cine|« On ne laisse pas Bébé dans un coin. »|Dirty Dancing|Johnny, joué par Patrick Swayze
+cine|« La vie trouve toujours un chemin. »|Jurassic Park|Ian Malcolm
+cine|« Mais c'est là qu'est l'os, hélas ! »|La Grande Vadrouille|Louis de Funès
+cine|« Vous savez, moi je ne crois pas qu'il y ait de bonne ou de mauvaise situation. »|Astérix et Obélix : Mission Cléopâtre|Otis, joué par Édouard Baer
+cine|« Il ne peut en rester qu'un. »|Highlander|La règle des Immortels
+cine|« Adrienne ! »|Rocky|À la fin du combat
+cine|« Un grand pouvoir implique de grandes responsabilités. »|Spider-Man|L'oncle Ben
+cine|« Tu choisis la pilule bleue, ou la pilule rouge ? »|Matrix|Morpheus
+serie|« Encore une petite question… »|Columbo|Le lieutenant, en revenant sur ses pas
+serie|« D'oh ! »|Les Simpson|Homer
+serie|« Légendaire ! »|How I Met Your Mother|Barney
+serie|« Dracarys. »|Game of Thrones|Daenerys à ses dragons
+serie|« Dis mon nom. »|Breaking Bad|Heisenberg
+serie|« Les amis ne mentent pas. »|Stranger Things|Onze (Eleven)
+disney|« Libérée, délivrée ! »|La Reine des neiges|Elsa
+disney|« Écureuil ! »|Là-haut|Doug le chien
+disney|« Cours, Simba. Cours, et ne reviens jamais. »|Le Roi lion|Scar
+disney|« Le grappin ! »|Toy Story|Les petits hommes verts
+marque|« Le contrat de confiance. »|Darty|Slogan
+marque|« Just do it. »|Nike|Slogan
+marque|« Think different. »|Apple|Slogan
+marque|« Un café nommé désir. »|Carte Noire|Slogan
+marque|« What else? »|Nespresso|George Clooney
+marque|« C'est tout ce que j'aime. »|McDonald's|Slogan
+marque|« On se lève tous pour… »|Danette|Slogan
+marque|« Heureusement qu'il y a… »|Findus|Slogan
+nostal|« Allô, quoi ! T'es une fille, t'as pas de shampoing ? »|Nabilla|Dans « Les Anges de la téléréalité »
+nostal|« Et leur sentence est irrévocable. »|Koh-Lanta|Denis Brogniart
+nostal|« C'est votre dernier mot ? »|Qui veut gagner des millions ?|Jean-Pierre Foucault
+hist|« Je pense, donc je suis. »|René Descartes|Discours de la méthode, 1637
+hist|« Ich bin ein Berliner. »|John F. Kennedy|Berlin-Ouest, 1963
+hist|« Je vous ai compris ! »|Charles de Gaulle|Alger, 1958
+hist|« Après nous, le déluge. »|Louis XV ou Madame de Pompadour|Phrase attribuée
+lit|« Rien ne sert de courir ; il faut partir à point. »|Le Lièvre et la Tortue|La Fontaine
+lit|« Longtemps, je me suis couché de bonne heure. »|À la recherche du temps perdu|Marcel Proust
+lit|« S'il vous plaît… dessine-moi un mouton ! »|Le Petit Prince|Le petit prince à l'aviateur
+lit|« Mille millions de mille sabords ! »|Tintin|Le capitaine Haddock
 `;

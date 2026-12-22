@@ -51,4 +51,23 @@ lang|Les origines|De quelle langue vient le mot « ketchup », à l'origine ?|D'
 tech|Internet|Dans quel organisme est né le Web ?|Le CERN|La NASA|Le MIT|Le CNRS
 impro|Les records|Quel est l'animal le plus lourd parmi ceux-ci ?|L'éléphant d'Afrique|Le rhinocéros blanc|L'hippopotame|La girafe
 impro|Les phobies|De quoi a peur un coulrophobe ?|Des clowns|Des couleuvres|Des couleurs|Des couloirs
+region|La Corse|Quelle est la préfecture de la Corse-du-Sud ?|Ajaccio|Bastia|Calvi|Bonifacio
+region|Les châteaux de la Loire|Quel château enjambe le Cher avec sa galerie ?|Chenonceau|Chambord|Amboise|Blois
+region|Les départements|Quel département porte le numéro 33 ?|La Gironde|La Haute-Garonne|Le Gard|Les Landes
+corps|Les os|Où se trouve l'os hyoïde ?|Dans le cou|Dans l'oreille|Dans le pied|Dans la main
+corps|La médecine|Quel instrument Laennec a-t-il inventé ?|Le stéthoscope|Le scalpel|Le thermomètre|La seringue
+espace|Les planètes|Combien de planètes compte le système solaire ?|8|9|7|10
+espace|La Lune|Quel est le nom du module lunaire d'Apollo 11 ?|Eagle|Columbia|Challenger|Discovery
+marque|L'automobile|Quelle marque italienne a pour logo un taureau ?|Lamborghini|Ferrari|Alfa Romeo|Maserati
+marque|Les slogans|Quelle enseigne promettait « la vie, la vraie » ?|Auchan|Leclerc|Carrefour|Casino
+nostal|Les jouets|Dans quel pays est né le Tamagotchi ?|Le Japon|La Chine|La Corée du Sud|Les États-Unis
+quot|Le bricolage|Quel outil sert à vérifier qu'une étagère est droite ?|Le niveau à bulle|Le trusquin|Le rabot|La clé à molette
+quot|Le code de la route|Quelle est la vitesse maximale en ville, sauf indication contraire ?|50 km/h|30 km/h|60 km/h|70 km/h
+geo|Les volcans|Sur quelle île se trouve l'Etna ?|La Sicile|La Sardaigne|La Crète|Santorin
+hist|Les inventions chinoises|Que n'ont PAS inventé les Chinois ?|Le télescope|La boussole|La poudre à canon|Le papier
+sport|La Formule 1|Quel pilote a gagné sept titres, comme Michael Schumacher ?|Lewis Hamilton|Ayrton Senna|Alain Prost|Sebastian Vettel
+food|Le chocolat|Quel pays est le premier producteur mondial de cacao ?|La Côte d'Ivoire|La Suisse|Le Brésil|La Belgique
+nat|Les chats|Comment appelle-t-on un chat sans poils originaire du Canada ?|Le sphynx|Le siamois|Le persan|Le maine coon
+cine|Les Oscars des acteurs|Quel Français a gagné l'Oscar du meilleur acteur en 2012 ?|Jean Dujardin|Omar Sy|Vincent Cassel|Gérard Depardieu
+tech|L'intelligence artificielle|Qui a battu Garry Kasparov aux échecs en 1997 ?|Deep Blue|AlphaGo|Watson|Siri
 `;

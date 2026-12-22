@@ -8,7 +8,7 @@ Quel fruit est jaune et courbé ?|La banane
 Qui a peint la Joconde ?|Léonard de Vinci
 Quel jour vient après mardi ?|Mercredi
 Quel sport pratique Kylian Mbappé ?|Le football
-De quelle couleur est le cheval blanc d'Henri IV ?|Blanc
+Quel est le prénom de Macron ?|Emmanuel
 # Le wagon bleu
 Combien de pattes a un chat ?|Quatre
 Quel pays est célèbre pour ses kangourous ?|L'Australie
@@ -16,7 +16,7 @@ Quel est le contraire de « grand » ?|Petit
 Quel héros porte une cape et vient de Krypton ?|Superman
 Dans quelle ville se trouve Big Ben ?|Londres
 Que boit-on avec des bulles au Nouvel An ?|Du champagne
-Quel instrument joue un batteur ?|La batterie
+De quel instrument joue Ringo Starr ?|La batterie
 Combien de lettres dans l'alphabet ?|26
 # Le wagon vert
 Quelle est la couleur d'une émeraude ?|Vert
@@ -31,8 +31,8 @@ Quel océan sépare la France des États-Unis ?|L'Atlantique
 Quelle est la capitale de l'Espagne ?|Madrid
 Quel légume mange Bugs Bunny ?|La carotte
 Combien de minutes dans une heure ?|60
-Quel animal miaule ?|Le chat
-Quel est le prénom de Potter ?|Harry
+Quel animal du désert n'a qu'une seule bosse ?|Le dromadaire
+Comment s'appelle la chouette de Harry Potter ?|Hedwige
 De quelle couleur est un Schtroumpf ?|Bleu
 Quel fromage met-on dans un croque-monsieur ?|Du gruyère (ou emmental)
 Quel est le mois de Noël ?|Décembre
@@ -46,23 +46,23 @@ Qui a marché sur la Lune le premier ?|Neil Armstrong
 Quel est le féminin de « roi » ?|Reine
 Dans quel sport dit-on « strike » ?|Le bowling (ou le base-ball)
 # Le wagon rose
-Quel animal est rose et vit dans la boue ?|Le cochon
-Quelle panthère marche au son du saxophone ?|La Panthère rose
+Quel oiseau rose dort sur une patte ?|Le flamant
+Quelle poupée blonde vit dans un monde tout rose ?|Barbie
 Combien de roues a un tricycle ?|Trois
 Quelle est la capitale du Royaume-Uni ?|Londres
 Que lance Cupidon ?|Des flèches
-Quel dessert souffle-t-on ?|Un gâteau d'anniversaire
+Que souffle-t-on à son anniversaire ?|Des bougies
 Quelle sœur de Ross est cuisinière ?|Monica
 Quel est le contraire de « jour » ?|Nuit
 # Le wagon noir
 Quel animal a des rayures noires et blanches ?|Le zèbre
-Quel film met en scène des Men en costume noir ?|Men in Black
+Quelle est la pièce la plus importante aux échecs ?|Le roi
 Combien de joueurs dans une équipe de basket sur le terrain ?|Cinq
 Quelle boisson boit-on noire le matin ?|Le café
 Quelle est la capitale de la Belgique ?|Bruxelles
 Qui est l'ennemi de Harry Potter ?|Voldemort
 Combien font 100 moins 37 ?|63
-Dans quel jeu dit-on « échec et mat » ?|Les échecs
+Quel justicier de Gotham s'habille en noir ?|Batman
 # Le wagon doré
 Quel métal reçoit le deuxième ?|L'argent
 Combien de nains avec Blanche-Neige ?|Sept
@@ -71,7 +71,7 @@ Qui chante « Billie Jean » ?|Michael Jackson
 Quel animal est Winnie ?|Un ourson
 Quelle est la monnaie du Japon ?|Le yen
 Combien de côtés a un triangle ?|Trois
-Quel poisson trouve-t-on dans un sashimi rose orangé ?|Le saumon
+Quel poisson à chair rose remonte les rivières pour pondre ?|Le saumon
 # Le wagon violet
 Quel légume violet met-on dans la ratatouille ?|L'aubergine
 Combien font 12 × 12 ?|144
@@ -90,4 +90,49 @@ Quel animal porte ses petits dans une poche ?|Le kangourou
 Quel ingrédient fait lever le pain ?|La levure (ou le levain)
 Qui est le frère de Luigi ?|Mario
 De quel côté conduit-on en Angleterre ?|À gauche
+# Le wagon turquoise
+Quelle île italienne est au bout de la botte ?|La Sicile
+Combien font 7 × 9 ?|63
+Quel chanteur belge a créé « Alors on danse » ?|Stromae
+Quel animal est Milou ?|Un chien
+Quelle est la capitale de l'Écosse ?|Édimbourg
+Que mesure un sismographe ?|Les tremblements de terre
+Qui a peint les nymphéas ?|Claude Monet
+Combien de cases compte un échiquier ?|64
+# Le wagon fluo
+Quel ustensile sert à manger des sushis ?|Des baguettes
+Quelle est la capitale du Kenya ?|Nairobi
+Combien d'heures dans deux jours ?|48
+Quel acteur joue dans « Mission impossible » ?|Tom Cruise
+Quel animal se transforme à partir d'une chenille ?|Le papillon
+Quelle planète a les plus beaux anneaux ?|Saturne
+Quel sport pratiquait Rafael Nadal ?|Le tennis
+Que porte la statue de la Liberté dans sa main droite ?|Une torche
+# Le wagon gourmand
+Quel fruit sec entoure le cœur d'un Ferrero Rocher ?|La noisette
+Quel est le légume préféré de Popeye ?|L'épinard
+De quel pays vient le tiramisu ?|L'Italie
+Combien de parts dans deux pizzas coupées en huit ?|Seize
+Quelle boisson se fait avec du houblon ?|La bière
+Quel fromage est bleu et vient de l'Aveyron ?|Le roquefort
+Quelle épice est rouge et chère ?|Le safran
+Quel poisson garnit un pan-bagnat ?|Le thon
+# Le wagon star
+Qui chante « Umbrella » ?|Rihanna
+Quel est le prénom de Depardieu ?|Gérard
+Qui joue Iron Man ?|Robert Downey Jr.
+Quel est l'instrument de Mozart enfant prodige ?|Le clavecin (ou piano)
+Qui a réalisé « E.T. » ?|Steven Spielberg
+Quel groupe chante « Dancing Queen » ?|ABBA
+Dans quelle ville se trouve Hollywood ?|Los Angeles
+Combien y avait-il de Beatles ?|Quatre
+# Le wagon fantôme
+Quel jour fête-t-on Halloween ?|Le 31 octobre
+Quel légume creuse-t-on ce jour-là ?|La citrouille
+Que craignent les vampires ?|L'ail, le soleil, les pieux (un suffit)
+Quel détective dessiné par Hanna-Barbera est un grand danois ?|Scooby-Doo
+Qui danse avec des zombies dans « Thriller » ?|Michael Jackson
+Sur quoi vole une sorcière ?|Un balai
+Quel métal tue les loups-garous ?|L'argent
+Qui a écrit « Ça » ?|Stephen King
 `;

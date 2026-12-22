@@ -29,8 +29,8 @@ Le triple de 33 ?|99
 Petit de la poule ?|Le poussin
 Petit du cheval ?|Le poulain
 Petit du canard ?|Le caneton
-Petit de l'ours ?|L'ourson
-Petit du lion ?|Le lionceau
+Petit du lapin ?|Le lapereau
+Petit de l'oie ?|L'oison
 Petit de la grenouille ?|Le têtard
 Femelle du cerf ?|La biche
 Femelle du bélier ?|La brebis
@@ -39,17 +39,17 @@ Mâle de la chèvre ?|Le bouc
 Cri de l'âne ?|Il brait
 Cri de l'éléphant ?|Il barrit
 Cri du mouton ?|Il bêle
-Contraire de « chaud » ?|Froid
+Contraire de « éphémère » ?|Éternel, durable
 Contraire de « courageux » ?|Lâche
 Contraire de « avancer » ?|Reculer
 Contraire de « généreux » ?|Avare, radin
 Contraire de « public » ?|Privé
-Contraire de « rapide » ?|Lent
+Contraire de « optimiste » ?|Pessimiste
 Prénom de Zidane ?|Zinédine
 Prénom de Chirac ?|Jacques
 Prénom d'Einstein ?|Albert
 Prénom de Picasso ?|Pablo
-Prénom de Mozart ?|Wolfgang Amadeus
+Prénom de Beethoven ?|Ludwig
 Prénom de Schwarzenegger ?|Arnold
 Nom du chien d'Obélix ?|Idéfix
 Nom du chat des Schtroumpfs ?|Azraël
@@ -58,7 +58,7 @@ Meilleur ami de Bob l'éponge ?|Patrick
 Meilleur ami de Shrek ?|L'âne
 Ennemi de Batman avec un parapluie ?|Le Pingouin
 Père de Luke Skywalker ?|Dark Vador
-Femme de Homer Simpson ?|Marge
+Femme d'Homer Simpson ?|Marge
 Frère de Raphaël, Leonardo et Donatello ?|Michelangelo
 Princesse sauvée par Mario ?|Peach
 Couleur de Hulk ?|Vert
@@ -102,16 +102,16 @@ Nombre de joueurs aux échecs ?|Deux
 Nombre de cases d'un échiquier ?|64
 Nombre de faces d'un dé classique ?|Six
 Fruit du chêne ?|Le gland
-Fruit du palmier-dattier ?|La datte
+Fruit séché de la prune ?|Le pruneau
 Fruit de la vigne ?|Le raisin
-Fruit de l'olivier ?|L'olive
+Fruit du noyer ?|La noix
 Viande de la blanquette ?|Le veau
-Viande du coq au vin ?|Le coq
+Viande du navarin ?|L'agneau (ou le mouton)
 Légume des frites ?|La pomme de terre
 Légume de la choucroute ?|Le chou
 Base de la mayonnaise ?|L'œuf (et l'huile)
 Animal du foie gras ?|Le canard ou l'oie
-Alcool du mojito ?|Le rhum
+Alcool de riz japonais ?|Le saké
 Alcool de la margarita ?|La tequila
 Fromage de la pizza ?|La mozzarella
 Pâte de la bûche de Noël ?|La génoise (biscuit roulé)
@@ -149,7 +149,7 @@ Symbole chimique de l'oxygène ?|O
 Symbole chimique du fer ?|Fe
 Os de la cuisse ?|Le fémur
 Organe qui filtre le sang ?|Le rein
-Dent qui pousse le plus tard ?|La dent de sagesse
+Dents pointues des vampires ?|Les canines
 Saison où tombent les feuilles ?|L'automne
 Premier mois de l'été ?|Juin
 Dernier mois de l'année ?|Décembre
@@ -157,7 +157,7 @@ Signe astrologique avec une crinière ?|Lion
 Signe astrologique avec une pince et une queue ?|Scorpion
 Dieu grec de la guerre ?|Arès
 Dieu romain de la mer ?|Neptune
-Dieu nordique au marteau ?|Thor
+Dieu romain de la guerre ?|Mars
 Année des attentats du World Trade Center ?|2001
 Année de la victoire des Bleus à la maison ?|1998
 Année de la Révolution française ?|1789
@@ -197,4 +197,86 @@ Synonyme de « content », en 7 lettres ?|Heureux
 « Merci » en espagnol ?|Gracias
 « Bonjour » en italien ?|Buongiorno (ou ciao)
 « Un » en allemand ?|Eins
+Capitale de la Hongrie ?|Budapest
+Capitale de la Turquie ?|Ankara
+Capitale de la Colombie ?|Bogota
+Capitale de la Finlande ?|Helsinki
+Capitale de l'Ukraine ?|Kiev
+Capitale du Liban ?|Beyrouth
+Capitale de la Chine ?|Pékin
+Capitale de l'Inde ?|New Delhi
+11 × 11 ?|121
+La moitié de 250 ?|125
+17 + 19 ?|36
+10 % de 350 ?|35
+1 000 moins 250 ?|750
+Habitants de Lille ?|Les Lillois
+Habitants de Bordeaux ?|Les Bordelais
+Habitants de Monaco ?|Les Monégasques
+Habitants de Madrid ?|Les Madrilènes
+Département numéro 75 ?|Paris
+Département numéro 06 ?|Les Alpes-Maritimes
+Ville de la quenelle ?|Lyon
+Ville du nougat ?|Montélimar
+Ville des bêtises ?|Cambrai
+Ville du calisson ?|Aix-en-Provence
+Ville du Grand Éléphant mécanique ?|Nantes
+Région de la mirabelle ?|La Lorraine
+Médecin de la peau ?|Le dermatologue
+Médecin des yeux ?|L'ophtalmologue
+Os entre le genou et la cheville ?|Le tibia (ou le péroné)
+Doigt entre l'index et l'annulaire ?|Le majeur
+Galaxie de la Terre ?|La Voie lactée
+Premier homme sur la Lune ?|Neil Armstrong
+Plus grande planète ?|Jupiter
+Marque de voiture au trident ?|Maserati
+Marque au crocodile ?|Lacoste
+Marque aux chevrons ?|Citroën
+Marque de la pâte à tartiner la plus célèbre ?|Nutella
+Marque du Père Noël à la pub ?|Coca-Cola
+Monnaie de l'Italie avant l'euro ?|La lire
+Monnaie de la Chine ?|Le yuan
+Monnaie de la Russie ?|Le rouble
+Sœur de Bart et Maggie ?|Lisa
+Grenouille verte du « Muppet Show » ?|Kermit
+Chien de Tintin ?|Milou
+Ennemi juré de Sherlock Holmes ?|Moriarty
+Maison de Harry Potter ?|Gryffondor
+Chat orange qui aime les lasagnes ?|Garfield
+Meilleur ami d'Astérix ?|Obélix
+Druide d'Astérix ?|Panoramix
+Capitaine ami de Tintin ?|Haddock
+Femelle du canard ?|La cane
+Mâle de l'abeille ?|Le faux-bourdon
+Cri du loup ?|Il hurle
+Cri de la grenouille ?|Elle coasse
+Maison de l'abeille ?|La ruche
+Fromage du croque-monsieur ?|L'emmental (ou gruyère)
+Fruit du guacamole ?|L'avocat
+Pays de la feta ?|La Grèce
+Pays du goulasch ?|La Hongrie
+Pays de Shakira ?|La Colombie
+Pays de Céline Dion ?|Le Canada
+Chanteuse de « Umbrella » ?|Rihanna
+Chanteur de « Mistral gagnant » ?|Renaud
+Groupe de « Satisfaction » ?|Les Rolling Stones
+Auteur du « Petit Prince » ?|Saint-Exupéry
+Auteur de « Notre-Dame de Paris » ?|Victor Hugo
+Sport de Zinédine Zidane ?|Le football
+Sport de Léon Marchand ?|La natation
+Sport d'Antoine Dupont ?|Le rugby
+« Chien » en espagnol ?|Perro
+« Eau » en italien ?|Acqua
+« Au revoir » en allemand ?|Auf Wiedersehen (ou Tschüss)
+« Fromage » en anglais ?|Cheese
+Pluriel de « bijou » ?|Bijoux
+Pluriel de « festival » ?|Festivals
+Féminin de « neveu » ?|Nièce
+Féminin de « jars » ?|Oie
+Un siècle dure ?|100 ans
+Un quinquennat dure ?|Cinq ans
+Lettre après M ?|N
+Troisième mois de l'année ?|Mars
+Fête du 1er novembre ?|La Toussaint
+Couleur du maillot du leader du Tour de France ?|Jaune
 `;
