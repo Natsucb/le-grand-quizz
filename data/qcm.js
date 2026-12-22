@@ -115,7 +115,7 @@ food|Quelle ville a donné son nom à une salade avec thon, œuf et olives ?|Nic
 food|Quel est l'ingrédient principal du guacamole ?|L'avocat|Le concombre|Le kiwi|Le petit pois
 food|Quelles pâtes ont une forme de papillon ?|Les farfalle|Les penne|Les fusilli|Les orecchiette
 food|Quel fromage a des trous appelés « yeux » ?|L'emmental|Le camembert|Le reblochon|Le roquefort
-food|Quel alcool est à la base du mojito ?|Le rhum|La tequila|Le gin|La vodka
+food|Quelle herbe trouve-t-on dans le mojito, avec ou sans alcool ?|La menthe|Le basilic|La coriandre|Le romarin
 jv|Comment s'appelle le frère de Mario ?|Luigi|Wario|Toad|Yoshi
 jv|Quel est le jeu où l'on construit avec des blocs cubiques ?|Minecraft|Terraria|Roblox|Fortnite
 jv|Quel est le starter de type Feu dans Pokémon Rouge et Bleu ?|Salamèche|Carapuce|Bulbizarre|Pikachu
@@ -151,7 +151,7 @@ impro|Que collectionne un tyrosémiophile ?|Les étiquettes de fromage|Les timbr
 lang|Que veut dire « Schadenfreude » en allemand ?|La joie du malheur des autres|La peur du noir|L'envie de voyager|L'amour des chats
 lang|Quel est le pluriel de « un œil » ?|Des yeux|Des œils|Des œux|Des yeuxs
 lang|Quelle langue compte le plus de locuteurs natifs ?|Le mandarin|L'anglais|L'espagnol|L'hindi
-lang|Comment appelle-t-on un mot qui se lit dans les deux sens ?|Un palindrome|Un anagramme|Un oxymore|Un pléonasme
+lang|Comment appelle-t-on un mot qui se lit dans les deux sens ?|Un palindrome|Une anagramme|Un oxymore|Un pléonasme
 lang|D'où vient le mot « robot » ?|Du tchèque|De l'anglais|Du japonais|Du latin
 lang|Comment dit-on « merci » en japonais ?|Arigatō|Konnichiwa|Sayōnara|Kampai
 myth|Qui est le dieu grec de la mer ?|Poséidon|Zeus|Hadès|Arès
@@ -239,4 +239,69 @@ lang|Laquelle de ces expressions est un oxymore ?|Un silence assourdissant|Monte
 lang|Que veut dire « procrastiner » ?|Remettre au lendemain|Parler trop|Dormir debout|Manger entre les repas
 hist|Quelle reine d'Angleterre était surnommée « la Reine vierge » ?|Élisabeth Ire|Victoria|Marie Tudor|Anne Boleyn
 hist|Quel traité met fin à la Première Guerre mondiale avec l'Allemagne ?|Le traité de Versailles|Le traité de Rome|Le traité de Vienne|Le traité de Verdun
+monde|Quel plat venu du Maghreb figure parmi les plats préférés des Français ?|Le couscous|Le bibimbap|Le ceviche|Le bortsch
+monde|Dans quel pays porte-t-on traditionnellement le sari ?|L'Inde|Le Pérou|Le Kenya|La Turquie
+monde|De quel pays vient la danse du tango ?|L'Argentine|Le Portugal|La Colombie|L'Italie
+monde|Quel pays a inventé le karaoké ?|Le Japon|La Corée du Sud|Les Philippines|Les États-Unis
+monde|De quelle région du monde vient le rythme zouk ?|Les Antilles|Le Maghreb|Les Balkans|La Polynésie
+monde|Quelle langue parle-t-on principalement au Brésil ?|Le portugais|L'espagnol|Le brésilien|L'italien
+monde|Quel tissu coloré est emblématique de l'Afrique de l'Ouest ?|Le wax|Le tartan|Le tweed|Le batik indonésien
+monde|Que mange-t-on avec des baguettes que l'on ne plante jamais dedans, au Japon ?|Le riz|La glace|La pomme|Le pain
+monde|Dans quel archipel danse-t-on le 'ori tahiti ?|La Polynésie française|Les Canaries|Les Baléares|Les Comores
+monde|Comment s'appelle l'habit traditionnel coréen ?|Le hanbok|Le kimono|Le áo dài|Le sari
+fete|Quelle fête marque la fin du ramadan ?|L'Aïd el-Fitr|Hanouka|Diwali|Le Têt
+fete|Quelle fête indienne est surnommée la fête des lumières ?|Diwali|Holi|Pongal|Onam
+fete|Combien de branches a le chandelier de Hanouka ?|9|5|7|12
+fete|Dans quel pays fête-t-on le Jour des morts avec des crânes en sucre ?|Le Mexique|La Pologne|Le Japon|L'Égypte
+fete|Que se jette-t-on dessus pendant la fête indienne de Holi ?|Des poudres colorées|Des tomates|Des oranges|Des fleurs de lotus
+fete|En Provence, combien de desserts sert-on traditionnellement à Noël ?|13|7|3|24
+fete|Que distribue-t-on dans des enveloppes rouges au Nouvel An chinois ?|De l'argent|Des bonbons|Des poèmes|Des graines
+fete|Quel jour les enfants reçoivent-ils traditionnellement leurs cadeaux en Espagne ?|Le jour des Rois|Le 1er novembre|Le Mardi gras|Le lundi de Pâques
+fete|Comment s'appellent les petits personnages de la crèche provençale ?|Les santons|Les cigalons|Les fadas|Les minots
+nostal|Quelle chaîne diffusait la télévision française dans les années 1960 ?|L'ORTF|TF1|Canal+|M6
+nostal|Quel était le surnom de la Citroën 2 CV ?|La Deuche|La Coccinelle|La Quatrelle|La Déesse
+nostal|Quelle émission de cirque passait à la télévision le mercredi soir ?|La Piste aux étoiles|Intervilles|Âge tendre et tête de bois|Thalassa
+nostal|Quel vélo à moteur noir démarrait en pédalant ?|Le Solex|La Vespa|Le BMX|Le Segway
+nostal|Quelle speakerine a été l'un des visages les plus célèbres de l'ORTF ?|Jacqueline Joubert|Claire Chazal|Évelyne Dhéliat|Sophie Davant
+nostal|Que mettait-on dans un juke-box pour entendre une chanson ?|Une pièce|Un ticket de métro|Une cassette|Une clé
+nostal|Quel magazine jeunesse a donné son nom à une photo géante de vedettes prise en 1966 ?|Salut les copains|Podium|OK !|Pif Gadget
+tech|Sur quelle plateforme les streamers diffusent-ils leurs parties en direct ?|Twitch|LinkedIn|Vinted|Doctolib
+tech|Sur quel réseau a-t-on popularisé les « trends » dansées de quelques secondes ?|TikTok|LinkedIn|Pinterest|Skyblog
+tech|Quel youtubeur français a gravi l'Everest dans le documentaire « Kaizen » ?|Inoxtag|Squeezie|Cyprien|Norman
+tech|Quel événement caritatif réunit chaque année des streamers français ?|Le ZEvent|Le Sidaction|Le Téléthon|Les Restos du cœur
+tech|Que signifie « IA » ?|Intelligence artificielle|Internet avancé|Information automatique|Interface animée
+jv|Dans quel jeu en ligne les joueurs créent-ils eux-mêmes des milliers de mini-jeux ?|Roblox|Candy Crush|FIFA|Just Dance
+jv|Quel jeu de danse d'Ubisoft fait bouger toute la famille ?|Just Dance|Guitar Hero|SingStar|Wii Fit
+zik|Dans quel pays est né le raï ?|L'Algérie|La Turquie|Le Mexique|La Grèce
+zik|De quelle île vient le reggae ?|La Jamaïque|Cuba|La Réunion|Madagascar
+zik|Combien de membres compte BTS ?|7|4|5|9
+zik|Quel groupe féminin de K-pop chante « How You Like That » ?|BLACKPINK|TWICE|NewJeans|aespa
+zik|Quelle chanteuse capverdienne était surnommée « la diva aux pieds nus » ?|Cesária Évora|Miriam Makeba|Angélique Kidjo|Celia Cruz
+zik|Qui chantait « Le Petit Bal perdu » ?|Bourvil|Fernandel|Tino Rossi|Maurice Chevalier
+zik|Quel instrument Louis Armstrong jouait-il ?|La trompette|Le saxophone|Le piano|La contrebasse
+zik|Quel chanteur camerounais jouait « Soul Makossa » au saxophone ?|Manu Dibango|Youssou N'Dour|Salif Keïta|Alpha Blondy
+zik|Quelle chanteuse a repris « L'Hymne à l'amour » lors de l'ouverture des Jeux de Paris ?|Céline Dion|Lady Gaga|Aya Nakamura|Juliette Armanet
+zik|Quel musicien de jazz manouche jouait malgré une main blessée ?|Django Reinhardt|Stéphane Grappelli|Sidney Bechet|Miles Davis
+cine|Quelle industrie du cinéma indien est installée à Bombay ?|Bollywood|Nollywood|Cinecittà|Pinewood
+cine|Quel réalisateur japonais a signé « Les Sept Samouraïs » ?|Akira Kurosawa|Hayao Miyazaki|Takeshi Kitano|Yasujirō Ozu
+cine|Qui forme le duo de « La Grande Vadrouille » avec Louis de Funès ?|Bourvil|Fernandel|Jean Gabin|Lino Ventura
+cine|Quel acteur jouait dans « À bout de souffle » et « Le Magnifique » ?|Jean-Paul Belmondo|Alain Delon|Yves Montand|Philippe Noiret
+cine|Quelle réalisatrice a signé « Barbie » en 2023 ?|Greta Gerwig|Sofia Coppola|Justine Triet|Jane Campion
+sport|Quel pays a gagné la Coupe du monde de football 2026 ?|L'Espagne|L'Argentine|La France|L'Angleterre
+sport|Quel cycliste, éternel deuxième, était surnommé « Poupou » ?|Raymond Poulidor|Jacques Anquetil|Bernard Hinault|Louison Bobet
+sport|Quelle joueuse de tennis a gagné 23 tournois du Grand Chelem en simple ?|Serena Williams|Steffi Graf|Amélie Mauresmo|Iga Świątek
+sport|Qu'est-ce que le cécifoot ?|Du football pour joueurs déficients visuels|Du football sur sable|Du football en fauteuil|Du football à cinq en salle
+sport|Quelle gymnaste américaine compte le plus de médailles mondiales ?|Simone Biles|Nadia Comaneci|Sunisa Lee|Larisa Latynina
+hist|Quel homme politique martiniquais et poète a écrit « Cahier d'un retour au pays natal » ?|Aimé Césaire|Frantz Fanon|Édouard Glissant|Gaston Monnerville
+hist|Quelle artiste et résistante née aux États-Unis est entrée au Panthéon en 2021 ?|Joséphine Baker|Lucie Aubrac|Simone Veil|Germaine Tillion
+hist|Quel empereur du Mali est célèbre pour son immense richesse en or ?|Mansa Moussa|Shaka Zulu|Ramsès II|Hannibal
+region|Dans quel océan se trouve La Réunion ?|L'océan Indien|L'océan Atlantique|L'océan Pacifique|L'océan Arctique
+region|Quelle est la préfecture de la Guadeloupe ?|Basse-Terre|Pointe-à-Pitre|Fort-de-France|Cayenne
+region|Comment s'appelle le volcan très actif de La Réunion ?|Le piton de la Fournaise|La montagne Pelée|La Soufrière|Le puy de Dôme
+food|Quel plat vietnamien est un bouillon de nouilles parfumé ?|Le phở|Le ramen|Le bánh mì|Le pad thaï
+food|Quel plat sénégalais mélange riz et poisson ?|Le thiéboudiène|Le mafé|Le yassa|L'attiéké
+food|Quel plat réunionnais épicé se sert avec du riz et des grains ?|Le rougail saucisse|Le colombo|Le poulet boucané|L'accra
+lit|Quel héros de BD belge est créé par André Franquin et enchaîne les gaffes ?|Gaston Lagaffe|Achille Talon|Boule|Ric Hochet
+lit|Quelle autrice iranienne a signé la BD « Persepolis » ?|Marjane Satrapi|Pénélope Bagieu|Claire Bretécher|Riad Sattouf
+lit|Quelle autrice a écrit la saga « Hunger Games » ?|Suzanne Collins|Stephenie Meyer|Veronica Roth|J. K. Rowling
 `;

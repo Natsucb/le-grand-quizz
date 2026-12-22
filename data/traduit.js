@@ -24,7 +24,7 @@ Chanson|Rester en vie|Stayin' Alive|Bee Gees
 Chanson|Libérée du désir|Freed from Desire|Gala
 Chanson|Sept nations armée|Seven Nation Army|The White Stripes
 Chanson|Pluie violette|Purple Rain|Prince
-Chanson|Fou amoureux|Crazy in Love|Beyoncé
+Chanson|Follement amoureuse|Crazy in Love|Beyoncé
 Chanson|Chaque souffle que tu prends|Every Breath You Take|The Police
 Chanson|Doux rêves (sont faits de ça)|Sweet Dreams|Eurythmics
 Chanson|Je survivrai|I Will Survive|Gloria Gaynor
@@ -69,4 +69,14 @@ Jeu vidéo|Grand vol d'auto|Grand Theft Auto|
 Jeu vidéo|Le dernier d'entre nous|The Last of Us|
 Jeu vidéo|Traversée d'animaux|Animal Crossing|
 Jeu vidéo|Combattant de rue|Street Fighter|
+Chanson|Beurre|Butter|BTS
+Chanson|Ne t'inquiète pas, sois heureux|Don't Worry, Be Happy|Bobby McFerrin
+Chanson|Prends la route, Jacques|Hit the Road Jack|Ray Charles
+Chanson|Le rocher de la prison|Jailhouse Rock|Elvis Presley
+Chanson|Dernier Noël|Last Christmas|Wham!
+Chanson|Pas de femme, pas de pleurs|No Woman, No Cry|Bob Marley (en réalité : « Non, femme, ne pleure pas »)
+Chanson|Voici venir le soleil|Here Comes the Sun|Les Beatles
+Film|Chantant sous la pluie|Singin' in the Rain|Chantons sous la pluie
+Film|Emporté avec le vent|Gone with the Wind|Autant en emporte le vent
+Série|La petite maison sur la prairie|Little House on the Prairie|La Petite Maison dans la prairie
 `;

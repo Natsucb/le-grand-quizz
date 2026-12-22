@@ -241,3 +241,29 @@ Jeu vidéo|Crash Bandicoot|Crash Bandicoot Main Theme|Vicarious Visions|x|116133
 Jeu vidéo|Baldur's Gate 3|Down by the River|Borislav Slavov|x|2435633395
 Jeu vidéo|Doom|At Doom's Gate|Mick Gordon|x|3905421501
 Jeu vidéo|Metal Gear Solid 3|Snake Eater|Cynthia Harrell|x|3669791872
+Film|Le Gendarme de Saint-Tropez|Douliou-douliou Saint-Tropez|Geneviève Grad|Douliou douliou Saint-Tropez Geneviève Grad
+Film|Borsalino|Borsalino|Claude Bolling|Borsalino Claude Bolling
+Film|Les Parapluies de Cherbourg|Je ne pourrai jamais vivre sans toi|Michel Legrand|Les parapluies de Cherbourg Michel Legrand
+Film|Le Docteur Jivago|Lara's Theme|Maurice Jarre|Lara's Theme Maurice Jarre|4380627
+Film|Autant en emporte le vent|Tara's Theme|Max Steiner|Tara's Theme Max Steiner
+Film|Le Pont de la rivière Kwaï|Colonel Bogey March|Mitch Miller|Colonel Bogey March Mitch Miller
+Film|Jeux interdits|Romance|Narciso Yepes|Jeux interdits Romance Narciso Yepes
+Film|Zorba le Grec|Zorba's Dance|Mikis Theodorakis|Zorba's Dance Mikis Theodorakis
+Film|Chantons sous la pluie|Singin' in the Rain|Gene Kelly|Singin' in the Rain Gene Kelly
+Film|Love Story|Theme from Love Story|Francis Lai|Love Story Francis Lai
+Film|Le Magicien d'Oz|Over the Rainbow|Judy Garland|Over the Rainbow Judy Garland
+Film|Les Temps modernes|Smile|Charlie Chaplin|Smile Modern Times Charlie Chaplin
+Film|Slumdog Millionaire|Jai Ho|A.R. Rahman|Jai Ho A.R. Rahman
+Film|Maman, j'ai raté l'avion|Somewhere in My Memory|John Williams|Somewhere in My Memory John Williams
+Film|Wicked|Defying Gravity|Cynthia Erivo|Defying Gravity Cynthia Erivo
+Film|Black Panther|All the Stars|Kendrick Lamar|All The Stars Kendrick Lamar SZA
+Film|In the Mood for Love|Yumeji's Theme|Shigeru Umebayashi|Yumeji's Theme Shigeru Umebayashi
+Film|Mamma Mia !|Mamma Mia|Meryl Streep|Mamma Mia Meryl Streep
+Série|Dallas|Dallas|Jerrold Immel|Dallas theme Jerrold Immel|2925644
+Série|Zorro|Zorro|Henry Calvin|Theme from Zorro|2085321387
+Série|La Petite Maison dans la prairie|Little House on the Prairie|David Rose|Little House on the Prairie theme David Rose|10569023
+Série|Chapeau melon et bottes de cuir|The Avengers|Laurie Johnson|The Avengers Laurie Johnson
+Série|Les Mystères de l'Ouest|The Wild Wild West|Richard Markowitz|Wild Wild West theme Richard Markowitz|2405139
+Série|Mercredi|Bloody Mary|Lady Gaga|Bloody Mary Lady Gaga
+Série|La Famille Addams|The Addams Family Theme|Vic Mizzy|Addams Family theme Vic Mizzy
+Dessin animé|L'Île aux enfants|L'Île aux enfants|Casimir|L'île aux enfants Casimir|18002284

@@ -12,14 +12,14 @@ cine|« Au shaker, pas à la cuillère. »|James Bond|007
 cine|« T'as d'beaux yeux, tu sais. »|Le Quai des brumes|Jean Gabin à Michèle Morgan
 cine|« Atmosphère, atmosphère… Est-ce que j'ai une gueule d'atmosphère ? »|Hôtel du Nord|Arletty
 cine|« Les cons, ça ose tout. »|Les Tontons flingueurs|Lino Ventura, dialogue de Michel Audiard
-cine|« C'est cela, oui… »|Le père Noël est une ordure|Pierre Mortez, joué par Thierry Lhermitte
+cine|« C'est cela, oui… »|Le Père Noël est une ordure|Pierre Mortez, joué par Thierry Lhermitte
 cine|« Okayyy ! »|Les Visiteurs|Jacquouille la Fripouille
 cine|« Je sens que je vais conclure. »|Les Bronzés|Jean-Claude Dusse, joué par Michel Blanc
 cine|« Barrez-vous, cons de mimes ! »|La Cité de la peur|Alain Chabat
 cine|« Pas de bras, pas de chocolat. »|Intouchables|Driss, joué par Omar Sy
 cine|« Pourquoi tant de sérieux ? »|The Dark Knight|Le Joker
 cine|« Je vois des gens qui sont morts. »|Sixième Sens|Le jeune Cole
-cine|« Tu veux un whisky ? — Juste un doigt. »|La Cité de la peur|La célèbre scène du whisky
+cine|« Vous voulez un whisky ? — Juste un doigt. »|La Cité de la peur|La célèbre scène du whisky
 cine|« La première règle est : il est interdit d'en parler. »|Fight Club|Tyler Durden
 cine|« Je vais lui faire une offre qu'il ne pourra pas refuser. »|Le Parrain|Don Vito Corleone
 cine|« Moi, quand on m'en fait trop, j'correctionne plus : j'dynamite, j'disperse, j'ventile ! »|Les Tontons flingueurs|Bernard Blier
@@ -78,7 +78,7 @@ serie|« Dis mon nom. »|Breaking Bad|Heisenberg
 serie|« Les amis ne mentent pas. »|Stranger Things|Onze (Eleven)
 disney|« Libérée, délivrée ! »|La Reine des neiges|Elsa
 disney|« Écureuil ! »|Là-haut|Doug le chien
-disney|« Cours, Simba. Cours, et ne reviens jamais. »|Le Roi lion|Scar
+zik|« Je m'présente, je m'appelle Henri. »|Le Chanteur|Daniel Balavoine, en 1978
 disney|« Le grappin ! »|Toy Story|Les petits hommes verts
 marque|« Le contrat de confiance. »|Darty|Slogan
 marque|« Just do it. »|Nike|Slogan
@@ -99,4 +99,10 @@ lit|« Rien ne sert de courir ; il faut partir à point. »|Le Lièvre et la Tor
 lit|« Longtemps, je me suis couché de bonne heure. »|À la recherche du temps perdu|Marcel Proust
 lit|« S'il vous plaît… dessine-moi un mouton ! »|Le Petit Prince|Le petit prince à l'aviateur
 lit|« Mille millions de mille sabords ! »|Tintin|Le capitaine Haddock
+cine|« Puisse le sort vous être favorable ! »|Hunger Games|Effie
+cine|« Tu es un sorcier, Harry. »|Harry Potter à l'école des sorciers|Hagrid
+lit|« Aujourd'hui, maman est morte. »|L'Étranger|Première phrase du roman de Camus
+cine|« Franchement, ma chère, c'est le cadet de mes soucis. »|Autant en emporte le vent|Rhett Butler à Scarlett
+nostal|« Bonne nuit, les petits ! »|Bonne nuit les petits|Nounours et le marchand de sable
+marque|« Parce que je le vaux bien. »|L'Oréal|.
 `;

@@ -20,18 +20,18 @@
 70|Y.M.C.A.|Village People
 70|Highway to Hell|AC/DC
 70|Smoke on the Water|Deep Purple
-70|Superstition|Stevie Wonder
+soul|Superstition|Stevie Wonder
 70|Le Freak|Chic
 60|(I Can't Get No) Satisfaction|The Rolling Stones
-60|Respect|Aretha Franklin
+soul|Respect|Aretha Franklin
 60|Hey Jude|The Beatles
-60|My Girl|The Temptations
+soul|My Girl|The Temptations
 90|Smells Like Teen Spirit|Nirvana
 90|Wannabe|Spice Girls
 90|Wonderwall|Oasis
 90|...Baby One More Time|Britney Spears
 90|I Want It That Way|Backstreet Boys
-90|No Scrubs|TLC
+soul|No Scrubs|TLC
 90|Zombie|The Cranberries
 90|What Is Love|Haddaway
 90|Barbie Girl|Aqua
@@ -54,7 +54,7 @@
 2000|Rehab|Amy Winehouse
 2000|Mr. Brightside|The Killers
 2000|Hung Up|Madonna
-2000|Lose Yourself|Eminem
+rapus|Lose Yourself|Eminem
 2000|Can't Get You Out of My Head|Kylie Minogue
 2010|Rolling in the Deep|Adele
 2010|Shape of You|Ed Sheeran
@@ -63,7 +63,7 @@
 2010|Bad Guy|Billie Eilish
 2010|Someone Like You|Adele
 2010|Somebody That I Used to Know|Gotye
-2010|Gangnam Style|PSY
+kpop|Gangnam Style|PSY
 2010|Despacito|Luis Fonsi
 2010|Shake It Off|Taylor Swift
 2010|Radioactive|Imagine Dragons
@@ -78,7 +78,7 @@
 2020|Beggin'|Måneskin
 2020|Espresso|Sabrina Carpenter
 2020|Birds of a Feather|Billie Eilish
-2020|APT.|ROSÉ
+kpop|APT.|ROSÉ
 electro|One More Time|Daft Punk
 electro|Around the World|Daft Punk
 electro|D.A.N.C.E.|Justice
@@ -91,13 +91,13 @@ fr|Papaoutai|Stromae
 fr|Djadja|Aya Nakamura
 fr|Désenchantée|Mylène Farmer
 fr|Allumer le feu|Johnny Hallyday
-fr|Que je t'aime|Johnny Hallyday
+fr1|Que je t'aime|Johnny Hallyday
 fr|Les lacs du Connemara|Michel Sardou
-fr|Alexandrie Alexandra|Claude François
-fr|Les Champs-Élysées|Joe Dassin
-fr|La vie en rose|Édith Piaf
-fr|Ne me quitte pas|Jacques Brel
-fr|La bohème|Charles Aznavour
+fr1|Alexandrie Alexandra|Claude François
+fr1|Les Champs-Élysées|Joe Dassin
+fr1|La vie en rose|Édith Piaf
+fr1|Ne me quitte pas|Jacques Brel
+fr1|La bohème|Charles Aznavour
 fr|L'aventurier|Indochine
 fr|J'ai demandé à la lune|Indochine
 fr|Un autre monde|Téléphone
@@ -137,7 +137,7 @@ rapfr|La tribu de Dana|Manau
 60|Paint It, Black|The Rolling Stones
 60|Stand by Me|Ben E. King
 60|Twist and Shout|The Beatles
-60|What a Wonderful World|Louis Armstrong
+jazz|What a Wonderful World|Louis Armstrong
 70|Don't Stop 'Til You Get Enough|Michael Jackson
 70|Go Your Own Way|Fleetwood Mac
 70|Rasputin|Boney M.
@@ -150,7 +150,7 @@ rapfr|La tribu de Dana|Manau
 70|Walk on the Wild Side|Lou Reed
 70|Born to Be Alive|Patrick Hernandez
 70|Psycho Killer|Talking Heads
-70|No Woman, No Cry|Bob Marley & The Wailers
+antilles|No Woman, No Cry|Bob Marley & The Wailers
 80|Tainted Love|Soft Cell
 80|Karma Chameleon|Culture Club
 80|Let's Dance|David Bowie
@@ -170,17 +170,17 @@ rapfr|La tribu de Dana|Manau
 90|Torn|Natalie Imbruglia
 90|Everybody (Backstreet's Back)|Backstreet Boys
 90|Livin' la Vida Loca|Ricky Martin
-90|Killing Me Softly With His Song|Fugees
-90|Gangsta's Paradise|Coolio
+soul|Killing Me Softly With His Song|Fugees
+rapus|Gangsta's Paradise|Coolio
 90|Bitter Sweet Symphony|The Verve
 90|Saturday Night|Whigfield
 90|Be My Lover|La Bouche
 90|Coco Jamboo|Mr. President
 90|Don't Speak|No Doubt
-90|All I Want for Christmas Is You|Mariah Carey
+noel|All I Want for Christmas Is You|Mariah Carey
 90|Enjoy the Silence|Depeche Mode
 90|Vogue|Madonna
-90|U Can't Touch This|MC Hammer
+rapus|U Can't Touch This|MC Hammer
 2000|Crazy|Gnarls Barkley
 2000|Bring Me to Life|Evanescence
 2000|Complicated|Avril Lavigne
@@ -198,7 +198,7 @@ rapfr|La tribu de Dana|Manau
 2010|Counting Stars|OneRepublic
 2010|Royals|Lorde
 2010|Chandelier|Sia
-2010|Thrift Shop|Macklemore & Ryan Lewis
+rapus|Thrift Shop|Macklemore & Ryan Lewis
 2010|Firework|Katy Perry
 2010|Riptide|Vance Joy
 2010|Cheerleader (Felix Jaehn Remix)|OMI
@@ -258,22 +258,22 @@ ete|Bailando|Enrique Iglesias
 ete|Mambo No. 5|Lou Bega
 ete|Gasolina|Daddy Yankee
 ete|Ai Se Eu Te Pego|Michel Teló
-ete|Yé ké yé ké|Mory Kanté
+afro|Yé ké yé ké|Mory Kanté
 ete|Sarà perché ti amo|Ricchi E Poveri
 ete|L'été indien|Joe Dassin
 fr|Partenaire particulier|Partenaire Particulier
-fr|La groupie du pianiste|Michel Berger
+fr1|La groupie du pianiste|Michel Berger
 fr|Quand la musique est bonne|Jean-Jacques Goldman
 fr|Résiste|France Gall
-fr|Cette année-là|Claude François
-fr|Il est cinq heures, Paris s'éveille|Jacques Dutronc
-fr|La maladie d'amour|Michel Sardou
-fr|Siffler sur la colline|Joe Dassin
+fr1|Cette année-là|Claude François
+fr1|Il est cinq heures, Paris s'éveille|Jacques Dutronc
+fr1|La maladie d'amour|Michel Sardou
+fr1|Siffler sur la colline|Joe Dassin
 fr|Sous le vent|Garou et Céline Dion
 fr|Tomber la chemise|Zebda
 fr|Week-end à Rome|Étienne Daho
 fr|Libertine|Mylène Farmer
-fr|Le Sud|Nino Ferrer
+fr1|Le Sud|Nino Ferrer
 fr|Capitaine abandonné|Gold
 fr|Cœur de loup|Philippe Lafontaine
 fr|Confidence pour confidence|Jean Schultheis
@@ -284,9 +284,9 @@ fr|Tout oublier|Angèle
 fr|Dommage|Bigflo & Oli
 fr|Voilà|Barbara Pravi
 fr|Makeba|Jain
-fr|Tous les garçons et les filles|Françoise Hardy
-fr|Non, je ne regrette rien|Édith Piaf
-fr|La mer|Charles Trenet
+fr1|Tous les garçons et les filles|Françoise Hardy
+fr1|Non, je ne regrette rien|Édith Piaf
+fr1|La mer|Charles Trenet
 fr|Formidable|Stromae
 fr|Ça m'énerve|Helmut Fritz
 fr|New York avec toi|Téléphone
@@ -303,3 +303,198 @@ rapfr|La boulette|Diam's
 rapfr|DKR|Booba
 rapfr|Gravé dans la roche|Sniper
 rapfr|Bella|GIMS
+50|Rock Around the Clock|Bill Haley
+50|Jailhouse Rock|Elvis Presley
+50|Johnny B. Goode|Chuck Berry
+50|Tutti Frutti|Little Richard
+50|That's Amore|Dean Martin
+50|Fly Me to the Moon|Frank Sinatra
+50|Nel blu, dipinto di blu (Volare)|Domenico Modugno
+50|Great Balls of Fire|Jerry Lee Lewis
+50|Diana|Paul Anka
+50|Only You (And You Alone)|The Platters
+50|Hit the Road Jack|Ray Charles
+50|Can't Help Falling in Love|Elvis Presley
+fr1|Les copains d'abord|Georges Brassens
+fr1|L'aigle noir|Barbara
+fr1|Bambino|Dalida
+fr1|Laissez-moi danser|Dalida
+fr1|Et maintenant|Gilbert Bécaud
+fr1|Le poinçonneur des Lilas|Serge Gainsbourg
+fr1|La plus belle pour aller danser|Sylvie Vartan
+fr1|L'école est finie|Sheila
+fr1|Poupée de cire, poupée de son|France Gall
+fr1|Mille colombes|Mireille Mathieu
+fr1|Avec le temps|Léo Ferré
+fr1|Les feuilles mortes|Yves Montand
+fr1|L'oiseau et l'enfant|Marie Myriam
+fr1|Comme d'habitude|Claude François
+fr1|Emmenez-moi|Charles Aznavour
+fr1|Hymne à l'amour|Édith Piaf
+fr1|Y'a d'la joie|Charles Trenet
+fr1|J'ai encore rêvé d'elle|Il était une fois
+fr1|Aline|Christophe
+fr1|Capri c'est fini|Hervé Vilard
+fr1|Santiano|Hugues Aufray
+fr|Je l'aime à mourir|Francis Cabrel
+fr|Andalouse|Kendji Girac
+fr|Avenir|Louane
+fr|Recommence-moi|Santa
+fr|Ceux qu'on était|Pierre Garnier
+fr|Mon amour|Slimane
+rapfr|La kiffance|Naps
+rapfr|Fade up|ZEG P
+rapfr|Tonton du bled|113
+rapfr|J'pète les plombs|Disiz
+rapfr|Suavemente|Soolking
+rapus|Still D.R.E.|Dr. Dre
+rapus|California Love|2Pac
+rapus|Juicy|The Notorious B.I.G.
+rapus|In Da Club|50 Cent
+rapus|HUMBLE.|Kendrick Lamar
+rapus|luther|Kendrick Lamar
+rapus|Hotline Bling|Drake
+rapus|SICKO MODE|Travis Scott
+rapus|Rapper's Delight|The Sugarhill Gang
+rapus|Empire State of Mind|JAY-Z
+rapus|Super Bass|Nicki Minaj
+rapus|Drop It Like It's Hot|Snoop Dogg
+soul|I Got You (I Feel Good)|James Brown
+soul|Ain't No Mountain High Enough|Marvin Gaye
+soul|Let's Stay Together|Al Green
+soul|Ain't No Sunshine|Bill Withers
+soul|Proud Mary|Tina Turner
+soul|No One|Alicia Keys
+soul|Say My Name|Destiny's Child
+soul|Celebration|Kool & The Gang
+soul|(Sittin' On) The Dock of the Bay|Otis Redding
+soul|We Are Family|Sister Sledge
+soul|Kill Bill|SZA
+kpop|Dynamite|BTS
+kpop|Butter|BTS
+kpop|DDU-DU DDU-DU|BLACKPINK
+kpop|How You Like That|BLACKPINK
+kpop|God's Menu|Stray Kids
+kpop|FANCY|TWICE
+kpop|Super Shy|NewJeans
+kpop|Gee|Girls' Generation
+kpop|BANG BANG BANG|BIGBANG
+kpop|LOVE DIVE|IVE
+kpop|Magnetic|ILLIT
+kpop|Supernova|aespa
+kpop|Seven|Jung Kook
+japon|Plastic Love|Mariya Takeuchi
+japon|Lemon|Kenshi Yonezu
+japon|First Love|Hikaru Utada
+japon|Sukiyaki|Kyu Sakamoto
+japon|Gimme Chocolate!!|BABYMETAL
+japon|Bling-Bang-Bang-Born|Creepy Nuts
+japon|Shinunoga E-Wa|Fujii Kaze
+japon|New Genesis|Ado
+japon|Pretender|OFFICIAL HIGE DANDISM
+japon|Mayonaka no Door (Stay With Me)|Miki Matsubara
+japon|NIGHT DANCER|imase
+latino|Oye Como Va|Santana
+latino|Chan Chan|Buena Vista Social Club
+latino|Obsesión|Aventura
+latino|DtMF|Bad Bunny
+latino|Tití Me Preguntó|Bad Bunny
+latino|TQG|KAROL G
+latino|La Camisa Negra|Juanes
+latino|Vivir Mi Vida|Marc Anthony
+latino|The Girl from Ipanema|Stan Getz
+latino|Mas Que Nada|Sergio Mendes
+latino|DESPECHÁ|ROSALÍA
+latino|Bamboléo|Gipsy Kings
+latino|La vida es un carnaval|Celia Cruz
+afro|Pata Pata|Miriam Makeba
+afro|Water|Tyla
+afro|Calm Down|Rema
+afro|Essence|Wizkid
+afro|Last Last|Burna Boy
+afro|7 Seconds|Youssou N'Dour
+afro|Premier gaou|Magic System
+afro|Magic in the Air|Magic System
+afro|Jerusalema|Master KG
+afro|Soul Makossa|Manu Dibango
+afro|Sodade|Cesária Évora
+afro|love nwantiti (ah ah ah)|CKay
+afro|Alane|Wes
+antilles|Zouk la sé sèl médikaman nou ni|Kassav'
+antilles|C'est bon pour le moral|La Compagnie créole
+antilles|Maldòn|Zouk Machine
+antilles|Could You Be Loved|Bob Marley
+antilles|I Can See Clearly Now|Jimmy Cliff
+antilles|Red Red Wine|UB40
+antilles|It Wasn't Me|Shaggy
+antilles|Get Busy|Sean Paul
+antilles|Laisse parler les gens|Jocelyne Labylle
+antilles|Sweat (A La La La La Long)|Inner Circle
+antilles|Le bal masqué|La Compagnie créole
+orient|Didi|Khaled
+orient|Aïcha|Khaled
+orient|C'est la vie|Khaled
+orient|Abdel Kader|Khaled
+orient|Ya Rayah|Rachid Taha
+orient|Nour El Ain|Amr Diab
+orient|Şımarık|Tarkan
+orient|Zina|Babylone
+orient|Nassam Alayna El Hawa|Fairuz
+orient|Enta Omri|Oum Kalthoum|3624936022
+orient|Mundian To Bach Ke|Panjabi MC
+orient|Partir loin|113 et Reda Taliani
+europe|Ti amo|Umberto Tozzi
+europe|Gloria|Umberto Tozzi
+europe|Felicità|Al Bano
+europe|L'italiano|Toto Cutugno
+europe|Con te partirò|Andrea Bocelli
+europe|Azzurro|Adriano Celentano
+europe|99 Luftballons|Nena
+europe|La solitudine|Laura Pausini
+europe|Porque te vas|Jeanette
+europe|Zitti e buoni|Måneskin
+classique|Symphonie n° 5|Ludwig van Beethoven
+classique|Lettre à Élise|Ludwig van Beethoven
+classique|La Marche turque|Wolfgang Amadeus Mozart|66343459
+classique|Une petite musique de nuit|Wolfgang Amadeus Mozart
+classique|Boléro|Maurice Ravel
+classique|Les Quatre Saisons : le Printemps|Antonio Vivaldi|65799570
+classique|La Chevauchée des Walkyries|Richard Wagner|2790412782
+classique|Le Lac des cygnes|Piotr Ilitch Tchaïkovski|63940305
+classique|Casse-Noisette : la Fée Dragée|Piotr Ilitch Tchaïkovski|6989457
+classique|Le Beau Danube bleu|Johann Strauss II|100397928
+classique|Carmen : la Habanera|Georges Bizet|3097248
+classique|Clair de lune|Claude Debussy
+classique|O Fortuna (Carmina Burana)|Carl Orff|965576602
+classique|Nessun dorma|Luciano Pavarotti
+jazz|Take Five|The Dave Brubeck Quartet
+jazz|Feeling Good|Nina Simone
+jazz|My Baby Just Cares for Me|Nina Simone
+jazz|Summertime|Ella Fitzgerald
+jazz|Minor Swing|Django Reinhardt
+jazz|Sing, Sing, Sing|Benny Goodman
+jazz|Petite fleur|Sidney Bechet
+jazz|In the Mood|Glenn Miller
+folk|Jolene|Dolly Parton
+folk|Take Me Home, Country Roads|John Denver
+folk|Ring of Fire|Johnny Cash
+folk|Blowin' in the Wind|Bob Dylan
+folk|The Sound of Silence|Simon & Garfunkel
+folk|A Bar Song (Tipsy)|Shaboozey
+folk|Man! I Feel Like a Woman!|Shania Twain
+folk|Cotton Eye Joe|Rednex
+folk|Tri martolod|Alan Stivell
+folk|I'm Gonna Be (500 Miles)|The Proclaimers
+noel|Petit papa Noël|Tino Rossi
+noel|Last Christmas|Wham!
+noel|Jingle Bell Rock|Bobby Helms
+noel|Rockin' Around the Christmas Tree|Brenda Lee
+noel|Let It Snow! Let It Snow! Let It Snow!|Dean Martin
+noel|White Christmas|Bing Crosby
+noel|Feliz Navidad|José Feliciano
+noel|Happy Xmas (War Is Over)|John Lennon
+noel|Santa Tell Me|Ariana Grande
+noel|It's Beginning to Look a Lot Like Christmas|Michael Bublé
+2020|Ordinary|Alex Warren
+2020|Abracadabra|Lady Gaga
+2020|The Fate of Ophelia|Taylor Swift

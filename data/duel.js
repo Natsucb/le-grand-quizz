@@ -187,7 +187,7 @@ René Coty|1
 Oberkampf|2|C'était un industriel du textile
 Jacques Chirac|1
 Pigalle|2|C'était un sculpteur
-Georges Pompidou|1
+Vincent Auriol|1
 Barbès|2
 # Bière ou village belge ?|Bière|Village seulement|Les deux
 Chimay|3
@@ -247,4 +247,38 @@ La fermeture éclair moderne|2|Années 1910
 La statue de la Liberté|1|1886
 Le Tour de France|2|1903
 Le téléphone|1|1876
+# Vartan, Dion ou Farmer ?|Sylvie Vartan|Céline Dion|Mylène Farmer
+La Plus Belle pour aller danser|1
+Pour que tu m'aimes encore|2
+Libertine|3
+Comme un garçon|1
+S'il suffisait d'aimer|2
+Sans contrefaçon|3
+On ne change pas|2
+Désenchantée|3
+Je chante pour Swanee|1
+D'amour ou d'amitié|2
+# Plat d'Asie, d'Afrique ou d'Amérique ?|Asie|Afrique|Amérique
+Le bibimbap|1|Corée
+Le mafé|2|Afrique de l'Ouest
+Le ceviche|3|Pérou
+Le thiéboudiène|2|Sénégal
+Le phở|1|Viêt Nam
+La feijoada|3|Brésil
+L'attiéké|2|Côte d'Ivoire
+Les gyoza|1|Japon
+Les empanadas|3|Argentine, Chili…
+La pastilla|2|Maroc
+# Mot de jeune ou mot de grand-père ?|Mot de jeune|Mot de grand-père|Ça n'existe pas
+Crush|1|Une personne qui nous plaît
+Bath|2|Super, chouette
+Cringe|1|Gênant
+Épatant|2|Formidable
+Yéyé|2|Le style musical des années 60
+Ghoster|1|Ne plus donner de nouvelles
+Une guimbarde|2|Une vieille voiture
+Splouche|3|Mot inventé
+Glurpiner|3|Mot inventé
+Un bourre-pif|2|Un coup de poing sur le nez
+Le bif|1|L'argent
 `;

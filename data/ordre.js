@@ -66,4 +66,12 @@ sport|Du plus petit au plus grand terrain|Table de ping-pong|Ring de boxe|Terrai
 food|Du plus court au plus long temps de cuisson|Œuf à la coque|Œuf dur|Poulet rôti|Bœuf bourguignon
 lit|Du plus ancien au plus récent livre|Don Quichotte|Les Misérables|Le Petit Prince|Harry Potter|1605, 1862, 1943, 1997
 jv|Zelda, du plus ancien au plus récent|Link's Awakening|Ocarina of Time|The Wind Waker|Breath of the Wild|1993, 1998, 2002, 2017
+monde|Du nombre d'habitants le plus petit au plus grand|Tunisie|Maroc|Nigeria|Chine|Environ 12, 37, plus de 220 et 1 400 millions
+fete|Dans l'ordre de l'année civile|Épiphanie|Chandeleur|Fête nationale française|Halloween|6 janvier, 2 février, 14 juillet, 31 octobre
+nostal|Du plus ancien au plus récent|Édith Piaf chante « La Vie en rose »|Premier homme sur la Lune|Arrivée de la gauche au pouvoir avec Mitterrand|Passage à l'euro en pièces et billets|1946, 1969, 1981, 2002
+nostal|Voitures, de la plus ancienne à la plus récente|Citroën 2 CV|Citroën DS|Renault 5|Renault Twingo|1948, 1955, 1972, 1993
+zik|Naissance, du plus âgé au plus jeune|Édith Piaf|Johnny Hallyday|Jean-Jacques Goldman|Angèle|1915, 1943, 1951, 1995
+zik|Du plus ancien au plus récent|Rock Around the Clock|Stayin' Alive|Wannabe|Gangnam Style|1954, 1977, 1996, 2012
+hist|Luttes et libertés, dans l'ordre|Abolition définitive de l'esclavage en France|Premier vote des Françaises|Loi Veil|Mariage pour tous|1848, 1945, 1975, 2013
+tech|Du plus ancien au plus récent|Radio|Télévision en couleur|Téléphone portable|Tablette tactile iPad|L'iPad date de 2010
 `;

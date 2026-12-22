@@ -46,7 +46,7 @@ sport|Combien pèse un ballon de football officiel, au maximum ?|450|grammes
 sport|Quelle est la hauteur d'un panier de basket ?|305|centimètres
 sport|À quelle hauteur Renaud Lavillenie a-t-il battu le record du monde de saut à la perche en 2014 ?|616|centimètres
 sport|Quelle est la longueur d'un terrain de tennis ?|2377|centimètres|23,77 m.
-food|Combien de fromages français bénéficient d'une AOP ?|46|fromages
+food|En 2024, combien de fromages français bénéficiaient d'une AOP ?|46|fromages
 food|Combien de calories dans 100 g de Nutella, environ ?|539|kcal
 food|À quelle température l'eau bout-elle au sommet de l'Everest, environ ?|70|°C
 jv|Combien de cases compte un plateau de Tetris classique ?|200|cases|10 × 20.
@@ -85,4 +85,17 @@ sport|Combien mesure le record du monde du saut en longueur, établi en 1991 par
 food|Combien de baguettes mange-t-on en France chaque seconde, d'après les boulangers ?|320|baguettes
 nat|À quelle vitesse court un guépard en pointe, environ ?|110|km/h
 nat|Quel âge a fêté en 2022 Jonathan, la plus vieille tortue du monde ?|190|ans
+monde|Combien de pays compte le continent africain, d'après l'ONU ?|54|pays
+monde|Combien de lettres compte l'alphabet arabe ?|28|lettres
+monde|Combien de caractères de base compte l'alphabet hiragana japonais ?|46|caractères
+fete|Combien de grains de raisin mange-t-on en Espagne aux douze coups de minuit, au Nouvel An ?|12|grains
+fete|Combien de cases a un calendrier de l'Avent classique ?|24|cases
+nostal|Combien de francs valait un euro, à l'arrondi habituel ?|6.56|francs|6,55957 exactement.
+nostal|En quelle année la Citroën 2 CV a-t-elle été présentée au public ?|1948|
+nostal|En quelle année a commencé la deuxième chaîne de télévision française ?|1964|
+zik|En quelle année Édith Piaf enregistre-t-elle « Non, je ne regrette rien » ?|1960|
+zik|En quelle année BTS a-t-il débuté ?|2013|
+tech|En quelle année YouTube a-t-il été créé ?|2005|
+hist|En quelle année les Françaises ont-elles obtenu le droit de vote ?|1944|
+hist|En quelle année Mandela est-il sorti de prison ?|1990|
 `;

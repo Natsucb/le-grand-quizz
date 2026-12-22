@@ -54,7 +54,7 @@ serie|Le premier épisode des « Simpson » date des années 1980.|V|Décembre 1
 serie|« Game of Thrones » compte dix saisons.|F|Il y en a huit.
 serie|Dans « Friends », Phoebe a une sœur jumelle.|V|Ursula, jouée elle aussi par Lisa Kudrow.
 zik|Les Beatles sont originaires de Londres.|F|De Liverpool.
-zik|Mozart a écrit un canon intitulé « Lèche-moi le cul ».|V|« Leck mich im Arsch », K. 231.
+zik|Mozart a écrit un canon au titre franchement grossier.|V|« Leck mich im Arsch », K. 231 : à traduire selon l'assemblée !
 zik|Jimi Hendrix jouait avec une guitare de droitier retournée.|V|Il était gaucher.
 zik|Freddie Mercury est né à Londres.|F|Il est né à Zanzibar.
 zik|Le groupe Metallica a joué en Antarctique.|V|En 2013 : il a joué sur les sept continents.
@@ -126,4 +126,26 @@ sport|Un marathonien olympique de 1912 a terminé sa course en 1967.|V|Le Japona
 tech|Le premier « bug » informatique noté dans un carnet était un vrai insecte.|V|Un papillon de nuit, dans un calculateur, en 1947.
 lang|« Anticonstitutionnellement » compte 25 lettres.|V|C'est l'un des plus longs mots du dictionnaire.
 lang|Le mot « avocat » a la même origine pour le fruit et le métier.|F|Le fruit vient du nahuatl, le métier du latin.
+monde|En Bulgarie, hocher la tête de haut en bas peut vouloir dire non.|V|Le geste y est traditionnellement inversé.
+monde|Le bubble tea a été inventé à Taïwan.|V|Dans les années 1980.
+monde|On parle français dans plus de vingt pays où il est langue officielle.|V|Il est langue officielle, seul ou avec d'autres, dans plus de 25 pays.
+monde|Il existe plus de 300 langues parlées en Papouasie-Nouvelle-Guinée.|V|On en compte même plus de 800.
+fete|Le sapin de Noël décoré est une tradition née en Provence.|F|Elle vient d'Alsace et du monde germanique.
+fete|Au Japon, beaucoup de familles mangent du poulet frit de fast-food à Noël.|V|Une campagne de publicité des années 1970 a lancé la mode.
+fete|Le Père Noël est rouge parce que Coca-Cola a inventé cette couleur.|F|On le voyait déjà en rouge avant ; la publicité a surtout popularisé cette image.
+fete|Le Nouvel An chinois tombe chaque année le 1er février.|F|La date change : entre le 21 janvier et le 20 février environ.
+fete|En Australie, Noël tombe en plein été.|V|Certains le fêtent à la plage.
+nostal|La télévision française est passée à la couleur en 1967.|V|Le 1er octobre, sur la deuxième chaîne.
+nostal|En France, une femme mariée devait avoir l'accord de son mari pour travailler jusqu'en 1965.|V|La loi du 13 juillet 1965 y a mis fin.
+nostal|L'horloge parlante a existé en France jusqu'en 2022.|V|Elle s'est arrêtée le 1er juillet 2022, après 89 ans de service.
+zik|Le clip de « Gangnam Style » a été le premier à atteindre un milliard de vues sur YouTube.|V|En décembre 2012.
+zik|Édith Piaf mesurait moins d'un mètre cinquante.|V|Environ 1,47 m, d'où son surnom de « Môme ».
+zik|Bob Marley est né à Londres.|F|Il est né en Jamaïque, à Nine Mile.
+sport|L'escalade est devenue une épreuve olympique à Tokyo.|V|Elle est entrée au programme des Jeux de 2020, disputés en 2021.
+sport|Les femmes participent aux Jeux olympiques depuis 1896.|F|Elles y sont admises à partir de 1900, à Paris.
+region|La plus longue frontière terrestre de la France est avec le Brésil.|V|Environ 730 km, en Guyane.
+region|Il existe des crocodiles ou caïmans à l'état sauvage en France.|V|Des caïmans vivent en Guyane.
+food|Les frites sont servies dans certaines recettes de tajine.|V|C'est courant dans plusieurs familles du Maghreb.
+tech|Le premier programme informatique publié est attribué à une femme.|V|Ada Lovelace, en 1843.
+sport|Raymond Poulidor n'a jamais porté le maillot jaune du Tour de France.|V|Malgré huit podiums à Paris.
 `;

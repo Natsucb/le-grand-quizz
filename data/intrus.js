@@ -67,4 +67,16 @@ jv|Quel jeu n'est pas un jeu de course ?|Fire Emblem|Gran Turismo|F-Zero|Forza H
 geo|Quel pays n'est pas une île ?|Le Qatar|Madagascar|L'Islande|Cuba|Le Qatar est une presqu'île : il touche l'Arabie saoudite.
 hist|Qui n'était pas une reine de France ?|Cléopâtre|Catherine de Médicis|Anne d'Autriche|Marie-Antoinette|Elle régnait sur l'Égypte.
 lang|Quel nom est féminin ?|Octave|Pétale|Haltère|Tentacule|On dit « une octave », mais « un pétale », « un haltère » et « un tentacule ».
+monde|Laquelle n'est pas une danse ?|Le sitar|Le flamenco|La salsa|La samba|Le sitar est un instrument indien à cordes.
+monde|Quel pays n'est pas en Afrique ?|Le Suriname|Le Bénin|Le Mozambique|Le Botswana|Le Suriname est en Amérique du Sud.
+fete|Quelle fête n'est pas juive ?|Diwali|Hanouka|Pessah|Kippour|Diwali est surtout une fête hindoue.
+fete|Lequel n'est pas un renne du Père Noël ?|Flocon|Tornade|Comète|Éclair|Les autres traduisent des noms de rennes du poème d'origine.
+zik|Quel groupe n'est pas coréen ?|BABYMETAL|BTS|TWICE|Stray Kids|BABYMETAL est japonais.
+zik|Qui n'est pas un chanteur yéyé ?|Georges Brassens|Claude François|Sheila|Richard Anthony|Brassens est un auteur-compositeur à la guitare et à la pipe.
+nostal|Laquelle n'est pas une voiture des Trente Glorieuses ?|La Twingo|La Dauphine|La DS|La 2 CV|La Twingo date de 1993.
+food|Quel plat n'est pas asiatique ?|Le ceviche|Le bibimbap|Le pad thaï|Les gyoza|Le ceviche vient du Pérou.
+tech|Lequel n'est pas un réseau social ?|Excel|TikTok|Snapchat|Instagram|Excel est un tableur.
+sport|Laquelle n'est pas une championne de tennis ?|Laure Manaudou|Amélie Mauresmo|Marion Bartoli|Serena Williams|Laure Manaudou est nageuse.
+region|Laquelle n'est pas une île française ?|L'île Maurice|Mayotte|Marie-Galante|Moorea|Maurice est indépendante depuis 1968.
+cine|Lequel n'a pas joué avec Louis de Funès ?|Omar Sy|Bourvil|Coluche|Jean Marais|Louis de Funès est mort en 1983.
 `;

@@ -60,4 +60,20 @@ marque|RENAULT|Une marque
 marque|NINTENDO|Une marque
 hist|NAPOLÉON|Un personnage historique
 hist|CLÉOPÂTRE|Un personnage historique
+monde|SÉNÉGAL|Un pays
+monde|ALGÉRIE|Un pays
+monde|VIETNAM|Un pays
+monde|KIMONO|Un vêtement
+food|COUSCOUS|Ça se mange
+food|SAMOUSSA|Ça se mange
+fete|GUIRLANDE|Pour les fêtes
+fete|RÉVEILLON|Pour les fêtes
+fete|TRAÎNEAU|Pour les fêtes
+zik|REGGAE|Un style de musique
+zik|DJEMBÉ|Un instrument
+zik|TAMBOUR|Un instrument
+region|MARTINIQUE|Une île
+region|GUADELOUPE|Un lieu en France
+tech|MANETTE|Un objet
+nostal|MINITEL|Un objet d'autrefois
 `;

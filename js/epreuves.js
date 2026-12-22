@@ -91,23 +91,24 @@ const buzzer = {
     buzzer.prep(R, H);
   },
   prep(R, H) { R.res = []; R.hors = []; R.main = null; R.nb = 1; R.etape = 'ouvert'; R.son = false; const x = R.items[R.i]; if (x.m) H.extrait('charger', x.m); H.ouvrir(); },
-  scene(R, t) {
+  scene(R, t, H) {
     const x = R.items[R.i], rev = R.etape === 'reveal', s = { lab: x.lab, q: x.q, emo: x.emo, ch: x.ch, mot: x.mot, puces: x.puces, gros: !!x.puces };
     if (x.ind) s.ind = x.ind.slice(0, R.nb);
     if (x.ind && !rev) s.info = `${pl(6 - R.nb, 'point')} en jeu`;
     if (x.m) s.disque = { on: R.son, cov: rev ? x.m.c : null };
     if (rev) { s.rep = x.rep; s.note = x.note; s.res = R.res; if (x.ch) s.bon = x.ch.indexOf(x.rep); }
     s.main = R.etape === 'main' ? R.main : null;
-    if (t) { if (!x.ind && !x.ch && !x.emo && !x.voir) delete s.q; s.in = rev ? { k: 'attente', t: '' } : { k: 'buzz', main: R.main, ouvert: R.etape === 'ouvert', hors: R.hors.includes(t), ch: x.ch }; }
+    if (t) { if (!x.ind && !x.ch && !x.emo && !x.voir && !(H.texte() && x.q)) delete s.q; s.in = rev ? { k: 'attente', t: '' } : { k: 'buzz', main: R.main, ouvert: R.etape === 'ouvert', hors: R.hors.includes(t), ch: x.ch }; }
     return s;
   },
   mj(R, H) {
     const x = R.items[R.i], o = { sec: h(x.rep), note: x.note, btns: [], plus: '' };
-    if (x.m) o.plus += `<div class="mj-ligne">${R.son ? '<button data-a="pause" class="b moyen">Pause</button>' : `<button data-a="jouer" class="b moyen go">${R.etape === 'reveal' ? 'Écouter la suite' : 'Lancer l’extrait'}</button>`}<button data-a="debut" class="b moyen">Reprendre au début</button></div>`;
+    if (x.m && (R.son || R.etape === 'reveal')) o.plus += `<div class="mj-ligne">${R.son ? '<button data-a="pause" class="b moyen">Pause</button>' : `<button data-a="jouer" class="b moyen go">${R.etape === 'reveal' ? 'Écouter la suite' : 'Lancer l’extrait'}</button>`}<button data-a="debut" class="b moyen">Reprendre au début</button></div>`;
     if (R.etape === 'ouvert') {
       if (x.ind && R.nb < 5) o.btns.push(B('indice', 'Indice suivant', 'go', 'plus'));
-      o.btns.push(B('reveler', 'Personne ne trouve', x.ind && R.nb < 5 ? '' : 'go', 'eye'));
-      o.plus += `<div class="mj-ligne"><span>Donner la main</span>${H.eq().filter(e => !R.hors.includes(e.id)).map(e => H.puceEq(e, 'donner', e.id, '')).join('')}</div>`;
+      if (x.m && !R.son) o.btns.push(B('jouer', 'Lancer l’extrait', 'go', 'play'));
+      o.btns.push(B('reveler', 'Personne ne trouve', '', 'eye'));
+      o.plus += `<div class="mj-ligne"><span>Main levée ?</span>${H.eq().filter(e => !R.hors.includes(e.id)).map(e => H.puceEq(e, 'donner', e.id, '')).join('')}</div>`;
     }
     if (R.etape === 'main') {
       if (R.k === 'btm') o.btns = [B('faux', 'Faux', 'no', 'no'), B('juste', 'Titre', 'ok', '', '1:Titre'), B('juste', 'Artiste', 'ok', '', '1:Artiste'), B('juste', 'Les deux +3', 'ok', 'ok', '3:Titre et artiste')];
@@ -187,9 +188,9 @@ const echelle = {
   prep(R, H) { R.res = []; R.etape = 'theme'; R.niv = 0; const l = H.tirer('echelle', 2, false, R.pris); R.th = l.map(x => x.q); R.hors = []; R.main = null; },
   g: R => BANQUES.echelle.find(x => x.q === R.choisi),
   scene(R, t, H) {
-    const e = R.items[R.i], n = H.team(e)?.n || '', moi = t === e, s = { tour: e, lab: `À vous, ${n}` };
-    if (R.etape === 'theme') { s.q = 'Quel thème choisissez-vous ?'; s.puces = R.th.map(x => [x, 0]); if (moi) { delete s.puces; s.in = { k: 'liste', l: R.th }; } }
-    if (R.etape === 'niveau') { s.big = R.choisi; s.info = 'De 1 à 10, quel échelon tentez-vous ?'; if (moi) s.in = { k: 'niveau' }; }
+    const e = R.items[R.i], n = H.team(e)?.n || '', moi = t === e, s = { tour: e, lab: moi ? 'À vous !' : `Au tour de ${n}` };
+    if (R.etape === 'theme') { s.q = moi ? 'Quel thème choisissez-vous ?' : 'Quel thème choisir ?'; s.puces = R.th.map(x => [x, 0]); if (moi) { delete s.puces; s.in = { k: 'liste', l: R.th }; } }
+    if (R.etape === 'niveau') { s.big = R.choisi; s.info = '1 : facile. 10 : très difficile. L’échelon choisi rapporte autant de points.'; if (moi) s.in = { k: 'niveau' }; }
     if (R.etape === 'question' || R.etape === 'ouvert' || R.etape === 'main' || R.etape === 'reveal') { s.lab = `${R.choisi}, échelon ${R.niv}`; s.q = echelle.g(R).l[R.niv - 1][0]; }
     if (R.etape === 'ouvert' || R.etape === 'main') { s.tour = null; s.main = R.main; if (!R.main) s.info = `À reprendre au buzzer pour ${pl(vol(R), 'point')}`; if (t) s.in = { k: 'buzz', main: R.main, ouvert: R.etape === 'ouvert', hors: R.hors.includes(t) }; }
     if (R.etape === 'reveal') { s.rep = echelle.g(R).l[R.niv - 1][1]; s.res = R.res; }
@@ -202,7 +203,7 @@ const echelle = {
     if (R.etape === 'niveau') o.plus = `<div class="echelons">${Array.from({ length: 10 }, (_, i) => `<button data-a="niveau" data-v="${i + 1}">${i + 1}</button>`).join('')}</div>`;
     if (q) o.sec = h(q[1]);
     if (R.etape === 'question') o.btns = [B('faux', 'Faux', 'no', 'no'), B('juste', `Juste +${R.niv}`, 'ok', 'ok')];
-    if (R.etape === 'ouvert') { o.btns = [B('reveler', 'Personne ne reprend', 'go', 'eye')]; o.plus = `<div class="mj-ligne"><span>Donner la main</span>${H.eq().filter(e => !R.hors.includes(e.id)).map(e => H.puceEq(e, 'donner', e.id, '')).join('')}</div>`; }
+    if (R.etape === 'ouvert') { o.btns = [B('reveler', 'Personne ne reprend', 'go', 'eye')]; o.plus = `<div class="mj-ligne"><span>Main levée ?</span>${H.eq().filter(e => !R.hors.includes(e.id)).map(e => H.puceEq(e, 'donner', e.id, '')).join('')}</div>`; }
     if (R.etape === 'main') o.btns = [B('faux', 'Faux', 'no', 'no'), B('juste', `Juste +${vol(R)}`, 'ok', 'ok')];
     if (R.etape === 'reveal') o.btns = [suiteTour(R, H)];
     return o;
@@ -228,7 +229,7 @@ const cartes = {
   prep(R, H) { R.res = []; R.etape = 'pret'; R.nb = 0; R.faits = []; R.cartes = H.tirer(R.k, 14, false); R.c = 0; },
   scene(R, t, H) {
     const e = R.items[R.i], n = H.team(e)?.n || '', moi = t === e, s = { tour: e, lab: `${CARTES[R.k][0]} : ${n}` };
-    if (R.etape === 'pret') { s.q = moi ? 'Donnez ce téléphone à celui qui fait deviner' : `${n}, à vous !`; s.info = CARTES[R.k][1]; if (moi) s.in = { k: 'pret' }; }
+    if (R.etape === 'pret') { s.q = moi ? 'Donnez ce téléphone à la personne qui fait deviner' : `${n}, à vous !`; s.info = CARTES[R.k][1]; if (moi) s.in = { k: 'pret' }; }
     if (R.etape === 'jeu') { s.big = String(R.nb); s.info = R.nb > 1 ? 'mots trouvés' : 'mot trouvé'; if (moi) { delete s.big; delete s.info; s.in = { k: R.k === 'gribouille' ? 'dessin' : 'carte', carte: R.cartes[R.c], c: R.c, nb: R.nb }; } }
     if (R.etape === 'fin') { s.big = String(R.nb); s.info = R.nb > 1 ? 'mots trouvés' : 'mot trouvé'; s.puces = R.faits; }
     if (t && !s.in) s.in = { k: 'attente', t: '' };
@@ -393,6 +394,22 @@ export function carton(R, H, id) {
   const m = EPREUVES[R.k].m; if (!m.buzz || !['ouvert', 'main'].includes(R.etape) || R.main === id || R.hors.includes(id)) return;
   R.hors.push(id); if (R.etape === 'ouvert' && H.eq().every(e => R.hors.includes(e.id))) m.act(R, H, 'reveler');
 }
+/** Ce que le maître du jeu doit faire maintenant, en une phrase. */
+export function aFaire(R, H) {
+  const m = EPREUVES[R.k].m, t = R.etape, x = R.items[R.i], n = H.team(t === 'main' ? R.main : m === encheres ? R.eq : x)?.n || 'l’équipe';
+  if (t === 'main') return `Écoutez la réponse de ${n}, puis touchez Juste ou Faux.`;
+  if (t === 'reveal' || t === 'fin') return 'Les points sont comptés. Passez à la suite quand vous voulez.';
+  if (m === choix) return { mise: 'Annoncez le sujet. Les équipes misent, puis révélez la question.', lire: x.img ? 'Montrez l’image, puis lancez les réponses.' : 'Lisez la question à voix haute, puis lancez les réponses.', ouvert: 'Attendez les réponses sur les téléphones. Tout s’arrête à la fin du temps.' }[t];
+  if (m === buzzer) return x.m ? (R.son ? 'Écoutez : la musique s’arrête dès qu’une équipe buzze.' : 'Montez le son et lancez l’extrait.') : x.ind ? 'Lisez l’indice. Si personne ne buzze, donnez le suivant.' : x.emo || x.mot || x.puces ? 'Laissez chercher et attendez qu’une équipe buzze.' : 'Lisez à voix haute et attendez qu’une équipe buzze.';
+  if (m === saisie) return t === 'lire' ? 'Lisez la question à voix haute, puis lancez les réponses.' : 'Attendez les réponses sur les téléphones. Tout s’arrête à la fin du temps.';
+  if (m === echelle) return { theme: `${n} choisit un des deux thèmes, sur son téléphone ou ici.`, niveau: `${n} choisit un échelon, sur son téléphone ou ici.`, question: `Lisez la question. Seule ${n} répond.`, ouvert: 'Raté ! Attendez qu’une autre équipe buzze.' }[t];
+  if (m === cartes) return t === 'pret' ? `Une personne de ${n} fait deviner. Lancez quand elle est prête.` : 'Touchez « Trouvé » à chaque bonne réponse, ici ou sur le téléphone de l’équipe.';
+  if (m === rafale) return t === 'pret' ? `${n} se prépare. Vous lirez les questions très vite.` : 'Lisez, jugez, enchaînez !';
+  if (m === encheres) return { annonce: 'Lisez le sujet. Chaque équipe tape son offre en secret.', offres: `Vérifiez l’enchère, puis lancez le temps pour ${n}.`, jeu: `Touchez chaque bonne réponse citée par ${n}.` }[t];
+  if (m === bac) return { lettre: 'Lisez les catégories, puis tirez la lettre.', jeu: 'Les équipes écrivent. Ramassez les copies quand tout le monde a fini.', ramasse: 'Les copies arrivent…', corrige: 'Touchez une réponse pour l’accepter ou la refuser.' }[t];
+  if (m === marathon) return { pret: `Une personne de ${n} joue seule. Commencez la lecture.`, lecture: 'Lisez la question. On ne répond pas encore !', reponse: 'Écoutez les réponses dans l’ordre et jugez-les une par une.' }[t];
+  return '';
+}
 /* ---------- Catalogue ----------  n : quantité par défaut ; u : unité ; m : minutes par unité ; tour : multiplié par le nombre d'équipes */
 const E = (nom, m, coul, court, regle, n, u, min, tour) => ({ nom, m, coul, court, regle: [...regle, m === buzzer ? 'On buzze d’abord, on parle ensuite.' : m === encheres ? 'Pendant ce temps, les autres se taisent.' : tour ? 'Une seule équipe parle, les autres se taisent.' : 'Tout se joue en silence, sur le téléphone.'], n, u, min, tour });
 export const EPREUVES = {
@@ -401,7 +418,7 @@ export const EPREUVES = {
   echelle: E('L’Échelle', echelle, 'vert', 'Choisissez votre difficulté, de 1 à 10', ['À tour de rôle, choisissez un thème puis un échelon de 1 à 10.', 'Plus c’est haut, plus c’est dur.', 'Échelon réussi : autant de points. Raté : les autres buzzent pour la moitié.'], 2, 'tours', 1.2, true),
   duel: E('L’un, l’autre ou les deux ?', buzzer, 'rose', 'Trois réponses possibles, un seul réflexe', ['Une proposition, trois réponses possibles.', 'Buzzez, puis tranchez.', '1 point par bonne réponse.'], 2, 'séries', 2.5),
   vf: E('Vrai ou Fou', choix, 'orange', 'Des affirmations improbables', ['Vrai, ou complètement fou ?', 'Toutes les équipes répondent sur leur téléphone.', '2 points par bonne réponse.'], 8, 'affirmations', .5),
-  btm: E('Blind Test Musique', buzzer, 'violet', 'Des tubes de 1960 à aujourd’hui', ['Écoutez, buzzez, la musique s’arrête.', 'Titre : 1 point. Artiste : 1 point.', 'Les deux : 3 points.'], 10, 'extraits', .7),
+  btm: E('Blind Test Musique', buzzer, 'violet', 'De Trenet à la K-pop, tous les styles et toutes les époques', ['Écoutez, buzzez, la musique s’arrête.', 'Titre : 1 point. Artiste : 1 point.', 'Les deux : 3 points.'], 10, 'extraits', .7),
   bte: E('Blind Test Écran', buzzer, 'rouge', 'Films, séries, Disney, animes, jeux vidéo', ['Une musique de film, de jeu vidéo, de série, de Disney ou d’anime.', 'Donnez l’œuvre, pas le titre du morceau.', '2 points par bonne réponse.'], 10, 'extraits', .7),
   nombre: E('Au Pif', saisie, 'turquoise', 'Au plus près du bon nombre', ['Chaque équipe tape son estimation.', 'La plus proche gagne 3 points, la suivante 1.', 'Pile le bon nombre : 5 points.'], 6, 'questions', .9),
   indices: E('Qui suis-je ?', buzzer, 'bleu', 'Cinq indices, du plus flou au plus clair', ['Les indices tombent un par un.', 'Buzzez dès que vous avez trouvé.', 'De 5 points au premier indice à 1 point au dernier.'], 5, 'énigmes', 1.3),
@@ -429,9 +446,10 @@ export const EPREUVES = {
 };
 export const duree = (k, n, nbEq) => { const e = EPREUVES[k]; return e.min * n * (e.tour ? Math.max(2, nbEq) : 1) + 1; };
 export const FORMULES = {
-  express: { nom: 'Express', liste: [['qcm', 5], ['buzz', 6], ['btm', 6], ['vf', 5], ['marathon', 1]] },
-  classique: { nom: 'Classique', liste: [['qcm', 6], ['echelle', 2], ['btm', 8], ['duel', 2], ['nombre', 4], ['bte', 8], ['mime', 1], ['buzz', 8], ['marathon', 1]] },
-  marathon: { nom: 'Grande soirée', liste: [['qcm', 8], ['echelle', 2], ['btm', 10], ['duel', 2], ['emoji', 8], ['interdit', 1], ['nombre', 5], ['bte', 10], ['ordre', 4], ['traduit', 8], ['encheres', 3], ['indices', 5], ['bac', 2], ['pari', 5], ['rafale', 1], ['marathon', 1]] },
-  lettres: { nom: 'Mots et méninges', liste: [['phrase', 8], ['voyelles', 8], ['plusmoins', 6], ['commun', 6], ['interdit', 1], ['anagrammes', 6], ['traduit', 8], ['ordre', 4], ['marathon', 1]] },
-  musique: { nom: 'Musique et écran', liste: [['btm', 10], ['emoji', 8], ['fredonne', 1], ['bte', 12], ['repliques', 8], ['btm', 10]] }
+  famille: { nom: 'En famille', pour: 'Pour toutes les générations, de 15 à 80 ans : un peu de tout, sans se presser.', liste: [['qcm', 6], ['btm', 8], ['phrase', 5], ['gribouille', 1], ['vf', 5], ['bte', 6], ['echelle', 1], ['nombre', 4], ['emoji', 5], ['marathon', 1]] },
+  express: { nom: 'Express', pour: 'Une petite demi-heure pour découvrir le jeu.', liste: [['qcm', 5], ['buzz', 6], ['btm', 6], ['vf', 5], ['marathon', 1]] },
+  classique: { nom: 'Classique', pour: 'Culture, musique et mime : la soirée type.', liste: [['qcm', 6], ['echelle', 2], ['btm', 8], ['duel', 2], ['nombre', 4], ['bte', 8], ['mime', 1], ['buzz', 8], ['marathon', 1]] },
+  marathon: { nom: 'Grande soirée', pour: 'Le grand jeu, avec presque tout.', liste: [['qcm', 8], ['echelle', 2], ['btm', 10], ['duel', 2], ['emoji', 8], ['interdit', 1], ['nombre', 5], ['bte', 10], ['ordre', 4], ['traduit', 8], ['encheres', 3], ['indices', 5], ['bac', 2], ['pari', 5], ['rafale', 1], ['marathon', 1]] },
+  lettres: { nom: 'Mots et méninges', pour: 'Proverbes, lettres et logique.', liste: [['phrase', 8], ['voyelles', 8], ['plusmoins', 6], ['commun', 6], ['interdit', 1], ['anagrammes', 6], ['traduit', 8], ['ordre', 4], ['marathon', 1]] },
+  musique: { nom: 'Musique et écran', pour: 'Blind tests, répliques et emojis.', liste: [['btm', 10], ['emoji', 8], ['fredonne', 1], ['bte', 12], ['repliques', 8], ['btm', 10]] }
 };

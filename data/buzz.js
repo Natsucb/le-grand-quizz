@@ -247,4 +247,71 @@ food|Quel fromage chypriote couine sous la dent quand on le grille ?|Le halloumi
 nat|Quel champignon mortel est l'ennemi numéro un des cueilleurs ?|L'amanite phalloïde
 nat|Quel mammifère marin a une longue défense torsadée ?|Le narval
 nat|Quel animal peut dormir debout et courir le tiercé ?|Le cheval
+monde|Quel sport de combat pratiquent des lutteurs géants en ceinture, au Japon ?|Le sumo
+monde|Quel vêtement les hommes portent-ils traditionnellement en Écosse ?|Le kilt
+monde|Quelle danse andalouse se joue avec guitare et claquements de mains ?|Le flamenco
+monde|Quel thé offre-t-on en signe d'hospitalité au Maroc ?|Le thé à la menthe
+monde|Quel art martial brésilien ressemble à une danse ?|La capoeira
+monde|Quel bain de vapeur est une institution en Finlande ?|Le sauna
+monde|Quel monument de marbre blanc un empereur a-t-il fait construire pour son épouse, en Inde ?|Le Taj Mahal
+monde|Quelle cité inca se visite dans les montagnes du Pérou ?|Le Machu Picchu
+monde|Quel est le pays d'Afrique le plus peuplé ?|Le Nigeria
+fete|Quel mois de jeûne est sacré pour les musulmans ?|Le ramadan
+fete|Quelle fête juive dure huit jours autour d'un chandelier ?|Hanouka
+fete|Dans quelle ville brésilienne a lieu le carnaval le plus célèbre du monde ?|Rio de Janeiro
+fete|Que cache-t-on dans la galette des Rois ?|Une fève
+fete|Quelle plante suspend-on pour s'embrasser au Nouvel An ?|Le gui
+fete|Quel calendrier s'ouvre case par case jusqu'à Noël ?|Le calendrier de l'Avent
+fete|Quel animal tire le traîneau du Père Noël ?|Le renne
+fete|Quelle danse rituelle fait onduler plusieurs personnes sous un long costume, au Nouvel An chinois ?|La danse du dragon
+fete|Quelle ville alsacienne se dit « capitale de Noël » ?|Strasbourg
+nostal|Quelle voiture populaire de Renault, sortie en 1961, porte un simple chiffre ?|La 4L
+nostal|Quel dinosaure orange vivait sur « L'Île aux enfants » ?|Casimir
+nostal|Quel petit ours en peluche venait endormir les enfants avec du sable à la télé ?|Nounours
+nostal|Quel disque de vinyle ne contenait qu'une chanson par face ?|Le 45 tours
+nostal|Que glissait-on dans un encrier pour écrire à l'école ?|Un porte-plume
+nostal|Quel appareil à disque ou à touches trônait dans l'entrée avant le portable ?|Le téléphone fixe
+nostal|Quel blog à étoiles tenaient les ados vers 2005 ?|Le Skyblog
+tech|Quel robot conversationnel d'OpenAI s'est fait connaître fin 2022 ?|ChatGPT
+tech|Quelle application sert à revendre ses vêtements d'occasion ?|Vinted
+tech|Quel mot anglais désigne une personne qui diffuse ses parties en direct ?|Un streamer (ou une streameuse)
+zik|Quel chanteur algérien est surnommé le roi du raï ?|Khaled
+zik|Quel Jamaïcain chante « No Woman, No Cry » ?|Bob Marley
+zik|Quel groupe de K-pop appelle ses fans « ARMY » ?|BTS
+zik|Quel groupe ivoirien chante « Magic in the Air » ?|Magic System
+zik|Quelle chanteuse franco-malienne a chanté avec la Garde républicaine en 2024 ?|Aya Nakamura
+zik|Quelle chanteuse née au Caire interprète « Gigi l'amoroso » ?|Dalida
+zik|Quel compositeur sourd a écrit la « Neuvième Symphonie » ?|Beethoven
+zik|Quelle voix d'homme d'opéra est la plus grave ?|La basse
+zik|Quel crooner aux yeux bleus chante « New York, New York » ?|Frank Sinatra
+zik|Quel King du rock habitait Graceland ?|Elvis Presley
+cine|Quel petit moustachu à chapeau melon et canne joue dans « Les Temps modernes » ?|Charlie Chaplin
+cine|Quelle actrice française est l'héroïne de « Et Dieu… créa la femme » ?|Brigitte Bardot
+cine|Quel acteur français jouait le Guépard aux côtés de Claudia Cardinale ?|Alain Delon
+cine|Quelle poupée devient l'héroïne d'un film avec Margot Robbie ?|Barbie
+cine|Quel champion de kung-fu joue dans « Opération Dragon » ?|Bruce Lee
+serie|Quel justicier masqué signe d'un Z à la pointe de l'épée ?|Zorro
+serie|Quelle famille de pionniers comprend Charles, Caroline, Marie et Laura ?|Les Ingalls
+serie|Quel commissaire à la pipe est né sous la plume de Simenon ?|Maigret
+sport|Quel roi du football brésilien a gagné trois Coupes du monde ?|Pelé
+sport|Quel nom porte l'épreuve olympique réservée aux athlètes en situation de handicap ?|Les Jeux paralympiques
+sport|Quel basketteur français de plus de 2,20 m joue à San Antonio ?|Victor Wembanyama
+sport|Dans quel sport s'illustre la Française Clarisse Agbégnénou ?|Le judo
+hist|Quel leader indien prônait la non-violence ?|Gandhi
+hist|Quelle femme noire a refusé de céder sa place dans un bus en 1955 ?|Rosa Parks
+hist|Quelle aviatrice américaine a traversé seule l'Atlantique en 1932 ?|Amelia Earhart
+hist|Quel mois de 1968 est resté célèbre en France ?|Mai
+region|Sur quelle île se trouve Fort-de-France ?|La Martinique
+region|Quelle île française du Pacifique est célèbre pour son lagon et ses bungalows ?|Bora-Bora
+food|Quelle purée de pois chiches mange-t-on au Liban ?|Le houmous
+food|Quels petits beignets antillais prépare-t-on à la morue ?|Les accras
+food|Quel plat marocain porte le nom de son récipient en terre cuite ?|Le tajine
+food|Quelle galette de maïs entoure les tacos au Mexique ?|La tortilla
+food|Quelle boisson asiatique contient des perles de tapioca ?|Le bubble tea
+food|Comment s'appelle la soupe de nouilles japonaise la plus célèbre ?|Les ramen
+jv|Dans quel jeu construit-on tout avec des blocs carrés ?|Minecraft
+jv|Dans quel jeu mobile aligne-t-on des bonbons ?|Candy Crush
+art|Quelle peintre mexicaine a fait de nombreux autoportraits avec des fleurs dans les cheveux ?|Frida Kahlo
+art|Quel artiste japonais a gravé « La Grande Vague de Kanagawa » ?|Hokusai
+art|Quel artiste de rue anonyme a vu une de ses œuvres se déchiqueter en pleine vente ?|Banksy
 `;

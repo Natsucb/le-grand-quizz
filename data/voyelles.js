@@ -59,5 +59,23 @@ marque|Louis Vuitton|Une marque
 nostal|Tamagotchi|Un jouet
 nostal|Le Club Dorothée|Une émission
 sport|Tennis de table|Un sport
-sport|Natation synchronisée|Un sport
+sport|Natation artistique|Un sport
+cine|Les Aventures de Rabbi Jacob|Un film
+cine|Parasite|Un film
+cine|Le Gendarme de Saint-Tropez|Un film
+serie|La Petite Maison dans la prairie|Une série
+zik|Miriam Makeba|Une chanteuse
+zik|Tous les garçons et les filles|Une chanson
+zik|Gangnam Style|Une chanson
+zik|Charles Aznavour|Un chanteur
+monde|Côte d'Ivoire|Un pays
+monde|Corée du Sud|Un pays
+region|La Réunion|Un lieu en France
+food|Poulet yassa|Un plat
+food|Rouleaux de printemps|Un plat
+food|Tajine aux pruneaux|Un plat
+fete|Calendrier de l'Avent|Pour les fêtes
+fete|Jour de l'An|Pour les fêtes
+tech|Intelligence artificielle|En informatique
+nostal|La Piste aux étoiles|Une émission
 `;

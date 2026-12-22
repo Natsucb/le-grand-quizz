@@ -55,4 +55,14 @@ jv|Quel jeu est sorti en premier ?|Tetris|Super Mario Bros.|1984 contre 1985.
 tech|Qu'est-ce qui est arrivé en premier ?|L'e-mail|Le Web|Le premier e-mail date de 1971, le Web de 1989.
 tech|Quelle invention est la plus ancienne ?|Le fax|Le téléphone|Un ancêtre du fax a été breveté en 1843, le téléphone en 1876.
 sci|Qu'est-ce qui est le plus dense ?|L'or|Le plomb|19,3 contre 11,3 grammes par cm³.
+monde|Quel pays compte le plus d'habitants ?|Le Nigeria|La France|Plus de 220 millions contre environ 69.
+monde|Quel continent compte le plus de pays ?|L'Afrique|L'Asie|54 pays contre un peu moins de 50.
+fete|Quelle fête arrive en premier dans l'année ?|La Chandeleur|La Saint-Valentin|Le 2 février contre le 14.
+nostal|Quelle voiture est la plus ancienne ?|La 2 CV|La Renault 4L|1948 contre 1961.
+nostal|Quel jeu télévisé est le plus ancien ?|Le Jeu des mille euros|Questions pour un champion|1958 à la radio, sous un autre nom, contre 1988 à la télévision.
+zik|Quelle chanson est la plus ancienne ?|La Mer, de Charles Trenet|Ne me quitte pas, de Jacques Brel|1946 contre 1959.
+zik|Qui est né en premier ?|Dalida|Johnny Hallyday|1933 contre 1943.
+zik|Quel groupe a débuté en premier ?|BTS|BLACKPINK|2013 contre 2016.
+tech|Quelle application est la plus ancienne ?|WhatsApp|Snapchat|2009 contre 2011.
+sport|Qui a gagné le plus de Coupes du monde de football ?|Le Brésil|L'Allemagne|Cinq contre quatre.
 `;

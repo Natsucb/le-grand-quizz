@@ -105,7 +105,7 @@ Quelle est la capitale du Kenya ?|Nairobi
 Combien d'heures dans deux jours ?|48
 Quel acteur joue dans « Mission impossible » ?|Tom Cruise
 Quel animal se transforme à partir d'une chenille ?|Le papillon
-Quelle planète a les plus beaux anneaux ?|Saturne
+Quelle planète est surnommée la planète bleue ?|La Terre
 Quel sport pratiquait Rafael Nadal ?|Le tennis
 Que porte la statue de la Liberté dans sa main droite ?|Une torche
 # Le wagon gourmand
@@ -135,4 +135,31 @@ Qui danse avec des zombies dans « Thriller » ?|Michael Jackson
 Sur quoi vole une sorcière ?|Un balai
 Quel métal tue les loups-garous ?|L'argent
 Qui a écrit « Ça » ?|Stephen King
+# Le wagon des fêtes
+Quel arbre décore-t-on à Noël ?|Le sapin
+Combien de jours compte le mois de décembre ?|31
+Quel oiseau farci sert-on souvent à Noël ?|La dinde
+De quelle couleur est la barbe du Père Noël ?|Blanche
+Quel fruit offre-t-on souvent avec le chocolat à Noël ?|La clémentine
+Quel mois fête-t-on la musique ?|Juin
+Que lance-t-on au carnaval, en petits papiers ronds ?|Des confettis
+À quelle heure se souhaite-t-on la bonne année ?|Minuit
+# Le wagon du monde
+Dans quel pays mange-t-on des tacos ?|Le Mexique
+Quel pays a une feuille d'érable sur son drapeau ?|Le Canada
+Quelle langue parle-t-on en Autriche ?|L'allemand
+Dans quel pays se trouve Tokyo ?|Le Japon
+Quel animal est le symbole de l'Australie ?|Le kangourou
+De quel pays vient le fado ?|Le Portugal
+Dans quel pays se trouve la Grande Muraille ?|La Chine
+Sur quel continent se trouve le Pérou ?|L'Amérique du Sud
+# Le wagon des générations
+Quel appareil faisait tourner les vinyles ?|Un tourne-disque (platine)
+Quel réseau social a une note de musique pour logo ?|TikTok
+Prénom du chanteur Trenet ?|Charles
+Quel plombier est la star de Nintendo ?|Mario
+Quelle monnaie a remplacé le franc ?|L'euro
+Que veut dire « OK » avec le pouce levé ?|D'accord
+Quel jeu de boules joue-t-on à l'ombre des platanes ?|La pétanque
+Quel appareil sert à téléphoner et à faire des photos ?|Le smartphone
 `;

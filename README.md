@@ -8,12 +8,26 @@ On joue tous dans la même pièce ; le site sert de support.
 ## Lancer une partie
 
 1. **Maître du jeu** : ouvrez le site sur l'iPad (ou un ordinateur) et touchez « Maître du jeu ». Un code et un QR code s'affichent.
-2. **Équipes** : un téléphone par équipe scanne le QR code, puis choisit un nom, une couleur et un son de buzzer. De 2 à 8 équipes. Une équipe sans téléphone peut être ajoutée à la main.
+2. **Équipes** : un premier téléphone par équipe scanne le QR code et touche « Créer une équipe » (nom, couleur, son de buzzer). De 2 à 8 équipes. Une équipe sans téléphone peut être ajoutée à la main.
+   **Grande équipe ?** Les autres joueurs scannent le même code et touchent « Rejoindre une équipe » : jusqu'à dix téléphones par équipe, chacun avec son buzzer. Le premier qui buzze donne la main à son équipe, et son prénom s'affiche.
 3. **TV (facultatif)** : sur l'ordinateur relié à la télé, ouvrez le site, choisissez « Écran TV », entrez le code et cliquez une fois sur la page pour autoriser le son.
-4. Choisissez une formule (Express, Classique, Grande soirée, Mots et méninges, Musique et écran) ou composez votre programme, puis « Lancer la partie ».
+4. Choisissez une formule (En famille, Express, Classique, Grande soirée, Mots et méninges, Musique et écran) ou composez votre programme, puis « Lancer la partie ».
 
 Les réponses ne s'affichent que chez le maître du jeu, jusqu'à ce qu'il les révèle.
 Les points se corrigent à tout moment avec les boutons − et + sous chaque équipe.
+
+Une ligne « À faire » indique au maître du jeu quoi lire et quoi attendre à chaque étape. Le bouton « Comment jouer » résume tout.
+
+### Plusieurs téléphones dans une équipe
+
+Le premier téléphone est le **téléphone principal** : lui seul envoie les réponses écrites et affiche les cartes secrètes (mime, dessin, mots interdits), pour que les coéquipiers ne voient pas la réponse. Les autres servent de buzzers. Si le téléphone principal s'éteint, un coéquipier peut prendre le relais d'un geste. On peut rejoindre une équipe en cours de partie.
+
+### Pour toutes les générations
+
+- La formule **« En famille »** est réglée par défaut, avec un temps de réponse « Tranquille » (une fois et demie plus long). « Normal » et « Rapide » se choisissent au salon ou dans les réglages.
+- Le blind test musique pioche à tour de rôle dans cinq familles : classiques, années tubes, aujourd'hui, tour du monde et fêtes. Chaque style peut être retiré dans les réglages.
+- Les chants de Noël sont activés du 25 novembre au 6 janvier ; le reste de l'année, on peut les remettre dans les réglages.
+- Les questions au buzzer s'affichent aussi sur les téléphones (réglage « Buzzer seul » pour les masquer).
 
 ### Une seule voix à la fois
 

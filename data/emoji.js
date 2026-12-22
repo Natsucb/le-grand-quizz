@@ -132,4 +132,26 @@ disney|😀😢😡🤢😱🧠|Vice-versa|Film
 lang|🐱➡️👄🤧|Avoir un chat dans la gorge|Expression
 lang|😵⬇️🍎🍎🍎|Tomber dans les pommes|Expression
 lang|🐺⬜👀🗣️|Être connu comme le loup blanc|Expression
+fete|🎅🦌🛷🌃|Petit papa Noël|Chanson
+cine|👮‍♂️🏖️🇫🇷🌞|Le Gendarme de Saint-Tropez|Film
+cine|👗🎀💖🏠|Barbie|Film
+cine|🎭🎶👻🏛️🌹|Le Fantôme de l'Opéra|Film
+cine|🧙‍♀️💚🧹👠|Wicked|Film
+cine|👳‍♂️❓💰🏆|Slumdog Millionaire|Film
+cine|🏠🏚️🇰🇷🍑🪨|Parasite|Film
+serie|⚔️Ⓩ🐎🌙|Zorro|Série
+serie|🏠🌾👨‍👩‍👧‍👧🐴|La Petite Maison dans la prairie|Série
+disney|🎎🐉⚔️🇨🇳|Mulan|Film
+disney|🏠🦋🇨🇴🕯️|Encanto|Film
+zik|🌊🎻🇫🇷|La Mer|Chanson
+zik|🦅⚫|L'Aigle noir|Chanson
+zik|🧈🎶🕺|Butter|Chanson
+zik|🔴🔴🍷🎶|Red Red Wine|Chanson
+anime|👁️🖐️👻🏙️🎓|Jujutsu Kaisen|Anime
+jv|🚌🪂🔫🏆|Fortnite|Jeu vidéo
+lang|🍰🍒|La cerise sur le gâteau|Expression
+lang|🌙🌝⏰😴❌|Passer une nuit blanche|Expression
+lang|🐂💪|Fort comme un bœuf|Expression
+lit|👸🟢🛏️🛏️🛏️|La Princesse au petit pois|Conte
+lit|🧒🍞🪨🌲👹|Le Petit Poucet|Conte
 `;

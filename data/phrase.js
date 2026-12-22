@@ -58,4 +58,18 @@ lit|Tire la chevillette…|et la bobinette cherra
 lit|Miroir, mon beau miroir, dis-moi…|qui est la plus belle
 lit|Anne, ma sœur Anne…|ne vois-tu rien venir ?
 nostal|Am stram gram, pic et pic…|et colégram
+lang|Les bons comptes…|font les bons amis
+lang|Vouloir…|c'est pouvoir
+lang|Comme on fait son lit…|on se couche
+lang|Rira bien…|qui rira le dernier
+lang|Ventre affamé…|n'a pas d'oreilles
+lang|Pas de nouvelles…|bonnes nouvelles
+fete|Mon beau sapin…|roi des forêts
+fete|Petit papa Noël, quand tu descendras du ciel…|avec des jouets par milliers
+fete|Vive le vent, vive le vent…|vive le vent d'hiver
+marque|Dubo, Dubon…|Dubonnet
+marque|Ticket chic…|ticket choc
+marque|Dop, dop, dop…|adoptez Dop
+zik|Non, rien de rien…|non, je ne regrette rien
+zik|Ne me quitte pas…|il faut oublier
 `;

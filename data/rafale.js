@@ -93,7 +93,7 @@ Durée d'un match de foot ?|90 minutes
 Nombre de jours en juin ?|30
 Nombre de jours en août ?|31
 Nombre de saisons ?|Quatre
-Nombre de continents sur les anneaux olympiques ?|Cinq
+Nombre d'anneaux sur le drapeau olympique ?|Cinq
 Nombre de cordes d'une guitare classique ?|Six
 Nombre de doigts de la main de Mickey ?|Quatre
 Nombre de mousquetaires, avec d'Artagnan ?|Quatre
@@ -177,7 +177,7 @@ Ville de Notre-Dame-de-la-Garde ?|Marseille
 Ville du Capitole et de la violette ?|Toulouse
 Ville des Machines de l'île ?|Nantes
 Ville où l'on remet la Palme d'or ?|Cannes
-Plat de Pâques, en chocolat ?|L'œuf
+Que cherche-t-on dans le jardin à Pâques ?|Des œufs en chocolat
 Galette du 6 janvier : que cherche-t-on dedans ?|La fève
 Marque à la pomme ?|Apple
 Marque aux trois bandes ?|Adidas
@@ -277,4 +277,31 @@ Lettre après M ?|N
 Troisième mois de l'année ?|Mars
 Fête du 1er novembre ?|La Toussaint
 Couleur du maillot du leader du Tour de France ?|Jaune
+Monnaie du Japon ?|Le yen
+Capitale du Sénégal ?|Dakar
+Capitale de l'Algérie ?|Alger
+Pays de la samba ?|Le Brésil
+Pays des kangourous ?|L'Australie
+Fête du 14 février ?|La Saint-Valentin
+Que s'offre-t-on le 1er mai ?|Du muguet
+Date de la fête de la musique ?|Le 21 juin
+Prénom de la chanteuse Hardy ?|Françoise
+Prénom de l'acteur Belmondo ?|Jean-Paul
+Prénom de la chanteuse Farmer ?|Mylène
+Prénom de Gainsbourg ?|Serge
+Prénom de la rappeuse et chanteuse Nakamura ?|Aya
+Prénom du footballeur Mbappé ?|Kylian
+Combien de cordes a un violon ?|Quatre
+Combien de zéros dans un million ?|Six
+Métier de celui qui répare les chaussures ?|Cordonnier
+Le contraire de « ancien » ?|Moderne (ou récent)
+Mammifère qui porte ses petits dans une poche ?|Le kangourou
+Oiseau de nuit de Harry Potter ?|La chouette (Hedwige)
+Couleur de la casquette de Mario ?|Rouge
+Le héros à la crinière dans « Le Roi lion », fils de Mufasa ?|Simba
+Quel objet sert à se protéger du soleil sur le nez ?|Des lunettes de soleil
+Avec quoi mange-t-on des sushis ?|Des baguettes
+Quelle ville a l'Opéra en forme de voiles blanches ?|Sydney
+Que fait-on en appuyant sur « Ctrl + Z » ?|On annule
+Qui apporte les cadeaux en Italie le 6 janvier, sur un balai ?|La Befana
 `;

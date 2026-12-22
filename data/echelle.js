@@ -429,4 +429,70 @@ Quel Français a gagné Roland-Garros en 1983 ?|Yannick Noah
 Quelle Française a gagné Wimbledon en 2013 ?|Marion Bartoli
 Quel score affiche-t-on quand les deux joueurs sont à 40 ?|Égalité
 Quelle Française a gagné Roland-Garros en 2000 ?|Mary Pierce
+# Noël et les fêtes|fete
+Que met-on au pied du sapin ?|Les cadeaux
+Quel dessert de Noël a la forme d'un morceau de bois ?|La bûche
+De quelle couleur est le nez du renne Rudolphe ?|Rouge
+Quel jour fête-t-on l'Épiphanie ?|Le 6 janvier
+Qui chantait « Petit papa Noël » en 1946 ?|Tino Rossi
+Dans quel film un enfant est-il oublié à la maison à Noël ?|Maman, j'ai raté l'avion
+Comment s'appellent les trois Rois mages ? Citez-en deux.|Melchior, Gaspard et Balthazar
+Quel écrivain a créé Scrooge et « Un chant de Noël » ?|Charles Dickens
+Dans quel pays se trouve Rovaniemi, le « village officiel » du Père Noël ?|La Finlande
+Quel saint, fêté le 6 décembre, a inspiré le Père Noël ?|Saint Nicolas
+# Cuisines du monde|food
+De quel pays vient le hamburger tel qu'on le connaît ?|Les États-Unis
+Dans quel pays mange-t-on des sushis à l'origine ?|Le Japon
+Quelle graine de blé broyée sert à faire le couscous ?|La semoule
+Quel poisson ou fruit de mer trouve-t-on souvent dans la paella, dans sa coquille ?|La moule (ou la crevette)
+Quel légume écrasé est la base du guacamole ?|L'avocat
+De quel pays vient la paella ?|L'Espagne
+Quelle épice jaune colore le curry ?|Le curcuma
+Avec quoi prépare-t-on les falafels ?|Des pois chiches (ou des fèves)
+De quel pays vient le plat pimenté appelé rendang ?|L'Indonésie
+Quelle céréale d'Afrique de l'Est sert à faire la galette injera ?|Le teff
+# La chanson française|zik
+Qui chante « Que je t'aime » ?|Johnny Hallyday
+Qui chante « Alexandrie Alexandra » ?|Claude François
+Quel Belge chante « Papaoutai » ?|Stromae
+Qui chante « La Bohème » ?|Charles Aznavour
+Quel chanteur sétois a écrit « Les Copains d'abord » ?|Georges Brassens
+Qui chante « L'Aigle noir » ?|Barbara
+Quel chanteur au bandana rouge chante « Mistral gagnant » ?|Renaud
+Avec quelle chanson France Gall gagne-t-elle l'Eurovision ?|Poupée de cire, poupée de son
+Qui a écrit « Le Métèque » ?|Georges Moustaki
+Quel poète a écrit « Les Feuilles mortes » ?|Jacques Prévert
+# K-pop et Asie|zik
+Que signifie le K de K-pop ?|Korean (coréen)
+Qui chante « Gangnam Style » ?|PSY
+Quel groupe de sept garçons chante « Dynamite » ?|BTS
+Combien de filles compte BLACKPINK ?|Quatre
+Avec quelle star américaine Rosé chante-t-elle « APT. » ?|Bruno Mars
+Comment appelle-t-on la pop japonaise ?|La J-pop
+Quel quartier chic de Séoul a donné son nom à un tube ?|Gangnam
+Quel membre de BTS chante « Seven » en solo ?|Jung Kook
+Comment appelle-t-on les séries coréennes ?|Les K-dramas
+Quel est l'objet lumineux que les fans agitent en concert ?|Le lightstick
+# L'Afrique|geo
+Quel désert couvre le nord du continent ?|Le Sahara
+Dans quel pays se trouvent les pyramides de Gizeh ?|L'Égypte
+Quel grand fleuve traverse Le Caire ?|Le Nil
+Quelle est la capitale du Maroc ?|Rabat
+Dans quel pays se trouve Abidjan ?|La Côte d'Ivoire
+Quelle grande île se trouve face au Mozambique ?|Madagascar
+Dans quel pays se trouve la réserve du Masai Mara ?|Le Kenya
+Quelles chutes séparent la Zambie du Zimbabwe ?|Les chutes Victoria
+Quelle est la capitale de l'Éthiopie ?|Addis-Abeba
+Quel petit royaume est entièrement entouré par l'Afrique du Sud ?|Le Lesotho
+# Internet et réseaux sociaux|tech
+Quel réseau a pour logo un petit fantôme ?|Snapchat
+Quel symbole précède un mot-clé sur les réseaux ?|Le dièse (croisillon, hashtag)
+Quel milliardaire a racheté Twitter en 2022 ?|Elon Musk
+Comment appelle-t-on une courte vidéo verticale sur YouTube ?|Un Short
+Comment appelle-t-on un message frauduleux qui imite votre banque ?|Le hameçonnage (phishing)
+Quel animal mécanique célèbre s'affiche hors connexion dans Chrome ?|Un dinosaure
+De quel pays vient l'entreprise qui a créé TikTok ?|La Chine
+Que signifie « LOL » ?|Laughing out loud (mort de rire)
+Que veut dire « www » ?|World Wide Web
+Quel Britannique a inventé le Web ?|Tim Berners-Lee
 `;

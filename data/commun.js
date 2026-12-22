@@ -54,4 +54,18 @@ quot|Trèfle;Pique;Carreau;Cœur|Les enseignes des cartes à jouer|
 nat|Persan;Siamois;Bengal;Maine coon|Des races de chats|
 nat|Chêne;Hêtre;Bouleau;Platane|Des arbres|
 nat|Guépard;Léopard;Girafe;Dalmatien|Des animaux tachetés|
+monde|Dakar;Abidjan;Alger;Bamako|Des villes d'Afrique|
+monde|Kimono;Sari;Boubou;Kilt|Des vêtements traditionnels|
+monde|Yen;Dirham;Peso;Roupie|Des monnaies|
+fete|Aïd;Pâques;Hanouka;Diwali|Des fêtes religieuses|
+fete|Tornade;Danseur;Comète;Cupidon|Les rennes du Père Noël|
+zik|Djembé;Bongo;Darbouka;Tambourin|Des percussions|
+zik|Sheila;Sylvie Vartan;Françoise Hardy;France Gall|Des chanteuses des années yéyé|
+zik|Raï;Zouk;Salsa;K-pop|Des genres musicaux|
+zik|RM;Jin;Suga;Jimin|Des membres de BTS|
+food|Nem;Samoussa;Accra;Brick|Des bouchées frites|
+nostal|Dauphine;Coccinelle;Mini;4L|Des voitures d'autrefois|
+nostal|Guy Lux;Léon Zitrone;Michel Drucker;Jacques Martin|Des présentateurs de télévision|
+tech|Squeezie;Inoxtag;Cyprien;Michou|Des youtubeurs français|
+hist|Joséphine Baker;Simone Veil;Marie Curie;Victor Hugo|Ils reposent ou sont honorés au Panthéon|
 `;

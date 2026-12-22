@@ -3,7 +3,7 @@ export default `
 Tour Eiffel|Paris;monument;fer;haute
 Raclette|fromage;fondre;patates;hiver
 Belle-mère|mari;femme;famille;mère
-Tinder|rencontre;application;swiper;match
+Speed dating|rencontre;célibataire;minutes;couple
 Croissant|boulangerie;beurre;petit-déjeuner;lune
 Karaoké|chanter;micro;paroles;Japon
 Coup de soleil|rouge;plage;crème;brûler
@@ -46,7 +46,7 @@ Pétanque|boule;cochonnet;sud;jouer
 Coiffeur|cheveux;couper;ciseaux;salon
 Doudou|enfant;dormir;peluche;perdre
 Ascenseur|monter;étage;bouton;escalier
-Gueule de bois|alcool;soirée;lendemain;tête
+Bûche de Noël|gâteau;dessert;décembre;roulé
 Chaussette|pied;chaussure;paire;trou
 Bunker|guerre;béton;abri;mur
 Influenceur|Instagram;abonné;réseau;produit
@@ -130,4 +130,28 @@ Labyrinthe|perdre;sortie;Minotaure;chemin
 Boomerang|lancer;revenir;Australie;bois
 Sosie|ressembler;célèbre;identique;visage
 Bricolage|marteau;perceuse;réparer;magasin
+Couscous|semoule;Maroc;légumes;merguez
+K-pop|Corée;musique;danse;groupe
+Bollywood|Inde;film;danse;cinéma
+Raï|Algérie;musique;Khaled;chanson
+Manga|Japon;lire;BD;dessin
+Ramadan|jeûne;manger;mois;musulman
+Carnaval|déguisement;Rio;confettis;défilé
+Sumo|Japon;gros;lutte;combat
+Sapin de Noël|arbre;boules;guirlande;décembre
+Calendrier de l'Avent|chocolat;case;décembre;Noël
+Solex|vélo;moteur;pédale;ancien
+Tourne-disque|vinyle;musique;aiguille;platine
+Téléphone à cadran|appeler;numéro;ancien;tourner
+TikTok|vidéo;application;danse;réseau
+Streamer|Twitch;direct;jeu;vidéo
+Emoji|smiley;message;visage;téléphone
+Bubble tea|perles;boisson;thé;paille
+Mot de passe|code;secret;ordinateur;connexion
+Grand-mère|vieille;famille;mamie;petits-enfants
+Accordéon|instrument;bal;musette;soufflet
+Tricot|laine;aiguille;pull;grand-mère
+Papillote|chocolat;Noël;Lyon;emballage
+Tajine|Maroc;plat;terre;légumes
+Zouk|Antilles;danse;musique;Kassav'
 `;

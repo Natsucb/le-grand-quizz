@@ -70,4 +70,14 @@ food|Le chocolat|Quel pays est le premier producteur mondial de cacao ?|La Côte
 nat|Les chats|Comment appelle-t-on un chat sans poils originaire du Canada ?|Le sphynx|Le siamois|Le persan|Le maine coon
 cine|Les Oscars des acteurs|Quel Français a gagné l'Oscar du meilleur acteur en 2012 ?|Jean Dujardin|Omar Sy|Vincent Cassel|Gérard Depardieu
 tech|L'intelligence artificielle|Qui a battu Garry Kasparov aux échecs en 1997 ?|Deep Blue|AlphaGo|Watson|Siri
+monde|Les mots du monde|Que veut dire « arigatō » en japonais ?|Merci|Bonjour|Au revoir|Pardon
+monde|Les monnaies|Quelle est la monnaie du Maroc ?|Le dirham|Le dinar|La livre|Le franc CFA
+fete|Les fêtes du monde|Quel pays fête la Saint-Patrick le 17 mars ?|L'Irlande|L'Écosse|La Norvège|Le Canada
+nostal|La télé d'autrefois|Qui présentait « Apostrophes » ?|Bernard Pivot|Michel Drucker|Guy Lux|Léon Zitrone
+nostal|Les yéyés|Qui chantait « Tous les garçons et les filles » ?|Françoise Hardy|Sylvie Vartan|Sheila|France Gall
+zik|La K-pop|Dans quelle langue sont chantés la plupart des tubes de K-pop ?|Le coréen|Le japonais|Le mandarin|Le thaï
+zik|La musique classique|Qui a composé « Les Quatre Saisons » ?|Vivaldi|Mozart|Chopin|Verdi
+tech|Les réseaux sociaux|Que veut dire « DM » ?|Message privé (direct message)|Données mobiles|Deuxième mention|Date maximum
+sport|Le sport féminin|Dans quel sport les Françaises ont-elles été championnes olympiques à Tokyo ?|Le handball|Le football|Le volley|Le rugby à XV
+region|L'outre-mer|Quelle est la spécialité épicée des Antilles à base de viande ou de poisson ?|Le colombo|Le cassoulet|Le rougail|Le poke bowl
 `;

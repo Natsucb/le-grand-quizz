@@ -63,4 +63,18 @@ cine|Indiana Jones|On m'a donné le nom d'un chien|J'enseigne à l'université|J
 lit|Harry Potter|Je suis né un 31 juillet|J'ai dormi dans un placard|Je parle aux serpents|Je vis des aventures avec Ron et Hermione|J'ai une cicatrice en forme d'éclair
 nat|Le dauphin|Je dors avec une moitié du cerveau|Je respire par le dessus de la tête|Je m'oriente grâce aux échos|J'ai un célèbre sourire|Je suis un mammifère marin qui saute
 food|Le croissant|Mon ancêtre est autrichien|On me trempe souvent|J'ai plusieurs couches|Je sème des miettes partout|Je suis en forme de lune et plein de beurre
+hist|Joséphine Baker|Je suis née dans le Missouri|J'ai adopté douze enfants, ma « tribu arc-en-ciel »|J'ai aidé la Résistance|Je repose symboliquement au Panthéon depuis 2021|Je dansais avec une ceinture de bananes
+hist|Gandhi|J'ai été avocat en Afrique du Sud|J'ai marché des centaines de kilomètres pour du sel|Je filais mon propre coton|On m'appelle « Mahatma »|J'ai mené l'Inde à l'indépendance sans violence
+zik|Bob Marley|Je suis mort à 36 ans|J'adorais le football|Mon groupe s'appelait les Wailers|Je portais des dreadlocks|Je suis la légende du reggae
+zik|BTS|Nous avons débuté en 2013|Nous avons parlé à l'ONU|Nos fans s'appellent ARMY|Nous sommes sept garçons|Nous sommes le plus célèbre groupe de K-pop
+zik|Dalida|J'ai été Miss Égypte|Je suis née au Caire|Une place de Montmartre porte mon nom|J'ai chanté « Paroles, paroles » avec Alain Delon|J'ai chanté « Laissez-moi danser »
+zik|Charles Aznavour|Mes parents étaient arméniens|J'ai écrit pour Édith Piaf|J'ai joué dans un film de Truffaut|J'ai chanté sur scène jusqu'à 94 ans|J'ai chanté « La Bohème »
+sport|Pelé|Mon vrai prénom est Edson|J'ai joué à New York|Mon club de cœur était Santos|J'ai gagné trois Coupes du monde|Je suis le roi du football brésilien
+sport|Serena Williams|Ma grande sœur joue au même sport|J'ai grandi à Compton|J'ai gagné l'Open d'Australie enceinte|J'ai 23 titres du Grand Chelem en simple|Je suis une championne américaine de tennis
+nostal|La 2 CV|Je devais pouvoir transporter des œufs sans les casser|Mes sièges s'enlèvent pour le pique-nique|Ma capote s'enroule|Des nonnes me conduisent dans « Le Gendarme »|Je suis la « Deuche »
+art|Frida Kahlo|Un accident de bus a changé ma vie|Ma maison est bleue|J'ai épousé Diego Rivera|On reconnaît mes sourcils|Je suis une peintre mexicaine
+fete|Le sapin de Noël|Je suis originaire des forêts froides|Une chanson m'appelle « roi des forêts »|Je pique un peu|On me couvre de boules|On pose les cadeaux à mes pieds
+monde|L'Inde|Mon hymne a été écrit par Tagore|Les échecs seraient nés chez moi|J'ai une roue sur mon drapeau|Je suis le pays le plus peuplé du monde|On visite chez moi le Taj Mahal
+cine|Charlie Chaplin|Je suis né à Londres|J'ai fondé un studio avec trois amis, United Artists|J'ai mangé une chaussure au cinéma|J'ai joué un dictateur moustachu|Mon personnage s'appelle Charlot
+tech|YouTube|Ma première vidéo a été tournée dans un zoo|Je suis né en 2005|J'appartiens à Google|Mon logo est un triangle dans un rectangle rouge|On regarde des vidéos sur moi
 `;

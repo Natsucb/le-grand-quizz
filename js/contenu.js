@@ -7,8 +7,17 @@ import bac from '../data/bac.js'; import marathon from '../data/marathon.js'; im
 import voyelles from '../data/voyelles.js'; import anagrammes from '../data/anagrammes.js'; import commun from '../data/commun.js'; import phrase from '../data/phrase.js'; import traduit from '../data/traduit.js'; import plusmoins from '../data/plusmoins.js';
 import drapeaux from '../data/drapeaux.js'; import pays from '../data/pays.js'; import musique from '../data/musique.js'; import ecran from '../data/ecran.js';
 
-export const THEMES = { geo: 'Géographie', hist: 'Histoire', sci: 'Sciences', nat: 'Animaux et nature', cine: 'Cinéma', serie: 'Séries', zik: 'Musique', art: 'Art', lit: 'Livres et BD', sport: 'Sport', food: 'Cuisine', jv: 'Jeux vidéo', anime: 'Manga et anime', disney: 'Disney et Pixar', impro: 'Improbable', lang: 'Mots et langues', myth: 'Mythologie', tech: 'Techno', region: 'France et régions', corps: 'Corps et santé', espace: 'Espace', marque: 'Marques et pubs', nostal: 'Nostalgie', quot: 'Vie quotidienne' };
-export const STYLES = { '60': 'Années 60', '70': 'Années 70', '80': 'Années 80', '90': 'Années 90', '2000': 'Années 2000', '2010': 'Années 2010', '2020': 'Années 2020', electro: 'Électro', fr: 'Chanson française', rapfr: 'Rap français', rock: 'Rock', ete: 'Tubes de l’été' };
+export const THEMES = { geo: 'Géographie', hist: 'Histoire', sci: 'Sciences', nat: 'Animaux et nature', cine: 'Cinéma', serie: 'Séries', zik: 'Musique', art: 'Art', lit: 'Livres et BD', sport: 'Sport', food: 'Cuisine', jv: 'Jeux vidéo', anime: 'Manga et anime', disney: 'Disney et Pixar', impro: 'Improbable', lang: 'Mots et langues', myth: 'Mythologie', tech: 'Techno', region: 'France et régions', corps: 'Corps et santé', espace: 'Espace', marque: 'Marques et pubs', nostal: 'Nostalgie', quot: 'Vie quotidienne', monde: 'Cultures du monde', fete: 'Fêtes et traditions' };
+// Les styles sont rangés par famille : le blind test pioche dans chaque famille à tour de rôle, pour que chaque génération et chaque goût ait sa part.
+export const FAMILLES = {
+  'Les classiques': { '50': 'Années 50', '60': 'Années 60', '70': 'Années 70', fr1: 'Grands noms de la chanson', soul: 'Soul, funk et R&B', jazz: 'Jazz', classique: 'Musique classique' },
+  'Les années tubes': { '80': 'Années 80', '90': 'Années 90', '2000': 'Années 2000', rock: 'Rock', electro: 'Électro', ete: 'Tubes de l’été' },
+  'Aujourd’hui': { '2010': 'Années 2010', '2020': 'Années 2020', fr: 'Chanson et pop françaises', rapfr: 'Rap français', rapus: 'Rap américain', kpop: 'K-pop' },
+  'Le tour du monde': { latino: 'Musiques latines', afro: 'Afrique', antilles: 'Zouk et reggae', orient: 'Raï et Orient', europe: 'Chansons d’Europe', japon: 'Pop japonaise', folk: 'Folk et country' },
+  'Les fêtes': { noel: 'Noël' }
+};
+export const STYLES = Object.assign({}, ...Object.values(FAMILLES));
+const famille = Object.fromEntries(Object.entries(FAMILLES).flatMap(([f, o]) => Object.keys(o).map(k => [k, f])));
 export const ECRANS = { Film: 'Films', 'Série': 'Séries', Disney: 'Disney', Anime: 'Animes', 'Dessin animé': 'Dessins animés', 'Jeu vidéo': 'Jeux vidéo' };
 
 const L = t => t.split('\n').map(l => l.trim()).filter(l => l && !l.startsWith('//')).map(l => l.split('|').map(x => x.trim()));
@@ -41,7 +50,7 @@ export const BANQUES = {
   plusmoins: L(plusmoins).map(([th, q, a, b, note]) => ({ th, q: q, c: [a, b], note })),
   drapeaux: drapeaux.map(([code, nom]) => ({ q: nom, code, nom })),
   pays: pays.map(([nom], n) => ({ q: nom, n, nom })),
-  btm: musique.map(m => ({ ...m, q: m.w + m.a, th: m.s })),
+  btm: musique.map(m => ({ ...m, q: m.w + m.a, th: m.s, fam: famille[m.s] })),
   bte: ecran.map(m => ({ ...m, q: m.o + m.w, th: m.s }))
 };
 export const BAC = bac;
@@ -58,8 +67,8 @@ export function marquerVue(banque, x) { const v = lireVues(); (v[banque] = v[ban
 export function tirer(banque, n, exclus = [], marquer = true) {
   let base = BANQUES[banque].filter(x => !x.th || !exclus.includes(x.th)); if (!base.length) base = BANQUES[banque];
   const vues = new Set(lireVues()[banque] || []);
-  const choisir = (liste, k) => { const pris = [], nb = {}; liste = melange(liste);
-    while (pris.length < k && liste.length) { let m = 0; for (let i = 1; i < liste.length; i++) if ((nb[liste[i].th] || 0) < (nb[liste[m].th] || 0)) m = i; const [x] = liste.splice(m, 1); nb[x.th] = (nb[x.th] || 0) + 1; pris.push(x); } return pris; };
+  const choisir = (liste, k) => { const pris = [], nb = {}, poids = x => (x.fam ? (nb[x.fam] || 0) * 100 : 0) + (nb[x.th] || 0); liste = melange(liste);
+    while (pris.length < k && liste.length) { let m = 0; for (let i = 1; i < liste.length; i++) if (poids(liste[i]) < poids(liste[m])) m = i; const [x] = liste.splice(m, 1); nb[x.th] = (nb[x.th] || 0) + 1; if (x.fam) nb[x.fam] = (nb[x.fam] || 0) + 1; pris.push(x); } return pris; };
   let out = choisir(base.filter(x => !vues.has(cle(x))), n);
   if (out.length < n) { // banque épuisée : on repart à zéro pour cette épreuve
     const v = lireVues(); delete v[banque]; try { localStorage.setItem('lgq-vues', JSON.stringify(v)); } catch {}
