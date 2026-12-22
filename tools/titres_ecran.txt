@@ -1,0 +1,108 @@
+Film|Star Wars|Main Title|John Williams|Main Title Star Wars John Williams
+Film|Harry Potter|Hedwig's Theme|John Williams|Hedwig's Theme John Williams
+Film|Jurassic Park|Theme from Jurassic Park|John Williams|Theme from Jurassic Park John Williams
+Film|Indiana Jones|Raiders March|John Williams|Raiders March John Williams
+Film|Les Dents de la mer|Main Title (Theme From Jaws)|John Williams|Theme from Jaws John Williams
+Film|E.T.|Flying Theme|John Williams|E.T. Flying Theme John Williams
+Film|Pirates des Caraïbes|He's a Pirate|Klaus Badelt|He's a Pirate Klaus Badelt
+Film|Titanic|My Heart Will Go On|Céline Dion|My Heart Will Go On Celine Dion
+Film|Ghostbusters (S.O.S. Fantômes)|Ghostbusters|Ray Parker Jr.|Ghostbusters Ray Parker Jr.
+Film|Rocky|Gonna Fly Now|Bill Conti|Gonna Fly Now Bill Conti
+Film|Retour vers le futur|Back to the Future|Alan Silvestri|Back to the Future Alan Silvestri
+Film|Mission impossible|Theme from Mission: Impossible|Lalo Schifrin|Mission Impossible Theme Lalo Schifrin
+Film|James Bond|James Bond Theme|John Barry|James Bond Theme John Barry
+Film|Skyfall|Skyfall|Adele|Skyfall Adele
+Film|Le Seigneur des anneaux|Concerning Hobbits|Howard Shore|Concerning Hobbits Howard Shore
+Film|Interstellar|Cornfield Chase|Hans Zimmer|Cornfield Chase Hans Zimmer
+Film|Inception|Time|Hans Zimmer|Time Inception Hans Zimmer
+Film|Gladiator|Now We Are Free|Hans Zimmer|Now We Are Free Hans Zimmer
+Film|Le Parrain|Love Theme from The Godfather|Nino Rota|The Godfather Nino Rota
+Film|Le Bon, la Brute et le Truand|The Good, the Bad and the Ugly|Ennio Morricone|The Good the Bad and the Ugly Ennio Morricone
+Film|Pulp Fiction|Misirlou|Dick Dale|Misirlou Dick Dale
+Film|Forrest Gump|Forrest Gump Suite|Alan Silvestri|Forrest Gump Suite Alan Silvestri
+Film|Le Fabuleux Destin d'Amélie Poulain|La valse d'Amélie|Yann Tiersen|La valse d'Amélie Yann Tiersen
+Film|Intouchables|Una mattina|Ludovico Einaudi|Una mattina Ludovico Einaudi
+Film|La Boum|Reality|Richard Sanderson|Reality Richard Sanderson
+Film|Dirty Dancing|(I've Had) The Time of My Life|Bill Medley|The Time of My Life Bill Medley Jennifer Warnes
+Film|Grease|You're the One That I Want|John Travolta|You're the One That I Want John Travolta Olivia Newton-John
+Film|Top Gun|Danger Zone|Kenny Loggins|Danger Zone Kenny Loggins
+Film|Footloose|Footloose|Kenny Loggins|Footloose Kenny Loggins
+Film|Bodyguard|I Will Always Love You|Whitney Houston|I Will Always Love You Whitney Houston
+Film|8 Mile|Lose Yourself|Eminem|Lose Yourself Eminem
+Film|Flashdance|Flashdance... What a Feeling|Irene Cara|Flashdance What a Feeling Irene Cara
+Film|Les Choristes|Vois sur ton chemin|Bruno Coulais|Vois sur ton chemin Bruno Coulais
+Film|La La Land|City of Stars|Ryan Gosling|City of Stars Ryan Gosling
+Film|The Avengers|The Avengers|Alan Silvestri|The Avengers Alan Silvestri
+Film|La Panthère rose|The Pink Panther Theme|Henry Mancini|The Pink Panther Theme Henry Mancini
+Série|Game of Thrones|Main Title|Ramin Djawadi|Game of Thrones Main Title Ramin Djawadi
+Série|Friends|I'll Be There for You|The Rembrandts|I'll Be There for You The Rembrandts
+Série|Stranger Things|Stranger Things|Kyle Dixon & Michael Stein|Stranger Things Kyle Dixon Michael Stein
+Série|La Casa de Papel|My Life Is Going On|Cecilia Krull|My Life Is Going On Cecilia Krull
+Série|The Big Bang Theory|Big Bang Theory Theme|Barenaked Ladies|Big Bang Theory Theme Barenaked Ladies
+Série|X-Files|The X-Files|Mark Snow|X-Files Theme Mark Snow
+Série|Malcolm|Boss of Me|They Might Be Giants|Boss of Me They Might Be Giants
+Série|Dr House|Teardrop|Massive Attack|Teardrop Massive Attack
+Série|Les Experts|Who Are You|The Who|Who Are You The Who
+Série|Les Experts : Miami|Won't Get Fooled Again|The Who|Won't Get Fooled Again The Who
+Série|Alerte à Malibu|I'm Always Here|Jimi Jamison|I'm Always Here Jimi Jamison
+Série|Peaky Blinders|Red Right Hand|Nick Cave|Red Right Hand Nick Cave
+Série|Les Simpson|The Simpsons Theme|Danny Elfman|The Simpsons Main Title Theme Danny Elfman
+Série|Desperate Housewives|Theme from Desperate Housewives|Danny Elfman|Desperate Housewives Theme Danny Elfman
+Série|Breaking Bad|Baby Blue|Badfinger|Baby Blue Badfinger
+Série|Squid Game|Way Back Then|Jung Jae Il|Way Back Then Jung Jae Il
+Série|The Mandalorian|The Mandalorian|Ludwig Göransson|The Mandalorian Ludwig Göransson
+Série|Charmed|How Soon Is Now?|The Smiths|How Soon Is Now Love Spit Love|5093609
+Série|Les Frères Scott|I Don't Want to Be|Gavin DeGraw|I Don't Want to Be Gavin DeGraw
+Série|Deux flics à Miami|Miami Vice Theme|Jan Hammer|Miami Vice Theme Jan Hammer
+Disney|La Reine des neiges|Libérée, délivrée|Anaïs Delva|Libérée délivrée Anaïs Delva
+Disney|Le Roi lion|L'histoire de la vie|Debbie Davis|L'histoire de la vie Le Roi Lion
+Disney|Le Roi lion|Hakuna Matata|Nathan Lane et Ernie Sabella|Hakuna Matata Le Roi Lion français|24307621
+Disney|Le Livre de la jungle|The Bare Necessities (Il en faut peu pour être heureux)|Phil Harris|Il en faut peu pour être heureux Livre de la jungle|130320338
+Disney|Le Livre de la jungle|I Wan'na Be Like You (Être un homme comme vous)|Louis Prima|Être un homme comme vous Livre de la jungle|130320340
+Disney|Aladdin|Ce rêve bleu|Karine Costa|Ce rêve bleu Aladdin
+Disney|Aladdin|Je suis ton meilleur ami|Richard Darbois|Je suis ton meilleur ami Aladdin Richard Darbois
+Disney|La Petite Sirène|Sous l'océan|Henri Salvador|Sous l'océan La Petite Sirène
+Disney|La Belle et la Bête|C'est la fête|Daniel Beretta|C'est la fête La Belle et la Bête|84363773
+Disney|Vaiana|Le bleu lumière|Cerise Calixte|Le bleu lumière Vaiana Cerise Calixte
+Disney|Mulan|Comme un homme|Patrick Fiori|Comme un homme Mulan Patrick Fiori
+Disney|Hercule|I Won't Say (Jamais je n'avouerai)|Susan Egan|De zéro en héros Hercule|531228911
+Disney|Pocahontas|L'air du vent|Laura Mayne|L'air du vent Pocahontas|714372202
+Disney|Toy Story|Je suis ton ami|Charlélie Couture|Je suis ton ami Toy Story
+Disney|Les Aristochats|Tout le monde veut devenir un cat|José Germain|Tout le monde veut devenir un cat Aristochats
+Disney|Tarzan|You'll Be in My Heart (Toujours dans mon cœur)|Phil Collins|Toujours dans mon coeur Phil Collins|561875132
+Disney|Coco|Ne m'oublie pas (berceuse)|Bande originale française|Ne m'oublie pas Coco Disney|430264262
+Disney|Encanto|Ne parlons pas de Bruno|Bande originale française|Ne parlons pas de Bruno Encanto
+Disney|Raiponce|Où est la vraie vie ?|Maeva Méline|Où est la vraie vie Raiponce
+Disney|Blanche-Neige|Heigh-Ho|Les nains, version du film de 2025|Heigh-Ho Blanche Neige|3275733491
+Anime|Dragon Ball Z|Cha-La Head-Cha-La|Hironobu Kageyama|Cha-La Head-Cha-La Hironobu Kageyama
+Anime|Naruto|Haruka Kanata|ASIAN KUNG-FU GENERATION|Haruka Kanata Asian Kung-Fu Generation
+Anime|Naruto Shippuden|Blue Bird|Ikimono-gakari|Blue Bird Ikimonogakari
+Anime|Naruto Shippuden|Silhouette|KANA-BOON|Silhouette KANA-BOON
+Anime|One Piece|We Are!|Hiroshi Kitadani|We Are Hiroshi Kitadani One Piece
+Anime|L'Attaque des Titans|Guren no Yumiya|Linked Horizon|Guren no Yumiya Linked Horizon
+Anime|Demon Slayer|Gurenge|LiSA|Gurenge LiSA
+Anime|Death Note|the WORLD|Nightmare|the WORLD Nightmare Death Note
+Anime|Tokyo Ghoul|unravel|TK from Ling tosite sigure|unravel TK from Ling tosite sigure
+Anime|Neon Genesis Evangelion|A Cruel Angel's Thesis|Yoko Takahashi|Zankoku na Tenshi no Thesis Yoko Takahashi
+Anime|Jujutsu Kaisen|Kaikai Kitan|Eve|Kaikai Kitan Eve
+Anime|My Hero Academia|Peace Sign|Kenshi Yonezu|Peace Sign Kenshi Yonezu
+Anime|One Punch Man|THE HERO !!|JAM Project|THE HERO JAM Project
+Anime|Fullmetal Alchemist: Brotherhood|again|YUI|again YUI Fullmetal
+Anime|Chainsaw Man|KICK BACK|Kenshi Yonezu|KICK BACK Kenshi Yonezu
+Anime|Oshi no Ko|Idol|YOASOBI|Idol YOASOBI
+Anime|Cowboy Bebop|Tank!|SEATBELTS|Tank! Seatbelts
+Anime|Bleach|*~Asterisk~|ORANGE RANGE|Asterisk Orange Range
+Anime|Your Name|Zenzenzense|RADWIMPS|Zenzenzense RADWIMPS|545599342
+Anime|Mon voisin Totoro|Tonari no Totoro|Azumi Inoue|Tonari no Totoro Azumi Inoue
+Anime|Le Voyage de Chihiro|One Summer's Day|Joe Hisaishi|One Summer's Day Joe Hisaishi
+Dessin animé|Pokémon|Pokémon Theme (Attrapez-les tous !)|Générique de la série|Pokémon générique Attrapez-les tous|3504033041
+Dessin animé|Olive et Tom|Olive et Tom|Générique|Olive et Tom générique
+Dessin animé|Nicky Larson|Nicky Larson|Jean-Paul Césari|Nicky Larson Jean-Paul Césari
+Dessin animé|Les Chevaliers du Zodiaque|Les Chevaliers du Zodiaque|Bernard Minet|Les Chevaliers du Zodiaque Bernard Minet
+Dessin animé|Capitaine Flam|Capitaine Flam|Richard Simon|Capitaine Flam Richard Simon
+Dessin animé|Goldorak|Goldorak le grand|Noam|Goldorak Noam
+Dessin animé|Les Mystérieuses Cités d'or|Les Mystérieuses Cités d'or|Générique|Les Mystérieuses Cités d'or générique
+Dessin animé|Inspecteur Gadget|Inspecteur Gadget|Jacques Cardona|Inspecteur Gadget générique
+Dessin animé|Shrek|All Star|Smash Mouth|All Star Smash Mouth|1565010
+Dessin animé|Shrek|I'm a Believer|Smash Mouth|I'm a Believer Smash Mouth|1564993
+Dessin animé|Madagascar|I Like to Move It|Reel 2 Real|I Like to Move It Madagascar|3808592632

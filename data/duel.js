@@ -1,0 +1,179 @@
+// # Titre|choix 1|choix 2|les deux    puis « proposition|1, 2 ou 3|note facultative »
+export default `
+# Fromage ou commune de France ?|Fromage|Commune|Les deux
+Camembert|3|Village de l'Orne
+Boursin|3|Eh oui, Boursin est aussi un village du Pas-de-Calais
+Munster|3|Munster, dans le Haut-Rhin
+Pantin|2
+Roquefort|3|Roquefort-sur-Soulzon… et une commune nommée Roquefort dans les Landes
+Kiri|1
+Livarot|3
+Brive|2
+Saint-Agur|1
+Langres|3
+# Pokémon ou médicament ?|Pokémon|Médicament|Les deux
+Doliprane|2
+Magicarpe|1
+Smecta|2
+Tadmorv|1
+Spasfon|2
+Lexomil|2
+Miaouss|1
+Gaviscon|2
+Ronflex|1
+Voltorbe|1
+# Ikea ou groupe de metal ?|Meuble Ikea|Groupe de metal|Les deux
+Billy|1
+Rammstein|2
+Kallax|1
+Meshuggah|2
+Malm|1
+Slipknot|2
+Poäng|1
+Gojira|2|Un groupe français, des Landes
+Ektorp|1
+Opeth|2
+# Dessin animé Disney ou DreamWorks ?|Disney|DreamWorks|Aucun des deux
+Shrek|2
+Mulan|1
+Madagascar|2
+L'Âge de glace|3|Blue Sky
+Kung Fu Panda|2
+Zootopie|1
+Moi, moche et méchant|3|Illumination
+Dragons|2
+Hercule|1
+Anastasia|3|20th Century Fox
+# Mort ou vivant en 1900 ?|Déjà mort|Vivant|Pas encore né
+Victor Hugo|1|Mort en 1885
+Claude Monet|2
+Walt Disney|3|Né en 1901
+Vincent van Gogh|1|Mort en 1890
+Albert Einstein|2
+Charles de Gaulle|2|Né en 1890
+Karl Marx|1|Mort en 1883
+Édith Piaf|3|Née en 1915
+Marie Curie|2
+Salvador Dalí|3|Né en 1904
+# Pâtes ou peintre italien ?|Pâtes|Peintre|Aucun des deux
+Tagliatelle|1
+Botticelli|2
+Rigatoni|1
+Caravage|2
+Vivaldi|3|Compositeur
+Orecchiette|1
+Tiepolo|2
+Maserati|3|Voiture
+Conchiglie|1
+Modigliani|2
+# Astérix ou Tintin ?|Astérix|Tintin|Les deux
+Un chien fidèle|3|Idéfix et Milou
+Assurancetourix|1
+Les bijoux de la Castafiore|2
+Un voyage en Amérique|3
+Panoramix|1
+Dupond et Dupont|2
+La Corse|1
+Le Tibet|2
+Rastapopoulos|2
+Abraracourcix|1
+# Mer ou montagne ?|À la mer|À la montagne|Ni l'un ni l'autre
+Biarritz|1
+Courchevel|2
+Limoges|3
+Chamonix|2
+Deauville|1
+Megève|2
+Orléans|3
+Saint-Malo|1
+Font-Romeu|2
+Châteauroux|3
+# Prénom de Kardashian-Jenner ou marque de voiture ?|Kardashian-Jenner|Voiture|Aucun des deux
+Kim|1
+Skoda|2
+Khloé|1
+Dacia|2
+Kourtney|1
+Kia|2
+Kendall|1
+Kevin|3
+Seat|2
+Kylie|1
+# Vrai mot du dictionnaire ou inventé ?|Vrai mot|Inventé|Nom de ville
+Nyctalope|1|Qui voit bien dans la pénombre
+Blourguer|2
+Palimpseste|1
+Montcuq|3|Dans le Lot
+Callipyge|1|Qui a de belles fesses
+Splourder|2
+Procrastiner|1
+Tartouiner|2
+Bouzy|3|Dans la Marne, et on y fait du vin
+Saperlipopette|1
+# Chien ou fromage ?|Chien|Fromage|Ni l'un ni l'autre
+Beagle|1
+Reblochon|2
+Akita|1
+Pélardon|2
+Maroilles|2
+Shiba|1
+Ocarina|3|Un instrument à vent
+Leonberg|1
+Époisses|2
+Bolduc|3|Le ruban des cadeaux
+# Harry Potter ou Le Seigneur des anneaux ?|Harry Potter|Seigneur des anneaux|Les deux
+Dumbledore|1
+Gandalf|2
+Des elfes|3
+Sirius Black|1
+Sauron|2
+Une araignée géante|3|Aragog et Arachne
+Le Rohan|2
+Le Quidditch|1
+Un vieux sorcier barbu|3
+Legolas|2
+# Été ou hiver aux JO ?|JO d'été|JO d'hiver|Aucun des deux
+Biathlon|2
+Breaking|1|À Paris en 2024
+Pétanque|3
+Curling|2
+Escrime|1
+Skeleton|2
+Échecs|3
+Tir à l'arc|1
+Skateboard|1
+Luge|2
+# Capitale ou pas capitale ?|Capitale|Pas capitale|N'existe pas
+Berne|1
+Zurich|2
+Rio de Janeiro|2
+Ottawa|1
+Wakanda City|3
+Rabat|1
+New York|2
+Canberra|1
+Casablanca|2
+Gotham|3
+# Chanté par Johnny, Goldman ou Sardou ?|Johnny|Goldman|Sardou
+Allumer le feu|1
+Quand la musique est bonne|2
+Les Lacs du Connemara|3
+Envole-moi|2
+Que je t'aime|1
+La Maladie d'amour|3
+Il suffira d'un signe|2
+Le Pénitencier|1
+En chantant|3
+Gabrielle|1
+# Sucré, salé ou les deux ?|Sucré|Salé|Ça ne se mange pas
+Clafoutis|1
+Welsh|2
+Aligot|2
+Far breton|1
+Farandole|3
+Flamiche|2
+Bugne|1
+Escarmouche|3
+Canelé|1
+Truffade|2
+`;

@@ -1,0 +1,46 @@
+import { ico } from './icones.js'; import PAYS from '../data/pays.js';
+export { ico };
+export const h = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+export const COULEURS = { rouge: ['Rouge', '#E5342B', '#fff'], bleu: ['Bleu', '#2447F9', '#fff'], jaune: ['Jaune', '#FFC61A', '#16103A'], vert: ['Vert', '#0A8A5F', '#fff'], rose: ['Rose', '#FF7BB5', '#16103A'], orange: ['Orange', '#FF8A1F', '#16103A'], violet: ['Violet', '#7A3CF0', '#fff'], turquoise: ['Turquoise', '#22C3DD', '#16103A'] };
+export const teinte = c => { const x = COULEURS[c] || COULEURS.bleu; return `--eq:${x[1]};--eqt:${x[2]}`; };
+export const pl = (n, un, des) => `${n} ${Math.abs(n) > 1 ? (des || un + 's') : un}`;
+export const pts = n => (n > 0 ? '+' : '') + n;
+export const logo = (c = '') => `<div class="logo ${c}" role="img" aria-label="Le grand Quizz"><span class="logo-h">Le grand</span><span class="logo-q"><svg viewBox="0 0 120 128" aria-hidden="true"><path d="M78 78l30 34" stroke="#FFC61A" stroke-width="24" stroke-linecap="round"/><circle cx="58" cy="58" r="56" fill="#FFC61A"/><circle cx="58" cy="58" r="37" fill="#16103A"/><circle cx="58" cy="61" r="28" fill="#A81E17"/><circle cx="58" cy="55" r="28" fill="#F0412E"/><path d="M42 47a19 19 0 0 1 17-11" stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none"/></svg><span>uizz</span></span></div>`;
+export const decor = () => `<svg class="decor" viewBox="0 0 800 800" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="46"><circle cx="400" cy="400" r="70"/><circle cx="400" cy="400" r="165"/><circle cx="400" cy="400" r="260"/><circle cx="400" cy="400" r="355"/></g></svg>`;
+const LET = 'ABCD';
+
+/** La « scène » : même contenu pour la TV, les équipes et le maître du jeu. */
+export function scene(s, role) {
+  if (!s) return '';
+  let o = '';
+  if (s.lab) o += `<p class="etiq">${h(s.lab)}</p>`;
+  if (s.img) o += s.img.dr ? `<div class="visuel drapeau"><img src="img/drapeaux/${h(s.img.dr)}.svg" alt="Drapeau à deviner"></div>` : `<div class="visuel pays"><svg viewBox="0 0 300 300" role="img" aria-label="Silhouette de pays à deviner"><path d="${PAYS[s.img.pays]?.[1] || ''}"/></svg></div>`;
+  if (s.disque) o += `<div class="disque ${s.disque.on ? 'tourne' : ''} ${s.disque.cov ? 'pochette' : ''}">${s.disque.cov ? `<img src="${h(s.disque.cov)}" alt="" onerror="this.remove()">` : ''}<i></i></div>`;
+  if (s.emo) o += `<div class="emo">${h(s.emo)}</div>`;
+  if (s.big) o += `<div class="geant">${h(s.big)}</div>${s.info ? `<p class="info">${h(s.info)}</p>` : ''}`;
+  if (s.q) o += `<h2 class="question ${s.q.length > 95 ? 'longue' : ''}">${h(s.q)}</h2>`;
+  if (s.ind) o += `<ol class="indices">${s.ind.map((x, i) => `<li class="${i === s.ind.length - 1 ? 'neuf' : ''}">${h(x)}</li>`).join('')}</ol>`;
+  if (s.ch && role !== 'equipe') o += `<div class="tuiles n${s.ch.length}">${s.ch.map((c, i) => `<div class="tuile t${i} ${s.bon != null ? (i === s.bon ? 'bon' : 'terne') : ''}"><b>${LET[i]}</b><span>${h(c)}</span></div>`).join('')}</div>`;
+  if (s.liste) o += `<ol class="ordre-l">${s.liste.map(x => `<li>${h(x)}</li>`).join('')}</ol>`;
+  if (s.puces) o += `<div class="puces">${s.puces.map(x => `<span class="${x[1] ? 'on' : ''}">${h(x[0])}</span>`).join('')}</div>`;
+  if (s.rep && !(s.ch && role !== 'equipe')) o += `<div class="reponse"><small>Réponse</small><strong>${h(s.rep)}</strong></div>`;
+  if (s.note) o += `<p class="note">${h(s.note)}</p>`;
+  if (s.info && !s.big) o += `<p class="info">${h(s.info)}</p>`;
+  return o;
+}
+export const resultats = (res, eq) => !res || !res.length ? '' : `<ul class="res">${res.map(r => { const e = eq.find(x => x.id === r.id); return e ? `<li style="${teinte(e.c)}"><b>${h(e.n)}</b><span>${h(r.txt)}</span><em class="${r.p > 0 ? 'plus' : r.p < 0 ? 'moins' : ''}">${pts(r.p)}</em></li>` : ''; }).join('')}</ul>`;
+export const minuteur = t => t ? `<div class="minuteur" data-fin="${t.fin}" data-dur="${t.dur}"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44"/><circle class="arc" cx="50" cy="50" r="44" pathLength="100"/></svg><b></b></div>` : '';
+export function battre(maintenant) {
+  document.querySelectorAll('[data-fin]').forEach(e => { const r = Math.max(0, +e.dataset.fin - maintenant), s = Math.ceil(r / 1000); const b = e.querySelector('b'); if (b.textContent !== '' + s) b.textContent = s; e.querySelector('.arc').style.strokeDashoffset = 100 - 100 * r / +e.dataset.dur; e.classList.toggle('urgent', s <= 5); });
+}
+export const classement = (eq) => [...eq].sort((a, b) => b.s - a.s).map((e, i, l) => ({ ...e, rang: l.findIndex(x => x.s === e.s) + 1 }));
+export const podium = eq => { const max = Math.max(1, ...eq.map(e => e.s)); return `<ol class="classement">${classement(eq).map((e, i) => `<li style="${teinte(e.c)};--i:${i};--l:${Math.max(4, e.s / max * 100)}%"><span class="rang">${e.rang}</span><div class="barre"><b>${h(e.n)}</b></div><strong>${e.s}</strong></li>`).join('')}</ol>`; };
+export function confettis() {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const c = document.createElement('canvas'); c.className = 'confettis'; document.body.append(c); const x = c.getContext('2d'); c.width = innerWidth; c.height = innerHeight;
+  const co = Object.values(COULEURS).map(k => k[1]), p = Array.from({ length: 170 }, () => ({ x: Math.random() * c.width, y: -Math.random() * c.height, v: 2 + Math.random() * 4, r: 5 + Math.random() * 9, a: Math.random() * 6, w: Math.random() * .2 - .1, c: co[Math.floor(Math.random() * 8)], k: Math.random() < .5 }));
+  const t0 = performance.now(); (function f(t) { x.clearRect(0, 0, c.width, c.height); p.forEach(q => { q.y += q.v; q.x += Math.sin(q.a) * 1.2; q.a += q.w; if (q.y > c.height + 20 && t - t0 < 7000) q.y = -20; x.save(); x.translate(q.x, q.y); x.rotate(q.a); x.fillStyle = q.c; if (q.k) x.fillRect(-q.r / 2, -q.r / 4, q.r, q.r / 2); else { x.beginPath(); x.arc(0, 0, q.r / 2.4, 0, 7); x.fill(); } x.restore(); }); t - t0 < 11000 ? requestAnimationFrame(f) : c.remove(); })(t0);
+}
+let verrou; export async function garderEveille() { try { verrou = await navigator.wakeLock?.request('screen'); } catch {} }
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && verrou) garderEveille(); });
+export const mel = (t) => { const d = document.createElement('div'); d.className = 'toast'; d.setAttribute('role', 'status'); d.textContent = t; document.body.append(d); setTimeout(() => d.remove(), 2600); };

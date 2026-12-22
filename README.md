@@ -1,0 +1,59 @@
+# Le grand Quizz
+
+Un jeu télé à la maison : un maître du jeu, des équipes, 24 épreuves, un buzzer sur chaque téléphone.
+On joue tous dans la même pièce ; le site sert de support.
+
+**Jouer : https://natsucb.github.io/le-grand-quizz/**
+
+## Lancer une partie
+
+1. **Maître du jeu** : ouvrez le site sur l'iPad (ou un ordinateur) et touchez « Maître du jeu ». Un code et un QR code s'affichent.
+2. **Équipes** : un téléphone par équipe scanne le QR code, puis choisit un nom, une couleur et un son de buzzer. De 2 à 8 équipes. Une équipe sans téléphone peut être ajoutée à la main.
+3. **TV (facultatif)** : sur l'ordinateur relié à la télé, ouvrez le site, choisissez « Écran TV », entrez le code et cliquez une fois sur la page pour autoriser le son.
+4. Choisissez une formule (Express, Classique, Grande soirée, Musique et écran) ou composez votre programme, puis « Lancer la partie ».
+
+Les réponses ne s'affichent que chez le maître du jeu, jusqu'à ce qu'il les révèle.
+Les points se corrigent à tout moment avec les boutons − et + sous chaque équipe.
+
+### À savoir avant la soirée
+
+- Il faut **Internet** sur tous les appareils (Wi-Fi ou 4G, pas forcément le même réseau).
+- Sur iPad et iPhone, **désactivez le mode silencieux** et montez le volume. Une enceinte Bluetooth fait une vraie différence.
+- Gardez la page du maître du jeu **ouverte et au premier plan** : c'est elle qui fait tourner la partie. Si elle se recharge, touchez « Reprendre » : tout est conservé.
+- Une question déjà posée ne revient qu'une fois toutes les autres épuisées (mémoire propre à l'appareil).
+
+## Les questions
+
+Tout est dans `data/`, un fichier par type, une ligne par question. La première ligne de chaque fichier rappelle le format, par exemple dans `data/qcm.js` :
+
+```
+geo|Quelle est la capitale de l'Australie ?|Canberra|Sydney|Melbourne|Perth
+```
+
+Vous pouvez modifier ces fichiers directement sur GitHub (icône crayon) ; le site se met à jour en une ou deux minutes.
+
+### Blind tests
+
+Les titres sont dans `tools/titres_musique.txt` et `tools/titres_ecran.txt`. Après une modification :
+
+```
+node tools/blindtest.mjs                # iTunes et Deezer
+node tools/blindtest.mjs --sans-itunes  # Deezer seulement
+```
+
+Aucune musique n'est stockée ici : le site lit les extraits de 30 secondes proposés par Deezer, et à défaut par iTunes.
+
+## Fonctionnement
+
+Site statique sans compilation. L'appareil du maître du jeu tient la partie et la partage avec les autres par deux chemins à la fois, pour qu'une panne de l'un ne bloque pas le jeu : WebRTC (serveur public PeerJS) et MQTT (serveurs publics EMQX et HiveMQ). Ces messages (noms d'équipes, questions, buzz) ne sont pas confidentiels : évitez les informations privées dans les noms.
+
+Pour essayer en local : `python3 -m http.server` dans ce dossier.
+Pour refabriquer les sons : `python3 tools/make_sounds.py` (numpy et ffmpeg).
+
+## Crédits
+
+- Sons : créés pour ce jeu.
+- [PeerJS](https://peerjs.com), [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator), [Phosphor Icons](https://phosphoricons.com), [flag-icons](https://flagicons.lipis.dev) : licence MIT.
+- Cartes : Natural Earth, domaine public.
+- Polices Bagel Fat One et Bricolage Grotesque : SIL Open Font License.
+- Extraits musicaux : Deezer et iTunes, © leurs ayants droit.
