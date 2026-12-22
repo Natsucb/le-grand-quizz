@@ -1,6 +1,6 @@
 # Le grand Quizz
 
-Un jeu télé à la maison : un maître du jeu, des équipes, 30 épreuves, un buzzer sur chaque téléphone.
+Un jeu télé à la maison : un maître du jeu, des équipes, 39 épreuves, un buzzer sur chaque téléphone.
 On joue tous dans la même pièce ; le site sert de support.
 
 **Jouer : https://natsucb.github.io/le-grand-quizz/**
@@ -11,23 +11,31 @@ On joue tous dans la même pièce ; le site sert de support.
 2. **Équipes** : un premier téléphone par équipe scanne le QR code et touche « Créer une équipe » (nom, couleur, son de buzzer). De 2 à 8 équipes. Une équipe sans téléphone peut être ajoutée à la main.
    **Grande équipe ?** Les autres joueurs scannent le même code et touchent « Rejoindre une équipe » : jusqu'à dix téléphones par équipe, chacun avec son buzzer. Le premier qui buzze donne la main à son équipe, et son prénom s'affiche.
 3. **TV (facultatif)** : sur l'ordinateur relié à la télé, ouvrez le site, choisissez « Écran TV », entrez le code et cliquez une fois sur la page pour autoriser le son.
-4. Choisissez une formule (En famille, Express, Classique, Grande soirée, Mots et méninges, Musique et écran) ou composez votre programme, puis « Lancer la partie ».
+4. Choisissez une formule (En famille, Express, À vous de choisir, Classique, Grande soirée, Mots et méninges, Musique et écran) ou composez votre programme, puis « Lancer la partie ».
 
-Les réponses ne s'affichent que chez le maître du jeu, jusqu'à ce qu'il les révèle.
+**Les questions ne s'affichent que chez le maître du jeu**, qui les lit à voix haute, avec les propositions s'il y en a. Les téléphones servent de buzzer et disent à qui c'est le tour. La TV montre les thèmes, les images, les scores et la réponse une fois révélée, jamais la question.
 Les points se corrigent à tout moment avec les boutons − et + sous chaque équipe.
+
+Pour les drapeaux, silhouettes, emojis, lettres et la grille de thèmes, le bouton « Montrer à tous » passe l'image en plein écran, sans la réponse : tournez l'iPad vers les joueurs.
+
+### Les familles d'épreuves
+
+- **Thème au choix** : À la carte (un thème parmi trois, trois questions), La Grille, Cadeau empoisonné, Quitte ou double, L'Expert, Le Juke-box, L'Échelle, Les Défis du salon.
+- **Chacun son tour** : une question par équipe, à voix haute. Dans certaines épreuves, les autres peuvent reprendre au buzzer en cas d'erreur.
+- **Au buzzer** : blind tests, répliques, emojis, etc.
+- **Réponse écrite** (facultatif) : Au Pif, Petit Bac, et l'offre secrète de Qui dit mieux ? sont les seules épreuves où l'on écrit sur le téléphone.
 
 Une ligne « À faire » indique au maître du jeu quoi lire et quoi attendre à chaque étape. Le bouton « Comment jouer » résume tout.
 
 ### Plusieurs téléphones dans une équipe
 
-Le premier téléphone est le **téléphone principal** : lui seul envoie les réponses écrites et affiche les cartes secrètes (mime, dessin, mots interdits), pour que les coéquipiers ne voient pas la réponse. Les autres servent de buzzers. Si le téléphone principal s'éteint, un coéquipier peut prendre le relais d'un geste. On peut rejoindre une équipe en cours de partie.
+Le premier téléphone est le **téléphone principal** : lui seul envoie les rares réponses écrites et affiche les cartes secrètes (mime, dessin, mots interdits), pour que les coéquipiers ne voient pas la réponse. Les autres servent de buzzers. Si le téléphone principal s'éteint, un coéquipier peut prendre le relais d'un geste. On peut rejoindre une équipe en cours de partie.
 
 ### Pour toutes les générations
 
 - La formule **« En famille »** est réglée par défaut, avec un temps de réponse « Tranquille » (une fois et demie plus long). « Normal » et « Rapide » se choisissent au salon ou dans les réglages.
 - Le blind test musique pioche à tour de rôle dans cinq familles : classiques, années tubes, aujourd'hui, tour du monde et fêtes. Chaque style peut être retiré dans les réglages.
 - Les chants de Noël sont activés du 25 novembre au 6 janvier ; le reste de l'année, on peut les remettre dans les réglages.
-- Les questions au buzzer s'affichent aussi sur les téléphones (réglage « Buzzer seul » pour les masquer).
 
 ### Une seule voix à la fois
 

@@ -1,5 +1,5 @@
 // Lecture des banques de questions (dossier /data) et tirage sans répétition d'une partie à l'autre.
-import qcm from '../data/qcm.js'; import vf from '../data/vf.js'; import buzz from '../data/buzz.js'; import duel from '../data/duel.js';
+import qcm from '../data/qcm.js'; import vf from '../data/vf.js'; import defis from '../data/defis.js'; import nioui from '../data/nioui.js'; import buzz from '../data/buzz.js'; import duel from '../data/duel.js';
 import intrus from '../data/intrus.js'; import nombre from '../data/nombre.js'; import indices from '../data/indices.js'; import emoji from '../data/emoji.js';
 import ordre from '../data/ordre.js'; import repliques from '../data/repliques.js'; import encheres from '../data/encheres.js'; import interdit from '../data/interdit.js';
 import mime from '../data/mime.js'; import gribouille from '../data/gribouille.js'; import fredonne from '../data/fredonne.js'; import pari from '../data/pari.js';
@@ -38,6 +38,8 @@ export const BANQUES = {
   encheres: L(encheres).map(([th, q, l]) => ({ th, q, plus: l.startsWith('+'), l: l.replace(/^\+/, '').split(';') })),
   interdit: L(interdit).map(([mot, i]) => ({ mot, non: i.split(';') })),
   mime: mots(mime), gribouille: mots(gribouille), fredonne: mots(fredonne),
+  defis: L(defis).map(([cat, q, texte, sec]) => ({ cat, q, texte, sec: +sec })),
+  nioui: L(nioui).map(([q]) => ({ q })),
   pari: L(pari).map(([th, titre, q, ...c]) => ({ th, titre, q, c })),
   marathon: groupes(marathon).map(g => ({ q: g.tete[0], l: g.lignes })),
   rafale: L(rafale).map(([q, r]) => ({ q, r })),
@@ -77,3 +79,23 @@ export function tirer(banque, n, exclus = [], marquer = true) {
   if (marquer) out.forEach(x => marquerVue(banque, x));
   return out;
 }
+
+/* ---------- Tirage par thème choisi ---------- */
+// Questions qu'on peut poser à voix haute sans propositions : buzzer, et quatre choix quand l'énoncé se suffit.
+const FERMEE = /\b(lequel|laquelle|lesquels|lesquelles|parmi|ces|celui|celle)\b/i;
+const ORALES = [...BANQUES.buzz.map(x => ({ b: 'buzz', th: x.th, q: x.q, r: x.r })), ...BANQUES.qcm.filter(x => !FERMEE.test(x.q)).map(x => ({ b: 'qcm', th: x.th, q: x.q, r: x.c[0], ch: x.c }))];
+const neuve = v => x => !(v[x.b] || []).includes(cle(x));
+/** n thèmes au hasard, d'abord ceux qui ont encore au moins min questions jamais posées. */
+export function tirerThemes(n, deja = [], exclus = [], min = 4) {
+  const v = lireVues(), nb = {}; ORALES.filter(neuve(v)).forEach(x => { nb[x.th] = (nb[x.th] || 0) + 1; });
+  const ok = Object.keys(THEMES).filter(t => !exclus.includes(t)), l = melange(ok.filter(t => !deja.includes(t)));
+  const out = [...l.filter(t => nb[t] >= min), ...l.filter(t => !(nb[t] >= min)), ...melange(ok.filter(t => deja.includes(t))), ...melange(Object.keys(THEMES).filter(t => !ok.includes(t)))];
+  return out.slice(0, n);
+}
+export function tirerDuTheme(th, n) { const v = lireVues(), l = melange(ORALES.filter(x => x.th === th)), f = neuve(v); return [...l.filter(f), ...l.filter(x => !f(x))].slice(0, n); }
+export function tirerStyles(n, deja = [], exclus = []) {
+  const ok = Object.keys(STYLES).filter(s => !exclus.includes(s)), out = [], libres = melange(ok.filter(s => !deja.includes(s)));
+  for (const s of [...libres, ...libres, ...melange(ok), ...melange(Object.keys(STYLES))]) if (out.length < n && !out.includes(s) && !(out.some(o => famille[o] === famille[s]) && libres.some(x => !out.includes(x) && !out.some(o => famille[o] === famille[x])))) out.push(s);
+  return out;
+}
+export function tirerDuStyle(s, n) { const v = new Set(lireVues().btm || []), l = melange(BANQUES.btm.filter(x => x.s === s)); return [...l.filter(x => !v.has(cle(x))), ...l.filter(x => v.has(cle(x)))].slice(0, n); }
