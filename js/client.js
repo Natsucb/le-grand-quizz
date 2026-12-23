@@ -8,8 +8,8 @@ const champignon = mot => `<svg viewBox="0 50 400 350" aria-hidden="true"><ellip
 function impact(x, y, zone) {
   if (matchMedia('(prefers-reduced-motion:reduce)').matches || !zone.animate) return;
   const pose = (cl, im, ms) => { const e = document.createElement('i'); e.className = cl; e.style.cssText = cl === 'onde' ? `left:${x}px;top:${y}px` : ''; document.body.append(e); e.animate(im, { duration: ms, easing: 'ease-out' }).finished.catch(() => {}).then(() => e.remove()); };
-  pose('eclair', [{ opacity: .7 }, { opacity: 0 }], 300); pose('onde', [{ transform: 'scale(.6)', opacity: 1 }, { transform: 'scale(11)', opacity: 0 }], 550);
-  zone.animate([[0, 0], [-7, 9], [6, -5], [-4, 3], [2, -1], [0, 0]].map(([a, b]) => ({ transform: `translate(${a}px,${b}px)` })), 300);
+  pose('eclair', [{ opacity: .45 }, { opacity: 0 }], 300); pose('onde', [{ transform: 'scale(.6)', opacity: 1 }, { transform: 'scale(11)', opacity: 0 }], 550);
+  zone.animate([[0, 0], [-3, 5], [3, -2], [-1, 1], [0, 0]].map(([a, b]) => ({ transform: `translate(${a}px,${b}px)` })), 300);
 }
 const vibre = m => { try { navigator.vibrate?.(m); } catch {} };
 const lireId = () => { let c; try { c = localStorage.getItem('lgq-id'); if (!c) { c = Math.random().toString(36).slice(2, 12); localStorage.setItem('lgq-id', c); } } catch { c = Math.random().toString(36).slice(2, 12); } return c; };
@@ -91,7 +91,7 @@ export function ouvrirEquipe(code) {
   function buzzer(b, x, y) {
     if (b.classList.contains('enfonce')) return; const envoi = Date.now() - buzze >= 700; if (envoi) { buzze = Date.now(); net.envoyer({ t: 'buzz', at: Math.round(net.heureHote()) }); }
     if (x == null) { const r = b.getBoundingClientRect(); x = r.x + r.width / 2; y = r.y + r.height / 2; }
-    appui = Date.now(); b.classList.add('enfonce'); son.choc(); vibre([35, 25, 90]); impact(x, y, app); if (!envoi) return;
+    appui = Date.now(); b.classList.add('enfonce'); son.choc(); vibre([25, 25, 50]); impact(x, y, app); if (!envoi) return;
     if (b.dataset.essai !== undefined) son.jouer('buzz-' + moi().b); }
   addEventListener('keydown', ev => { if ((ev.key === ' ' || ev.key === 'Enter') && !/INPUT|BUTTON/.test(ev.target.tagName) || (ev.key === ' ' || ev.key === 'Enter') && ev.target.closest?.('.buzzer')) { const b = app.querySelector('.buzzer:not(:disabled)'); if (b) { ev.preventDefault(); if (!ev.repeat) { son.debloquer(); buzzer(b); } } } });
   app.addEventListener('click', ev => {
