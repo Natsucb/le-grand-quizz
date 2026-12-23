@@ -23,6 +23,12 @@ export async function jouer(nom, { boucle = false, gain = 1 } = {}) {
   const b = await charger(nom); if (!b || (boucle && enCours[nom] !== jeton)) return;
   const s = ctx.createBufferSource(), g = ctx.createGain(); s.buffer = b; s.loop = boucle; g.gain.value = gain; s.connect(g).connect(maitre); s.start(); if (boucle) enCours[nom] = { s, g };
 }
+/* Le choc du buzzer, fabriqué sur place pour partir sans délai : un coup grave et un petit claquement. */
+export function choc() {
+  if (!ctx) return; const t = ctx.currentTime, o = ctx.createOscillator(), g = ctx.createGain(), n = Math.floor(ctx.sampleRate * .05), b = ctx.createBuffer(1, n, ctx.sampleRate), x = b.getChannelData(0), s = ctx.createBufferSource(), f = ctx.createBiquadFilter(), v = ctx.createGain();
+  o.frequency.setValueAtTime(190, t); o.frequency.exponentialRampToValueAtTime(48, t + .22); g.gain.setValueAtTime(.7, t); g.gain.exponentialRampToValueAtTime(.001, t + .22); o.connect(g).connect(maitre); o.start(t); o.stop(t + .24);
+  for (let i = 0; i < n; i++) x[i] = (Math.random() * 2 - 1) * (1 - i / n) ** 3; s.buffer = b; f.frequency.value = 1800; v.gain.value = .5; s.connect(f).connect(v).connect(maitre); s.start(t);
+}
 export function arreter(nom) { const x = enCours[nom]; delete enCours[nom]; if (x && x.s) { x.g.gain.setTargetAtTime(0, ctx.currentTime, .12); x.s.stop(ctx.currentTime + .6); } }
 export function musique(nom, gain = .5) { if (fond === nom) return; if (fond) arreter(fond); fond = nom; if (nom) jouer(nom, { boucle: true, gain }); }
 export function reglerVolume(v, m) { volume = v; muet = m; if (maitre) maitre.gain.value = m ? 0 : v; lecteur.volume = m ? 0 : v; lecteur.muted = m; }
