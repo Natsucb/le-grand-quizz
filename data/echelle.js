@@ -397,7 +397,7 @@ Quelle série suit les avocats, juges et policiers autour de la capitaine Laure 
 Quel enseignant à moto était joué par Gérard Klein ?|L'Instit
 Quel acteur joue Malotru dans « Le Bureau des légendes » ?|Mathieu Kassovitz
 # Les chiens et les chats|nat
-Quel cri pousse le chien ?|Il aboie
+Quel est le cri du chien ?|L'aboiement (il aboie)
 Combien de vies prête-t-on au chat en France ?|Sept
 Quel chien secourt les gens en montagne avec un tonnelet ?|Le saint-bernard
 Quel chien tire les traîneaux ?|Le husky
@@ -410,7 +410,7 @@ Quel chien ne sait presque pas aboyer ?|Le basenji
 # Astérix|lit
 Qui est tombé dans la marmite quand il était petit ?|Obélix
 Que porte Obélix sur son dos ?|Un menhir
-Quel animal chasse-t-on dans la forêt ?|Le sanglier
+Quel animal rôti Obélix adore-t-il manger ?|Le sanglier
 Que craignent les Gaulois plus que tout ?|Que le ciel leur tombe sur la tête
 Comment s'appelle le barde ?|Assurancetourix
 Comment s'appelle la femme du chef ?|Bonemine
@@ -443,8 +443,8 @@ De quel pays vient le chant « Douce nuit », créé en 1818 ?|L'Autriche
 # Cuisines du monde|food
 De quel pays vient le hamburger tel qu'on le connaît ?|Les États-Unis
 Dans quel pays mange-t-on des sushis à l'origine ?|Le Japon
-Quel légume écrasé est la base du guacamole ?|L'avocat
-Quelle graine de blé broyée sert à faire le couscous ?|La semoule
+Quel fruit écrasé est la base du guacamole ?|L'avocat
+Quel produit du blé, en petits grains, sert à faire le couscous ?|La semoule
 Avec quoi prépare-t-on les falafels ?|Des pois chiches (ou des fèves)
 De quel pays vient le kimchi ?|La Corée
 Quelle épice jaune colore le curry ?|Le curcuma

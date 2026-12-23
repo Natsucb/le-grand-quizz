@@ -46,7 +46,7 @@ disney|Les chansons Disney|Dans quel film chante-t-on « Sous l'océan » ?|La P
 disney|Les méchants Disney|Quelle méchante veut la fourrure des dalmatiens ?|Cruella d'Enfer|Maléfique|Ursula|Yzma
 myth|L'Égypte|Quel dieu égyptien a une tête de faucon ?|Horus|Seth|Osiris|Sobek
 myth|Les Nordiques|Comment s'appelle la fin du monde nordique ?|Ragnarök|Valhalla|Yggdrasil|Asgard
-lang|L'orthographe|Quelle orthographe est correcte ?|Accueillir|Acceuillir|Acueillir|Accuellir
+lang|L'orthographe|Dans le mot « accueillir », quelle lettre vient juste après les deux C ?|Le U|Le E|Le I|Le L
 lang|Les origines|De quelle langue vient le mot « ketchup », à l'origine ?|D'un dialecte chinois|De l'espagnol|De l'allemand|Du russe
 tech|Internet|Dans quel organisme est né le Web ?|Le CERN|La NASA|Le MIT|Le CNRS
 impro|Les records|Quel est l'animal le plus lourd parmi ceux-ci ?|L'éléphant d'Afrique|Le rhinocéros blanc|L'hippopotame|La girafe
@@ -72,7 +72,7 @@ cine|Les Oscars des acteurs|Quel Français a gagné l'Oscar du meilleur acteur e
 tech|L'intelligence artificielle|Qui a battu Garry Kasparov aux échecs en 1997 ?|Deep Blue|AlphaGo|Watson|Siri
 monde|Les mots du monde|Que veut dire « arigatō » en japonais ?|Merci|Bonjour|Au revoir|Pardon
 monde|Les monnaies|Quelle est la monnaie du Maroc ?|Le dirham|Le dinar|La livre|Le franc CFA
-fete|Les fêtes du monde|Quel pays fête la Saint-Patrick le 17 mars ?|L'Irlande|L'Écosse|La Norvège|Le Canada
+fete|Les fêtes du monde|De quel pays saint Patrick est-il le patron ?|L'Irlande|L'Écosse|La Norvège|Le Canada
 nostal|La télé d'autrefois|Qui présentait « Apostrophes » ?|Bernard Pivot|Michel Drucker|Guy Lux|Léon Zitrone
 nostal|Les yéyés|Qui chantait « Tous les garçons et les filles » ?|Françoise Hardy|Sylvie Vartan|Sheila|France Gall
 zik|La K-pop|Dans quelle langue sont chantés la plupart des tubes de K-pop ?|Le coréen|Le japonais|Le mandarin|Le thaï

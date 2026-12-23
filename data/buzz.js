@@ -82,7 +82,7 @@ zik|Qui chante « Formidable » en 2013 ?|Stromae
 zik|Quel groupe de Liverpool chante « Let It Be » ?|Les Beatles
 zik|Qui chantait « La Vie en rose » ?|Édith Piaf
 zik|Quel artiste porte des lunettes extravagantes et chante « Rocket Man » ?|Elton John
-zik|Quel chef mène les musiciens à la baguette ?|Le chef d'orchestre
+zik|Comment appelle-t-on la personne qui dirige les musiciens avec une baguette ?|Le chef d'orchestre
 zik|Quelle chanteuse a fait la mi-temps du Super Bowl 2023 en étant enceinte ?|Rihanna
 zik|Quel chanteur belge chante « Ne me quitte pas » ?|Jacques Brel
 art|Dans quelle ville se trouve le musée du Prado ?|Madrid
@@ -127,7 +127,7 @@ jv|Quel jeu de simulation permet de retirer l'échelle de la piscine ?|Les Sims
 jv|Quel studio français a créé « Assassin's Creed » ?|Ubisoft
 jv|Quel monstre rose avale ses ennemis ?|Kirby
 jv|Comment s'appelle depuis 2023 le jeu de foot connu sous le nom de FIFA ?|EA Sports FC
-jv|Quel sorceleur s'appelle Geralt ?|The Witcher
+jv|Dans quelle série de jeux incarne-t-on Geralt, un chasseur de monstres aux cheveux blancs ?|The Witcher
 jv|Dans quel jeu se lance-t-on des carapaces et des peaux de banane en pleine course ?|Mario Kart
 anime|Quel ninja blond adore les ramen ?|Naruto
 anime|Quel pirate porte un chapeau de paille ?|Luffy
@@ -265,13 +265,13 @@ fete|Quel calendrier s'ouvre case par case jusqu'à Noël ?|Le calendrier de l'A
 fete|Quel animal tire le traîneau du Père Noël ?|Le renne
 fete|Quelle danse rituelle fait onduler plusieurs personnes sous un long costume, au Nouvel An chinois ?|La danse du dragon
 fete|Quelle ville alsacienne se dit « capitale de Noël » ?|Strasbourg
-nostal|Quelle voiture populaire de Renault, sortie en 1961, porte un simple chiffre ?|La 4L
+nostal|Quelle voiture populaire de Renault, sortie en 1961, a un chiffre dans son nom ?|La 4L
 nostal|Quel dinosaure orange vivait sur « L'Île aux enfants » ?|Casimir
-nostal|Quel petit ours en peluche venait endormir les enfants avec du sable à la télé ?|Nounours
+nostal|Quel gros ours en peluche venait dire bonne nuit aux enfants à la télé, avec le marchand de sable ?|Nounours
 nostal|Quel disque de vinyle ne contenait qu'une chanson par face ?|Le 45 tours
-nostal|Que glissait-on dans un encrier pour écrire à l'école ?|Un porte-plume
-nostal|Quel appareil à disque ou à touches trônait dans l'entrée avant le portable ?|Le téléphone fixe
-nostal|Quel blog à étoiles tenaient les ados vers 2005 ?|Le Skyblog
+nostal|Que trempait-on dans l'encrier pour écrire à l'école ?|Une plume (un porte-plume)
+nostal|Quel appareil à cadran trônait souvent dans l'entrée des maisons ?|Le téléphone fixe
+nostal|Sur quelle plateforme, lancée par une radio, les ados tenaient-ils leur blog vers 2005 ?|Skyblog
 tech|Quel robot conversationnel d'OpenAI s'est fait connaître fin 2022 ?|ChatGPT
 tech|Quelle application sert à revendre ses vêtements d'occasion ?|Vinted
 tech|Quel mot anglais désigne une personne qui diffuse ses parties en direct ?|Un streamer (ou une streameuse)
@@ -287,14 +287,14 @@ zik|Quel crooner aux yeux bleus chante « New York, New York » ?|Frank Sinatra
 zik|Quel King du rock habitait Graceland ?|Elvis Presley
 cine|Quel petit moustachu à chapeau melon et canne joue dans « Les Temps modernes » ?|Charlie Chaplin
 cine|Quelle actrice française est l'héroïne de « Et Dieu… créa la femme » ?|Brigitte Bardot
-cine|Quel acteur français jouait le Guépard aux côtés de Claudia Cardinale ?|Alain Delon
+cine|Quel acteur français joue le jeune Tancrède dans « Le Guépard », avec Claudia Cardinale ?|Alain Delon
 cine|Quelle poupée devient l'héroïne d'un film avec Margot Robbie ?|Barbie
 cine|Quel champion de kung-fu joue dans « Opération Dragon » ?|Bruce Lee
 serie|Quel justicier masqué signe d'un Z à la pointe de l'épée ?|Zorro
 serie|Quelle famille de pionniers comprend Charles, Caroline, Marie et Laura ?|Les Ingalls
 serie|Quel commissaire à la pipe est né sous la plume de Simenon ?|Maigret
 sport|Quel roi du football brésilien a gagné trois Coupes du monde ?|Pelé
-sport|Quel nom porte l'épreuve olympique réservée aux athlètes en situation de handicap ?|Les Jeux paralympiques
+sport|Comment s'appellent les Jeux réservés aux athlètes en situation de handicap ?|Les Jeux paralympiques
 sport|Quel basketteur français de plus de 2,20 m joue à San Antonio ?|Victor Wembanyama
 sport|Dans quel sport s'illustre la Française Clarisse Agbégnénou ?|Le judo
 hist|Quel leader indien prônait la non-violence ?|Gandhi
@@ -302,7 +302,7 @@ hist|Quelle femme noire a refusé de céder sa place dans un bus en 1955 ?|Rosa 
 hist|Quelle aviatrice américaine a traversé seule l'Atlantique en 1932 ?|Amelia Earhart
 hist|Quel mois de 1968 est resté célèbre en France ?|Mai
 region|Sur quelle île se trouve Fort-de-France ?|La Martinique
-region|Quelle île française du Pacifique est célèbre pour son lagon et ses bungalows ?|Bora-Bora
+region|Quelle île de Polynésie, surnommée « la perle du Pacifique », a un nom en deux mots qui commencent par la même lettre ?|Bora-Bora
 food|Quelle purée de pois chiches mange-t-on au Liban ?|Le houmous
 food|Quels petits beignets antillais prépare-t-on à la morue ?|Les accras
 food|Quel plat marocain porte le nom de son récipient en terre cuite ?|Le tajine

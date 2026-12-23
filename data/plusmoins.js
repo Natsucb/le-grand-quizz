@@ -36,7 +36,7 @@ zik|Quel tube est sorti en premier ?|Billie Jean|Like a Virgin|Début 1983 contr
 zik|Quel groupe s'est formé en premier ?|Les Rolling Stones|Queen|1962 contre 1970.
 sport|Quel terrain est le plus long ?|Un terrain de football|Un terrain de handball|Environ 105 mètres contre 40.
 sport|Quelle balle est la plus lourde ?|Une balle de golf|Une balle de ping-pong|46 grammes contre 2,7.
-sport|Qui mesure le plus grand ?|Victor Wembanyama|Tony Parker|Wembanyama dépasse les 2,20 m.
+sport|Qui est le plus grand ?|Victor Wembanyama|Tony Parker|Wembanyama dépasse les 2,20 m.
 sport|Quel événement est le plus ancien ?|Le Tour de France|Les 24 Heures du Mans|1903 contre 1923.
 marque|Quelle marque est la plus ancienne ?|Nintendo|Ferrari|Nintendo vendait des cartes à jouer dès 1889.
 marque|Quelle entreprise est la plus ancienne ?|Peugeot|Renault|1810 contre 1899.
@@ -59,7 +59,7 @@ monde|Quel pays compte le plus d'habitants ?|Le Nigeria|La France|Plus de 220 mi
 monde|Quel continent compte le plus de pays ?|L'Afrique|L'Asie|54 pays contre un peu moins de 50.
 fete|Quelle fête arrive en premier dans l'année ?|La Chandeleur|La Saint-Valentin|Le 2 février contre le 14.
 nostal|Quelle voiture est la plus ancienne ?|La 2 CV|La Renault 4L|1948 contre 1961.
-nostal|Quel jeu télévisé est le plus ancien ?|Le Jeu des mille euros|Questions pour un champion|1958 à la radio, sous un autre nom, contre 1988 à la télévision.
+nostal|Quelle émission de jeu est la plus ancienne ?|Le Jeu des mille euros|Questions pour un champion|1958 à la radio, sous un autre nom, contre 1988 à la télévision.
 zik|Quelle chanson est la plus ancienne ?|La Mer, de Charles Trenet|Ne me quitte pas, de Jacques Brel|1946 contre 1959.
 zik|Qui est né en premier ?|Dalida|Johnny Hallyday|1933 contre 1943.
 zik|Quel groupe a débuté en premier ?|BTS|BLACKPINK|2013 contre 2016.

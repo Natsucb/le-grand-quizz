@@ -7,11 +7,11 @@ sport|Tennis;Badminton;Volley;Ping-pong|Un filet au milieu|
 sport|Rugby;Football américain;Melon;Œuf|Une forme ovale|
 hist|Louis XVI;Marie-Antoinette;Robespierre;Danton|Ils ont été guillotinés|
 hist|César;Henri IV;Lincoln;Kennedy|Ils ont été assassinés|
-hist|Lincoln;Washington;Jefferson;Roosevelt|Leur visage est sculpté sur le mont Rushmore|
+hist|Lincoln;Washington;Jefferson;Roosevelt|Leur visage est sculpté sur le mont Rushmore|« Présidents américains » peut compter aussi.
 cine|Sean Connery;Roger Moore;Pierce Brosnan;Daniel Craig|Ils ont joué James Bond|
 cine|Titanic;Inception;The Revenant;Le Loup de Wall Street|Leonardo DiCaprio y joue|
 cine|Intouchables;Lupin;Le Chant du loup;Samba|Omar Sy y joue|
-disney|Simba;Bambi;Nemo;Cendrillon|Ils ont perdu un parent|
+disney|Simba;Bambi;Nemo;Cendrillon|Ils ont perdu un parent|Tous dans un film Disney ou Pixar.
 disney|Donald;Daisy;Picsou;Riri|Des canards|
 zik|John;Paul;George;Ringo|Les Beatles|
 zik|Do;Mi;Sol;Si|Des notes de musique|
@@ -40,7 +40,7 @@ marque|Mars;Twix;Bounty;Snickers|Des barres chocolatées|
 marque|Clio;Twingo;Mégane;Scénic|Des Renault|
 marque|Klippan;Billy;Kallax;Malm|Des meubles Ikea|
 nostal|Pascal;Voltaire;Saint-Exupéry;Eiffel|Ils étaient sur des billets en francs|
-nostal|Pif;Mickey;Picsou;Spirou|Des magazines de BD pour enfants|
+nostal|Pif;Mickey;Picsou;Spirou|Des magazines de BD pour enfants|« Personnages de BD » peut compter aussi.
 tech|Edge;Firefox;Chrome;Safari|Des navigateurs Internet|
 tech|Python;Java;Ruby;Swift|Des langages de programmation|
 jv|Blinky;Pinky;Inky;Clyde|Les fantômes de Pac-Man|

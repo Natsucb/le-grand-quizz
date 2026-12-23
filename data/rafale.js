@@ -114,7 +114,7 @@ Animal du foie gras ?|Le canard ou l'oie
 Alcool de riz japonais ?|Le saké
 Alcool de la margarita ?|La tequila
 Fromage de la pizza ?|La mozzarella
-Pâte de la bûche de Noël ?|La génoise (biscuit roulé)
+Gâteau roulé de Noël ?|La bûche
 Auteur de « Germinal » ?|Zola
 Auteur de « Hamlet » ?|Shakespeare
 Auteur de « L'Avare » ?|Molière
@@ -154,7 +154,7 @@ Saison où tombent les feuilles ?|L'automne
 Premier mois de l'été ?|Juin
 Dernier mois de l'année ?|Décembre
 Signe astrologique avec une crinière ?|Lion
-Signe astrologique avec une pince et une queue ?|Scorpion
+Signe astrologique avec des pinces et un dard ?|Scorpion
 Dieu grec de la guerre ?|Arès
 Dieu romain de la mer ?|Neptune
 Dieu romain de la guerre ?|Mars
@@ -232,7 +232,7 @@ Marque de voiture au trident ?|Maserati
 Marque au crocodile ?|Lacoste
 Marque aux chevrons ?|Citroën
 Marque de la pâte à tartiner la plus célèbre ?|Nutella
-Marque du Père Noël à la pub ?|Coca-Cola
+Marque de soda célèbre pour ses pubs avec le Père Noël ?|Coca-Cola
 Monnaie de l'Italie avant l'euro ?|La lire
 Monnaie de la Chine ?|Le yuan
 Monnaie de la Russie ?|Le rouble
@@ -299,7 +299,7 @@ Mammifère qui porte ses petits dans une poche ?|Le kangourou
 Oiseau de nuit de Harry Potter ?|La chouette (Hedwige)
 Couleur de la casquette de Mario ?|Rouge
 Le héros à la crinière dans « Le Roi lion », fils de Mufasa ?|Simba
-Quel objet sert à se protéger du soleil sur le nez ?|Des lunettes de soleil
+Que porte-t-on sur le nez quand la lumière éblouit ?|Des lunettes de soleil
 Avec quoi mange-t-on des sushis ?|Des baguettes
 Quelle ville a l'Opéra en forme de voiles blanches ?|Sydney
 Que fait-on en appuyant sur « Ctrl + Z » ?|On annule

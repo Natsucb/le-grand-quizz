@@ -40,7 +40,7 @@ jv|Pikachu|Mon numéro est le 25|Je n'aime pas rester dans ma Ball|Mes joues son
 anime|Son Goku|Mon nom de naissance est Kakarotto|Je m'inspire du Roi Singe|J'ai une queue quand je suis petit|Mon meilleur ami est chauve|Je lance des kaméhaméha
 disney|La Reine des neiges (Elsa)|Je m'inspire d'un conte d'Andersen|Mes parents ont péri en mer|Je porte souvent des gants|Ma sœur s'appelle Anna|Je suis libérée, délivrée
 serie|Homer Simpson|Mon deuxième prénom est Jay|J'ai eu plus de cent métiers|Je travaille dans le nucléaire|J'adore les donuts|Je dis « D'oh ! »
-serie|Walter White|Mon nom de famille est une couleur|Je conduis une Pontiac Aztek|Je suis professeur de chimie|Mon associé s'appelle Jesse|Je suis Heisenberg
+serie|Walter White|Mon nom de famille est une couleur, en anglais|Je conduis une Pontiac Aztek|Je suis professeur de chimie|Mon associé s'appelle Jesse|Je suis Heisenberg
 impro|Le smartphone|On me touche plus de 100 fois par jour|Je contiens un peu d'or|J'ai plusieurs yeux|On me cherche partout, parfois en me tenant|Je sers aussi à téléphoner
 impro|Le papier toilette|Je suis né en Chine|J'ai créé des disputes sur mon sens de montage|J'ai été dévalisé en mars 2020|Je suis souvent en triple épaisseur|Je vis aux toilettes
 region|La Bretagne|Mon drapeau s'appelle le Gwenn ha Du|J'ai ma propre langue celtique|J'ai des alignements de pierres à Carnac|On me taquine sur ma météo|Je suis le pays des crêpes

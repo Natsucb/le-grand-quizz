@@ -128,11 +128,11 @@ lang|« Anticonstitutionnellement » compte 25 lettres.|V|C'est l'un des plus lo
 lang|Le mot « avocat » a la même origine pour le fruit et le métier.|F|Le fruit vient du nahuatl, le métier du latin.
 monde|En Bulgarie, hocher la tête de haut en bas peut vouloir dire non.|V|Le geste y est traditionnellement inversé.
 monde|Le bubble tea a été inventé à Taïwan.|V|Dans les années 1980.
-monde|On parle français dans plus de vingt pays où il est langue officielle.|V|Il est langue officielle, seul ou avec d'autres, dans plus de 25 pays.
+monde|Le français est langue officielle dans plus de vingt pays.|V|Seul ou à côté d'autres langues, et sur plusieurs continents.
 monde|Il existe plus de 300 langues parlées en Papouasie-Nouvelle-Guinée.|V|On en compte même plus de 800.
 fete|Le sapin de Noël décoré est une tradition née en Provence.|F|Elle vient d'Alsace et du monde germanique.
 fete|Au Japon, beaucoup de familles mangent du poulet frit de fast-food à Noël.|V|Une campagne de publicité des années 1970 a lancé la mode.
-fete|Le Père Noël est rouge parce que Coca-Cola a inventé cette couleur.|F|On le voyait déjà en rouge avant ; la publicité a surtout popularisé cette image.
+fete|C'est Coca-Cola qui a eu l'idée d'habiller le Père Noël en rouge.|F|On le voyait déjà en rouge avant ; la publicité a surtout popularisé cette image.
 fete|Le Nouvel An chinois tombe chaque année le 1er février.|F|La date change : entre le 21 janvier et le 20 février environ.
 fete|En Australie, Noël tombe en plein été.|V|Certains le fêtent à la plage.
 nostal|La télévision française est passée à la couleur en 1967.|V|Le 1er octobre, sur la deuxième chaîne.
@@ -145,7 +145,7 @@ sport|L'escalade est devenue une épreuve olympique à Tokyo.|V|Elle est entrée
 sport|Les femmes participent aux Jeux olympiques depuis 1896.|F|Elles y sont admises à partir de 1900, à Paris.
 region|La plus longue frontière terrestre de la France est avec le Brésil.|V|Environ 730 km, en Guyane.
 region|Il existe des crocodiles ou caïmans à l'état sauvage en France.|V|Des caïmans vivent en Guyane.
-food|Les frites sont servies dans certaines recettes de tajine.|V|C'est courant dans plusieurs familles du Maghreb.
+food|Le couscous est inscrit au patrimoine immatériel de l'UNESCO.|V|Depuis 2020, à la demande commune de l'Algérie, du Maroc, de la Mauritanie et de la Tunisie.
 tech|Le premier programme informatique publié est attribué à une femme.|V|Ada Lovelace, en 1843.
 sport|Raymond Poulidor n'a jamais porté le maillot jaune du Tour de France.|V|Malgré huit podiums à Paris.
 `;

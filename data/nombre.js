@@ -88,7 +88,7 @@ nat|Quel âge a fêté en 2022 Jonathan, la plus vieille tortue du monde ?|190|a
 monde|Combien de pays compte le continent africain, d'après l'ONU ?|54|pays
 monde|Combien de lettres compte l'alphabet arabe ?|28|lettres
 monde|Combien de caractères de base compte l'alphabet hiragana japonais ?|46|caractères
-fete|Combien de grains de raisin mange-t-on en Espagne aux douze coups de minuit, au Nouvel An ?|12|grains
+fete|Combien de grains de raisin mange-t-on en Espagne à minuit, au Nouvel An ?|12|grains
 fete|Combien de cases a un calendrier de l'Avent classique ?|24|cases
 nostal|Combien de francs valait un euro, à l'arrondi habituel ?|6.56|francs|6,55957 exactement.
 nostal|En quelle année la Citroën 2 CV a-t-elle été présentée au public ?|1948|

@@ -90,7 +90,7 @@ lit|Qui a écrit « Les Misérables » ?|Victor Hugo|Émile Zola|Honoré de Balz
 lit|Quel est le métier d'Hercule Poirot ?|Détective privé|Médecin|Avocat|Journaliste
 lit|Qui a écrit « L'Étranger » ?|Albert Camus|Jean-Paul Sartre|André Gide|Boris Vian
 lit|Quel est le numéro de l'astéroïde du Petit Prince ?|B 612|A 113|C 3|B 52
-lit|Quel animal est Milou dans « Tintin » ?|Un fox-terrier|Un caniche|Un westie|Un bichon
+lit|De quelle race est Milou, le chien de Tintin ?|Un fox-terrier|Un caniche|Un westie|Un bichon
 lit|Dans « Le Seigneur des anneaux », où faut-il détruire l'Anneau ?|La Montagne du Destin|Le gouffre de Helm|La Moria|Minas Tirith
 lit|Qui a écrit « Le Malade imaginaire » ?|Molière|Racine|Corneille|Marivaux
 lit|Quel roman de George Orwell invente Big Brother ?|1984|Le Meilleur des mondes|Fahrenheit 451|La Ferme des animaux
@@ -139,9 +139,9 @@ disney|Comment s'appelle le poisson-clown enlevé par un dentiste chez Pixar ?|N
 disney|Comment s'appelle le bonhomme de neige de « La Reine des neiges » ?|Olaf|Sven|Kristoff|Hans
 disney|Quel plat donne son nom à un film Pixar avec un rat cuisinier ?|Ratatouille|Bouillabaisse|Cassoulet|Blanquette
 disney|Dans « Vaiana », qui est le demi-dieu à l'hameçon ?|Maui|Tamatoa|Te Fiti|Tala
-disney|Quelle est l'arme de Raiponce ?|Une poêle|Un arc|Une épée|Un fouet
+disney|Avec quel ustensile Raiponce se défend-elle ?|Une poêle|Un rouleau à pâtisserie|Une louche|Une fourchette
 impro|De quoi a peur un hippopotomonstrosesquippedaliophobe ?|Des mots trop longs|Des hippopotames|Des monstres|Des lundis
-impro|Quel est l'animal national de l'Écosse ?|La licorne|Le chardon|Le mouton|Le monstre du Loch Ness
+impro|Quel est l'animal national de l'Écosse ?|La licorne|Le cerf|Le mouton|Le monstre du Loch Ness
 impro|Quel objet a été envoyé dans l'espace par SpaceX en 2018 ?|Une voiture|Un piano|Une pizza|Un canapé
 impro|Au Japon, quel repas est devenu une tradition de Noël ?|Du poulet frit KFC|Une pizza|Des sushis géants|Un couscous
 impro|En anglais, comment s'appelle le point sur la lettre i ?|Un tittle|Un bitto|Un puncti|Un pixou
@@ -235,7 +235,7 @@ nat|Quel est le plus grand félin du monde ?|Le tigre|Le lion|Le jaguar|Le léop
 nat|Quel arbre perd ses aiguilles en automne ?|Le mélèze|Le sapin|Le pin|L'épicéa
 myth|Quel héros affronte le sphinx et résout son énigme ?|Œdipe|Persée|Thésée|Jason
 tech|Que signifie « USB » ?|Universal Serial Bus|United System Board|Ultra Speed Byte|Universal Storage Box
-lang|Laquelle de ces expressions est un oxymore ?|Un silence assourdissant|Monter en haut|Une grosse colère|Petit à petit
+lang|Comment appelle-t-on une expression qui réunit deux contraires, comme « un silence assourdissant » ?|Un oxymore|Un pléonasme|Un palindrome|Une anagramme
 lang|Que veut dire « procrastiner » ?|Remettre au lendemain|Parler trop|Dormir debout|Manger entre les repas
 hist|Quelle reine d'Angleterre était surnommée « la Reine vierge » ?|Élisabeth Ire|Victoria|Marie Tudor|Anne Boleyn
 hist|Quel traité met fin à la Première Guerre mondiale avec l'Allemagne ?|Le traité de Versailles|Le traité de Rome|Le traité de Vienne|Le traité de Verdun
@@ -246,7 +246,7 @@ monde|Quel pays a inventé le karaoké ?|Le Japon|La Corée du Sud|Les Philippin
 monde|De quelle région du monde vient le rythme zouk ?|Les Antilles|Le Maghreb|Les Balkans|La Polynésie
 monde|Quelle langue parle-t-on principalement au Brésil ?|Le portugais|L'espagnol|Le brésilien|L'italien
 monde|Quel tissu coloré est emblématique de l'Afrique de l'Ouest ?|Le wax|Le tartan|Le tweed|Le batik indonésien
-monde|Que mange-t-on avec des baguettes que l'on ne plante jamais dedans, au Japon ?|Le riz|La glace|La pomme|Le pain
+monde|Au Japon, dans quel aliment ne faut-il surtout pas planter ses baguettes à la verticale ?|Le riz|Le tofu|Le poisson|L'omelette
 monde|Dans quel archipel danse-t-on le 'ori tahiti ?|La Polynésie française|Les Canaries|Les Baléares|Les Comores
 monde|Comment s'appelle l'habit traditionnel coréen ?|Le hanbok|Le kimono|Le áo dài|Le sari
 fete|Quelle fête marque la fin du ramadan ?|L'Aïd el-Fitr|Hanouka|Diwali|Le Têt
@@ -258,13 +258,13 @@ fete|En Provence, combien de desserts sert-on traditionnellement à Noël ?|13|7
 fete|Que distribue-t-on dans des enveloppes rouges au Nouvel An chinois ?|De l'argent|Des bonbons|Des poèmes|Des graines
 fete|Quel jour les enfants reçoivent-ils traditionnellement leurs cadeaux en Espagne ?|Le jour des Rois|Le 1er novembre|Le Mardi gras|Le lundi de Pâques
 fete|Comment s'appellent les petits personnages de la crèche provençale ?|Les santons|Les cigalons|Les fadas|Les minots
-nostal|Quelle chaîne diffusait la télévision française dans les années 1960 ?|L'ORTF|TF1|Canal+|M6
+nostal|Quel organisme gérait la radio et la télévision françaises à la fin des années 1960 ?|L'ORTF|TF1|Le CSA|L'INA
 nostal|Quel était le surnom de la Citroën 2 CV ?|La Deuche|La Coccinelle|La Quatrelle|La Déesse
 nostal|Quelle émission de cirque passait à la télévision le mercredi soir ?|La Piste aux étoiles|Intervilles|Âge tendre et tête de bois|Thalassa
 nostal|Quel vélo à moteur noir démarrait en pédalant ?|Le Solex|La Vespa|Le BMX|Le Segway
-nostal|Quelle speakerine a été l'un des visages les plus célèbres de l'ORTF ?|Jacqueline Joubert|Claire Chazal|Évelyne Dhéliat|Sophie Davant
+nostal|Quelle speakerine, pionnière de la télévision, est la mère d'Antoine de Caunes ?|Jacqueline Joubert|Claire Chazal|Évelyne Dhéliat|Sophie Davant
 nostal|Que mettait-on dans un juke-box pour entendre une chanson ?|Une pièce|Un ticket de métro|Une cassette|Une clé
-nostal|Quel magazine jeunesse a donné son nom à une photo géante de vedettes prise en 1966 ?|Salut les copains|Podium|OK !|Pif Gadget
+nostal|Quel magazine a réuni une quarantaine de vedettes yéyé sur une même photo en 1966 ?|Salut les copains|Podium|OK !|Pif Gadget
 tech|Sur quelle plateforme les streamers diffusent-ils leurs parties en direct ?|Twitch|LinkedIn|Vinted|Doctolib
 tech|Sur quel réseau a-t-on popularisé les « trends » dansées de quelques secondes ?|TikTok|LinkedIn|Pinterest|Skyblog
 tech|Quel youtubeur français a gravi l'Everest dans le documentaire « Kaizen » ?|Inoxtag|Squeezie|Cyprien|Norman
@@ -290,7 +290,7 @@ cine|Quelle réalisatrice a signé « Barbie » en 2023 ?|Greta Gerwig|Sofia Cop
 sport|Quel pays a gagné la Coupe du monde de football 2026 ?|L'Espagne|L'Argentine|La France|L'Angleterre
 sport|Quel cycliste, éternel deuxième, était surnommé « Poupou » ?|Raymond Poulidor|Jacques Anquetil|Bernard Hinault|Louison Bobet
 sport|Quelle joueuse de tennis a gagné 23 tournois du Grand Chelem en simple ?|Serena Williams|Steffi Graf|Amélie Mauresmo|Iga Świątek
-sport|Qu'est-ce que le cécifoot ?|Du football pour joueurs déficients visuels|Du football sur sable|Du football en fauteuil|Du football à cinq en salle
+sport|Qu'est-ce que le cécifoot ?|Du football pour joueurs déficients visuels|Du football sur sable|Du football en fauteuil|Du football dans l'eau
 sport|Quelle gymnaste américaine compte le plus de médailles mondiales ?|Simone Biles|Nadia Comaneci|Sunisa Lee|Larisa Latynina
 hist|Quel homme politique martiniquais et poète a écrit « Cahier d'un retour au pays natal » ?|Aimé Césaire|Frantz Fanon|Édouard Glissant|Gaston Monnerville
 hist|Quelle artiste et résistante née aux États-Unis est entrée au Panthéon en 2021 ?|Joséphine Baker|Lucie Aubrac|Simone Veil|Germaine Tillion
@@ -300,8 +300,8 @@ region|Quelle est la préfecture de la Guadeloupe ?|Basse-Terre|Pointe-à-Pitre|
 region|Comment s'appelle le volcan très actif de La Réunion ?|Le piton de la Fournaise|La montagne Pelée|La Soufrière|Le puy de Dôme
 food|Quel plat vietnamien est un bouillon de nouilles parfumé ?|Le phở|Le ramen|Le bánh mì|Le pad thaï
 food|Quel plat sénégalais mélange riz et poisson ?|Le thiéboudiène|Le mafé|Le yassa|L'attiéké
-food|Quel plat réunionnais épicé se sert avec du riz et des grains ?|Le rougail saucisse|Le colombo|Le poulet boucané|L'accra
-lit|Quel héros de BD belge est créé par André Franquin et enchaîne les gaffes ?|Gaston Lagaffe|Achille Talon|Boule|Ric Hochet
+food|Quel plat réunionnais fait mijoter de la charcuterie fumée avec de la tomate et du piment ?|Le rougail saucisse|Le colombo|Le poulet boucané|L'accra
+lit|Quel employé de bureau, roi de la sieste et des catastrophes, a été créé par André Franquin ?|Gaston Lagaffe|Achille Talon|Boule|Ric Hochet
 lit|Quelle autrice iranienne a signé la BD « Persepolis » ?|Marjane Satrapi|Pénélope Bagieu|Claire Bretécher|Riad Sattouf
 lit|Quelle autrice a écrit la saga « Hunger Games » ?|Suzanne Collins|Stephenie Meyer|Veronica Roth|J. K. Rowling
 `;

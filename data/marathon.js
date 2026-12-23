@@ -64,7 +64,7 @@ Qui est l'ennemi de Harry Potter ?|Voldemort
 Combien font 100 moins 37 ?|63
 Quel justicier de Gotham s'habille en noir ?|Batman
 # Le wagon doré
-Quel métal reçoit le deuxième ?|L'argent
+De quel métal est la médaille du deuxième ?|L'argent
 Combien de nains avec Blanche-Neige ?|Sept
 Quelle est la capitale du Portugal ?|Lisbonne
 Qui chante « Billie Jean » ?|Michael Jackson
@@ -109,7 +109,7 @@ Quelle planète est surnommée la planète bleue ?|La Terre
 Quel sport pratiquait Rafael Nadal ?|Le tennis
 Que porte la statue de la Liberté dans sa main droite ?|Une torche
 # Le wagon gourmand
-Quel fruit sec entoure le cœur d'un Ferrero Rocher ?|La noisette
+Quel fruit sec entier trouve-t-on au centre d'un Ferrero Rocher ?|La noisette
 Quel est le légume préféré de Popeye ?|L'épinard
 De quel pays vient le tiramisu ?|L'Italie
 Combien de parts dans deux pizzas coupées en huit ?|Seize
@@ -141,7 +141,7 @@ Combien de jours compte le mois de décembre ?|31
 Quel oiseau farci sert-on souvent à Noël ?|La dinde
 De quelle couleur est la barbe du Père Noël ?|Blanche
 Quel fruit offre-t-on souvent avec le chocolat à Noël ?|La clémentine
-Quel mois fête-t-on la musique ?|Juin
+En quel mois est la fête de la musique ?|Juin
 Que lance-t-on au carnaval, en petits papiers ronds ?|Des confettis
 À quelle heure se souhaite-t-on la bonne année ?|Minuit
 # Le wagon du monde
@@ -159,7 +159,7 @@ Quel réseau social a une note de musique pour logo ?|TikTok
 Prénom du chanteur Trenet ?|Charles
 Quel plombier est la star de Nintendo ?|Mario
 Quelle monnaie a remplacé le franc ?|L'euro
-Que veut dire « OK » avec le pouce levé ?|D'accord
+Que veut dire un pouce levé ?|D'accord, c'est bon
 Quel jeu de boules joue-t-on à l'ombre des platanes ?|La pétanque
 Quel appareil sert à téléphoner et à faire des photos ?|Le smartphone
 `;

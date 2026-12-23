@@ -47,7 +47,7 @@ Film|Coureur de lame|Blade Runner|Ridley Scott
 Film|Meilleur pistolet|Top Gun|Avec Tom Cruise
 Film|Fille disparue|Gone Girl|David Fincher
 Film|Sors|Get Out|Jordan Peele
-Film|Combattants de fantômes|Ghostbusters|S.O.S. Fantômes, en France
+Film|Casseurs de fantômes|Ghostbusters|S.O.S. Fantômes, en France
 Film|Homme-araignée|Spider-Man|
 Film|Homme de fer|Iron Man|
 Série|Jeu de trônes|Game of Thrones|

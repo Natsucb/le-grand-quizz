@@ -100,9 +100,9 @@ lit|« Longtemps, je me suis couché de bonne heure. »|À la recherche du temps
 lit|« S'il vous plaît… dessine-moi un mouton ! »|Le Petit Prince|Le petit prince à l'aviateur
 lit|« Mille millions de mille sabords ! »|Tintin|Le capitaine Haddock
 cine|« Puisse le sort vous être favorable ! »|Hunger Games|Effie
-cine|« Tu es un sorcier, Harry. »|Harry Potter à l'école des sorciers|Hagrid
+cine|« Tu es un sorcier ! »|Harry Potter à l'école des sorciers|Hagrid
 lit|« Aujourd'hui, maman est morte. »|L'Étranger|Première phrase du roman de Camus
 cine|« Franchement, ma chère, c'est le cadet de mes soucis. »|Autant en emporte le vent|Rhett Butler à Scarlett
-nostal|« Bonne nuit, les petits ! »|Bonne nuit les petits|Nounours et le marchand de sable
-marque|« Parce que je le vaux bien. »|L'Oréal|.
+nostal|« Ah que coucou ! »|Les Guignols de l'info|La marionnette de Johnny Hallyday
+marque|« Parce que je le vaux bien. »|L'Oréal|Slogan
 `;
