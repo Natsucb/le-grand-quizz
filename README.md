@@ -46,6 +46,7 @@ Aucune épreuve ne demande de répondre en même temps à voix haute. Selon l'é
 - Il faut **Internet** sur tous les appareils (Wi-Fi ou 4G, pas forcément le même réseau).
 - Sur iPad et iPhone, **désactivez le mode silencieux** et montez le volume. Une enceinte Bluetooth fait une vraie différence.
 - Gardez la page du maître du jeu **ouverte et au premier plan** : c'est elle qui fait tourner la partie. Si elle se recharge, touchez « Reprendre » : tout est conservé.
+- **Une question ratée ?** Le bouton « Nulle » la retire du jeu sur cet appareil et en pose une autre. La liste des questions signalées se partage depuis le podium ou les réglages ; faites-le le soir même, car le navigateur peut effacer sa mémoire.
 - Une question déjà posée ne revient qu'une fois toutes les autres épuisées (mémoire propre à l'appareil).
 
 ## Les questions

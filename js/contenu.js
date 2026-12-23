@@ -72,9 +72,23 @@ export const oublierVues = () => localStorage.removeItem('lgq-vues');
 export const nbVues = () => Object.values(lireVues()).reduce((n, v) => n + v.length, 0);
 export function marquerVue(banque, x) { const v = lireVues(); (v[banque] = v[banque] || []).includes(cle(x)) || v[banque].push(cle(x)); try { localStorage.setItem('lgq-vues', JSON.stringify(v)); } catch {} }
 
+/* ---------- Questions signalées ----------  Retirées du jeu sur cet appareil : { b : banque, id, q, r, motif, d } */
+const lireNulles = () => { try { const l = JSON.parse(localStorage.getItem('lgq-nulles')); return Array.isArray(l) ? l : []; } catch { return []; } };
+let nulles = lireNulles(), retirees = new Set(nulles.map(x => x.b + '|' + x.id));
+const garderNulles = l => { nulles = l; retirees = new Set(l.map(x => x.b + '|' + x.id)); try { localStorage.setItem('lgq-nulles', JSON.stringify(l)); } catch {} };
+export const signalees = () => nulles;
+export const estNulle = (b, id) => retirees.has(b + '|' + id);
+export const signaler = x => { if (!estNulle(x.b, x.id)) garderNulles([...nulles, x]); };
+export const remettre = i => garderNulles(nulles.filter((_, j) => j !== i));
+const bonne = b => x => !estNulle(b, x.q || x.mot);
+/** Question [énoncé, réponse] d'un niveau de L'Échelle ; si elle a été retirée, celle du niveau le plus proche. */
+export const ligneEchelle = (th, niv) => { const l = BANQUES.echelle.find(x => x.q === th).l; return [0, -1, 1, -2, 2, -3, 3].map(d => l[niv - 1 + d]).find(x => x && !estNulle('echelle', x[0])) || l[niv - 1]; };
+/** Les huit questions d'un Grand Huit ; une question retirée est remplacée par celle d'une autre série. */
+export const lignesMarathon = g => { const libres = melange(BANQUES.marathon.filter(x => x !== g).flatMap(x => x.l).filter(x => !estNulle('marathon', x[0]))); return g.l.map(x => estNulle('marathon', x[0]) && libres.length ? libres.pop() : x); };
+
 /** Tire n éléments : jamais vus d'abord, en variant les thèmes, en écartant les thèmes exclus. */
 export function tirer(banque, n, exclus = [], marquer = true) {
-  let base = BANQUES[banque].filter(x => !x.th || !exclus.includes(x.th)); if (!base.length) base = BANQUES[banque];
+  let base = BANQUES[banque].filter(x => (!x.th || !exclus.includes(x.th)) && bonne(banque)(x)); if (!base.length) base = BANQUES[banque];
   const vues = new Set(lireVues()[banque] || []);
   const doser = (liste, k) => { // un style au poids, moins probable s'il vient de sortir, puis un titre au hasard dans ce style
     const par = {}, nb = {}, pris = []; melange(liste).forEach(x => (par[x.th] ||= []).push(x));
@@ -95,7 +109,7 @@ export function tirer(banque, n, exclus = [], marquer = true) {
 // Questions qu'on peut poser à voix haute sans propositions : buzzer, et quatre choix quand l'énoncé se suffit.
 const FERMEE = /\b(lequel|laquelle|lesquels|lesquelles|parmi|ces|celui|celle)\b/i;
 const ORALES = [...BANQUES.buzz.map(x => ({ b: 'buzz', th: x.th, q: x.q, r: x.r })), ...BANQUES.qcm.filter(x => !FERMEE.test(x.q)).map(x => ({ b: 'qcm', th: x.th, q: x.q, r: x.c[0], ch: x.c }))];
-const neuve = v => x => !(v[x.b] || []).includes(cle(x));
+const neuve = v => x => !(v[x.b] || []).includes(cle(x)) && bonne(x.b)(x);
 /** n thèmes au hasard, d'abord ceux qui ont encore au moins min questions jamais posées. */
 export function tirerThemes(n, deja = [], exclus = [], min = 4) {
   const v = lireVues(), nb = {}; ORALES.filter(neuve(v)).forEach(x => { nb[x.th] = (nb[x.th] || 0) + 1; });
@@ -103,7 +117,7 @@ export function tirerThemes(n, deja = [], exclus = [], min = 4) {
   const out = [...l.filter(t => nb[t] >= min), ...l.filter(t => !(nb[t] >= min)), ...melange(ok.filter(t => deja.includes(t))), ...melange(Object.keys(THEMES).filter(t => !ok.includes(t)))];
   return out.slice(0, n);
 }
-export function tirerDuTheme(th, n) { const v = lireVues(), l = melange(ORALES.filter(x => x.th === th)), f = neuve(v); return [...l.filter(f), ...l.filter(x => !f(x))].slice(0, n); }
+export function tirerDuTheme(th, n) { const v = lireVues(), l = melange(ORALES.filter(x => x.th === th && bonne(x.b)(x))), f = neuve(v); return [...l.filter(f), ...l.filter(x => !f(x))].slice(0, n); }
 export function tirerStyles(n, deja = [], exclus = []) {
   const tous = Object.keys(STYLES), ok = tous.filter(s => !exclus.includes(s)), out = [], autreFam = s => !out.some(o => famille[o] === famille[s]);
   while (out.length < n) { // d'abord des styles neufs de familles différentes, puis ce qui reste
@@ -112,4 +126,4 @@ export function tirerStyles(n, deja = [], exclus = []) {
   }
   return out;
 }
-export function tirerDuStyle(s, n) { const v = new Set(lireVues().btm || []), l = melange(BANQUES.btm.filter(x => x.s === s)); return [...l.filter(x => !v.has(cle(x))), ...l.filter(x => v.has(cle(x)))].slice(0, n); }
+export function tirerDuStyle(s, n) { const v = new Set(lireVues().btm || []), l = melange(BANQUES.btm.filter(x => x.s === s && bonne('btm')(x))); return [...l.filter(x => !v.has(cle(x))), ...l.filter(x => v.has(cle(x)))].slice(0, n); }

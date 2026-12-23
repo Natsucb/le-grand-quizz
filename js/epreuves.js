@@ -1,5 +1,5 @@
 // Les 38 épreuves. Chaque moteur décrit : init, scène publique, commandes du maître du jeu, actions, messages des équipes.
-import { BANQUES, BAC, THEMES, STYLES, melange, tirer, marquerVue } from './contenu.js';
+import { BANQUES, BAC, THEMES, STYLES, melange, tirer, marquerVue, estNulle, ligneEchelle, lignesMarathon } from './contenu.js';
 import { h, pl } from './ui.js';
 
 const nettoie = s => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
@@ -21,8 +21,12 @@ const secouer = s => { const a = [...majus(s)]; let m; do m = melange(a); while 
 const buzzer = {
   init(R, H, n) {
     const k = R.k;
-    if (k === 'duel') { R.items = H.tirer('duel', n).flatMap(g => melange(g.items).slice(0, 8).map((x, j) => ({ lab: g.q, q: x.p, ch: g.ch, rep: g.ch[x.n], note: x.note, neuf: j === 0 }))); }
-    else R.items = H.tirer(k, n).map(x => {
+    if (k === 'duel') { R.items = H.tirer('duel', n).flatMap(g => melange(g.items.filter(x => !estNulle('duel', x.p))).slice(0, 8).map((x, j) => ({ src: x.p, lab: g.q, q: x.p, ch: g.ch, rep: g.ch[x.n], note: x.note, neuf: j === 0 }))); }
+    else R.items = H.tirer(k, n).map(x => buzzer.fiche(k, x));
+    buzzer.prep(R, H);
+  },
+  fiche(k, x) {
+    const f = (() => {
       if (k === 'btm') return { lab: STYLES[x.s], m: x, rep: `${x.w} — ${x.a}`, titre: x.w, art: x.a };
       if (k === 'bte') return { lab: { Film: 'Quel film ?', 'Série': 'Quelle série ?', Disney: 'Quel Disney ?', Anime: 'Quel anime ?', 'Dessin animé': 'Quel dessin animé ?', 'Jeu vidéo': 'Quel jeu vidéo ?' }[x.s], m: x, rep: x.o, note: `« ${x.w} », ${x.a}` };
       if (k === 'indices') return { lab: 'Qui suis-je ?', ind: x.ind, rep: x.r };
@@ -34,8 +38,8 @@ const buzzer = {
       if (k === 'phrase') return { lab: x.th === 'marque' ? 'Finissez le slogan' : 'Finissez la phrase', q: x.q, rep: x.r };
       if (k === 'traduit') return { lab: { Chanson: 'Quel est le vrai titre de cette chanson ?', Film: 'Quel est le vrai titre de ce film ?', 'Série': 'Quel est le vrai titre de cette série ?', 'Jeu vidéo': 'Quel est le vrai titre de ce jeu ?' }[x.type], q: `« ${x.q} »`, rep: x.r, note: x.note };
       return { lab: THEMES[x.th], q: x.q, rep: x.r, note: x.note };
-    });
-    buzzer.prep(R, H);
+    })();
+    f.src = x.q; return f;
   },
   prep(R, H) { R.res = []; R.hors = []; R.main = null; R.nb = 1; R.etape = 'ouvert'; R.son = false; const x = R.items[R.i]; if (x.m) H.extrait('charger', x.m); H.ouvrir(); },
   scene(R, t, H) {
@@ -85,7 +89,8 @@ const buzzer = {
 /* ---------- Nombre à deviner / remise en ordre ---------- */
 const fmt = n => n.toLocaleString('fr-FR', { useGrouping: n >= 10000, maximumFractionDigits: 2 });
 const saisie = {
-  init(R, H, n) { R.items = H.tirer(R.k, n).map(x => ({ th: x.th, q: x.q, n: x.n, unite: x.unite, note: x.note })); saisie.prep(R, H); },
+  init(R, H, n) { R.items = H.tirer(R.k, n).map(saisie.fiche); saisie.prep(R, H); },
+  fiche: x => ({ th: x.th, q: x.q, n: x.n, unite: x.unite, note: x.note }),
   prep(R) { R.rep = {}; R.res = []; R.etape = 'lire'; },
   scene(R, t) {
     const x = R.items[R.i], rev = R.etape === 'reveal', s = { lab: THEMES[x.th], q: x.q };
@@ -152,17 +157,20 @@ const vol = {
 const GAIN = { qcm: 2, vf: 2, intrus: 2, plusmoins: 2, drapeaux: 2, pays: 2, ordre: 3 };
 const REPRISE = ['qcm', 'intrus', 'drapeaux', 'pays', 'cash'];
 const AIDES = { cash: ['Cash', 4, 'aucune proposition'], carre: ['Carré', 2, 'quatre propositions'], duo: ['Duo', 1, 'deux propositions'] };
+const banqueDe = R => R.k === 'cash' ? 'qcm' : R.k === 'juke' ? 'btm' : R.k === 'grille' ? 'echelle' : R.k;
 const oral = {
   init(R, H, n) {
-    const k = R.k, b = k === 'cash' ? 'qcm' : k; R.items = tours(H, n);
-    R.qs = H.tirer(b, R.items.length).map(x => {
+    R.items = tours(H, n); R.qs = H.tirer(banqueDe(R), R.items.length).map(x => oral.fiche(R.k, x)); oral.prep(R, H);
+  },
+  fiche(k, x) {
+    const f = (() => {
       if (k === 'drapeaux' || k === 'pays') { const f = melange(BANQUES[k].filter(y => y.nom !== x.nom && !jumeaux(x.code, y.code))).slice(0, 3).map(y => y.nom), ch = melange([x.nom, ...f]);
         return { q: k === 'pays' ? 'Quel est ce pays ?' : 'À quel pays appartient ce drapeau ?', img: k === 'pays' ? { pays: x.n } : { dr: x.code }, ch, bon: ch.indexOf(x.nom) }; }
       if (k === 'vf') return { th: x.th, q: x.q, ch: ['Vrai', 'Faux'], bon: x.v ? 0 : 1, note: x.note };
       if (k === 'ordre') return { th: x.th, q: x.q ? x.consigne : '', l: x.l, mel: melange(x.l), note: x.note };
       const ch = melange(x.c); return { th: x.th, q: x.q, ch, bon: ch.indexOf(x.c[0]), note: x.note, titre: x.titre };
-    });
-    oral.prep(R, H);
+    })();
+    f.src = x.q; return f;
   },
   prep(R) { R.res = []; R.hors = []; R.main = null; R.mise = 0; R.aide = null; R.etape = R.k === 'pari' ? 'mise' : R.k === 'cash' ? 'aide' : 'question'; },
   q: R => R.qs[R.i % R.qs.length],
@@ -270,8 +278,8 @@ const melangeFixe = x => [...x.ch].sort((a, b) => a.localeCompare(b, 'fr')).join
 const NIV = [2, 5, 8, 10];
 const grille = {
   init(R, H, n) { R.th = H.tirer('echelle', 5, false).map(x => x.q); R.th.forEach(q => marquerVue('echelle', { q })); R.pris = []; R.items = tours(H, n).slice(0, 20); grille.prep(R); },
-  prep(R) { R.res = []; R.hors = []; R.main = null; R.etape = 'theme'; R.choix = null; },
-  q: R => { const [c, l] = R.choix; return BANQUES.echelle.find(x => x.q === R.th[c]).l[NIV[l] - 1]; },
+  prep(R) { R.res = []; R.hors = []; R.main = null; R.etape = 'theme'; R.choix = null; R.lig = null; },
+  q: R => R.lig ||= ligneEchelle(R.th[R.choix[0]], NIV[R.choix[1]]),
   scene(R, t, H) {
     const e = R.items[R.i], n = H.team(e)?.n || '', s = { tour: e, lab: `Au tour de ${n}` };
     if (R.etape === 'theme') s.gril = { th: R.th, pris: R.pris };
@@ -326,22 +334,22 @@ const nioui = {
 /* ---------- L'Échelle ---------- */
 const echelle = {
   init(R, H, n) { R.items = tours(H, n); R.pris = []; echelle.prep(R, H); },
-  prep(R, H) { R.res = []; R.etape = 'theme'; R.niv = 0; R.th = H.tirer('echelle', 3, false, R.pris).map(x => x.q); R.hors = []; R.main = null; },
-  g: R => BANQUES.echelle.find(x => x.q === R.choisi),
+  prep(R, H) { R.res = []; R.etape = 'theme'; R.niv = 0; R.th = H.tirer('echelle', 3, false, R.pris).map(x => x.q); R.hors = []; R.main = null; R.lig = null; },
+  q: R => R.lig ||= ligneEchelle(R.choisi, R.niv),
   scene(R, t, H) {
     const e = R.items[R.i], n = H.team(e)?.n || '', s = { tour: e, lab: `Au tour de ${n}` };
     if (R.etape === 'theme') { s.dit = 'Quel thème choisissez-vous ?'; s.puces = R.th.map(x => [x, 0]); }
     if (R.etape === 'niveau') { s.big = R.choisi; s.info = '1 : facile. 10 : très difficile. Le niveau choisi rapporte autant de points.'; }
-    if (R.niv) { s.lab = `${R.choisi}, niveau ${R.niv}`; s.q = echelle.g(R).l[R.niv - 1][0]; }
+    if (R.niv) { s.lab = `${R.choisi}, niveau ${R.niv}`; s.q = echelle.q(R)[0]; }
     if (R.etape === 'ouvert' || R.etape === 'main') vol.scene(R, t, s);
-    if (R.etape === 'reveal') { s.rep = echelle.g(R).l[R.niv - 1][1]; s.res = R.res; }
+    if (R.etape === 'reveal') { s.rep = echelle.q(R)[1]; s.res = R.res; }
     return s;
   },
   mj(R, H) {
     const o = { btns: [], plus: '' };
     if (R.etape === 'theme') o.btns = R.th.map(x => B('theme', x, 'go', '', x));
     if (R.etape === 'niveau') o.plus = `<div class="echelons">${Array.from({ length: 10 }, (_, i) => `<button data-a="niveau" data-v="${i + 1}">${i + 1}</button>`).join('')}</div>`;
-    if (R.niv) o.sec = h(echelle.g(R).l[R.niv - 1][1]);
+    if (R.niv) o.sec = h(echelle.q(R)[1]);
     if (R.etape === 'question') { o.btns = [B('faux', 'Faux', 'no', 'no'), B('juste', `Juste +${R.niv}`, 'ok', 'ok')]; o.plus = R.chrono ? '' : sablier(); }
     vol.mj(R, H, o); if (R.etape === 'reveal') o.btns = [suiteTour(R, H)];
     return o;
@@ -479,7 +487,7 @@ const toutesFinies = (R, H) => H.eq().filter(e => e.cid).every(e => R.rep[e.id]?
 
 const marathon = {
   init(R, H) { R.items = tours(H, 1); marathon.prep(R, H); },
-  prep(R, H) { R.res = []; R.etape = 'pret'; const g = H.tirer('marathon', 1)[0]; R.nom = g.q; R.l = g.l; R.c = 0; R.v = []; },
+  prep(R, H) { R.res = []; R.etape = 'pret'; const g = H.tirer('marathon', 1)[0]; R.nom = g.q; R.l = lignesMarathon(g); R.c = 0; R.v = []; },
   scene(R, t, H) {
     const e = R.items[R.i], n = H.team(e)?.n || '', s = { tour: e, lab: `${R.nom} : ${n}` };
     if (R.etape === 'pret') { s.dit = 'Qui joue pour l’équipe ?'; s.info = 'Huit questions à la suite, puis huit réponses dans l’ordre.'; }
@@ -524,6 +532,46 @@ export function publique(s, role) {
   for (const k of ['puces', 'liste', 'rep', 'note', 'bon', 'emo', 'mot', 'img', 'disque']) delete s[k];
   if (!s.tour) delete s.lab;
   return s;
+}
+/* ---------- Question signalée ---------- */
+/** La question en cours, pour la retirer du jeu : { b : banque, id, q, r } ; null s'il n'y en a pas à l'écran. */
+export function courante(R) {
+  const m = EPREUVES[R.k].m, t = R.etape, b = banqueDe(R), x = R.items[R.i], o = (id, q, r, ba = b) => id ? { b: ba, id, q, r: r && r !== q ? r : '' } : null, deux = l => l ? o(l[0], l[0], l[1]) : null;
+  if (m === buzzer) return o(x.src, x.m ? x.m.o ? `${x.m.o} : ${x.m.w} — ${x.m.a}` : x.rep : x.src.replace(/;/g, ', '), x.m ? '' : x.rep);
+  if (m === saisie) return o(x.q, x.q, `${x.n} ${x.unite || ''}`.trim());
+  if (m === oral) { const y = oral.q(R); return t === 'mise' ? null : o(y.src, y.img || y.l ? `${y.q} (${y.img ? y.src : y.l.join(', ')})` : y.q, y.img || y.l ? '' : y.ch[y.bon]); }
+  if (m === themes) { const y = themes.q(R); return y && (t === 'question' || t === 'jeu') ? R.k === 'juke' ? o(y.q, `${y.w} — ${y.a}`) : o(y.q, y.q, y.r, y.b) : null; }
+  if (m === grille) return R.choix ? deux(grille.q(R)) : null;
+  if (m === echelle) return R.niv ? deux(echelle.q(R)) : null;
+  if (m === nioui) return t === 'jeu' ? o(R.qs[R.c], R.qs[R.c]) : null;
+  if (m === cartes) return t === 'jeu' ? o(R.cartes[R.c].mot, R.cartes[R.c].mot) : null;
+  if (m === rafale) return t === 'jeu' ? deux([R.qs[R.c].q, R.qs[R.c].r]) : null;
+  if (m === encheres) return o(x.q, x.q);
+  if (m === marathon) return t === 'lecture' ? deux(R.l[R.c]) : t === 'reponse' ? deux(R.l[R.v.length]) : null;
+  return null;
+}
+/** Remplace la question en cours par une autre, si personne n'a encore marqué dessus. Vrai si c'est fait. */
+export function remplacer(R, H) {
+  const m = EPREUVES[R.k].m, t = R.etape, b = banqueDe(R); if (t === 'reveal' || t === 'fin' || m === marathon || m === bac) return false;
+  const autre = (deja = []) => H.tirer(b, 1, true, deja)[0];
+  if (m === cartes) { const y = autre(R.cartes.map(c => c.mot)); if (y) R.cartes[R.c] = y; return !!y; }
+  if (m === rafale) { const y = autre(R.qs.map(q => q.q)); if (y) R.qs[R.c] = y; return !!y; }
+  if (m === nioui) { const y = autre(R.qs); if (y) R.qs[R.c] = y.q; return !!y; }
+  if (m === encheres && t === 'jeu') { H.fond(null); }
+  if (m === themes) {
+    const y = (R.k === 'juke' ? H.duStyle(R.choisi, 60) : H.duTheme(R.choisi, 60)).find(z => !R.qs.some(q => q.q === z.q)); if (!y) { if (R.k !== 'expert' || R.c + 1 >= R.qs.length) return false; R.qs.splice(R.c, 1); themes.noter(R); return true; }
+    if (t === 'question') H.stop(); if (R.k === 'juke') { H.extrait('stop'); R.son = false; }
+    R.qs[R.c] = y; themes.noter(R); if (R.k === 'juke') H.extrait('charger', y); return true;
+  }
+  H.stop(); if (m === saisie) H.fond(null);
+  if (m === grille) { grille.prep(R); return true; } // la case est brûlée, l'équipe en choisit une autre
+  if (m === echelle) { echelle.prep(R, H); return true; }
+  if (R.k === 'duel') { const [x] = R.items.splice(R.i, 1); if (!R.items[R.i]) H.fin(); else { if (x.neuf) R.items[R.i].neuf = true; buzzer.prep(R, H); } return true; }
+  const y = autre(); if (!y) return false;
+  if (m === buzzer) { if (R.items[R.i].m) H.extrait('stop'); R.items[R.i] = buzzer.fiche(R.k, y); }
+  else if (m === oral) R.qs[R.i % R.qs.length] = oral.fiche(R.k, y);
+  else R.items[R.i] = m === saisie ? saisie.fiche(y) : y;
+  m.prep(R, H); return true;
 }
 /* ---------- Une seule voix à la fois ---------- */
 // Dit à tous les écrans qui a la parole : une équipe, celle qui buzzera, ou personne (réponses écrites).
