@@ -388,3 +388,93 @@ Dessin animé|Lego, le film|Everything Is AWESOME!!!|Tegan and Sara|Everything I
 Dessin animé|Moi, moche et méchant|Despicable Me|Pharrell Williams|Despicable Me Pharrell Williams|373915541
 Dessin animé|Kung Fu Panda|Kung Fu Fighting|Cee Lo Green|Kung Fu Fighting (Single Version) Cee Lo Green|7137327
 Dessin animé|Super Mario Bros., le film|Peaches|Jack Black|Peaches Jack Black|2208355417
+Anime|Dragon Ball|Makafushigi Adventure|Hiroki Takahashi|Makafushigi Adventure Hiroki Takahashi|3023051121
+Anime|Dragon Ball Z|We Gotta Power|Hironobu Kageyama|We Gotta Power Hironobu Kageyama|1576033012
+Anime|Dragon Ball Super|Chozetsu Dynamic|Kazuya Yoshii|Chozetsu Dynamic Kazuya Yoshii|3628511672
+Anime|Dragon Ball Super|Limit Break x Survivor|Kiyoshi Hikawa|Limit Break x Survivor Kiyoshi Hikawa|2328649655
+Anime|Naruto|GO!!!|FLOW|GO!!! FLOW|1124776602
+Anime|Naruto|Wind|Akeboshi|Wind Akeboshi|1124198222
+Anime|Naruto Shippuden|Hero's Come Back!!|nobodyknows+|Hero's Come Back!! nobodyknows+|976651752
+Anime|Naruto Shippuden|Closer|Joe Inoue|Closer Joe Inoue|976034772
+Anime|One Piece|Hikari E|The Babystars|Hikari E The Babystars|976087912
+Anime|One Piece|Paint|I Don't Like Mondays.|Paint I Don't Like Mondays.|2354798125
+Anime|L'Attaque des Titans|Call of Silence|Hiroyuki Sawano|Call of Silence Hiroyuki Sawano|370201231
+Anime|L'Attaque des Titans|YouSeeBIGGIRL/T:T|Hiroyuki Sawano|YouSeeBIGGIRL/T:T Hiroyuki Sawano|1192650602
+Anime|L'Attaque des Titans|Red Swan|YOSHIKI|Red Swan YOSHIKI|560321032
+Anime|Demon Slayer|Homura|LiSA|Homura LiSA|1093338122
+Anime|Demon Slayer|Akeboshi|LiSA|Akeboshi LiSA|1516539572
+Anime|Death Note|What's Up, People?!|MAXIMUM THE HORMONE|What's Up, People?! MAXIMUM THE HORMONE|2665324252
+Anime|Bleach|Rolling Star|YUI|Rolling Star YUI|975971522
+Anime|Bleach|Number One|Shiro Sagisu|Number One Shiro Sagisu|1940018297
+Anime|Bleach|Ranbu no Melody|SID|Ranbu no Melody SID|975992652
+Anime|My Hero Academia|Odd Future|UVERworld|Odd Future UVERworld|526633962
+Anime|My Hero Academia|Polaris|BLUE ENCOUNT|Polaris BLUE ENCOUNT|904161152
+Anime|Fullmetal Alchemist|Melissa|Porno Graffitti|Melissa Porno Graffitti|545698902
+Anime|Fullmetal Alchemist|READY STEADY GO|L'Arc-en-Ciel|READY STEADY GO L'Arc-en-Ciel|976828652
+Anime|Fullmetal Alchemist: Brotherhood|Period|CHEMISTRY|Period CHEMISTRY|976080482
+Anime|Jujutsu Kaisen|LOST IN PARADISE|ALI|LOST IN PARADISE ALI|1093607442
+Anime|Chainsaw Man|IRIS OUT|Kenshi Yonezu|IRIS OUT Kenshi Yonezu|3540533651
+Anime|Fairy Tail|Fairy Tail Main Theme|Yasuharu Takanashi|Fairy Tail Main Theme Yasuharu Takanashi|472517562
+Anime|Fairy Tail|Masayume Chasing|BoA|Masayume Chasing BoA|2366917365
+Anime|JoJo's Bizarre Adventure|Il vento d'oro|Yugo Kanno|Il vento d'oro Yugo Kanno|4381165221
+Anime|JoJo's Bizarre Adventure|Great Days|Karen Aoki|Great Days Karen Aoki|4381161861
+Anime|Tokyo Revengers|Cry Baby|Official HIGE DANdism|Cry Baby Official HIGE DANdism|1347377252
+Anime|Haikyū !!|FLY HIGH!!|BURNOUT SYNDROMES|FLY HIGH!! BURNOUT SYNDROMES|976022032
+Anime|Blue Lock|Chaos ga Kiwamaru|UNISON SQUARE GARDEN|Chaos ga Kiwamaru UNISON SQUARE GARDEN|1951233967
+Anime|Solo Leveling|LEveL|SawanoHiroyuki[nZk]|LEveL SawanoHiroyuki[nZk]|2588892792
+Anime|Solo Leveling|ReawakeR|LiSA|ReawakeR LiSA|3126427261
+Anime|Frieren|Sunny|Yorushika|Sunny Yorushika|2595471032
+Anime|Spy × Family|Comedy|Gen Hoshino|Comedy Gen Hoshino|2128227357
+Anime|Mashle|Bling-Bang-Bang-Born|Creepy Nuts|Bling-Bang-Bang-Born Creepy Nuts|2580253682
+Anime|Kaiju N° 8|Abyss|YUNGBLUD|Abyss YUNGBLUD|2716324032
+Anime|Dr. Stone|Good Morning World!|BURNOUT SYNDROMES|Good Morning World! BURNOUT SYNDROMES|975929972
+Anime|Fire Force|Inferno|Mrs. GREEN APPLE|Inferno Mrs. GREEN APPLE|711676642
+Anime|Vinland Saga|MUKANJYO|Survive Said The Prophet|MUKANJYO Survive Said The Prophet|975899312
+Anime|Soul Eater|Resonance|T.M.Revolution|Resonance T.M.Revolution|1100606902
+Anime|Code Geass|O2|ORANGE RANGE|O2 ORANGE RANGE|976817062
+Anime|Sword Art Online|IGNITE|Eir Aoi|IGNITE Eir Aoi|976001772
+Anime|Hunter × Hunter|Hunting for Your Dream|Galneryus|Hunting for Your Dream Galneryus|2665262582
+Anime|Blue Exorcist|CORE PRIDE|UVERworld|CORE PRIDE UVERworld|976372622
+Anime|The Promised Neverland|Touch Off|UVERworld|Touch Off UVERworld|1024962302
+Anime|Samurai Champloo|Battlecry|Nujabes|Battlecry Nujabes|2593430612
+Anime|Samurai Champloo|Shiki no Uta|MINMI|Shiki no Uta MINMI|2593430772
+Anime|Card Captor Sakura|Catch You Catch Me|Gumi|Catch You Catch Me Gumi|2116566277
+Anime|Nicky Larson (City Hunter)|Get Wild|TM NETWORK|Get Wild TM NETWORK|1126054342
+Anime|Ken le survivant|Ai wo Torimodose!!|Crystal King|Ai wo Torimodose!! Crystal King|1576034742
+Anime|Détective Conan|Detective Conan Main Theme|Katsuo Ono|Detective Conan Main Theme Katsuo Ono|1224788692
+Anime|Lupin III|Theme from Lupin III|Yuji Ohno|Theme from Lupin III Yuji Ohno|2524738141
+Anime|Your Name|Nandemonaiya|RADWIMPS|Nandemonaiya RADWIMPS|545599532
+Anime|Your Name|Sparkle|RADWIMPS|Sparkle RADWIMPS|545599502
+Anime|Suzume|Suzume|RADWIMPS|Suzume RADWIMPS|1995625867
+Anime|Le Château dans le ciel|Kimi wo Nosete|Azumi Inoue|Kimi wo Nosete Azumi Inoue|1579870812
+Anime|Mon voisin Totoro|The Path of the Wind|Joe Hisaishi|The Path of the Wind Joe Hisaishi|2338649245
+Anime|Nausicaä de la vallée du vent|Nausicaä of the Valley of the Wind|Joe Hisaishi|Nausicaä of the Valley of the Wind Joe Hisaishi|1120334062
+Anime|Le Voyage de Chihiro|Always With Me|Youmi Kimura|Always With Me Youmi Kimura|1120336172
+Anime|Arrietty|Arrietty's Song|Cécile Corbel|Arrietty's Song Cécile Corbel|1120339642
+Anime|Captain Tsubasa|Moete Hero|Hiroyuki Okita|Moete Hero Hiroyuki Okita|1663960622
+Anime|Nana|Rose|ANNA TSUCHIYA inspi' NANA|Rose ANNA TSUCHIYA inspi' NANA|2367782785
+Anime|Dragon Ball GT|Dan Dan Kokoro Hikareteku|Miura Jam|Dan Dan Kokoro Hikareteku Miura Jam|526376312
+Anime|One Piece|Believe|Folder5|Believe Folder5|2361406185
+Anime|One Piece|OVER THE TOP|Hiroshi Kitadani|OVER THE TOP Hiroshi Kitadani|2354797265
+Anime|L'Attaque des Titans|My War|Shinsei Kamattechan|My War Shinsei Kamattechan|1236495642
+Anime|Black Clover|Black Catcher|Vickeblanka|Black Catcher Vickeblanka|2355735915
+Anime|Haikyū !!|Hikariare|BURNOUT SYNDROMES|Hikariare BURNOUT SYNDROMES|975907272
+Anime|Your Lie in April|Hikaru Nara|Goose house|Hikaru Nara Goose house|976093942
+Anime|Sailor Moon|Moonlight Densetsu|LiSA|Moonlight Densetsu LiSA|2413507195
+Anime|Inuyasha|Fukai Mori|Do As Infinity|Fukai Mori Do As Infinity|2516454071
+Anime|Cowboy Bebop|The Real Folk Blues|Mai Yamane|The Real Folk Blues Mai Yamane|1006845832
+Anime|Ponyo sur la falaise|Ponyo on the Cliff by the Sea|Joe Hisaishi|Ponyo on the Cliff by the Sea Joe Hisaishi|1120339352
+Anime|Oshi no Ko|Fatal|GEMN|Fatal GEMN|2867731472
+Anime|Dandadan|Kakumei Douchuu|Aina The End|Kakumei Douchuu Aina The End|3402450951
+Anime|Pokémon|Générique français|Jean-Marc Anthony Kabeya|Générique français Jean-Marc Anthony Kabeya|3261232781
+Anime|L'Attaque des Titans|Shinzou wo Sasageyo!|Linked Horizon|Shinzou wo Sasageyo! Linked Horizon|2122215167
+Anime|Jujutsu Kaisen|Ao no Sumika (Where Our Blue Is)|Tatsuya Kitani|Ao no Sumika (Where Our Blue Is) Tatsuya Kitani|2332722735
+Anime|Black Clover|Haruka Mirai|Kankaku Piero|Haruka Mirai Kankaku Piero|1471722992
+Anime|Les Carnets de l'apothicaire|Hana ni Natte (Be a flower)|Ryokuoushoku Shakai|Hana ni Natte (Be a flower) Ryokuoushoku Shakai|2493747201
+Anime|Steins;Gate|Hacking to the Gate|Kanako Ito|Hacking to the Gate Kanako Ito|3584685331
+Anime|One Piece|We Go!|Hiroshi Kitadani|We Go! Hiroshi Kitadani|2752998301
+Anime|Yu-Gi-Oh!|Yu-Gi-Oh! Theme|Yu-Gi-Oh!|Yu-Gi-Oh! Theme Yu-Gi-Oh!|2654708672
+Anime|Naruto|Sadness and Sorrow|Musashi Project|Sadness and Sorrow Musashi Project|1487544282
+Anime|Les Chevaliers du Zodiaque|Pegasus Fantasy|MAKE-UP|Pegasus Fantasy MAKE-UP|2405101315
+Anime|Demon Slayer|Kizuna no Kiseki|MAN WITH A MISSION et milet|Kizuna no Kiseki MAN WITH A MISSION et milet|2205130627
+Anime|Mon voisin Totoro|My Neighbor Totoro (instrumental)|Joe Hisaishi|My Neighbor Totoro (instrumental) Joe Hisaishi|1120340062
