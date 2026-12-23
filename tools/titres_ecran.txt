@@ -23,15 +23,15 @@ Film|Forrest Gump|Forrest Gump Suite|Alan Silvestri|Forrest Gump Suite Alan Silv
 Film|Le Fabuleux Destin d'Amélie Poulain|La valse d'Amélie|Yann Tiersen|La valse d'Amélie Yann Tiersen
 Film|Intouchables|Una mattina|Ludovico Einaudi|Una mattina Ludovico Einaudi
 Film|La Boum|Reality|Richard Sanderson|Reality Richard Sanderson
-Film|Dirty Dancing|(I've Had) The Time of My Life|Bill Medley|The Time of My Life Bill Medley Jennifer Warnes
-Film|Grease|You're the One That I Want|John Travolta|You're the One That I Want John Travolta Olivia Newton-John
+Film|Dirty Dancing|(I've Had) The Time of My Life|Bill Medley et Jennifer Warnes|The Time of My Life Bill Medley Jennifer Warnes
+Film|Grease|You're the One That I Want|John Travolta et Olivia Newton-John|You're the One That I Want John Travolta Olivia Newton-John
 Film|Top Gun|Danger Zone|Kenny Loggins|Danger Zone Kenny Loggins
 Film|Footloose|Footloose|Kenny Loggins|Footloose Kenny Loggins
 Film|Bodyguard|I Will Always Love You|Whitney Houston|I Will Always Love You Whitney Houston
 Film|8 Mile|Lose Yourself|Eminem|Lose Yourself Eminem
 Film|Flashdance|Flashdance... What a Feeling|Irene Cara|Flashdance What a Feeling Irene Cara
 Film|Les Choristes|Vois sur ton chemin|Bruno Coulais|Vois sur ton chemin Bruno Coulais
-Film|La La Land|City of Stars|Ryan Gosling|City of Stars Ryan Gosling
+Film|La La Land|City of Stars|Ryan Gosling et Emma Stone|City of Stars Ryan Gosling
 Film|The Avengers|The Avengers|Alan Silvestri|The Avengers Alan Silvestri
 Film|La Panthère rose|The Pink Panther Theme|Henry Mancini|The Pink Panther Theme Henry Mancini
 Série|Game of Thrones|Main Title|Ramin Djawadi|Game of Thrones Main Title Ramin Djawadi
@@ -109,12 +109,12 @@ Dessin animé|Madagascar|I Like to Move It|Reel 2 Real|I Like to Move It Madagas
 Film|Kill Bill|Bang Bang (My Baby Shot Me Down)|Nancy Sinatra|Bang Bang My Baby Shot Me Down Nancy Sinatra
 Film|Psychose|The Murder|Bernard Herrmann|Psycho The Murder Bernard Herrmann
 Film|2001, l'Odyssée de l'espace|Also sprach Zarathustra|Richard Strauss|2001 A Space Odyssey Also sprach Zarathustra
-Film|Le Grand Bleu|The Big Blue Overture|Éric Serra|The Big Blue Overture Eric Serra
+Film|Le Grand Bleu|The Big Blue Overture|Éric Serra|The Big Blue Overture Eric Serra|709829632
 Film|Le Professionnel|Chi Mai|Ennio Morricone|Chi Mai Ennio Morricone
 Film|Il était une fois dans l'Ouest|L'Homme à l'harmonica|Ennio Morricone|Man With A Harmonica Ennio Morricone
 Film|Le Dernier des Mohicans|Promentory|Trevor Jones|Promentory Last of the Mohicans
 Film|Edward aux mains d'argent|Ice Dance|Danny Elfman|Ice Dance Danny Elfman
-Film|L'Étrange Noël de monsieur Jack|This Is Halloween|Danny Elfman|This Is Halloween Nightmare Before Christmas
+Film|L'Étrange Noël de monsieur Jack|This Is Halloween|Les habitants d'Halloween (musique de Danny Elfman)|This Is Halloween Nightmare Before Christmas
 Film|Superman|Theme from Superman|John Williams|Superman Main Title John Williams
 Film|La Liste de Schindler|Theme from Schindler's List|John Williams|Theme from Schindler's List John Williams
 Film|Twilight|Bella's Lullaby|Carter Burwell|Bella's Lullaby Carter Burwell
@@ -127,12 +127,12 @@ Film|Men in Black|Men in Black|Will Smith|Men in Black Will Smith
 Film|Armageddon|I Don't Want to Miss a Thing|Aerosmith|I Don't Want to Miss a Thing Aerosmith
 Film|Pretty Woman|It Must Have Been Love|Roxette|It Must Have Been Love Roxette
 Film|The Blues Brothers|Everybody Needs Somebody to Love|The Blues Brothers|Everybody Needs Somebody to Love Blues Brothers
-Film|Fast and Furious 7|See You Again|Wiz Khalifa|See You Again Wiz Khalifa
-Film|Moulin Rouge !|Lady Marmalade|Christina Aguilera|Lady Marmalade Christina Aguilera
-Film|A Star Is Born|Shallow|Lady Gaga|Shallow Lady Gaga
+Film|Fast and Furious 7|See You Again|Wiz Khalifa et Charlie Puth|See You Again Wiz Khalifa
+Film|Moulin Rouge !|Lady Marmalade|Christina Aguilera, Lil' Kim, Mýa et P!nk|Lady Marmalade Christina Aguilera
+Film|A Star Is Born|Shallow|Lady Gaga et Bradley Cooper|Shallow Lady Gaga
 Film|The Greatest Showman|This Is Me|Keala Settle|This Is Me Keala Settle
 Film|Un homme et une femme|Un homme et une femme|Francis Lai|Un homme et une femme Francis Lai
-Film|Les Demoiselles de Rochefort|Chanson des jumelles|Michel Legrand|Chanson des jumelles Demoiselles de Rochefort
+Film|Les Demoiselles de Rochefort|Chanson des jumelles|Anne Germain et Claude Parent (musique de Michel Legrand)|Chanson des jumelles Demoiselles de Rochefort
 Film|Rabbi Jacob|Les Aventures de Rabbi Jacob|Vladimir Cosma|Rabbi Jacob Vladimir Cosma
 Film|Le Grand Blond avec une chaussure noire|Le Grand Blond|Vladimir Cosma|Le grand blond avec une chaussure noire Vladimir Cosma
 Film|L'Exorciste|Tubular Bells|Mike Oldfield|Tubular Bells Mike Oldfield
@@ -155,12 +155,12 @@ Série|Les Soprano|Woke Up This Morning|Alabama 3|Woke Up This Morning Alabama 3
 Série|Twin Peaks|Twin Peaks Theme|Angelo Badalamenti|Twin Peaks Theme Angelo Badalamenti
 Série|Le Prince de Bel-Air|The Fresh Prince of Bel-Air|DJ Jazzy Jeff & The Fresh Prince|Fresh Prince of Bel-Air Jazzy Jeff
 Série|L'Agence tous risques|The A-Team|Mike Post|The A-Team Mike Post
-Série|K 2000|Knight Rider|Stu Phillips|Knight Rider Stu Phillips
+Série|K 2000|Knight Rider|Stu Phillips|Knight Rider Stu Phillips|1053752862
 Série|Magnum|Magnum P.I.|Mike Post|Magnum P.I. Mike Post
 Série|Happy Days|Happy Days|Pratt & McClain|Happy Days Pratt McClain
 Série|The Walking Dead|Theme from The Walking Dead|Bear McCreary|x|414308332
 Série|Westworld|Main Title Theme|Ramin Djawadi|Main Title Theme Westworld Ramin Djawadi
-Série|Arcane|Enemy|Imagine Dragons|Enemy Imagine Dragons Arcane
+Série|Arcane|Enemy|Imagine Dragons et JID|Enemy Imagine Dragons Arcane
 Série|Grey's Anatomy|How to Save a Life|The Fray|How to Save a Life The Fray
 Série|Smallville|Save Me|Remy Zero|Save Me Remy Zero
 Série|Amicalement vôtre|The Persuaders!|John Barry|The Persuaders John Barry
@@ -240,7 +240,7 @@ Jeu vidéo|Crash Bandicoot|Crash Bandicoot Main Theme|Vicarious Visions|x|116133
 Jeu vidéo|Baldur's Gate 3|Down by the River|Borislav Slavov|x|2435633395
 Jeu vidéo|Doom|At Doom's Gate|Mick Gordon|x|3905421501
 Jeu vidéo|Metal Gear Solid 3|Snake Eater|Cynthia Harrell|x|3669791872
-Film|Le Gendarme de Saint-Tropez|Douliou-douliou Saint-Tropez|Geneviève Grad|Douliou douliou Saint-Tropez Geneviève Grad
+Film|Le Gendarme de Saint-Tropez|Douliou-douliou Saint-Tropez|Raymond Lefèvre|Douliou douliou Saint-Tropez Geneviève Grad
 Film|Borsalino|Borsalino|Claude Bolling|Borsalino Claude Bolling
 Film|Les Parapluies de Cherbourg|Je ne pourrai jamais vivre sans toi|Michel Legrand|Les parapluies de Cherbourg Michel Legrand
 Film|Le Docteur Jivago|Lara's Theme|Maurice Jarre|Lara's Theme Maurice Jarre|4380627
@@ -254,23 +254,23 @@ Film|Le Magicien d'Oz|Over the Rainbow|Judy Garland|Over the Rainbow Judy Garlan
 Film|Les Temps modernes|Smile|Charlie Chaplin|Smile Modern Times Charlie Chaplin
 Film|Slumdog Millionaire|Jai Ho|A.R. Rahman|Jai Ho A.R. Rahman
 Film|Maman, j'ai raté l'avion|Somewhere in My Memory|John Williams|Somewhere in My Memory John Williams
-Film|Wicked|Defying Gravity|Cynthia Erivo|Defying Gravity Cynthia Erivo
-Film|Black Panther|All the Stars|Kendrick Lamar|All The Stars Kendrick Lamar SZA
+Film|Wicked|Defying Gravity|Cynthia Erivo et Ariana Grande|Defying Gravity Cynthia Erivo
+Film|Black Panther|All the Stars|Kendrick Lamar et SZA|All The Stars Kendrick Lamar SZA
 Film|In the Mood for Love|Yumeji's Theme|Shigeru Umebayashi|Yumeji's Theme Shigeru Umebayashi
 Film|Mamma Mia !|Mamma Mia|Meryl Streep|Mamma Mia Meryl Streep
 Série|Dallas|Dallas|Jerrold Immel|Dallas theme Jerrold Immel|2925644
-Série|Zorro|Zorro|Henry Calvin|Theme from Zorro|2085321387
+Série|Zorro|Zorro|Claude Germain, José Germain et Vincent Munro|Theme from Zorro|2085321387
 Série|La Petite Maison dans la prairie|Little House on the Prairie|David Rose|Little House on the Prairie theme David Rose|10569023
 Série|Chapeau melon et bottes de cuir|The Avengers|Laurie Johnson|The Avengers Laurie Johnson
 Série|Les Mystères de l'Ouest|The Wild Wild West|Richard Markowitz|Wild Wild West theme Richard Markowitz|2405139
 Série|Mercredi|Bloody Mary|Lady Gaga|Bloody Mary Lady Gaga
 Série|La Famille Addams|The Addams Family Theme|Vic Mizzy|Addams Family theme Vic Mizzy
-Dessin animé|L'Île aux enfants|L'Île aux enfants|Casimir|L'île aux enfants Casimir|18002284
+Série|L'Île aux enfants|L'Île aux enfants|Casimir|L'île aux enfants Casimir|18002284
 Film|Philadelphia|Streets of Philadelphia|Bruce Springsteen|Streets of Philadelphia (Single Edit) Bruce Springsteen|552942362
 Film|Quatre Mariages et un enterrement|Love Is All Around|Wet Wet Wet|Love Is All Around Wet Wet Wet|2963317
-Film|Robin des Bois, prince des voleurs|(Everything I Do) I Do It For You|Bryan Adams|(Everything I Do) I Do It For You (Classic Version) Bryan Adams|3788698622
+Film|Robin des Bois, prince des voleurs|(Everything I Do) I Do It For You|Bryan Adams|(Everything I Do) I Do It For You (Classic Version) Bryan Adams|1761667977
 Film|La Fièvre du samedi soir|More Than A Woman|Bee Gees|More Than A Woman Bee Gees|427219192
-Film|Officier et Gentleman|Up Where We Belong|Joe Cocker|Up Where We Belong Joe Cocker|906585
+Film|Officier et Gentleman|Up Where We Belong|Joe Cocker et Jennifer Warnes|Up Where We Belong Joe Cocker|906585
 Film|Neuf semaines et demie|You Can Leave Your Hat On|Joe Cocker|You Can Leave Your Hat On Joe Cocker|85754574
 Film|L'Histoire sans fin|The Neverending Story|Limahl|The Neverending Story Limahl|103121218
 Film|Le Cinquième Élément|The Diva Dance|Eric Serra|The Diva Dance Eric Serra|707345202
@@ -301,7 +301,7 @@ Film|Bagdad Café|Calling You|Jevetta Steele|Calling You Jevetta Steele|30974713
 Film|Good Bye, Lenin !|Summer 78|Yann Tiersen|Summer 78 (1) Yann Tiersen|3090542
 Film|Bienvenue chez les Ch'tis|Bienvenue chez les ch'tis|Philippe Rombi|Bienvenue chez les ch'tis Philippe Rombi|2788667292
 Film|Les Bronzés|Darla Dirladada|Les G.O. Culture|Darla Dirladada Les G.O. Culture|3500234341
-Film|La Cité de la peur|La carioca|Philippe Chany|La carioca Philippe Chany|684971692
+Film|La Cité de la peur|La carioca|Alain Chabat et Gérard Darmon (musique de Philippe Chany)|La carioca Philippe Chany|684971692
 Film|La Grande Vadrouille|Pense à nous deux|Georges Auric|Pense à nous deux Georges Auric|3087846181
 Film|Le Corniaud|Le corniaud|Georges Delerue|Le corniaud Georges Delerue|3234186841
 Film|L'Aile ou la Cuisse|Concerto pour l'aile ou la cuisse|Vladimir Cosma|Happy Meal (Concerto pour l’Aile ou la cuisse) Vladimir Cosma|93235884
@@ -325,7 +325,7 @@ Série|Newport Beach|California|Phantom Planet|California (Tchad Blake Mix) Phan
 Série|How I Met Your Mother|Hey Beautiful|The Solids|Hey Beautiful The Solids|923204312
 Série|Doctor Who|Doctor Who Theme|Murray Gold|Doctor Who Theme (TV Version) Murray Gold|3507373791
 Série|Downton Abbey|Downton Abbey - The Suite|John Lunn|Downton Abbey - The Suite John Lunn|1728101187
-Série|Outlander|The Skye Boat Song|Bear McCreary|Outlander: The Skye Boat Song (Jacobite Version) Bear McCreary|132975188
+Série|Outlander|The Skye Boat Song|Bear McCreary|Outlander: The Skye Boat Song (Jacobite Version) Bear McCreary|82349908
 Série|House of Cards|House Of Cards Main Title Theme|Jeff Beal|House Of Cards Main Title Theme Jeff Beal|117728240
 Série|Prison Break|Pas le temps|Faf Larage|Pas Le Temps - Prison break gen Faf Larage|3055204701
 Série|Beverly Hills|Générique|John E. Davis|Beverly Hills 90210 Génériques De Séries Télé / TV|10569017
@@ -355,10 +355,10 @@ Dessin animé|Totally Spies|Here We Go|Moonbaby|Here We Go Moonbaby|2683029722
 Dessin animé|Heidi|Heidi|Danielle Licari|Heidi Danielle Licari|3590378381
 Dessin animé|Bouba|Bouba, le petit ourson|Chantal Goya|Bouba, le petit ourson Chantal Goya|428745442
 Dessin animé|Anastasia|Loin du froid de décembre|Hélène Ségara|Loin du froid de décembre Hélène Ségara|907388
-Dessin animé|Spider-Man: New Generation|What's Up Danger|Blackway|What's Up Danger Blackway|602456542
+Dessin animé|Spider-Man: New Generation|What's Up Danger|Blackway et Black Caviar|What's Up Danger Blackway|602456542
 Dessin animé|Dragon Ball|Dragon Ball|Ariane|Dragon Ball Ariane|97642090
 Dessin animé|Sailor Moon|Sailor Moon|Bernard Minet|Sailor Moon Bernard Minet|96816986
-Dessin animé|Bioman|Bioman|Bernard Minet|Bioman Bernard Minet|95460130
+Série|Bioman|Bioman|Bernard Minet|Bioman Bernard Minet|95460130
 Dessin animé|Ken le survivant|Ken le survivant|Bernard Minet|Ken le survivant Bernard Minet|872371102
 Dessin animé|Lucky Luke|I'm a Poor Lonesome Cowboy|Claude Bolling|I'm a Poor Lonesome Cowboy (Final) Claude Bolling|3610914682
 Jeu vidéo|Tomb Raider|Tomb Raider Theme|Nathan McCree|Tomb Raider Theme (Tomb Raider Suite Synth Mix) Nathan McCree|1930578607
@@ -378,7 +378,7 @@ Série|Scrubs|Superman|Lazlo Bane|Superman Lazlo Bane|9125239
 Série|Euphoria|All For Us|Labrinth|All For Us (from the HBO Original Series Euphoria) Labrinth|723289462
 Série|Violetta|En Mi Mundo|Violetta|En Mi Mundo Violetta Girl|78660333
 Série|Les Brigades du Tigre|La complainte des Apaches|Philippe Clay|Les brigades du Tigre: La complainte des Apaches Claude Bolling|137064236
-Série|Stranger Things|Never Ending Story|Gaten Matarazzo|Never Ending Story Gaten Matarazzo|706690172
+Série|Stranger Things|Never Ending Story|Gaten Matarazzo et Gabriella Pizzolo|Never Ending Story Gaten Matarazzo|706690172
 Disney|La Reine des neiges|Do You Want to Build a Snowman?|Kristen Bell|Do You Want to Build a Snowman? Kristen Bell|72371923
 Disney|Peter Pan|Tu t'envoles|Chœurs - Peter Pan|Tu t'envoles Chœurs - Peter Pan|3697445032
 Dessin animé|Tortues Ninja|Générique de 1987|Teenage Mutant Ninja Turtles|Teenage Mutant Ninja Turtles Cartoon Opening Theme (1987) Teenage Mutant Ninja Turtles|108475686

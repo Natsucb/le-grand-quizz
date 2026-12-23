@@ -40,9 +40,9 @@ soul|No Scrubs|TLC
 90|Believe|Cher
 90|Losing My Religion|R.E.M.
 90|Freed from Desire|Gala
-2000|Crazy in Love|Beyoncé
+2000|Crazy in Love|Beyoncé et JAY-Z
 2000|Seven Nation Army|The White Stripes
-2000|Hips Don't Lie|Shakira
+2000|Hips Don't Lie|Shakira et Wyclef Jean
 2000|Toxic|Britney Spears
 2000|Umbrella|Rihanna
 2000|Poker Face|Lady Gaga
@@ -58,13 +58,13 @@ rapus|Lose Yourself|Eminem
 2000|Can't Get You Out of My Head|Kylie Minogue
 2010|Rolling in the Deep|Adele
 2010|Shape of You|Ed Sheeran
-2010|Uptown Funk|Mark Ronson
+2010|Uptown Funk|Mark Ronson et Bruno Mars
 2010|Happy|Pharrell Williams
 2010|Bad Guy|Billie Eilish
 2010|Someone Like You|Adele
-2010|Somebody That I Used to Know|Gotye
+2010|Somebody That I Used to Know|Gotye et Kimbra
 kpop|Gangnam Style|PSY
-2010|Despacito|Luis Fonsi
+2010|Despacito|Luis Fonsi et Daddy Yankee
 2010|Shake It Off|Taylor Swift
 2010|Radioactive|Imagine Dragons
 2010|Take Me to Church|Hozier
@@ -78,11 +78,11 @@ kpop|Gangnam Style|PSY
 2020|Beggin'|Måneskin
 2020|Espresso|Sabrina Carpenter
 2020|Birds of a Feather|Billie Eilish
-kpop|APT.|ROSÉ
+kpop|APT.|ROSÉ et Bruno Mars
 electro|One More Time|Daft Punk
 electro|Around the World|Daft Punk
 electro|D.A.N.C.E.|Justice
-electro|Titanium|David Guetta
+electro|Titanium|David Guetta et Sia
 electro|Blue (Da Ba Dee)|Eiffel 65
 electro|Sandstorm|Darude
 electro|Midnight City|M83
@@ -127,8 +127,8 @@ rapfr|Laisse pas traîner ton fils|Suprême NTM
 rapfr|Basique|Orelsan
 rapfr|Au DD|PNL
 rapfr|Désolé|Sexion d'Assaut
-rapfr|Ma philosophie|Amel Bent
-rapfr|Sapés comme jamais|Gims
+fr|Ma philosophie|Amel Bent
+rapfr|Sapés comme jamais|Gims et Niska
 rapfr|La tribu de Dana|Manau
 60|These Boots Are Made for Walkin'|Nancy Sinatra
 60|Oh, Pretty Woman|Roy Orbison
@@ -214,15 +214,15 @@ rapus|Thrift Shop|Macklemore & Ryan Lewis
 2020|Watermelon Sugar|Harry Styles
 2020|Beautiful Things|Benson Boone
 2020|Houdini|Dua Lipa
-2020|Unholy|Sam Smith
+2020|Unholy|Sam Smith et Kim Petras
 2020|Good Luck, Babe!|Chappell Roan
-2020|Die With A Smile|Lady Gaga
+2020|Die With A Smile|Lady Gaga et Bruno Mars
 2020|TEXAS HOLD 'EM|Beyoncé
 2020|Save Your Tears|The Weeknd
-electro|Get Lucky|Daft Punk
+electro|Get Lucky|Daft Punk et Pharrell Williams
 electro|Music Sounds Better with You|Stardust
 electro|Lady (Hear Me Tonight)|Modjo
-electro|We Are Your Friends|Justice
+electro|We Are Your Friends|Justice et Simian
 electro|Satisfaction|Benny Benassi
 electro|Children|Robert Miles
 electro|Insomnia|Faithless
@@ -280,7 +280,7 @@ fr|Confidence pour confidence|Jean Schultheis
 fr|Toi + moi|Grégoire
 fr|Fous ta cagoule|Fatal Bazooka
 fr|Respire|Mickey 3D
-fr|Tout oublier|Angèle
+fr|Tout oublier|Angèle et Roméo Elvis
 fr|Dommage|Bigflo & Oli
 fr|Voilà|Barbara Pravi
 fr|Makeba|Jain
@@ -298,7 +298,7 @@ rapfr|La quête|Orelsan
 rapfr|Tchikita|Jul
 rapfr|Réseaux|Niska
 rapfr|Θ. Macarena|Damso
-rapfr|Confessions nocturnes|Diam's
+rapfr|Confessions nocturnes|Diam's et Vitaa
 rapfr|La boulette|Diam's
 rapfr|DKR|Booba
 rapfr|Gravé dans la roche|Sniper
@@ -308,13 +308,13 @@ rapfr|Bella|GIMS
 50|Johnny B. Goode|Chuck Berry
 50|Tutti Frutti|Little Richard
 50|That's Amore|Dean Martin
-50|Fly Me to the Moon|Frank Sinatra
+60|Fly Me to the Moon|Frank Sinatra
 50|Nel blu, dipinto di blu (Volare)|Domenico Modugno
 50|Great Balls of Fire|Jerry Lee Lewis
 50|Diana|Paul Anka
 50|Only You (And You Alone)|The Platters
-50|Hit the Road Jack|Ray Charles
-50|Can't Help Falling in Love|Elvis Presley
+60|Hit the Road Jack|Ray Charles
+60|Can't Help Falling in Love|Elvis Presley
 fr1|Les copains d'abord|Georges Brassens
 fr1|L'aigle noir|Barbara
 fr1|Bambino|Dalida
@@ -343,24 +343,24 @@ fr|Recommence-moi|Santa
 fr|Ceux qu'on était|Pierre Garnier
 fr|Mon amour|Slimane
 rapfr|La kiffance|Naps
-rapfr|Fade up|ZEG P
+rapfr|Fade up|ZEG P, Hamza et SCH
 rapfr|Tonton du bled|113
 rapfr|J'pète les plombs|Disiz
 rapfr|Suavemente|Soolking
-rapus|Still D.R.E.|Dr. Dre
-rapus|California Love|2Pac
+rapus|Still D.R.E.|Dr. Dre et Snoop Dogg
+rapus|California Love|2Pac et Dr. Dre
 rapus|Juicy|The Notorious B.I.G.
 rapus|In Da Club|50 Cent
 rapus|HUMBLE.|Kendrick Lamar
-rapus|luther|Kendrick Lamar
+rapus|luther|Kendrick Lamar et SZA
 rapus|Hotline Bling|Drake
 rapus|SICKO MODE|Travis Scott
 rapus|Rapper's Delight|The Sugarhill Gang
-rapus|Empire State of Mind|JAY-Z
+rapus|Empire State of Mind|JAY-Z et Alicia Keys
 rapus|Super Bass|Nicki Minaj
-rapus|Drop It Like It's Hot|Snoop Dogg
+rapus|Drop It Like It's Hot|Snoop Dogg et Pharrell Williams
 soul|I Got You (I Feel Good)|James Brown
-soul|Ain't No Mountain High Enough|Marvin Gaye
+soul|Ain't No Mountain High Enough|Marvin Gaye et Tammi Terrell
 soul|Let's Stay Together|Al Green
 soul|Ain't No Sunshine|Bill Withers
 soul|Proud Mary|Tina Turner
@@ -399,10 +399,10 @@ latino|Chan Chan|Buena Vista Social Club
 latino|Obsesión|Aventura
 latino|DtMF|Bad Bunny
 latino|Tití Me Preguntó|Bad Bunny
-latino|TQG|KAROL G
+latino|TQG|KAROL G et Shakira
 latino|La Camisa Negra|Juanes
 latino|Vivir Mi Vida|Marc Anthony
-latino|The Girl from Ipanema|Stan Getz
+latino|The Girl from Ipanema|Stan Getz et Astrud Gilberto
 latino|Mas Que Nada|Sergio Mendes
 latino|DESPECHÁ|ROSALÍA
 latino|Bamboléo|Gipsy Kings
@@ -412,10 +412,10 @@ afro|Water|Tyla
 afro|Calm Down|Rema
 afro|Essence|Wizkid
 afro|Last Last|Burna Boy
-afro|7 Seconds|Youssou N'Dour
+afro|7 Seconds|Youssou N'Dour et Neneh Cherry
 afro|Premier gaou|Magic System
 afro|Magic in the Air|Magic System
-afro|Jerusalema|Master KG
+afro|Jerusalema|Master KG et Nomcebo Zikode
 afro|Soul Makossa|Manu Dibango
 afro|Sodade|Cesária Évora
 afro|love nwantiti (ah ah ah)|CKay
@@ -445,7 +445,7 @@ orient|Mundian To Bach Ke|Panjabi MC
 orient|Partir loin|113 et Reda Taliani
 europe|Ti amo|Umberto Tozzi
 europe|Gloria|Umberto Tozzi
-europe|Felicità|Al Bano
+europe|Felicità|Al Bano et Romina Power
 europe|L'italiano|Toto Cutugno
 europe|Con te partirò|Andrea Bocelli
 europe|Azzurro|Adriano Celentano
@@ -470,7 +470,7 @@ classique|Nessun dorma|Luciano Pavarotti
 jazz|Take Five|The Dave Brubeck Quartet
 jazz|Feeling Good|Nina Simone
 jazz|My Baby Just Cares for Me|Nina Simone
-jazz|Summertime|Ella Fitzgerald
+jazz|Summertime|Ella Fitzgerald et Louis Armstrong
 jazz|Minor Swing|Django Reinhardt
 jazz|Sing, Sing, Sing|Benny Goodman
 jazz|Petite fleur|Sidney Bechet
@@ -592,13 +592,13 @@ noel|It's Beginning to Look a Lot Like Christmas|Michael Bublé
 90|Everybody Hurts|R.E.M.|121921372
 90|Scatman|Scatman John|99360002
 90|Virtual Insanity|Jamiroquai|1884719637
-90|Smooth|Santana|82241402
+90|Smooth|Santana et Rob Thomas|82241402
 90|Bailando|Paradisio|6472495
 90|Two Princes|Spin Doctors|831294
 90|Lovefool|The Cardigans|910474
 90|Genie in a Bottle|Christina Aguilera|15627386
 90|Fly Away|Lenny Kravitz|3129589
-90|Rhythm of the Night|Corona|991892732
+90|The Rhythm of the Night|Corona|991892732
 90|Ray of Light|Madonna|778704
 2000|Oops!... I Did It Again|Britney Spears|13142617
 2000|Womanizer|Britney Spears|82199332
@@ -640,20 +640,20 @@ noel|It's Beginning to Look a Lot Like Christmas|Michael Bublé
 2000|Teenage Dirtbag|Wheatus|870041
 2010|Roar|Katy Perry|71645431
 2010|Diamonds|Rihanna|60978718
-2010|We Found Love|Rihanna|14525574
+2010|We Found Love|Rihanna et Calvin Harris|14525574
 2010|Blank Space|Taylor Swift|2512293191
 2010|Perfect|Ed Sheeran|142986206
 2010|Thinking Out Loud|Ed Sheeran|79875064
 2010|Photograph|Ed Sheeran|79875054
 2010|Hello|Adele|1174604652
 2010|Set Fire to the Rain|Adele|1174603032
-2010|Moves Like Jagger|Maroon 5|83389202
+2010|Moves Like Jagger|Maroon 5 et Christina Aguilera|83389202
 2010|Sugar|Maroon 5|100052800
 2010|Sorry|Justin Bieber|112662366
 2010|Love Yourself|Justin Bieber|112662368
 2010|Baby|Justin Bieber|5606967
 2010|All of Me|John Legend|70079770
-2010|Let Her Go|Passenger|2442690885
+2010|Let Her Go|Passenger|1744567567
 2010|Believer|Imagine Dragons|528330441
 2010|Demons|Imagine Dragons|58071451
 2010|Pompeii|Bastille|63034985
@@ -666,7 +666,7 @@ noel|It's Beginning to Look a Lot Like Christmas|Michael Bublé
 2010|New Rules|Dua Lipa|366297921
 2010|Shallow|Lady Gaga et Bradley Cooper|561856742
 2010|7 rings|Ariana Grande|629899842
-2010|Sunflower|Post Malone|602456552
+2010|Sunflower|Post Malone et Swae Lee|602456552
 2010|Can't Hold Us|Macklemore & Ryan Lewis|61424044
 2010|I Follow Rivers|Lykke Li|9909711
 2010|Video Games|Lana Del Rey|16149853
@@ -683,10 +683,10 @@ noel|It's Beginning to Look a Lot Like Christmas|Michael Bublé
 2020|Bad Habits|Ed Sheeran|1409072752
 2020|Shivers|Ed Sheeran|1529509452
 2020|Easy On Me|Adele|1522223672
-2020|Cruel Summer|Taylor Swift|737967292
+2010|Cruel Summer|Taylor Swift|737967292
 2020|Stay|The Kid LAROI et Justin Bieber|1425844092
-2020|I'm Good (Blue)|David Guetta|1874467717
-2020|Industry Baby|Lil Nas X|1439691952
+2020|I'm Good (Blue)|David Guetta et Bebe Rexha|1874467717
+2020|Industry Baby|Lil Nas X et Jack Harlow|1439691952
 2020|MONTERO (Call Me By Your Name)|Lil Nas X|1283264142
 2020|Too Sweet|Hozier|2710032012
 2020|Please Please Please|Sabrina Carpenter|2831602002
@@ -695,7 +695,7 @@ noel|It's Beginning to Look a Lot Like Christmas|Michael Bublé
 2020|vampire|Olivia Rodrigo|2440763155
 2020|About Damn Time|Lizzo|1818665207
 2020|Cold Heart|Elton John et Dua Lipa|1457025872
-2020|I Wanna Be Yours|Arctic Monkeys|70322142
+2010|I Wanna Be Yours|Arctic Monkeys|70322142
 2020|Pink Pony Club|Chappell Roan|2454854845
 2020|Feather|Sabrina Carpenter|2185094157
 2020|Lose Control|Teddy Swims|2319265555
@@ -734,8 +734,8 @@ rock|Lonely Boy|The Black Keys|14932098
 electro|Harder, Better, Faster, Stronger|Daft Punk|3138878
 electro|Da Funk|Daft Punk|3129772
 electro|Love Is Gone|David Guetta|3107315
-electro|When Love Takes Over|David Guetta|2531104141
-electro|Memories|David Guetta|5594020
+electro|When Love Takes Over|David Guetta et Kelly Rowland|2531104141
+electro|Memories|David Guetta et Kid Cudi|5594020
 electro|Call on Me|Eric Prydz|144203048
 electro|World, Hold On|Bob Sinclar|2633773772
 electro|Love Generation|Bob Sinclar|2635211862
@@ -744,8 +744,8 @@ electro|The Rockafeller Skank|Fatboy Slim|15686770
 electro|Praise You|Fatboy Slim|15686777
 electro|Don't You Worry Child|Swedish House Mafia|60842359
 electro|Summer|Calvin Harris|88936747
-electro|This Is What You Came For|Calvin Harris|123883254
-electro|Lean On|Major Lazer|657813082
+electro|This Is What You Came For|Calvin Harris et Rihanna|123883254
+electro|Lean On|Major Lazer, DJ Snake et MØ|657813082
 electro|Waves (Robin Schulz Remix)|Mr. Probz|1084861832
 electro|Infinity|Guru Josh Project|2339020575
 electro|Oxygène, Pt. 4|Jean-Michel Jarre|3788146542
@@ -756,7 +756,7 @@ electro|I Like to Move It|Reel 2 Real|3808592632
 electro|Mr. Saxobeat|Alexandra Stan|1077700822
 electro|Faded|Alan Walker|140295501
 electro|Stereo Love|Edward Maya|15543069
-electro|Nightcall|Kavinsky|2992806421
+electro|Nightcall|Kavinsky|62496771
 soul|Signed, Sealed, Delivered|Stevie Wonder|788643242
 soul|Isn't She Lovely|Stevie Wonder|538709352
 soul|I Heard It Through the Grapevine|Marvin Gaye|132196486
@@ -775,11 +775,11 @@ soul|Lovely Day|Bill Withers|70016835
 soul|Survivor|Destiny's Child|5817089
 soul|I'm So Excited|The Pointer Sisters|346967941
 soul|Ain't Nobody|Chaka Khan|776220
-soul|Just the Two of Us|Grover Washington Jr.|3821992
+soul|Just the Two of Us|Grover Washington Jr. et Bill Withers|3821992
 ete|Samba de Janeiro|Bellini|1822997377
 ete|Dur dur d'être bébé !|Jordy|3068705921
 ete|La danse des canards|J.J. Lionel|254954
-ete|Bella ciao|Naestro|571858272
+ete|Bella ciao|Naestro, GIMS, Vitaa, Dadju et Slimane|571858272
 ete|Loca People|Sak Noel|82721730
 ete|On va s'aimer|Gilbert Montagné|1142340
 ete|Les Sunlights des tropiques|Gilbert Montagné|1142341
@@ -791,10 +791,10 @@ ete|Boys (Summertime Love)|Sabrina|127364653
 ete|Sunshine Reggae|Laid Back|3528853
 rapus|Without Me|Eminem|916424
 rapus|The Real Slim Shady|Eminem|1109737
-rapus|Stan|Eminem|1109730
-rapus|Love the Way You Lie|Eminem|1853418827
+rapus|Stan|Eminem et Dido|1109730
+rapus|Love the Way You Lie|Eminem et Rihanna|1853418827
 rapus|Candy Shop|50 Cent|145429544
-rapus|The Next Episode|Dr. Dre|128743595
+rapus|The Next Episode|Dr. Dre et Snoop Dogg|128743595
 rapus|99 Problems|JAY-Z|7646476
 rapus|Hypnotize|The Notorious B.I.G.|3616651
 rapus|God's Plan|Drake|533609232
@@ -812,7 +812,7 @@ fr|Ça plane pour moi|Plastic Bertrand|12216125
 fr|L'amour à la plage|Niagara|984876
 fr|Il jouait du piano debout|France Gall|46300831
 fr|Évidemment|France Gall|61397215
-fr|Je te donne|Jean-Jacques Goldman|730166752
+fr|Je te donne|Jean-Jacques Goldman et Michael Jones|730166752
 fr|Il suffira d'un signe|Jean-Jacques Goldman|596760
 fr|Au bout de mes rêves|Jean-Jacques Goldman|7120484
 fr|Cendrillon|Téléphone|3256397
@@ -824,11 +824,11 @@ fr|L'assasymphonie|Florent Mothe (Mozart, l'opéra rock)|3664988
 fr|Sans contrefaçon|Mylène Farmer|1989122397
 fr|Pourvu qu'elles soient douces|Mylène Farmer|7313318
 fr|S'il suffisait d'aimer|Céline Dion|627441
-fr|J'irai où tu iras|Céline Dion|13163988
+fr|J'irai où tu iras|Céline Dion et Jean-Jacques Goldman|13163988
 fr|On ne change pas|Céline Dion|627432
-fr|Belle|Garou, Daniel Lavoie et Patrick Fiori|75574198
+fr|Belle|Garou, Daniel Lavoie et Patrick Fiori|226758
 fr|Le temps des cathédrales|Bruno Pelletier|226740
-fr|Vivo per lei|Hélène Ségara|4175019112
+fr|Vivo per lei|Hélène Ségara et Andrea Bocelli|907382
 fr|Les rois du monde|Damien Sargue (Roméo et Juliette)|5104476
 fr|Savoir aimer|Florent Pagny|984192
 fr|Ma liberté de penser|Florent Pagny|983377
@@ -847,7 +847,7 @@ fr|La corrida|Francis Cabrel|72066525
 fr|Petite Marie|Francis Cabrel|551991
 fr|Je suis de celles|Bénabar|838081
 fr|Le dîner|Bénabar|583033
-fr|Manhattan-Kaboul|Renaud|624630922
+fr|Manhattan-Kaboul|Renaud et Axelle Red|624630922
 fr|Seul|Garou|871452
 fr|Je fais de toi mon essentiel|Emmanuel Moire (Le Roi Soleil)|778351
 fr|Caravane|Raphaël|3129431
@@ -864,7 +864,7 @@ fr|Sur ma route|Black M|76395840
 fr|Jour 1|Louane|3027762121
 fr|Si t'étais là|Louane|416171312
 fr|On était beau|Louane|416171292
-fr|La même|GIMS|469896122
+fr|La même|GIMS et Vianney|469896122
 fr|Tous les mêmes|Stromae|1910408597
 fr|Santé|Stromae|1522205252
 fr|Ta fête|Stromae|1667182842
@@ -894,7 +894,7 @@ fr|Color Gitano|Kendji Girac|98356862
 fr|Le coach|Soprano|581222452
 fr|Me gustas tú|Manu Chao|71608366
 fr|Bongo Bong|Manu Chao|71590747
-fr|La Seine|Vanessa Paradis|794969812
+fr|La Seine|Vanessa Paradis et -M-|794969812
 fr|Quelqu'un m'a dit|Carla Bruni|78749541
 fr|Dis-moi|BB Brunes|714554
 fr|Louxor j'adore|Katerine|2459887
@@ -930,7 +930,7 @@ fr1|Hier encore|Charles Aznavour|89311277
 fr1|Milord|Édith Piaf|3156607
 fr1|Padam padam|Édith Piaf|3129934
 fr1|La foule|Édith Piaf|3129949
-fr1|Paroles paroles|Dalida|1582058
+fr1|Paroles paroles|Dalida et Alain Delon|1582058
 fr1|Gigi l'amoroso|Dalida|1165859
 fr1|Il venait d'avoir 18 ans|Dalida|1165845
 fr1|Mourir sur scène|Dalida|1165849
@@ -957,9 +957,9 @@ fr1|Mexico|Luis Mariano|3105007
 fr1|La ballade des gens heureux|Gérard Lenorman|513829202
 fr1|Si j'étais président|Gérard Lenorman|3418035441
 fr1|Laisse-moi t'aimer|Mike Brant|936960382
-fr1|Pour un flirt|Michel Delpech|1572095
+fr1|Pour un flirt|Michel Delpech|2546103
 fr1|Chez Laurette|Michel Delpech|2232685
-fr1|Quand j'étais chanteur|Michel Delpech|1572075
+fr1|Quand j'étais chanteur|Michel Delpech|1160498
 fr1|Le Loir-et-Cher|Michel Delpech|3812307172
 fr1|Oh les filles|Au Bonheur des Dames|2528533
 fr1|Le téléfon|Nino Ferrer|2628776
@@ -1008,9 +1008,9 @@ rapfr|On m'appelle l'ovni|Jul|137261720
 rapfr|Alors la zone|Jul|1393203982
 rapfr|Djomb|Bosh|943928002
 rapfr|Tchoin|Kaaris|135949706
-rapfr|Spider|GIMS|2781673612
+rapfr|Spider|GIMS et DYSTINCT|2781673612
 latino|Guantanamera|Compay Segundo|785591
-latino|Mi gente|J Balvin|376989861
+latino|Mi gente|J Balvin et Willy William|376989861
 latino|Conga|Gloria Estefan|15175797
 latino|Djobi Djoba|Gipsy Kings|65152736
 latino|María|Ricky Martin|13704581
@@ -1021,7 +1021,7 @@ antilles|Boombastic|Shaggy|73323486
 antilles|Ça fait rire les oiseaux|La Compagnie créole|13025820
 antilles|Vive le douanier Rousseau|La Compagnie créole|13025823
 fr|Sensualité|Axelle Red|811201692
-europe|Un'estate italiana|Gianna Nannini|1035794992
+europe|Un'estate italiana|Gianna Nannini et Edoardo Bennato|1035794992
 europe|Senza una donna|Zucchero|956225402
 europe|Tu vuò fà l'americano|Renato Carosone|3727445
 70|Waterloo|ABBA|76376889
@@ -1104,7 +1104,7 @@ fr|SOS d'un terrien en détresse|Grégory Lemarchal|1143619
 60|Bang Bang (My Baby Shot Me Down)|Nancy Sinatra|1110233612
 60|The House of the Rising Sun|The Animals|107659972
 60|Son of a Preacher Man|Dusty Springfield|4306166
-70|Sweet Caroline|Neil Diamond|145434430
+60|Sweet Caroline|Neil Diamond|145434430
 70|Kung Fu Fighting|Carl Douglas|3803084342
 70|Video Killed the Radio Star|The Buggles|4255660
 70|Ring My Bell|Anita Ward|404691712
@@ -1116,7 +1116,7 @@ fr|SOS d'un terrien en détresse|Grégory Lemarchal|1143619
 80|Eye in the Sky|The Alan Parsons Project|328213571
 80|Self Control|Laura Branigan|4288159
 80|Nothing's Gonna Stop Us Now|Starship|602137932
-80|Always on My Mind|Pet Shop Boys|462784422
+80|Always on My Mind|Pet Shop Boys|15707218
 80|West End Girls|Pet Shop Boys|462775272
 80|It's a Sin|Pet Shop Boys|1912802487
 80|Gold|Spandau Ballet|3130318
