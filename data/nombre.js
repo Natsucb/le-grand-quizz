@@ -98,7 +98,7 @@ corps|De combien de centimètres nos cheveux poussent-ils en un an, environ ?|12
 espace|À quelle altitude vole la Station spatiale internationale, environ ?|400|kilomètres
 impro|Combien de pièces de 1 euro faut-il empiler pour atteindre un mètre ?|429|pièces|Une pièce fait 2,33 mm d'épaisseur.
 impro|Combien de personnes suffit-il de réunir pour avoir une chance sur deux que deux d'entre elles aient le même anniversaire ?|23|personnes|Étonnant, mais c'est mathématique.
-sport|Combien de kilomètres court un footballeur pendant un match, en moyenne ?|11|kilomètres|Entre 10 et 12.
+sport|Combien de kilomètres court un footballeur pendant un match, en moyenne ?|10|kilomètres|Entre 9 et 12, selon son poste.
 geo|Combien d'heures dure un vol direct de Paris à New York, environ ?|8|heures
 monde|Combien de langues parle-t-on dans le monde, environ ?|7000|langues
 hist|Combien de pièces compte le château de Versailles ?|2300|pièces

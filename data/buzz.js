@@ -389,7 +389,7 @@ quot3|Pourquoi le capuchon d'un stylo Bic a-t-il un trou au bout ?|Pour laisser 
 quot3|Combien de feuilles A4 faut-il pour recouvrir une feuille A2 ?|Quatre
 quot3|Quelle est la largeur d'une feuille A4, en centimètres ?|21 cm
 monde2|Comment dit-on « bonjour » à Hawaï ?|Aloha
-monde3|Quel peuple du nord de la Scandinavie élève des rennes ?|Les Samis (ou Lapons)
+monde3|Quel peuple du nord de la Scandinavie élève des rennes ?|Les Samis (autrefois appelés Lapons)
 monde3|Quelle est la langue officielle de l'Iran ?|Le persan (farsi)
 monde3|Quel petit pays d'Asie mesure le « bonheur national brut » ?|Le Bhoutan
 monde3|Quel pays s'appelait autrefois Ceylan ?|Le Sri Lanka

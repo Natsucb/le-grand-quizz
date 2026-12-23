@@ -138,7 +138,7 @@ Quel pays gagne la Coupe du monde de football 1998 ?|La France
 Quel petit animal virtuel japonais fallait-il nourrir ?|Le Tamagotchi
 Quel groupe chantait « Wannabe » ?|Les Spice Girls
 Quel président sud-africain est élu en 1994 ?|Nelson Mandela
-Comment s'appelait la première brebis clonée ?|Dolly
+Comment s'appelait la célèbre brebis clonée, née en 1996 ?|Dolly
 Quel pays disparaît officiellement en décembre 1991 ?|L'URSS
 Près de quel pont parisien Lady Diana a-t-elle eu son accident ?|Le pont de l'Alma
 Quel Premier ministre français affronte les grandes grèves de l'hiver 1995 ?|Alain Juppé
@@ -546,9 +546,9 @@ Quel jeu se déroule dans un fort au milieu de la mer ?|Fort Boyard
 Dans quel jeu peut-on « appeler un ami » ?|Qui veut gagner des millions ?
 Dans quel jeu de Nagui chante-t-on en karaoké jusqu'à ce que le texte disparaisse ?|N'oubliez pas les paroles
 Quel animateur présente « Les 12 Coups de midi » ?|Jean-Luc Reichmann
-Quel animateur a présenté « Questions pour un champion » pendant 28 ans ?|Julien Lepers
+Quel animateur a présenté « Questions pour un champion » de 1988 à 2016 ?|Julien Lepers
 Dans quel jeu des villes s'affrontaient-elles, parfois au milieu des vachettes ?|Intervilles
 Dans quel jeu des années 80 cherchait-on l'âme sœur derrière un décor tournant ?|Tournez manège !
-Quel animateur est le créateur d'« Intervilles » et du « Schmilblick » télévisé ?|Guy Lux
+Quel animateur a créé « Intervilles » et présenté « Le Schmilblic » à la télé ?|Guy Lux
 Sous quel nom est né le jeu « Des chiffres et des lettres », en 1965 ?|Le Mot le plus long
 `;

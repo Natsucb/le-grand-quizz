@@ -17,7 +17,7 @@ hist2|Quel animal a été enrôlé comme soldat dans l'armée polonaise pendant 
 nat2|Que fait une chèvre « myotonique » quand elle a peur ?|Elle se raidit et tombe|Elle crache|Elle rit|Elle change de couleur|Ses muscles se bloquent quelques secondes, puis elle repart.
 geo3|Quel grand pays n'a aucune rivière permanente ?|L'Arabie saoudite|L'Égypte|Le Mexique|L'Australie|Il n'y a que des oueds, remplis quand il pleut.
 geo2|Combien de fuseaux horaires officiels compte la Chine ?|Un seul|Trois|Cinq|Neuf|Dans l'ouest du pays, le soleil peut se lever à 10 heures du matin.
-geo3|Quelle capitale vit sans aucun feu tricolore ?|Thimphou, au Bhoutan|Reykjavik, en Islande|La Valette, à Malte|Berne, en Suisse|On en a posé un, il a déplu, et un policier est revenu faire les gestes.
+geo3|Quelle capitale est connue pour n'avoir aucun feu tricolore ?|Thimphou, au Bhoutan|Reykjavik, en Islande|La Valette, à Malte|Berne, en Suisse|On en a posé un, il a déplu, et un policier est revenu faire les gestes.
 geo2|Quels animaux ont envahi la petite île japonaise d'Okunoshima ?|Des lapins|Des singes|Des tortues|Des perroquets|Des centaines, et ils viennent réclamer à manger aux touristes.
 espace2|Que sent l'espace, d'après les astronautes qui rentrent d'une sortie ?|Le métal chaud et la viande grillée|La lavande|L'œuf pourri|La menthe|L'odeur reste accrochée à leur combinaison.
 espace1|À quel sport a joué l'astronaute Alan Shepard sur la Lune ?|Au golf|Au tennis|À la pétanque|Au basket|Il avait caché une tête de club dans ses affaires.
@@ -38,7 +38,7 @@ nat3|Comment dorment les dauphins ?|Une moitié du cerveau à la fois|La tête e
 nat3|Quel animal peut redevenir jeune au lieu de mourir de vieillesse ?|Une petite méduse|Une tortue géante|Un perroquet|Un requin|Turritopsis revient à l'état de bébé, puis recommence.
 nat3|Comment mange une étoile de mer ?|Elle sort son estomac|Elle mord avec ses bras|Elle aspire le sable|Elle ne mange jamais|Elle digère sa proie dehors, puis range son estomac.
 nat2|D'après une étude anglaise, que faut-il faire pour qu'une vache donne plus de lait ?|Lui donner un prénom|La mettre devant la télé|La peindre en bleu|La réveiller la nuit|Celles qu'on appelle par leur nom en donnent un peu plus.
-hist2|Avec quoi certains Romains de l'Antiquité se blanchissaient-ils les dents ?|De l'urine|Du vinaigre|Du sable|Du miel|L'ammoniaque nettoie bien. On ne recommande pas.
+hist2|D'après le poète romain Catulle, avec quoi certains peuples d'Espagne se blanchissaient-ils les dents ?|De l'urine|Du vinaigre|Du sable|Du miel|L'ammoniaque nettoie bien. On ne recommande pas.
 hist3|Quel animal a été jugé et condamné par un tribunal de Falaise, en Normandie, en 1386 ?|Une truie|Un loup|Un chat noir|Un âne|Les procès d'animaux n'étaient pas si rares au Moyen Âge.
 hist2|Quel monument l'escroc Victor Lustig a-t-il réussi à vendre en 1925 ?|La tour Eiffel|Le Colisée|Big Ben|L'Arc de Triomphe|À un ferrailleur. Honteux, l'acheteur n'a pas porté plainte.
 hist3|Combien de temps aurait régné Louis XIX, le roi le plus bref de l'histoire de France ?|Vingt minutes|Deux jours|Une semaine|Trois heures|Le temps que son père signe son abdication, puis lui la sienne, en août 1830.
@@ -60,10 +60,10 @@ corps3|Quelle partie du corps reçoit son oxygène directement de l'air ?|La sur
 art2|Quel peintre a été interrogé par la police après le vol de la Joconde, en 1911 ?|Pablo Picasso|Claude Monet|Henri Matisse|Salvador Dalí|Il n'y était pour rien. Le voleur était un vitrier italien.
 art3|Qu'est-il arrivé au « Bateau » de Matisse dans un musée de New York en 1961 ?|On l'a accroché à l'envers|Il a pris l'eau|Un visiteur l'a colorié|On l'a jeté avec les cartons|Pendant 47 jours, sans que presque personne ne s'en aperçoive.
 region2|Dans quel département se trouve le village de Montcuq ?|Le Lot|Le Gers|La Creuse|Le Cantal|Un sketch du Petit Rapporteur l'a rendu célèbre.
-region3|Que le maire de Châteauneuf-du-Pape a-t-il interdit en 1954, pour protéger les vignes ?|Aux soucoupes volantes d'atterrir|Aux touristes de chanter|Aux chiens d'aboyer|Aux nuages de grêler|L'arrêté est resté célèbre dans le monde entier.
+region3|Que le maire de Châteauneuf-du-Pape a-t-il interdit en 1954 ?|Aux soucoupes volantes d'atterrir|Aux touristes de chanter|Aux chiens d'aboyer|Aux nuages de grêler|Un joli coup de pub pour le vin du village.
 jv2|Pourquoi Mario a-t-il une moustache ?|On n'arrivait pas à dessiner sa bouche|Son créateur en avait une|Il devait être italien|Il avait perdu un pari|Avec si peu de pixels, c'était plus simple. La casquette évitait les cheveux.
 jv2|D'après son créateur, quel aliment a inspiré la forme de Pac-Man ?|Une pizza sans une part|Un fromage|Un citron|Un œuf au plat|Il manque juste la première part.
-disney1|Quel animal est Dingo ?|Un chien|Une vache|Un cheval|Un loup|Comme Pluto. Mais lui conduit une voiture.
+disney1|À sa création, quel animal était Dingo ?|Un chien|Une vache|Un cheval|Un âne|Son premier nom anglais, « Dippy Dawg », veut dire à peu près « chien fêlé ».
 serie3|Pourquoi les Simpson sont-ils jaunes ?|Pour attirer l'œil de ceux qui zappent|Il ne restait que du jaune|Ils ont mangé trop de donuts|À cause de la centrale|On pouvait croire que la télé était déréglée, et on s'arrêtait.
 zik2|Quelle chanson de David Bowie un astronaute a-t-il chantée à bord de la Station spatiale ?|Space Oddity|Let's Dance|Heroes|Starman|Chris Hadfield, en 2013. Le clip a fait le tour du monde.
 myth2|D'où sort la déesse Athéna à sa naissance ?|Du crâne de Zeus|D'un œuf|D'un volcan|D'une fleur|Déjà adulte et en armure, après un énorme mal de tête.
