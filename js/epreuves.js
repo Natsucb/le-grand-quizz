@@ -70,7 +70,7 @@ const buzzer = {
     if (R.etape === 'reveal') o.btns = [suite(R)];
     return o;
   },
-  buzz(R, H, t) { if (R.etape !== 'ouvert' || R.hors.includes(t)) return; R.etape = 'main'; R.main = t; if (R.son) { H.extrait('stop'); R.son = false; } H.sfx('buzz-' + (H.team(t)?.b || 'klaxon')); H.chrono(R.items[R.i].m ? 10 : 8); },
+  buzz(R, H, t) { if (R.etape !== 'ouvert' || R.hors.includes(t)) return; R.etape = 'main'; R.main = t; if (R.son) { H.extrait('stop'); R.son = false; } H.sfx('buzz-' + (H.team(t)?.b || 'marimba')); H.chrono(R.items[R.i].m ? 10 : 8); },
   act(R, H, a, v) {
     const x = R.items[R.i];
     if (a === 'jouer' || a === 'debut') { R.son = true; H.extrait(a); if (R.etape === 'ouvert') H.ouvrir(); }
@@ -136,7 +136,7 @@ const vol = {
   ouvrir(R, H) { R.main = null; if (H.eq().every(e => R.hors.includes(e.id))) return vol.clore(R, H); R.etape = 'ouvert'; H.ouvrir(); H.chrono(12); },
   clore(R, H) { H.stop(); R.main = null; R.etape = 'reveal'; H.sfx('revele'); },
   rater(R, H, id, p) { R.vaut = p; R.hors = [id]; vol.ouvrir(R, H); },
-  buzz(R, H, t) { if (R.etape !== 'ouvert' || R.hors.includes(t)) return; R.etape = 'main'; R.main = t; H.sfx('buzz-' + (H.team(t)?.b || 'klaxon')); H.chrono(10); },
+  buzz(R, H, t) { if (R.etape !== 'ouvert' || R.hors.includes(t)) return; R.etape = 'main'; R.main = t; H.sfx('buzz-' + (H.team(t)?.b || 'marimba')); H.chrono(10); },
   scene(R, t, s) { s.tour = null; s.main = R.main; if (!R.main) s.info = `À reprendre au buzzer pour ${pl(R.vaut, 'point')}`; if (t) s.in = { k: 'buzz', main: R.main, ouvert: R.etape === 'ouvert', hors: R.hors.includes(t) }; },
   mj(R, H, o) {
     if (R.etape === 'ouvert') { o.btns = [B('reveler', 'Personne ne reprend', 'go', 'eye')]; o.plus = `<div class="mj-ligne"><span>Main levée ?</span>${H.eq().filter(e => !R.hors.includes(e.id)).map(e => H.puceEq(e, 'donner', e.id, '')).join('')}</div>`; }

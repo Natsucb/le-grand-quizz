@@ -92,7 +92,7 @@ function recevoir(cid, m) {
   const e = equipeDe(cid);
   if (m.t === 'salut') { roles[cid] = m.r === 'tv' ? 'tv' : 'eq'; if (e || m.r === 'tv') maj(); else net.envoyer(cid, vue(cid)); return; }
   if (m.t === 'rejoindre') {
-    const nom = String(m.n || '').trim().slice(0, 18) || 'Équipe', c = COULEURS[m.c] ? m.c : 'bleu', b = son.BUZZERS[m.b] ? m.b : 'klaxon';
+    const nom = String(m.n || '').trim().slice(0, 18) || 'Équipe', c = COULEURS[m.c] ? m.c : 'bleu', b = son.BUZZERS[m.b] ? m.b : 'marimba';
     const libre = c0 => !G.eq.some(x => x.c === c0 && x !== e), coul = libre(c) ? c : Object.keys(COULEURS).find(libre) || c;
     if (m.reprend) { // rejoindre une équipe existante : premier téléphone libre = téléphone principal, les suivants = buzzers
       const x = H.team(m.reprend), p = String(m.p || '').trim().slice(0, 14); if (!x) return;
@@ -239,6 +239,7 @@ export function ouvrirHote(reprendre) {
     const avant = G.prog.slice(0, Math.max(0, G.ri)).filter(p => !EPREUVES[p.k]).length, vieux = G.v !== 3; if (G.ri > 0) G.ri -= avant;
     G.v = 3; G.R = null; if (G.phase === 'jeu') G.phase = 'intro'; G.prog = G.prog.filter(p => EPREUVES[p.k]).map(p => ({ k: p.k, n: vieux && EPREUVES[p.k].tour ? Math.min(p.n, 2) : p.n })); if (G.phase === 'intro' && G.ri >= G.prog.length) { G.ri = G.prog.length - 1; G.phase = 'scores'; }
   }
+  G.eq.forEach((e, i) => { if (!son.BUZZERS[e.b]) e.b = Object.keys(son.BUZZERS)[i % 8]; }); // partie commencée avec les anciens buzzers
   son.debloquer(); son.reglerVolume(G.vol, G.muet); garderEveille();
   if (G.R) { G.R.chrono = null; G.R.son = false; const m = morceau(G.R); if (m) jouerExtrait('charger', m); }
   net = creerHote(G.code, { message: recevoir, etat: s => { etatNet = s; document.documentElement.dataset.net = s.peer || s.mqtt ? 'ok' : 'non'; } });

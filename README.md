@@ -80,7 +80,7 @@ Aucune musique n'est stockée ici : le site lit les extraits de 30 secondes prop
 Site statique sans compilation. L'appareil du maître du jeu tient la partie et la partage avec les autres par deux chemins à la fois, pour qu'une panne de l'un ne bloque pas le jeu : WebRTC (serveur public PeerJS) et MQTT (serveurs publics EMQX et HiveMQ). Ces messages (noms d'équipes, questions, buzz) ne sont pas confidentiels : évitez les informations privées dans les noms.
 
 Pour essayer en local : `python3 -m http.server` dans ce dossier.
-Pour refabriquer les sons : `python3 tools/make_sounds.py` (numpy et ffmpeg).
+Pour refabriquer les sons : `python3 tools/sons_doux.py` pour les réponses et les buzzers, `python3 tools/make_sounds.py` pour le reste (numpy et ffmpeg).
 
 ## Crédits
 

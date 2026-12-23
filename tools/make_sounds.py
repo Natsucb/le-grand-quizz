@@ -1,7 +1,9 @@
-"""Pack de sons original du Grand Quizz, entièrement synthétisé. python3 tools/make_sounds.py"""
+"""Musiques, habillage et public du Grand Quizz, entièrement synthétisés. python3 tools/make_sounds.py
+Les réponses et les buzzers viennent de tools/sons_doux.py."""
 import numpy as np, subprocess, os, wave
 SR=44100; rng=np.random.default_rng(7)
 OUT=os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),'sounds')
+DOUX={'juste','faux','points','temps','buzz-klaxon','buzz-sonnette','buzz-sirene','buzz-canard','buzz-laser','buzz-gong','buzz-arcade'}
 T=lambda d:np.arange(int(SR*d))/SR
 def midi(n): return 440*2**((n-69)/12)
 def saw(f,t,h=14,det=0): return sum(np.sin(2*np.pi*f*(1+det)*k*t)/k for k in range(1,h) if f*k<16000)*.55
@@ -21,6 +23,7 @@ def verb(x,mix=.18,d=.9):
     w=np.fft.irfft(np.fft.rfft(x,n)*np.fft.rfft(ir,n),n); w/=np.abs(w).max()+1e-9
     y=np.zeros(n); y[:len(x)]=x; return y+w*mix*np.abs(x).max()
 def save(name,x,peak=.86,br='96k'):
+    if name in DOUX: return
     x=x/np.abs(x).max()*peak; w=f'/tmp/_{name}.wav'
     with wave.open(w,'wb') as f:
         f.setnchannels(1);f.setsampwidth(2);f.setframerate(SR);f.writeframes((x*32767).astype('<i2').tobytes())

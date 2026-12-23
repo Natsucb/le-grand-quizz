@@ -1,7 +1,7 @@
 // Pack de sons (Web Audio) + lecteur d'extraits pour les blind tests.
 const NOMS = ['musique-accueil', 'musique-reflexion', 'musique-rafale', 'jingle', 'manche', 'juste', 'faux', 'temps', 'tictac', 'roulement', 'revele', 'points', 'tap', 'connexion', 'fanfare', 'applaudissements', 'oooh', 'huees', 'hourra', 'trombone', 'badoumtss', 'criquets',
-  'buzz-klaxon', 'buzz-sonnette', 'buzz-sirene', 'buzz-canard', 'buzz-vache', 'buzz-laser', 'buzz-gong', 'buzz-arcade'];
-export const BUZZERS = { klaxon: 'Klaxon', sonnette: 'Sonnette', sirene: 'Sirène', canard: 'Canard', vache: 'Vache', laser: 'Laser', gong: 'Gong', arcade: 'Arcade' };
+  'buzz-marimba', 'buzz-clochette', 'buzz-harpe', 'buzz-flute', 'buzz-goutte', 'buzz-coucou', 'buzz-bol', 'buzz-hibou', 'buzz-vache'];
+export const BUZZERS = { marimba: 'Marimba', clochette: 'Clochettes', harpe: 'Harpe', flute: 'Flûte', goutte: 'Gouttes d’eau', coucou: 'Coucou', bol: 'Bol tibétain', hibou: 'Hibou' };
 export const BOITE = { applaudissements: 'Applaudir', hourra: 'Hourra', oooh: 'Oooh', huees: 'Huées', trombone: 'Raté', badoumtss: 'Ba dum tss', criquets: 'Criquets', roulement: 'Roulement', fanfare: 'Fanfare', 'buzz-vache': 'Meuh' };
 let ctx, maitre, fond, volume = 0.9, muet = false; const tampons = {}, enCours = {};
 export const lecteur = new Audio(); lecteur.preload = 'auto';
