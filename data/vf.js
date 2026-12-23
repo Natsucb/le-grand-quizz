@@ -81,7 +81,7 @@ lang|Le mot « bistro » vient à coup sûr du russe.|F|La légende est jolie, m
 art|Van Gogh a vendu des centaines de toiles de son vivant.|F|On ne lui connaît que très peu de ventes.
 art|La Joconde n'a pas de sourcils visibles.|V|Ils ont peut-être disparu avec le temps ou les restaurations.
 art|« La Joconde » a été volée en 1911.|V|Par Vincenzo Peruggia, un vitrier italien.
-region|Il existe en France une commune qui s'appelle « Montéton ».|V|Elle se trouve dans le Lot-et-Garonne.
+region|Il existe en France une commune qui s'appelle « Monteton ».|V|Elle se trouve dans le Lot-et-Garonne.
 region|La France compte plus de 300 fromages différents.|V|On en recense bien davantage selon les façons de compter.
 region|Marseille est plus ancienne que Paris.|V|Elle a été fondée par des Grecs vers 600 av. J.-C.
 region|La Corse est plus proche de Nice que de l'Italie.|F|L'Italie continentale est à moins de 90 km, Nice à plus de 150.
