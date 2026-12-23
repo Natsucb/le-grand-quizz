@@ -54,7 +54,7 @@ hist|Paris outragé ! Paris brisé ! Paris martyrisé ! Mais Paris…|libéré !
 lit|Être ou ne pas être…|telle est la question
 lit|On ne voit bien qu'avec le cœur…|l'essentiel est invisible pour les yeux
 lit|Ô rage ! Ô désespoir ! Ô vieillesse…|ennemie !
-lit|Tire la chevillette…|et la bobinette cherra
+lit|Tire la chevillette…|la bobinette cherra
 lit|Miroir, mon beau miroir, dis-moi…|qui est la plus belle
 lit|Anne, ma sœur Anne…|ne vois-tu rien venir ?
 nostal|Am stram gram, pic et pic…|et colégram

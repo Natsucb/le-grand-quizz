@@ -3,7 +3,7 @@ export default `
 geo|Les drapeaux|Quel pays a un drapeau qui n'est ni carré ni rectangulaire ?|Le Népal|La Suisse|Le Bhoutan|Le Qatar
 geo|Les îles|Quelle est la plus grande île du monde, hors continents ?|Le Groenland|Madagascar|Bornéo|La Nouvelle-Guinée
 geo|L'Afrique|Quel pays africain est entièrement enclavé dans l'Afrique du Sud ?|Le Lesotho|L'Eswatini|Le Botswana|Le Malawi
-geo|Les villes de France|Quelle est la troisième commune la plus peuplée de France ?|Lyon|Toulouse|Nice|Lille
+geo|Les villes de France|D'après l'Insee, quelle ville est passée devant Lyon fin 2026 et devient la troisième de France ?|Toulouse|Nice|Nantes|Montpellier
 hist|Les rois de France|Quel roi a signé l'édit de Nantes ?|Henri IV|Louis XIII|François Ier|Henri III
 hist|Les pharaons|Quel pharaon a tenté d'imposer le culte unique d'Aton ?|Akhenaton|Ramsès II|Khéops|Séthi Ier
 hist|La Seconde Guerre mondiale|Quel était le nom de code du débarquement de Normandie ?|Overlord|Barbarossa|Market Garden|Dragoon

@@ -53,7 +53,7 @@ corps|Lequel n'est pas un organe digestif ?|La rate|L'estomac|L'intestin grêle|
 espace|Laquelle n'est pas une mission ou une fusée spatiale ?|Zeppelin|Apollo|Soyouz|Ariane|Le zeppelin est un dirigeable.
 espace|Laquelle n'est pas une constellation ?|La Voie lactée|La Grande Ourse|Orion|Cassiopée|La Voie lactée est notre galaxie.
 marque|Quelle marque n'est pas allemande ?|Volvo|BMW|Adidas|Haribo|Volvo est née en Suède.
-marque|Quelle marque n'est pas française ?|Nestlé|Danone|Michelin|Decathlon|Nestlé est suisse.
+marque|Quelle marque n'est pas française ?|Nestlé|Bic|Michelin|Decathlon|Nestlé est suisse.
 nostal|Lequel n'est pas un jouet des années 80-90 ?|Le hand spinner|Le Tamagotchi|La Game Boy|Polly Pocket|Le hand spinner a tout envahi en 2017.
 quot|Lequel ne va pas au compost ?|Un pot de yaourt|Une épluchure|Du marc de café|Une coquille d'œuf|Le plastique ne s'y décompose pas.
 cine|Quel acteur n'a pas joué Batman au cinéma ?|Henry Cavill|Christian Bale|George Clooney|Robert Pattinson|Henry Cavill a joué Superman.

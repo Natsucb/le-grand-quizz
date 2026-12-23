@@ -1,7 +1,7 @@
 // theme|question|nombre|unité|note
 export default `
 geo|Combien de marches jusqu'au sommet de la tour Eiffel ?|1665|marches|En comptant depuis le pilier Est.
-geo|Quelle est l'altitude officielle du mont Blanc, mesurée en 2023 ?|4806|mètres|4 805,59 m précisément.
+geo|Quelle est l'altitude officielle du mont Blanc, mesurée en 2026 ?|4807|mètres|4 807,47 m. Ça change avec l'épaisseur de neige : 4 805,59 m en 2023.
 geo|Quelle est la longueur de la Loire ?|1006|kilomètres
 geo|Combien de pays sont membres de l'ONU ?|193|pays
 geo|Combien d'îles compte officiellement l'archipel japonais depuis le recomptage de 2023 ?|14125|îles
@@ -22,7 +22,7 @@ sci|Combien de jours met Mars pour faire le tour du Soleil ?|687|jours
 nat|Combien d'heures par jour dort un koala, en moyenne ?|20|heures
 nat|Combien pèse une baleine bleue, au maximum environ ?|190|tonnes
 nat|Combien de vertèbres cervicales a une girafe ?|7|vertèbres|Comme nous !
-nat|Quelle est la vitesse de pointe du faucon pèlerin en piqué ?|389|km/h|Record mesuré.
+nat|Quel est le record de vitesse attribué à un faucon pèlerin en piqué ?|389|km/h|C'était un faucon dressé, lâché d'un avion en 1999.
 nat|Combien de jours dure en moyenne la gestation d'une éléphante ?|660|jours|Presque 22 mois.
 cine|Combien de minutes dure « Titanic » de James Cameron ?|194|minutes
 cine|En quelle année sort le premier « Star Wars » ?|1977|
@@ -73,7 +73,7 @@ cine|Combien de films de James Bond officiels existent, de « Dr No » à « Mou
 cine|En quelle année est sorti « Le Fabuleux Destin d'Amélie Poulain » ?|2001|
 sport|À quelle vitesse a été mesuré le service record de John Isner, en 2016 ?|253|km/h
 sport|Combien mesure le record du monde du saut en longueur, établi en 1991 par Mike Powell ?|895|centimètres
-food|Combien de baguettes mange-t-on en France chaque seconde, d'après les boulangers ?|320|baguettes
+food|Combien de baguettes mange-t-on en France chaque seconde, d'après l'estimation la plus citée ?|320|baguettes|Soit environ 10 milliards par an.
 nat|À quelle vitesse court un guépard en pointe, environ ?|110|km/h
 nat|Quel âge a fêté en 2022 Jonathan, la plus vieille tortue du monde ?|190|ans
 monde|Combien de pays compte le continent africain, d'après l'ONU ?|54|pays

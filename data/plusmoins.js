@@ -5,7 +5,7 @@ geo|Quel pays a le plus d'habitants ?|Le Japon|L'Allemagne|Environ 124 millions 
 geo|Quelle ville est la plus au nord ?|Paris|Montréal|Paris est à 48,9° de latitude nord, Montréal à 45,5°.
 geo|Quelle montagne est la plus haute ?|Le Kilimandjaro|Le mont Blanc|5 895 mètres contre un peu plus de 4 800.
 geo|Quelle île est la plus grande ?|Madagascar|La Grande-Bretagne|Madagascar est plus de deux fois plus grande.
-region|Quelle ville a le plus d'habitants ?|Toulouse|Bordeaux|Toulouse est la quatrième ville de France.
+region|Quelle ville a le plus d'habitants ?|Toulouse|Bordeaux|Fin 2026, l'Insee l'a même classée troisième, devant Lyon.
 region|Quelle ville est la plus au sud ?|Perpignan|Nice|Perpignan est à 42,7°, Nice à 43,7°.
 region|Lequel est le plus haut ?|La tour Eiffel|La tour Montparnasse|330 mètres contre 210.
 hist|Qui a vécu le plus longtemps ?|Louis XIV|Napoléon|76 ans contre 51.
@@ -24,7 +24,7 @@ corps|Quel est le plus long ?|L'intestin grêle|La colonne vertébrale|Plusieurs
 corps|Qu'est-ce qui pousse le plus vite ?|Les cheveux|Les ongles|Environ 1 cm par mois contre 3 mm.
 corps|Où y a-t-il le plus d'os ?|Dans une main|Dans un pied|27 contre 26.
 food|Quel aliment est le plus calorique, à poids égal ?|Le beurre de cacahuète|Le miel|Environ 600 kcal contre 300 pour 100 g.
-food|Lequel contient le plus de vitamine C, à poids égal ?|Le poivron rouge|L'orange|Environ deux fois plus.
+food|Lequel contient le plus de vitamine C, à poids égal ?|Le poivron rouge|L'orange|Deux à trois fois plus.
 food|Quelle boisson contient le plus de caféine, par tasse ?|Une tasse de café filtre|Un expresso|La tasse est plus grande : l'expresso est seulement plus concentré.
 food|Quel piment est le plus fort ?|Le habanero|Le jalapeño|Des dizaines de fois plus fort.
 cine|Quel film de science-fiction est sorti en premier ?|Alien|E.T.|1979 contre 1982.

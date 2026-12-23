@@ -8,7 +8,7 @@ nat|Un escargot peut avoir des milliers de dents.|V|Elles sont minuscules et por
 nat|Les poissons rouges ont une mémoire de trois secondes.|F|Ils retiennent des choses pendant des mois.
 nat|Le koala est un ours.|F|C'est un marsupial.
 nat|Les vaches ont des amies préférées.|V|Elles sont moins stressées en leur compagnie.
-nat|Les requins existaient avant les arbres.|V|Environ 450 millions d'années contre moins de 400.
+nat|Les requins existaient avant les arbres.|V|Ils ont plus de 400 millions d'années, les arbres un peu moins.
 nat|Un cafard peut survivre plusieurs jours sans tête.|V|Il respire par des orifices situés sur son corps.
 sci|On n'utilise que 10 % de son cerveau.|F|Toutes les zones servent.
 sci|Sur Vénus, une journée dure plus longtemps qu'une année.|V|243 jours terrestres pour tourner sur elle-même, 225 pour le tour du Soleil.
@@ -29,13 +29,13 @@ hist|Marie-Antoinette a vraiment dit « Qu'ils mangent de la brioche ».|F|Rien 
 hist|En 1518, des habitants de Strasbourg ont dansé pendant des jours sans pouvoir s'arrêter.|V|C'est l'épidémie de danse de 1518.
 hist|La tour Eiffel devait être démontée au bout de 20 ans.|V|Son usage pour la radio l'a sauvée.
 hist|Albert Einstein était nul en maths à l'école.|F|Il y excellait.
-geo|Le Canada compte plus de lacs que tous les autres pays.|V|Il possède la majorité des lacs naturels de la planète.
+geo|Le Canada est le pays qui compte le plus de lacs au monde.|V|Plus de 800 000, rien qu'en comptant ceux de plus de 10 hectares.
 geo|Istanbul est la capitale de la Turquie.|F|C'est Ankara.
 geo|Il existe une ville nommée Y en France.|V|Dans la Somme. Ses habitants sont les Ypsiloniens.
 geo|La Russie et les États-Unis sont séparés de moins de 5 km à un endroit.|V|Entre les deux îles Diomède, dans le détroit de Béring.
 geo|L'Afrique compte plus de pays que l'Europe.|V|54 États reconnus par l'ONU, contre une quarantaine en Europe.
 geo|Le Sahara est le plus grand désert du monde.|F|C'est l'Antarctique, un désert froid.
-geo|Au Groenland, il n'y a aucune route reliant les villes entre elles.|V|On se déplace en avion, bateau ou traîneau.
+geo|Au Groenland, presque aucune ville n'est reliée à une autre par la route.|V|On se déplace en avion, en bateau, en motoneige ou en traîneau.
 geo|Rome est plus au nord que New York.|V|D'un peu plus d'un degré de latitude.
 food|Le ketchup a été vendu comme médicament.|V|Dans les années 1830 aux États-Unis.
 food|Les croissants ont été inventés en Bretagne.|F|Leur ancêtre est le kipferl autrichien.
@@ -46,7 +46,7 @@ food|Le chocolat blanc contient de la pâte de cacao.|F|Il ne contient que du be
 food|Le wasabi servi en Europe est souvent du raifort coloré.|V|Le vrai wasabi est rare et cher.
 cine|Dark Vador dit « Luke, je suis ton père ».|F|En version originale, il dit : « Non, je suis ton père ».
 cine|Le bruit des vélociraptors de « Jurassic Park » vient en partie de tortues qui s'accouplent.|V|Le concepteur sonore l'a raconté.
-cine|Sean Connery portait une moumoute dans tous ses James Bond.|V|Il avait commencé à perdre ses cheveux avant le premier film.
+cine|Sean Connery portait une moumoute pour jouer James Bond.|V|Il avait commencé à perdre ses cheveux très jeune.
 cine|Le code vert de « Matrix » contient des recettes de sushis.|V|Son créateur l'a tiré des livres de cuisine de sa femme.
 cine|« Titanic » a reçu 11 Oscars.|V|Un record partagé avec « Ben-Hur » et « Le Retour du roi ».
 cine|Walt Disney a été cryogénisé.|F|Il a été incinéré.
@@ -54,7 +54,7 @@ serie|Le premier épisode des « Simpson » date des années 1980.|V|Décembre 1
 serie|« Game of Thrones » compte dix saisons.|F|Il y en a huit.
 serie|Dans « Friends », Phoebe a une sœur jumelle.|V|Ursula, jouée elle aussi par Lisa Kudrow.
 zik|Les Beatles sont originaires de Londres.|F|De Liverpool.
-zik|Mozart a écrit un canon au titre franchement grossier.|V|« Leck mich im Arsch », K. 231 : à traduire selon l'assemblée !
+zik|On attribue à Mozart un canon au titre franchement grossier.|V|« Leck mich im Arsch », K. 231 : à traduire selon l'assemblée !
 zik|Jimi Hendrix jouait avec une guitare de droitier retournée.|V|Il était gaucher.
 zik|Freddie Mercury est né à Londres.|F|Il est né à Zanzibar.
 zik|Le groupe Metallica a joué en Antarctique.|V|En 2013 : il a joué sur les sept continents.
@@ -121,7 +121,7 @@ hist|La guerre de Cent Ans a duré exactement cent ans.|F|Elle a duré 116 ans, 
 hist|Jules César est né par césarienne.|F|Très improbable : sa mère a survécu longtemps à sa naissance.
 cine|Dans « Psychose », le sang de la scène de la douche est du sirop de chocolat.|V|En noir et blanc, il rendait très bien.
 cine|Le lion du logo de la MGM a tué deux personnes.|F|C'est une légende urbaine.
-sport|Le ballon de basket a toujours été orange.|F|Il était marron avant les années 1950.
+sport|Le ballon de basket a toujours été orange.|F|Il était marron jusqu'à la fin des années 1950.
 sport|Un marathonien olympique de 1912 a terminé sa course en 1967.|V|Le Japonais Shizo Kanakuri : 54 ans, 8 mois et quelques jours.
 tech|Le premier « bug » informatique noté dans un carnet était un vrai insecte.|V|Un papillon de nuit, dans un calculateur, en 1947.
 lang|« Anticonstitutionnellement » compte 25 lettres.|V|C'est l'un des plus longs mots du dictionnaire.

@@ -8,7 +8,7 @@ hist|Du plus ancien au plus récent|Pyramide de Khéops|Colisée de Rome|Notre-D
 geo|Du plus petit au plus grand pays|Belgique|France|Inde|Russie
 geo|D'ouest en est|New York|Paris|Moscou|Tokyo
 geo|Du nord au sud|Lille|Paris|Lyon|Marseille
-geo|De la moins haute à la plus haute montagne|Puy de Dôme|Mont Blanc|Kilimandjaro|Everest|1 465, 4 806, 5 895, 8 849 m
+geo|De la moins haute à la plus haute montagne|Puy de Dôme|Mont Blanc|Kilimandjaro|Everest|1 465, 4 807, 5 895, 8 849 m
 geo|De la ville la moins peuplée à la plus peuplée|Bordeaux|Marseille|Paris|Tokyo
 geo|Du plus court au plus long fleuve|La Seine|La Loire|Le Danube|Le Nil|777, 1 006, 2 850, environ 6 650 km
 sci|De la plus proche à la plus éloignée du Soleil|Vénus|Mars|Jupiter|Neptune
@@ -28,7 +28,7 @@ cine|James Bond, du premier au dernier|Sean Connery|Roger Moore|Pierce Brosnan|D
 disney|Du plus ancien au plus récent|Blanche-Neige|Le Livre de la jungle|Le Roi lion|La Reine des neiges|1937, 1967, 1994, 2013
 disney|Pixar, du plus ancien au plus récent|Toy Story|Le Monde de Nemo|Là-haut|Vice-versa|1995, 2003, 2009, 2015
 serie|Du premier lancement au plus récent|Columbo|X-Files|Lost|Squid Game|1968, 1993, 2004, 2021
-zik|De la plus ancienne à la plus récente|La Vie en rose|Yesterday|Thriller|Rolling in the Deep|1947, 1965, 1982, 2010
+zik|De la plus ancienne à la plus récente|La Vie en rose|Yesterday|Thriller|Rolling in the Deep|1946, 1965, 1982, 2010
 zik|Du plus ancien au plus récent compositeur|Bach|Mozart|Chopin|Debussy
 zik|Supports, du plus ancien au plus récent|Vinyle|Cassette audio|CD|MP3
 art|Du plus ancien au plus récent artiste|Léonard de Vinci|Rembrandt|Claude Monet|Andy Warhol

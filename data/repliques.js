@@ -14,7 +14,7 @@ cine|« Atmosphère, atmosphère… Est-ce que j'ai une gueule d'atmosphère ? �
 cine|« Les cons, ça ose tout. »|Les Tontons flingueurs|Lino Ventura, dialogue de Michel Audiard
 cine|« C'est cela, oui… »|Le Père Noël est une ordure|Pierre Mortez, joué par Thierry Lhermitte
 cine|« Okayyy ! »|Les Visiteurs|Jacquouille la Fripouille
-cine|« Je sens que je vais conclure. »|Les Bronzés|Jean-Claude Dusse, joué par Michel Blanc
+cine|« Je sens que je vais conclure. »|Les Bronzés|Jean-Claude Dusse, joué par Michel Blanc. Acceptez aussi « Les Bronzés font du ski »
 cine|« Barrez-vous, cons de mimes ! »|La Cité de la peur|Alain Chabat
 cine|« Pas de bras, pas de chocolat. »|Intouchables|Driss, joué par Omar Sy
 cine|« Pourquoi tant de sérieux ? »|The Dark Knight|Le Joker
@@ -64,7 +64,7 @@ marque|« Je l'aurai un jour, je l'aurai ! »|MAAF|Slogan
 cine|« C'est à moi que tu parles ? »|Taxi Driver|Robert De Niro devant son miroir
 cine|« On ne laisse pas Bébé dans un coin. »|Dirty Dancing|Johnny, joué par Patrick Swayze
 cine|« La vie trouve toujours un chemin. »|Jurassic Park|Ian Malcolm
-cine|« Mais c'est là qu'est l'os, hélas ! »|La Grande Vadrouille|Louis de Funès
+cine|« Y a pas d'hélice, hélas ! — C'est là qu'est l'os ! »|La Grande Vadrouille|La scène du planeur, à la fin du film
 cine|« Vous savez, moi je ne crois pas qu'il y ait de bonne ou de mauvaise situation. »|Astérix et Obélix : Mission Cléopâtre|Otis, joué par Édouard Baer
 cine|« Il ne peut en rester qu'un. »|Highlander|La règle des Immortels
 cine|« Adrienne ! »|Rocky|À la fin du combat
@@ -87,7 +87,7 @@ marque|« Un café nommé désir. »|Carte Noire|Slogan
 marque|« What else? »|Nespresso|George Clooney
 marque|« C'est tout ce que j'aime. »|McDonald's|Slogan
 marque|« On se lève tous pour… »|Danette|Slogan
-marque|« Heureusement qu'il y a… »|Findus|Slogan
+marque|« Heureusement, il y a… »|Findus|Slogan
 nostal|« Allô, quoi ! T'es une fille, t'as pas de shampoing ? »|Nabilla|Dans « Les Anges de la téléréalité »
 nostal|« Et leur sentence est irrévocable. »|Koh-Lanta|Denis Brogniart
 nostal|« C'est votre dernier mot ? »|Qui veut gagner des millions ?|Jean-Pierre Foucault

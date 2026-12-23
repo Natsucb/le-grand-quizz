@@ -214,7 +214,7 @@ geo1|Quelle chaîne de montagnes sépare la France de l'Espagne ?|Les Pyrénées
 geo2|Quel est le plus petit continent ?|L'Océanie
 geo1|Dans quel pays se trouve Marrakech ?|Le Maroc
 hist3|Quel empereur romain aurait fait consul son cheval ?|Caligula
-hist2|Qui a dit « Paris vaut bien une messe » ?|Henri IV
+hist2|À quel roi attribue-t-on la phrase « Paris vaut bien une messe » ?|Henri IV
 hist2|Quelle espionne néerlandaise a été fusillée en 1917 ?|Mata Hari
 hist1|Quel Premier ministre britannique promettait du sang, des larmes et de la sueur ?|Winston Churchill
 hist2|Dans quelle ville le roi de France était-il sacré, le plus souvent ?|Reims

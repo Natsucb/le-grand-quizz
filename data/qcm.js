@@ -131,7 +131,7 @@ anime2|Qui a réalisé « Le Voyage de Chihiro » ?|Hayao Miyazaki|Isao Takahata
 anime2|Dans « Death Note », que doit-on écrire pour tuer quelqu'un ?|Son nom|Son adresse|Sa date de naissance|Son crime
 anime3|Quel est le métier de Nicky Larson ?|Garde du corps et détective|Policier|Pilote|Journaliste
 anime2|Dans « L'Attaque des Titans », que protègent trois immenses murs ?|L'humanité|Un trésor|Un temple|Les Titans
-anime3|Dans quel club joue Olive dans « Olive et Tom » au début de la série ?|La New Team|La Muppet|La Toho|Le Flynet
+anime3|Dans quelle équipe joue Olive dans « Olive et Tom » ?|La New Team|La Muppet|La Toho|Le Flynet
 disney1|Comment s'appelle le père de Simba dans « Le Roi lion » ?|Mufasa|Scar|Rafiki|Zazu
 disney1|Quel objet magique contient un génie dans « Aladdin » ?|Une lampe|Une bague|Un miroir|Un coffre
 disney1|Combien de dalmatiens dans le célèbre film ?|101|99|100|111

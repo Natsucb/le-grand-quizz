@@ -148,7 +148,7 @@ Satellite de la Terre ?|La Lune
 Symbole chimique de l'oxygène ?|O
 Symbole chimique du fer ?|Fe
 Os de la cuisse ?|Le fémur
-Organe qui filtre le sang ?|Le rein
+Organe qui fabrique l'urine ?|Le rein
 Dents pointues des vampires ?|Les canines
 Saison où tombent les feuilles ?|L'automne
 Premier mois de l'été ?|Juin
