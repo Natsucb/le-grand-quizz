@@ -8,7 +8,7 @@ import voyelles from '../data/voyelles.js'; import anagrammes from '../data/anag
 import drapeaux from '../data/drapeaux.js'; import pays from '../data/pays.js'; import musique from '../data/musique.js'; import ecran from '../data/ecran.js';
 
 export const THEMES = { geo: 'Géographie', hist: 'Histoire', sci: 'Sciences', nat: 'Animaux et nature', cine: 'Cinéma', serie: 'Séries', zik: 'Musique', art: 'Art', lit: 'Livres et BD', sport: 'Sport', food: 'Cuisine', jv: 'Jeux vidéo', anime: 'Manga et anime', disney: 'Disney et Pixar', impro: 'Improbable', lang: 'Mots et langues', myth: 'Mythologie', tech: 'Techno', region: 'France et régions', corps: 'Corps et santé', espace: 'Espace', marque: 'Marques et pubs', nostal: 'Nostalgie', quot: 'Vie quotidienne', monde: 'Cultures du monde', fete: 'Fêtes et traditions' };
-// Les styles sont rangés par famille : le blind test pioche dans chaque famille à tour de rôle, pour que chaque génération et chaque goût ait sa part.
+// Les styles sont rangés par famille, pour l'affichage et pour varier les propositions du juke-box. Leur fréquence dépend de POIDS.
 export const FAMILLES = {
   'Les classiques': { '50': 'Années 50', '60': 'Années 60', '70': 'Années 70', fr1: 'Grands noms de la chanson', soul: 'Soul, funk et R&B', jazz: 'Jazz', classique: 'Musique classique' },
   'Les années tubes': { '80': 'Années 80', '90': 'Années 90', '2000': 'Années 2000', rock: 'Rock', electro: 'Électro', ete: 'Tubes de l’été' },
@@ -19,6 +19,14 @@ export const FAMILLES = {
 export const STYLES = Object.assign({}, ...Object.values(FAMILLES));
 const famille = Object.fromEntries(Object.entries(FAMILLES).flatMap(([f, o]) => Object.keys(o).map(k => [k, f])));
 export const ECRANS = { Film: 'Films', 'Série': 'Séries', Disney: 'Disney', Anime: 'Animes', 'Dessin animé': 'Dessins animés', 'Jeu vidéo': 'Jeux vidéo' };
+// Fréquence de chaque style dans les blind tests : les plus écoutés reviennent souvent, les autres sont des surprises. Noël ressort en décembre.
+const POIDS = {
+  '50': 2, '60': 5, '70': 8, '80': 11, '90': 10, '2000': 11, '2010': 10, '2020': 7, fr1: 8, fr: 14, rock: 6, electro: 5, rapfr: 5, soul: 4, rapus: 3, ete: 3,
+  latino: 1.5, afro: 1.5, antilles: 1.5, europe: 1.5, classique: 1.5, orient: 1.2, folk: 1, jazz: .7, kpop: .7, japon: .2, noel: new Date().getMonth() === 11 ? 5 : .3,
+  Film: 34, 'Série': 23, Disney: 17, 'Dessin animé': 13, 'Jeu vidéo': 7, Anime: 5
+};
+/** Tire une clé au hasard selon les poids donnés ([clé, poids]). */
+const auPoids = l => { let t = Math.random() * l.reduce((n, x) => n + x[1], 0); for (const [k, p] of l) if ((t -= p) < 0) return k; return l[l.length - 1]?.[0]; };
 
 const L = t => t.split('\n').map(l => l.trim()).filter(l => l && !l.startsWith('//')).map(l => l.split('|').map(x => x.trim()));
 const mots = t => t.trim().split('|').map(m => ({ mot: m.trim() }));
@@ -51,7 +59,7 @@ export const BANQUES = {
   plusmoins: L(plusmoins).map(([th, q, a, b, note]) => ({ th, q: q, c: [a, b], note })),
   drapeaux: drapeaux.map(([code, nom]) => ({ q: nom, code, nom })),
   pays: pays.map(([nom], n) => ({ q: nom, n, nom })),
-  btm: musique.map(m => ({ ...m, q: m.w + m.a, th: m.s, fam: famille[m.s] })),
+  btm: musique.map(m => ({ ...m, q: m.w + m.a, th: m.s })),
   bte: ecran.map(m => ({ ...m, q: m.o + m.w, th: m.s }))
 };
 export const BAC = bac;
@@ -68,8 +76,12 @@ export function marquerVue(banque, x) { const v = lireVues(); (v[banque] = v[ban
 export function tirer(banque, n, exclus = [], marquer = true) {
   let base = BANQUES[banque].filter(x => !x.th || !exclus.includes(x.th)); if (!base.length) base = BANQUES[banque];
   const vues = new Set(lireVues()[banque] || []);
-  const choisir = (liste, k) => { const pris = [], nb = {}, poids = x => (x.fam ? (nb[x.fam] || 0) * 100 : 0) + (nb[x.th] || 0); liste = melange(liste);
-    while (pris.length < k && liste.length) { let m = 0; for (let i = 1; i < liste.length; i++) if (poids(liste[i]) < poids(liste[m])) m = i; const [x] = liste.splice(m, 1); nb[x.th] = (nb[x.th] || 0) + 1; if (x.fam) nb[x.fam] = (nb[x.fam] || 0) + 1; pris.push(x); } return pris; };
+  const doser = (liste, k) => { // un style au poids, moins probable s'il vient de sortir, puis un titre au hasard dans ce style
+    const par = {}, nb = {}, pris = []; melange(liste).forEach(x => (par[x.th] ||= []).push(x));
+    while (pris.length < k) { const l = Object.keys(par).filter(t => par[t].length); if (!l.length) break; const t = auPoids(l.map(t => [t, (POIDS[t] ?? 1) / (1 + 2 * (nb[t] || 0))])); nb[t] = (nb[t] || 0) + 1; pris.push(par[t].pop()); }
+    return melange(pris); };
+  const choisir = (liste, k) => { if (banque === 'btm' || banque === 'bte') return doser(liste, k); const pris = [], nb = {}, poids = x => nb[x.th] || 0; liste = melange(liste);
+    while (pris.length < k && liste.length) { let m = 0; for (let i = 1; i < liste.length; i++) if (poids(liste[i]) < poids(liste[m])) m = i; const [x] = liste.splice(m, 1); nb[x.th] = (nb[x.th] || 0) + 1; pris.push(x); } return pris; };
   let out = choisir(base.filter(x => !vues.has(cle(x))), n);
   if (out.length < n) { // banque épuisée : on repart à zéro pour cette épreuve
     const v = lireVues(); delete v[banque]; try { localStorage.setItem('lgq-vues', JSON.stringify(v)); } catch {}
@@ -93,8 +105,11 @@ export function tirerThemes(n, deja = [], exclus = [], min = 4) {
 }
 export function tirerDuTheme(th, n) { const v = lireVues(), l = melange(ORALES.filter(x => x.th === th)), f = neuve(v); return [...l.filter(f), ...l.filter(x => !f(x))].slice(0, n); }
 export function tirerStyles(n, deja = [], exclus = []) {
-  const ok = Object.keys(STYLES).filter(s => !exclus.includes(s)), out = [], libres = melange(ok.filter(s => !deja.includes(s)));
-  for (const s of [...libres, ...libres, ...melange(ok), ...melange(Object.keys(STYLES))]) if (out.length < n && !out.includes(s) && !(out.some(o => famille[o] === famille[s]) && libres.some(x => !out.includes(x) && !out.some(o => famille[o] === famille[x])))) out.push(s);
+  const tous = Object.keys(STYLES), ok = tous.filter(s => !exclus.includes(s)), out = [], autreFam = s => !out.some(o => famille[o] === famille[s]);
+  while (out.length < n) { // d'abord des styles neufs de familles différentes, puis ce qui reste
+    const l = [ok.filter(s => !deja.includes(s) && autreFam(s)), ok.filter(s => !deja.includes(s)), ok, tous].map(x => x.filter(s => !out.includes(s))).find(x => x.length); if (!l) break;
+    out.push(auPoids(l.map(s => [s, POIDS[s]])));
+  }
   return out;
 }
 export function tirerDuStyle(s, n) { const v = new Set(lireVues().btm || []), l = melange(BANQUES.btm.filter(x => x.s === s)); return [...l.filter(x => !v.has(cle(x))), ...l.filter(x => v.has(cle(x)))].slice(0, n); }
