@@ -204,7 +204,6 @@ Anime|Princesse Mononoké|Princess Mononoke|Joe Hisaishi|Princess Mononoke Joe H
 Anime|Kiki la petite sorcière|A Town with an Ocean View|Joe Hisaishi|A Town with an Ocean View Joe Hisaishi
 Anime|JoJo's Bizarre Adventure|BLOODY STREAM|Coda|Bloody Stream Coda
 Anime|Cyberpunk : Edgerunners|I Really Want to Stay at Your House|Rosa Walton|I Really Want to Stay at Your House Rosa Walton
-Anime|Pokémon|Pokémon Theme (générique américain)|Pokémon|x|3504033041
 Dessin animé|Albator|Albator, le corsaire de l'espace|Éric Charden|Albator Eric Charden
 Dessin animé|Candy|Candy|Dominique Poulain|Candy générique Dominique Poulain
 Dessin animé|Cat's Eyes|Cat's Eyes|Isabelle Guiard|Cat's Eyes générique Isabelle Guiard
@@ -478,3 +477,97 @@ Anime|Naruto|Sadness and Sorrow|Musashi Project|Sadness and Sorrow Musashi Proje
 Anime|Les Chevaliers du Zodiaque|Pegasus Fantasy|MAKE-UP|Pegasus Fantasy MAKE-UP|2405101315
 Anime|Demon Slayer|Kizuna no Kiseki|MAN WITH A MISSION et milet|Kizuna no Kiseki MAN WITH A MISSION et milet|2205130627
 Anime|Mon voisin Totoro|My Neighbor Totoro (instrumental)|Joe Hisaishi|My Neighbor Totoro (instrumental) Joe Hisaishi|1120340062
+Jeu vidéo|Super Mario 64|Dire Dire Docks|Super Mario 64|Dire Dire Docks (From "Super Mario 64 GMB Cinematic Soundtrack") Super Mario 64|678958842
+Jeu vidéo|Super Mario Galaxy|Gusty Garden Galaxy|Andrew Skeet|Super Mario Galaxy: Gusty Garden Galaxy : Super Mario Galaxy: Gusty Garden Galaxy Andrew Skeet|14779872
+Jeu vidéo|Super Mario Odyssey|Jump Up, Super Star!|Joe di Fiore|Jump Up, Super Star! (From "Super Mario Odyssey") Joe di Fiore|3104791231
+Jeu vidéo|Mario Kart 8|Thème principal|The Greatest Bits|Mario Kart 8 Theme The Greatest Bits|1140698872
+Jeu vidéo|Mario Kart Wii|Coconut Mall|The Greatest Bits|Coconut Mall (From "Mario Kart Wii") The Greatest Bits|1279405932
+Jeu vidéo|Luigi's Mansion|Thème principal|The 8-Bit Big Band|Luigi's Mansion Theme (From "Luigi's Mansion") The 8-Bit Big Band|698880872
+Jeu vidéo|The Legend of Zelda: Ocarina of Time|Lost Woods (les bois perdus)|Video Game Players|Lost Woods (From "The Legend of Zelda: Ocarina of Time") Video Game Players|4342404722
+Jeu vidéo|The Legend of Zelda: Ocarina of Time|Gerudo Valley (vallée Gerudo)|Video Game Players|Gerudo Valley (From "The Legend of Zelda: Ocarina of Time") Video Game Players|4342404772
+Jeu vidéo|The Legend of Zelda: Breath of the Wild|Thème principal|Celestial Aeon Project|Main Theme (From "The Legend of Zelda Breath of the Wild") Celestial Aeon Project|2094108347
+Jeu vidéo|Donkey Kong Country|Aquatic Ambience|Blue Brew Music|Donkey Kong Country (Aquatic Ambience) Blue Brew Music|1114692892
+Jeu vidéo|Donkey Kong Country|DK Island Swing|insaneintherainmusic|DK Island Swing (from "Donkey Kong Country") [Big Band Version] insaneintherainmusic|2497352841
+Jeu vidéo|Kirby|Gourmet Race|Video Game Players|Kirby Gourmet Race Theme (From "Kirby Super Star") Video Game Players|4339413852
+Jeu vidéo|Animal Crossing: New Horizons|Thème principal|Blue Brew Music|Animal Crossing: New Horizons (Theme) Blue Brew Music|917707372
+Jeu vidéo|Super Smash Bros. Ultimate|Lifelight|Tara St. Michel|Lifelight (From "Super Smash Bros. Ultimate") Tara St. Michel|621863412
+Jeu vidéo|Wii Sports|Thème principal|The Greatest Bits|Wii Sports Theme (From "Nintendo Wii") The Greatest Bits|1239007402
+Jeu vidéo|La chaîne boutique Wii|Wii Shop Channel|Blue Brew Music|Wii Shop Channel Blue Brew Music|2461668375
+Jeu vidéo|GTA San Andreas|Thème principal|Ben Morfitt (SquidPhysics)|GTA San Andreas Theme (Remake) Ben Morfitt (SquidPhysics)|368141121
+Jeu vidéo|GTA V|Welcome to Los Santos|L'Orchestra Cinematique|Welcome to Los Santos L'Orchestra Cinematique|94314080
+Jeu vidéo|GTA IV|Soviet Connection|Geek Music|Grand Theft Auto IV - Soviet Connection - Main Theme Geek Music|485548462
+Jeu vidéo|GTA Vice City|Thème principal|BRANDON|GTA Vice City Theme (Remake) BRANDON|3601197562
+Jeu vidéo|Assassin's Creed IV: Black Flag|Thème principal|Brian Tyler|Assassin's Creed IV Black Flag Main Theme Brian Tyler|74599153
+Jeu vidéo|Call of Duty: Modern Warfare 2|Opening Titles|Hans Zimmer|Opening Titles Hans Zimmer|1159495782
+Jeu vidéo|Call of Duty: Black Ops (mode Zombies)|115|Elena Siegman|115 Elena Siegman|1159505062
+Jeu vidéo|Battlefield 1942|Thème principal|Joel Eriksson|Battlefield 1942 Theme (Original Vehicle IV) Joel Eriksson|1349197352
+Jeu vidéo|Fortnite|Default Dance|Dugzy|FORTNITE DEFAULT DANCE Dugzy|3989304971
+Jeu vidéo|Among Us|Among Us Drip|Dario D'Aversa|Among Us Drip Theme Dario D'Aversa|2162792857
+Jeu vidéo|Five Nights at Freddy's|Five Nights at Freddy's|The Living Tombstone|Five Nights at Freddy's The Living Tombstone|936965532
+Jeu vidéo|Cuphead|Floral Fury|Kristofer Maddigan|Floral Fury Kristofer Maddigan|424486042
+Jeu vidéo|Cuphead|Don't Deal with the Devil|Kristofer Maddigan|Don't Deal with the Devil Kristofer Maddigan|424485922
+Jeu vidéo|Hollow Knight|Hollow Knight|Christopher Larkin|Hollow Knight Christopher Larkin|3495446801
+Jeu vidéo|Stardew Valley|Stardew Valley Overture|ConcernedApe|Stardew Valley Overture ConcernedApe|132826014
+Jeu vidéo|Silent Hill 2|Theme of Laura|Video Games Live|Silent Hill 2 - "Theme of Laura” Video Games Live|83216620
+Jeu vidéo|Kingdom Hearts|Simple and Clean|Hikaru Utada|Simple And Clean Hikaru Utada|435815932
+Jeu vidéo|Kingdom Hearts|Dearly Beloved|Yoko Shimomura|Dearly Beloved (-KINGDOM HEARTS III Version-) Yoko Shimomura|1130969422
+Jeu vidéo|Final Fantasy X|To Zanarkand|Nobuo Uematsu|Zanarkand Nobuo Uematsu|2192588837
+Jeu vidéo|Final Fantasy|Prélude|Nobuo Uematsu|The Prelude Nobuo Uematsu|2192151437
+Jeu vidéo|Persona 5|Last Surprise|Lyn Inaizumi|Last Surprise Lyn Inaizumi|1248334362
+Jeu vidéo|Elden Ring|Thème principal|Kevin Grim|Elden Ring Main Theme Kevin Grim|1849117567
+Jeu vidéo|Mass Effect|Mass Effect Theme|Jack Wall|Mass Effect Theme Jack Wall|740380332
+Jeu vidéo|World of Warcraft|Legends of Azeroth|Jason Hayes|Legends of Azeroth (Main Title) Jason Hayes|3338140571
+Jeu vidéo|Overwatch|Thème de la victoire|Vgr|Overwatch (Victory Theme) Vgr|366962961
+Jeu vidéo|Hearthstone|Thème principal|Geek Music|Hearthstone - Main Theme Geek Music|484640992
+Jeu vidéo|League of Legends|POP/STARS|K/DA|POP/STARS K/DA|3497815281
+Jeu vidéo|League of Legends|RISE|League Of Legends|RISE League Of Legends|3495977711
+Jeu vidéo|Valorant|Die For You|VALORANT|Die For You VALORANT|3504208471
+Jeu vidéo|Civilization VI|Sogno di Volare|Christopher Tin|Sogno di Volare (The Dream of Flight) Christopher Tin|3378265881
+Jeu vidéo|Age of Empires II|Thème principal|Todd Masten|Age of Empires II Main Theme Todd Masten|781412872
+Jeu vidéo|Les Sims 2|Thème principal|Mark Mothersbaugh|The Sims 2 Theme Mark Mothersbaugh|862071782
+Jeu vidéo|SimCity 3000|Thème principal|Jerry Martin|SimCity 3000 Theme Jerry Martin|865680412
+Jeu vidéo|Angry Birds|Thème principal|Ari Pulkkinen|Angry Birds Theme Ari Pulkkinen|1899511177
+Jeu vidéo|Plants vs. Zombies|Loonboon|Laura Shigihara|Loonboon Laura Shigihara|820650072
+Jeu vidéo|Pac-Man|Thème principal|Video Game Players|Pac-Man Theme Video Game Players|4339413782
+Jeu vidéo|Castlevania|Vampire Killer|Castlevania|Vampire Killer Castlevania|94134188
+Jeu vidéo|Mega Man 2|Dr. Wily's Castle|Video Game Players|Dr Wily's Castle Theme (From "Mega Man 2") Video Game Players|4454236211
+Jeu vidéo|Sonic Adventure|Open Your Heart|Crush 40|Open Your Heart - Main Theme of "Sonic Adventure" - Crush 40|1643354832
+Jeu vidéo|Sonic Adventure 2|Escape from the City|CyYu|Escape From the City (From "Sonic Adventure 2") CyYu|1261108972
+Jeu vidéo|Monkey Island|Thème principal|Michael Z. Land|Monkey Island Theme Michael Z. Land|2444515405
+Jeu vidéo|Rayman Legends|Castle Invaded|Christophe Héral|Castle Invaded Christophe Héral|70226409
+Jeu vidéo|Rayman Legends|Medieval Theme|Christophe Héral|Medieval Theme Christophe Héral|70226405
+Jeu vidéo|Guitar Hero|Through the Fire and Flames|DragonForce|Through The Fire And Flames DragonForce|2213061847
+Jeu vidéo|Gran Turismo|Moon Over the Castle|Masahiro Ando / T-SQUARE|Moon Over The Castle (GT7 Full Version) Masahiro Ando / T-SQUARE|2981742561
+Jeu vidéo|Fallout 3|I Don't Want to Set the World on Fire|The Ink Spots|I Don't Want To Set The World On Fire (Single Version) The Ink Spots|538691532
+Jeu vidéo|Fallout 4|Thème principal|Inon Zur|Fallout 4 Main Theme Inon Zur|3637805102
+Jeu vidéo|Portal 2|Want You Gone|The 8-Bit Big Band|Want You Gone (From "Portal 2") (feat. Benny Benack III) The 8-Bit Big Band|4452008411
+Jeu vidéo|The Elder Scrolls IV: Oblivion|Reign of the Septims|Jeremy Soule|Reign of the Septims Jeremy Soule|3839600651
+Jeu vidéo|Skyrim|Secunda|Jeremy Soule|Secunda Jeremy Soule|3627500492
+Jeu vidéo|Skyrim|The Dragonborn Comes|Malukah|The Dragonborn Comes Malukah|390415181
+Jeu vidéo|Red Dead Redemption|Far Away|José González|Far Away José González|2023251507
+Jeu vidéo|Life is Strange|Obstacles|Syd Matters|Obstacles Syd Matters|3677946842
+Jeu vidéo|God of War Ragnarök|Thème principal|Bear McCreary|God of War Ragnarök (From "God of War Ragnarök" Soundtrack) (feat. Eivør) Bear McCreary|1981127347
+Jeu vidéo|Detroit: Become Human|Thème principal|Geek Music|Detroit Become Human Main Theme (From "Detroit Become Human") Geek Music|1093853262
+Jeu vidéo|Dishonored|The Drunken Whaler|bande originale du jeu|The Drunken Whaler (Full Version) Various Artists|1098967262
+Jeu vidéo|The Witcher 3|The Wolven Storm (chanson de Priscilla)|Geek Music|The Witcher 3: Wild Hunt: The Wolven Storm (Priscilla's Song) Geek Music|757126182
+Jeu vidéo|Genshin Impact|Thème principal|Yu-Peng Chen|Genshin Impact Main Theme Yu-Peng Chen|995694672
+Jeu vidéo|Minecraft|Minecraft|C418|Minecraft C418|3765726652
+Jeu vidéo|Minecraft|Mice on Venus|C418|Mice on Venus C418|3765726682
+Jeu vidéo|Minecraft|Pigstep|Lena Raine|Pigstep (Stereo Mix) Lena Raine|987461812
+Jeu vidéo|Undertale|Hopes and Dreams|Toby Fox|Hopes And Dreams Toby Fox|413935112
+Jeu vidéo|Undertale|Death by Glamour|Toby Fox|Death By Glamour Toby Fox|413934922
+Jeu vidéo|Deltarune|Rude Buster|Luke Pickman|Rude Buster (from "DELTARUNE") Luke Pickman|3493336891
+Jeu vidéo|Subway Surfers|Thème principal|Subway Surfers|SUBWAY SURFERS (Main Theme) Subway Surfers|1397984092
+Jeu vidéo|Geometry Dash|Stereo Madness|Forever Bound|Stereo Madness (Geometry Dash) Forever Bound|346043141
+Jeu vidéo|Helldivers 2|A Cup of Liber-Tea|SKYFURY|A Cup Of Liber-tea (Helldivers 2 Main Theme) SKYFURY|2702427782
+Jeu vidéo|Balatro|Thème principal|LouisF|Main Theme LouisF|3208189441
+Jeu vidéo|Doom Eternal|The Only Thing They Fear Is You|Doom Music|The Only Thing They Fear is You (Doom Eternal) Doom Music|2910141681
+Jeu vidéo|Monster Hunter|Proof of a Hero|Hirofumi Kurita, Tokyo Philharmonics Orchestra|Proof of a Hero Hirofumi Kurita, Tokyo Philharmonics Orchestra|2926233651
+Jeu vidéo|Devil May Cry 5|Bury the Light|Casey Edwards|Bury the Light Casey Edwards|2705769722
+Jeu vidéo|Devil May Cry 5|Devil Trigger|Rayden|Devil Trigger (from "Devil May Cry 5") Rayden|904570342
+Jeu vidéo|Team Fortress 2|Thème principal|Valve Studio Orchestra|Team Fortress 2 Valve Studio Orchestra|3947009241
+Jeu vidéo|Star Fox|Corneria|Blue Brew Music|Star Fox (Corneria) Blue Brew Music|951085382
+Jeu vidéo|F-Zero|Mute City|Qumu|Mute City (From "F-Zero") Qumu|1072119682
+Jeu vidéo|Professeur Layton|Thème principal|Tomohito Nishiura|Professor Layton's Theme Tomohito Nishiura|1488131402
+Jeu vidéo|Dofus|Astrub|Guillaume Pladys|Astrub Guillaume Pladys|1704418367
+Jeu vidéo|Clair Obscur : Expedition 33|Lumière|Lorien Testard|Lumière Lorien Testard|3315246271
