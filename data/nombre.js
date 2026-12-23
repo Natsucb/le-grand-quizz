@@ -8,10 +8,8 @@ geo|Combien d'îles compte officiellement l'archipel japonais depuis le recompta
 geo|Quelle est la hauteur de la tour Burj Khalifa à Dubaï ?|828|mètres
 geo|Combien de communes compte la France au 1er janvier 2024 ?|34935|communes
 geo|Quelle est la longueur du tunnel sous la Manche ?|50|kilomètres|50,5 km.
-hist|En quelle année Christophe Colomb est-il né, d'après la plupart des historiens ?|1451|
 hist|Combien d'années a régné Louis XIV ?|72|ans|De 1643 à 1715.
 hist|En quelle année a eu lieu la bataille de Marignan ?|1515|
-hist|En quelle année le métro de Londres a-t-il ouvert ?|1863|
 hist|En quelle année le vote a-t-il été abaissé à 18 ans en France ?|1974|
 hist|En quelle année Neil Armstrong a-t-il marché sur la Lune ?|1969|
 hist|À quel âge est morte Jeanne Calment ?|122|ans
@@ -30,16 +28,13 @@ cine|Combien de minutes dure « Titanic » de James Cameron ?|194|minutes
 cine|En quelle année sort le premier « Star Wars » ?|1977|
 cine|Combien de films « Harry Potter » ont été réalisés ?|8|films
 cine|Combien de millions d'entrées a fait « Intouchables » en France ?|19|millions|19,4 millions environ.
-cine|En quelle année a eu lieu la première projection publique payante des frères Lumière ?|1895|
 serie|Combien d'épisodes compte « Friends » ?|236|épisodes
 serie|Combien d'épisodes compte « Game of Thrones » ?|73|épisodes
 serie|Combien d'épisodes compte « Breaking Bad » ?|62|épisodes
 zik|Combien de touches a un piano classique ?|88|touches
 zik|Combien de secondes dure « Bohemian Rhapsody » ?|355|secondes|5 minutes 55.
-zik|En quelle année est mort Mozart ?|1791|
 zik|Combien de symphonies Beethoven a-t-il achevées ?|9|symphonies
 art|Quelle est la hauteur de la Joconde ?|77|centimètres|77 × 53 cm.
-art|En quelle année la pyramide du Louvre a-t-elle été inaugurée ?|1989|
 lit|Combien d’ouvrages compte « La Comédie humaine » de Balzac, environ ?|90|ouvrages
 lit|Combien d'albums de Tintin existent, album inachevé compris ?|24|albums
 sport|Combien pèse un ballon de football officiel, au maximum ?|450|grammes
@@ -50,7 +45,6 @@ food|En 2024, combien de fromages français bénéficiaient d'une AOP ?|46|froma
 food|Combien de calories dans 100 g de Nutella, environ ?|539|kcal
 food|À quelle température l'eau bout-elle au sommet de l'Everest, environ ?|70|°C
 jv|Combien de cases compte un plateau de Tetris classique ?|200|cases|10 × 20.
-jv|En quelle année est sortie la première PlayStation au Japon ?|1994|
 impro|Combien d'épines a en moyenne un hérisson adulte ?|6000|épines|Entre 5 000 et 7 000.
 impro|Combien de carrés, de toutes tailles, y a-t-il sur un échiquier ?|204|carrés
 impro|Quel est le record du monde de hot-dogs mangés en 10 minutes par Joey Chestnut en 2021 ?|76|hot-dogs
@@ -67,11 +61,8 @@ espace|Combien de minutes met la Station spatiale internationale pour faire le t
 espace|Quel est le diamètre de la Terre à l'équateur ?|12756|kilomètres
 espace|Combien de Terres peut-on aligner sur le diamètre du Soleil ?|109|fois
 espace|En quelle année le premier satellite artificiel, Spoutnik, a-t-il été lancé ?|1957|
-marque|En quelle année a été créé Coca-Cola ?|1886|
 marque|Combien de briques Lego de 2 × 4 plots faut-il empiler pour atteindre un mètre, environ ?|104|briques|Chaque brique mesure 9,6 mm.
 marque|De combien de façons peut-on assembler deux briques Lego de 2 × 4 plots de même couleur ?|24|façons
-nostal|En quelle année la Game Boy est-elle sortie au Japon ?|1989|
-nostal|En quelle année a été diffusé le premier « Loft Story » en France ?|2001|
 nostal|Combien de kilo-octets stockait une disquette classique ?|1440|Ko
 quot|Combien de litres d'eau utilise une chasse d'eau ancienne, sans double bouton ?|10|litres|Entre 9 et 12.
 quot|Combien de grammes pèse une pièce de 2 euros ?|8.5|grammes
@@ -92,10 +83,24 @@ fete|Combien de grains de raisin mange-t-on en Espagne à minuit, au Nouvel An ?
 fete|Combien de cases a un calendrier de l'Avent classique ?|24|cases
 nostal|Combien de francs valait un euro, à l'arrondi habituel ?|6.56|francs|6,55957 exactement.
 nostal|En quelle année la Citroën 2 CV a-t-elle été présentée au public ?|1948|
-nostal|En quelle année a commencé la deuxième chaîne de télévision française ?|1964|
-zik|En quelle année Édith Piaf enregistre-t-elle « Non, je ne regrette rien » ?|1960|
-zik|En quelle année BTS a-t-il débuté ?|2013|
-tech|En quelle année YouTube a-t-il été créé ?|2005|
 hist|En quelle année les Françaises ont-elles obtenu le droit de vote ?|1944|
 hist|En quelle année Mandela est-il sorti de prison ?|1990|
+quot|Combien de secondes y a-t-il dans une journée ?|86400|secondes
+quot|Combien de pas fait un adulte pour parcourir un kilomètre, environ ?|1400|pas|Entre 1 250 et 1 550, selon la taille.
+quot|Combien d'années passe-t-on à dormir dans une vie de 80 ans, environ ?|27|ans|Un tiers du temps !
+food|Quel pourcentage d'eau contient une pastèque, environ ?|92|%
+food|Combien d'œufs une poule d'élevage pond-elle en un an, environ ?|300|œufs
+food|Combien de grammes de sucre y a-t-il dans une canette de cola de 33 cl ?|35|grammes|L'équivalent de six ou sept morceaux.
+nat|Combien de litres d'eau un chameau assoiffé peut-il boire d'une traite, environ ?|100|litres|En un quart d'heure.
+nat|Quelle est la longueur de la langue d'une girafe, environ ?|50|centimètres
+corps|Combien de cheveux avons-nous sur la tête, en moyenne ?|120000|cheveux|Entre 100 000 et 150 000.
+corps|De combien de centimètres nos cheveux poussent-ils en un an, environ ?|12|centimètres|Un par mois.
+espace|À quelle altitude vole la Station spatiale internationale, environ ?|400|kilomètres
+impro|Combien de pièces de 1 euro faut-il empiler pour atteindre un mètre ?|429|pièces|Une pièce fait 2,33 mm d'épaisseur.
+impro|Combien de personnes suffit-il de réunir pour avoir une chance sur deux que deux d'entre elles aient le même anniversaire ?|23|personnes|Étonnant, mais c'est mathématique.
+sport|Combien de kilomètres court un footballeur pendant un match, en moyenne ?|11|kilomètres|Entre 10 et 12.
+geo|Combien d'heures dure un vol direct de Paris à New York, environ ?|8|heures
+monde|Combien de langues parle-t-on dans le monde, environ ?|7000|langues
+hist|Combien de pièces compte le château de Versailles ?|2300|pièces
+hist|Combien de personnes se trouvaient à bord du Titanic, environ ?|2200|personnes
 `;

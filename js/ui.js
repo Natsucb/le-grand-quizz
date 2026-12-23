@@ -1,6 +1,8 @@
 import { ico } from './icones.js'; import PAYS from '../data/pays.js';
 export { ico };
 export const h = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+/** Texte affiché : apostrophe courbe, et jamais de guillemet ou de point d'interrogation seul en début de ligne. */
+export const typo = s => h(String(s ?? '').replace(/'/g, '’').replace(/« /g, '«\u00a0').replace(/ ([»?!:;%€])/g, '\u00a0$1'));
 export const COULEURS = { rouge: ['Rouge', '#E5342B', '#fff'], bleu: ['Bleu', '#2447F9', '#fff'], jaune: ['Jaune', '#FFC61A', '#16103A'], vert: ['Vert', '#0A8A5F', '#fff'], rose: ['Rose', '#FF7BB5', '#16103A'], orange: ['Orange', '#FF8A1F', '#16103A'], violet: ['Violet', '#7A3CF0', '#fff'], turquoise: ['Turquoise', '#22C3DD', '#16103A'] };
 export const teinte = c => { const x = COULEURS[c] || COULEURS.bleu; return `--eq:${x[1]};--eqt:${x[2]}`; };
 export const pl = (n, un, des) => `${n} ${Math.abs(n) > 1 ? (des || un + 's') : un}`;
@@ -8,26 +10,36 @@ export const pts = n => (n > 0 ? '+' : '') + n;
 export const logo = (c = '') => `<div class="logo ${c}" role="img" aria-label="Le grand Quizz"><span class="logo-h">Le grand</span><span class="logo-q"><svg viewBox="0 0 120 128" aria-hidden="true"><path d="M78 78l30 34" stroke="#FFC61A" stroke-width="24" stroke-linecap="round"/><circle cx="58" cy="58" r="56" fill="#FFC61A"/><circle cx="58" cy="58" r="37" fill="#16103A"/><circle cx="58" cy="61" r="28" fill="#A81E17"/><circle cx="58" cy="55" r="28" fill="#F0412E"/><path d="M42 47a19 19 0 0 1 17-11" stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none"/></svg><span>uizz</span></span></div>`;
 export const decor = () => `<svg class="decor" viewBox="0 0 800 800" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="46"><circle cx="400" cy="400" r="70"/><circle cx="400" cy="400" r="165"/><circle cx="400" cy="400" r="260"/><circle cx="400" cy="400" r="355"/></g></svg>`;
 const LET = 'ABCD';
+const TEINTES = { geo: 'bleu', hist: 'orange', sci: 'vert', nat: 'vert', cine: 'rouge', serie: 'violet', zik: 'rose', art: 'orange', lit: 'jaune', sport: 'vert', food: 'orange', jv: 'violet', anime: 'rouge', disney: 'bleu', impro: 'jaune', lang: 'turquoise', myth: 'jaune', tech: 'turquoise', region: 'bleu', corps: 'rose', espace: 'violet', marque: 'rouge', nostal: 'rose', quot: 'turquoise', monde: 'turquoise', fete: 'rouge', serieux: 'vert' };
+export const icoTheme = t => t === 'serieux' ? t : 't_' + t;
+const pastilleTh = t => TEINTES[t] ? `<i class="th" style="${teinte(TEINTES[t])}">${ico(icoTheme(t))}</i>` : '';
+const NIVEAUX = ['', 'facile', 'moyenne', 'difficile'];
+/** L'échelle et le pion de l'équipe : il grimpe au niveau choisi, y reste si la réponse est bonne, tombe sinon. */
+function echelle(x, role, eq) {
+  const e = eq?.find(q => q.id === x.eq), a = x.haut === false ? 0 : x.n, de = x.haut === false ? x.n : 0, bouge = x.n && x.haut !== true && encours('ech' + role, x.cle);
+  return `<div class="ech" role="img" aria-label="${x.n ? `Niveau ${x.n} sur 10` : 'Échelle de 1 à 10'}"><ol>${Array.from({ length: 10 }, (_, i) => `<li class="${x.n === 10 - i && x.haut !== false ? 'ici' : ''}"><span>${10 - i}</span></li>`).join('')}</ol><b class="pion ${bouge ? (x.haut === false ? 'chute' : 'grimpe') : ''} ${x.haut ? 'gagne' : ''}" style="${teinte(e?.c)};--de:${de};--a:${a};--t:-${bouge || 0}ms">${h((e?.n || '?').replace(/^(les|la|le|l’|l') ?/i, '').slice(0, 1).toUpperCase())}</b></div>`;
+}
 
 /** La « scène » : même contenu pour la TV, les équipes et le maître du jeu. */
-export function scene(s, role) {
+export function scene(s, role, eq) {
   if (!s) return '';
+  if (s.ech) { const { ech, ...r } = s; return `<div class="cote">${echelle(ech, role, eq)}<div>${scene(r, role)}</div></div>`; }
   let o = '';
-  if (s.lab) o += `<p class="etiq">${h(s.lab)}</p>`;
+  if (s.lab) o += `<p class="etiq">${pastilleTh(s.th)}<span>${typo(s.lab)}</span>${s.niv ? `<span class="niv" role="img" aria-label="Question ${NIVEAUX[s.niv]}">${[1, 2, 3].map(i => `<i class="${i <= s.niv ? 'on' : ''}"></i>`).join('')}</span>` : ''}</p>`;
   if (s.img) o += s.img.dr ? `<div class="visuel drapeau"><img src="img/drapeaux/${h(s.img.dr)}.svg" alt="Drapeau à deviner"></div>` : `<div class="visuel pays"><svg viewBox="0 0 300 300" role="img" aria-label="Silhouette de pays à deviner"><path d="${PAYS[s.img.pays]?.[1] || ''}"/></svg></div>`;
   if (s.disque) o += `<div class="disque ${s.disque.on ? 'tourne' : ''} ${s.disque.cov ? 'pochette' : ''}">${s.disque.cov ? `<img src="${h(s.disque.cov)}" alt="" onerror="this.remove()">` : ''}<i></i></div>`;
   if (s.emo) o += `<div class="emo">${h(s.emo)}</div>`;
   if (s.mot) o += `<div class="lettres">${h(s.mot)}</div>`;
   if (s.big) o += `<div class="geant">${h(s.big)}</div>${s.info ? `<p class="info">${h(s.info)}</p>` : ''}`;
   if (s.dit) o += `<h2 class="question dit">${h(s.dit)}</h2>`;
-  if (s.gril) o += `<div class="grille ${role === 'equipe' || role === 'buzzer' ? 'rangs' : ''}">${s.gril.th.map((t, c) => `<div><b>${h(t)}</b>${[1, 2, 3, 4].map((p, l) => { const pris = s.gril.pris.includes(`${c}-${l}`); return role === 'mj' ? `<button data-a="case" data-v="${c}-${l}" ${pris ? 'disabled' : ''} aria-label="${h(t)}, ${p}">${pris ? '' : p}</button>` : `<span class="${pris ? 'pris' : ''}">${pris ? '' : p}</span>`; }).join('')}</div>`).join('')}</div>`;
-  if (s.q) o += `<h2 class="question ${s.q.length > 95 ? 'longue' : ''}">${h(s.q)}</h2>`;
+  if (s.gril) o += `<div class="grille ${role === 'equipe' || role === 'buzzer' ? 'rangs' : ''}">${s.gril.th.map((t, c) => `<div><b><span>${pastilleTh(s.gril.ic?.[c])}${h(t)}</span></b>${[1, 2, 3, 4].map((p, l) => { const pris = s.gril.pris.includes(`${c}-${l}`); return role === 'mj' ? `<button data-a="case" data-v="${c}-${l}" ${pris ? 'disabled' : ''} class="p${p}" aria-label="${h(t)}, ${p}">${pris ? '' : p}</button>` : `<span class="${pris ? 'pris' : 'p' + p}">${pris ? '' : p}</span>`; }).join('')}</div>`).join('')}</div>`;
+  if (s.q) o += `<h2 class="question ${s.q.length > 95 ? 'longue' : ''}">${typo(s.q)}</h2>`;
   if (s.ind) o += `<ol class="indices">${s.ind.map((x, i) => `<li class="${i === s.ind.length - 1 ? 'neuf' : ''}">${h(x)}</li>`).join('')}</ol>`;
-  if (s.ch && role !== 'equipe') o += `<div class="tuiles n${s.ch.length}">${s.ch.map((c, i) => `<div class="tuile t${i} ${s.bon != null ? (i === s.bon ? 'bon' : 'terne') : ''}"><b>${LET[i]}</b><span>${h(c)}</span></div>`).join('')}</div>`;
+  if (s.ch && role !== 'equipe') o += `<div class="tuiles n${s.ch.length}">${s.ch.map((c, i) => `<div class="tuile t${i} ${s.bon != null ? (i === s.bon ? 'bon' : 'terne') : ''}"><b>${LET[i]}</b><span>${typo(c)}</span></div>`).join('')}</div>`;
   if (s.liste) o += `<ol class="ordre-l">${s.liste.map(x => `<li>${h(x)}</li>`).join('')}</ol>`;
   if (s.puces) o += `<div class="puces ${s.gros ? 'gros' : ''}">${s.puces.map(x => `<span class="${x[1] ? 'on' : ''}">${h(x[0])}</span>`).join('')}</div>`;
-  if (s.rep && !(s.ch && role !== 'equipe')) o += `<div class="reponse"><small>Réponse</small><strong>${h(s.rep)}</strong></div>`;
-  if (s.note) o += `<p class="note">${h(s.note)}</p>`;
+  if (s.rep && !(s.ch && role !== 'equipe')) o += `<div class="reponse"><small>Réponse</small><strong>${typo(s.rep)}</strong></div>`;
+  if (s.note) o += `<p class="note">${typo(s.note)}</p>`;
   if (s.info && !s.big) o += `<p class="info">${h(s.info)}</p>`;
   return o;
 }
@@ -46,7 +58,12 @@ export function battre(maintenant) {
   document.querySelectorAll('[data-fin]').forEach(e => { const r = Math.max(0, +e.dataset.fin - maintenant), s = Math.ceil(r / 1000); const b = e.querySelector('b'); if (b.textContent !== '' + s) b.textContent = s; e.querySelector('.arc').style.strokeDashoffset = 100 - 100 * r / +e.dataset.dur; e.classList.toggle('urgent', s <= 5); });
 }
 export const classement = (eq) => [...eq].sort((a, b) => b.s - a.s).map((e, i, l) => ({ ...e, rang: l.findIndex(x => x.s === e.s) + 1 }));
-export const podium = eq => { const max = Math.max(1, ...eq.map(e => e.s)); return `<ol class="classement">${classement(eq).map((e, i) => `<li style="${teinte(e.c)};--i:${i};--l:${Math.max(4, e.s / max * 100)}%"><span class="rang">${e.rang}</span><div class="barre"><b>${h(e.n)}</b></div><strong>${e.s}</strong></li>`).join('')}</ol>`; };
+// Une animation ne se joue qu'une fois par situation. Si l'écran est redessiné entre-temps, elle reprend où elle en était : --t est le temps déjà écoulé.
+const joues = {}; const encours = (lieu, cle) => { if (joues[lieu]?.cle !== cle) joues[lieu] = { cle, t: Date.now() }; const t = Date.now() - joues[lieu].t; return t < 3000 ? t + 1 : 0; };
+/** Classement en forme de course : chaque équipe part de son score d'avant l'épreuve (av) et gagne sa nouvelle place. */
+export const podium = (eq, lieu = '') => {
+  const av = e => e.av ?? e.s, max = Math.max(1, ...eq.map(e => Math.max(e.s, av(e)))), l = n => Math.max(0, n / max * 100).toFixed(1), l1 = classement(eq), avant = classement(eq.map(e => ({ ...e, s: av(e) }))), course = !!lieu && eq.some(e => av(e) !== e.s), anime = course && encours('podium', lieu + eq.map(e => e.s).join());
+  return `<ol class="classement ${anime ? 'course' : ''}" style="--nb:${eq.length};--t:-${anime || 0}ms">${l1.map((e, i) => { const d = avant.findIndex(x => x.id === e.id) - i, g = e.s - av(e), saut = avant[i + d].rang - e.rang; return `<li style="${teinte(e.c)};--i:${i};--l:${l(e.s)};--l0:${l(av(e))};--d:${d}"><span class="rang">${e.rang === 1 && e.s > 0 ? ico('couronne') : e.rang}</span><div class="barre"><i></i><b>${h(e.n)}</b></div><strong>${e.s}</strong>${course ? `<em>${g ? pts(g) : ''}${saut > 0 ? ico('up') : saut < 0 ? ico('down') : ''}</em>` : ''}</li>`; }).join('')}</ol>`; };
 export function confettis() {
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const c = document.createElement('canvas'); c.className = 'confettis'; document.body.append(c); const x = c.getContext('2d'); c.width = innerWidth; c.height = innerHeight;

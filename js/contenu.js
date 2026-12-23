@@ -5,7 +5,7 @@ import ordre from '../data/ordre.js'; import repliques from '../data/repliques.j
 import mime from '../data/mime.js'; import gribouille from '../data/gribouille.js'; import fredonne from '../data/fredonne.js'; import pari from '../data/pari.js';
 import bac from '../data/bac.js'; import marathon from '../data/marathon.js'; import rafale from '../data/rafale.js'; import echelle from '../data/echelle.js';
 import voyelles from '../data/voyelles.js'; import anagrammes from '../data/anagrammes.js'; import commun from '../data/commun.js'; import phrase from '../data/phrase.js'; import traduit from '../data/traduit.js'; import plusmoins from '../data/plusmoins.js';
-import drapeaux from '../data/drapeaux.js'; import pays from '../data/pays.js'; import musique from '../data/musique.js'; import ecran from '../data/ecran.js';
+import drapeaux from '../data/drapeaux.js'; import pays from '../data/pays.js'; import serieux from '../data/serieux.js'; import musique from '../data/musique.js'; import ecran from '../data/ecran.js';
 
 export const THEMES = { geo: 'Géographie', hist: 'Histoire', sci: 'Sciences', nat: 'Animaux et nature', cine: 'Cinéma', serie: 'Séries', zik: 'Musique', art: 'Art', lit: 'Livres et BD', sport: 'Sport', food: 'Cuisine', jv: 'Jeux vidéo', anime: 'Manga et anime', disney: 'Disney et Pixar', impro: 'Improbable', lang: 'Mots et langues', myth: 'Mythologie', tech: 'Techno', region: 'France et régions', corps: 'Corps et santé', espace: 'Espace', marque: 'Marques et pubs', nostal: 'Nostalgie', quot: 'Vie quotidienne', monde: 'Cultures du monde', fete: 'Fêtes et traditions' };
 // Les styles sont rangés par famille, pour l'affichage et pour varier les propositions du juke-box. Leur fréquence dépend de POIDS.
@@ -29,13 +29,16 @@ const POIDS = {
 const auPoids = l => { let t = Math.random() * l.reduce((n, x) => n + x[1], 0); for (const [k, p] of l) if ((t -= p) < 0) return k; return l[l.length - 1]?.[0]; };
 
 const L = t => t.split('\n').map(l => l.trim()).filter(l => l && !l.startsWith('//')).map(l => l.split('|').map(x => x.trim()));
+// « geo2 » : le thème, puis le niveau de 1 (facile) à 3 (difficile).
+const tn = s => ({ th: s.replace(/\d$/, ''), niv: +(s.match(/\d$/) || [2])[0] });
 const mots = t => t.trim().split('|').map(m => ({ mot: m.trim() }));
 const groupes = t => t.split(/^# /m).slice(1).map(b => { const [tete, ...r] = b.trim().split('\n'); return { tete: tete.split('|').map(x => x.trim()), lignes: r.filter(Boolean).map(l => l.split('|').map(x => x.trim())) }; });
 
 export const BANQUES = {
-  qcm: L(qcm).map(([th, q, ...c]) => ({ th, q, c })),
+  qcm: L(qcm).map(([th, q, ...c]) => ({ ...tn(th), q, c })),
+  serieux: L(serieux).map(([th, q, a, b, c, d, note]) => ({ ...tn(th), q, c: [a, b, c, d], note })),
   vf: L(vf).map(([th, q, r, note]) => ({ th, q, v: r === 'V', note })),
-  buzz: L(buzz).map(([th, q, r]) => ({ th, q, r })),
+  buzz: L(buzz).map(([th, q, r]) => ({ ...tn(th), q, r })),
   duel: groupes(duel).map(g => ({ q: g.tete[0], ch: g.tete.slice(1), items: g.lignes.map(([p, n, note]) => ({ p, n: +n - 1, note })) })),
   intrus: L(intrus).map(([th, q, a, b, c, d, note]) => ({ th, q, c: [a, b, c, d], note })),
   nombre: L(nombre).map(([th, q, n, unite, note]) => ({ th, q, n: +n, unite, note })),
@@ -86,15 +89,23 @@ export const ligneEchelle = (th, niv) => { const l = BANQUES.echelle.find(x => x
 /** Les huit questions d'un Grand Huit ; une question retirée est remplacée par celle d'une autre série. */
 export const lignesMarathon = g => { const libres = melange(BANQUES.marathon.filter(x => x !== g).flatMap(x => x.l).filter(x => !estNulle('marathon', x[0]))); return g.l.map(x => estNulle('marathon', x[0]) && libres.length ? libres.pop() : x); };
 
-/** Tire n éléments : jamais vus d'abord, en variant les thèmes, en écartant les thèmes exclus. */
-export function tirer(banque, n, exclus = [], marquer = true) {
+/* ---------- Difficulté ---------- */
+export const DOSES = { facile: 'Facile', moyen: 'Équilibrée', corse: 'Corsée' };
+/** Niveau (1 à 3) de chacune des n questions d'une épreuve : on commence doucement, on finit fort. */
+export const progression = (n, dose = 'moyen') => { const [a, b] = { facile: [.6, 1], moyen: [.35, .75], corse: [0, .4] }[dose] || [.35, .75]; return Array.from({ length: n }, (_, i) => { const t = (i + .5) / n; return t < a ? 1 : t < b ? 2 : 3; }); };
+/** Une question par niveau demandé : le bon niveau d'abord, sinon le plus proche ; à égalité, le thème le moins sorti. */
+const parNiveau = (liste, plan) => { const nb = {}, pris = []; liste = melange(liste);
+  for (const v of plan) { if (!liste.length) break; const p = x => Math.abs(x.niv - v) * 100 + (nb[x.th] || 0); let m = 0; for (let i = 1; i < liste.length; i++) if (p(liste[i]) < p(liste[m])) m = i; const [x] = liste.splice(m, 1); nb[x.th] = (nb[x.th] || 0) + 1; pris.push(x); } return pris; };
+
+/** Tire n éléments : jamais vus d'abord, en variant les thèmes, en écartant les thèmes exclus. plan : le niveau voulu pour chacun. */
+export function tirer(banque, n, exclus = [], marquer = true, plan = null) {
   let base = BANQUES[banque].filter(x => (!x.th || !exclus.includes(x.th)) && bonne(banque)(x)); if (!base.length) base = BANQUES[banque];
   const vues = new Set(lireVues()[banque] || []);
   const doser = (liste, k) => { // un style au poids, moins probable s'il vient de sortir, puis un titre au hasard dans ce style
     const par = {}, nb = {}, pris = []; melange(liste).forEach(x => (par[x.th] ||= []).push(x));
     while (pris.length < k) { const l = Object.keys(par).filter(t => par[t].length); if (!l.length) break; const t = auPoids(l.map(t => [t, (POIDS[t] ?? 1) / (1 + 2 * (nb[t] || 0))])); nb[t] = (nb[t] || 0) + 1; pris.push(par[t].pop()); }
     return melange(pris); };
-  const choisir = (liste, k) => { if (banque === 'btm' || banque === 'bte') return doser(liste, k); const pris = [], nb = {}, poids = x => nb[x.th] || 0; liste = melange(liste);
+  const choisir = (liste, k) => { if (plan) return parNiveau(liste, plan.slice(-k)); if (banque === 'btm' || banque === 'bte') return doser(liste, k); const pris = [], nb = {}, poids = x => nb[x.th] || 0; liste = melange(liste);
     while (pris.length < k && liste.length) { let m = 0; for (let i = 1; i < liste.length; i++) if (poids(liste[i]) < poids(liste[m])) m = i; const [x] = liste.splice(m, 1); nb[x.th] = (nb[x.th] || 0) + 1; pris.push(x); } return pris; };
   let out = choisir(base.filter(x => !vues.has(cle(x))), n);
   if (out.length < n) { // banque épuisée : on repart à zéro pour cette épreuve
@@ -108,7 +119,7 @@ export function tirer(banque, n, exclus = [], marquer = true) {
 /* ---------- Tirage par thème choisi ---------- */
 // Questions qu'on peut poser à voix haute sans propositions : buzzer, et quatre choix quand l'énoncé se suffit.
 const FERMEE = /\b(lequel|laquelle|lesquels|lesquelles|parmi|ces|celui|celle)\b/i;
-const ORALES = [...BANQUES.buzz.map(x => ({ b: 'buzz', th: x.th, q: x.q, r: x.r })), ...BANQUES.qcm.filter(x => !FERMEE.test(x.q)).map(x => ({ b: 'qcm', th: x.th, q: x.q, r: x.c[0], ch: x.c }))];
+const ORALES = [...BANQUES.buzz.map(x => ({ b: 'buzz', th: x.th, niv: x.niv, q: x.q, r: x.r })), ...BANQUES.qcm.filter(x => !FERMEE.test(x.q)).map(x => ({ b: 'qcm', th: x.th, niv: x.niv, q: x.q, r: x.c[0], ch: x.c }))];
 const neuve = v => x => !(v[x.b] || []).includes(cle(x)) && bonne(x.b)(x);
 /** n thèmes au hasard, d'abord ceux qui ont encore au moins min questions jamais posées. */
 export function tirerThemes(n, deja = [], exclus = [], min = 4) {
@@ -117,7 +128,10 @@ export function tirerThemes(n, deja = [], exclus = [], min = 4) {
   const out = [...l.filter(t => nb[t] >= min), ...l.filter(t => !(nb[t] >= min)), ...melange(ok.filter(t => deja.includes(t))), ...melange(Object.keys(THEMES).filter(t => !ok.includes(t)))];
   return out.slice(0, n);
 }
-export function tirerDuTheme(th, n) { const v = lireVues(), l = melange(ORALES.filter(x => x.th === th && bonne(x.b)(x))), f = neuve(v); return [...l.filter(f), ...l.filter(x => !f(x))].slice(0, n); }
+/** Questions d'un thème, une par niveau demandé. Une question déjà posée ne revient que si ce niveau, et les niveaux voisins, sont épuisés. */
+export function tirerDuTheme(th, plan) { const l = ORALES.filter(x => x.th === th && bonne(x.b)(x)), f = neuve(lireVues()), out = parNiveau(l.filter(f), plan); return [...out, ...parNiveau(l.filter(x => !f(x)), plan.slice(out.length))]; }
+/** Catégorie d'un thème de L'Échelle ou de La Grille, pour son dessin. */
+export const categorie = titre => BANQUES.echelle.find(x => x.q === titre)?.th;
 export function tirerStyles(n, deja = [], exclus = []) {
   const tous = Object.keys(STYLES), ok = tous.filter(s => !exclus.includes(s)), out = [], autreFam = s => !out.some(o => famille[o] === famille[s]);
   while (out.length < n) { // d'abord des styles neufs de familles différentes, puis ce qui reste

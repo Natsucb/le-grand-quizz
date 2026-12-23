@@ -1,6 +1,6 @@
 # Le grand Quizz
 
-Un jeu télé à la maison : un maître du jeu, des équipes, 38 épreuves, un buzzer sur chaque téléphone.
+Un jeu télé à la maison : un maître du jeu, des équipes, 39 épreuves, un buzzer sur chaque téléphone.
 On joue tous dans la même pièce ; le site sert de support.
 
 **Jouer : https://natsucb.github.io/le-grand-quizz/**
@@ -37,6 +37,12 @@ Le premier téléphone est le **téléphone principal** : lui seul envoie les ra
 - Les blind tests dosent les styles selon leur popularité : tubes et chanson française souvent, jazz, K-pop ou pop japonaise plus rarement (réglage `POIDS` dans `js/contenu.js`). Chaque style peut être retiré dans les réglages.
 - Les chants de Noël sont activés du 25 novembre au 6 janvier ; le reste de l'année, on peut les remettre dans les réglages.
 
+### La difficulté
+
+- Les questions de culture générale sont classées en trois niveaux. Une épreuve commence doucement et finit fort, et au même tour toutes les équipes ont le même niveau.
+- « Difficulté des questions » (Facile, Équilibrée, Corsée) se choisit au salon ou dans les réglages.
+- À la carte, Quitte ou double, La Grille et L'Échelle gardent leurs propres niveaux : plus une question rapporte, plus elle est dure.
+
 ### Une seule voix à la fois
 
 Aucune épreuve ne demande de répondre en même temps à voix haute. Selon l'épreuve, on buzze avant de parler, on répond en silence sur le téléphone, ou une seule équipe a la parole. Un bandeau le rappelle sur les téléphones et la TV. Si une équipe parle sans avoir la main, le bouton « Carton » du maître du jeu lui retire 1 point et, au buzzer, l'écarte de la question.
@@ -54,8 +60,10 @@ Aucune épreuve ne demande de répondre en même temps à voix haute. Selon l'é
 Tout est dans `data/`, un fichier par type, une ligne par question. La première ligne de chaque fichier rappelle le format, par exemple dans `data/qcm.js` :
 
 ```
-geo|Quelle est la capitale de l'Australie ?|Canberra|Sydney|Melbourne|Perth
+geo2|Quelle est la capitale de l'Australie ?|Canberra|Sydney|Melbourne|Perth
 ```
+
+Le chiffre après le thème est la difficulté, dans `qcm.js`, `buzz.js` et `serieux.js` : 1 si la plupart des gens trouvent, 2 si c'est la moitié, 3 si une ou deux personnes sur dix trouvent. Dans `echelle.js`, les dix questions d'un thème vont de la plus facile à la plus dure (barème en tête du fichier).
 
 Pour « Voyelles volées » et « Lettres en vrac », écrivez le mot normalement : le jeu retire les voyelles ou mélange les lettres tout seul.
 
