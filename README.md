@@ -34,7 +34,7 @@ Le premier téléphone est le **téléphone principal** : lui seul envoie les ra
 ### Pour toutes les générations
 
 - La formule **« En famille »** est réglée par défaut, avec un temps de réponse « Tranquille » (une fois et demie plus long). « Normal » et « Rapide » se choisissent au salon ou dans les réglages.
-- Le blind test musique pioche à tour de rôle dans cinq familles : classiques, années tubes, aujourd'hui, tour du monde et fêtes. Chaque style peut être retiré dans les réglages.
+- Les blind tests dosent les styles selon leur popularité : tubes et chanson française souvent, jazz, K-pop ou pop japonaise plus rarement (réglage `POIDS` dans `js/contenu.js`). Chaque style peut être retiré dans les réglages.
 - Les chants de Noël sont activés du 25 novembre au 6 janvier ; le reste de l'année, on peut les remettre dans les réglages.
 
 ### Une seule voix à la fois
