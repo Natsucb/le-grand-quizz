@@ -1,4 +1,4 @@
-// Les 39 épreuves. Chaque moteur décrit : init, scène publique, commandes du maître du jeu, actions, messages des équipes.
+// Les 38 épreuves. Chaque moteur décrit : init, scène publique, commandes du maître du jeu, actions, messages des équipes.
 import { BANQUES, BAC, THEMES, STYLES, melange, tirer, marquerVue } from './contenu.js';
 import { h, pl } from './ui.js';
 
@@ -267,7 +267,7 @@ const themes = {
 const melangeFixe = x => [...x.ch].sort((a, b) => a.localeCompare(b, 'fr')).join(', ');
 
 /* ---------- La Grille : cinq thèmes, quatre niveaux ---------- */
-const NIV = [2, 4, 7, 9];
+const NIV = [2, 5, 8, 10];
 const grille = {
   init(R, H, n) { R.th = H.tirer('echelle', 5, false).map(x => x.q); R.th.forEach(q => marquerVue('echelle', { q })); R.pris = []; R.items = tours(H, n).slice(0, 20); grille.prep(R); },
   prep(R) { R.res = []; R.hors = []; R.main = null; R.etape = 'theme'; R.choix = null; },
@@ -298,32 +298,7 @@ const grille = {
   msg() {}, temps(R, H) { H.sfx('temps'); if (R.etape === 'ouvert') vol.clore(R, H); }
 };
 
-/* ---------- Défis de salon ---------- */
-const defis = {
-  init(R, H, n) { R.items = tours(H, n); R.pris = []; defis.prep(R, H); },
-  prep(R, H) { R.res = []; R.etape = 'theme'; R.x = null; const l = H.tirer('defis', 12, false, R.pris), out = []; l.forEach(x => { if (out.length < 3 && !out.some(y => y.cat === x.cat)) out.push(x); }); l.forEach(x => { if (out.length < 3 && !out.includes(x)) out.push(x); }); R.l = out; },
-  scene(R, t, H) {
-    const e = R.items[R.i], n = H.team(e)?.n || '', s = { tour: e, lab: `Le défi de ${n}` };
-    if (R.etape === 'theme') { s.dit = 'Quel défi choisissez-vous ?'; s.puces = R.l.map(x => [`${x.cat} : ${x.q}`, 0]); }
-    else { s.big = R.x.q; s.q = R.x.texte; if (R.etape === 'fin') s.res = R.res; }
-    return s;
-  },
-  mj(R, H) {
-    const o = { btns: [], plus: '' };
-    if (R.etape === 'theme') o.btns = R.l.map((x, i) => B('defi', `${x.cat} : ${x.q}`, 'go', '', i));
-    if (R.etape === 'pret') o.btns = [B('partir', `Lancer les ${R.x.sec} secondes`, 'go', 'timer')];
-    if (R.etape === 'jeu') o.btns = [B('note', 'Raté', 'no', 'no', '0'), B('note', 'Presque +1', '', '', '1'), B('note', 'Réussi +3', 'ok', 'ok', '3')];
-    if (R.etape === 'fin') o.btns = [suiteTour(R, H)];
-    return o;
-  },
-  act(R, H, a, v) {
-    if (a === 'defi' && R.etape === 'theme' && R.l[v]) { R.x = R.l[v]; R.pris.push(R.x.q); marquerVue('defis', R.x); R.etape = 'pret'; H.sfx('revele'); }
-    if (a === 'partir' && R.etape === 'pret') { R.etape = 'jeu'; H.chrono(R.x.sec); H.fond('musique-rafale'); }
-    if (a === 'note' && R.etape === 'jeu') { H.stop(); H.fond(null); H.gagne(R.items[R.i], +v, { 0: 'Défi raté', 1: 'Presque !', 3: 'Défi réussi' }[v]); H.sfx(+v === 3 ? 'hourra' : +v ? 'applaudissements' : 'oooh'); R.etape = 'fin'; }
-    if (a === 'suivant') avancerTour(R, H, defis.prep);
-  },
-  msg() {}, temps(R, H) { H.fond(null); H.sfx('temps'); }
-};
+/* ---------- Ni oui ni non ---------- */
 const nioui = {
   init(R, H, n) { R.items = tours(H, n); nioui.prep(R, H); },
   prep(R, H) { R.res = []; R.etape = 'pret'; R.qs = H.tirer('nioui', 16, false).map(x => x.q); R.c = 0; },
@@ -538,7 +513,7 @@ export const MODES = {
   offre: ['encheres', 'Offre secrète, puis un tour', 'Chaque équipe tape son offre en silence, puis la gagnante répond seule à voix haute.'],
   ecrit: ['tel', 'Réponse écrite', 'Toutes les équipes écrivent en même temps, en silence, sur leur téléphone.']
 };
-export const mode = k => { const m = EPREUVES[k].m; return m === themes || m === grille || m === echelle || m === defis ? 'theme' : m === encheres ? 'offre' : m === buzzer ? 'buzz' : REPRISE.includes(k) ? 'mixte' : EPREUVES[k].tour ? 'tour' : 'ecrit'; };
+export const mode = k => { const m = EPREUVES[k].m; return m === themes || m === grille || m === echelle ? 'theme' : m === encheres ? 'offre' : m === buzzer ? 'buzz' : REPRISE.includes(k) ? 'mixte' : EPREUVES[k].tour ? 'tour' : 'ecrit'; };
 
 /** Ce qui part vers les autres écrans : le maître du jeu est seul à voir les questions et à les lire. */
 export function publique(s, role) {
@@ -546,7 +521,7 @@ export function publique(s, role) {
   const rien = !s.q && !s.ind; delete s.q; delete s.ind; delete s.ch; delete s.lu; delete s.gros;
   if (role === 'tv') { if (!rien && !s.rep && !s.img && !s.emo && !s.mot && !s.big) s.dit = s.dit || 'Écoutez bien le maître du jeu'; return s; }
   // Téléphones : ni images, ni propositions, ni réponses. On regarde les autres joueurs, pas son écran.
-  for (const k of ['puces', 'gril', 'liste', 'rep', 'note', 'bon', 'emo', 'mot', 'img', 'disque']) delete s[k];
+  for (const k of ['puces', 'liste', 'rep', 'note', 'bon', 'emo', 'mot', 'img', 'disque']) delete s[k];
   if (!s.tour) delete s.lab;
   return s;
 }
@@ -576,8 +551,7 @@ export function aFaire(R, H) {
   if (t === 'ouvert' && m !== buzzer && m.buzz) return 'Raté ! Les autres équipes peuvent buzzer pour reprendre la question.';
   if (m === oral) return { mise: `Annoncez le sujet. ${n} mise de 1 à 5 points.`, aide: `Lisez la question sans les propositions. ${n} choisit cash, carré ou duo.`, question: x && oral.q(R).img ? `${montre} Seule ${n} répond.` : R.k === 'cash' ? (R.aide === 'cash' ? `Aucune aide : ${n} répond directement.` : `Lisez les propositions affichées. ${n} répond.`) : R.k === 'vf' ? `Lisez l’affirmation. ${n} répond « vrai » ou « fou ».` : R.k === 'ordre' ? `Lisez les quatre éléments. ${n} donne son ordre à voix haute.` : `Lisez la question et les propositions. Seule ${n} répond.` }[t];
   if (m === themes) { const c = H.team(R.cible)?.n; return { theme: R.k === 'cadeau' ? `Lisez les trois thèmes. ${n} choisit le pire pour une équipe adverse.` : `Lisez les trois ${R.k === 'juke' ? 'styles' : 'thèmes'}. ${n} en choisit un.`, rival: `${n} désigne l’équipe qui reçoit le cadeau.`, pret: `${n} envoie son expert. Vous lirez les questions très vite.`, jeu: 'Lisez, jugez, enchaînez !', decide: `${n} garde ses points ou continue ?`, question: R.k === 'juke' ? `Lancez l’extrait. ${n} donne le titre et l’artiste.` : `Lisez la question. Seule ${c || n} répond.` }[t]; }
-  if (m === grille) return t === 'theme' ? `Montrez la grille. ${n} choisit un thème et un nombre de points.` : `Lisez la question. Seule ${n} répond.`;
-  if (m === defis) return { theme: `Lisez les trois titres. ${n} en choisit un.`, pret: 'Lisez le défi à voix haute, laissez-les se préparer, puis lancez le temps.', jeu: 'Regardez bien, et tranchez : raté, presque ou réussi ?' }[t];
+  if (m === grille) return t === 'theme' ? `${n} choisit un thème et un niveau, affichés sur les téléphones. Touchez la case ici.` : `Lisez la question. Seule ${n} répond.`;
   if (m === nioui) return t === 'pret' ? `${n} choisit une personne. Elle devra tenir 45 secondes.` : 'Posez vite les questions. À la première erreur, touchez « Il l’a dit ! ».';
   if (m === buzzer) return x.m ? (R.son ? 'Écoutez : la musique s’arrête dès qu’une équipe buzze.' : 'Montez le son et lancez l’extrait.') : x.ind ? 'Lisez l’indice. Si personne ne buzze, donnez le suivant.' : x.emo || x.mot ? montre : x.puces ? 'Lisez les quatre mots et attendez qu’une équipe buzze.' : 'Lisez à voix haute et attendez qu’une équipe buzze.';
   if (m === saisie) return t === 'lire' ? 'Lisez la question à voix haute, puis lancez les réponses.' : 'Attendez les réponses sur les téléphones. Tout s’arrête à la fin du temps.';
@@ -628,17 +602,16 @@ export const EPREUVES = {
   expert: E('L’Expert', themes, 'jaune', 'Un thème, un expert, 45 secondes', ['L’équipe choisit un thème parmi trois, puis désigne son expert.', 'Il répond seul, le plus vite possible, et peut passer.', '1 point par bonne réponse.'], 1, 'thèmes', 1.8, true),
   juke: E('Le Juke-box', themes, 'violet', 'Choisissez votre style de musique', ['L’équipe choisit un style parmi trois.', 'Trois extraits, rien que pour elle.', 'Titre ou artiste : 1 point. Les deux : 3 points.'], 1, 'styles', 2.2, true),
   grille: E('La Grille', grille, 'bleu', 'Cinq thèmes, quatre niveaux : visez votre case', ['À tour de rôle, choisissez un thème et une valeur de 1 à 4 points.', 'Plus ça rapporte, plus c’est difficile.', 'Raté : les autres buzzent pour la moitié des points.'], 2, 'cases', 1, true),
-  defis: E('Les Défis du salon', defis, 'orange', 'Un défi au choix, à faire devant tout le monde', ['L’équipe choisit un défi parmi trois titres.', 'Le maître du jeu le lit et lance le temps.', 'Réussi : 3 points. Presque : 1 point.'], 1, 'défis', 1.8, true),
   nioui: E('Ni oui ni non', nioui, 'vert', '45 secondes à répondre sans dire oui ni non', ['Une personne de l’équipe répond aux questions du maître du jeu.', 'Interdit de dire oui, non, ou de hocher la tête.', '45 secondes sans faute : 3 points. Sinon, 1 point toutes les 15 secondes.'], 1, 'passages', 1.4, true),
   marathon: E('Le Grand Huit', marathon, 'rouge', 'L’épreuve finale : huit questions à retenir', ['Un champion par équipe écoute huit questions à la suite.', 'Il répond ensuite aux huit, dans l’ordre, en 60 secondes.', '2 points par bonne réponse, 4 de bonus pour un sans-faute.'], 1, 'passage', 2.2, true)
 };
 export const duree = (k, n, nbEq) => { const e = EPREUVES[k]; return e.min * n * (e.tour ? Math.max(2, nbEq) : 1) + 1; };
 export const FORMULES = {
-  famille: { nom: 'En famille', pour: 'Pour toutes les générations, de 15 à 80 ans. On se parle, on rit, et le téléphone sert surtout de buzzer.', liste: [['qcm', 1], ['carte', 1], ['btm', 8], ['defis', 1], ['vf', 1], ['grille', 2], ['mime', 1], ['juke', 1], ['marathon', 1]] },
-  express: { nom: 'Express', pour: 'Une petite demi-heure pour découvrir le jeu.', liste: [['qcm', 1], ['carte', 1], ['btm', 6], ['defis', 1], ['marathon', 1]] },
+  famille: { nom: 'En famille', pour: 'Pour toutes les générations, de 15 à 80 ans. On se parle, on rit, et le téléphone sert surtout de buzzer.', liste: [['qcm', 1], ['carte', 1], ['btm', 8], ['cadeau', 1], ['vf', 1], ['grille', 2], ['mime', 1], ['juke', 1], ['marathon', 1]] },
+  express: { nom: 'Express', pour: 'Une petite demi-heure pour découvrir le jeu.', liste: [['qcm', 1], ['carte', 1], ['btm', 6], ['cadeau', 1], ['marathon', 1]] },
   themes: { nom: 'À vous de choisir', pour: 'Rien que des épreuves où l’équipe choisit son thème.', liste: [['carte', 1], ['cadeau', 2], ['juke', 1], ['grille', 2], ['quitte', 1], ['expert', 1], ['echelle', 1]] },
   classique: { nom: 'Classique', pour: 'Culture, musique et mime : la soirée type.', liste: [['qcm', 2], ['echelle', 1], ['btm', 8], ['cash', 1], ['mime', 1], ['cadeau', 1], ['bte', 8], ['quitte', 1], ['marathon', 1]] },
-  marathon: { nom: 'Grande soirée', pour: 'Le grand jeu, avec un peu de tout.', liste: [['qcm', 2], ['carte', 1], ['btm', 10], ['defis', 1], ['cash', 2], ['interdit', 1], ['grille', 3], ['bte', 10], ['nioui', 1], ['cadeau', 1], ['nombre', 4], ['juke', 1], ['expert', 1], ['indices', 4], ['encheres', 2], ['quitte', 1], ['marathon', 1]] },
+  marathon: { nom: 'Grande soirée', pour: 'Le grand jeu, avec un peu de tout.', liste: [['qcm', 2], ['carte', 1], ['btm', 10], ['cash', 2], ['interdit', 1], ['grille', 3], ['bte', 10], ['nioui', 1], ['cadeau', 1], ['nombre', 4], ['juke', 1], ['expert', 1], ['indices', 4], ['encheres', 2], ['quitte', 1], ['marathon', 1]] },
   lettres: { nom: 'Mots et méninges', pour: 'Proverbes, lettres et logique.', liste: [['phrase', 8], ['voyelles', 6], ['plusmoins', 2], ['commun', 6], ['interdit', 1], ['ordre', 1], ['nioui', 1], ['traduit', 8], ['cash', 1], ['marathon', 1]] },
   musique: { nom: 'Musique et écran', pour: 'Blind tests, répliques et emojis.', liste: [['btm', 10], ['juke', 1], ['fredonne', 1], ['bte', 10], ['repliques', 8], ['juke', 1], ['emoji', 6]] }
 };

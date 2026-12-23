@@ -75,7 +75,7 @@ function vue(cid) {
 function telephone(R, s, e) {
   s = publique(s, 'equipe'); const m = !!e && s.tour === e.id;
   if (s.tour && (m ? !s.dit : !['pret', 'jeu', 'fin'].includes(R.etape)) && !s.big && (!s.in || s.in.k === 'attente')) { s.dit = m ? 'À vous !' : `Au tour de ${H.team(s.tour)?.n || ''}`; delete s.lab; delete s.info; }
-  if (!s.in) s.in = { k: 'attente', t: R.etape === 'reveal' || R.etape === 'fin' ? '' : m ? 'Écoutez le maître du jeu, concertez-vous et répondez à voix haute' : s.tour ? 'Écoutez bien le maître du jeu' : '' };
+  if (!s.in) s.in = { k: 'attente', t: R.etape === 'reveal' || R.etape === 'fin' ? '' : m && s.gril ? 'Annoncez votre thème et votre niveau au maître du jeu' : m ? 'Écoutez le maître du jeu, concertez-vous et répondez à voix haute' : s.tour ? 'Écoutez bien le maître du jeu' : '' };
   return s;
 }
 // Buzzer en plus : il buzze comme les autres, mais ne voit ni les cartes secrètes ni les champs de réponse.
@@ -182,7 +182,7 @@ function volet() {
   if (panneau === 'montrer') return grandEcran();
   let t = '', c = '';
   if (panneau === 'catalogue') { t = 'Ajouter une épreuve'; c = Object.entries(MODES).map(([m, x]) => `<h3 class="mode-t">${ico(x[0])}${x[1]}</h3><p class="mode-d">${x[2]}</p><div class="catalogue">${Object.entries(EPREUVES).filter(([k]) => mode(k) === m).map(([k, e]) => `<button data-g="ajouter" data-v="${k}" style="${teinte(e.coul)}">${ico(k)}<b>${h(e.nom)}</b><small>${e.court}</small></button>`).join('')}</div>`).join(''); }
-  if (panneau === 'aide') { t = 'Comment jouer'; c = `<ol class="guide"><li><b>Inscrivez les équipes.</b> Chaque équipe scanne le code avec un téléphone. Dans une grande équipe, les autres joueurs scannent aussi et touchent « Rejoindre une équipe » pour avoir leur propre buzzer.</li><li><b>Choisissez une formule.</b> « En famille » convient de 15 à 80 ans. « Tranquille » laisse plus de temps pour répondre.</li><li><b>Suivez la ligne « À faire ».</b> Elle vous dit à chaque étape quoi lire et quoi attendre. Le gros bouton jaune fait avancer le jeu.</li><li><b>Vous seul voyez les questions.</b> Lisez-les à voix haute, avec les propositions. Rien ne s’affiche sur les téléphones ni sur la TV. La réponse est dans le cadre foncé « Pour vos yeux seulement ».</li><li><b>Un drapeau, des emojis, une grille ?</b> Touchez « Montrer à tous » : l’image passe en plein écran, sans la réponse, et vous tournez l’iPad vers les joueurs.</li><li><b>Une erreur ?</b> Les boutons − et + corrigent les points de chaque équipe, « Annuler » retire les derniers.</li><li><b>Ça crie trop ?</b> Le « Carton » enlève 1 point à l’équipe qui parle sans la main.</li></ol>`; }
+  if (panneau === 'aide') { t = 'Comment jouer'; c = `<ol class="guide"><li><b>Inscrivez les équipes.</b> Chaque équipe scanne le code avec un téléphone. Dans une grande équipe, les autres joueurs scannent aussi et touchent « Rejoindre une équipe » pour avoir leur propre buzzer.</li><li><b>Choisissez une formule.</b> « En famille » convient de 15 à 80 ans. « Tranquille » laisse plus de temps pour répondre.</li><li><b>Suivez la ligne « À faire ».</b> Elle vous dit à chaque étape quoi lire et quoi attendre. Le gros bouton jaune fait avancer le jeu.</li><li><b>Vous seul voyez les questions.</b> Lisez-les à voix haute, avec les propositions. Elles ne s’affichent ni sur les téléphones ni sur la TV. La réponse est dans le cadre foncé « Pour vos yeux seulement ».</li><li><b>Un drapeau, des emojis, une grille ?</b> Touchez « Montrer à tous » : l’image passe en plein écran, sans la réponse, et vous tournez l’iPad vers les joueurs.</li><li><b>Une erreur ?</b> Les boutons − et + corrigent les points de chaque équipe, « Annuler » retire les derniers.</li><li><b>Ça crie trop ?</b> Le « Carton » enlève 1 point à l’équipe qui parle sans la main.</li></ol>`; }
   if (panneau === 'boite') { t = 'Boîte à sons'; c = `<div class="boite">${Object.entries(son.BOITE).map(([k, n]) => `<button data-g="bruit" data-v="${k}">${n}</button>`).join('')}</div>`; }
   if (panneau === 'carton') { t = 'Carton silence'; c = `<p>Quelle équipe a parlé sans avoir la main ? Elle perd 1 point et, si on joue au buzzer, ne peut plus répondre à cette question.</p><div class="cartons">${G.eq.map(e => `<button class="b" data-g="punir" data-v="${e.id}" style="--f:${COULEURS[e.c][1]};--t:${COULEURS[e.c][2]}"><span>${h(e.n)}</span></button>`).join('')}</div>`; }
   if (panneau === 'inviter') { t = 'Rejoindre la partie'; c = `<div class="invite grand">${carteQr()}<div><p class="url">${h((location.host + location.pathname).replace(/\/$/, ''))}</p><p class="code">${G.code}</p><p>Un joueur peut rejoindre son équipe à tout moment avec ce code, même en cours de partie.</p></div></div>`; }
@@ -220,7 +220,12 @@ const gestes = {
 export function ouvrirHote(reprendre) {
   const vieux = (() => { try { return JSON.parse(localStorage.getItem(CLE)); } catch { return null; } })();
   G = reprendre && vieux ? vieux : neuve();
-  if (G.v !== 3) { G.v = 3; G.R = null; if (G.phase === 'jeu') G.phase = 'intro'; G.prog = G.prog.filter(p => EPREUVES[p.k]).map(p => ({ k: p.k, n: EPREUVES[p.k].tour ? Math.min(p.n, 2) : p.n })); } // partie commencée avec l'ancienne version son.debloquer(); son.reglerVolume(G.vol, G.muet); garderEveille();
+  // Partie commencée avec une ancienne version, ou contenant une épreuve retirée depuis
+  if (G.v !== 3 || G.prog.some(p => !EPREUVES[p.k])) {
+    const avant = G.prog.slice(0, Math.max(0, G.ri)).filter(p => !EPREUVES[p.k]).length, vieux = G.v !== 3; if (G.ri > 0) G.ri -= avant;
+    G.v = 3; G.R = null; if (G.phase === 'jeu') G.phase = 'intro'; G.prog = G.prog.filter(p => EPREUVES[p.k]).map(p => ({ k: p.k, n: vieux && EPREUVES[p.k].tour ? Math.min(p.n, 2) : p.n })); if (G.phase === 'intro' && G.ri >= G.prog.length) { G.ri = G.prog.length - 1; G.phase = 'scores'; }
+  }
+  son.debloquer(); son.reglerVolume(G.vol, G.muet); garderEveille();
   if (G.R) { G.R.chrono = null; G.R.son = false; const m = morceau(G.R); if (m) jouerExtrait('charger', m); }
   net = creerHote(G.code, { message: recevoir, etat: s => { etatNet = s; document.documentElement.dataset.net = s.peer || s.mqtt ? 'ok' : 'non'; } });
   setInterval(battement, 200); document.addEventListener('visibilitychange', () => document.visibilityState === 'visible' && net.reveiller());

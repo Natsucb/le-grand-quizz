@@ -1,6 +1,6 @@
 # Le grand Quizz
 
-Un jeu télé à la maison : un maître du jeu, des équipes, 39 épreuves, un buzzer sur chaque téléphone.
+Un jeu télé à la maison : un maître du jeu, des équipes, 38 épreuves, un buzzer sur chaque téléphone.
 On joue tous dans la même pièce ; le site sert de support.
 
 **Jouer : https://natsucb.github.io/le-grand-quizz/**
@@ -20,7 +20,7 @@ Pour les drapeaux, silhouettes, emojis, lettres et la grille de thèmes, le bout
 
 ### Les familles d'épreuves
 
-- **Thème au choix** : À la carte (un thème parmi trois, trois questions), La Grille, Cadeau empoisonné, Quitte ou double, L'Expert, Le Juke-box, L'Échelle, Les Défis du salon.
+- **Thème au choix** : À la carte (un thème parmi trois, trois questions), La Grille, Cadeau empoisonné, Quitte ou double, L'Expert, Le Juke-box et L'Échelle. Pour La Grille, les téléphones affichent les thèmes et les niveaux encore disponibles.
 - **Chacun son tour** : une question par équipe, à voix haute. Dans certaines épreuves, les autres peuvent reprendre au buzzer en cas d'erreur.
 - **Au buzzer** : blind tests, répliques, emojis, etc.
 - **Réponse écrite** (facultatif) : Au Pif, Petit Bac, et l'offre secrète de Qui dit mieux ? sont les seules épreuves où l'on écrit sur le téléphone.

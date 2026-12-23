@@ -20,7 +20,7 @@ export function scene(s, role) {
   if (s.mot) o += `<div class="lettres">${h(s.mot)}</div>`;
   if (s.big) o += `<div class="geant">${h(s.big)}</div>${s.info ? `<p class="info">${h(s.info)}</p>` : ''}`;
   if (s.dit) o += `<h2 class="question dit">${h(s.dit)}</h2>`;
-  if (s.gril) o += `<div class="grille">${s.gril.th.map((t, c) => `<div><b>${h(t)}</b>${[1, 2, 3, 4].map((p, l) => { const pris = s.gril.pris.includes(`${c}-${l}`); return role === 'mj' ? `<button data-a="case" data-v="${c}-${l}" ${pris ? 'disabled' : ''} aria-label="${h(t)}, ${p}">${pris ? '' : p}</button>` : `<span class="${pris ? 'pris' : ''}">${pris ? '' : p}</span>`; }).join('')}</div>`).join('')}</div>`;
+  if (s.gril) o += `<div class="grille ${role === 'equipe' || role === 'buzzer' ? 'rangs' : ''}">${s.gril.th.map((t, c) => `<div><b>${h(t)}</b>${[1, 2, 3, 4].map((p, l) => { const pris = s.gril.pris.includes(`${c}-${l}`); return role === 'mj' ? `<button data-a="case" data-v="${c}-${l}" ${pris ? 'disabled' : ''} aria-label="${h(t)}, ${p}">${pris ? '' : p}</button>` : `<span class="${pris ? 'pris' : ''}">${pris ? '' : p}</span>`; }).join('')}</div>`).join('')}</div>`;
   if (s.q) o += `<h2 class="question ${s.q.length > 95 ? 'longue' : ''}">${h(s.q)}</h2>`;
   if (s.ind) o += `<ol class="indices">${s.ind.map((x, i) => `<li class="${i === s.ind.length - 1 ? 'neuf' : ''}">${h(x)}</li>`).join('')}</ol>`;
   if (s.ch && role !== 'equipe') o += `<div class="tuiles n${s.ch.length}">${s.ch.map((c, i) => `<div class="tuile t${i} ${s.bon != null ? (i === s.bon ? 'bon' : 'terne') : ''}"><b>${LET[i]}</b><span>${h(c)}</span></div>`).join('')}</div>`;

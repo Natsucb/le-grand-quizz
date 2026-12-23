@@ -1,5 +1,5 @@
 // Lecture des banques de questions (dossier /data) et tirage sans répétition d'une partie à l'autre.
-import qcm from '../data/qcm.js'; import vf from '../data/vf.js'; import defis from '../data/defis.js'; import nioui from '../data/nioui.js'; import buzz from '../data/buzz.js'; import duel from '../data/duel.js';
+import qcm from '../data/qcm.js'; import vf from '../data/vf.js'; import nioui from '../data/nioui.js'; import buzz from '../data/buzz.js'; import duel from '../data/duel.js';
 import intrus from '../data/intrus.js'; import nombre from '../data/nombre.js'; import indices from '../data/indices.js'; import emoji from '../data/emoji.js';
 import ordre from '../data/ordre.js'; import repliques from '../data/repliques.js'; import encheres from '../data/encheres.js'; import interdit from '../data/interdit.js';
 import mime from '../data/mime.js'; import gribouille from '../data/gribouille.js'; import fredonne from '../data/fredonne.js'; import pari from '../data/pari.js';
@@ -38,7 +38,6 @@ export const BANQUES = {
   encheres: L(encheres).map(([th, q, l]) => ({ th, q, plus: l.startsWith('+'), l: l.replace(/^\+/, '').split(';') })),
   interdit: L(interdit).map(([mot, i]) => ({ mot, non: i.split(';') })),
   mime: mots(mime), gribouille: mots(gribouille), fredonne: mots(fredonne),
-  defis: L(defis).map(([cat, q, texte, sec]) => ({ cat, q, texte, sec: +sec })),
   nioui: L(nioui).map(([q]) => ({ q })),
   pari: L(pari).map(([th, titre, q, ...c]) => ({ th, titre, q, c })),
   marathon: groupes(marathon).map(g => ({ q: g.tete[0], l: g.lignes })),
