@@ -219,7 +219,7 @@ hist2|Quelle espionne néerlandaise a été fusillée en 1917 ?|Mata Hari
 hist1|Quel Premier ministre britannique promettait du sang, des larmes et de la sueur ?|Winston Churchill
 hist2|Dans quelle ville le roi de France était-il sacré, le plus souvent ?|Reims
 sci2|Quelle science étudie les séismes ?|La sismologie
-sci2|Comment s'appelle la plus petite unité du vivant ?|La cellule
+sci2|Quelle « brique » microscopique, qui contient l'ADN, compose tous les êtres vivants ?|La cellule
 sci2|Quel métal précieux est noté Ag ?|L'argent
 cine2|Quel film met en scène un hôtel isolé, des jumelles et une hache ?|Shining
 cine3|Quelle réalisatrice néo-zélandaise a reçu la Palme d'or pour « La Leçon de piano » ?|Jane Campion
@@ -267,7 +267,7 @@ nostal1|Quelle voiture populaire de Renault, sortie en 1961, a un chiffre dans s
 nostal1|Quel dinosaure orange vivait sur « L'Île aux enfants » ?|Casimir
 nostal2|Quel disque de vinyle ne contenait qu'une chanson par face ?|Le 45 tours
 nostal1|Que trempait-on dans l'encrier pour écrire à l'école ?|Une plume (un porte-plume)
-nostal1|Quel appareil à cadran trônait souvent dans l'entrée des maisons ?|Le téléphone fixe
+nostal1|Sur les vieux téléphones, que tournait-on du doigt pour composer un numéro ?|Le cadran
 tech1|Quel robot conversationnel d'OpenAI s'est fait connaître fin 2022 ?|ChatGPT
 tech1|Quelle application sert à revendre ses vêtements d'occasion ?|Vinted
 tech2|Quel mot anglais désigne une personne qui diffuse ses parties en direct ?|Un streamer (ou une streameuse)
