@@ -220,3 +220,5 @@ body.eq .question{font-family:var(--texte);line-height:1.22}
 .e-cotes .m{animation:l-cotes .8s calc(.5s + var(--t)) cubic-bezier(.2,1.2,.3,1) both;--x:-110vw}.e-cotes .m:nth-child(even){--x:110vw}.e-cotes b{animation:none}@keyframes l-cotes{from{transform:translateX(var(--x))}}
 .e-intrus .x{color:var(--jaune);animation:l-intrus .8s calc(1.7s + var(--t)) cubic-bezier(.3,1.6,.4,1) both}@keyframes l-intrus{from{transform:translateY(70vh) rotate(540deg) scale(2.5)}}
 .tv-scene .info{font-size:3.7vmin}
+.tv-scene:not(.rev) .visuel.drapeau img{height:min(38vh,50vw)}.tv-scene:not(.rev) .visuel.pays svg{height:42vh}.tv-scene .emo{font-size:min(21vh,11vw);line-height:1.1}.tv-scene .lettres{font-size:min(14vh,6.6vw)}
+.tv-jeu:has(>.main-a) .tv-scene:has(.visuel,.emo,.lettres){padding-bottom:18vmin}.tv-jeu:has(>.main-a) .visuel.drapeau img,.tv-jeu:has(>.main-a) .visuel.pays svg{height:30vh}

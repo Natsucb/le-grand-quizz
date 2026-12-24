@@ -13,10 +13,10 @@ On joue tous dans la même pièce ; le site sert de support.
 3. **TV (facultatif)** : sur l'ordinateur relié à la télé, ouvrez le site, choisissez « Écran TV », entrez le code et cliquez une fois sur la page pour autoriser le son.
 4. Choisissez une formule (En famille, Express, À vous de choisir, Classique, Grande soirée, Mots et méninges, Musique et écran) ou composez votre programme, puis « Lancer la partie ».
 
-**Les questions ne s'affichent que chez le maître du jeu**, qui les lit à voix haute, avec les propositions s'il y en a. Les téléphones servent de buzzer et disent à qui c'est le tour. La TV n'en dit pas plus qu'eux : à qui le tour, le chrono, les scores. Ni question, ni proposition, ni réponse. Seule exception, « Arrêt sur image », dont l'image à deviner s'affiche sur la TV. Pour un drapeau, une silhouette, des emojis ou des lettres, le maître du jeu touche « Montrer à tous » et tourne l'iPad.
+**Les questions ne s'affichent que chez le maître du jeu**, qui les lit à voix haute, avec les propositions s'il y en a. Les téléphones servent de buzzer et disent à qui c'est le tour. La TV n'en dit pas plus qu'eux : à qui le tour, le chrono, les scores. Ni question, ni proposition, ni réponse. Elle montre en revanche tout ce qui se devine avec les yeux : images, drapeaux, silhouettes, emojis et lettres.
 Les points se corrigent à tout moment avec les boutons − et + sous chaque équipe.
 
-Pour les drapeaux, silhouettes, emojis, lettres et la grille de thèmes, le bouton « Montrer à tous » passe l'image en plein écran, sans la réponse : tournez l'iPad vers les joueurs.
+Sans TV, pour les drapeaux, silhouettes, emojis, lettres et la grille de thèmes, le bouton « Montrer à tous » passe l'image en plein écran, sans la réponse : tournez l'iPad vers les joueurs.
 
 ### Les familles d'épreuves
 

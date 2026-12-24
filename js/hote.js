@@ -27,7 +27,7 @@ const MAX_TELS = 10;
 const detacher = c => G.eq.forEach(e => { if (e.tels) e.tels = e.tels.filter(t => t.c !== c); if (e.cid === c) { const s = (e.tels || []).findIndex(t => present(t.c)); const [t] = s >= 0 ? e.tels.splice(s, 1) : [null]; e.cid = t ? t.c : null; e.p = t ? t.p : ''; } });
 const sonner = (nom) => { if (G.sonTv) clients('tv').forEach(c => net.envoyer(c, { t: 'son', n: nom })); else son.jouer(nom); };
 const H = {
-  eq: () => G.eq, team: i => G.eq.find(e => e.id === i), enLigne, sfx: sonner,
+  eq: () => G.eq, team: i => G.eq.find(e => e.id === i), enLigne, sfx: sonner, tele: () => clients('tv').length > 0,
   fond(n) { G.fond = n; if (G.sonTv) clients('tv').forEach(c => net.envoyer(c, { t: 'fond', n })); else son.musique(n); },
   chrono(s) { if (s !== 60 && s !== 45) s = Math.round(s * (G.rythme || 1)); G.R.chrono = { fin: Date.now() + s * 1000, dur: s * 1000 }; }, reste: () => G.R.chrono ? G.R.chrono.fin - Date.now() : 0,
   stop() { G.R.chrono = null; tic(false); },
@@ -81,14 +81,14 @@ function telephone(R, s, e) {
   if (!s.in) s.in = { k: 'attente', t: R.etape === 'reveal' || R.etape === 'fin' ? '' : m && s.gril ? 'Annoncez votre thème et votre niveau au maître du jeu' : m ? 'Écoutez le maître du jeu, concertez-vous et répondez à voix haute' : s.tour ? 'Écoutez bien le maître du jeu' : '' };
   return s;
 }
-// La télé n'en dit pas plus que les téléphones. Seule exception : « Arrêt sur image », où l'image à deviner s'y affiche.
+// La télé n'en dit pas plus que les téléphones, mais elle montre ce qui se devine avec les yeux : images, drapeaux, silhouettes, emojis, lettres.
 function tele(R, s) {
   const t = telephone(R, s, null), fini = R.etape === 'reveal' || R.etape === 'fin'; delete t.in;
   if (s.disque) t.disque = { on: s.disque.on };
-  if (EPREUVES[R.k].ecran) { t.img = s.img; t.pre = s.pre; t.lab = s.lab; }
+  if (s.img || s.emo || s.mot) { Object.assign(t, { img: s.img, emo: s.emo, mot: s.mot, pre: s.pre }); if (!s.tour) t.lab = s.lab; }
   else if (!t.dit && !t.lab && !t.big && !t.gril && !t.info && !t.disque) t.dit = fini ? 'Écoutez la réponse' : 'Écoutez bien le maître du jeu';
   if (!t.lab) delete t.th;
-  if (t.info && !t.dit && !t.lab && !t.big && !t.gril && !t.disque && !t.img) { t.dit = t.info; delete t.info; }
+  if (t.info && !t.dit && !t.lab && !t.big && !t.gril && !t.disque && !amontrer(t)) { t.dit = t.info; delete t.info; }
   return t;
 }
 // Buzzer en plus : il buzze comme les autres, mais ne voit ni les cartes secrètes ni les champs de réponse.
@@ -200,7 +200,7 @@ function volet() {
   if (panneau === 'montrer') return grandEcran();
   let t = '', c = '';
   if (panneau === 'catalogue') { t = 'Ajouter une épreuve'; c = Object.entries(MODES).map(([m, x]) => `<h3 class="mode-t">${ico(x[0])}${x[1]}</h3><p class="mode-d">${x[2]}</p><div class="catalogue">${Object.entries(EPREUVES).filter(([k]) => mode(k) === m).map(([k, e]) => `<button data-g="ajouter" data-v="${k}" style="${teinte(e.coul)}">${ico(k)}<b>${h(e.nom)}</b><small>${e.court}${e.ecran ? ` <span class="avec-tv">${ico('tv')}Avec une télé</span>` : ''}</small></button>`).join('')}</div>`).join(''); }
-  if (panneau === 'aide') { t = 'Comment jouer'; c = `<ol class="guide"><li><b>Inscrivez les équipes.</b> Chaque équipe scanne le code avec un téléphone. Dans une grande équipe, les autres joueurs scannent aussi et touchent « Rejoindre une équipe » pour avoir leur propre buzzer.</li><li><b>Choisissez une formule.</b> « En famille » convient de 15 à 80 ans. « Tranquille » laisse plus de temps pour répondre.</li><li><b>Suivez la ligne « À faire ».</b> Elle vous dit à chaque étape quoi lire et quoi attendre. Le gros bouton jaune fait avancer le jeu.</li><li><b>Vous seul voyez les questions.</b> Lisez-les à voix haute, avec les propositions. Les points jaunes à côté du thème indiquent la difficulté, de un à trois. Les questions ne s’affichent ni sur les téléphones ni sur la TV. La réponse est dans le cadre foncé « Pour vos yeux seulement ».</li><li><b>Un drapeau, des emojis, une grille ?</b> Touchez « Montrer à tous » : l’image passe en plein écran, sans la réponse, et vous tournez l’iPad vers les joueurs.</li><li><b>Une erreur ?</b> Les boutons − et + corrigent les points de chaque équipe, « Annuler » retire les derniers.</li><li><b>Une question ratée ?</b> « Nulle » la retire pour de bon et en pose une autre. En fin de partie, vous pouvez partager la liste.</li><li><b>Ça crie trop ?</b> Le « Carton » enlève 1 point à l’équipe qui parle sans la main.</li></ol>`; }
+  if (panneau === 'aide') { t = 'Comment jouer'; c = `<ol class="guide"><li><b>Inscrivez les équipes.</b> Chaque équipe scanne le code avec un téléphone. Dans une grande équipe, les autres joueurs scannent aussi et touchent « Rejoindre une équipe » pour avoir leur propre buzzer.</li><li><b>Choisissez une formule.</b> « En famille » convient de 15 à 80 ans. « Tranquille » laisse plus de temps pour répondre.</li><li><b>Suivez la ligne « À faire ».</b> Elle vous dit à chaque étape quoi lire et quoi attendre. Le gros bouton jaune fait avancer le jeu.</li><li><b>Vous seul voyez les questions.</b> Lisez-les à voix haute, avec les propositions. Les points jaunes à côté du thème indiquent la difficulté, de un à trois. Les questions ne s’affichent ni sur les téléphones ni sur la TV. La réponse est dans le cadre foncé « Pour vos yeux seulement ».</li><li><b>Un drapeau, des emojis, une grille ?</b> Avec une télé, l’image s’y affiche toute seule. Sans télé, touchez « Montrer à tous » : l’image passe en plein écran, sans la réponse, et vous tournez l’iPad vers les joueurs.</li><li><b>Une erreur ?</b> Les boutons − et + corrigent les points de chaque équipe, « Annuler » retire les derniers.</li><li><b>Une question ratée ?</b> « Nulle » la retire pour de bon et en pose une autre. En fin de partie, vous pouvez partager la liste.</li><li><b>Ça crie trop ?</b> Le « Carton » enlève 1 point à l’équipe qui parle sans la main.</li></ol>`; }
   if (panneau === 'boite') { t = 'Boîte à sons'; c = `<div class="boite">${Object.entries(son.BOITE).map(([k, n]) => `<button data-g="bruit" data-v="${k}">${n}</button>`).join('')}</div>`; }
   if (panneau === 'carton') { t = 'Carton silence'; c = `<p>Quelle équipe a parlé sans avoir la main ? Elle perd 1 point et, si on joue au buzzer, ne peut plus répondre à cette question.</p><div class="cartons">${G.eq.map(e => `<button class="b" data-g="punir" data-v="${e.id}" style="--f:${COULEURS[e.c][1]};--t:${COULEURS[e.c][2]}"><span>${h(e.n)}</span></button>`).join('')}</div>`; }
   if (panneau === 'nulle') { t = 'Question nulle'; c = `<p class="visee"><b>${h(visee.q)}</b>${visee.r ? `<span>${h(visee.r)}</span>` : ''}</p><p>Qu’est-ce qui ne va pas ? Touchez une raison : la question ne reviendra plus${G.R && !['reveal', 'fin'].includes(G.R.etape) && G.R.k !== 'marathon' ? ' et une autre la remplace.' : '.'}</p><div class="motifs">${MOTIFS.filter(m => m !== EXTRAIT || visee.b === 'btm' || visee.b === 'bte').map(m => `<button class="b" data-g="retirer" data-v="${m}"><span>${m}</span></button>`).join('')}</div>`; }
