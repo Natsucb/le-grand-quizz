@@ -1,6 +1,6 @@
 # Le grand Quizz
 
-Un jeu télé à la maison : un maître du jeu, des équipes, 40 épreuves, un buzzer sur chaque téléphone.
+Un jeu télé à la maison : un maître du jeu, des équipes, 40 épreuves, un buzzer sur chaque téléphone, un jingle par épreuve.
 On joue tous dans la même pièce ; le site sert de support.
 
 **Jouer : https://natsucb.github.io/le-grand-quizz/**
@@ -13,7 +13,7 @@ On joue tous dans la même pièce ; le site sert de support.
 3. **TV (facultatif)** : sur l'ordinateur relié à la télé, ouvrez le site, choisissez « Écran TV », entrez le code et cliquez une fois sur la page pour autoriser le son.
 4. Choisissez une formule (En famille, Express, À vous de choisir, Classique, Grande soirée, Mots et méninges, Musique et écran) ou composez votre programme, puis « Lancer la partie ».
 
-**Les questions ne s'affichent que chez le maître du jeu**, qui les lit à voix haute, avec les propositions s'il y en a. Les téléphones servent de buzzer et disent à qui c'est le tour. La TV montre les thèmes, les images, les scores et la réponse une fois révélée, jamais la question.
+**Les questions ne s'affichent que chez le maître du jeu**, qui les lit à voix haute, avec les propositions s'il y en a. Les téléphones servent de buzzer et disent à qui c'est le tour. La TV n'en dit pas plus qu'eux : à qui le tour, le chrono, les scores. Ni question, ni proposition, ni réponse. Seule exception, « Arrêt sur image », dont l'image à deviner s'affiche sur la TV. Pour un drapeau, une silhouette, des emojis ou des lettres, le maître du jeu touche « Montrer à tous » et tourne l'iPad.
 Les points se corrigent à tout moment avec les boutons − et + sous chaque équipe.
 
 Pour les drapeaux, silhouettes, emojis, lettres et la grille de thèmes, le bouton « Montrer à tous » passe l'image en plein écran, sans la réponse : tournez l'iPad vers les joueurs.
@@ -88,11 +88,11 @@ Aucune musique n'est stockée ici : le site lit les extraits de 30 secondes prop
 Site statique sans compilation. L'appareil du maître du jeu tient la partie et la partage avec les autres par deux chemins à la fois, pour qu'une panne de l'un ne bloque pas le jeu : WebRTC (serveur public PeerJS) et MQTT (serveurs publics EMQX et HiveMQ). Ces messages (noms d'équipes, questions, buzz) ne sont pas confidentiels : évitez les informations privées dans les noms.
 
 Pour essayer en local : `python3 -m http.server` dans ce dossier.
-Pour refabriquer les sons : `python3 tools/sons_doux.py` pour les réponses et les buzzers, `python3 tools/make_sounds.py` pour le reste (numpy et ffmpeg).
+Pour refabriquer les sons : `python3 tools/sons_doux.py` pour les réponses et les buzzers, `python3 tools/jingles.py` pour les 40 jingles (mido, fluidsynth et la banque FluidR3 GM), `python3 tools/make_sounds.py` pour le reste (numpy et ffmpeg).
 
 ## Crédits
 
-- Sons : créés pour ce jeu.
+- Sons et jingles : créés pour ce jeu. Les instruments des jingles viennent de la banque Fluid (R3) de Frank Wen, licence MIT.
 - [PeerJS](https://peerjs.com), [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator), [Phosphor Icons](https://phosphoricons.com), [flag-icons](https://flagicons.lipis.dev) : licence MIT.
 - Cartes : Natural Earth, domaine public.
 - Polices Bagel Fat One et Bricolage Grotesque : SIL Open Font License.

@@ -63,7 +63,16 @@ export function battre(maintenant) {
 }
 export const classement = (eq) => [...eq].sort((a, b) => b.s - a.s).map((e, i, l) => ({ ...e, rang: l.findIndex(x => x.s === e.s) + 1 }));
 // Une animation ne se joue qu'une fois par situation. Si l'écran est redessiné entre-temps, elle reprend où elle en était : --t est le temps déjà écoulé.
-const joues = {}; const encours = (lieu, cle) => { if (joues[lieu]?.cle !== cle) joues[lieu] = { cle, t: Date.now() }; const t = Date.now() - joues[lieu].t; return t < 3000 ? t + 1 : 0; };
+const joues = {}; const encours = (lieu, cle, max = 3000) => { if (joues[lieu]?.cle !== cle) joues[lieu] = { cle, t: Date.now() }; const t = Date.now() - joues[lieu].t; return t < max ? t + 1 : 0; };
+/* ---------- Le titre de l'épreuve sur la télé ---------- */
+// Chaque épreuve a son entrée en scène ; les autres prennent « tombe ». Les mouvements sont dans css/style.css, sous « lever de rideau ».
+const ENTREES = { buzz: 'eclair', rafale: 'eclair', echelle: 'monte', marathon: 'monte', vf: 'bascule', duel: 'bascule', plusmoins: 'bascule', nioui: 'bascule', quitte: 'bascule', btm: 'vague', fredonne: 'vague', juke: 'vague', bte: 'cinema', repliques: 'cinema', expert: 'cinema', images: 'photo', anagrammes: 'melange', ordre: 'melange', commun: 'melange', emoji: 'melange', grille: 'melange', voyelles: 'voyelles', phrase: 'frappe', traduit: 'frappe', indices: 'frappe', bac: 'frappe', gribouille: 'trace', mime: 'trace', cadeau: 'boite', serieux: 'boite', interdit: 'tampon', cash: 'tampon', pari: 'tampon', drapeaux: 'cotes', pays: 'cotes', carte: 'cotes', intrus: 'intrus', nombre: 'intrus' };
+export function leverTitre(ep) {
+  if (!ep) { delete joues.titre; return ''; }
+  const t = encours('titre', ep.no + ep.k, 4300); if (!t) return ''; const l = [...ep.nom.replace(/ ([?!:;»])/g, '\u00a0$1')], n = l.length, voy = /[aeiouyéèêëàâîïôûùœ]/i; let i = -1;
+  const lettres = ep.nom.replace(/ ([?!:;»])/g, '\u00a0$1').split(' ').map(m => `<span class="m">${[...m].map(c => { i++; const a = Math.sin((i + 1) * 12.9898) * 43758.5453, r = a - Math.floor(a); return `<b class="${voy.test(c) ? 'v' : ''} ${i === Math.floor(n * .6) ? 'x' : ''}" style="--i:${i};--o:${Math.round(r * n)};--rx:${(r * 2 - 1).toFixed(2)};--ry:${(((r * 7) % 1) * 2 - 1).toFixed(2)}">${h(c)}</b>`; }).join('')}</span>`).join(' ');
+  return `<div class="lever e-${ENTREES[ep.k] || 'tombe'}" aria-hidden="true" style="--t:-${t}ms;--n:${n};--pas:${Math.min(80, 1000 / n).toFixed(0)}ms"><i class="rayons"></i><i class="halo"></i><p>Épreuve ${ep.no} sur ${ep.sur}</p><span class="lever-ico">${ico(ep.k)}</span><h2>${lettres}</h2><i class="flash"></i></div>`;
+}
 /** Classement en forme de course : chaque équipe part de son score d'avant l'épreuve (av) et gagne sa nouvelle place. */
 export const podium = (eq, lieu = '') => {
   const av = e => e.av ?? e.s, max = Math.max(1, ...eq.map(e => Math.max(e.s, av(e)))), l = n => Math.max(0, n / max * 100).toFixed(1), l1 = classement(eq), avant = classement(eq.map(e => ({ ...e, s: av(e) }))), course = !!lieu && eq.some(e => av(e) !== e.s), anime = course && encours('podium', lieu + eq.map(e => e.s).join());

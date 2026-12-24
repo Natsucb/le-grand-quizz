@@ -1,5 +1,5 @@
 // Pack de sons (Web Audio) + lecteur d'extraits pour les blind tests.
-const NOMS = ['musique-accueil', 'musique-reflexion', 'musique-rafale', 'jingle', 'manche', 'juste', 'faux', 'temps', 'tictac', 'roulement', 'revele', 'points', 'tap', 'connexion', 'fanfare', 'applaudissements', 'oooh', 'huees', 'hourra', 'trombone', 'badoumtss', 'criquets',
+const NOMS = ['musique-accueil', 'musique-reflexion', 'musique-rafale', 'jingle', 'juste', 'faux', 'temps', 'tictac', 'roulement', 'revele', 'points', 'tap', 'connexion', 'fanfare', 'applaudissements', 'oooh', 'huees', 'hourra', 'trombone', 'badoumtss', 'criquets',
   'buzz-marimba', 'buzz-clochette', 'buzz-harpe', 'buzz-flute', 'buzz-goutte', 'buzz-coucou', 'buzz-bol', 'buzz-hibou', 'buzz-vache'];
 export const BUZZERS = { marimba: 'Marimba', clochette: 'Clochettes', harpe: 'Harpe', flute: 'Flûte', goutte: 'Gouttes d’eau', coucou: 'Coucou', bol: 'Bol tibétain', hibou: 'Hibou' };
 export const BOITE = { applaudissements: 'Applaudir', hourra: 'Hourra', oooh: 'Oooh', huees: 'Huées', trombone: 'Raté', badoumtss: 'Ba dum tss', criquets: 'Criquets', roulement: 'Roulement', fanfare: 'Fanfare', 'buzz-vache': 'Meuh' };
@@ -19,10 +19,19 @@ export function debloquer() {
 export const pret = () => !!ctx && ctx.state === 'running';
 function charger(n) { return tampons[n] = tampons[n] || fetch(new URL(`../sounds/${n}.mp3`, import.meta.url)).then(r => r.arrayBuffer()).then(b => new Promise((ok, no) => ctx.decodeAudioData(b, ok, no))).catch(() => { delete tampons[n]; return null; }); }
 export async function jouer(nom, { boucle = false, gain = 1 } = {}) {
+  if (nom.startsWith('jingles/')) return jingle(nom);
   if (!ctx || !NOMS.includes(nom)) return; const jeton = {}; if (boucle) { arreter(nom); enCours[nom] = jeton; }
   const b = await charger(nom); if (!b || (boucle && enCours[nom] !== jeton)) return;
   const s = ctx.createBufferSource(), g = ctx.createGain(); s.buffer = b; s.loop = boucle; g.gain.value = gain; s.connect(g).connect(maitre); s.start(); if (boucle) enCours[nom] = { s, g };
 }
+/* Chaque épreuve a son jingle (sounds/jingles). Un seul à la fois : il s'efface dès que l'épreuve commence. */
+let enJingle = null;
+async function jingle(nom) {
+  if (!ctx) return; finJingle(); const j = enJingle = {}, b = await charger(nom); if (!b || enJingle !== j) return;
+  const s = j.s = ctx.createBufferSource(), g = j.g = ctx.createGain(); s.buffer = b; g.gain.value = .9; s.connect(g).connect(maitre); s.start();
+}
+export function finJingle() { const j = enJingle; enJingle = null; if (j?.s) { j.g.gain.setTargetAtTime(0, ctx.currentTime, .15); j.s.stop(ctx.currentTime + .9); } }
+export const preparer = k => { if (ctx && k) charger('jingles/' + k); };
 /* Le choc du buzzer, fabriqué sur place pour partir sans délai : un coup grave et un petit claquement. */
 export function choc() {
   if (!ctx) return; const t = ctx.currentTime, o = ctx.createOscillator(), g = ctx.createGain(), n = Math.floor(ctx.sampleRate * .05), b = ctx.createBuffer(1, n, ctx.sampleRate), x = b.getChannelData(0), s = ctx.createBufferSource(), f = ctx.createBiquadFilter(), v = ctx.createGain();

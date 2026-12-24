@@ -534,14 +534,11 @@ export const MODES = {
 };
 export const mode = k => { const m = EPREUVES[k].m; return m === themes || m === grille || m === echelle ? 'theme' : m === encheres ? 'offre' : m === buzzer ? 'buzz' : REPRISE.includes(k) ? 'mixte' : EPREUVES[k].tour ? 'tour' : 'ecrit'; };
 
-/** Ce qui part vers les autres écrans : le maître du jeu est seul à voir les questions et à les lire. */
-export function publique(s, role) {
-  s = { ...s }; if (s.lu) delete s.puces;
-  const rien = !s.q && !s.ind; delete s.q; delete s.ind; delete s.ch; delete s.lu; delete s.gros;
-  if (role === 'tv') { if (!rien && !s.rep && !s.img && !s.emo && !s.mot && !s.big) s.dit = s.dit || 'Écoutez bien le maître du jeu'; return s; }
-  // Téléphones : ni images, ni propositions, ni réponses. On regarde les autres joueurs, pas son écran.
-  for (const k of ['puces', 'liste', 'rep', 'note', 'bon', 'emo', 'mot', 'img', 'pre', 'disque']) delete s[k];
-  if (!s.tour) { delete s.lab; delete s.th; } delete s.niv; if (s.in?.k === 'buzz') delete s.ech;
+/** Ce qui part vers les téléphones et la télé : le maître du jeu est seul à voir les questions, les propositions, les images et les réponses. */
+export function publique(s) {
+  s = { ...s };
+  for (const k of ['q', 'ind', 'ch', 'lu', 'gros', 'puces', 'liste', 'rep', 'note', 'bon', 'emo', 'mot', 'img', 'pre', 'disque', 'niv']) delete s[k];
+  if (!s.tour) { delete s.lab; delete s.th; } if (s.in?.k === 'buzz') delete s.ech;
   return s;
 }
 /* ---------- Question signalée ---------- */

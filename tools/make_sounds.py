@@ -71,7 +71,7 @@ j=np.concatenate([j,np.zeros(SR)]); add(j,chord([60,64,67,72,76,84],1.0),4*4*60/
 # --- habillage
 b=np.zeros(int(SR*1.8)); 
 for i,n in enumerate((67,71,74)): add(b,chord([n,n-12],.12),i*.13,.7)
-add(b,chord([60,64,67,72,79],.85),.42,1); add(b,kick(),.42,.9); add(b,bp(noise(T(1)),5000,15000)*np.exp(-T(1)*4),.42,.18); save('manche',verb(b))
+add(b,chord([60,64,67,72,79],.85),.42,1); add(b,kick(),.42,.9); add(b,bp(noise(T(1)),5000,15000)*np.exp(-T(1)*4),.42,.18)
 b=np.zeros(int(SR*1.4)); [add(b,bell(n,.28),i*.085,.8) for i,n in enumerate((76,79,84,91))]; save('juste',verb(b,.15))
 t=T(.75); x=(sq(98,t)+sq(103.8,t)+.5*saw(49,t))*gate(t,.005,.08); x[int(.24*SR):int(.31*SR)]*=.05; save('faux',lp(x,2600))
 t=T(1.5); x=np.zeros(int(SR*1.7)); [add(x,(sq(220*(1-.0)*2**(-i/12),T(.3))+saw(110*2**(-i/12),T(.3)))*gate(T(.3),.01,.05),i*.32,.8) for i in range(4)]; save('temps',lp(x,3200))

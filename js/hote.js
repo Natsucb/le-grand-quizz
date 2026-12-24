@@ -69,16 +69,27 @@ function vue(cid) {
   const e = equipeDe(cid), R = G.R, ep = R && EPREUVES[R.k];
   const v = { t: 'vue', seq: G.seq = Math.max((G.seq || 0) + 1, Date.now()), phase: G.phase, code: G.code, moi: e ? e.id : null, prin: !!e && e.cid === cid, eq: G.eq.map(x => ({ id: x.id, n: x.n, c: x.c, s: x.s, b: x.b, on: !!enLigne(x), t: nbTels(x), ...(G.phase === 'scores' && { av: x.av ?? x.s }) })), fond: G.sonTv ? G.fond : null };
   if (G.phase === 'intro' || G.phase === 'jeu') { const p = G.prog[G.ri], x = EPREUVES[p.k]; v.ep = { k: p.k, nom: x.nom, coul: x.coul, regle: x.regle, mode: MODES[mode(p.k)], no: G.ri + 1, sur: G.prog.length }; }
-  if (R && ep) { v.ep.i = R.i + 1; v.ep.n = R.items.length; v.cle = cleJeu(); v.sc = roles[cid] === 'tv' ? publique(ep.m.scene(R, null, H), 'tv') : telephone(R, e && e.cid !== cid ? sceneBuzzer(R, ep, e.id) : ep.m.scene(R, e ? e.id : null, H), e); if (R.etape === 'main') v.qui = R.qui || ''; v.par = parole(R); v.chrono = R.chrono; }
+  if (R && ep) { v.ep.i = R.i + 1; v.ep.n = R.items.length; v.cle = cleJeu(); v.sc = roles[cid] === 'tv' ? tele(R, ep.m.scene(R, null, H)) : telephone(R, e && e.cid !== cid ? sceneBuzzer(R, ep, e.id) : ep.m.scene(R, e ? e.id : null, H), e); if (R.etape === 'main') v.qui = R.qui || ''; v.par = parole(R); v.chrono = R.chrono; }
   if (G.phase === 'scores') { v.suiv = G.prog[G.ri + 1] ? EPREUVES[G.prog[G.ri + 1].k].nom : null; }
+  if (roles[cid] === 'tv') v.pre = suivante();
   return v;
 }
 // Un téléphone dit seulement où en est le jeu : la question, les propositions et les images restent chez le maître du jeu.
 function telephone(R, s, e) {
-  s = publique(s, 'equipe'); const m = !!e && s.tour === e.id;
+  s = publique(s); const m = !!e && s.tour === e.id;
   if (s.tour && (m ? !s.dit : !['pret', 'jeu', 'fin'].includes(R.etape)) && !s.big && (!s.in || s.in.k === 'attente')) { s.dit = R.etape === 'reveal' ? 'Écoutez la réponse' : m ? 'À vous !' : `Au tour de ${H.team(s.tour)?.n || ''}`; delete s.lab; delete s.info; }
   if (!s.in) s.in = { k: 'attente', t: R.etape === 'reveal' || R.etape === 'fin' ? '' : m && s.gril ? 'Annoncez votre thème et votre niveau au maître du jeu' : m ? 'Écoutez le maître du jeu, concertez-vous et répondez à voix haute' : s.tour ? 'Écoutez bien le maître du jeu' : '' };
   return s;
+}
+// La télé n'en dit pas plus que les téléphones. Seule exception : « Arrêt sur image », où l'image à deviner s'y affiche.
+function tele(R, s) {
+  const t = telephone(R, s, null), fini = R.etape === 'reveal' || R.etape === 'fin'; delete t.in;
+  if (s.disque) t.disque = { on: s.disque.on };
+  if (EPREUVES[R.k].ecran) { t.img = s.img; t.pre = s.pre; t.lab = s.lab; }
+  else if (!t.dit && !t.lab && !t.big && !t.gril && !t.info && !t.disque) t.dit = fini ? 'Écoutez la réponse' : 'Écoutez bien le maître du jeu';
+  if (!t.lab) delete t.th;
+  if (t.info && !t.dit && !t.lab && !t.big && !t.gril && !t.disque && !t.img) { t.dit = t.info; delete t.info; }
+  return t;
 }
 // Buzzer en plus : il buzze comme les autres, mais ne voit ni les cartes secrètes ni les champs de réponse.
 function sceneBuzzer(R, ep, id) {
@@ -122,8 +133,9 @@ function buzzer(e, m, p) {
 }
 
 /* ---------- déroulé ---------- */
-function maj() { sauver(); rendre(); pousser(); }
-function lancer(i) { G.ri = i; G.eq.forEach(e => e.av = e.s); G.phase = 'intro'; G.R = null; H.fond(null); sonner('manche'); }
+const suivante = () => G.phase === 'salon' || G.phase === 'scores' ? G.prog[G.ri + 1]?.k : null;
+function maj() { if (G.phase !== 'intro') son.finJingle(); if (!G.sonTv) son.preparer(suivante()); sauver(); rendre(); pousser(); }
+function lancer(i) { G.ri = i; G.eq.forEach(e => e.av = e.s); G.phase = 'intro'; G.R = null; H.fond(null); sonner('jingles/' + G.prog[i].k); }
 const sansTv = k => !!EPREUVES[k].ecran && !clients('tv').length;
 function demarrer() { const p = G.prog[G.ri]; if (sansTv(p.k)) { mel('Connectez d’abord une télé : cette épreuve se joue dessus.'); return; } G.R = { k: p.k, i: 0, res: [], gains: {}, chrono: null }; G.phase = 'jeu'; EPREUVES[p.k].m.init(G.R, H, p.n); }
 let ticOn = false; function tic(v) { if (v === ticOn) return; ticOn = v; if (G.sonTv) return; v ? son.jouer('tictac', { boucle: true, gain: .8 }) : son.arreter('tictac'); }
