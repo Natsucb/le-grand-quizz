@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Le grand Quizz : toutes les photos</title>
+<meta name="theme-color" content="#16103A">
+<link rel="icon" href="img/icone.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:"Bagel Fat One";src:url(fonts/bagel-latin.woff2)}
+*{box-sizing:border-box;margin:0}body{background:#22C3DD;color:#16103A;font:600 16px/1.35 system-ui,sans-serif;padding-bottom:90px}
+button{font:inherit;color:inherit;border:0;cursor:pointer;border-radius:12px;padding:10px 14px;background:#fff}button:focus-visible{outline:3px solid #2447F9;outline-offset:2px}
+header{position:sticky;top:0;z-index:2;background:#16103A;color:#fff;padding:12px 16px;display:grid;gap:10px}h1{font:400 26px/1 "Bagel Fat One",sans-serif}
+#etat{display:flex;gap:6px 18px;flex-wrap:wrap}#etat button{padding:4px 12px;color:#16103A}#etat b{color:#FFC61A}#filtres{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px}#filtres button{white-space:nowrap;background:#2B2360;color:#fff}#filtres .on{background:#FFC61A;color:#16103A}
+#g{list-style:none;padding:16px;display:grid;gap:18px 14px;grid-template-columns:repeat(auto-fill,minmax(min(260px,44vw),1fr))}#g li{display:flex;flex-direction:column;gap:6px}#g li[hidden]{display:none}
+.vue{padding:0;background:#16103A;height:min(190px,32vw);display:grid;place-items:center;overflow:hidden;width:100%;container-type:size}.c{position:relative;overflow:hidden;aspect-ratio:var(--r);width:min(100cqw,100cqh*var(--r))}.c img{position:absolute;max-width:none;display:block}
+.attend .vue::after{content:"Chargement…";color:#fff;grid-area:1/1}.panne .vue{background:#C22}.panne .vue::after{content:"Ne s’affiche pas";color:#fff;grid-area:1/1}.attend .c,.panne .c{grid-area:1/1;visibility:hidden}
+.nom{display:flex;gap:8px;align-items:start;justify-content:space-between}.nom small{display:block;opacity:.75;font-weight:500}.nom button{padding:7px 10px;font-size:14px;flex:none}.nom button[aria-pressed=true]{background:#C22;color:#fff}
+#liste{position:fixed;left:0;right:0;bottom:0;z-index:2;background:#FFC61A;padding:12px 16px calc(12px + env(safe-area-inset-bottom));display:flex;gap:12px;align-items:center;justify-content:space-between}#liste[hidden]{display:none}
+dialog{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#16103A;color:#fff}dialog[open]{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px}dialog .c{width:min(94vw,calc(68dvh*var(--r)));border-radius:14px;box-shadow:0 0 0 5px #fff;background:#0C0824}dialog p{text-align:center;padding:0 16px}dialog p b{font:400 28px/1.1 "Bagel Fat One",sans-serif;display:block}dialog small{opacity:.8}dialog div.bt{display:flex;gap:10px}dialog button{color:#16103A}
+</style>
+</head>
+<body>
+<header><h1>Toutes les photos d’« Arrêt sur image »</h1><div id="etat" role="status"></div><div id="filtres"></div></header>
+<ul id="g"></ul>
+<div id="liste" hidden><span></span><button>Copier la liste</button></div>
+<dialog><div class="c"></div><p></p><div class="bt"><button data-d="-1">Précédente</button><button data-d="0">Fermer</button><button data-d="1">Suivante</button></div></dialog>
+<script type="module">
+const h = t => String(t).replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`), $ = s => document.querySelector(s), g = $('#g');
+const lignes = (await import('./data/images.js?t=' + Math.floor(Date.now() / 6e5))).default.split('\n').filter(l => l.trim() && !l.startsWith('//'));
+const P = lignes.map(l => { const [type, r, ok, url, cadre, cr] = l.split('|'); return { type, r, ok, url, cadre: cadre.split(',').map(Number), cr, etat: 'attend' }; });
+const pc = n => (100 * n).toFixed(2) + '%', style = ([x, y, l, t]) => `width:${pc(1 / l)};height:${pc(1 / t)};left:-${pc(x / l)};top:-${pc(y / t)}`; // même cadrage que dans le jeu
+let filtre = 'Toutes', refus = new Set(), ouverte = 0;
+try { refus = new Set(JSON.parse(localStorage.getItem('lgq-photos') || '[]')); } catch {}
+g.innerHTML = P.map((p, i) => `<li class="attend" data-i="${i}"><button class="vue" aria-label="Agrandir ${h(p.r)}"><div class="c" style="--r:${p.cadre[4]}"></div></button><div class="nom"><span>${h(p.r)}<small>${h(p.type)}</small></span><button data-x aria-pressed="${refus.has(p.type + ' : ' + p.r)}">À changer</button></div></li>`).join('');
+const L = [...g.children];
+const vus = p => filtre === 'Toutes' || (filtre === 'En panne' ? p.etat === 'panne' : p.type === filtre);
+function dire() {
+  const n = e => P.filter(p => p.etat === e).length, reste = n('attend');
+  $('#etat').innerHTML = `<span><b>${n('ok')}</b> sur ${P.length} s’affichent</span><span><b>${n('panne')}</b> en panne</span>${reste ? `<span>${reste} à charger…</span>` : '<span>Contrôle terminé</span>' + (n('panne') ? '<button data-re>Réessayer les pannes</button>' : '')}`;
+  L.forEach((li, i) => { li.hidden = !vus(P[i]); });
+  $('#liste').hidden = !refus.size; $('#liste span').textContent = `${refus.size} photo${refus.size > 1 ? 's' : ''} à changer`;
+}
+$('#filtres').innerHTML = ['Toutes', 'En panne', ...new Set(P.map(p => p.type))].map(t => `<button class="${t === filtre ? 'on' : ''}">${h(t)}</button>`).join('');
+$('#filtres').onclick = e => { if (e.target.tagName !== 'BUTTON') return; filtre = e.target.textContent; for (const b of e.currentTarget.children) b.classList.toggle('on', b === e.target); dire(); scrollTo(0, 0); };
+/* Chargement en douceur : Wikimedia refuse les rafales, donc une photo à la fois chez lui, avec de nouveaux essais avant de conclure à une panne. */
+const pause = t => new Promise(r => setTimeout(r, t)), wiki = p => p.url.includes('upload.wikimedia'), visibles = new Set();
+const oeil = new IntersectionObserver(l => l.forEach(x => visibles[x.isIntersecting ? 'add' : 'delete'](+x.target.dataset.i)), { rootMargin: '300px' }); L.forEach(li => oeil.observe(li));
+const essai = (p, url) => new Promise(ok => { const m = new Image(); const fin = v => { clearTimeout(t); ok(v); }, t = setTimeout(() => fin(null), 20000); m.referrerPolicy = 'no-referrer'; m.alt = p.r; m.style.cssText = style(p.cadre); m.onload = () => fin(m.naturalWidth > 130 ? m : null); m.onerror = () => fin(null); m.src = url; });
+async function file(l, delai) {
+  while (l.length) {
+    let k = l.findIndex(i => visibles.has(i)); const [i] = l.splice(Math.max(0, k), 1), p = P[i]; let m = null;
+    for (let n = 0; n < 4 && !m; n++) { if (n) await pause(1500 * 2 ** n); m = await essai(p, p.url); if (!m && wiki(p) && p.url.includes('/thumb/')) m = await essai(p, p.url.replace('upload.wiki', 'thumb.wiki')); }
+    p.etat = m ? 'ok' : 'panne'; L[i].className = p.etat; if (m) L[i].querySelector('.c').replaceChildren(m); dire(); if (delai) await pause(delai);
+  }
+}
+dire(); const a = P.map((_, i) => i), w = a.filter(i => wiki(P[i])), o = a.filter(i => !wiki(P[i])); file(w, 250); $('#etat').onclick = e => { if (!('re' in e.target.dataset)) return; const l = a.filter(i => P[i].etat === 'panne'); l.forEach(i => { P[i].etat = L[i].className = 'attend'; }); dire(); file(l, 1000); }; for (let n = 0; n < 5; n++) file(o, 0);
+/* Agrandir, marquer, copier */
+const d = $('dialog'), montrer = i => { ouverte = i; const p = P[i]; d.querySelector('.c').style.setProperty('--r', p.cadre[4]); d.querySelector('.c').innerHTML = `<img src="${h(p.url)}" alt="${h(p.r)}" referrerpolicy="no-referrer" style="${style(p.cadre)}">`; d.querySelector('p').innerHTML = `<b>${h(p.r)}</b><small>${h(p.type)}. ${p.ok ? `On accepte aussi : ${h(p.ok.split(';').join(', '))}. ` : ''}${h(p.cr)}</small>`; if (!d.open) d.showModal(); };
+const aller = s => { const v = P.map((p, i) => i).filter(i => vus(P[i])); montrer(v[(v.indexOf(ouverte) + s + v.length) % v.length]); };
+g.onclick = e => { const b = e.target.closest('button'); if (!b) return; const i = +b.closest('li').dataset.i, c = P[i].type + ' : ' + P[i].r; if (!('x' in b.dataset)) return montrer(i); refus.has(c) ? refus.delete(c) : refus.add(c); b.setAttribute('aria-pressed', refus.has(c)); try { localStorage.setItem('lgq-photos', JSON.stringify([...refus])); } catch {} dire(); };
+d.onclick = e => { const s = e.target.dataset.d; if (s === '0') d.close(); else if (s) aller(+s); }; addEventListener('keydown', e => { if (d.open && e.key.startsWith('Arrow')) aller(e.key === 'ArrowLeft' ? -1 : 1); });
+$('#liste button').onclick = async e => { const t = 'Photos à changer :\n' + [...refus].map(x => '- ' + x).join('\n'); try { await navigator.clipboard.writeText(t); e.target.textContent = 'Copié'; setTimeout(() => { e.target.textContent = 'Copier la liste'; }, 2000); } catch { prompt('Copiez cette liste :', t); } };
+</script>
+</body>
+</html>
