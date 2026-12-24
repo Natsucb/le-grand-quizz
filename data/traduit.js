@@ -79,4 +79,99 @@ Chanson|Voici venir le soleil|Here Comes the Sun|Les Beatles
 Film|Chantant sous la pluie|Singin' in the Rain|Chantons sous la pluie
 Film|Emporté avec le vent|Gone with the Wind|Autant en emporte le vent
 Série|La petite maison sur la prairie|Little House on the Prairie|La Petite Maison dans la prairie
+Chanson|Vive la vie|Viva la Vida|Coldplay
+Chanson|Laisse faire|Let It Be|The Beatles
+Chanson|Hé Jules|Hey Jude|The Beatles
+Chanson|Salut|Hello|Adele
+Chanson|Parapluie|Umbrella|Rihanna
+Chanson|Diamants|Diamonds|Rihanna
+Chanson|Visage de poker|Poker Face|Lady Gaga
+Chanson|Frappe-le|Beat It|Michael Jackson
+Chanson|Noir ou blanc|Black or White|Michael Jackson
+Chanson|Je veux me libérer|I Want to Break Free|Queen
+Chanson|Encore un qui mord la poussière|Another One Bites the Dust|Queen
+Chanson|Comme une vierge|Like a Virgin|Madonna
+Chanson|Fille matérialiste|Material Girl|Madonna
+Chanson|Encore une fois|One More Time|Daft Punk
+Chanson|Autour du monde|Around the World|Daft Punk
+Chanson|Le compte à rebours final|The Final Countdown|Europe
+Chanson|Né pour être en vie|Born to Be Alive|Patrick Hernandez
+Chanson|Il pleut des hommes|It's Raining Men|The Weather Girls
+Chanson|Le gagnant rafle tout|The Winner Takes It All|ABBA
+Chanson|Argent, argent, argent|Money, Money, Money|ABBA
+Chanson|Mur de merveilles|Wonderwall|Oasis
+Chanson|Perdre ma religion|Losing My Religion|R.E.M.
+Chanson|Sous le pont|Under the Bridge|Red Hot Chili Peppers
+Chanson|Rien d'autre ne compte|Nothing Else Matters|Metallica
+Chanson|Vent de changement|Wind of Change|Scorpions
+Chanson|Pluie de novembre|November Rain|Guns N' Roses
+Chanson|Escalier vers le paradis|Stairway to Heaven|Led Zeppelin
+Chanson|Peins-le en noir|Paint It Black|The Rolling Stones
+Chanson|Homme fusée|Rocket Man|Elton John
+Chanson|Bougie dans le vent|Candle in the Wind|Elton John
+Chanson|Tout ce que je veux pour Noël, c'est toi|All I Want for Christmas Is You|Mariah Carey
+Chanson|Mon cœur continuera|My Heart Will Go On|Céline Dion
+Chanson|Fille barbie|Barbie Girl|Aqua
+Chanson|Hanches qui ne mentent pas|Hips Don't Lie|Shakira
+Chanson|Toxique|Toxic|Britney Spears
+Chanson|Boule de démolition|Wrecking Ball|Miley Cyrus
+Chanson|Croyant|Believer|Imagine Dragons
+Chanson|Tonnerre|Thunder|Imagine Dragons
+Chanson|Secoue-le|Shake It Off|Taylor Swift
+Chanson|Heureux|Happy|Pharrell Williams
+Chanson|Donne-moi ! Donne-moi ! Donne-moi !|Gimme! Gimme! Gimme!|ABBA
+Film|Le cavalier sombre|The Dark Knight|Batman
+Film|Moi, méprisable|Despicable Me|Les Minions
+Film|Visage balafré|Scarface|Avec Al Pacino
+Film|Bons gaillards|Goodfellas|Titre français : « Les Affranchis »
+Film|Crier|Scream|Avec le tueur au masque blanc
+Film|Scie|Saw|Film d'horreur
+Film|Mâchoires|Jaws|Titre français : « Les Dents de la mer »
+Film|Coup de foudre à la colline de Notting|Notting Hill|Avec Julia Roberts et Hugh Grant
+Film|Amour, en fait|Love Actually|Comédie romantique de Noël
+Film|Graisse|Grease|Avec John Travolta
+Film|Seul à la maison|Home Alone|Titre français : « Maman, j'ai raté l'avion »
+Film|Rapides et furieux|Fast and Furious|Avec Vin Diesel
+Film|Retour au futur|Back to the Future|Avec la DeLorean
+Film|Histoire de jouets|Toy Story|Pixar
+Film|À l'intérieur dehors|Inside Out|Titre français : « Vice-versa »
+Film|Congelée|Frozen|Titre français : « La Reine des neiges »
+Film|Voitures|Cars|Pixar
+Film|Trouver Nemo|Finding Nemo|Titre français : « Le Monde de Nemo »
+Film|Le père de Dieu|The Godfather|Titre français : « Le Parrain »
+Film|Beauté américaine|American Beauty|Avec les pétales de rose
+Film|Million de dollars bébé|Million Dollar Baby|De Clint Eastwood
+Film|Attrape-moi si tu peux|Catch Me If You Can|Avec Leonardo DiCaprio
+Film|Île de l'obturateur|Shutter Island|Avec Leonardo DiCaprio
+Film|Gravité|Gravity|Avec Sandra Bullock
+Film|Les Vengeurs|Avengers|Marvel
+Film|Panthère noire|Black Panther|Marvel
+Film|Piscine morte|Deadpool|Marvel
+Film|Jour de la marmotte|Groundhog Day|Titre français : « Un jour sans fin »
+Film|Petite mademoiselle rayon de soleil|Little Miss Sunshine|Avec le minibus jaune
+Série|La Couronne|The Crown|La famille royale britannique
+Série|Le Bureau|The Office|La vente de papier
+Série|Jeu du calmar|Squid Game|Série coréenne
+Série|Évasion de prison|Prison Break|Avec Michael Scofield
+Série|Maison du dragon|House of the Dragon|Avant « Game of Thrones »
+Série|Anatomie de Grey|Grey's Anatomy|Hôpital de Seattle
+Série|Os|Bones|Avec une anthropologue
+Série|Perdu|Lost|Sur une île mystérieuse
+Série|Patrie|Homeland|Avec Claire Danes
+Série|Montre de la baie|Baywatch|Titre français : « Alerte à Malibu »
+Série|Sexe et la ville|Sex and the City|À New York
+Série|Les œillères pointues|Peaky Blinders|À Birmingham
+Série|Colline d'un arbre|One Tree Hill|Titre français : « Les Frères Scott »
+Série|Charmées|Charmed|Trois sœurs sorcières
+Jeu vidéo|Artisanat de mine|Minecraft|Des cubes partout
+Jeu vidéo|Pilleuse de tombes|Tomb Raider|Lara Croft
+Jeu vidéo|Le credo de l'assassin|Assassin's Creed|Ubisoft
+Jeu vidéo|Mort rouge, rédemption|Red Dead Redemption|Le Far West
+Jeu vidéo|Mal résident|Resident Evil|Des zombies
+Jeu vidéo|Contre-attaque|Counter-Strike|Tir en équipe
+Jeu vidéo|Oiseaux en colère|Angry Birds|Contre des cochons
+Jeu vidéo|Vallée de la rosée des étoiles|Stardew Valley|La vie à la ferme
+Jeu vidéo|Monde de l'art de la guerre|World of Warcraft|Blizzard
+Jeu vidéo|Écrasement de bonbons|Candy Crush|Sur téléphone
+Jeu vidéo|Parmi nous|Among Us|Trouver l'imposteur
 `;

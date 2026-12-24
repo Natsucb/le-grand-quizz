@@ -80,4 +80,94 @@ zik|La musique classique|Qui a composé « Les Quatre Saisons » ?|Vivaldi|Mozar
 tech|Les réseaux sociaux|Que veut dire « DM » ?|Message privé (direct message)|Données mobiles|Deuxième mention|Date maximum
 sport|Le sport féminin|Dans quel sport les Françaises ont-elles été championnes olympiques à Tokyo ?|Le handball|Le football|Le volley|Le rugby à XV
 region|L'outre-mer|Quelle est la spécialité épicée des Antilles à base de viande ou de poisson ?|Le colombo|Le cassoulet|Le rougail|Le poke bowl
+geo|Les capitales d'Asie|Quelle est la capitale du Sri Lanka, pour l'administration ?|Sri Jayawardenapura|Colombo|Kandy|Katmandou
+geo|Les capitales d'Europe|Quelle est la capitale de la Slovénie ?|Ljubljana|Bratislava|Zagreb|Skopje
+geo|Les volcans|Dans quel pays se trouve le Popocatépetl ?|Le Mexique|Le Chili|L'Équateur|Le Guatemala
+geo|Les océans|Quel est le plus petit des cinq océans ?|L'océan Arctique|L'océan Indien|L'Atlantique|L'océan Austral
+geo|Les déserts|Dans quel pays se trouve surtout le désert de Gobi, avec la Chine ?|La Mongolie|L'Inde|L'Iran|Le Pakistan
+region|Les fleuves de France|Où la Loire prend-elle sa source ?|Au mont Gerbier-de-Jonc|Au mont Lozère|Au puy de Dôme|Au Ballon d'Alsace
+region|Les plats régionaux|De quelle région vient l'aligot ?|L'Aubrac|La Savoie|L'Alsace|La Provence
+region|Les villes de France|Quelle ville est la préfecture du Finistère ?|Quimper|Brest|Morlaix|Lorient
+hist|Les rois de France|Quel était le surnom de Louis XV ?|Le Bien-Aimé|Le Juste|Le Pieux|Le Hutin
+hist|Napoléon|Où a eu lieu la bataille des Trois Empereurs ?|Austerlitz|Iéna|Wagram|Eylau
+hist|Le XXe siècle|En quelle année l'URSS a-t-elle disparu ?|1991|1989|1993|1986
+hist|L'Antiquité|Quelle ville grecque était célèbre pour ses soldats ?|Sparte|Corinthe|Thèbes|Delphes
+hist|Les présidents|Quel président a créé le quinquennat par référendum en 2000 ?|Jacques Chirac|François Mitterrand|Nicolas Sarkozy|Valéry Giscard d'Estaing
+sci|La chimie|Quel est le symbole chimique de l'étain ?|Sn|Et|Ti|Es
+sci|Les découvertes|Qui a découvert la pénicilline en 1928 ?|Alexander Fleming|Louis Pasteur|Marie Curie|Robert Koch
+sci|Les mathématiques|Combien vaut la somme des nombres de 1 à 10 ?|55|50|45|60
+sci|Les mesures|Combien de centimètres mesure un pouce ?|2,54|1,54|3,28|2
+nat|Les records d'animaux|Quel animal peut tirer une langue plus longue que son corps ?|Le caméléon|Le chien|La girafe|Le chat
+nat|Les chats|Combien de moustaches a un chat, en moyenne ?|24|12|40|50
+nat|Les arbres|Quel arbre est le plus haut du monde ?|Le séquoia|Le baobab|Le chêne|L'eucalyptus
+nat|Les serpents|Quel serpent venimeux peut dresser un tiers de son corps ?|Le cobra royal|La vipère|Le mamba vert|Le crotale
+corps|Le corps en chiffres|Quelle part d'eau contient le corps d'un adulte ?|Environ 60 %|Environ 30 %|Environ 90 %|Environ 45 %
+corps|Les organes|Quel est le plus gros organe interne ?|Le foie|L'estomac|Le poumon|Le cerveau
+cine|James Bond|Quel acteur a joué James Bond une seule fois au cinéma officiel ?|George Lazenby|Timothy Dalton|Roger Moore|Pierce Brosnan
+cine|Les Oscars|Quel film a gagné l'Oscar du meilleur film en 1998 ?|« Titanic »|« Pulp Fiction »|« Gladiator »|« Fargo »
+cine|Les films français|Quel film a gagné la Palme d'or 2008 avec des collégiens parisiens ?|« Entre les murs »|« La Haine »|« Les Choristes »|« Polisse »
+cine|Les méchants de cinéma|Comment s'appelle le méchant de « Die Hard » joué par Alan Rickman ?|Hans Gruber|Le Chiffre|Scaramanga|Max Zorin
+serie|« Friends »|Quel est le métier de Ross ?|Paléontologue|Archéologue|Avocat|Professeur de sport
+serie|Les séries françaises|Quel acteur joue Malotru dans « Le Bureau des légendes » ?|Mathieu Kassovitz|Omar Sy|Jean Dujardin|François Cluzet
+serie|« Les Simpson »|Quel instrument joue Lisa ?|Du saxophone|De la trompette|Du piano|Du violon
+zik|Les années 80|Quel groupe chante « Marcia Baïla » ?|Les Rita Mitsouko|Indochine|Niagara|Jeanne Mas
+zik|Les Beatles|Quel Beatle a été assassiné en 1980 ?|John Lennon|George Harrison|Paul McCartney|Ringo Starr
+zik|La chanson française|Qui a écrit et composé « Ne me quitte pas » ?|Jacques Brel|Georges Brassens|Léo Ferré|Barbara
+zik|Le rap français|De quelle ville vient le groupe IAM ?|Marseille|Paris|Lyon|Strasbourg
+zik|Les chanteuses|Quel est le nom de famille de la chanteuse Adele ?|Adkins|Jones|Winehouse|Allen
+art|La peinture|Quel peintre a peint « Le Déjeuner sur l'herbe » exposé en 1863 ?|Édouard Manet|Claude Monet|Edgar Degas|Paul Cézanne
+art|Les musées|Dans quelle ville se trouve le musée de l'Ermitage ?|Saint-Pétersbourg|Moscou|Vienne|Prague
+lit|Victor Hugo|Sur quelle île Victor Hugo a-t-il vécu en exil quinze ans ?|Guernesey|Ré|Sainte-Hélène|Malte
+lit|Les contes|En quoi la marraine transforme-t-elle la citrouille de Cendrillon ?|En carrosse|En robe|En cheval|En château
+lit|Tintin|Quel est le métier de Tryphon Tournesol ?|Savant|Médecin|Capitaine|Détective
+sport|Le tennis|Quel tournoi du Grand Chelem se joue sur gazon ?|Wimbledon|Roland-Garros|L'US Open|L'Open d'Australie
+sport|Les Jeux olympiques|Quelle ville a accueilli les Jeux d'été 2000 ?|Sydney|Atlanta|Athènes|Pékin
+sport|Le Tour de France|Quel Australien a gagné le Tour en 2011 ?|Cadel Evans|Andy Schleck|Alberto Contador|Chris Froome
+sport|Les surnoms de sportifs|Quel boxeur était surnommé « The Greatest » ?|Mohamed Ali|Mike Tyson|Joe Frazier|George Foreman
+food|Les fromages|Dans quel département se trouve la ville du brie de Meaux ?|La Seine-et-Marne|Le Calvados|Le Jura|La Marne
+food|Les épices|Avec quoi fait-on le paprika ?|Du piment doux|De la tomate|Du safran|De la betterave
+food|Les vins|Quel cépage blanc est le plus cultivé en Bourgogne ?|Le chardonnay|Le merlot|Le riesling|Le muscat
+food|Les desserts|Quel dessert a été créé pour une danseuse russe, en meringue et en fruits ?|La pavlova|Le Paris-Brest|L'opéra|Le financier
+jv|Mario|Dans quel jeu Mario apparaît-il pour la première fois ?|« Donkey Kong »|« Super Mario Bros. »|« Mario Kart »|« Tetris »
+jv|Pokémon|Quel est le Pokémon numéro 1 ?|Bulbizarre|Pikachu|Salamèche|Mew
+jv|Les jeux de rôle|Quel héros aux cheveux blonds en pointe porte une énorme épée dans « Final Fantasy VII » ?|Cloud|Zidane|Squall|Tidus
+anime|One Piece|Quel est le métier de Sanji sur le bateau ?|Cuisinier|Médecin|Navigateur|Charpentier
+disney|Les méchants Disney|Quelle méchante veut le diamant dans « Les Aventures de Bernard et Bianca » ?|Médusa|Ursula|Yzma|Cruella
+disney|Les chansons Disney|Dans quel film chante-t-on « Il en faut peu pour être heureux » ?|« Le Livre de la jungle »|« Le Roi lion »|« Robin des Bois »|« Les Aristochats »
+marque|Les slogans|Quelle marque dit « Impossible is nothing » ?|Adidas|Nike|Puma|Reebok
+marque|Les logos|Quel animal est sur le logo de Peugeot ?|Un lion|Un cheval|Un taureau|Un jaguar
+lang|Les synonymes|Que veut dire « pugnace » ?|Combatif|Poli|Puant|Peureux
+lang|Le latin|Que veut dire « alea jacta est » ?|Le sort en est jeté|La vie est courte|L'union fait la force|Le vin dit la vérité
+lang|Les langues du monde|Combien de langues officielles compte la Suisse, romanche compris ?|Quatre|Deux|Trois|Cinq
+myth|Les dieux grecs|Quel dieu boiteux est le forgeron de l'Olympe ?|Héphaïstos|Arès|Hermès|Dionysos
+myth|Les héros grecs|Quel héros a rapporté la Toison d'or ?|Jason|Persée|Ulysse|Achille
+tech|Les géants d'Internet|Quelle entreprise possède YouTube ?|Google|Amazon|Microsoft|Netflix
+tech|Les réseaux sociaux|De quel pays vient l'entreprise de TikTok ?|La Chine|Les États-Unis|La Corée du Sud|Le Japon
+espace|Les planètes|Combien de temps met Jupiter à tourner sur elle-même ?|Environ 10 heures|24 heures|3 jours|Un mois
+espace|Les astronautes|Quel Français a été le premier à aller dans l'espace ?|Jean-Loup Chrétien|Patrick Baudry|Thomas Pesquet|Philippe Perrin
+monde|Les danses|De quel pays vient la polka ?|La Bohême, aujourd'hui en Tchéquie|La Pologne|La Russie|L'Autriche
+monde|Les fêtes du monde|Dans quelle ville lance-t-on des tomates pendant la Tomatina ?|Buñol|Valence|Pampelune|Séville
+fete|Noël|Dans quelle région de Finlande vit le père Noël ?|La Laponie|La Carélie|L'Ostrobotnie|Les îles Åland
+quot|La maison|Que signifie le triangle barré sur une étiquette de linge ?|Pas de javel|Pas de sèche-linge|Pas de repassage|Pas de lavage
+quot|Le Code de la route|Quelle forme a un panneau de danger ?|Un triangle|Un rond|Un carré|Un losange
+swars|Le côté obscur|Quel seigneur Sith est l'empereur ?|Palpatine|Dooku|Snoke|Maul
+swars|Les droïdes|Quel petit droïde répare le X-Wing de Luke ?|R2-D2|C-3PO|BB-8|K-2SO
+heros|Batman|Comment s'appelle le commissaire ami de Batman ?|Gordon|Harvey|Alfred|Wayne
+heros|Les Avengers|Quel archer fait partie des Avengers ?|Œil-de-Faucon|Green Arrow|Ant-Man|Falcon
+fanta|Les sorts|Quel sort de Harry Potter tue instantanément ?|Avada Kedavra|Expelliarmus|Lumos|Accio
+fanta|Tolkien|Quel dragon garde un trésor dans « Le Hobbit » ?|Smaug|Norbert|Drogon|Saphira
+foot|Les Bleus|Quel sélectionneur dirigeait les Bleus lors de la grève de Knysna en 2010 ?|Raymond Domenech|Laurent Blanc|Jacques Santini|Roger Lemerre
+foot|Les clubs|Dans quelle ville joue le Celtic ?|Glasgow|Dublin|Londres|Édimbourg
+auto|Les logos de voitures|Combien d'anneaux a le logo d'Audi ?|Quatre|Trois|Cinq|Six
+auto|Les trains|Comment s'appelle le train à grande vitesse espagnol ?|L'AVE|L'ICE|Le Shinkansen|Le Pendolino
+jeux|Le poker|Combien de cartes reçoit chaque joueur au Texas Hold'em ?|Deux|Cinq|Trois|Sept
+jeux|Les échecs|Comment appelle-t-on le coup où le roi et la tour bougent ensemble ?|Le roque|Le mat|Le gambit|La promotion
+polar|Les romans policiers|Où se passe « Ils étaient dix » d'Agatha Christie ?|Sur une île|Dans un train|Sur un paquebot|Dans un hôtel de montagne
+voyage|Les merveilles du monde|Quelle merveille antique se trouvait à Alexandrie ?|Le phare|Le colosse|Le mausolée|Les jardins suspendus
+voyage|Les gratte-ciel|Dans quelle ville se trouvent les tours Petronas ?|Kuala Lumpur|Singapour|Bangkok|Jakarta
+amour|Les couples célèbres|Avec qui John Lennon s'est-il mis au lit pour la paix ?|Yoko Ono|Linda Eastman|Pattie Boyd|Jane Asher
+tele|Les animateurs|Qui a présenté « Motus » ?|Thierry Beccaro|Nagui|Julien Lepers|Laurent Romejko
+rire|Les répliques de comédie|Dans quel film dit-on « C'est cela, oui » ?|« Le père Noël est une ordure »|« Les Visiteurs »|« La Cité de la peur »|« Le Dîner de cons »
+myst|Les phobies|De quoi a peur un triskaïdékaphobe ?|Du nombre 13|Des araignées|Du noir|Des clowns
+celeb|Les vrais noms|Quelle chanteuse s'appelle en réalité Robyn Fenty ?|Rihanna|Beyoncé|Shakira|Madonna
 `;

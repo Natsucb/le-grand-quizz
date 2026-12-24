@@ -74,4 +74,60 @@ zik|Naissance, du plus âgé au plus jeune|Édith Piaf|Johnny Hallyday|Jean-Jacq
 zik|Du plus ancien au plus récent|Rock Around the Clock|Stayin' Alive|Wannabe|Gangnam Style|1954, 1977, 1996, 2012
 hist|Luttes et libertés, dans l'ordre|Abolition définitive de l'esclavage en France|Premier vote des Françaises|Loi Veil|Mariage pour tous|1848, 1945, 1975, 2013
 tech|Du plus ancien au plus récent|Radio|Télévision en couleur|Téléphone portable|Tablette tactile iPad|L'iPad date de 2010
+hist|Du plus ancien au plus récent|La prise de la Bastille|Le sacre de Napoléon|La Commune de Paris|Le Front populaire|1789, 1804, 1871, 1936
+hist|Du plus ancien au plus récent|Vercingétorix|Clovis|Hugues Capet|Saint Louis|52 av. J.-C., vers 500, 987, XIIIe siècle
+hist|Du plus ancien au plus récent|La construction du mur de Berlin|Mai 68|L'abolition de la peine de mort en France|La chute du mur de Berlin|1961, 1968, 1981, 1989
+hist|Rois de France, du premier au dernier|François Ier|Henri IV|Louis XV|Louis-Philippe|1515, 1589, 1715, 1830
+hist|Du plus ancien au plus récent|Le naufrage du Titanic|L'armistice de 14-18|Le krach de Wall Street|Le débarquement en Normandie|1912, 1918, 1929, 1944
+hist|Présidents américains, du premier au dernier|John F. Kennedy|Richard Nixon|Ronald Reagan|Barack Obama|1961, 1969, 1981, 2009
+geo|Du nord au sud|Oslo|Berlin|Rome|Tunis
+geo|D'ouest en est|Lisbonne|Madrid|Rome|Athènes
+geo|Du plus petit au plus grand|Le Vatican|Monaco|Le Luxembourg|La Suisse|0,5 ; 2 ; 2 586 ; 41 285 km²
+region|Du nord au sud|Dunkerque|Orléans|Clermont-Ferrand|Perpignan
+region|De la moins peuplée à la plus peuplée|Brest|Strasbourg|Toulouse|Marseille|140 000, 290 000, 510 000, 880 000 environ
+sci|Du plus petit au plus grand|Un atome|Une bactérie|Un grain de sable|Une bille
+sci|Du plus lent au plus rapide|Un marcheur|Un TGV|Le son dans l'air|La lumière|5, 320, 1 235 km/h, et un milliard pour la lumière
+sci|De la plus petite à la plus grande quantité|Un gramme|Un hectogramme|Un kilo|Une tonne
+sci|Du plus petit au plus grand nombre|Un million|Un milliard|Un billion|Un trillion
+nat|Du plus petit au plus grand|La souris|Le chat|Le mouton|Le cheval
+nat|Du plus lent au plus rapide|La tortue|Le cochon|Le lièvre|Le guépard
+nat|Du plus léger au plus lourd|Le moineau|Le pigeon|L'oie|L'autruche|30 g, 300 g, 4 kg, 120 kg environ
+nat|Vie du papillon, dans l'ordre|L'œuf|La chenille|La chrysalide|Le papillon
+nat|De la plus courte à la plus longue vie|Le moustique|La souris|Le chien|La tortue géante
+corps|Du plus haut au plus bas|Le front|Le menton|Le nombril|Le genou
+corps|Âges de la vie, dans l'ordre|Le nourrisson|L'enfant|L'adolescent|L'adulte
+cine|Du plus ancien au plus récent|Les Temps modernes|La Grande Vadrouille|Le père Noël est une ordure|Les Visiteurs|1936, 1966, 1982, 1993
+cine|DiCaprio, du plus ancien au plus récent|Titanic|Arrête-moi si tu peux|Inception|The Revenant|1997, 2002, 2010, 2015
+cine|Spielberg, du plus ancien au plus récent|Les Dents de la mer|E.T.|Jurassic Park|Il faut sauver le soldat Ryan|1975, 1982, 1993, 1998
+cine|Du plus ancien au plus récent|Shrek|Avatar|Intouchables|Barbie|2001, 2009, 2011, 2023
+zik|Du plus ancien au plus récent tube français|La Vie en rose|Ne me quitte pas|Femme libérée|Papaoutai|1946, 1959, 1984, 2013
+zik|Du plus ancien au plus récent groupe|Les Beatles|ABBA|Les Spice Girls|One Direction|1960, 1972, 1994, 2010
+zik|Du plus petit au plus grand instrument|Le violon|L'alto|Le violoncelle|La contrebasse
+zik|Du moins au plus de musiciens|Un duo|Un trio|Un quatuor|Un quintette
+lit|De la plus petite à la plus grande partie d'un livre|Le mot|La phrase|Le paragraphe|Le chapitre
+art|Du plus ancien au plus récent|Les peintures de Lascaux|La Joconde|La Nuit étoilée|Guernica|Vers −19000, 1503, 1889, 1937
+sport|De la plus petite à la plus grosse balle|Tennis de table|Tennis|Handball|Basket
+sport|Coupes du monde de foot, dans l'ordre|France|Allemagne|Brésil|Russie|1998, 2006, 2014, 2018 : les pays qui ont accueilli
+sport|Jeux d'été, du plus ancien au plus récent|Sydney|Athènes|Londres|Rio|2000, 2004, 2012, 2016
+sport|Ceintures de judo, du débutant à l'expert|Blanche|Jaune|Verte|Noire
+food|Repas, dans l'ordre|L'entrée|Le plat|Le fromage|Le dessert
+food|Cuisson de la viande, de la moins à la plus cuite|Bleue|Saignante|À point|Bien cuite
+food|De la plus petite à la plus grande cuillère|À café|À dessert|À soupe|La louche
+food|De la plus petite à la plus grande bouteille|La demi-bouteille|La bouteille|Le magnum|Le jéroboam|37,5 cl, 75 cl, 1,5 l, 3 l
+disney|Du plus ancien au plus récent|Pinocchio|Le Livre de la jungle|Aladdin|Vaiana|1940, 1967, 1992, 2016
+swars|Vie d'Anakin, dans l'ordre|Esclave sur Tatooine|Élève d'Obi-Wan|Mari de Padmé|Dark Vador
+heros|Héros, du plus ancien au plus récent|Superman|Captain America|Spider-Man|Deadpool|1938, 1941, 1962, 1991
+auto|Du moins de roues au plus de roues|Le monocycle|Le vélo|Le tricycle|La voiture
+auto|Du plus lent au plus rapide|La trottinette électrique|Le scooter 50|Le TGV|L'avion de ligne|25, 45, 320, 900 km/h
+auto|De la plus ancienne à la plus récente Renault|La 4L|La R5|La Twingo|La Zoé|1961, 1972, 1993, 2012
+jeux|Au poker, de la moins forte à la plus forte|La paire|Le brelan|Le full|Le carré
+jeux|Aux échecs, de la moins forte à la plus forte|Le pion|Le cavalier|La tour|La dame|1, 3, 5 et 9 points
+amour|Noces, dans l'ordre|Coton|Bois|Argent|Or|1, 5, 25 et 50 ans
+amour|Le mariage, dans l'ordre|La demande|Les fiançailles|La cérémonie|La lune de miel
+voyage|De la moins haute à la plus haute|L'Arc de triomphe|La statue de la Liberté|La tour Eiffel|Burj Khalifa|50, 93, 330 et 828 m
+tele|Émissions, de la plus ancienne à la plus récente|Intervilles|Fort Boyard|Star Academy|The Voice|1962, 1990, 2001, 2012
+tech|Apple, du plus ancien au plus récent|Le Macintosh|L'iPod|L'iPhone|L'iPad|1984, 2001, 2007, 2010
+tech|De la plus petite à la plus grande mémoire|Le kilo-octet|Le mégaoctet|Le gigaoctet|Le téraoctet
+quot|La lessive, dans l'ordre|Trier|Laver|Étendre|Plier
+fete|Les jours fériés, dans l'ordre de l'année|Le 1er mai|Le 14 Juillet|Le 15 août|Le 11 novembre
 `;

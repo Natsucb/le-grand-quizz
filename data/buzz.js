@@ -409,4 +409,634 @@ espace2|En combien de jours environ la Lune fait-elle le tour de la Terre ?|27 j
 espace3|Comment s'appellent les deux petites lunes de Mars ?|Phobos et Déimos
 geo3|Dans quel pays d'Amérique du Sud parle-t-on officiellement néerlandais ?|Le Suriname
 cine2|Quelle ville de Pennsylvanie Rocky traverse-t-il en courant pour monter des marches ?|Philadelphie
+swars1|Quel personnage tout de noir vêtu respire bruyamment dans son casque ?|Dark Vador
+swars1|Quelle arme lumineuse utilisent les Jedi ?|Le sabre laser
+swars1|Quel petit maître Jedi vert parle à l'envers ?|Yoda
+swars1|Qui a créé « Star Wars » ?|George Lucas
+swars1|Quel grand poilu copilote le Faucon Millenium ?|Chewbacca (Chewie)
+swars1|Quel robot doré est toujours affolé ?|C-3PO
+swars1|Quelle princesse porte ses cheveux en deux macarons ?|Leia
+swars1|Quelle phrase se disent les Jedi pour se souhaiter bonne chance ?|« Que la Force soit avec toi »
+swars1|Quel petit robot rond et roulant, blanc et orange, apparaît dans « Le Réveil de la Force » ?|BB-8
+swars2|Quel acteur joue Han Solo ?|Harrison Ford
+swars2|De quelle couleur est le sabre de Luke dans « Le Retour du Jedi » ?|Vert
+swars2|Sur quelle planète de sable Luke a-t-il grandi ?|Tatooine
+swars2|Comment s'appelle Dark Vador avant de passer du côté obscur ?|Anakin Skywalker
+swars2|Quel bandit énorme à l'allure de limace retient Leia prisonnière ?|Jabba (le Hutt)
+swars2|Comment surnomme-t-on l'énorme station spatiale qui détruit des planètes ?|L'Étoile de la Mort (Étoile noire)
+swars2|Dans quoi Han Solo est-il congelé ?|La carbonite
+swars2|Quelle série de Disney+ suit un chasseur de primes casqué et un bébé vert ?|« The Mandalorian »
+swars2|Quel est le vrai prénom de « Bébé Yoda » ?|Grogu
+swars2|Quelles petites créatures poilues vivent sur la lune d'Endor ?|Les Ewoks
+swars2|Quel acteur joue le jeune Obi-Wan Kenobi ?|Ewan McGregor
+swars2|En quelle année est sorti le tout premier film ?|1977
+swars3|Quel méchant au visage rouge et noir manie un sabre à deux lames ?|Dark Maul
+swars3|Sur quelle planète glacée les rebelles se cachent-ils au début de « L'Empire contre-attaque » ?|Hoth
+swars3|Quel est le vrai nom de Kylo Ren ?|Ben Solo
+swars3|Quel chasseur de primes en armure verte livre Han Solo à Jabba ?|Boba Fett
+swars3|Comment s'appelle la planète natale de Chewbacca ?|Kashyyyk
+swars3|Quel numéro porte l'ordre donné aux clones de tuer les Jedi ?|66
+heros1|Quel super-héros a été mordu par une araignée ?|Spider-Man
+heros1|Quel héros masqué protège Gotham ?|Batman
+heros1|Quel héros porte un grand S sur la poitrine ?|Superman
+heros1|Comment s'appelle le jeune équipier de Batman ?|Robin
+heros1|Quel ennemi de Batman a un sourire de clown ?|Le Joker
+heros1|Quelle héroïne amazone utilise un lasso magique ?|Wonder Woman
+heros1|Que devient Bruce Banner quand il est en colère ?|Hulk
+heros1|Quel super-héros court plus vite que tout le monde, en rouge avec un éclair ?|Flash
+heros2|Quel super-héros au costume rouge parle au public et jure sans arrêt ?|Deadpool
+heros2|Quel héros de Marvel a des griffes qui sortent des mains ?|Wolverine (Logan)
+heros2|Qui a joué le Joker dans « The Dark Knight » ?|Heath Ledger
+heros2|Quelle pierre verte affaiblit Superman ?|La kryptonite
+heros2|Quel est le nom civil de Superman ?|Clark Kent
+heros2|Quel arbre de Marvel ne sait dire qu'une seule phrase ?|Groot
+heros2|Quel super-héros avocat est aveugle ?|Daredevil
+heros2|Quel scénariste moustachu apparaît dans presque tous les films Marvel jusqu'en 2019 ?|Stan Lee
+heros2|Comment s'appelle la voiture de Batman ?|La Batmobile
+heros2|Quel héros rapetisse à la taille d'un insecte ?|Ant-Man
+heros2|Quel acteur australien joue Thor ?|Chris Hemsworth
+heros2|Qui dirige les X-Men depuis son fauteuil roulant ?|Charles Xavier (professeur X)
+heros3|Dans « Spider-Man », « un grand pouvoir implique... » quoi ?|De grandes responsabilités
+heros3|Comment s'appelle l'asile où sont enfermés les fous de Gotham ?|Arkham
+heros3|Quel est le vrai nom de Black Widow ?|Natasha Romanoff
+heros3|Quel mutant contrôle le métal ?|Magneto
+heros3|Quel acteur a joué Superman en 1978 ?|Christopher Reeve
+heros3|Quel métal recouvre les os de Wolverine ?|L'adamantium
+heros3|Dans quel journal travaille Clark Kent ?|Le « Daily Planet »
+fanta1|Quelle école accueille Harry Potter ?|Poudlard
+fanta1|Quel numéro porte le quai du train pour Poudlard ?|9 ¾
+fanta1|Quel méchant sorcier n'a plus de nez ?|Voldemort
+fanta1|Quelle créature crache du feu dans les contes ?|Le dragon
+fanta1|Quelle espèce de cheval porte une corne sur le front ?|La licorne
+fanta1|Comment s'appellent les deux meilleurs amis de Harry Potter ? Un seul suffit.|Ron ou Hermione
+fanta1|Quel vieux directeur à longue barbe dirige l'école de Harry Potter ?|Dumbledore
+fanta1|Quelle créature vit sous les ponts dans les contes nordiques et râle sur Internet aujourd'hui ?|Le troll
+fanta2|Quelle créature a une moitié d'homme et une moitié de cheval ?|Le centaure
+fanta2|Comment appelle-t-on les gens sans pouvoirs magiques dans Harry Potter ?|Les Moldus
+fanta2|Quel acteur joue Harry Potter ?|Daniel Radcliffe
+fanta2|Quelle petite balle dorée Harry doit-il attraper au Quidditch ?|Le Vif d'or
+fanta2|Comment s'appelle la prison des sorciers ?|Azkaban
+fanta2|Dans quel monde entre-t-on par une armoire, avec un lion nommé Aslan ?|Narnia
+fanta2|Qui a écrit « Le Hobbit » ?|Tolkien
+fanta2|Quel sort Harry utilise-t-il pour désarmer ses adversaires ?|Expelliarmus
+fanta2|Quel sorcier gris dit « Vous ne passerez pas ! » ?|Gandalf
+fanta2|Quel jeu de rôle se joue avec un maître et un dé à vingt faces ?|Donjons et Dragons
+fanta3|Quel oiseau de feu renaît de ses cendres dans le bureau de Dumbledore ?|Un phénix (Fumseck)
+fanta3|Quel est le nom complet de naissance de Voldemort : Tom... ?|Tom Elvis Jedusor
+fanta3|Dans quel volcan faut-il jeter l'Anneau unique ?|La montagne du Destin
+fanta3|Quel héros de roman a un dragon bleu nommé Saphira ?|Eragon
+fanta3|Quel sorceleur aux cheveux blancs chasse les monstres ?|Geralt (de Riv)
+fanta3|Qui a écrit « À la croisée des mondes » ?|Philip Pullman
+fanta3|Quel animal est Croûtard, dans Harry Potter ?|Un rat
+foot1|Combien de joueurs une équipe aligne-t-elle au coup d'envoi ?|11
+foot1|Quel joueur a le droit d'utiliser ses mains ?|Le gardien (de but)
+foot1|Quel carton exclut un joueur ?|Le rouge
+foot1|Quel pays a gagné le plus de Coupes du monde ?|Le Brésil
+foot1|Quel Argentin a gagné huit Ballons d'or ?|Lionel Messi
+foot1|Quel Portugais célèbre ses buts en criant « Siuuu » ?|Cristiano Ronaldo
+foot1|Quel club parisien joue au Parc des Princes ?|Le PSG
+foot1|De quelle distance tire-t-on un penalty ?|11 mètres
+foot1|Quel joueur français a mis un coup de tête en finale 2006 ?|Zinédine Zidane
+foot2|Quel Argentin a marqué « la main de Dieu » ?|Diego Maradona
+foot2|Quel club joue en rouge et noir à San Siro ?|L'AC Milan
+foot2|Quel gardien était capitaine des Bleus en 2018 ?|Hugo Lloris
+foot2|Quel pays a gagné l'Euro 2016 en France ?|Le Portugal
+foot2|Quel Français a gagné le Ballon d'or 2022 ?|Karim Benzema
+foot2|Quel club anglais est surnommé « les Reds » et chante « You'll Never Walk Alone » ?|Liverpool
+foot2|Comment appelle-t-on trois buts marqués par le même joueur dans un match ?|Un triplé (ou coup du chapeau, hat-trick)
+foot2|Quelle ville a deux clubs nommés City et United ?|Manchester
+foot2|Quel Français a gagné trois Ballons d'or de suite dans les années 80 ?|Michel Platini
+foot2|Que veut dire « VAR » en français, en gros ?|L'arbitrage vidéo
+foot3|Quelle année la France a-t-elle gagné l'Euro avec Platini ?|1984
+foot3|Quel pays a organisé et gagné la toute première Coupe du monde, en 1930 ?|L'Uruguay
+foot3|Quel défenseur a marqué deux buts en demi-finale 1998 contre la Croatie ?|Lilian Thuram
+foot3|Quel arrière droit a marqué d'une reprise de volée contre l'Argentine en 2018 ?|Benjamin Pavard
+foot3|Dans quelle ville joue le club du Bayern ?|Munich
+foot3|Quel défenseur italien a reçu le coup de tête de Zidane ?|Marco Materazzi
+foot3|Quel joueur a marqué 91 buts dans la seule année 2012 ?|Lionel Messi
+celeb1|Quel couple d'acteurs était surnommé « Brangelina » ?|Brad Pitt et Angelina Jolie
+celeb1|Quel prince anglais est marié à Kate ?|William
+celeb1|Quelle ancienne actrice a épousé le prince Harry ?|Meghan Markle
+celeb1|Quelle famille de télé-réalité américaine compte Kim, Khloé et Kourtney ?|Les Kardashian
+celeb1|Quel footballeur anglais est marié à une ancienne Spice Girl ?|David Beckham
+celeb1|Quelle princesse galloise est morte sous le pont de l'Alma ?|Lady Diana
+celeb1|Quel cuisinier barbu et costaud dirige « Cauchemar en cuisine » en France ?|Philippe Etchebest
+celeb2|Quel est le prénom de la fille aînée de Beyoncé et Jay-Z ?|Blue Ivy
+celeb2|Quelle actrice américaine est devenue princesse de Monaco ?|Grace Kelly
+celeb2|Quel couturier portait une queue-de-cheval blanche et des mitaines ?|Karl Lagerfeld
+celeb2|Quelle chanteuse a été la femme du président Nicolas Sarkozy pendant son mandat ?|Carla Bruni
+celeb2|Quel acteur a giflé Chris Rock aux Oscars 2022 ?|Will Smith
+celeb2|Quelle héritière d'une chaîne d'hôtels de luxe a joué dans « The Simple Life » ?|Paris Hilton
+celeb2|Quel était le métier de Donald Trump avant la politique ?|Promoteur immobilier (homme d'affaires)
+celeb2|Quel fondateur d'Amazon est l'un des hommes les plus riches du monde ?|Jeff Bezos
+celeb2|Quel magicien a fait disparaître la statue de la Liberté ?|David Copperfield
+celeb2|Quelle animatrice américaine donnait des voitures à tout son public ?|Oprah Winfrey
+celeb3|Quel était le vrai prénom de Marilyn Monroe ?|Norma Jeane
+celeb3|Quel est le vrai prénom de Coco Chanel ?|Gabrielle
+celeb3|Quel animateur présentait « Ciel, mon mardi ! » ?|Christophe Dechavanne
+celeb3|Quel est le nom de famille de la reine Élisabeth II ?|Windsor
+celeb3|Avec quel chanteur Vanessa Paradis a-t-elle fait l'album « Variations sur le même t'aime » ?|Serge Gainsbourg
+auto1|Quelle marque a fabriqué la Twingo ?|Renault
+auto1|Quelle marque fait la 208 et la 3008 ?|Peugeot
+auto1|À quelle vitesse roule-t-on au maximum sur l'autoroute en France, par temps sec ?|130 km/h
+auto1|Quel feu nous oblige à nous arrêter ?|Le rouge
+auto1|Quel document montre-t-on au gendarme pour prouver qu'on sait conduire ?|Le permis
+auto1|Quel panneau octogonal rouge oblige à s'arrêter ?|Le stop
+auto1|Quel accessoire est obligatoire à moto sur la tête ?|Le casque
+auto1|Comment appelle-t-on le train rapide français ?|Le TGV
+auto1|Quel véhicule deux roues italien est célèbre dans « Vacances romaines » ?|La Vespa
+auto2|Quelle marque suédoise de voitures est réputée pour la sécurité ?|Volvo
+auto2|Dans quelle ville se trouve le siège de Ferrari ?|Maranello
+auto2|Quel liquide met-on dans un moteur pour le lubrifier ?|L'huile
+auto2|Combien de points a un permis de conduire complet en France ?|12
+auto2|Quelle voiture française était surnommée « la deuche » ?|La 2 CV
+auto2|Quelle voiture de Citroën a sauvé de Gaulle lors de l'attentat du Petit-Clamart ?|La DS
+auto2|Quel engin suspendu à un câble transporte les skieurs dans une cabine ?|La télécabine (ou le téléphérique)
+auto2|Quelle marque britannique fabrique la Phantom, avec une statuette ailée sur le capot ?|Rolls-Royce
+auto2|Comment s'appelle le système qui empêche les roues de se bloquer au freinage ?|L'ABS
+auto2|Combien d'avenues partent de l'Arc de triomphe à Paris ?|12
+auto3|Quelle marque de voitures a pour emblème un trident ?|Maserati
+auto3|Quel dessin se cache entre deux lettres du logo FedEx ?|Une flèche
+auto3|En quelle année le Concorde a-t-il fait son dernier vol commercial ?|2003
+auto3|De quel pays disparu venait la Trabant ?|L'Allemagne de l'Est (RDA)
+auto3|Quel numéro porte la plus ancienne ligne de métro de Paris ?|1
+auto3|Quel ingénieur français a construit le premier véhicule à vapeur, le fardier, en 1770 ?|Cugnot
+jeux1|Quel jeu se joue avec des pions noirs et blancs qu'on fait sauter en diagonale ?|Les dames
+jeux1|Combien de points a la face la plus haute d'un dé classique ?|Six
+jeux1|Quel jeu de cartes oppose souvent deux équipes, avec valet et neuf d'atout très forts ?|La belote
+jeux1|Quel jeu de casino a des cases rouges, noires et un zéro vert ?|La roulette
+jeux1|À quel jeu crie-t-on son nom quand il ne reste qu'une carte ?|Uno
+jeux1|Quel jeu de plateau comporte la case « Prison » ?|Le Monopoly
+jeux1|Dans quel jeu d'enfants faut-il se cacher pendant que l'autre compte ?|Cache-cache
+jeux2|Combien de pions a chaque joueur au début d'une partie d'échecs ?|Huit
+jeux2|Quelle main de poker bat toutes les autres ?|La quinte flush royale
+jeux2|Quel jeu fait dessiner ou modeler, avec un cerveau pour mascotte ?|Le Cranium
+jeux2|Combien de lettres pioche-t-on au début d'une partie de Scrabble ?|Sept
+jeux2|Quel jeu mobile lance des oiseaux en colère sur des cochons verts ?|Angry Birds
+jeux2|Avec quelle carte gagne-t-on presque toujours au tarot, le plus fort des atouts ?|Le 21
+jeux2|Quel jouet monte et descend le long d'une ficelle ?|Le yo-yo
+jeux2|Quel casse-tête à six couleurs un Hongrois a-t-il inventé en 1974 ?|Le Rubik's Cube
+jeux2|À quel jeu dit-on « échec et mat » ?|Les échecs
+jeux2|Quel jeu chinois utilise des tuiles avec des vents et des dragons ?|Le mah-jong
+jeux2|Comment appelle-t-on les pièces d'un puzzle cousin du carré chinois, en sept morceaux ?|Le tangram
+jeux3|Combien de cases a un plateau de Monopoly ?|40
+jeux3|Combien de cartes compte un jeu de tarot complet ?|78
+jeux3|Quelle est la rue la moins chère du Monopoly français, avec la rue Lecourbe ?|Le boulevard de Belleville
+jeux3|Au Cluedo, quel personnage est une femme en rouge ?|Mademoiselle Rose
+jeux3|Combien de cartes a chaque joueur au début du bridge ?|13
+jeux3|Quel joueur d'échecs américain a battu Boris Spassky en 1972 ?|Bobby Fischer
+polar1|Quel est le métier du docteur Watson ?|Médecin
+polar1|Que cherche la police pour relier un suspect à une scène, unique à chacun, dans la salive ou le sang ?|L'ADN
+polar1|Dans quel train de luxe un crime est-il commis chez Agatha Christie ?|L'Orient-Express
+polar2|Quel couple de bandits a braqué des banques dans l'Amérique des années 30 ?|Bonnie et Clyde
+polar2|Dans quel pays est née la Cosa Nostra ?|L'Italie (la Sicile)
+polar2|Quelle vieille dame détective d'Agatha Christie tricote ?|Miss Marple
+polar2|Quel tueur en série a sévi en région parisienne pendant la Première Guerre mondiale, brûlant ses victimes ?|Landru
+polar2|Dans quel territoire français d'Amérique se trouvait le bagne de l'île du Diable ?|La Guyane
+polar2|Quel bagnard raconté par Steve McQueen au cinéma porte un nom d'insecte ?|Papillon
+polar2|Quel célèbre baron de la drogue colombien dirigeait le cartel de Medellín ?|Pablo Escobar
+polar3|Quel auteur suédois a écrit « Millénium » ?|Stieg Larsson
+polar3|Quel braqueur français s'est évadé de prison en hélicoptère en 2018 ?|Rédoine Faïd
+polar3|Comment s'appelle la logeuse de Sherlock Holmes ?|Madame Hudson
+polar3|Quel médecin a tué des dizaines de personnes rue Le Sueur, à Paris, pendant l'Occupation ?|Le docteur Petiot
+polar3|Quel braqueur anglais du train postal de 1963 a longtemps vécu libre au Brésil ?|Ronald (Ronnie) Biggs
+voyage1|Dans quelle ville se trouve la tour Eiffel ?|Paris
+voyage1|Quel monument de Paris a brûlé en avril 2019 ?|Notre-Dame
+voyage1|Quel moyen de transport prend-on dans un aéroport ?|L'avion
+voyage1|Dans quel pays visite-t-on le Sphinx ?|L'Égypte
+voyage1|Quel pont rouge est le symbole de San Francisco ?|Le Golden Gate
+voyage1|Dans quoi range-t-on ses vêtements pour partir en vacances ?|Une valise
+voyage2|Quel musée a une pyramide de verre dans sa cour ?|Le Louvre
+voyage2|Quelle ville est surnommée « la ville qui ne dort jamais » ?|New York
+voyage2|Quelle ville est surnommée « la ville éternelle » ?|Rome
+voyage2|Dans quel pays se trouve la ville rose de Pétra ?|La Jordanie
+voyage2|Quelle ville est à cheval sur l'Europe et l'Asie ?|Istanbul
+voyage2|Quel archipel espagnol se trouve au large du Maroc ?|Les Canaries
+voyage2|Dans quel pays se trouvent les temples d'Angkor ?|Le Cambodge
+voyage2|Quelle île grecque est célèbre pour ses maisons blanches aux dômes bleus ?|Santorin
+voyage2|Quel pays visite-t-on pour ses geysers, ses volcans et ses aurores boréales, à Reykjavik ?|L'Islande
+voyage2|Quelles cascades géantes séparent le Canada des États-Unis ?|Les chutes du Niagara
+voyage2|Quelle ville marocaine est célèbre pour sa place Jemaa el-Fna ?|Marrakech
+voyage2|Quel petit pays d'atolls de l'océan Indien fait rêver les jeunes mariés ?|Les Maldives
+voyage3|Quelle est la plus haute tour du monde ?|Le Burj Khalifa
+voyage3|Dans quel pays se trouve le temple de Borobudur ?|L'Indonésie
+voyage3|Quel désert du Chili est l'un des plus secs du monde ?|L'Atacama
+voyage3|Quelle capitale a un célèbre pont Charles ?|Prague
+voyage3|Dans quel pays se trouvent les églises creusées de Lalibela ?|L'Éthiopie
+amour1|Quel jour fête-t-on les amoureux ?|Le 14 février
+amour1|Quel petit ange ailé tire des flèches ?|Cupidon
+amour1|Quel couple de Vérone meurt d'amour chez Shakespeare ?|Roméo et Juliette
+amour1|Que glisse-t-on au doigt le jour du mariage ?|Une alliance
+amour1|Comment appelle-t-on les vacances juste après le mariage ?|La lune de miel (voyage de noces)
+amour1|Quelle fleur dit « un peu, beaucoup, passionnément » ?|La marguerite
+amour1|Qui conduit traditionnellement la mariée à l'autel ?|Son père
+amour1|Quelle appli fait glisser les photos à gauche ou à droite ?|Tinder
+amour2|Quel est le contrat signé par deux personnes sans se marier, créé en France en 1999 ?|Le PACS
+amour2|Quel accessoire de la mariée est lancé aux hommes célibataires ?|La jarretière
+amour2|Qu'accroche-t-on aux ponts pour sceller son amour ?|Un cadenas
+amour2|Quel aventurier vénitien est resté célèbre pour ses conquêtes ?|Casanova
+amour2|Comment appelle-t-on un homme infidèle et séducteur, comme chez Molière ?|Un don Juan
+amour2|Comment appelle-t-on les personnes qui accompagnent les mariés et signent avec eux ?|Les témoins
+amour2|Quelle ville est surnommée « la ville de l'amour » ?|Paris
+amour2|En quelle année le mariage pour tous est-il devenu légal en France ?|2013
+amour2|Que veut dire « ghoster » quelqu'un ?|Disparaître sans donner de nouvelles
+amour3|Quelle pierre verte symbolise 40 ans de mariage ?|L'émeraude
+amour3|Quel mausolée indien un empereur a-t-il fait bâtir pour sa femme ?|Le Taj Mahal
+amour3|Quel couple d'écrivains français avait un « pacte » : Sartre et qui ?|Simone de Beauvoir
+amour3|Qui était l'amant d'Héloïse au Moyen Âge ?|Abélard
+amour3|De quelle femme Tristan tombe-t-il amoureux en buvant un philtre ?|Iseut (Yseult)
+tele1|Quel jeu de survie se passe sur une île avec des « poteaux » et un totem ?|« Koh-Lanta »
+tele1|Qui présente « Koh-Lanta » ?|Denis Brogniart
+tele1|Dans quelle émission des candidats cuisinent-ils pour des chefs étoilés sur M6 ?|« Top Chef »
+tele1|Dans quelle émission des agriculteurs reçoivent-ils des prétendants à la ferme ?|« L'amour est dans le pré »
+tele1|Dans quel jeu fallait-il deviner combien coûte une vitrine ?|« Le Juste Prix »
+tele1|Dans quel jeu télé fallait-il trouver « le mot le plus long » ?|« Des chiffres et des lettres »
+tele1|Quelle émission fait danser des célébrités avec des professionnels ?|« Danse avec les stars »
+tele1|Quel jeu fait courir des équipes après des clés, sur une forteresse en pleine mer ?|« Fort Boyard »
+tele2|Comment s'appelle le vieux sage de « Fort Boyard » ?|Le Père Fouras
+tele2|Que faut-il récolter dans la salle du trésor de « Fort Boyard » ?|Des boyards (pièces d'or)
+tele2|Qui a longtemps présenté « Questions pour un champion » avant Samuel Étienne ?|Julien Lepers
+tele2|Quel jeu de TF1 anime Jean-Luc Reichmann ?|« Les 12 coups de midi »
+tele2|Qui a présenté « Qui veut gagner des millions ? » en France ?|Jean-Pierre Foucault
+tele2|Dans quel jeu musical de Nagui faut-il chanter sans se tromper dans le texte ?|« N'oubliez pas les paroles »
+tele2|Quelle émission de brocante réunit des acheteurs et Sophie Davant à ses débuts ?|« Affaire conclue »
+tele2|Quel animateur a présenté « Le Bigdil » avec Bill l'extraterrestre ?|Vincent Lagaf'
+tele2|Dans quelle émission de téléréalité de 2001 Loana a-t-elle été révélée ?|« Loft Story »
+tele2|Quelles marionnettes de Canal+ se moquaient de l'actualité ?|Les Guignols (de l'info)
+tele2|Dans quel jeu achète-t-on des voyelles ?|« La Roue de la fortune »
+tele3|Qui était l'animateur de « Champs-Élysées » le samedi soir ?|Michel Drucker
+tele3|Qui animait « La Chance aux chansons » ?|Pascal Sevran
+tele3|Quel duo présentait « Les Enfants de la télé » à ses débuts ?|Arthur et Pierre Tchernia
+tele3|Quelle émission littéraire Bernard Pivot a-t-il présentée de 1975 à 1990 ?|« Apostrophes »
+tele3|Quelle émission de vulgarisation présentaient Fred et Jamy ?|« C'est pas sorcier »
+tele3|Quel jeu voyait des villes s'affronter avec des vachettes ?|« Intervilles »
+rire1|Quel humoriste a créé les Restos du cœur ?|Coluche
+rire1|Quel duo réunissait un grand et un petit gros, en noir et blanc, avec chapeaux melon ?|Laurel et Hardy
+rire1|Quel comique du muet porte une moustache, une canne et un chapeau melon ?|Charlie Chaplin (Charlot)
+rire1|Quel humoriste a joué dans « Bienvenue chez les Ch'tis » et réalisé le film ?|Dany Boon
+rire1|Quel humoriste a joué Numérobis dans « Mission Cléopâtre » ?|Jamel Debbouze
+rire1|Quel humoriste marocain faisait dire « le blond » dans un sketch ?|Gad Elmaleh
+rire1|Quel jour fait-on des blagues avec des poissons en papier ?|Le 1er avril
+rire1|Quel objet lance-t-on à la figure dans les vieux films comiques ?|Une tarte à la crème
+rire2|Quelle humoriste blonde a présenté les César en 2020 ?|Florence Foresti
+rire2|Quel trio jouait « Le Pari » et « Les Trois Frères » ?|Les Inconnus
+rire2|Quel trio de Canal+ avait Alain Chabat, Dominique Farrugia et Chantal Lauby ?|Les Nuls
+rire2|Quel humoriste a fait le sketch du « Schmilblick » ?|Coluche
+rire2|Quel humoriste a créé le journal « L'Os à moelle » ?|Pierre Dac
+rire2|Quel duo a créé Catherine et Liliane sur Canal+ ? Un seul nom suffit.|Alex Lutz ou Bruno Sanches
+rire2|Quel humoriste belge, vu dans « Dikkenek », est le roi des caméras cachées ?|François Damiens
+rire2|Quel humoriste a joué Brice de Nice ?|Jean Dujardin
+rire2|Qui disait « C'est l'histoire d'un mec » ?|Coluche
+rire2|Quel personnage jaune crie « Cassé ! » en faisant un geste de la main ?|Brice de Nice
+rire3|Quel groupe comique jouait « Les Bidasses en folie » ?|Les Charlots
+rire3|Quelle troupe anglaise a tourné « Sacré Graal ! » ?|Les Monty Python
+rire3|Quel humoriste a joué le sketch du « 22 à Asnières » ?|Fernand Raynaud
+rire3|Quel humoriste a écrit « Étonnant, non ? » pour « La Minute nécessaire de monsieur Cyclopède » ?|Pierre Desproges
+rire3|Quel maître du jeu de mots, né en Belgique, jouait le sketch « Caen » ?|Raymond Devos
+myst1|Quel mort-vivant sort de sa tombe pour manger des cerveaux ?|Le zombie
+myst1|Quelle créature poilue vivrait dans l'Himalaya ?|Le yéti
+myst1|Que casse-t-on en croyant à sept ans de malheur ?|Un miroir
+myst1|Quel animal noir porte malheur en croisant notre route, dit-on ?|Le chat
+myst1|Quel nombre fait peur le vendredi ?|13
+myst1|Sous quoi évite-t-on de passer, contre un mur ?|Une échelle
+myst1|Comment appelle-t-on les engins des extraterrestres, en trois lettres ?|OVNI
+myst1|Quelle cité engloutie serait au fond de l'océan ?|L'Atlantide
+myst1|Que faut-il renverser sur la table pour attirer le malheur ? On en jette alors par-dessus l'épaule.|Du sel
+myst2|Dans quelle zone de l'Atlantique bateaux et avions disparaîtraient-ils ?|Le triangle des Bermudes
+myst2|Dans quelle ville américaine un ovni se serait-il écrasé en 1947 ?|Roswell
+myst2|Quelle base secrète du Nevada cacherait des extraterrestres ?|La zone 51
+myst2|Quel astrologue de Salon-de-Provence écrivait des prophéties ?|Nostradamus
+myst2|Quel prisonnier mystérieux de Louis XIV avait le visage caché ?|L'homme au masque de fer
+myst2|Quel comte roumain a inspiré Dracula ?|Vlad Tepes (l'Empaleur)
+myst2|Dans quelle ancienne région une bête a-t-elle terrorisé les villages vers 1765 ?|Le Gévaudan (la Lozère)
+myst2|Quel animal géant à grands pieds hanterait les forêts américaines ?|Bigfoot (Sasquatch)
+myst2|Quelles cartes au nom d'une ville du Sud utilise-t-on pour lire l'avenir ?|Le tarot de Marseille
+myst2|Quel mot dit-on pour souhaiter bonne chance à un comédien ?|« Merde »
+myst2|Quel objet accroche-t-on à la porte pour porter chance, venu de l'écurie ?|Un fer à cheval
+myst3|Quelle couleur est interdite au théâtre, par superstition ?|Le vert
+myst3|Quel navire a été retrouvé vide et intact en 1872 dans l'Atlantique ?|La « Mary Celeste »
+myst3|Quelle aviatrice a disparu au-dessus du Pacifique en 1937 ?|Amelia Earhart
+myst3|Quel mot ne faut-il jamais dire sur un bateau, un animal à longues oreilles ?|Lapin
+myst3|Dans quel pays se trouvent les lignes géantes de Nazca ?|Le Pérou
+myst3|Quel abbé enrichi a rendu célèbre le village de Rennes-le-Château ?|Bérenger Saunière
+geo1|Quel continent est couvert de glace au pôle Sud ?|L'Antarctique
+geo1|Quelle ville est la capitale de l'Italie ?|Rome
+geo1|Quelle mer borde Nice et Marseille ?|La Méditerranée
+geo1|Dans quel pays se trouve Barcelone ?|L'Espagne
+geo2|Quelle capitale européenne est traversée par le Tage ?|Lisbonne
+geo2|Quel pays est situé juste au nord des États-Unis ?|Le Canada
+geo2|Quelle est la plus grande ville d'Australie ?|Sydney
+geo2|Quel pays a pour capitale Nairobi ?|Le Kenya
+geo2|Quelle est la plus grande île de la Méditerranée ?|La Sicile
+geo2|Quel pays d'Afrique a la forme d'une longue bande autour d'un fleuve et est entouré par le Sénégal ?|La Gambie
+geo3|Quel est le plus long fleuve d'Europe ?|La Volga
+geo3|Quel est le lac le plus profond du monde ?|Le lac Baïkal
+geo3|Quel pays a deux capitales officielles, Sucre et La Paz ?|La Bolivie
+geo3|Quelle est la capitale du Kazakhstan ?|Astana
+geo3|Entre quels deux continents se trouve le détroit de Béring ?|L'Asie et l'Amérique
+geo3|Quel est le plus grand pays d'Afrique ?|L'Algérie
+geo3|Quel est le point le plus profond des océans ?|La fosse des Mariannes
+hist1|Quel mur a coupé une capitale allemande en deux jusqu'en 1989 ?|Le mur de Berlin
+hist1|Quel roi a perdu la tête en janvier 1793 ?|Louis XVI
+hist2|Quel peuple du Nord naviguait en drakkar ?|Les Vikings
+hist2|Quelle bataille Napoléon a-t-il perdue définitivement en 1815 ?|Waterloo
+hist2|Quel président américain a été assassiné dans un théâtre ?|Abraham Lincoln
+hist2|Quel pays a offert la statue de la Liberté aux États-Unis ?|La France
+hist2|Quel impôt sur le sel existait sous l'Ancien Régime ?|La gabelle
+hist2|Quel physicien italien a dû renier ses idées devant l'Église ?|Galilée
+hist2|Quelle famille impériale russe a été renversée en 1917 ?|Les Romanov
+hist2|Quel empereur romain a fait construire un mur dans le nord de l'Angleterre ?|Hadrien
+hist3|Quel ministre de Louis XIV a développé les manufactures ?|Colbert
+hist3|Quelle dynastie a régné sur la France avant les Bourbons, avec François Ier ?|Les Valois
+hist3|Quel jour a eu lieu le massacre des protestants en août 1572 ?|La Saint-Barthélemy
+hist3|Quel conflit a opposé le Nord et le Sud des États-Unis de 1861 à 1865 ?|La guerre de Sécession
+hist3|Quelle ville a été la capitale de l'Empire romain d'Orient ?|Constantinople (Byzance, Istanbul)
+sci1|Combien de planètes compte le système solaire ?|Huit
+sci1|Quel liquide rouge circule dans nos veines ?|Le sang
+sci2|Combien d'atomes d'hydrogène y a-t-il dans une molécule d'eau ?|Deux
+sci2|Comment appelle-t-on le passage de l'état solide à l'état liquide ?|La fusion
+sci2|Quel appareil mesure les tremblements de terre ?|Le sismographe
+sci2|Quel rayon a découvert Wilhelm Röntgen ?|Les rayons X
+sci2|Quel scientifique était en fauteuil roulant et a écrit « Une brève histoire du temps » ?|Stephen Hawking
+sci2|Quelle molécule en double hélice porte nos gènes ?|L'ADN
+sci3|Quel savant polonais a placé le Soleil au centre ?|Copernic
+sci3|Quel est le métal le plus léger ?|Le lithium
+sci3|Comment appelle-t-on un nombre qui n'est divisible que par 1 et lui-même ?|Un nombre premier
+sci3|Quelle particule a une charge négative ?|L'électron
+sci3|Quelle chercheuse a obtenu deux prix Nobel dans deux sciences différentes ?|Marie Curie
+nat1|Quel animal porte une crinière et rugit ?|Le lion
+nat1|Quel animal se pend par les pieds la nuit dans les grottes ?|La chauve-souris
+nat1|Quel petit insecte bzz bzz nous réveille l'été et nous pique ?|Le moustique
+nat2|Quel mammifère passe presque toute la journée à dormir dans un eucalyptus ?|Le koala
+nat2|Quel animal des forêts perd et refait ses bois tous les ans ?|Le cerf
+nat2|Quel poisson remonte les rivières pour pondre ?|Le saumon
+nat2|Comment appelle-t-on un animal qui mange de tout ?|Omnivore
+nat2|Quel animal marin projette de l'encre pour s'enfuir ? Un exemple.|La pieuvre, la seiche ou le calamar
+nat3|Quel est le mammifère qui vit le plus longtemps ?|La baleine boréale
+nat3|Comment appelle-t-on la femelle du chameau ?|La chamelle
+nat3|Quel arbre garde des feuilles en forme d'éventail et a résisté à Hiroshima ?|Le ginkgo
+nat3|Quel mammifère est couvert d'écailles et très braconné ?|Le pangolin
+nat3|Comment s'appelle le petit du kangourou en anglais, un prénom ?|Joey
+cine1|Quel film montre un requin tueur sur une plage ?|« Les Dents de la mer »
+cine1|Quel agent secret porte le numéro 007 ?|James Bond
+cine1|Quel acteur a joué Rocky et Rambo ?|Sylvester Stallone
+cine1|Dans quel film Jean Reno et Christian Clavier voyagent-ils dans le temps ?|« Les Visiteurs »
+cine2|Quel film de Tarantino montre une mariée au sabre en jaune ?|« Kill Bill »
+cine2|Quel film français muet a reçu cinq Oscars en 2012 ?|« The Artist »
+cine2|Quel film raconte un naufragé et son ballon Wilson ?|« Seul au monde »
+cine2|Quelle actrice joue Amélie Poulain ?|Audrey Tautou
+cine2|Quel acteur joue le Joker dans le film de 2019 ?|Joaquin Phoenix
+cine2|Dans quel film Louane chante-t-elle pour des parents sourds ?|« La Famille Bélier »
+cine2|Quel film met en scène des rêves dans des rêves et une toupie ?|« Inception »
+cine3|Quel réalisateur a tourné « Les 400 Coups » ?|François Truffaut
+cine3|Quelle actrice joue Clarice dans « Le Silence des agneaux » ?|Jodie Foster
+cine3|Quel film de Fritz Lang de 1927 montre une ville futuriste ?|« Metropolis »
+cine3|Quel réalisateur a tourné « Apocalypse Now » ?|Francis Ford Coppola
+cine3|Qui a réalisé « Sur la route de Madison » et joue dedans ?|Clint Eastwood
+cine3|Quel film a gagné la Palme d'or 2023 avec Sandra Hüller ?|« Anatomie d'une chute »
+serie1|Dans quelle série trouve-t-on Rachel, Ross et Monica ?|« Friends »
+serie1|Quelle série médicale a pour héroïne Meredith ?|« Grey's Anatomy »
+serie1|Quelle série coréenne transforme des jeux d'enfants en massacre ?|« Squid Game »
+serie2|Quelle série raconte la vie de quatre New-Yorkaises, dont Carrie ?|« Sex and the City »
+serie2|Dans quelle série des zombies poursuivent-ils Rick Grimes ?|« The Walking Dead »
+serie2|Quelle série avec David Hasselhoff montre des sauveteurs en maillot rouge ?|« Alerte à Malibu »
+serie2|Comment s'appelle la voiture qui parle de « K 2000 » ?|KITT
+serie2|Quelle série raconte la reine Élisabeth II ?|« The Crown »
+serie2|Quelle est la phrase de la famille Stark dans « Game of Thrones », en anglais ou en français ?|« Winter is coming » (l'hiver vient)
+serie2|Quelle série suit la vie d'une prison de femmes et de Piper ?|« Orange Is the New Black »
+serie3|Quel est le nom de l'agence de l'agent artistique dans « Dix pour cent » ?|ASK
+serie3|Quelle série suit un parrain de la mafia du New Jersey qui consulte une psy ?|« Les Soprano »
+serie3|Quel duo du FBI enquête dans « X-Files » ?|Mulder et Scully
+serie3|Dans quelle ville se passe « The Wire » ?|Baltimore
+serie3|Quel est le vrai prénom de l'agent MacGyver ?|Angus
+zik1|Quel roi du rock avait des pattes et des costumes à franges ?|Elvis Presley
+zik1|Quel instrument joue un batteur ?|La batterie
+zik2|Quel groupe masqué français a chanté « One More Time » ?|Daft Punk
+zik2|Quel chanteur vivait dans le ranch de Neverland ?|Michael Jackson
+zik2|Quel rappeur marseillais a vendu des millions de disques et organisé « Bande organisée » ?|Jul
+zik2|Quel rappeur est né à Boulogne et se fait appeler « le Duc » ?|Booba
+zik2|Quel DJ français a joué « Titanium » avec Sia ?|David Guetta
+zik2|Quelle chanteuse a sorti « Pookie » ?|Aya Nakamura
+zik2|Quel chanteur a dit « Je suis venu te dire que je m'en vais » ?|Serge Gainsbourg
+zik3|Quel musicien est surnommé « The Boss » ?|Bruce Springsteen
+zik3|Quel groupe a joué « Paint It Black » ?|Les Rolling Stones
+zik3|Quel chanteur est mort en 1978 en touchant une applique électrique ?|Claude François
+zik3|Quel pianiste canadien est célèbre pour ses « Variations Goldberg » ?|Glenn Gould
+zik3|Quel festival de musiques a lieu chaque année à Carhaix, en Bretagne ?|Les Vieilles Charrues
+art1|Qui a peint la Joconde ?|Léonard de Vinci
+art1|Quel peintre s'est coupé l'oreille ?|Van Gogh
+art1|Quel artiste de rue anonyme peint des rats et une petite fille au ballon ?|Banksy
+art2|Quel mouvement regroupe Monet, Renoir et Pissarro ?|L'impressionnisme
+art2|Quel peintre espagnol a fondé le cubisme avec Braque ?|Picasso
+art2|Quel artiste emballait des monuments, comme le Pont-Neuf ?|Christo
+art2|Quel sculpteur a fait « Le Baiser » et « Le Penseur » ?|Rodin
+art2|Quel peintre a vécu dans les îles Marquises ?|Gauguin
+art2|Quelle femme peintre mexicaine s'est souvent peinte elle-même ?|Frida Kahlo
+art3|Quel peintre français est célèbre pour ses papiers découpés bleus ?|Matisse
+art3|Quel artiste a exposé un urinoir en 1917 ?|Marcel Duchamp
+art3|Quel sculpteur suisse a fait « L'Homme qui marche » ?|Giacometti
+art3|Quel peintre néerlandais dessinait des grilles rouges, bleues et jaunes ?|Mondrian
+art3|Dans quelle ville se trouve le musée des Offices ?|Florence
+lit1|Quel petit Gaulois boit une potion magique ?|Astérix
+lit1|Dans quel conte une fillette porte-t-elle une galette à sa mère-grand ?|« Le Petit Chaperon rouge »
+lit1|Quel enfant de conte sème des cailloux pour retrouver son chemin ?|Le Petit Poucet
+lit2|Quel écrivain a imaginé le capitaine Nemo ?|Jules Verne
+lit2|Quel poète a écrit « Le Dormeur du val » ?|Rimbaud
+lit2|Quelle autrice a écrit « L'Amant » ?|Marguerite Duras
+lit2|Quel roman de Süskind raconte un tueur au nez exceptionnel ?|« Le Parfum »
+lit2|Quel naufragé vit sur une île avec Vendredi ?|Robinson Crusoé
+lit2|Quelle baleine blanche poursuit le capitaine Achab ?|Moby Dick
+lit3|Qui a écrit « Les Raisins de la colère » ?|John Steinbeck
+lit3|Qui a écrit « Le Nom de la rose » ?|Umberto Eco
+lit3|Qui a écrit « Cent ans de solitude » ?|Gabriel García Márquez
+lit3|Quel écrivain français a reçu le Nobel en 2014 ?|Patrick Modiano
+lit3|Quelle écrivaine française a reçu le Nobel en 2022 ?|Annie Ernaux
+sport1|Dans quel sport saute-t-on dans une piscine depuis un tremplin ?|Le plongeon
+sport1|Quel sport pratique-t-on sur un tatami en kimono blanc, avec Teddy Riner ?|Le judo
+sport1|Quel tournoi de tennis se joue sur terre battue à Paris ?|Roland-Garros
+sport2|Quelle course à la voile fait le tour du monde en solitaire et sans escale ?|Le Vendée Globe
+sport2|Quel Suisse a gagné huit fois Wimbledon ?|Roger Federer
+sport2|Quel Espagnol a gagné quatorze fois Roland-Garros ?|Rafael Nadal
+sport2|Quel sport d'hiver mêle ski de fond et carabine ?|Le biathlon
+sport3|Quel est le dernier Français à avoir gagné Roland-Garros en simple, en 1983 ?|Yannick Noah
+sport3|Quelle Française a gagné Roland-Garros en 2000 ?|Mary Pierce
+sport3|Quelle Française a gagné Wimbledon en 2006 ?|Amélie Mauresmo
+sport3|Quelle navigatrice a gagné la Route du Rhum en 1990 ?|Florence Arthaud
+sport3|Comment appelle-t-on la surface où combattent les sumos ?|Le dohyō
+food1|Quel plat se compose de semoule, de légumes et de viande au Maghreb ?|Le couscous
+food1|Quel dessert glacé et flambé est entouré de meringue ?|L'omelette norvégienne
+food1|Quelle soupe marseillaise est faite de poissons ?|La bouillabaisse
+food1|Avec quel légume fait-on des frites ?|La pomme de terre
+food2|Quel fromage anglais orange trouve-t-on dans les burgers ?|Le cheddar
+food2|Quel dessert italien veut dire « crème cuite » ?|La panna cotta
+food2|Quel plat espagnol froid à la tomate se boit en été ?|Le gaspacho
+food2|Quelle pâte verte et très piquante accompagne les sushis ?|Le wasabi
+food2|Quel plat provençal mêle aubergines, courgettes et tomates ?|La ratatouille
+food2|Quel dessert porte le nom de deux sœurs, avec des pommes à l'envers ?|La tarte Tatin
+food2|Quel sandwich niçois au thon porte un nom qui veut dire « pain mouillé » ?|Le pan-bagnat
+food3|Quel fabricant de pneus donne des étoiles aux restaurants ?|Michelin
+food3|Quelle épice vient du crocus ?|Le safran
+food3|Quelle ville est célèbre pour ses andouillettes, dans l'Aube ?|Troyes
+food3|Quel chef lyonnais était surnommé « le pape de la gastronomie » ?|Paul Bocuse
+food3|Avec quel poisson fait-on traditionnellement la brandade ?|La morue
+jv1|Quel jeu fait tomber des blocs qu'il faut emboîter ?|Tetris
+jv1|Quel jeu permet de construire tout ce qu'on veut avec des cubes ?|Minecraft
+jv1|Quelle boule jaune mange des pastilles en fuyant des fantômes ?|Pac-Man
+jv1|Dans quel jeu mobile de 2016 chassait-on des monstres dans la rue ?|Pokémon GO
+jv2|Quel hérisson bleu court très vite ?|Sonic
+jv2|Quel jeu Nintendo d'île et d'animaux a cartonné pendant le confinement de 2020 ?|Animal Crossing
+jv2|Quel jeu de danse fait suivre les mouvements d'un danseur fluo ?|Just Dance
+jv2|Quel jeu fait se battre Mario, Link et Pikachu ?|Super Smash Bros.
+jv2|Quel Pokémon évolue en Raichu ?|Pikachu
+jv2|Dans quel jeu dit-on « Hadoken » ?|Street Fighter
+jv3|Quel héros sans bras ni jambes a créé le Français Michel Ancel ?|Rayman
+jv3|Dans quel jeu incarne-t-on un scientifique nommé Gordon Freeman ?|Half-Life
+jv3|Quel jeu de tir mythique de 1993 se passe sur Mars avec des démons ?|Doom
+jv3|Comment s'appellent les champignons ambulants, ennemis de Mario ?|Les Goombas
+jv3|Quel studio japonais a créé « Elden Ring » et « Dark Souls » ?|FromSoftware
+anime1|Quel monstre de Nintendo est l'ami de Sacha ?|Pikachu
+anime1|Quel héros transforme ses cheveux en or pour devenir plus fort ?|Goku (ou Végéta)
+anime2|Quel carnet tue la personne dont on écrit le nom ?|Le Death Note
+anime2|Dans quel manga Eren vit-il derrière trois murs géants ?|« L'Attaque des Titans »
+anime2|Quel manga de basket a pour héros Sakuragi, aux cheveux rouges ?|« Slam Dunk »
+anime2|Dans quel manga Gon passe-t-il un examen pour retrouver son père ?|« Hunter × Hunter »
+anime2|Comment s'appelle l'épéiste aux trois sabres de « One Piece » ?|Zoro
+anime2|Quelle héroïne blonde se bat « au nom de la Lune » ?|Sailor Moon
+anime3|Quel lycéen redevenu enfant résout des crimes avec un nœud papillon ?|Conan (« Détective Conan »)
+anime3|Quel mangaka a créé « Astro Boy » ?|Osamu Tezuka
+anime3|Quel film de 1988 montre un Néo-Tokyo et une moto rouge ?|« Akira »
+anime3|Comment s'appelle la sœur de Tanjiro, changée en démon ?|Nezuko
+anime3|Quel alchimiste a un bras en métal ?|Edward Elric (« Fullmetal Alchemist »)
+disney1|Quelle princesse a les cheveux longs de vingt mètres ?|Raiponce
+disney1|Quel poisson-clown cherche son fils ?|Marin
+disney1|Quelle voiture rouge est l'héroïne de « Cars » ?|Flash McQueen
+disney1|Quel éléphanteau vole avec ses grandes oreilles ?|Dumbo
+disney1|Que frotte Aladdin pour faire apparaître un génie bleu ?|Une lampe
+disney2|Quel film montre un vieux monsieur dans une maison à ballons ?|« Là-haut »
+disney2|Quel film montre les émotions dans la tête de Riley ?|« Vice-versa »
+disney2|Quelle famille de super-héros porte des combinaisons rouges ?|Les Indestructibles
+disney2|Quelle jeune Polynésienne part en mer avec Maui ?|Vaiana
+disney2|Quel monstre bleu à taches violettes s'attache à la petite Bouh ?|Sulli
+disney3|Comment s'appelle le caméléon de Raiponce ?|Pascal
+disney3|Quel film Pixar se passe le jour des morts au Mexique ?|« Coco »
+disney3|Comment s'appelle la baleine qui avale Geppetto ?|Monstro
+disney3|Dans quelle ville se passe « Ratatouille » ?|Paris
+disney3|Quel est le nom du renard de « Zootopie » ?|Nick Wilde
+corps1|Combien de doigts a une main ?|Cinq
+corps1|Que fait-on quand on a sommeil, la bouche grande ouverte ?|On bâille
+corps1|Quel organe bat dans la poitrine ?|Le cœur
+corps1|Que passe-t-on entre les dents pour enlever les restes ?|Du fil dentaire
+corps2|Combien de paires de côtes a en général un humain ?|12
+corps2|Quel est le muscle le plus gros du corps ?|Le grand fessier (la fesse)
+corps2|Quelle maladie donne des boutons rouges et de la fièvre, évitée par le vaccin ROR ?|La rougeole
+corps2|Quel nom porte le petit creux où était le cordon ?|Le nombril
+corps3|Quel groupe sanguin peut recevoir de tout le monde ?|AB positif (AB+)
+corps3|Combien d'os a un adulte, à peu près ?|206
+corps3|Quelle protéine rouge transporte l'oxygène ?|L'hémoglobine
+corps3|Quel sens dérangé donne le vertige, à cause de l'oreille interne ?|L'équilibre
+espace1|Quelle est l'étoile du système solaire ?|Le Soleil
+espace1|Comment appelle-t-on une personne qui voyage dans l'espace ?|Un astronaute (cosmonaute, spationaute)
+espace1|Que voit-on briller la nuit et changer de forme pendant un mois ?|La Lune
+espace2|Quel sigle de trois lettres désigne la maison des astronautes en orbite ?|ISS
+espace2|Quel phénomène cache le Soleil en plein jour ?|Une éclipse
+espace2|Quelle agence américaine envoie des fusées ?|La NASA
+espace2|Quelle constellation ressemble à une casserole ?|La Grande Ourse
+espace3|Quel télescope lancé fin 2021 a remplacé Hubble comme vedette ?|James Webb
+espace3|Quel est le plus grand volcan du système solaire, sur Mars ?|Olympus Mons
+espace3|Quel est le nom du premier satellite artificiel ?|Spoutnik
+espace3|Quel troisième homme est resté en orbite pendant qu'Armstrong marchait ?|Michael Collins
+espace3|Quelle galaxie voisine doit rencontrer la nôtre un jour ?|Andromède
+lang1|Quelle langue parle-t-on en Espagne ?|L'espagnol
+lang1|Que dit-on à quelqu'un qui éternue ?|À tes souhaits (à vos souhaits)
+lang1|Quel est le contraire de « toujours » ?|Jamais
+lang2|Quel mot se lit pareil dans les deux sens et désigne une petite embarcation ?|Kayak
+lang2|Que veut dire « week-end », mot à mot ?|Fin de semaine
+lang2|Dans quelle expression avale-t-on une bête rampante pour dire qu'on encaisse des affronts ?|Avaler des couleuvres
+lang2|Comment appelle-t-on les habitants de Monaco ?|Les Monégasques
+lang2|Que signifie « RSVP » ?|Répondez s'il vous plaît
+lang3|Quelle langue artificielle a inventée le docteur Zamenhof ?|L'espéranto
+lang3|Quel mot désigne la peur d'être sans son téléphone ?|La nomophobie
+lang3|De quelle langue viennent les mots « café », « sucre » et « algèbre » ?|L'arabe
+marque1|Quelle marque dit « Venez comme vous êtes » ?|McDonald's
+marque1|Quelle marque vend des petits personnages jaunes à tête cylindrique, à emboîter ?|Lego
+marque1|Quelle marque de baskets a trois bandes ?|Adidas
+marque2|Quelle marque dit « Think different » ?|Apple
+marque2|Quelle enseigne d'électroménager promet « le contrat de confiance » ?|Darty
+marque2|Quelle marque de piles a un lapin rose qui tape sur un tambour ?|Duracell
+marque2|Quelle marque de lessive ou nettoyant a pour mascotte un chauve musclé ?|Monsieur Propre
+marque2|Quelle barre chocolatée fait « que ça repart » ?|Mars
+marque3|Quelle marque dit « Vorsprung durch Technik » ?|Audi
+marque3|Quelle marque japonaise vendait des pianos avant des motos ?|Yamaha
+marque3|De quelle marque l'Allemand Adi Dassler est-il le fondateur ?|Adidas
+marque3|Que veut dire le sigle de l'enseigne « H&M » ?|Hennes & Mauritz
+myth1|Quel dieu lance la foudre ?|Zeus
+myth1|Quel cheval a des ailes ?|Pégase
+myth1|Quelle femme trop curieuse ouvre une boîte pleine de malheurs ?|Pandore
+myth2|Quel jeune homme est tombé amoureux de son reflet ?|Narcisse
+myth2|Qui s'est brûlé les ailes en volant trop près du Soleil ?|Icare
+myth2|Quel titan porte le ciel sur ses épaules ?|Atlas
+myth2|Quel roi changeait en or tout ce qu'il touchait ?|Midas
+myth3|Quel passeur fait traverser le Styx aux morts ?|Charon
+myth3|Quel homme pousse un rocher pour l'éternité ?|Sisyphe
+myth3|Quel musicien descend aux Enfers chercher Eurydice ?|Orphée
+tech1|Quel réseau social de photos a pour logo un appareil rose et violet ?|Instagram
+tech1|Quel appareil sert à imprimer ses documents ?|Une imprimante
+tech1|Quelle application chinoise de vidéos courtes fait danser les ados ?|TikTok
+tech2|Quel assistant vocal répond à « Dis Siri » : de quelle marque est-il ?|Apple
+tech2|Qui a présenté le premier iPhone sur scène ?|Steve Jobs
+tech2|Quel nom porte aujourd'hui le réseau Twitter ?|X
+tech2|Quelle entreprise possède Instagram et WhatsApp ?|Meta (Facebook)
+tech2|Quelle monnaie virtuelle est la plus célèbre ?|Le bitcoin
+tech3|Quel Britannique a inventé le Web ?|Tim Berners-Lee
+tech3|Quel pseudonyme porte le créateur du bitcoin ?|Satoshi Nakamoto
+tech3|Quel est le système d'exploitation libre au pingouin ?|Linux
+region1|Quelle ville est célèbre pour son festival de cinéma en mai ?|Cannes
+region1|Dans quelle région mange-t-on des crêpes et du kouign-amann ?|La Bretagne
+region2|Quelle montagne de sable domine le bassin d'Arcachon ?|La dune du Pilat
+region2|Dans quelle ville se trouve la cité médiévale restaurée par Viollet-le-Duc, dans l'Aude ?|Carcassonne
+region2|Quelle ville de l'Aveyron a un viaduc géant ?|Millau
+region2|Quelle île bretonne est chantée par Laurent Voulzy ?|Belle-Île-en-Mer
+region3|Quel est le département le moins peuplé de France métropolitaine ?|La Lozère
+region3|Quelle rivière a creusé les plus grandes gorges de Provence ?|Le Verdon
+region3|Dans quelle ville se trouve la tapisserie de la conquête de 1066 ?|Bayeux
+nostal1|Quel animal virtuel japonais fallait-il nourrir dans un œuf en plastique ?|Le Tamagotchi
+nostal1|Avec quoi rembobinait-on une cassette audio à la main ?|Un crayon (un stylo)
+nostal1|Qui présentait le « Club » du mercredi avec Ariane et Jacky ?|Dorothée
+nostal2|Quelles petites cartes rondes en carton faisait-on retourner dans la cour ?|Les pogs
+nostal2|Quel magnétoscope lisait des cassettes au format en trois lettres ?|VHS
+nostal2|Quelle peluche électronique aux grands yeux parlait sa propre langue ?|Furby
+nostal2|Quelle console portable de Nintendo est sortie en 1989 au Japon ?|La Game Boy
+nostal3|Quel bonbon en pain azyme, rempli de poudre acidulée, a une forme d'ovni ?|La soucoupe volante
+nostal3|Quel magazine de la presse jeunesse offrait des gadgets, avec le chien Pif ?|« Pif Gadget »
+nostal3|Quel monstre orange mangeait du gloubi-boulga ?|Casimir
+quot1|Que met-on dans une machine pour laver le linge ?|De la lessive
+quot1|Quel objet sonne pour nous réveiller ?|Le réveil
+quot1|Quel meuble range les vêtements ?|L'armoire (ou la commode)
+quot2|De quelle couleur est la poubelle de tri des emballages, le plus souvent en France ?|Jaune
+quot2|Quel jour change-t-on d'heure : dans la nuit du samedi au... ?|Dimanche
+quot2|Quel produit blanc fait-on mousser avec du vinaigre pour déboucher l'évier ?|Le bicarbonate (de soude)
+quot2|Quel document l'employeur donne-t-il chaque mois ?|La fiche de paie (bulletin de salaire)
+quot3|Combien de jours de congé paternité a un père en France depuis 2021 ?|28
+quot3|Quel petit livre officiel la mairie remet-elle aux mariés ?|Le livret de famille
+monde1|Quel peuple vit dans le Grand Nord et construisait des igloos ?|Les Inuits
+monde1|Dans quel pays fait-on la sieste après le déjeuner et dîne-t-on à 22 heures ?|L'Espagne
+monde1|Quel pays est célèbre pour ses poupées gigognes ?|La Russie
+monde2|Quel peuple d'Afrique de l'Est saute très haut en tenue rouge ?|Les Massaïs
+monde2|Quel peuple autochtone de Nouvelle-Zélande a inventé le haka ?|Les Maoris
+monde2|Quelle danse hawaïenne se danse avec un collier de fleurs ?|Le hula
+monde2|Comment appelle-t-on le grand marché des villes arabes ?|Le souk
+monde3|Quel peuple nomade du Sahara porte un chèche bleu ?|Les Touaregs
+monde3|Quel vêtement drapé portent les femmes indiennes ?|Le sari
+monde3|Comment appelle-t-on le tissu à carreaux des kilts ?|Le tartan
+fete1|Quelle boisson pétillante ouvre-t-on à minuit le 31 décembre ?|Le champagne
+fete1|Qui descend par la cheminée la nuit du 24 décembre ?|Le père Noël
+fete2|Quel oiseau farci mange-t-on à Noël ?|La dinde
+fete2|Quelle fête a lieu quarante jours après Noël avec des crêpes ?|La Chandeleur
+fete3|Quel jour précède le mercredi des Cendres ?|Mardi gras
+fete3|Quel personnage effrayant accompagne saint Nicolas ?|Le père Fouettard
+impro2|Quel animal a des crottes en forme de cubes ?|Le wombat
+impro2|Quel objet de poche lance-t-on lors d'un championnat du monde en Finlande ?|Un téléphone portable
+impro2|Quel animal dort debout ?|Le cheval
+impro3|Quel aliment, laissé au fond des pyramides, serait encore mangeable ?|Le miel
+impro3|Que porte-t-on sur le dos dans une course d'hommes en Finlande ?|Sa femme
 `;

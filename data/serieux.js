@@ -71,4 +71,59 @@ anime2|Dans « Dragon Ball », d'où viennent les noms de Végéta, Kakarotto et
 lit2|Quelle lettre n'apparaît jamais dans « La Disparition », un roman de 300 pages de Georges Perec ?|Le E|Le Z|Le A|Le S|C'est pourtant la plus fréquente en français.
 lit3|Qu'est-il arrivé à la romancière Agatha Christie en décembre 1926 ?|Elle a disparu onze jours|Elle a été arrêtée|Elle a gagné au loto|Elle a changé de nom|On l'a retrouvée dans un hôtel. Elle ne s'est jamais expliquée.
 food3|Quel fruit est interdit dans beaucoup d'hôtels et de métros d'Asie ?|Le durian|La mangue|Le litchi|La banane|Il sent si fort qu'il a droit à son propre panneau d'interdiction.
+nat2|De quelle forme sont les crottes du wombat ?|En cube|En étoile|En spirale|En bâton|Il en fait des petits tas sur les pierres, et les cubes ne roulent pas.
+nat2|Que font les loutres de mer avec leur caillou préféré ?|Elles le gardent dans une poche de peau|Elles le mangent|Elles l'enterrent|Elles le donnent au chef|Il leur sert à ouvrir les coquillages.
+nat3|Avec quoi goûtent les papillons ?|Avec leurs pattes|Avec leurs ailes|Avec leurs yeux|Avec leur dos|Ils se posent, et ils savent si c'est bon.
+nat2|Combien de cœurs a une pieuvre ?|Trois|Un|Deux|Huit|Et neuf cerveaux, si l'on compte ceux des bras.
+nat3|Pourquoi certaines fourmis explosent-elles ?|Pour défendre la colonie|Parce qu'elles ont trop mangé|À cause de la chaleur|Pour pondre|Elles aspergent l'ennemi d'un liquide collant.
+nat2|Que fait l'opossum quand il a très peur ?|Il fait le mort|Il chante|Il crache du feu|Il danse|Il sent même mauvais, pour être crédible.
+nat3|Quel animal a survécu à un voyage dans le vide spatial ?|Le tardigrade|Le cafard|La mouche|Le ver de terre|Il mesure moins d'un millimètre. On l'appelle aussi « ourson d'eau ».
+hist3|Que fallait-il payer pour garder, en Russie, sous Pierre le Grand ?|Sa barbe|Son chapeau|Son chien|Sa fenêtre|On recevait un jeton pour prouver qu'on avait payé.
+hist2|Que gagnait un vainqueur aux Jeux olympiques antiques, à Olympie ?|Une couronne d'olivier|Une médaille d'or|Un cheval|Une statue de chocolat|L'or est arrivé bien plus tard.
+hist3|Avec quoi les Romains lavaient-ils leurs vêtements ?|De l'urine|Du vin|Du miel|De l'huile d'olive|L'ammoniaque nettoie bien. On taxait même la collecte.
+hist2|Combien de temps la Joconde a-t-elle disparu après le vol de 1911 ?|Plus de deux ans|Deux jours|Deux semaines|Vingt ans|Le voleur l'avait gardée dans une malle, chez lui, à Paris.
+hist3|Quels animaux de zoo des Parisiens affamés ont-ils mangés pendant le siège de 1870 ?|Des éléphants|Des pandas|Des girafes blanches|Des pingouins|Castor et Pollux ont fini au menu des boucheries chic.
+hist2|Quel objet volant a transporté des lettres pendant le siège de Paris ?|Des ballons|Des cerfs-volants|Des avions|Des fusées|Les réponses revenaient par pigeon voyageur.
+hist3|Quel morceau de lui-même un capitaine anglais aurait-il montré au Parlement, avant une guerre en 1739 ?|Son oreille|Son nez|Un doigt|Une dent|Il s'appelait Jenkins. On parle depuis de la guerre de l'Oreille de Jenkins.
+geo2|Quel village autrichien a été copié à l'identique en Chine ?|Hallstatt|Salzbourg|Innsbruck|Kitzbühel|La copie a ouvert en 2012, église comprise.
+geo3|Que ne peut-on presque plus faire à Longyearbyen, tout au nord de la Norvège ?|Se faire enterrer|Se marier|Manger du poisson|Faire du vélo|Le sol gelé conserve les corps. On envoie donc les morts sur le continent.
+geo2|Qu'a de particulier le drapeau du Népal ?|Il n'est pas rectangulaire|Il est tout blanc|Il change chaque année|Il porte un animal|Il est fait de deux triangles l'un sur l'autre.
+geo3|Combien de lettres compte le nom du village gallois Llanfairpwll… en entier ?|58|28|41|99|La gare affiche tout, et personne ne le lit d'une traite.
+food2|Quelle gourmandise un enfant a-t-il inventée en oubliant son verre dehors, une nuit d'hiver ?|Le bâtonnet glacé|La crème brûlée|La barbe à papa|Le milk-shake|Frank Epperson avait 11 ans, en 1905.
+food2|Quel plat a été coupé très fin pour agacer un client, d'après la légende ?|Les chips|La raclette|Le carpaccio|Les spaghettis|Le client se plaignait de frites trop épaisses. Il a adoré.
+food3|Quel café très cher sort des crottes d'un animal ?|Le kopi luwak|Le moka|Le ristretto|Le robusta|L'animal est une civette, en Indonésie.
+corps2|Où se trouve le plus petit os du corps ?|Dans l'oreille|Dans le nez|Dans l'orteil|Dans le poignet|L'étrier mesure environ 3 millimètres.
+corps3|Que ne peut-on presque pas faire en dormant ?|Éternuer|Parler|Marcher|Rire|Le réflexe est mis en veille.
+corps2|Pourquoi a-t-on la chair de poule ?|Un reste de nos ancêtres poilus|Pour muscler la peau|Pour faire fuir les insectes|Pour respirer par la peau|Les poils dressés tenaient chaud et impressionnaient l'ennemi.
+sport2|Pourquoi le marathon mesure-t-il 42,195 kilomètres ?|À cause des Jeux de Londres de 1908|À cause d'une erreur de carte grecque|C'est la distance Paris-Versailles aller-retour|C'est un chiffre porte-bonheur|On a ajusté le parcours pour partir du château de Windsor et finir devant la loge royale.
+sport3|Combien de temps le Japonais Shizo Kanakuri a-t-il mis pour finir le marathon de 1912 ?|54 ans|3 jours|12 heures|Un mois|Il avait abandonné sans prévenir. On l'a invité à finir en 1967.
+sport2|Qu'arrive-t-il au trophée de la Coupe du monde de foot en Angleterre, en 1966 ?|Il est volé, puis retrouvé par un chien|Il fond|Il tombe dans la Tamise|Il est vendu par erreur|Le chien s'appelait Pickles.
+cine2|Dans « Le Magicien d'Oz », qui était mieux payé que les acteurs jouant les Munchkins ?|Le chien Toto|Le cuisinier du studio|Un cheval|Un perroquet|Environ 125 dollars par semaine, plus du double d'eux.
+cine2|Quelle erreur a eu lieu aux Oscars en 2017 ?|On a annoncé le mauvais film gagnant|On a perdu les statuettes|L'écran est tombé|Personne n'est venu|« La La Land » a dû rendre la place à « Moonlight ».
+cine3|Quelle marque de bonbons a refusé d'apparaître dans « E.T. » ?|M&M's|Smarties|Carambar|Haribo|Il a mangé des Reese's Pieces, et leurs ventes ont bondi.
+cine3|Avec quoi faisait-on le sang de la douche dans « Psychose » ?|Du sirop de chocolat|Du ketchup|Du vin rouge|De la peinture|Le film est en noir et blanc : personne n'a rien vu.
+zik2|Que Keith Richards a-t-il raconté avoir reniflé ?|Les cendres de son père|Du poivre|Du sable de la Lune|De la farine|Il l'a dit en 2007, puis a nuancé l'histoire.
+zik3|Pourquoi Van Halen exigeait-il des M&M's sans les marron ?|Pour vérifier qu'on lisait le contrat|Par allergie|Par superstition|Pour un pari|S'il y en avait, le groupe contrôlait toute la scène.
+tech2|Qu'a-t-on trouvé dans un ordinateur en panne en 1947, à Harvard ?|Un papillon de nuit|Une souris|Un sandwich|Une bague|Il est collé dans le cahier avec la mention « premier vrai bug ».
+tech3|Quel animal a pris un selfie devenu une affaire de justice ?|Un macaque|Un chat|Un perroquet|Un kangourou|Une association voulait que le singe touche les droits.
+marque2|Que vendait Lamborghini avant les voitures de sport ?|Des tracteurs|Des bateaux|Des machines à coudre|Des vélos|Le fondateur trouvait que sa Ferrari avait un mauvais embrayage.
+marque2|Que vendait Samsung à ses débuts, en 1938 ?|Des nouilles et du poisson séché|Des radios|Des montres|Des voitures|C'était une petite boutique, en Corée.
+marque3|Qu'est-ce qui a donné l'idée du Velcro ?|Des graines accrochées à un chien|Une toile d'araignée|Un pull qui gratte|Une ventouse de pieuvre|Georges de Mestral les a regardées au microscope.
+espace3|Qu'a-t-on oublié ou laissé sur la Lune, parmi d'autres choses ?|Des sacs de déjections|Un vélo|Un piano|Une télévision couleur|Il y en a 96, et des savants aimeraient les étudier.
+espace2|Qu'est-ce qu'un astronaute a caché dans sa poche en 1965 ?|Un sandwich au corned-beef|Un chaton|Un harmonica en or|Une bière|Les miettes volaient partout. La NASA n'a pas ri.
+quot2|À quoi servait d'abord la Listerine, le bain de bouche ?|À désinfecter en chirurgie|À nettoyer les vitres|À parfumer les chevaux|À teindre les tissus|On l'a même vendue pour laver le sol.
+monde2|Où peut-on voir une course de femmes portées sur le dos de leur mari ?|En Finlande|En Écosse|Au Pérou|En Australie|Le premier prix est le poids de la femme en bière.
+monde3|Que se passe-t-il à Lopburi, en Thaïlande, une fois par an ?|Un grand buffet pour les singes|Une course de tortues|Une bataille de fromages|Un concours de barbes|Des tonnes de fruits sont servies aux macaques.
+polar2|Pourquoi l'Américain McArthur Wheeler s'est-il mis du citron sur le visage avant un braquage ?|Il se croyait invisible aux caméras|Pour bronzer|Pour pleurer|Pour sentir bon|Il a été arrêté le jour même.
+polar3|Quel objet a permis d'attraper le tueur BTK aux États-Unis ?|Une disquette|Un parapluie|Une fausse dent|Une bague|Il avait demandé à la police si on pouvait le retrouver avec. Elle a dit non.
+amour2|Au Japon, qui offre du chocolat le 14 février ?|Les femmes aux hommes|Les hommes aux femmes|Les parents aux enfants|Les patrons aux employés|Les hommes rendent la politesse le 14 mars.
+auto2|À quelle vitesse roulait le premier conducteur condamné pour excès de vitesse, en 1896 ?|13 km/h|45 km/h|80 km/h|110 km/h|La limite était de 3 km/h. Un policier à vélo l'a rattrapé.
+jeux2|Qu'a fait une version de Monopoly pendant la guerre ?|Elle a aidé des prisonniers à s'évader|Elle a servi de papier à cigarettes|Elle a été interdite partout|Elle a payé des soldats|Les Britanniques y cachaient cartes, limes et boussoles.
+myst2|Quel jour porte malheur en Grèce et en Espagne ?|Le mardi 13|Le lundi 7|Le samedi 17|Le jeudi 4|En Italie, on se méfie plutôt du vendredi 17.
+myst3|Pourquoi manque-t-il souvent un 4e étage dans les immeubles chinois ?|Le mot ressemble à « mort »|C'est trop haut|C'est réservé aux dieux|Pour payer moins d'impôts|À l'oral, « quatre » et « mort » sont presque pareils.
+rire2|Où organise-t-on un championnat du monde de grimaces ?|En Angleterre|Au Brésil|En Chine|Au Maroc|À Egremont, la tête passée dans un collier de cheval.
+celeb2|Que Nicolas Cage a-t-il dû rendre à la Mongolie ?|Un crâne de dinosaure|Un cheval|Une épée|Un château|Il l'avait acheté aux enchères sans savoir qu'il était volé.
+lit2|Que faisait Victor Hugo pour s'obliger à écrire, d'après sa femme ?|Il enfermait ses vêtements|Il s'attachait à sa chaise|Il jeûnait|Il se rasait la moitié de la tête|Sans habits, il ne pouvait pas sortir. Il s'était acheté un gros châle.
+heros2|De quelle couleur était Hulk dans son tout premier numéro ?|Gris|Vert|Rouge|Bleu|L'imprimeur n'arrivait pas à garder un gris régulier.
+swars2|Avec quoi a-t-on fait le bruit des tirs de laser dans « Star Wars » ?|Un câble de pylône frappé|Un sèche-cheveux|Un chat|Une cocotte-minute|Le créateur du son l'a trouvé pendant une randonnée.
 `;

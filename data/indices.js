@@ -77,4 +77,108 @@ fete|Le sapin de Noël|Je suis originaire des forêts froides|Une chanson m'appe
 monde|L'Inde|Mon hymne a été écrit par Tagore|Les échecs seraient nés chez moi|J'ai une roue sur mon drapeau|Je suis le pays le plus peuplé du monde|On visite chez moi le Taj Mahal
 cine|Charlie Chaplin|Je suis né à Londres|J'ai fondé un studio avec trois amis, United Artists|J'ai mangé une chaussure au cinéma|J'ai joué un dictateur moustachu|Mon personnage s'appelle Charlot
 tech|YouTube|Ma première vidéo a été tournée dans un zoo|Je suis né en 2005|J'appartiens à Google|Mon logo est un triangle dans un rectangle rouge|On regarde des vidéos sur moi
+hist|Jules César|Des pirates m'ont capturé|J'ai changé le calendrier|J'ai franchi le Rubicon|J'ai battu Vercingétorix|J'ai été poignardé aux ides de mars
+hist|Louis XIV|J'ai été roi avant mes cinq ans|J'adorais danser le ballet|Molière a joué pour moi|J'ai fait construire Versailles|On m'appelle le Roi-Soleil
+hist|Christophe Colomb|Je suis né à Gênes|La reine d'Espagne a payé mon voyage|J'avais trois bateaux|Je croyais arriver aux Indes|J'ai traversé l'Atlantique en 1492
+hist|Vercingétorix|Je suis arverne|Mon nom veut dire « grand roi des guerriers »|J'ai gagné à Gergovie|J'ai perdu à Alésia|J'ai jeté mes armes aux pieds de César
+hist|Winston Churchill|J'ai reçu le Nobel de littérature|Je peignais pendant mes vacances|J'étais rarement sans cigare|Je faisais le V de la victoire|J'ai dirigé le Royaume-Uni contre Hitler
+hist|Élisabeth II|J'ai appris la mécanique pendant la guerre|J'adorais les corgis|J'ai fêté 70 ans de règne|J'ai eu quatre enfants, dont Charles|J'ai été reine d'Angleterre
+hist|Martin Luther King|Je suis né à Atlanta|J'étais pasteur|J'ai reçu le prix Nobel de la paix|J'ai été tué à Memphis en 1968|J'ai fait un rêve
+hist|Vincent Van Gogh|J'ai voulu être pasteur|J'écrivais à mon frère Théo|J'ai vécu à Arles|J'ai peint des tournesols|Je me suis coupé l'oreille
+hist|Pablo Picasso|Mon nom complet est interminable|J'ai été ami avec Braque|J'ai eu une période bleue|J'ai peint « Guernica »|Je suis le peintre du cubisme
+hist|Albert Einstein|J'ai travaillé dans un bureau de brevets|Je jouais du violon|J'ai fui l'Allemagne nazie|Je tire la langue sur une photo|E = mc², c'est moi
+zik|Elvis Presley|J'avais un frère jumeau mort à la naissance|Je suis né dans le Mississippi|J'habitais Graceland|Je bougeais beaucoup le bassin|On m'appelle le King
+zik|Michael Jackson|J'ai grandi à Gary, dans l'Indiana|J'ai débuté avec mes frères|J'avais un singe nommé Bubbles|Je portais un seul gant blanc|J'ai chanté « Thriller »
+zik|Madonna|J'ai vendu des beignets à New York|J'ai joué Evita au cinéma|J'ai porté un corset à seins pointus|Je chante « Like a Virgin »|On m'appelle la reine de la pop
+zik|Jean-Jacques Goldman|J'ai travaillé dans un magasin de sport|J'ai fait partie du groupe Tai Phong|J'ai écrit pour Céline Dion|Je ne me montre presque plus|Je chante « Je te donne »
+zik|Aya Nakamura|Je suis née à Bamako|J'ai grandi à Aulnay-sous-Bois|Mon nom de scène vient de la série « Heroes »|J'ai chanté devant l'Académie française en 2024|Je chante « Djadja »
+zik|Les Beatles|Nous avons joué à Hambourg|Notre premier batteur s'appelait Pete Best|Nous avons traversé un passage piéton|Nous venons de Liverpool|Nous sommes John, Paul, George et Ringo
+zik|ABBA|Notre nom est fait de nos initiales|Il y avait deux couples parmi nous|Nous avons gagné l'Eurovision en 1974|Nous sommes suédois|Nous chantons « Mamma Mia »
+zik|La guitare|On m'accorde souvent en mi, la, ré, sol, si, mi|Je peux être sèche|On me gratte|J'ai six cordes|Je suis l'instrument de Jimi Hendrix
+cine|Omar Sy|Je suis né à Trappes|J'ai débuté à la radio|J'ai fait équipe avec Fred|J'ai joué dans « Lupin »|J'ai joué dans « Intouchables »
+cine|Tom Cruise|J'ai voulu devenir prêtre|Je suis scientologue|Je fais mes cascades moi-même|J'ai été pilote dans « Top Gun »|Je suis Ethan Hunt dans « Mission impossible »
+cine|Brigitte Bardot|J'ai voulu être danseuse|J'ai chanté avec Gainsbourg|J'ai rendu célèbre Saint-Tropez|J'ai défendu les bébés phoques|On m'appelle par mes initiales, B.B.
+cine|Jean Dujardin|J'ai été serrurier|J'ai été surfeur au cinéma|J'ai formé un couple célèbre à la télé|J'ai reçu un Oscar pour « The Artist »|Je suis OSS 117
+cine|Titanic|Je suis un film de plus de trois heures|Ma musique est de James Horner|J'ai reçu onze Oscars|Mon histoire finit mal pour Jack|Mon bateau heurte un iceberg
+cine|E.T.|J'aime les bonbons|Je bois de la bière en cachette|Je me cache parmi les peluches|Mon doigt s'allume|Je veux téléphoner maison
+serie|Bob l'éponge|Je suis né en 1999 à la télé|J'ai un escargot qui miaule|Je travaille au Crabe croustillant|J'habite un ananas|Je suis jaune et carré
+serie|Columbo|Je viens de Los Angeles|J'ai un chien sans vrai nom|Je conduis une vieille Peugeot|Je parle toujours de ma femme|Je porte un imperméable froissé
+lit|Tintin|Je suis né en 1929|J'habite au 26, rue du Labrador|Je suis reporter|Mon ami jure beaucoup et boit|Mon chien s'appelle Milou
+lit|Le Petit Prince|J'ai trois volcans|Je demande qu'on me dessine un mouton|J'ai apprivoisé un renard|J'aime une rose|Mon auteur est Saint-Exupéry
+lit|Pinocchio|Mon histoire est italienne|Mon père est pauvre et menuisier|Un grillon me conseille|J'ai été avalé par un monstre marin|Mon nez s'allonge
+lit|Dracula|Mon auteur est irlandais|Je dors dans une caisse de terre|Je vis en Transylvanie|Je déteste l'ail|Je bois du sang
+nat|L'abeille|Je danse pour donner une direction|J'ai cinq yeux|Je vis avec des milliers de sœurs|Je meurs souvent après avoir piqué|Je fais du miel
+nat|La girafe|Mon cœur pèse environ dix kilos|Je dors très peu|J'ai la langue presque noire|J'ai sept vertèbres dans le cou, comme vous|Je suis l'animal le plus haut
+nat|Le kangourou|Je ne sais pas bien marcher en arrière|Mes petits naissent gros comme un haricot|Je figure sur des armoiries|Je vis en Australie|J'ai une poche sur le ventre
+nat|Le requin|Je n'ai pas d'os|Mes dents repoussent toute ma vie|Je suis plus vieux que les dinosaures|Je sens le sang de loin|J'ai fait peur dans « Les Dents de la mer »
+nat|Le hérisson|Je suis souvent plein de puces|Je dors tout l'hiver|Il ne faut pas me donner de lait|Je me roule en boule|J'ai des piquants
+nat|La coccinelle|J'ai un nom de voiture|Je sens mauvais quand j'ai peur|Je mange des pucerons|On me demande s'il fera beau|Je suis rouge à points noirs
+nat|Le caméléon|Mes yeux bougent chacun de leur côté|Je vis surtout à Madagascar|Ma langue est très longue|Je marche au ralenti|Je change de couleur
+geo|L'Australie|Mon premier peuple est là depuis au moins 50 000 ans|Ma capitale n'est pas ma plus grande ville|Je suis entourée d'eau|J'ai une grande barrière de corail|J'ai des koalas
+geo|Venise|Je suis bâtie sur des pieux de bois|Je donne un prix en forme de lion|Je m'enfonce peu à peu|Mon carnaval est célèbre|On s'y promène en gondole
+geo|Londres|J'ai brûlé en 1666|J'ai le plus ancien métro du monde|Je suis traversée par la Tamise|Mes bus sont rouges|J'ai Big Ben
+geo|Le Brésil|Je suis le premier producteur de café|J'ai changé de capitale en 1960|On y parle portugais|J'ai un très grand Christ|J'ai le carnaval de Rio
+geo|L'Égypte|J'ai nationalisé un canal en 1956|Je touche deux mers|Mon fleuve inondait tout chaque année|J'ai eu des pharaons|J'ai des pyramides
+geo|Le Mexique|Ma capitale est bâtie sur un ancien lac|J'ai un aigle et un serpent sur mon drapeau|Je fête les morts en couleurs|Je suis le pays des Aztèques|J'ai la tequila et les tacos
+region|Marseille|J'ai été fondée par des Grecs|J'ai un château qui a servi de prison|J'ai donné son nom à un hymne|J'ai un savon à mon nom|J'ai la Bonne Mère
+region|Le Louvre|J'ai été une forteresse|J'ai été un palais de rois|On m'a volé des bijoux en 2025|J'ai une pyramide de verre|La Joconde m'habite
+region|La Corse|J'ai une tête sur mon drapeau|J'ai été génoise|On m'appelle l'île de Beauté|Napoléon y est né|Ma ville principale est Ajaccio
+sport|Le Tour de France|Je suis né pour vendre un journal|J'ai commencé en 1903|J'ai un maillot à pois|Je finis souvent sur les Champs-Élysées|Je me gagne à vélo
+sport|Roland-Garros|Je porte le nom d'un aviateur|J'ai lieu au printemps|J'ai quatre noms de mousquetaires dans mes allées|Rafael Nadal m'a gagné quatorze fois|Je me joue sur terre battue
+sport|Rafael Nadal|Je viens de Majorque|J'aligne mes bouteilles|J'écris de la main droite, mais je joue de la gauche|On m'appelle le roi de la terre battue|J'ai gagné quatorze fois Roland-Garros
+sport|Mohamed Ali|J'ai changé de nom en 1964|J'ai refusé d'aller au Viêtnam|J'ai allumé la flamme d'Atlanta|Je volais comme un papillon|J'étais boxeur
+foot|Kylian Mbappé|J'ai grandi à Bondy|Ma mère a joué au handball|J'ai gagné le mondial à 19 ans|J'ai joué à Monaco puis à Paris|Je suis passé au Real Madrid en 2024
+foot|Lionel Messi|Je viens de Rosario|J'ai eu un traitement pour grandir|On a signé mon premier contrat sur une serviette|J'ai huit Ballons d'or|Je suis l'Argentin du Barça
+foot|Cristiano Ronaldo|Je suis né à Madère|J'ai un prénom de président américain|J'ai cinq Ballons d'or|Je crie « Siuuu » quand je marque|Je suis portugais et porte le numéro 7
+foot|Le carton rouge|Je suis né grâce à un feu de circulation|J'ai débuté à la Coupe du monde 1970|Zidane m'a reçu en finale|J'ai un petit frère jaune|Je veux dire : expulsé
+food|Le camembert|Je suis né en Normandie|Je voyage dans une boîte en bois|On raconte que Marie Harel m'a inventé|Je sens fort|Je suis un fromage rond à croûte blanche
+food|La pizza|On me jette en l'air|Une reine m'a donné un prénom|Je viens de Naples|On me livre en scooter|Je suis ronde et on me coupe en parts
+food|Le café|Une chèvre m'aurait découvert|Je viens d'Éthiopie|Je suis un grain qu'on torréfie|J'empêche de dormir|On me boit en petite tasse, avec ou sans sucre
+food|Le miel|Je ne me périme presque jamais|On en a trouvé dans des tombes égyptiennes|Je suis liquide ou cristallisé|J'adoucis la gorge|Des abeilles me fabriquent
+food|La banane|Je suis un peu radioactive|Je pousse la pointe vers le haut|On me cueille verte|J'ai la peau jaune|On glisse dessus dans les dessins animés
+sci|Le microscope|J'ai rendu célèbre un marchand de tissus hollandais|J'ai plusieurs lentilles|Je peux être électronique|On met une lamelle sous moi|Je montre ce qui est tout petit
+sci|L'oxygène|Mon numéro est le 8|Je suis produit par les plantes|Je fais rouiller le fer|Je représente environ 21 % de l'air|On me respire
+espace|Le Soleil|J'ai environ 4,6 milliards d'années|Je suis surtout fait d'hydrogène|Ma lumière met huit minutes à vous atteindre|Je suis une étoile|Je me lève à l'est
+espace|Neil Armstrong|J'ai mon permis de pilote depuis mes 16 ans|J'ai été ingénieur et professeur|J'ai laissé Collins en orbite|J'étais avec Buzz Aldrin|J'ai marché sur la Lune le premier
+espace|Thomas Pesquet|Je suis né à Rouen|J'ai été pilote de ligne|Je joue du saxophone|J'ai photographié la Terre de là-haut|Je suis le spationaute français le plus connu
+tech|Internet|J'ai eu un ancêtre militaire, Arpanet|Mon « www » est né au CERN|J'ai fait du bruit avec un modem|Je passe par la fibre|On y surfe
+tech|Wikipédia|Je suis née en 2001|Je ne montre pas de publicité|Tout le monde peut m'écrire|Je demande parfois des dons|Je suis une encyclopédie en ligne
+quot|La brosse à dents|Napoléon m'utilisait déjà|Il faut me changer tous les trois mois|Je peux être électrique|J'ai des poils|On me met du dentifrice
+quot|Le lit|On passe un tiers de sa vie avec moi|Je peux être superposé|J'ai une tête mais pas de bouche|On me fait le matin|On dort dessus
+quot|Le miroir|Je porte malheur sept ans|Je parle à une reine de conte|Je peux être déformant|Je montre tout à l'envers|On se regarde dedans
+quot|L'escalier|Je peux être en colimaçon|On m'attrape par la rampe|J'ai des marches|Je peux être roulant|On me prend quand l'ascenseur est en panne
+nostal|Casimir|Je suis né en 1974|J'habite une île|J'ai un cousin nommé Hippolyte|Je mange du gloubi-boulga|Je suis un monstre orange
+nostal|Le Tamagotchi|Je viens du Japon|Les écoles m'ont interdit|Je bipe quand j'ai faim|Je tiens sur un porte-clés|Je suis un animal virtuel
+jv|Lara Croft|Je suis née en 1996|Je suis anglaise et riche|Angelina Jolie m'a jouée|Je fouille des tombeaux|Je suis l'héroïne de « Tomb Raider »
+jv|Pac-Man|On dit qu'une pizza m'a inspiré|Je viens du Japon|Je tourne dans un labyrinthe|Quatre fantômes me poursuivent|Je suis une boule jaune qui mange
+jv|Sonic|Je suis né en 1991|Je suis la mascotte de Sega|Mon ennemi est le docteur Robotnik|J'amasse des anneaux|Je suis un hérisson bleu
+disney|Mickey|Mon créateur m'a d'abord prêté sa voix|J'ai conduit un bateau à vapeur|J'ai un chien et un ami chien|Je porte des gants blancs|Je suis une souris à grandes oreilles
+disney|Cendrillon|Mon père s'est remarié|Des souris m'aident|Je dois rentrer à minuit|Ma marraine est une fée|J'ai perdu ma pantoufle
+disney|Donald Duck|Je suis né en 1934|J'ai trois neveux|Mon oncle est très riche|Je me fâche tout le temps|Je suis un canard en costume de marin
+swars|Yoda|J'ai vécu 900 ans|Je suis mort sur Dagobah|Je parle à l'envers|J'ai formé Luke|Je suis un petit maître vert
+swars|R2-D2|J'étais joué par un tout petit acteur|J'ai porté un message de Leia|Je roule|Je parle en bips|Mon ami doré s'appelle C-3PO
+heros|Batman|Je suis né en 1939|Mes parents ont été tués devant moi|J'habite un manoir|Mon majordome s'appelle Alfred|Je me déguise en chauve-souris
+heros|Spider-Man|J'habite le Queens|Je vends des photos à un journal|Ma tante s'appelle May|Une bestiole m'a piqué|Je lance des toiles
+heros|Superman|J'ai grandi dans une ferme|Je suis journaliste|Je viens d'une autre planète|La kryptonite me rend faible|J'ai un S sur la poitrine
+fanta|Gandalf|Je fume la pipe|Mon cheval s'appelle Gripoil|J'ai affronté un démon sur un pont|Je suis d'abord gris, puis blanc|Je suis le magicien du « Seigneur des anneaux »
+fanta|Hermione Granger|Mes parents sont dentistes|J'ai un chat nommé Pattenrond|J'ai remonté le temps pour suivre plus de cours|Je lève toujours la main|Mes amis sont Harry et Ron
+auto|La Coccinelle|Je suis née en Allemagne|Mon moteur est à l'arrière|J'ai été fabriquée jusqu'en 2003 au Mexique|J'ai été la vedette d'un film Disney|J'ai un nom d'insecte
+auto|L'avion|Clément Ader m'a rêvé en chauve-souris|Les frères Wright m'ont fait décoller|J'ai deux ailes|On y mange des plateaux-repas|J'atterris à l'aéroport
+auto|Le TGV|J'ai été orange|J'ai roulé à plus de 570 km/h|Je relie Paris et Lyon depuis 1981|J'ai un bar au milieu|Je suis un train très rapide
+polar|Hercule Poirot|J'ai pris ma retraite pour cultiver des courges|Je suis belge|Je parle de mes petites cellules grises|Je soigne ma moustache|Agatha Christie m'a inventé
+polar|Arsène Lupin|Je suis né en 1905|Mon auteur est Maurice Leblanc|On dit que j'ai un trésor à Étretat|Je laisse ma carte de visite|Je suis un gentleman cambrioleur
+voyage|La statue de la Liberté|J'ai une petite sœur à Paris|Mon squelette est de Gustave Eiffel|J'ai voyagé en 214 caisses|Je suis un cadeau de la France|Je lève une torche à New York
+voyage|Le Colisée|J'ai servi de carrière de pierres|On raconte qu'on y faisait des batailles navales|J'avais 80 entrées|Des gladiateurs s'y battaient|Je suis l'arène de Rome
+voyage|La tour de Pise|J'ai mis presque deux siècles à être finie|Je suis un clocher|Des ingénieurs m'ont redressée un peu|On fait semblant de me soutenir en photo|Je penche
+amour|Cupidon|Les Grecs m'appellent Éros|Ma mère est Vénus|J'ai des ailes|On me voit beaucoup en février|Je tire des flèches
+fete|Le muguet|Je suis toxique|J'ai des clochettes|Je sens bon|On me vend dans la rue|On m'offre le 1er mai
+fete|La citrouille|J'ai été un navet dans la légende|On fait de la soupe avec moi|Je deviens carrosse|On me creuse des yeux|Je suis la vedette d'Halloween
+jeux|Le Monopoly|Je suis né contre les propriétaires|On me triche souvent|J'ai une prison|On y passe par la case départ|J'ai la rue de la Paix
+jeux|Le joker|Je ne suis pas né en France|Je suis souvent en double|Je peux remplacer les autres|Batman connaît mon nom|Je suis une carte
+corps|Le nez|Je peux être aquilin|Je suis relié à la gorge|Cyrano en avait un très grand|Je coule quand il fait froid|Je suis au milieu de la figure
+corps|Le cerveau|Je ne ressens pas la douleur|Je pèse environ 1,4 kilo|J'ai deux hémisphères|Je consomme beaucoup de sucre|Je suis dans le crâne
+myst|Le chat noir|J'ai été un cabaret de Montmartre|Une nouvelle d'Edgar Poe porte mon nom|Les Anglais disent que je porte chance|Je suis l'ami des sorcières|Il ne faut pas que je croise votre route
+myst|Le yéti|Je vis dans l'Himalaya|Tintin m'a rencontré|On a surtout trouvé mes traces de pas|Mon cousin américain est Bigfoot|On m'appelle l'abominable homme des neiges
+marque|McDonald's|Mes fondateurs étaient deux frères|Un vendeur de machines à milk-shake m'a fait grandir|J'ai un clown|Mon logo est un grand M|Je vends des Big Mac
+marque|IKEA|Je suis né en 1943|Mes premières lettres sont celles de mon créateur|Mes couleurs sont bleu et jaune|J'ai aussi des boulettes|Il manque toujours une vis dans mes cartons
 `;

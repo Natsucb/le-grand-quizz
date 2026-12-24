@@ -148,4 +148,98 @@ region|Il existe des crocodiles ou caïmans à l'état sauvage en France.|V|Des 
 food|Le couscous est inscrit au patrimoine immatériel de l'UNESCO.|V|Depuis 2020, à la demande commune de l'Algérie, du Maroc, de la Mauritanie et de la Tunisie.
 tech|Le premier programme informatique publié est attribué à une femme.|V|Ada Lovelace, en 1843.
 sport|Raymond Poulidor n'a jamais porté le maillot jaune du Tour de France.|V|Malgré huit podiums à Paris.
+nat|Un crocodile ne peut pas tirer la langue.|V|Elle est attachée au fond de sa gueule.
+nat|Le cœur d'une baleine bleue pèse à peu près le poids d'une petite moto.|V|Autour de 180 kilos.
+nat|Les taureaux foncent parce qu'ils voient rouge.|F|Ils distinguent mal le rouge. C'est le mouvement de la cape qui les excite.
+nat|Les araignées sont des insectes.|F|Ce sont des arachnides : huit pattes, pas d'ailes.
+nat|Les dauphins sont des poissons.|F|Ce sont des mammifères.
+nat|Certaines tortues peuvent respirer par leur derrière.|V|Sous l'eau, elles absorbent un peu d'oxygène par le cloaque.
+nat|Les girafes n'ont pas de cordes vocales et sont muettes.|F|Elles en ont et peuvent souffler, grogner ou bourdonner.
+nat|Un ours polaire a la peau noire.|V|Ses poils sont transparents et paraissent blancs.
+nat|Le bambou est un arbre.|F|C'est une herbe géante.
+nat|L'ananas pousse sur un arbre.|F|Il pousse près du sol, au milieu d'une plante basse.
+corps|Les cheveux et les ongles continuent de pousser après la mort.|F|C'est la peau qui se rétracte et donne cette impression.
+corps|Se raser fait repousser les poils plus épais.|F|Ils semblent plus durs parce que leur bout est coupé net.
+corps|Il faut attendre trois heures après manger pour se baigner, sinon on coule.|F|Rien ne le prouve. Le vrai danger est d'entrer trop vite dans l'eau froide.
+corps|L'estomac produit un acide capable d'attaquer le métal.|V|L'acide chlorhydrique. Une paroi de mucus nous protège.
+corps|On peut attraper un rhume juste parce qu'on a froid.|F|Il faut un virus.
+food|La tomate est un fruit, pour les botanistes.|V|Comme la courgette et le concombre.
+food|Le chocolat est dangereux pour les chiens.|V|La théobromine est toxique pour eux.
+food|Le sushi désigne d'abord le riz vinaigré, pas le poisson.|V|Le poisson cru seul s'appelle le sashimi.
+food|Les frites sont nées à Francfort.|F|Paris et la Belgique se disputent leur invention.
+food|Le Coca-Cola a été inventé par un pharmacien.|V|John Pemberton, à Atlanta, en 1886.
+food|L'alcool s'évapore entièrement dès qu'on flambe un plat.|F|Il en reste une bonne partie.
+food|La vanille vient d'une orchidée.|V|C'est la gousse d'une orchidée grimpante.
+geo|La Russie touche la Norvège.|V|Sur près de 200 kilomètres, tout au nord.
+geo|Le Groenland appartient au Danemark.|V|C'est un territoire autonome du royaume.
+geo|L'Australie est plus large que la Lune.|V|Environ 4 000 kilomètres contre 3 474.
+geo|Il neige parfois dans le Sahara.|V|Notamment à Aïn Sefra, en Algérie.
+geo|New York est la capitale des États-Unis.|F|C'est Washington.
+geo|Monaco est plus petit que Central Park, à New York.|V|Environ 2 km² contre 3,4.
+geo|La mer Morte est un lac.|V|Un lac très salé, sans sortie vers l'océan.
+hist|En France, la guillotine a servi pour la dernière fois en 1977.|V|À Marseille.
+hist|Le Titanic a coulé pendant son premier voyage.|V|En avril 1912.
+sci|Le son se propage dans le vide de l'espace.|F|Il lui faut de l'air, de l'eau ou une matière.
+sci|Le verre est fabriqué à partir de sable.|V|Fondu à très haute température.
+espace|On voit toujours la même face de la Lune depuis la Terre.|V|Elle tourne sur elle-même au même rythme qu'autour de nous.
+espace|Il fait nuit en permanence sur la face cachée de la Lune.|F|Elle reçoit autant de soleil que l'autre.
+espace|Le Soleil est une planète.|F|C'est une étoile.
+espace|Saturne est la seule planète à avoir des anneaux.|F|Jupiter, Uranus et Neptune en ont aussi, bien plus discrets.
+sport|Un match de tennis à Wimbledon a duré plus de onze heures.|V|Isner contre Mahut, en 2010, sur trois jours.
+sport|Le ballon de rugby a été d'abord fait avec une vessie de porc.|V|D'où sa forme ovale.
+sport|Le Brésil a gagné la Coupe du monde 2014, chez lui.|F|Il a perdu 7 à 1 en demi-finale contre l'Allemagne.
+sport|Le golf a déjà été pratiqué sur la Lune.|V|Par Alan Shepard, en 1971.
+sport|Usain Bolt a été battu à la régulière par un guépard sur 100 mètres.|F|La course n'a jamais eu lieu, mais le guépard gagnerait largement.
+sport|Au judo, la ceinture blanche est au-dessus de la noire.|F|La blanche est celle des débutants.
+marque|La marque Haribo tire son nom de son fondateur et de sa ville.|V|Hans Riegel, Bonn.
+marque|Adidas et Puma ont été fondées par deux frères fâchés.|V|Adolf et Rudolf Dassler.
+marque|Volvo veut dire « je roule » en latin.|V|Exactement.
+marque|IKEA est une marque danoise.|F|Elle est suédoise.
+marque|Le logo d'Apple a une bouchée pour rendre hommage à Alan Turing.|F|Son créateur dit que c'est pour qu'on ne la prenne pas pour une cerise.
+cine|Le cri de Chewbacca a été fabriqué avec des cris d'ours.|V|Mêlés à ceux d'autres animaux, comme le morse et le lion.
+cine|Tom Hanks a joué Forrest Gump.|V|Et il a reçu l'Oscar.
+cine|Louis de Funès a joué dans « Le Père Noël est une ordure ».|F|C'est la bande du Splendid.
+cine|« Bienvenue chez les Ch'tis » a dépassé 20 millions d'entrées en France.|V|En 2008.
+serie|Les acteurs de « Friends » ont fini par gagner un million de dollars par épisode.|V|Chacun, dans les dernières saisons.
+zik|Les Beatles étaient cinq sur leurs grands succès.|F|John, Paul, George et Ringo : quatre.
+zik|Beethoven a composé alors qu'il était sourd.|V|Dont sa Neuvième Symphonie.
+zik|La mélodie de « Joyeux anniversaire » a rapporté des droits d'auteur jusqu'en 2016.|V|Un éditeur les réclamait aux États-Unis.
+zik|Johnny Hallyday était belge de naissance.|F|Il est né à Paris. Son père était belge.
+zik|Stromae est un verlan de « maestro ».|V|Les syllabes sont inversées.
+disney|Mickey s'appelait d'abord Mortimer.|V|La femme de Walt Disney aurait préféré « Mickey ».
+disney|Dans « Le Roi lion », Scar est le frère de Mufasa.|V|C'est donc l'oncle de Simba.
+disney|Pinocchio est un conte français.|F|Il est italien, écrit par Collodi.
+lang|« Hippopotame » veut dire « cheval du fleuve ».|V|En grec ancien.
+lang|« Robot » vient d'un mot tchèque.|V|Il signifie « corvée ».
+lang|Le chinois mandarin est la langue qui a le plus de personnes l'ayant pour langue maternelle.|V|Plus de 900 millions.
+tech|Le premier e-mail a été envoyé dans les années 70.|V|En 1971, par Ray Tomlinson.
+tech|Le Bluetooth porte le nom d'un roi viking.|V|Harald « à la dent bleue ».
+tech|Fermer sans arrêt les applis de son téléphone économise beaucoup de batterie.|F|Les rouvrir consomme souvent davantage.
+region|Le Mont-Saint-Michel est en Bretagne.|F|Il est en Normandie.
+jv|Dans « Pac-Man », les fantômes sont cinq.|F|Quatre : Blinky, Pinky, Inky et Clyde.
+jv|Zelda est le nom du héros en vert.|F|C'est Link. Zelda est la princesse.
+fete|En Espagne, on mange douze grains de raisin à minuit le 31 décembre.|V|Un à chaque coup de cloche.
+fete|La Saint-Valentin est un jour férié en France.|F|Aucun congé pour l'amour.
+amour|En France, on peut se marier avec une personne décédée.|V|Avec l'accord du président de la République et des motifs graves.
+foot|Zlatan Ibrahimović a gagné la Coupe du monde.|F|La Suède ne l'a jamais remportée.
+foot|Lionel Messi a gagné la Coupe du monde.|V|En 2022, au Qatar.
+foot|Un gardien peut marquer un but.|V|Certains en ont même marqué plus de cent, comme Rogério Ceni.
+swars|George Lucas a joué le rôle de Yoda.|F|C'est Frank Oz qui l'animait et lui donnait sa voix.
+swars|Le premier film sorti est l'épisode IV.|V|En 1977.
+heros|Batman a des super-pouvoirs.|F|Il n'a que son entraînement et sa fortune.
+heros|Superman peut voler depuis sa toute première apparition en 1938.|F|Au début, il sautait seulement très haut.
+auto|Il est interdit de rouler pieds nus en France, noir sur blanc dans le Code de la route.|F|Rien ne l'interdit expressément, mais il faut pouvoir conduire sans gêne.
+auto|La première femme à passer un permis de conduire en France était une duchesse.|V|La duchesse d'Uzès, en 1898. Elle a aussi eu une des premières amendes.
+jeux|La somme des nombres d'une roulette fait 666.|V|De 0 à 36.
+jeux|Il y a plus de parties d'échecs possibles que d'atomes dans l'univers observable.|V|C'est l'estimation du nombre de Shannon.
+polar|Sherlock Holmes a vraiment existé.|F|Mais beaucoup de gens lui écrivent encore.
+polar|Al Capone a été condamné pour meurtre.|F|Pour fraude fiscale.
+voyage|Le Machu Picchu se trouve au Mexique.|F|Il est au Pérou.
+voyage|La tour de Pise penche depuis sa construction.|V|Le sol s'est affaissé dès les premiers étages.
+myst|Le vendredi 13 porte malheur aussi en Espagne.|F|Là-bas, c'est le mardi 13.
+myst|Le « monstre du Loch Ness » de la photo de 1934 était un jouet.|V|Un sous-marin miniature avec une tête ajoutée.
+tele|Le père Fouras parle français avec les candidats de « Fort Boyard ».|V|Il pose ses énigmes depuis la vigie.
+rire|Charlie Chaplin a gagné un concours de sosies de Charlie Chaplin.|F|La légende dit même qu'il aurait perdu, mais rien n'est prouvé.
+celeb|Albert Einstein a refusé de devenir président d'Israël.|V|On le lui a proposé en 1952.
+food|Les carottes ont toujours été orange.|F|Il y en avait surtout des violettes et des jaunes.
 `;

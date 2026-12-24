@@ -162,4 +162,184 @@ Quelle monnaie a remplacé le franc ?|L'euro
 Que veut dire un pouce levé ?|D'accord, c'est bon
 Quel jeu de boules joue-t-on à l'ombre des platanes ?|La pétanque
 Quel appareil sert à téléphoner et à faire des photos ?|Le smartphone
+# Le wagon des étoiles
+Quelle planète est surnommée la planète rouge ?|Mars
+Quel est le prénom d'Armstrong, l'astronaute ?|Neil
+Comment appelle-t-on celui qui étudie les étoiles ?|Un astronome
+Quel animal donne son nom à une grande et à une petite constellation ?|L'ourse
+Combien de planètes a le système solaire ?|Huit
+Quelle planète a les plus beaux anneaux ?|Saturne
+Quel astre éclaire la nuit ?|La Lune
+Quel Français a volé dans l'ISS et joué du saxophone là-haut ?|Thomas Pesquet
+# Le wagon des bêtes
+Quel animal fait « meuh » ?|La vache
+Qui a une trompe ?|L'éléphant
+Quel est le roi des animaux ?|Le lion
+Quel oiseau répète ce qu'on dit ?|Le perroquet
+Quel animal produit du miel ?|L'abeille
+Comment s'appelle le petit du chien ?|Le chiot
+Qui porte sa maison sur le dos ?|L'escargot, ou la tortue
+Quel animal est rayé noir et blanc ?|Le zèbre
+# Le wagon du ciné
+Qui coule à la fin de « Titanic », avec le bateau ?|Jack
+Quel sorcier a une cicatrice sur le front ?|Harry Potter
+Quel agent boit son cocktail au shaker ?|James Bond
+Quel gros singe grimpe sur un gratte-ciel ?|King Kong
+Qui joue le gendarme de Saint-Tropez ?|Louis de Funès
+Quel ogre vert a un ami âne ?|Shrek
+Quel extraterrestre veut téléphoner maison ?|E.T.
+Quel acteur joue dans « Intouchables » avec François Cluzet ?|Omar Sy
+# Le wagon de la cuisine
+Avec quoi fait-on une omelette ?|Des œufs
+De quelle couleur est une aubergine ?|Violette
+Que met-on dans une raclette, à part les patates ?|Du fromage
+Quel pays a inventé la pizza ?|L'Italie
+Quel fruit fait-on fermenter pour le cidre ?|La pomme
+Quelle pâte à tartiner est aux noisettes ?|Le Nutella
+Combien d'œufs dans une douzaine ?|Douze
+Que mange-t-on à la Chandeleur ?|Des crêpes
+# Le wagon du sport
+Combien de joueurs dans une équipe de foot sur le terrain ?|Onze
+De quelle couleur est le maillot du leader du Tour ?|Jaune
+Quel sport pratique Teddy Riner ?|Le judo
+Que lance-t-on à la pétanque, avant les boules ?|Le cochonnet
+Sur quoi joue-t-on à Wimbledon ?|Du gazon
+Tous les combien d'années ont lieu les Jeux d'été ?|Quatre ans
+Quel sport se joue avec un volant et une raquette ?|Le badminton
+De quel pays vient Lionel Messi ?|L'Argentine
+# Le wagon musique
+Qui chante « Allumer le feu » ?|Johnny Hallyday
+Combien de cordes a une guitare classique ?|Six
+Qui chante « Alors on danse » ?|Stromae
+Quel groupe comptait John et Paul ?|Les Beatles
+Quel pays a vu naître ABBA ?|La Suède
+Quel instrument a des touches noires et blanches ?|Le piano
+Qui était surnommé « le roi de la pop » ?|Michael Jackson
+Quelle chanteuse québécoise chante « My Heart Will Go On » ?|Céline Dion
+# Le wagon de France
+Quelle est la plus haute montagne de France ?|Le mont Blanc
+Quel fleuve traverse Paris ?|La Seine
+Dans quelle ville est la Bonne Mère ?|Marseille
+De quelle île vient Napoléon ?|La Corse
+Quelle ville est la capitale des Gaules ?|Lyon
+De quelle région vient le kouign-amann ?|La Bretagne
+Quel jour est la fête nationale ?|Le 14 Juillet
+Quel animal est l'emblème de la France ?|Le coq
+# Le wagon des chiffres
+Combien font 11 × 11 ?|121
+Combien de minutes dans deux heures ?|120
+Combien de côtés a un hexagone ?|Six
+Combien de jours en février, une année normale ?|28
+Combien de mousquetaires avec d'Artagnan ?|Quatre
+Combien font la moitié de 90 ?|45
+Combien de doigts a une personne, pieds compris ?|Vingt
+Combien de mois dans une année ?|Douze
+# Le wagon des contraires
+Quel est le contraire de « chaud » ?|Froid
+Quel est le contraire de « riche » ?|Pauvre
+Quel est le contraire de « nuit » ?|Jour
+Quel est le contraire d'« allumer » ?|Éteindre
+Quel est le contraire de « rapide » ?|Lent
+Quel est le contraire de « monter » ?|Descendre
+Quel est le contraire de « mou » ?|Dur
+Quel est le contraire de « gagner » ?|Perdre
+# Le wagon des couleurs
+De quelle couleur est Dory, l'amie de Nemo ?|Bleue
+De quelle couleur est la Panthère de Clouseau ?|Rose
+De quelle couleur est un citron mûr ?|Jaune
+De quelle couleur est le Père Noël ?|Rouge
+De quelle couleur est Hulk ?|Vert
+De quelle couleur est un corbeau ?|Noir
+De quelle couleur est la neige ?|Blanc
+Quelle couleur obtient-on avec du jaune et du rouge ?|Orange
+# Le wagon des capitales
+Quelle est la capitale de l'Irlande ?|Dublin
+Quelle est la capitale de l'Autriche ?|Vienne
+Quelle est la capitale du Japon ?|Tokyo
+Quelle est la capitale de la Norvège ?|Oslo
+Quelle est la capitale du Maroc ?|Rabat
+Quelle est la capitale de la Chine ?|Pékin
+Quelle est la capitale de la Hongrie ?|Budapest
+Quelle est la capitale de la Tunisie ?|Tunis
+# Le wagon des contes
+Que perd Cendrillon dans l'escalier ?|Sa pantoufle
+Qui souffle sur la maison de paille ?|Le loup
+Que sème le Petit Poucet ?|Des cailloux, puis du pain
+Qui a un nez qui s'allonge ?|Pinocchio
+Quel fruit empoisonne Blanche-Neige ?|La pomme
+Quel animal porte des bottes ?|Le chat
+Combien de temps dort la Belle au bois dormant ?|Cent ans
+Dans quoi vit le génie d'Aladdin ?|Une lampe
+# Le wagon des héros
+Quel est le vrai nom de Batman ?|Bruce Wayne
+Qui a été piqué par une araignée ?|Spider-Man
+Quel héros a un marteau et des cheveux longs ?|Thor
+Qui devient vert quand il s'énerve ?|Hulk
+Quelle héroïne a un lasso magique ?|Wonder Woman
+Qui est l'ennemi au sourire de clown de Batman ?|Le Joker
+Quel héros a des griffes aux mains ?|Wolverine
+De quelle couleur est la cape de Superman ?|Rouge
+# Le wagon de la galaxie
+Qui est le père de Luke Skywalker ?|Dark Vador
+Quelle arme portent les Jedi ?|Un sabre laser
+Qui pilote le Faucon Millenium ?|Han Solo
+Quel est le peuple de Chewbacca ?|Les Wookiees
+De quelle couleur est Yoda ?|Vert
+Quel robot parle six millions de langues ?|C-3PO
+Quelle grosse station détruit des planètes ?|L'Étoile de la mort
+Quelle princesse a des macarons dans les cheveux ?|Leia
+# Le wagon des sorciers
+Dans quelle école va Harry Potter ?|Poudlard
+Quel est le prénom de Weasley, son meilleur ami ?|Ron
+Quel animal est Hedwige ?|Une chouette
+Quel sport se joue sur un balai ?|Le quidditch
+Qui est le directeur à longue barbe ?|Dumbledore
+De quel quai part le Poudlard Express ?|9 ¾
+Quelle maison a un lion pour emblème ?|Gryffondor
+Quel elfe aime les chaussettes ?|Dobby
+# Le wagon des années 80 et 90
+Quel petit animal virtuel fallait-il nourrir ?|Le Tamagotchi
+Quel cube a six couleurs ?|Le Rubik's Cube
+Qui animait un club pour enfants sur TF1 ?|Dorothée
+Avec quoi rembobinait-on une cassette ?|Un stylo
+Quel boys band chantait « Partir un jour » ?|Les 2Be3
+Quel appareil tapait le 3615 ?|Le Minitel
+Quelle équipe a gagné la Coupe du monde 1998 ?|La France
+Quelle monnaie avions-nous avant l'euro ?|Le franc
+# Le wagon des métiers
+Qui éteint les incendies ?|Le pompier
+Qui coupe les cheveux ?|Le coiffeur
+Qui fait le pain ?|Le boulanger
+Qui répare les robinets ?|Le plombier
+Qui soigne les animaux ?|Le vétérinaire
+Qui vend des fleurs ?|Le fleuriste
+Qui défend l'accusé ?|L'avocat
+Qui apporte le courrier ?|Le facteur
+# Le wagon des monuments
+Dans quelle ville est la tour Eiffel ?|Paris
+Dans quelle ville est le Colisée ?|Rome
+Dans quel pays est le Taj Mahal ?|L'Inde
+Dans quelle ville est la statue de la Liberté ?|New York
+Dans quel pays sont les pyramides de Gizeh ?|L'Égypte
+Quelle tour italienne penche ?|La tour de Pise
+Quel palais a une galerie des Glaces ?|Versailles
+Quel musée a une pyramide de verre ?|Le Louvre
+# Le wagon de la route
+De quelle couleur est le feu pour s'arrêter ?|Rouge
+Combien de roues a une moto ?|Deux
+Quelle marque a un lion sur son logo ?|Peugeot
+Que paie-t-on sur l'autoroute ?|Le péage
+Que met-on autour de la taille en voiture ?|La ceinture
+Quel train va très vite en France ?|Le TGV
+Que met-on dans le réservoir ?|De l'essence
+Qui conduit un avion ?|Le pilote
+# Le wagon du corps
+Combien de dents de sagesse a-t-on au maximum ?|Quatre
+Avec quoi entend-on ?|Les oreilles
+Quel organe bat ?|Le cœur
+Quelle articulation est au milieu de la jambe ?|Le genou
+Qu'a-t-on au bout des doigts ?|Les ongles
+Quel est le plus gros doigt de la main ?|Le pouce
+De quelle couleur est le sang ?|Rouge
+Par où respire-t-on, à part la bouche ?|Le nez
 `;

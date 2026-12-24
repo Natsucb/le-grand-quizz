@@ -303,4 +303,217 @@ food2|Quel plat réunionnais fait mijoter de la charcuterie fumée avec de la to
 lit1|Quel employé de bureau, roi de la sieste et des catastrophes, a été créé par André Franquin ?|Gaston Lagaffe|Achille Talon|Boule|Ric Hochet
 lit3|Quelle autrice iranienne a signé la BD « Persepolis » ?|Marjane Satrapi|Pénélope Bagieu|Claire Bretécher|Riad Sattouf
 lit3|Quelle autrice a écrit la saga « Hunger Games » ?|Suzanne Collins|Stephenie Meyer|Veronica Roth|J. K. Rowling
+swars1|Comment s'appelle le meilleur ami poilu de Han Solo ?|Chewbacca|Yoda|Jar Jar|Jabba
+swars1|Quel lien de famille unit Luke et Leia ?|Frère et sœur|Cousins|Mari et femme|Père et fille
+swars1|De quelle couleur est le sabre laser des Sith ?|Rouge|Bleu|Vert|Jaune
+swars2|Qui a composé la musique de « Star Wars » ?|John Williams|Hans Zimmer|Ennio Morricone|Danny Elfman
+swars2|Quel vaisseau fait le raid de Kessel en un temps record ?|Le Faucon Millenium|Le X-Wing|Le Nautilus|L'Enterprise
+swars2|Quelle entreprise a racheté Lucasfilm en 2012 ?|Disney|Warner|Netflix|Universal
+swars2|Quel est le métier de Boba Fett ?|Chasseur de primes|Sénateur|Mécanicien|Pilote de course
+swars3|Quelle actrice joue Padmé Amidala ?|Natalie Portman|Keira Knightley|Emma Watson|Scarlett Johansson
+swars3|Quel jour les fans fêtent-ils « Star Wars », à cause d'un jeu de mots en anglais ?|Le 4 mai|Le 1er avril|Le 25 décembre|Le 12 juillet
+swars3|Dans quel pays a-t-on tourné les scènes de Tatooine en 1976 ?|La Tunisie|Le Maroc|L'Égypte|Le Mexique
+heros1|De quel animal Batman s'inspire-t-il ?|La chauve-souris|Le corbeau|La panthère|Le loup
+heros1|Quel est le métier de Peter Parker quand il ne sauve pas New York ?|Photographe|Pompier|Boulanger|Policier
+heros1|De quelle planète vient Superman ?|Krypton|Mars|Pandora|Namek
+heros2|Quel super-héros est milliardaire et porte une armure rouge et or ?|Iron Man|Batman|Thor|Hulk
+heros2|Qui joue Wolverine au cinéma depuis 2000 ?|Hugh Jackman|Chris Evans|Ryan Reynolds|Tom Hardy
+heros2|Quel héros parle aux poissons et règne sous la mer ?|Aquaman|Flash|Robin|Daredevil
+heros2|Quel personnage est un raton laveur armé jusqu'aux dents ?|Rocket|Groot|Yondu|Star-Lord
+heros3|Qui a créé Batman en 1939 avec Bill Finger ?|Bob Kane|Stan Lee|Jack Kirby|Walt Disney
+heros3|Quel super-vilain est le grand ennemi des Quatre Fantastiques ?|Le docteur Fatalis|Magneto|Le Pingouin|Loki
+fanta1|Avec quoi les sorciers de Harry Potter lancent-ils leurs sorts ?|Une baguette|Une bague|Un sceptre|Un livre
+fanta1|Quelle bière boivent les élèves de Poudlard ?|La Bièraubeurre|La Bièraumiel|La Bière de dragon|La Bièraulait
+fanta2|Quel acteur a joué Gandalf ?|Ian McKellen|Christopher Lee|Michael Gambon|Patrick Stewart
+fanta2|Quelle créature garde la banque Gringotts ?|Des gobelins|Des trolls|Des elfes|Des lutins
+fanta2|Quel personnage du « Seigneur des anneaux » est l'héritier du trône du Gondor ?|Aragorn|Boromir|Legolas|Faramir
+fanta3|Quel est le métier des parents de Hermione ?|Dentistes|Médecins|Professeurs|Avocats
+fanta3|Combien de livres compte la saga « Harry Potter » ?|Sept|Six|Huit|Neuf
+foot1|Combien de temps dure une mi-temps ?|45 minutes|30 minutes|40 minutes|50 minutes
+foot1|De quel pays vient l'équipe surnommée « la Mannschaft » ?|L'Allemagne|Les Pays-Bas|L'Autriche|La Suisse
+foot2|Quel club a gagné le plus de Ligues des champions ?|Le Real Madrid|Le FC Barcelone|Le Bayern Munich|Liverpool
+foot2|Qui a marqué le troisième but de la finale 1998 ?|Emmanuel Petit|Thierry Henry|Zinédine Zidane|Youri Djorkaeff
+foot2|Quel pays a gagné l'Euro 2004 à la surprise générale ?|La Grèce|Le Portugal|La Turquie|Le Danemark
+foot3|Quel joueur a manqué le penalty décisif de la finale 2006 pour la France ?|David Trezeguet|Sylvain Wiltord|Willy Sagnol|Éric Abidal
+foot3|Dans quel club Zidane a-t-il commencé sa carrière professionnelle ?|Cannes|Bordeaux|Marseille|Monaco
+foot3|Quel est le vrai prénom de Pelé ?|Edson|Ronaldo|Carlos|Paulo
+celeb1|Quel est le métier de Kylian Mbappé ?|Footballeur|Chanteur|Acteur|Mannequin
+celeb1|Quel réseau social Mark Zuckerberg a-t-il créé ?|Facebook|Twitter|TikTok|Snapchat
+celeb2|Quel est le prénom du fils aîné de William et Kate ?|George|Louis|Harry|Charles
+celeb2|Avec quelle actrice Vincent Cassel a-t-il été marié jusqu'en 2013 ?|Monica Bellucci|Marion Cotillard|Penélope Cruz|Sophie Marceau
+celeb2|Quel acteur a longtemps été le compagnon de Vanessa Paradis ?|Johnny Depp|Brad Pitt|George Clooney|Tom Cruise
+celeb3|À quelle famille appartient Charlotte Casiraghi ?|La famille princière de Monaco|La famille royale d'Espagne|La famille royale de Suède|La famille Agnelli
+celeb3|Quel est le deuxième prénom de Barack Obama ?|Hussein|Ali|John|Joseph
+auto1|De quel côté est le volant dans une voiture française ?|À gauche|À droite|Au milieu|Ça dépend de la marque
+auto2|Quelle marque fabrique la Panda et la 500 ?|Fiat|Seat|Opel|Lancia
+auto2|Que transporte principalement un pétrolier ?|Du pétrole|Des voitures|Des passagers|Du charbon
+auto2|Quelle voiture conduit Mr Bean ?|Une Mini|Une Fiat 500|Une Coccinelle|Une 2 CV
+auto2|Combien de temps dure la période probatoire du permis classique en France ?|Trois ans|Un an|Cinq ans|Six mois
+auto3|Quel pays a le plus long réseau de trains à grande vitesse ?|La Chine|Le Japon|La France|L'Espagne
+auto3|Quelle fut la première voiture produite à la chaîne à grande échelle ?|La Ford T|La Coccinelle|La Rolls-Royce Phantom|La Peugeot 201
+jeux1|Quelle pièce manque-t-il à cette liste : roi, dame, tour, fou, cavalier et... ?|Pion|Valet|Soldat|Reine mère
+jeux1|Combien de dés utilise-t-on pour avancer au Monopoly ?|Deux|Un|Trois|Quatre
+jeux2|Quel est le plus faible des atouts au tarot, appelé le Petit ?|Le 1|Le 2|L'excuse|Le 21
+jeux2|Quel total faut-il approcher au blackjack ?|21|31|11|18
+jeux2|Combien de numéros y a-t-il sur une roulette française, zéro compris ?|37|36|38|40
+jeux3|Quelle lettre est la plus présente dans un Scrabble français ?|E|A|S|I
+jeux3|De quel pays viennent les échecs, à l'origine ?|L'Inde|La Grèce|La France|L'Égypte
+polar1|Dans quelle ville vit Sherlock Holmes ?|Londres|Édimbourg|Dublin|Oxford
+polar1|Qui a créé Hercule Poirot ?|Agatha Christie|Arthur Conan Doyle|Georges Simenon|Maurice Leblanc
+polar2|Qui a créé Arsène Lupin ?|Maurice Leblanc|Gaston Leroux|Georges Simenon|Alexandre Dumas
+polar2|Quelle adresse abrite la police judiciaire dans les films policiers parisiens ?|36, quai des Orfèvres|55, rue du Faubourg-Saint-Honoré|221B, Baker Street|12, place Beauvau
+polar3|Quel est le prénom de Maigret ?|Jules|Georges|Marcel|Henri
+polar3|Dans quelle prison Al Capone a-t-il été enfermé ?|Alcatraz|Guantánamo|Sing Sing|Azkaban
+voyage1|Dans quel pays se trouvent les Pyramides de Gizeh ?|L'Égypte|Le Maroc|La Tunisie|La Turquie
+voyage1|Quelle ville visite-t-on en gondole ?|Venise|Amsterdam|Bruges|Rome
+voyage2|Quel monument Gustave Eiffel a-t-il aidé à construire, en faisant sa structure ?|La statue de la Liberté|Le Colisée|Big Ben|L'Arc de triomphe
+voyage2|Quel pays a le plus de visiteurs étrangers au monde ?|La France|Les États-Unis|L'Italie|La Chine
+voyage2|Dans quelle ville se trouve la fontaine de Trevi ?|Rome|Florence|Naples|Milan
+voyage2|Quelle hauteur fait à peu près la tour Eiffel ?|330 mètres|200 mètres|450 mètres|600 mètres
+voyage3|Dans quelle ville se trouve la mosquée Bleue ?|Istanbul|Le Caire|Téhéran|Marrakech
+voyage3|Quelle compagnie aérienne est la plus ancienne encore en service ?|KLM|Air France|British Airways|Qantas
+amour1|Quelle couleur porte le plus souvent la mariée en France ?|Blanc|Rouge|Noir|Vert
+amour1|Que jette-t-on sur les mariés à la sortie ?|Du riz|Du sel|Des pâtes|Du sucre
+amour2|À qui Napoléon écrivait-il des lettres enflammées pendant la campagne d'Italie ?|Joséphine|Marie-Louise|Désirée|Pauline
+amour3|À quel doigt porte-t-on l'alliance en France ?|L'annulaire gauche|L'annulaire droit|Le majeur gauche|L'index droit
+amour3|En Inde, de quelle couleur est la robe de mariée traditionnelle ?|Rouge|Blanche|Noire|Bleue
+tele1|Quelle chaîne diffuse « Koh-Lanta » ?|TF1|M6|France 2|Canal+
+tele1|Quel agent immobilier a animé des émissions sur M6 ?|Stéphane Plaza|Cyril Lignac|Norbert Tarayre|Karine Le Marchand
+tele2|Quelle émission voit des candidats traverser des pays avec un euro par jour ?|« Pékin Express »|« Koh-Lanta »|« Fort Boyard »|« Mask Singer »
+tele2|Qui a présenté le journal de 20 heures de TF1 de 1987 à 2008 ?|Patrick Poivre d'Arvor|Claire Chazal|Bruno Masure|David Pujadas
+tele2|Quel petit personnage muet et longiligne aide les candidats de « Fort Boyard » ?|Passe-Partout|Passe-Muraille|Passe-Temps|Passe-Montagne
+tele3|Quel jeu animait Thierry Beccaro, avec une grosse boule noire ?|« Motus »|« Pyramide »|« Fa si la chanter »|« Le Bigdil »
+rire2|Quelle actrice joue Zézette dans « Le père Noël est une ordure » ?|Marie-Anne Chazel|Josiane Balasko|Anémone|Dominique Lavanant
+rire2|Quel duo joue dans « La Tour Montparnasse infernale » ?|Éric et Ramzy|Omar et Fred|Kad et Olivier|Chevallier et Laspalès
+rire2|Quelle compagnie est perdue dans les films avec Pierre Mondy et Jean Lefebvre ?|La septième|La troisième|La première|La dixième
+rire2|Quel duo faisait le « service après-vente des émissions » sur Canal+ ?|Omar et Fred|Éric et Ramzy|Kad et Olivier|Élie et Dieudonné
+rire3|Qui a dit : « On peut rire de tout, mais pas avec tout le monde » ?|Pierre Desproges|Coluche|Raymond Devos|Fernand Raynaud
+myst1|Que porte-t-on sur soi à quatre feuilles pour avoir de la chance ?|Un trèfle|Une rose|Un lierre|Un chêne
+myst2|Combien de lames principales, ou arcanes majeurs, a le tarot de Marseille ?|22|12|52|78
+myst2|Quel animal, en Égypte ancienne, était momifié et vénéré ?|Le chat|Le cochon|L'âne|Le lapin
+myst3|En quelle année la fin du monde était-elle « prévue » par le calendrier maya ?|2012|2000|1999|2020
+myst3|Dans quel pays superstitieux le chiffre 4 porte-t-il malheur, car il se prononce comme « mort » ?|La Chine|L'Italie|Le Brésil|L'Égypte
+geo1|Sur quel continent se trouve l'Égypte, pour l'essentiel ?|L'Afrique|L'Asie|L'Europe|L'Océanie
+geo2|Quel pays n'a pas de frontière avec la France métropolitaine ?|L'Autriche|La Suisse|Le Luxembourg|Andorre
+geo2|Quelle est la capitale du Brésil ?|Brasilia|Rio de Janeiro|São Paulo|Salvador
+geo2|Quelle est la capitale du Canada ?|Ottawa|Toronto|Montréal|Vancouver
+geo2|Quel pays est une île ?|Madagascar|Le Mozambique|Le Ghana|L'Uruguay
+geo3|Quelle est la capitale de la Birmanie ?|Naypyidaw|Rangoun|Mandalay|Vientiane
+geo3|Combien de pays touchent la mer Caspienne ?|Cinq|Trois|Sept|Neuf
+hist1|Dans quel pays est né Christophe Colomb, selon la plupart des historiens ?|L'Italie|L'Espagne|Le Portugal|La France
+hist1|Quel était le métier de Molière ?|Comédien et auteur|Médecin|Notaire|Peintre
+hist2|En quelle année a été prise la Bastille ?|1789|1792|1799|1815
+hist2|Quelle ville Néron est-il accusé d'avoir laissé brûler ?|Rome|Pompéi|Athènes|Carthage
+hist2|Dans quel pays a eu lieu la révolution des Œillets en 1974 ?|Le Portugal|L'Espagne|La Grèce|Le Chili
+hist3|Quel roi a succédé à Louis XIV ?|Louis XV, son arrière-petit-fils|Louis XV, son fils|Louis XVI, son petit-fils|Philippe d'Orléans, son frère
+hist3|En quelle année les femmes ont-elles pu ouvrir un compte bancaire seules en France ?|1965|1945|1981|1920
+hist3|Quel pharaon a fait construire la plus grande pyramide de Gizeh ?|Khéops|Ramsès II|Toutânkhamon|Khéphren
+sci1|Quel est l'état de l'eau à 120 °C, à l'air libre ?|Gazeux|Solide|Liquide|Gélatineux
+sci1|Quel organe des plantes capte la lumière ?|La feuille|La racine|L'écorce|Le pétale
+sci2|Quelle est la vitesse de la lumière, à peu près ?|300 000 km/s|30 000 km/s|3 000 km/s|3 millions de km/s
+sci2|Quel animal a été envoyé dans l'espace par la France en 1963 ?|Une chatte|Un chien|Un singe|Un lapin
+sci3|Que mesure un hygromètre ?|L'humidité|Le vent|La pression|La lumière
+nat1|Quel animal hiberne ?|La marmotte|Le renard|Le sanglier|Le lièvre
+nat2|Combien d'estomacs, ou de poches, a une vache ?|Quatre|Un|Deux|Six
+nat2|Quel animal ne peut pas sauter ?|L'éléphant|Le kangourou|Le lion|La chèvre
+nat2|Quel est le plus petit oiseau du monde ?|Le colibri-abeille|Le moineau|Le roitelet|La mésange
+nat3|Combien de cœurs a un ver de terre, à peu près ?|Cinq paires|Un seul|Deux|Aucun
+cine1|Quel animal est Babe dans le film du même nom ?|Un cochon|Un chien|Un mouton|Un canard
+cine1|Quel acteur joue Astérix dans « Mission Cléopâtre » ?|Christian Clavier|Gérard Depardieu|Clovis Cornillac|Édouard Baer
+cine2|Qui réalise « Astérix et Obélix : Mission Cléopâtre » ?|Alain Chabat|Claude Zidi|Dany Boon|Gérard Jugnot
+cine3|Quel acteur a gagné l'Oscar pour « The Revenant » ?|Leonardo DiCaprio|Tom Hardy|Brad Pitt|Matt Damon
+cine3|Quelle actrice a remporté le plus d'Oscars d'interprétation ?|Katharine Hepburn|Meryl Streep|Ingrid Bergman|Frances McDormand
+serie1|Quel métier exercent les héros d'« Urgences » ?|Médecins|Pompiers|Policiers|Avocats
+serie1|Quelle est la couleur de peau des Simpson ?|Jaune|Bleue|Verte|Orange
+serie2|Dans quelle ville se passe « Friends » ?|New York|Los Angeles|Chicago|Boston
+serie2|Quel est le métier de Chandler, que personne ne retient ?|Analyste de données|Avocat|Comptable|Journaliste
+serie3|Combien de saisons compte « Game of Thrones » ?|Huit|Six|Sept|Dix
+serie3|Quelle série a pour générique « I'll Be There for You » ?|« Friends »|« Dawson »|« Scrubs »|« Charmed »
+zik1|Combien de musiciens jouent dans un quatuor ?|Quatre|Trois|Cinq|Six
+zik1|Quel chanteur a chanté « Que je t'aime » ?|Johnny Hallyday|Eddy Mitchell|Claude François|Joe Dassin
+zik2|Quelle est la nationalité du groupe U2 ?|Irlandaise|Américaine|Britannique|Australienne
+zik2|Quel chanteur a sorti l'album « Racine carrée » ?|Stromae|Vianney|Orelsan|Bigflo
+zik2|Quelle chanteuse a représenté la France à l'Eurovision 2021 ?|Barbara Pravi|Alma|La Zarra|Amandine Bourgeois
+zik3|Quel musicien de jazz jouait « Take Five » avec son quartet ?|Dave Brubeck|Duke Ellington|Miles Davis|Charlie Parker
+zik3|Qui a composé « Les Planètes » ?|Gustav Holst|Claude Debussy|Igor Stravinsky|Antonín Dvořák
+art1|De quelle couleur sont les cheveux de la Joconde ?|Bruns|Blonds|Roux|Blancs
+art2|Quel peintre a peint sa mère assise de profil, en noir et gris ?|Whistler|Manet|Degas|Courbet
+art3|Quel peintre a réalisé « Un dimanche après-midi à l'île de la Grande Jatte » en petits points ?|Georges Seurat|Paul Signac|Paul Cézanne|Auguste Renoir
+lit1|Quel animal Gregor Samsa devient-il, dans « La Métamorphose » de Kafka ?|Un insecte|Un loup|Un corbeau|Un rat
+lit1|Combien de mousquetaires y a-t-il dans le titre de Dumas ?|Trois|Quatre|Deux|Cinq
+lit2|Quel pays est celui de l'auteur Haruki Murakami ?|Le Japon|La Corée|La Chine|Les États-Unis
+lit2|Quel est le vrai nom de Molière ?|Jean-Baptiste Poquelin|François-Marie Arouet|Henri Beyle|Jean Racine
+lit3|Quel est le vrai nom de Voltaire ?|François-Marie Arouet|Jean-Baptiste Poquelin|Henri Beyle|Romain Kacew
+lit3|Quel auteur a gagné deux fois le Goncourt, grâce à un pseudonyme ?|Romain Gary|Boris Vian|Albert Camus|André Malraux
+sport1|Dans quel sport marque-t-on des paniers ?|Le basket|Le handball|Le volley|Le tennis
+sport1|Combien d'anneaux y a-t-il sur le drapeau olympique ?|Cinq|Quatre|Six|Sept
+sport2|Dans quel sport frappe-t-on une petite balle dure avec une crosse, sur l'herbe ?|Le hockey|Le cricket|Le polo|Le baseball
+sport2|Quelle est la durée d'un match de handball ?|60 minutes|80 minutes|90 minutes|40 minutes
+sport3|Combien de joueurs a une équipe de water-polo dans l'eau ?|Sept|Cinq|Neuf|Onze
+sport3|Quelle ville a accueilli les Jeux d'été 1992 ?|Barcelone|Séoul|Atlanta|Athènes
+food1|Quel fromage met-on sur une pizza margherita ?|La mozzarella|Le chèvre|Le roquefort|Le brie
+food1|Quelle sauce est faite d'œuf et d'huile ?|La mayonnaise|Le ketchup|La béchamel|Le pesto
+food2|De quel animal vient le lait de la feta traditionnelle ?|La brebis|La vache|L'ânesse|La chamelle
+food2|Que contient un café liégeois ?|De la glace et de la chantilly|Du rhum|Du caramel salé|De la liqueur de poire
+food3|Quel poisson utilise-t-on pour le tarama ?|Le cabillaud (ses œufs)|Le thon|Le maquereau|La truite entière
+food3|Quel pays consomme le plus de thé par habitant ?|La Turquie|La Chine|Le Royaume-Uni|L'Inde
+jv1|Quel animal est Sonic ?|Un hérisson|Un renard|Un chat|Un écureuil
+jv1|Quel objet donne un turbo dans Mario Kart ?|Le champignon|La banane|La carapace verte|L'encre
+jv2|Comment s'appelle la monnaie de Fortnite ?|Les V-Bucks|Les Robux|Les rubis|Les gils
+jv2|Quel est le jeu vidéo le plus vendu de l'histoire ?|Minecraft|GTA V|Tetris sur Game Boy|Wii Sports
+jv3|En quelle année est sorti « Pong » ?|1972|1965|1980|1985
+anime1|De quel pays viennent Naruto et One Piece ?|Le Japon|La Corée|La Chine|Les États-Unis
+anime2|Quel pouvoir a Luffy dans « One Piece » ?|Son corps s'étire comme du caoutchouc|Il vole|Il devient invisible|Il lit dans les pensées
+anime2|De quelle couleur est la peau de Piccolo dans « Dragon Ball » ?|Verte|Bleue|Violette|Rouge
+anime3|Quel mangaka a dessiné « Naruto » ?|Masashi Kishimoto|Akira Toriyama|Eiichirō Oda|Tite Kubo
+anime3|Comment s'appelle le dieu de la mort de « Death Note » ?|Ryuk|Rem|Light|L
+disney1|Combien de nains accompagnent Blanche-Neige ?|Sept|Six|Huit|Cinq
+disney1|Quel est le prénom de la petite sœur d'Elsa ?|Anna|Ariel|Aurore|Mérida
+disney2|Comment s'appelle le chat de Cendrillon ?|Lucifer|Berlioz|Figaro|Duchesse
+disney2|Quel animal est Pumbaa ?|Un phacochère|Un suricate|Un hippopotame|Un rhinocéros
+disney3|Dans quel film Disney voit-on le bandit Flynn Rider ?|« Raiponce »|« Robin des Bois »|« Aladdin »|« Hercule »
+disney3|Comment s'appelle le tigre de Jasmine ?|Rajah|Shere Khan|Tigrou|Sahara
+corps2|Quel organe se trouve dans la boîte crânienne ?|Le cerveau|Le foie|La rate|Le pancréas
+corps3|Combien de litres de sang a un adulte, environ ?|Cinq litres|Deux litres|Dix litres|Quinze litres
+espace1|Quelle planète habite-t-on ?|La Terre|Mars|Vénus|Saturne
+espace2|Combien de temps met la lumière du Soleil pour nous parvenir ?|Environ 8 minutes|8 secondes|1 heure|1 jour
+espace2|Quelle mission a posé les premiers hommes sur la Lune ?|Apollo 11|Apollo 13|Gemini 4|Spoutnik 1
+espace3|Quel est le plus grand satellite du système solaire ?|Ganymède|La Lune|Titan|Europe
+lang1|Quel est le féminin de « cheval » ?|Jument|Chevalle|Poulain|Ânesse
+lang2|Combien font « quatre-vingt-dix » en Belgique, en un mot ?|Nonante|Huitante|Septante|Octante
+lang2|Que veut dire « avoir le cafard » ?|Être triste|Avoir faim|Être malin|Avoir peur
+lang3|Quel est le sens de « ipso facto » ?|Par le fait même|À la fin|Par cœur|Contre la loi
+lang3|Quel mot est un oxymore dans « Le Cid » : « cette obscure... » ?|Clarté|Nuit|Lune|Lumière
+marque1|Quelle marque a une pomme croquée pour logo ?|Apple|Samsung|Sony|Nokia
+marque1|Dans quel domaine Nespresso est-elle connue ?|Le café|Le thé|Le chocolat|L'eau
+marque2|Quel est le pays d'origine d'Adidas ?|L'Allemagne|Les États-Unis|La France|L'Italie
+marque2|Quelle marque a pour mascotte un tigre nommé Tony ?|Frosties|Chocapic|Nesquik|Trésor
+marque3|Que vendait Lego avant les briques en plastique ?|Des jouets en bois|Des chaussures|Des meubles|Des bonbons
+marque3|De quel pays vient la marque Heineken ?|Les Pays-Bas|L'Allemagne|La Belgique|Le Danemark
+myth2|Quel animal géant a trois têtes et garde les Enfers ?|Un chien|Un lion|Un serpent|Un aigle
+myth2|Que faut-il ne pas regarder chez Méduse ?|Ses yeux|Ses pieds|Ses mains|Son ombre
+myth3|Quel fruit cause la guerre de Troie, jeté par la déesse de la discorde ?|Une pomme d'or|Une grenade|Une figue|Une olive
+myth3|Qui est la mère d'Horus dans la mythologie égyptienne ?|Isis|Hathor|Nout|Bastet
+tech1|Que veut dire l'arobase dans une adresse mail ?|« Chez » (at)|« Et »|« Point »|« Vers »
+tech2|En quelle année YouTube est-il né ?|2005|1999|2010|2001
+tech2|Quelle entreprise a créé Windows ?|Microsoft|Apple|IBM|Google
+tech3|Quel était le premier nom du moteur Google ?|BackRub|Altavista|Searchy|PageOne
+tech3|Combien de caractères au maximum avait un tweet à l'origine ?|140|160|200|280
+region1|Quelle spécialité vient de Toulouse et de Castelnaudary ?|Le cassoulet|La choucroute|La fondue|La quiche
+region1|Dans quelle ville se trouve la basilique de Fourvière ?|Lyon|Marseille|Lille|Nantes
+region2|Quelle île se trouve en face de La Rochelle, avec des ânes en culotte ?|L'île de Ré|L'île de Noirmoutier|L'île d'Oléron|Belle-Île
+region2|Quelle ville est la capitale du champagne avec Reims ?|Épernay|Troyes|Beaune|Colmar
+region3|Dans quel département se trouve le Mont-Saint-Michel ?|La Manche|L'Ille-et-Vilaine|Le Calvados|Les Côtes-d'Armor
+region3|Quel est le plus haut sommet du Massif central ?|Le puy de Sancy|Le puy de Dôme|Le plomb du Cantal|Le mont Lozère
+nostal3|Quel jeu télé avait pour héros virtuel un petit homme moustachu dirigé au téléphone ?|« Hugo Délire »|« Le Bigdil »|« Motus »|« Télévisator 2 »
+quot1|Combien de fois par jour conseille-t-on de se laver les dents ?|Deux|Une|Quatre|Cinq
+quot2|Quel jour le facteur ne passe-t-il pas en France ?|Le dimanche|Le mardi|Le jeudi|Le samedi
+quot3|Quelle est la durée légale du travail par semaine en France ?|35 heures|39 heures|40 heures|32 heures
+monde1|Avec quoi mange-t-on traditionnellement en Chine ?|Des baguettes|Une fourchette|Les pieds|Une louche
+monde2|Quel geste veut dire « oui » en Bulgarie, à l'inverse de chez nous ?|Secouer la tête de gauche à droite|Lever le pouce|Cligner des yeux|Baisser les mains
+monde3|Quel pays fête son Nouvel An en s'aspergeant d'eau en avril ?|La Thaïlande|Le Japon|La Corée|Les Philippines
+fete1|Quel jour ouvre-t-on la dernière case du calendrier de l'Avent ?|Le 24 décembre|Le 25 décembre|Le 31 décembre|Le 6 janvier
+fete2|Que devient celui qui trouve la fève ?|Roi ou reine|Cuisinier|Bouffon|Parrain
+fete3|De quel pays vient la tradition du sapin de Noël décoré ?|L'Allemagne|La France|Les États-Unis|La Russie
+impro2|Quel animal peut rester sans boire plus longtemps qu'un chameau ?|Le rat-kangourou|Le lion|Le cheval|Le chien
 `;

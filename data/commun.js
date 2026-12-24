@@ -68,4 +68,95 @@ nostal|Dauphine;Coccinelle;Mini;4L|Des voitures d'autrefois|des voitures;des pet
 nostal|Guy Lux;Léon Zitrone;Michel Drucker;Jacques Martin|Des présentateurs de télévision|la télé;des animateurs;des vedettes de la télé|
 tech|Squeezie;Inoxtag;Cyprien;Michou|Des youtubeurs|des youtubeurs français;des influenceurs;des vidéastes;des stars d'Internet|
 hist|Joséphine Baker;Simone Veil;Marie Curie;Victor Hugo|Ils sont honorés au Panthéon|des personnalités françaises;des gens qui ont marqué l'histoire;des noms de rues ou d'écoles|
+nat|Chauve-souris;Hibou;Hérisson;Chouette|Ils vivent la nuit|des animaux nocturnes;des animaux|
+nat|Kangourou;Koala;Wombat;Ornithorynque|Ils vivent en Australie|des animaux d'Australie;des mammifères|
+nat|Lion;Tigre;Léopard;Jaguar|Des félins|des fauves;des gros chats;des prédateurs|
+nat|Marmotte;Ours;Loir;Hérisson|Ils dorment l'hiver|ils hibernent;des mammifères|
+nat|Autruche;Manchot;Émeu;Kiwi|Des oiseaux qui ne volent pas|des oiseaux|
+nat|Tulipe;Rose;Lys;Orchidée|Des fleurs|des plantes;ce qu'on offre|
+food|Carotte;Navet;Radis;Betterave|Ils poussent sous terre|des racines;des légumes|
+food|Citron;Orange;Pamplemousse;Mandarine|Des agrumes|des fruits;de la vitamine C|
+food|Mojito;Spritz;Margarita;Daïquiri|Des cocktails|des boissons alcoolisées|
+food|Muscade;Curry;Cannelle;Gingembre|Des épices||
+food|Éclair;Religieuse;Mille-feuille;Opéra|Des pâtisseries|des desserts;des gâteaux|
+food|Farine;Œuf;Lait;Beurre|Les ingrédients des crêpes|on en met dans les gâteaux;des ingrédients de cuisine|
+geo|Rome;Madrid;Berlin;Lisbonne|Des capitales d'Europe|des capitales;des villes d'Europe|
+geo|Texas;Floride;Nevada;Alaska|Des États américains|les États-Unis|
+geo|Sahara;Gobi;Kalahari;Atacama|Des déserts||
+geo|Etna;Vésuve;Stromboli;Fuji|Des volcans||
+geo|Autriche;Suisse;Népal;Mongolie|Pas d'accès à la mer|des pays sans mer;des pays|
+region|Champagne;Cognac;Roquefort;Camembert|Des lieux qui ont donné un produit|des villages ou régions;des produits français|
+region|Nice;Cannes;Antibes;Saint-Tropez|La Côte d'Azur|des villes du sud;des villes au bord de la mer|
+hist|Austerlitz;Wagram;Iéna;Friedland|Des victoires de Napoléon|des batailles;des lieux de Paris|
+hist|Louis;Henri;Charles;François|Des prénoms de rois de France|des prénoms|
+hist|Chirac;Mitterrand;Pompidou;Sarkozy|Des présidents français|des hommes politiques|
+hist|Néron;Auguste;Hadrien;Trajan|Des empereurs romains||
+cine|Brad Pitt;George Clooney;Tom Cruise;Will Smith|Des acteurs américains|des acteurs|
+cine|Woody;Dory;Rémy;Wall-E|Des héros de Pixar|des personnages de dessins animés|
+cine|Le Parrain;Scarface;Les Affranchis;Casino|Des films de gangsters|la mafia;des films|
+cine|César;Palme;Ours;Oscar|Des récompenses de cinéma|des prix;des trophées|
+serie|Homer;Marge;Bart;Lisa|Les Simpson||
+serie|Rachel;Monica;Ross;Joey|Les amis de « Friends »||
+serie|Dr House;Urgences;Scrubs;Grey's Anatomy|Des séries médicales|des séries;l'hôpital|
+serie|Columbo;Sherlock;Maigret;Navarro|Des enquêteurs|des séries policières;des policiers|
+zik|Piano;Guitare;Violon;Harpe|Ils ont des cordes|des instruments|
+zik|Trompette;Trombone;Tuba;Cor|Des cuivres|des instruments à vent;des instruments|
+zik|Goldman;Cabrel;Renaud;Souchon|Des chanteurs français||
+zik|Baryton;Soprano;Ténor;Alto|Des voix|l'opéra;le chant|
+lit|Hugo;Zola;Balzac;Flaubert|Des écrivains français|des écrivains;le XIXe siècle|
+lit|Cendrillon;Barbe-Bleue;Le Chat botté;Le Petit Poucet|Des contes de Perrault|des contes|
+lit|Milou;Rantanplan;Idéfix;Bill|Des chiens de BD|des chiens|
+art|Monet;Renoir;Degas;Manet|Des peintres|des impressionnistes|
+sport|Crawl;Brasse;Papillon;Dos|Des nages|la natation|
+sport|Cheval d'arçons;Poutre;Anneaux;Barres|La gymnastique|des agrès|
+sport|Judo;Karaté;Boxe;Lutte|Des sports de combat||
+sport|Bosse;Géant;Slalom;Descente|Le ski||
+sport|Lakers;Bulls;Celtics;Spurs|Des clubs de basket|la NBA|
+foot|Ajax;Benfica;Porto;Celtic|Des clubs de foot|l'Europe|
+foot|Mbappé;Griezmann;Giroud;Benzema|Des buteurs des Bleus|des footballeurs|
+foot|Tacle;Corner;Penalty;Dribble|Des mots du football|le foot|
+jv|Mario;Luigi;Peach;Bowser|Des personnages de Mario|Nintendo;des jeux vidéo|
+jv|Switch;Wii;Game Boy;DS|Des consoles Nintendo|des consoles|
+disney|Ariel;Belle;Jasmine;Raiponce|Des princesses Disney|des héroïnes|
+disney|Ursula;Scar;Jafar;Gaston|Des méchants Disney||
+marque|Chanel;Dior;Hermès;Vuitton|Des marques de luxe|la mode;des parfums;des sacs|
+marque|Nike;Adidas;Puma;Reebok|Des marques de sport|des baskets|
+marque|Leclerc;Auchan;Lidl;Carrefour|Des supermarchés|des magasins|
+quot|Tournevis;Marteau;Pince;Scie|Des outils|le bricolage|
+quot|Clé;Mot de passe;Empreinte;Digicode|Ils ouvrent quelque chose|la sécurité;ils servent à entrer|
+quot|Frigo;Four;Lave-linge;Micro-ondes|Des appareils ménagers|l'électroménager|
+quot|Pantoufle;Tong;Botte;Escarpin|Des chaussures||
+corps|Pouce;Index;Majeur;Annulaire|Des doigts|la main|
+corps|Foie;Rein;Poumon;Estomac|Des organes||
+lang|Mais;Ou;Et;Donc|Des conjonctions|« mais où est donc Ornicar »;des petits mots|
+lang|Bonjour;Hello;Hola;Ciao|Des façons de saluer|dire bonjour|
+lang|Point;Virgule;Tiret;Guillemet|La ponctuation||
+tech|Souris;Clavier;Écran;Imprimante|L'ordinateur|l'informatique|
+tech|Instagram;TikTok;Snapchat;Facebook|Des réseaux sociaux|des applications|
+espace|Mars;Vénus;Saturne;Uranus|Des planètes|des dieux romains|
+fete|Sapin;Bûche;Crèche;Guirlande|Noël||
+fete|Masque;Confetti;Char;Serpentin|Le carnaval|la fête|
+swars|Yoda;Luke;Obi-Wan;Mace Windu|Des Jedi|« Star Wars »|
+heros|Cyclope;Wolverine;Tornade;Magneto|Les X-Men|des personnages de Marvel|
+heros|Joker;Pingouin;Bane;L'Homme-Mystère|Des ennemis de Batman|des méchants|
+fanta|Gryffondor;Serpentard;Serdaigle;Poufsouffle|Les maisons de Poudlard|« Harry Potter »|
+fanta|Elfe;Nain;Orque;Hobbit|Des peuples du « Seigneur des anneaux »|des créatures fantastiques|
+auto|Volant;Frein;Rétroviseur;Embrayage|Des pièces de voiture|la voiture|
+auto|Ferrari;Fiat;Alfa Romeo;Lamborghini|Des voitures italiennes|des voitures;l'Italie|
+jeux|Roi;Dame;Tour;Fou|Les échecs|des pièces d'échecs|
+jeux|Cluedo;Monopoly;Risk;Scrabble|Des jeux de société||
+jeux|Belote;Poker;Rami;Tarot|Des jeux de cartes||
+polar|Moutarde;Violet;Olive;Pervenche|Des suspects du Cluedo|le Cluedo;des couleurs|
+voyage|Valise;Passeport;Billet;Crème solaire|Partir en vacances|le voyage|
+voyage|Taj Mahal;Pétra;Colisée;Machu Picchu|Des merveilles du monde|des monuments;des sites célèbres|
+amour|Bague;Robe;Témoin;Riz|Le mariage||
+tele|Nagui;Arthur;Drucker;Reichmann|Des animateurs télé|la télé|
+rire|Coluche;Foresti;Elmaleh;Debbouze|Des humoristes||
+myst|Chat noir;Échelle;Miroir brisé;Vendredi 13|Ils portent malheur|des superstitions|
+myst|Vampire;Loup-garou;Zombie;Momie|Des monstres|Halloween;des morts-vivants|
+nostal|Walkman;Minitel;Cassette;Disquette|Des objets d'autrefois|des vieux appareils|
+nostal|Franc;Sou;Écu;Louis|D'anciennes monnaies|de l'argent|
+celeb|William;Harry;Charles;Kate|La famille royale britannique|la royauté|
+monde|Tango;Valse;Flamenco;Samba|Des danses||
+monde|Yourte;Igloo;Tipi;Case|Des maisons du monde|des habitations|
 `;

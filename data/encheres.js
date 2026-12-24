@@ -62,4 +62,73 @@ food|plats venus d'ailleurs que la France|+Pizza;Couscous;Paella;Sushi;Tajine;Cu
 hist|femmes célèbres de l'histoire ou d'aujourd'hui|+Cléopâtre;Jeanne d'Arc;Marie Curie;Simone Veil;Rosa Parks;Joséphine Baker;Marie-Antoinette;Catherine de Médicis;Élisabeth II;Simone de Beauvoir;Olympe de Gouges;Louise Michel;George Sand;Frida Kahlo;Anne Frank;Malala Yousafzai;Mère Teresa;Ada Lovelace;Amelia Earhart;Lady Diana;Gisèle Halimi;Lucie Aubrac;Angela Merkel;Greta Thunberg;Camille Claudel
 nostal|objets qu'on ne voit presque plus|+Minitel;Cassette audio;Walkman;Magnétoscope;Cabine téléphonique;Disquette;Fax;Machine à écrire;Annuaire papier;Télégramme;Téléphone à cadran;Solex;Porte-plume;Moulin à café manuel;Appareil photo jetable;Diapositives;Juke-box;Pièces en francs;Bouillotte;Baladeur MP3;Carte routière;Encyclopédie en volumes;Télécarte;Pager;Lecteur DVD portable
 tech|applications ou réseaux sociaux|+WhatsApp;Instagram;TikTok;Snapchat;Facebook;YouTube;Twitch;X (Twitter);Discord;Telegram;Pinterest;LinkedIn;Vinted;Leboncoin;Waze;Google Maps;Spotify;Deezer;Netflix;Uber;Shazam;BeReal;Reddit;Messenger;Signal;Threads;ChatGPT;Doctolib;Duolingo;Airbnb
+nat|animaux de la ferme|+Vache;Cochon;Poule;Coq;Mouton;Chèvre;Cheval;Âne;Canard;Oie;Dinde;Lapin;Pintade;Bœuf;Taureau
+nat|animaux qui vivent en Afrique|+Lion;Éléphant;Girafe;Zèbre;Hippopotame;Rhinocéros;Gorille;Chimpanzé;Guépard;Léopard;Hyène;Gnou;Crocodile;Autruche;Antilope;Buffle;Phacochère;Suricate
+nat|fleurs|+Rose;Tulipe;Marguerite;Lys;Orchidée;Jonquille;Pivoine;Muguet;Coquelicot;Tournesol;Violette;Œillet;Iris;Dahlia;Pensée;Bleuet;Jacinthe
+nat|arbres|+Chêne;Hêtre;Bouleau;Sapin;Pin;Platane;Érable;Peuplier;Olivier;Cyprès;Saule;Marronnier;Châtaignier;Tilleul;Frêne;Palmier;Pommier
+nat|insectes|+Mouche;Moustique;Abeille;Guêpe;Fourmi;Papillon;Coccinelle;Libellule;Sauterelle;Scarabée;Cafard;Puce;Frelon;Grillon;Termite;Punaise
+nat|poissons|+Saumon;Thon;Truite;Sardine;Cabillaud;Maquereau;Bar;Daurade;Sole;Anchois;Carpe;Brochet;Requin;Raie;Hareng;Colin;Lotte
+food|fruits|+Fraise;Framboise;Cerise;Pomme;Groseille;Grenade;Pastèque;Banane;Citron;Mirabelle;Orange;Abricot;Mandarine;Pêche;Mangue;Ananas;Melon
+food|épices ou herbes aromatiques|+Poivre;Curry;Cumin;Cannelle;Safran;Paprika;Muscade;Gingembre;Curcuma;Thym;Basilic;Persil;Coriandre;Menthe;Romarin;Ciboulette;Laurier;Aneth
+food|cocktails|+Mojito;Spritz;Margarita;Daïquiri;Piña colada;Cosmopolitan;Bloody Mary;Negroni;Gin tonic;Ti-punch;Sex on the beach;Caïpirinha;Kir;Martini;Moscow mule
+food|façons de manger des pommes de terre|+Frites;Purée;Chips;Gratin;Raclette;Pommes sautées;Rösti;Noisettes;Duchesse;Hachis parmentier;Tartiflette;À l'eau;En robe des champs;Salade;Gnocchis;Aligot
+food|ingrédients d'une pizza|+Tomate;Mozzarella;Jambon;Champignons;Olives;Anchois;Chorizo;Ananas;Oignon;Poivron;Artichaut;Roquette;Basilic;Œuf;Câpres;Miel;Chèvre
+geo|capitales d'Europe|+Paris;Londres;Madrid;Rome;Berlin;Lisbonne;Bruxelles;Amsterdam;Vienne;Athènes;Varsovie;Prague;Budapest;Dublin;Oslo;Stockholm;Copenhague;Helsinki;Berne;Kiev;Moscou;Bucarest;Sofia;Belgrade
+geo|villes d'Italie|+Rome;Milan;Naples;Turin;Venise;Florence;Bologne;Gênes;Pise;Vérone;Palerme;Bari;Sienne;Catane;Parme;Trieste;Côme
+geo|villes d'Espagne|+Madrid;Barcelone;Séville;Valence;Malaga;Bilbao;Grenade;Saragosse;Cordoue;Alicante;Tolède;Saint-Sébastien;Pampelune;Salamanque;Cadix
+geo|îles|+Corse;Sicile;Sardaigne;Crète;Malte;Chypre;Cuba;Jamaïque;Madagascar;Islande;Irlande;Bali;Tahiti;La Réunion;Martinique;Guadeloupe;Ibiza;Majorque;Ré;Oléron
+region|stations de ski françaises|+Courchevel;Val Thorens;Tignes;Val-d'Isère;Chamonix;Megève;L'Alpe d'Huez;Les Deux Alpes;La Plagne;Les Arcs;Avoriaz;Méribel;Les Menuires;La Clusaz;Serre Chevalier;Isola 2000;Cauterets
+region|plats ou produits de nos régions|+Choucroute;Cassoulet;Bouillabaisse;Quiche lorraine;Tartiflette;Aligot;Crêpe;Ratatouille;Flammekueche;Kouign-amann;Cancoillotte;Andouillette;Foie gras;Fondue savoyarde;Socca;Garbure
+region|villes de Bretagne ou de Normandie|+Rennes;Brest;Quimper;Lorient;Vannes;Saint-Malo;Saint-Brieuc;Rouen;Caen;Le Havre;Cherbourg;Dieppe;Deauville;Honfleur;Évreux;Alençon;Concarneau
+hist|inventions|+Roue;Imprimerie;Téléphone;Ampoule;Avion;Voiture;Télévision;Internet;Machine à vapeur;Train;Photographie;Cinéma;Vaccin;Boussole;Poudre;Radio;Ordinateur
+hist|personnages de la Révolution ou de l'Empire|+Napoléon;Robespierre;Danton;Marat;Louis XVI;Marie-Antoinette;Joséphine;La Fayette;Mirabeau;Charlotte Corday;Saint-Just;Talleyrand;Ney;Murat;Fouché
+cine|films avec Omar Sy, Jean Dujardin ou Christian Clavier|+Intouchables;Samba;Chocolat;Le Chant du loup;The Artist;Brice de Nice;OSS 117;J'accuse;Les Visiteurs;Les Bronzés;Le père Noël est une ordure;Astérix et Obélix;Qu'est-ce qu'on a fait au Bon Dieu ?
+cine|films qui font peur|+L'Exorciste;Shining;Scream;Ça;Saw;Psychose;Halloween;Conjuring;Annabelle;Paranormal Activity;Le Projet Blair Witch;Freddy;Vendredi 13;Alien;Rosemary's Baby;The Ring
+cine|acteurs de James Bond ou de ses films|+Sean Connery;Roger Moore;Timothy Dalton;Pierce Brosnan;Daniel Craig;George Lazenby;Judi Dench;Eva Green;Léa Seydoux;Sophie Marceau;Halle Berry;Ursula Andress;Christoph Waltz;Javier Bardem
+serie|séries policières ou d'enquête|+Columbo;NCIS;Les Experts;Mentalist;Navarro;Julie Lescaut;Sherlock;Dexter;Esprits criminels;New York, unité spéciale;HPI;Capitaine Marleau;True Detective;Bones;Castle;Luther;Alice Nevers
+serie|dessins animés à la télé|+Les Simpson;Bob l'éponge;Peppa Pig;Pokémon;Dragon Ball;Tom et Jerry;Scooby-Doo;Inspecteur Gadget;Les Schtroumpfs;Totally Spies;Titeuf;Oggy et les Cafards;La Pat' Patrouille;Miraculous;Maya l'abeille
+zik|chanteurs ou chanteuses qui ont plus de 60 ans, ou qui ne sont plus là|+Johnny Hallyday;Michel Sardou;Sheila;Mylène Farmer;Jean-Jacques Goldman;Francis Cabrel;Renaud;Édith Piaf;Charles Aznavour;Dalida;Claude François;Madonna;Mick Jagger;Paul McCartney;Elton John;Michael Jackson
+zik|instruments à cordes|+Guitare;Violon;Violoncelle;Contrebasse;Harpe;Alto;Banjo;Ukulélé;Mandoline;Luth;Basse;Sitar;Balalaïka;Piano;Clavecin;Cithare
+zik|groupes de musique|+Les Beatles;Queen;ABBA;Les Rolling Stones;U2;Coldplay;Téléphone;Indochine;Daft Punk;Nirvana;AC/DC;Metallica;BTS;Oasis;Pink Floyd;Les Spice Girls;Noir Désir;Kyo
+zik|chansons de Johnny Hallyday|+Allumer le feu;Gabrielle;Que je t'aime;L'Envie;Marie;Je te promets;Noir c'est noir;Le Pénitencier;Quelque chose de Tennessee;Retiens la nuit;Laura;Ma gueule;Toute la musique que j'aime;Requiem pour un fou
+lit|contes et fables|+Cendrillon;Blanche-Neige;Le Petit Chaperon rouge;Le Petit Poucet;Hansel et Gretel;Barbe-Bleue;Le Chat botté;La Belle au bois dormant;La Petite Sirène;Pinocchio;La Cigale et la Fourmi;Le Corbeau et le Renard;Le Lièvre et la Tortue;Aladdin
+lit|écrivains français|+Victor Hugo;Émile Zola;Molière;Balzac;Flaubert;Maupassant;Proust;Camus;Sartre;Colette;George Sand;Marguerite Duras;Racine;Corneille;Voltaire;Jules Verne;Dumas;Guillaume Musso;Marc Levy
+lit|héros de bande dessinée|+Tintin;Astérix;Obélix;Lucky Luke;Gaston Lagaffe;Spirou;Titeuf;Les Schtroumpfs;Boule et Bill;Le Chat;Blake et Mortimer;Achille Talon;Marsupilami;Thorgal;Iznogoud;Cédric;Largo Winch
+art|peintres|+Picasso;Van Gogh;Monet;Léonard de Vinci;Dalí;Renoir;Manet;Rembrandt;Cézanne;Matisse;Klimt;Frida Kahlo;Michel-Ange;Gauguin;Degas;Warhol;Magritte;Vermeer;Botticelli
+sport|joueurs ou joueuses de tennis|+Federer;Nadal;Djokovic;Serena Williams;Noah;Alcaraz;Sinner;Agassi;Sampras;McEnroe;Mauresmo;Gasquet;Monfils;Tsonga;Sharapova;Graf;Borg;Swiatek
+sport|sports avec un ballon ou une balle|+Football;Basket;Handball;Volley;Rugby;Tennis;Golf;Baseball;Water-polo;Tennis de table;Hockey sur gazon;Squash;Cricket;Padel;Pétanque;Bowling;Polo
+sport|sports d'hiver|+Ski alpin;Ski de fond;Snowboard;Biathlon;Patinage artistique;Hockey sur glace;Curling;Bobsleigh;Luge;Skeleton;Saut à ski;Patinage de vitesse;Combiné nordique;Short-track
+foot|joueurs de l'équipe de France, de toutes les époques|+Zidane;Mbappé;Griezmann;Giroud;Platini;Henry;Deschamps;Lizarazu;Thuram;Barthez;Lloris;Pogba;Kanté;Ribéry;Benzema;Trezeguet;Desailly;Dembélé;Cantona;Papin
+foot|clubs de foot étrangers|+Real Madrid;Barcelone;Manchester United;Manchester City;Liverpool;Chelsea;Arsenal;Bayern;Dortmund;Juventus;Milan;Inter;Naples;Benfica;Porto;Ajax;Atlético;Celtic
+disney|princesses ou héroïnes Disney|+Cendrillon;Blanche-Neige;Aurore;Ariel;Belle;Jasmine;Pocahontas;Mulan;Tiana;Raiponce;Mérida;Elsa;Anna;Vaiana;Alice;Mirabel
+disney|méchants de dessins animés|+Ursula;Scar;Jafar;Gaston;Cruella;Capitaine Crochet;Maléfique;Hadès;La méchante reine;Shere Khan;Yzma;Frollo;Médusa;La belle-mère de Cendrillon;Gargamel
+jv|séries de jeux vidéo|+Mario;Zelda;Pokémon;Call of Duty;FIFA;GTA;Assassin's Creed;Sonic;Les Sims;Final Fantasy;Tomb Raider;Minecraft;Fortnite;Resident Evil;Street Fighter;Halo;Crash Bandicoot;Tetris
+marque|marques de vêtements ou de chaussures|+Nike;Adidas;Puma;Zara;H&M;Lacoste;Levi's;Kiabi;Jules;Celio;Converse;Vans;Petit Bateau;Uniqlo;Dior;Gucci;Kappa;Reebok
+marque|supermarchés ou grands magasins|+Carrefour;Leclerc;Auchan;Lidl;Aldi;Intermarché;Super U;Monoprix;Casino;Franprix;Cora;Galeries Lafayette;Printemps;Picard;Fnac;Darty
+quot|objets qu'on trouve dans une cuisine|+Casserole;Poêle;Fourchette;Couteau;Cuillère;Assiette;Verre;Four;Frigo;Micro-ondes;Passoire;Fouet;Râpe;Ouvre-boîte;Tire-bouchon;Torchon;Éponge;Grille-pain
+quot|objets qu'on trouve dans un sac à main|+Clés;Téléphone;Portefeuille;Mouchoirs;Rouge à lèvres;Stylo;Chewing-gum;Lunettes;Crème pour les mains;Ticket de caisse;Chargeur;Parfum;Miroir;Brosse;Parapluie;Carte de transport
+quot|métiers|+Médecin;Boulanger;Professeur;Plombier;Pompier;Policier;Avocat;Coiffeur;Serveur;Facteur;Menuisier;Infirmier;Journaliste;Agriculteur;Vendeur;Dentiste;Pilote;Architecte
+quot|choses qu'on emmène à la plage|+Serviette;Parasol;Crème solaire;Maillot;Lunettes;Chapeau;Ballon;Raquettes;Livre;Glacière;Tongs;Pelle;Seau;Bouée;Eau;Masque;Tuba
+quot|raisons d'arriver en retard|+Réveil;Embouteillage;Métro;Grève;Panne;Clés perdues;Enfants;Météo;Mauvaise adresse;Pas de place pour se garer;Chien;Oubli;Coup de téléphone
+swars|personnages de « Star Wars »|+Dark Vador;Luke;Leia;Han Solo;Yoda;Chewbacca;Obi-Wan;R2-D2;C-3PO;Palpatine;Rey;Kylo Ren;Padmé;Jar Jar Binks;Boba Fett;Jabba;Dark Maul;Lando
+fanta|personnages de « Harry Potter »|+Harry;Ron;Hermione;Dumbledore;Voldemort;Rogue;Hagrid;Drago;McGonagall;Sirius Black;Neville;Luna;Ginny;Dobby;Ombrage;Lupin;Bellatrix;Fred;George
+heros|pouvoirs de super-héros|+Voler;Être invisible;Force;Vitesse;Lire dans les pensées;Lancer des toiles;Se régénérer;Geler;Contrôler le feu;Se téléporter;Rétrécir;Respirer sous l'eau;Rayon laser;S'étirer;Arrêter le temps
+auto|moyens de transport|+Voiture;Train;Avion;Vélo;Moto;Bus;Métro;Tramway;Bateau;Trottinette;Hélicoptère;Taxi;Scooter;Camion;Fusée;Montgolfière;Cheval;Téléphérique
+auto|modèles de voitures françaises|+Clio;Twingo;Mégane;Scénic;Espace;R5;4L;Zoé;2 CV;DS;C3;C4;Xsara;Picasso;205;206;208;308;504;5008
+jeux|jeux de société ou de cartes|+Monopoly;Cluedo;Scrabble;Uno;Risk;Trivial Pursuit;Échecs;Dames;Belote;Poker;Tarot;Dixit;Loup-garou;Mille Bornes;Petits Chevaux;Jungle Speed;Catan;Les Aventuriers du rail
+polar|enquêteurs de roman, de film ou de série|+Sherlock Holmes;Hercule Poirot;Maigret;Columbo;Miss Marple;Navarro;Julie Lescaut;Rouletabille;Capitaine Marleau;Benoit Blanc;Monk;Magnum;Scooby-Doo;Patrick Jane;Adamsberg
+voyage|monuments du monde|+Tour Eiffel;Colisée;Big Ben;Statue de la Liberté;Taj Mahal;Pyramides;Grande Muraille;Tour de Pise;Machu Picchu;Sagrada Família;Acropole;Mont-Saint-Michel;Notre-Dame;Christ Rédempteur;Pétra;Louvre
+voyage|ce qu'on met dans une valise|+Slip;Chaussettes;Pyjama;Brosse à dents;Maillot de bain;Chargeur;Médicaments;Crème solaire;Livre;Passeport;Chaussures;Pull;Trousse de toilette;Adaptateur;Serviette;Lunettes
+amour|petits surnoms amoureux|+Chéri;Mon cœur;Mon amour;Bébé;Doudou;Loulou;Ma puce;Mon chat;Mon lapin;Trésor;Mon ange;Chouchou;Ma biche;Poussin;Mon chou;Ma belle
+amour|couples célèbres|+Roméo et Juliette;Brad Pitt et Angelina Jolie;Jay-Z et Beyoncé;William et Kate;Johnny et Sylvie Vartan;Tristan et Iseut;Bonnie et Clyde;Barbie et Ken;Mickey et Minnie;Rose et Jack;Adam et Ève;Shrek et Fiona
+tele|animateurs ou animatrices de télé|+Nagui;Arthur;Michel Drucker;Jean-Luc Reichmann;Jean-Pierre Foucault;Laurence Boccolini;Cyril Hanouna;Denis Brogniart;Karine Le Marchand;Christophe Dechavanne;Patrick Sébastien;Julien Lepers;Stéphane Plaza;Camille Combal;Faustine Bollaert
+tele|émissions de télé-réalité ou concours|+Loft Story;Koh-Lanta;Star Academy;The Voice;Top Chef;Secret Story;Danse avec les stars;Pékin Express;Le Meilleur Pâtissier;Nouvelle Star;L'amour est dans le pré;Mariés au premier regard;Les Anges;Les Marseillais;Incroyable Talent
+rire|humoristes|+Coluche;Gad Elmaleh;Florence Foresti;Jamel Debbouze;Élie Semoun;Dany Boon;Muriel Robin;Pierre Palmade;Raymond Devos;Les Inconnus;Blanche Gardin;Kev Adams;Jeff Panacloc;Anne Roumanoff;Laurent Gerra;Pierre Desproges;Paul Mirabel
+myst|choses qui portent bonheur ou malheur|+Chat noir;Échelle;Miroir cassé;Vendredi 13;Sel renversé;Parapluie ouvert;Trèfle à quatre feuilles;Fer à cheval;Coccinelle;Patte de lapin;Croiser les doigts;Pain à l'envers;Corbeau;Toucher du bois;Araignée
+corps|choses qu'on peut se casser ou se tordre|+Bras;Jambe;Cheville;Poignet;Nez;Doigt;Orteil;Côte;Clavicule;Dent;Genou;Coude;Épaule;Mâchoire;Coccyx;Pied
+fete|chansons ou chants de Noël|+Petit papa Noël;Vive le vent;Mon beau sapin;Douce nuit;Jingle Bells;Last Christmas;All I Want for Christmas Is You;Il est né le divin enfant;Minuit, chrétiens;Les anges dans nos campagnes;L'Enfant au tambour;White Christmas
+fete|costumes de déguisement|+Pirate;Princesse;Sorcière;Vampire;Clown;Cow-boy;Super-héros;Fantôme;Fée;Chevalier;Squelette;Pompier;Zombie;Docteur;Zorro;Chat;Momie
+espace|mots de l'espace|+Fusée;Planète;Étoile;Lune;Soleil;Galaxie;Comète;Astéroïde;Satellite;Astronaute;Orbite;Trou noir;Télescope;Mars;Météorite;Apesanteur;Navette;Combinaison
+tech|choses qu'on fait avec un téléphone|+Appeler;Envoyer un message;Photographier;Filmer;Écouter de la musique;Jouer;Payer;Se guider;Regarder l'heure;Regarder des vidéos;Mettre un réveil;Lire;Acheter;Calculer;S'éclairer;Scroller;Swiper
+nostal|jouets et jeux de notre enfance|+Barbie;Lego;Playmobil;Kapla;Pogs;Billes;Yo-yo;Corde à sauter;Tamagotchi;Furby;Toupie;Polly Pocket;Action Man;Élastique;Game Boy;Rubik's Cube;Scoubidou
 `;

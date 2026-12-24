@@ -78,4 +78,108 @@ fete|Calendrier de l'Avent|Pour les fêtes
 fete|Jour de l'An|Pour les fêtes
 tech|Intelligence artificielle|En informatique
 nostal|La Piste aux étoiles|Une émission
+cine|La Cité de la peur|Un film
+cine|Les Visiteurs|Un film
+cine|La Haine|Un film
+cine|Le Grand Bleu|Un film
+cine|Les Choristes|Un film
+cine|Les Tuche|Un film
+cine|Le Silence des agneaux|Un film
+cine|Les Évadés|Un film
+cine|Pulp Fiction|Un film
+cine|La Ligne verte|Un film
+cine|Danse avec les loups|Un film
+serie|Un gars, une fille|Une série
+serie|Caméra Café|Une série
+serie|Prison Break|Une série
+serie|Les Bridgerton|Une série
+serie|Peaky Blinders|Une série
+zik|Quand la musique est bonne|Une chanson
+zik|Je l'aime à mourir|Une chanson
+zik|Voyage, voyage|Une chanson
+zik|Bohemian Rhapsody|Une chanson
+zik|Pour que tu m'aimes encore|Une chanson
+zik|Aya Nakamura|Une chanteuse
+zik|Les Rolling Stones|Un groupe
+zik|Francis Cabrel|Un chanteur
+lit|Le Comte de Monte-Cristo|Un roman
+lit|Le Malade imaginaire|Une pièce de théâtre
+geo|Rio de Janeiro|Une ville
+geo|République tchèque|Un pays
+geo|Arabie saoudite|Un pays
+region|La Roche-sur-Yon|Une ville
+region|Boulogne-sur-Mer|Une ville
+food|Bœuf bourguignon|Un plat
+food|Tarte au citron|Un dessert
+food|Gratin dauphinois|Un plat
+hist|Marie-Antoinette|Un personnage
+hist|La prise de la Bastille|Un événement
+hist|Jules César|Un personnage
+nat|Rouge-gorge|Un oiseau
+nat|Coquelicot|Une fleur
+sport|Saut à la perche|Un sport
+sport|Natation synchronisée|Un sport
+sport|Roland-Garros|Un tournoi
+sport|Antoine Dupont|Un sportif
+foot|Olympique de Marseille|Un club
+foot|Didier Deschamps|Un entraîneur
+foot|Antoine Griezmann|Un joueur
+disney|La Belle et le Clochard|Un dessin animé
+disney|Les Aristochats|Un dessin animé
+disney|Le Livre de la jungle|Un dessin animé
+disney|Raiponce|Un dessin animé
+jv|Animal Crossing|Un jeu vidéo
+jv|Call of Duty|Un jeu vidéo
+swars|Dark Vador|Un personnage
+swars|Le Retour du Jedi|Un film
+swars|Obi-Wan Kenobi|Un personnage
+heros|Captain America|Un super-héros
+heros|Les Gardiens de la galaxie|Un film
+heros|Wonder Woman|Une super-héroïne
+fanta|Hermione Granger|Un personnage
+fanta|Le Prisonnier d'Azkaban|Un « Harry Potter »
+fanta|Bilbon Sacquet|Un personnage
+celeb|Brigitte Bardot|Une célébrité
+celeb|Angelina Jolie|Une célébrité
+celeb|Kim Kardashian|Une célébrité
+tele|Questions pour un champion|Une émission
+tele|Qui veut gagner des millions|Une émission
+tele|Des chiffres et des lettres|Une émission
+tele|Danse avec les stars|Une émission
+tele|Le Meilleur Pâtissier|Une émission
+rire|Florence Foresti|Une humoriste
+rire|Pierre Desproges|Un humoriste
+rire|Les Inconnus|Un trio d'humoristes
+polar|Hercule Poirot|Un détective
+polar|Arsène Lupin|Un gentleman cambrioleur
+polar|Commissaire Maigret|Un enquêteur
+auto|Porte-avions|Un véhicule
+auto|Ceinture de sécurité|Un objet
+jeux|Trivial Pursuit|Un jeu de société
+jeux|Jungle Speed|Un jeu de société
+jeux|La bonne paye|Un jeu de société
+voyage|La tour de Pise|Un monument
+voyage|Le Machu Picchu|Un site
+voyage|La statue de la Liberté|Un monument
+myst|Trèfle à quatre feuilles|Un porte-bonheur
+myst|Le monstre du Loch Ness|Une légende
+amour|Demande en mariage|Un grand moment
+amour|Lune de miel|Un voyage
+marque|Marks & Spencer|Une enseigne
+marque|Nespresso|Une marque
+quot|Machine à laver|Un objet
+quot|Tire-bouchon|Un objet
+quot|Papier toilette|Un objet
+tech|Mot de passe|Au quotidien
+tech|Réseau social|Au quotidien
+espace|Thomas Pesquet|Un spationaute
+espace|Étoile filante|Dans le ciel
+nostal|Récré A2|Une émission
+lang|Accent circonflexe|De la grammaire
+lang|Point d'interrogation|De la ponctuation
+fete|Feu d'artifice|Une fête
+fete|Poisson d'avril|Une farce
+corps|Colonne vertébrale|Le corps
+corps|Cage thoracique|Le corps
+myth|Le cheval de Troie|Une légende
 `;

@@ -154,4 +154,158 @@ lang|🌙🌝⏰😴❌|Passer une nuit blanche|Expression
 lang|🐂💪|Fort comme un bœuf|Expression
 lit|👸🟢🛏️🛏️🛏️|La Princesse au petit pois|Conte
 lit|🧒🍞🪨🌲👹|Le Petit Poucet|Conte
+swars|⚔️🌌👨‍👦|Star Wars|Film
+swars|👶💚🚀|The Mandalorian|Série
+heros|🟢💪😡|Hulk|Héros
+heros|🔨⚡👱‍♂️|Thor|Héros
+heros|🐜👨|Ant-Man|Héros
+heros|🐱👩🖤|Catwoman|Héros
+heros|🧊🛡️🇺🇸|Captain America|Héros
+heros|💀🏍️🔥|Ghost Rider|Héros
+fanta|💍🐉⛰️👣|Le Hobbit|Film
+fanta|🦁❄️🚪👑|Le Monde de Narnia|Film
+cine|🚆🧟‍♂️🇰🇷|Dernier train pour Busan|Film
+cine|🐷🌾👨‍🌾|Babe, le cochon devenu berger|Film
+cine|🚗🏎️💨👨‍🦲|Fast and Furious|Film
+cine|🏝️🏐👨|Seul au monde|Film
+cine|🐺💵📈|Le Loup de Wall Street|Film
+cine|⏰🔁🦫|Un jour sans fin|Film
+cine|☂️👩🎶🇬🇧|Mary Poppins|Film
+cine|💃🍉🎶|Dirty Dancing|Film
+cine|🏺🐍🤠|Indiana Jones|Film
+cine|🧟‍♂️🏺🇪🇬|La Momie|Film
+cine|👨‍🏫🎶👦👦|Les Choristes|Film
+cine|📮☔⬆️🍟|Bienvenue chez les Ch'tis|Film
+cine|🐻🎒🇬🇧|Paddington|Film
+cine|🐶⚫⚪👜|Les 101 Dalmatiens|Film
+cine|🏹🔥👧🏆|Hunger Games|Film
+cine|💣💥🏃‍♂️🎭|Mission impossible|Film
+cine|🔫🍸🚗🇬🇧|James Bond|Film
+cine|👨‍❤️‍👨🤠⛰️|Le Secret de Brokeback Mountain|Film
+cine|🦍🏙️✈️|King Kong|Film
+cine|🦎🏙️🔥|Godzilla|Film
+cine|👰🔪🩸⚔️|Kill Bill|Film
+cine|🥋🧹👴👦|Karaté Kid|Film
+cine|🤥👃📏|Pinocchio|Film
+cine|🍽️🤡👔😂|Le Dîner de cons|Film
+cine|💣☢️👨‍🔬|Oppenheimer|Film
+cine|🍊⏰|Orange mécanique|Film
+disney|🦌👶🌲|Bambi|Film
+disney|🐻👦🐆🌴|Le Livre de la jungle|Film
+disney|🐱🎩🎹🇫🇷|Les Aristochats|Film
+disney|👸😴🧵|La Belle au bois dormant|Film
+disney|👱‍♀️🗼🍳|Raiponce|Film
+disney|💪🏛️⚡|Hercule|Film
+disney|🧸🤠🚀|Toy Story|Film
+disney|👾🚪😱|Monstres et Cie|Film
+disney|🐜🌿🎪|1001 Pattes|Film
+disney|👨‍👩‍👧‍👦🦸🔴|Les Indestructibles|Film
+disney|👧🏽🌺👽🏄|Lilo et Stitch|Film
+disney|🦊🏹💰|Robin des Bois|Film
+serie|⚕️👩‍⚕️❤️🏥|Grey's Anatomy|Série
+serie|🚪🏃‍♂️🔓⛓️|Prison Break|Série
+serie|👱‍♀️👗🍸🗽|Sex and the City|Série
+serie|🏖️🏃‍♀️🔴👙|Alerte à Malibu|Série
+serie|🏰☕🍽️🇬🇧|Downton Abbey|Série
+serie|🎩🔪🥃🐎|Peaky Blinders|Série
+serie|👨‍💼📄😐|The Office|Série
+serie|🧽🍍🌊|Bob l'éponge|Dessin animé
+serie|🐷💗👢|Peppa Pig|Dessin animé
+serie|🐶👮🚨|La Pat' Patrouille|Dessin animé
+zik|🦁😴🌙|Le lion est mort ce soir|Chanson
+zik|💎🖐️✨|Diamonds|Chanson
+zik|🔔🛎️🎄|Jingle Bells|Chanson
+zik|🎹🧍‍♂️|Il jouait du piano debout|Chanson
+zik|🐟🥫|Les Sardines|Chanson
+zik|🎶🍋🌳|Lemon Tree|Chanson
+zik|🌊🏄🇺🇸|Surfin' U.S.A.|Chanson
+zik|🌸🌸|Flowers|Chanson
+zik|👮🚓🎸|The Police|Groupe
+zik|🪨🎸👅|Les Rolling Stones|Groupe
+zik|🪲🪲🪲🪲|Les Beatles|Groupe
+zik|🌶️👩👩👩|Les Spice Girls|Groupe
+zik|🔴🔥🌶️🎸|Red Hot Chili Peppers|Groupe
+lang|🐔🥶|Avoir la chair de poule|Expression
+lang|🐺🍽️|Avoir une faim de loup|Expression
+lang|🏃‍♂️🐇🐇|Courir deux lièvres à la fois|Expression
+lang|🔪💧|Un coup d'épée dans l'eau|Expression
+lang|🫒🔥|Mettre de l'huile sur le feu|Expression
+lang|👨‍🍳🥗😜|Raconter des salades|Expression
+lang|🐜🐜🦵|Avoir des fourmis dans les jambes|Expression
+lang|🦷📏|Avoir les dents longues|Expression
+lang|🕷️🏠|Avoir une araignée au plafond|Expression
+lang|🧠❄️|Garder la tête froide|Expression
+lang|🐂🌽|Prendre le taureau par les cornes|Expression
+lang|🍐✂️🍐|Couper la poire en deux|Expression
+lang|🐒💰|Payer en monnaie de singe|Expression
+lang|🌙🪝⭐|Décrocher la lune|Expression
+lang|🦶🦶🍽️|Mettre les pieds dans le plat|Expression
+lang|🐴🍽️|Manger comme un cheval|Expression
+food|🍔👑|Burger King|Marque
+food|🥖🐶|Hot-dog|Plat
+food|🍕🍍🌺|La pizza hawaïenne|Plat
+food|🥔🥩🔥|Le hachis parmentier|Plat
+marque|🍏💻|Apple|Marque
+marque|🐊👕|Lacoste|Marque
+marque|🐴🏎️🔴|Ferrari|Marque
+marque|🐮💜🍫|Milka|Marque
+marque|🐂🔴🥤|Red Bull|Marque
+marque|⭐☕|Starbucks|Marque
+marque|🐻🍬|Haribo|Marque
+geo|🐻❄️🧊🇩🇰|Le Groenland|Lieu
+geo|🍁🏒|Le Canada|Pays
+geo|🐨🦘|L'Australie|Pays
+geo|🧀⛰️⌚🍫|La Suisse|Pays
+geo|🌷🚲🧀|Les Pays-Bas|Pays
+geo|🗽🍎🌃|New York|Ville
+geo|🎰🌵🎲|Las Vegas|Ville
+geo|🛶🎭❤️|Venise|Ville
+region|🥨🏠🍷🎄|L'Alsace|Région
+region|🥞🍎🌧️⚓|La Bretagne|Région
+lit|🐜🦗❄️|La Cigale et la Fourmi|Fable
+lit|🐢🐇🏁|Le Lièvre et la Tortue|Fable
+lit|🐦‍⬛🧀🦊|Le Corbeau et le Renard|Fable
+lit|⛺🏝️👣👨|Robinson Crusoé|Livre
+lit|🌊🐙🚢2️⃣0️⃣|Vingt mille lieues sous les mers|Livre
+lit|👧🐻🐻🐻🥣|Boucle d'or et les Trois Ours|Conte
+lit|🍬🏠👦👧🧙‍♀️|Hansel et Gretel|Conte
+lit|🦆😢🦢|Le Vilain Petit Canard|Conte
+jv|🦍🛢️🍌|Donkey Kong|Jeu vidéo
+jv|⚽🎮2️⃣|FIFA|Jeu vidéo
+jv|🍬🍭💥|Candy Crush|Jeu vidéo
+jv|🏺👩🔫🏔️|Tomb Raider|Jeu vidéo
+jv|🚜🌾🐔|Farming Simulator|Jeu vidéo
+anime|👊🐼👧🍜|Ranma ½|Manga
+anime|🐱🚌🌳☔|Mon voisin Totoro|Film
+anime|🔴🧥🔫😎👗|Nicky Larson|Manga
+hist|🍎💡👨‍🔬|Isaac Newton|Personnage
+hist|🎩✋🐴🏝️|Napoléon|Personnage
+hist|🐍👸🇪🇬|Cléopâtre|Personnage
+hist|🚢🌎1️⃣4️⃣9️⃣2️⃣|Christophe Colomb|Personnage
+fete|🐟📎😂|Le poisson d'avril|Fête
+fete|🥚🐰🔔|Pâques|Fête
+fete|🎃👻🍬|Halloween|Fête
+fete|👑🥧🫘|La galette des Rois|Fête
+fete|💐👩☀️|La fête des Mères|Fête
+fete|🎆🇫🇷|Le 14 Juillet|Fête
+sport|🚴💛⛰️|Le Tour de France|Événement
+sport|🎾🟠🇫🇷|Roland-Garros|Événement
+sport|⛵🌍🧍|Le Vendée Globe|Événement
+foot|⚽🐐🇦🇷|Lionel Messi|Joueur
+foot|⚽👨‍🦲🤕🇫🇷|Zinédine Zidane|Joueur
+tele|👨‍🍳🔝🔪|Top Chef|Émission
+tele|🏰🔑🐯💰|Fort Boyard|Émission
+tele|💺🔴🎤|The Voice|Émission
+tele|👨‍🌾❤️🐄|L'amour est dans le pré|Émission
+tele|🎡🔤💰|La Roue de la fortune|Émission
+celeb|👑💅🍋🐝|Beyoncé|Vedette
+myst|🛸👽🌵🇺🇸|Roswell|Affaire
+myst|🦕🌊📸|Le monstre du Loch Ness|Légende
+myst|🐺👨🌕|Le loup-garou|Créature
+myth|🐂🧵🏛️|Le Minotaure|Mythe
+myth|🐴🪵🏰|Le cheval de Troie|Mythe
+myth|☀️🪶👦⬇️|Icare|Mythe
+jeux|🔍🕯️🏠🔪|Le Cluedo|Jeu
+jeux|🎩🏨💵🚂|Le Monopoly|Jeu
+jeux|🚢💥🔢|La bataille navale|Jeu
 `;

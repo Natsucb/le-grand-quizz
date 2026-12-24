@@ -72,4 +72,94 @@ marque|Ticket chic…|ticket choc
 marque|Dop, dop, dop…|adoptez Dop
 zik|Non, rien de rien…|non, je ne regrette rien
 zik|Ne me quitte pas…|il faut oublier
+lang|Qui se ressemble…|s'assemble
+lang|L'appétit vient…|en mangeant
+lang|La fin justifie…|les moyens
+lang|Le temps…|c'est de l'argent
+lang|Chacun voit midi…|à sa porte
+lang|Les murs ont…|des oreilles
+lang|Qui veut la fin…|veut les moyens
+lang|Il n'y a que la vérité…|qui blesse
+lang|La curiosité est…|un vilain défaut
+lang|L'argent ne fait pas…|le bonheur
+lang|Les absents ont…|toujours tort
+lang|L'union fait…|la force
+lang|Qui aime bien…|châtie bien
+lang|Un malheur n'arrive…|jamais seul
+lang|Toute peine mérite…|salaire
+lang|Il faut rendre à César…|ce qui est à César
+lang|Il ne faut pas mettre tous ses œufs…|dans le même panier
+lang|À l'impossible…|nul n'est tenu
+lang|Faute de grives…|on mange des merles
+lang|Il ne faut jamais dire : fontaine…|je ne boirai pas de ton eau
+lang|Le malheur des uns…|fait le bonheur des autres
+lang|Deux avis valent…|mieux qu'un
+lang|Qui dort…|dîne
+lang|Heureux au jeu…|malheureux en amour
+lang|Jamais deux…|sans trois
+lang|Les grands esprits…|se rencontrent
+lang|L'erreur est…|humaine
+lang|Qui va lentement…|va sûrement
+lang|Tel est pris…|qui croyait prendre
+lang|Mains froides…|cœur chaud
+lang|Il faut que jeunesse…|se passe
+lang|Il n'y a pas de sot…|métier
+lang|Les conseilleurs ne sont pas…|les payeurs
+lang|Le mieux est…|l'ennemi du bien
+lang|À la Sainte-Catherine…|tout bois prend racine
+lang|En mai…|fais ce qu'il te plaît
+lang|On n'apprend pas à un vieux singe…|à faire la grimace
+lang|Le ridicule ne…|tue pas
+lang|La nuit porte…|conseil
+lang|Une de perdue…|dix de retrouvées
+lang|Ce qui ne nous tue pas…|nous rend plus forts
+lit|Tout vient à point…|à qui sait attendre
+lit|Tout flatteur…|vit aux dépens de celui qui l'écoute
+lit|La raison du plus fort…|est toujours la meilleure
+lit|Maître Corbeau, sur un arbre perché…|tenait en son bec un fromage
+lit|La cigale, ayant chanté…|tout l'été
+lit|Demain, dès l'aube, à l'heure où…|blanchit la campagne
+lit|Va, je ne te…|hais point
+lit|Rodrigue, as-tu…|du cœur ?
+lit|Cachez ce sein…|que je ne saurais voir
+marque|Vous n'imaginez pas tout ce que…|Citroën peut faire pour vous
+marque|Un verre, ça va ; trois verres…|bonjour les dégâts
+marque|Il n'y a que Maille…|qui m'aille
+marque|Red Bull…|donne des ailes
+hist|Liberté, égalité…|fraternité
+hist|Vive le Québec…|libre
+hist|Du haut de ces pyramides, quarante siècles…|vous contemplent
+nostal|Une souris verte…|qui courait dans l'herbe
+nostal|Au clair de la lune, mon ami…|Pierrot
+nostal|Sur le pont d'Avignon…|on y danse, on y danse
+nostal|Promenons-nous dans les bois…|pendant que le loup n'y est pas
+nostal|Meunier, tu dors…|ton moulin va trop vite
+nostal|Un éléphant qui se balançait…|sur une toile d'araignée
+nostal|Alouette, gentille alouette…|alouette, je te plumerai
+nostal|Au feu, les pompiers…|la maison qui brûle
+zik|Emmenez-moi au bout…|de la terre
+zik|Aux Champs-Élysées…|au soleil, sous la pluie
+zik|Je m'appelle Hélène…|je suis une fille comme les autres
+zik|Quand on n'a que…|l'amour
+zik|Petite Marie, je parle…|de toi
+zik|Toi plus moi…|plus tous ceux qui le veulent
+zik|Elle voulait qu'on l'appelle…|Venise
+zik|Il jouait du piano…|debout
+disney|Hakuna Matata, mais quelle phrase…|magnifique
+disney|Il en faut peu…|pour être heureux
+disney|Un jour, mon prince…|viendra
+sport|L'important…|c'est de participer
+sport|Plus vite, plus haut…|plus fort
+swars|Que la Force…|soit avec toi
+polar|Élémentaire…|mon cher Watson
+amour|Jusqu'à ce que la mort…|nous sépare
+myst|Sept ans de malheur pour…|un miroir cassé
+lang|Mieux vaut prévenir…|que guérir
+lang|Plaie d'argent…|n'est pas mortelle
+lang|Il vaut mieux être seul…|que mal accompagné
+lang|La parole est d'argent…|mais le silence est d'or
+lang|Impossible n'est pas…|français
+hist|C'est un petit pas pour l'homme…|un bond de géant pour l'humanité
+nostal|Il était un petit navire…|qui n'avait jamais navigué
+zik|Je t'aime…|moi non plus
 `;

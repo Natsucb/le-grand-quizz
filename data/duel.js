@@ -281,4 +281,215 @@ Splouche|3|Mot inventé
 Glurpiner|3|Mot inventé
 Un bourre-pif|2|Un coup de poing sur le nez
 Le bif|1|L'argent
+# Champagne ou parfum ?|Champagne|Parfum|Aucun des deux
+Ruinart|1
+Shalimar|2|Guerlain
+Dom Pérignon|1
+Opium|2|Yves Saint Laurent
+Moët|1
+Poison|2|Dior
+Milka|3|Du chocolat
+Veuve Clicquot|1
+Angel|2|Thierry Mugler
+Pastis|3
+# Marvel ou DC Comics ?|Marvel|DC Comics|Aucun des deux
+Batman|2
+Iron Man|1
+Superman|2
+Hulk|1
+Wonder Woman|2
+Deadpool|1
+Zorro|3
+Aquaman|2
+Black Panther|1
+Flash|2
+Les Indestructibles|3|Pixar
+Joker|2
+# Os ou muscle ?|Os|Muscle|Ni l'un ni l'autre
+Fémur|1
+Biceps|2
+Trapèze|2|Même si un os du poignet porte aussi ce nom
+Tibia|1
+Rate|3|Un organe
+Clavicule|1
+Mollet|3|Une partie de la jambe, avec plusieurs muscles
+Humérus|1
+Quadriceps|2
+Rétine|3|Dans l'œil
+Rotule|1
+# Ville d'Italie ou plat italien ?|Ville|Plat|Les deux
+Turin|1
+Risotto|2
+Osso buco|2
+Vérone|1
+Carbonara|2
+Bari|1
+Lasagnes|2
+Tiramisu|2
+Sienne|1
+Parme|1
+# Danse ou fromage ?|Danse|Fromage|Ni l'un ni l'autre
+Flamenco|1
+Gorgonzola|2
+Mazurka|1
+Pecorino|2
+Bachata|1
+Ricotta|2
+Samba|1
+Scamorza|2
+Merengue|1|À ne pas confondre avec la meringue
+Gouda|2
+Rigatoni|3|Des pâtes
+# Ville de France ou vin ?|Ville seulement|Vin|Ni l'un ni l'autre
+Limoges|1
+Sancerre|2|Le vin et le village
+Pommard|2|Le vin et le village
+Dunkerque|1
+Chablis|2|Le vin et le village
+Roubaix|1
+Pastis|3
+Saint-Émilion|2|Le vin et le village
+Brest|1
+Gigondas|2|Le vin et le village
+Cidre|3
+# Instrument de musique ou plat ?|Instrument|Plat|Ni l'un ni l'autre
+Ukulélé|1
+Moussaka|2
+Djembé|1
+Balalaïka|1
+Goulasch|2
+Bibimbap|2
+Kimono|3
+Didgeridoo|1
+Tajine|2
+Cithare|1
+Yourte|3
+# Personnage de Friends ou des Simpson ?|Friends|Les Simpson|Aucune des deux
+Chandler|1
+Moe|2
+Phoebe|1
+Milhouse|2
+Gunther|1
+Monsieur Burns|2
+Sheldon|3|The Big Bang Theory
+Joey|1
+Apu|2
+Barney Stinson|3|How I Met Your Mother
+Janice|1
+# Fleur ou prénom ?|Fleur seulement|Prénom seulement|Les deux
+Rose|3
+Tulipe|1
+Capucine|3
+Pissenlit|1
+Nathalie|2
+Iris|3
+Jonquille|1
+Violette|3
+Sandrine|2
+Marguerite|3
+Orchidée|1
+Patrick|2
+# Molière ou Shakespeare ?|Molière|Shakespeare|Ni l'un ni l'autre
+Hamlet|2
+L'Avare|1
+Macbeth|2
+Le Cid|3|Corneille
+Tartuffe|1
+Othello|2
+Cyrano de Bergerac|3|Edmond Rostand
+Les Fourberies de Scapin|1
+Le Roi Lear|2
+Le Malade imaginaire|1
+Phèdre|3|Racine
+# Avec un ballon, une balle ou rien ?|Un ballon|Une balle|Ni l'un ni l'autre
+Handball|1
+Tennis|2
+Badminton|3|Un volant
+Golf|2
+Rugby|1
+Hockey sur glace|3|Un palet
+Basket|1
+Baseball|2
+Curling|3|Une pierre
+Water-polo|1
+Squash|2
+# Dieu grec, romain ou nordique ?|Grec|Romain|Nordique
+Zeus|1
+Thor|3
+Jupiter|2
+Odin|3
+Poséidon|1
+Mars|2
+Vénus|2
+Loki|3
+Aphrodite|1
+Neptune|2
+Arès|1
+# Louvre, Orsay ou New York ?|Le Louvre|Orsay|New York
+La Joconde|1
+La Vénus de Milo|1
+La Nuit étoilée de Van Gogh, avec le village|3|Au MoMA
+Le Déjeuner sur l'herbe|2
+La Liberté guidant le peuple|1
+Le Radeau de la Méduse|1
+Bal du moulin de la Galette|2
+Les Demoiselles d'Avignon|3|Au MoMA
+Olympia de Manet|2
+Les Noces de Cana|1
+# Nagui, Reichmann ou Arthur ?|Nagui|Jean-Luc Reichmann|Arthur
+Taratata|1
+Les Douze Coups de midi|2
+Vendredi tout est permis|3
+N'oubliez pas les paroles|1
+Attention à la marche !|2
+Tout le monde veut prendre sa place|1|À ses débuts
+Les Enfants de la télé|3|Pendant longtemps
+À prendre ou à laisser|3
+Que le meilleur gagne|1
+# Avant ou après l'an 2000 ?|Avant 2000|En 2000 ou après|Ça n'existe pas
+Le DVD|1|1996 au Japon
+YouTube|2|2005
+Le Tamagotchi|1|1996
+L'iPod|2|2001
+Google|1|1998
+Facebook|2|2004
+Loft Story|2|2001
+La Game Boy|1|1989
+L'euro dans nos poches|2|2002
+Harry Potter, le premier livre|1|1997
+# Royaume-Uni, États-Unis ou Canada ?|Royaume-Uni|États-Unis|Canada
+Céline Dion|3
+Adele|1
+Beyoncé|2
+Justin Bieber|3
+Ed Sheeran|1
+Taylor Swift|2
+Elton John|1
+Bryan Adams|3
+Bruce Springsteen|2
+Drake|3
+Coldplay|1
+Katy Perry|2
+# Zidane, Mbappé ou Platini ?|Zidane|Mbappé|Platini
+Né à Marseille|1
+Né à Paris|2
+A joué à Nancy|3
+Champion du monde à 19 ans|2
+Un coup de tête en finale|1
+Neuf buts à l'Euro 1984|3
+Trois buts en finale d'une Coupe du monde|2
+A entraîné le Real Madrid|1
+Trois Ballons d'or de suite|3
+A joué au Paris Saint-Germain|2
+# Noël ou Halloween ?|Noël|Halloween|Aucun des deux
+La citrouille creusée|2
+La bûche|1
+Les œufs en chocolat|3|Pâques
+« Des bonbons ou un sort »|2
+Le muguet|3|Le 1er mai
+Le houx|1
+Le squelette|2
+Le calendrier de l'Avent|1
+La galette|3|L'Épiphanie
+Rudolph|1
 `;

@@ -103,4 +103,112 @@ geo|Combien d'heures dure un vol direct de Paris à New York, environ ?|8|heures
 monde|Combien de langues parle-t-on dans le monde, environ ?|7000|langues
 hist|Combien de pièces compte le château de Versailles ?|2300|pièces
 hist|Combien de personnes se trouvaient à bord du Titanic, environ ?|2200|personnes
+geo|Quelle est l'altitude de l'Everest ?|8849|mètres
+geo|Combien d'États comptent les États-Unis ?|50|États
+geo|Combien de pays partagent une frontière terrestre avec la Chine ?|14|pays|Autant que la Russie.
+geo|Combien mesure le Nil, selon la valeur la plus citée ?|6650|kilomètres
+geo|Combien de fuseaux horaires couvre la Russie ?|11|fuseaux
+region|Combien de mètres mesure la dune du Pilat, environ ?|103|mètres|Sa hauteur change un peu chaque année.
+region|Combien de marches faut-il monter jusqu'en haut de l'Arc de triomphe ?|284|marches
+region|Combien de cheminées compte le château de Chambord ?|282|cheminées
+region|Combien de ponts franchissent la Seine à Paris ?|37|ponts|Passerelles comprises.
+hist|À quel âge Louis XIV est-il devenu roi ?|4|ans|Quatre ans et huit mois.
+hist|Quel âge avait Napoléon à sa mort ?|51|ans
+hist|Combien de jours a duré la Commune de Paris ?|72|jours
+hist|Combien de temps a duré le règne d'Élisabeth II ?|70|ans
+sci|Combien de degrés fait un tour complet ?|360|degrés
+sci|Quelle est la température la plus basse possible, en degrés Celsius sous zéro ?|273|degrés sous zéro|Le zéro absolu : −273,15 °C.
+sci|Combien de kilomètres parcourt la lumière en une seconde, à peu près ?|300000|kilomètres
+nat|Combien de dents a un chien adulte ?|42|dents
+nat|Combien de dents a un requin blanc en activité dans la gueule, environ ?|50|dents|Et plusieurs rangées de réserve derrière.
+nat|Combien de kilos de nourriture un éléphant mange-t-il par jour, environ ?|150|kilos
+nat|Combien de semaines dure la grossesse d'une chatte, environ ?|9|semaines
+nat|Quel âge a atteint le plus vieux chat connu, Creme Puff ?|38|ans
+nat|Combien de griffes a un chat, en général ?|18|griffes|Cinq à chaque patte avant, quatre à chaque patte arrière.
+corps|Combien de dents a un adulte, dents de sagesse comprises ?|32|dents
+corps|Combien de vertèbres compte la colonne d'un enfant, avant qu'elles se soudent ?|33|vertèbres
+corps|Combien de mètres mesure l'intestin grêle, environ ?|6|mètres
+corps|Combien d'os y a-t-il dans une main, poignet compris ?|27|os
+corps|Quelle taille mesurait l'homme le plus grand de l'histoire, Robert Wadlow ?|272|centimètres
+cine|Combien de films officiels « Star Wars » racontent la saga principale des Skywalker ?|9|films
+cine|Combien d'Oscars a reçus Walt Disney dans sa vie, en comptant les prix d'honneur ?|26|Oscars|C'est le record.
+serie|Combien de saisons compte « Stranger Things » ?|5|saisons
+serie|Combien de joueurs participent au jeu de la première saison de « Squid Game » ?|456|joueurs
+zik|À quel âge Mozart est-il mort ?|35|ans
+zik|Combien de cordes a une harpe de concert ?|47|cordes
+lit|En quelle année est paru « Le Petit Prince » ?|1943||À New York d'abord.
+lit|Combien de travaux doit accomplir Hercule ?|12|travaux
+lit|En combien de jours Phileas Fogg doit-il faire le tour du monde ?|80|jours
+sport|Combien de kilomètres fait exactement un marathon, arrondi au plus proche ?|42|kilomètres|42,195 km.
+sport|Combien de buts Just Fontaine a-t-il marqués à la Coupe du monde 1958 ?|13|buts
+sport|Combien de médailles d'or a gagnées Michael Phelps aux Jeux olympiques ?|23|médailles
+sport|Combien de fois Rafael Nadal a-t-il gagné Roland-Garros ?|14|fois
+sport|Quelle est la longueur d'une piscine olympique ?|50|mètres
+sport|Quelle est la largeur d'un but de football, en centimètres ?|732|centimètres
+sport|Combien de médailles la France a-t-elle gagnées aux Jeux olympiques de Paris 2024 ?|64|médailles
+sport|Quel est le record du monde du 100 mètres hommes, en centièmes de seconde ?|958|centièmes|9 secondes 58, Usain Bolt en 2009.
+food|Combien de calories contient une banane moyenne, environ ?|90|calories
+food|Combien de grammes de sel par jour recommande au maximum l'OMS ?|5|grammes
+food|Combien de litres de lait faut-il pour faire un kilo d'emmental, environ ?|12|litres
+food|Combien de raisin faut-il pour une bouteille de vin, en grammes, environ ?|1000|grammes|Entre un kilo et 1,3 kilo.
+jv|Combien de Pokémon comptait la première génération ?|151|Pokémon
+jv|Combien de joueurs s'affrontent dans une partie classique de Fortnite Battle Royale ?|100|joueurs
+espace|Combien de lunes a Mars ?|2|lunes|Phobos et Déimos.
+espace|Combien d'hommes ont marché sur la Lune ?|12|hommes
+espace|Combien de jours Thomas Pesquet a-t-il passés dans l'espace pendant sa première mission ?|196|jours
+espace|Quel âge a le Soleil, en milliards d'années, à l'arrondi ?|5|milliards d'années|Environ 4,6.
+quot|Combien de minutes compte une journée ?|1440|minutes
+quot|Combien de jours fériés compte la France métropolitaine, hors Alsace-Moselle ?|11|jours
+fete|Combien de jours séparent Noël du jour de l'An ?|7|jours
+fete|Combien de rennes tirent le traîneau du père Noël, Rudolph compris ?|9|rennes
+jeux|Combien de cartes compte un jeu de Uno classique ?|108|cartes|Les boîtes récentes en ont 112.
+jeux|Combien de cases a un plateau de Scrabble ?|225|cases|15 sur 15.
+jeux|Combien de dominos compte un jeu classique ?|28|dominos
+jeux|Combien de points font tous les points d'un dé additionnés ?|21|points
+foot|Combien de buts ont été marqués en finale de la Coupe du monde 2018 ?|6|buts|4 à 2 pour la France contre la Croatie.
+foot|Quel âge avait Kylian Mbappé quand il a gagné la Coupe du monde ?|19|ans
+auto|Combien de kilomètres mesure le circuit des 24 Heures du Mans, arrondi ?|14|kilomètres|13,6 km.
+auto|Quel est le record de vitesse du TGV sur rail, en 2007 ?|575|km/h|574,8 km/h.
+voyage|Quelle est la hauteur de la statue de la Liberté avec son socle ?|93|mètres
+hist|En quelle année Jeanne d'Arc est-elle morte ?|1431
+hist|En quelle année Christophe Colomb est-il arrivé en Amérique ?|1492
+hist|En quelle année le mur de Berlin a-t-il été construit ?|1961
+hist|En quelle année Charles de Gaulle est-il mort ?|1970
+hist|En quelle année a été inaugurée la tour Eiffel ?|1889
+hist|En quelle année le Titanic a-t-il coulé ?|1912
+sci|Combien font 17 × 17 ?|289
+sci|Combien font 25 × 25 ?|625
+cine|En quelle année est sorti « La Grande Vadrouille » ?|1966
+cine|En quelle année est sorti « Le Roi lion », le dessin animé ?|1994
+cine|En quelle année est sorti « E.T. » ?|1982
+serie|En quelle année le premier épisode de « Friends » a-t-il été diffusé ?|1994
+serie|En quelle année « Game of Thrones » a-t-il commencé ?|2011
+zik|En quelle année Johnny Hallyday est-il né ?|1943
+zik|En quelle année est sorti l'album « Thriller » ?|1982
+zik|En quelle année Claude François est-il mort ?|1978
+zik|En quelle année Stromae a-t-il sorti « Papaoutai » ?|2013
+zik|En quelle année a eu lieu la première Fête de la musique ?|1982
+sport|En quelle année ont eu lieu les premiers Jeux olympiques modernes ?|1896
+sport|En quelle année a eu lieu le premier Tour de France ?|1903
+jv|En quelle année est sortie la première PlayStation au Japon ?|1994
+jv|En quelle année est sortie la Nintendo Switch ?|2017
+tech|En quelle année Facebook a-t-il été créé ?|2004
+tech|En quelle année Wikipédia a-t-elle été lancée ?|2001
+tech|En quelle année le Minitel s'est-il arrêté pour de bon ?|2012
+nostal|En quelle année a commencé « Le Club Dorothée » ?|1987
+nostal|En quelle année l'euro est-il arrivé dans nos porte-monnaie ?|2002
+nostal|En quelle année est sortie la Renault Twingo ?|1993
+nostal|En quelle année a été diffusée la première saison de « Loft Story » en France ?|2001
+marque|En quelle année est né Coca-Cola ?|1886
+foot|En quelle année le Paris Saint-Germain a-t-il été fondé ?|1970
+auto|En quelle année le TGV a-t-il roulé pour ses premiers voyageurs ?|1981
+swars|En quelle année est sorti « Le Retour du Jedi » ?|1983
+heros|En quelle année Superman est-il apparu ?|1938
+voyage|En quelle année a ouvert Disneyland Paris ?|1992
+sci|À quelle température le fer fond-il ?|1538|degrés
+nat|À quelle vitesse court une autruche en pointe ?|70|km/h
+cine|En quelle année est sorti « Intouchables » ?|2011
+cine|En quelle année est sorti « Matrix » ?|1999
+cine|En quelle année est sorti « Les Bronzés » ?|1978
+tech|En quelle année le premier iPhone est-il sorti ?|2007
 `;
