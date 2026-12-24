@@ -1,5 +1,6 @@
 // Les 40 épreuves. Chaque moteur décrit : init, scène publique, commandes du maître du jeu, actions, messages des équipes.
 import { BANQUES, BAC, THEMES, STYLES, melange, tirer, marquerVue, marquerLigne, estNulle, ligneEchelle, lignesMarathon, categorie } from './contenu.js';
+import ANECDOTES from '../data/anecdotes.js';
 import { h, pl } from './ui.js';
 
 const nettoie = s => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
@@ -21,24 +22,24 @@ const secouer = s => { const a = [...majus(s)]; let m; do m = melange(a); while 
 const buzzer = {
   init(R, H, n) {
     const k = R.k;
-    if (k === 'duel') { R.items = H.tirer('duel', n).flatMap(g => melange(g.items.filter(x => !estNulle('duel', x.p))).slice(0, 8).map((x, j) => ({ src: x.p, lab: g.q, q: x.p, ch: g.ch, rep: g.ch[x.n], note: x.note, neuf: j === 0 }))); }
+    if (k === 'duel') { R.items = H.tirer('duel', n).flatMap(g => melange(g.items.filter(x => !estNulle('duel', x.p))).slice(0, 8).map((x, j) => ({ src: x.p, lab: g.q, q: x.p, ch: g.ch, rep: g.ch[x.n], anec: x.anec, neuf: j === 0 }))); }
     else R.items = H.tirer(k, n, true, [], k === 'buzz' ? H.niveaux(n) : null).map(x => buzzer.fiche(k, x));
     buzzer.prep(R, H);
   },
   fiche(k, x) {
     const f = (() => {
       if (k === 'btm') return { lab: STYLES[x.s], m: x, rep: `${x.w} — ${x.a}`, titre: x.w, art: x.a };
-      if (k === 'bte') return { lab: { Film: 'Quel film ?', 'Série': 'Quelle série ?', Disney: 'Quel Disney ?', Anime: 'Quel anime ?', 'Dessin animé': 'Quel dessin animé ?', 'Jeu vidéo': 'Quel jeu vidéo ?' }[x.s], m: x, rep: x.o, note: `« ${x.w} », ${x.a}` };
-      if (k === 'indices') return { lab: 'Qui suis-je ?', ind: x.ind, rep: x.r };
-      if (k === 'emoji') return { lab: { Film: 'Quel film ?', 'Série': 'Quelle série ?', Chanson: 'Quelle chanson ?', 'Jeu vidéo': 'Quel jeu vidéo ?', Anime: 'Quel anime ?', Expression: 'Quelle expression ?', Livre: 'Quel livre ?', Conte: 'Quel conte ?' }[x.type], emo: x.q, rep: x.r };
-      if (k === 'repliques') return { lab: { marque: 'De quelle marque est ce slogan ?', hist: 'Qui a dit ça ?' }[x.th] || 'D’où vient cette réplique ?', q: x.q, rep: x.r, note: x.note };
+      if (k === 'bte') return { lab: { Film: 'Quel film ?', 'Série': 'Quelle série ?', Disney: 'Quel Disney ?', Anime: 'Quel anime ?', 'Dessin animé': 'Quel dessin animé ?', 'Jeu vidéo': 'Quel jeu vidéo ?' }[x.s], m: x, rep: x.o, anec: `« ${x.w} », ${x.a}` };
+      if (k === 'indices') return { lab: 'Qui suis-je ?', ind: x.ind, rep: x.r, anec: ANECDOTES.indices?.[x.r] };
+      if (k === 'emoji') return { lab: { Film: 'Quel film ?', 'Série': 'Quelle série ?', Chanson: 'Quelle chanson ?', 'Jeu vidéo': 'Quel jeu vidéo ?', Anime: 'Quel anime ?', Expression: 'Quelle expression ?', Livre: 'Quel livre ?', Conte: 'Quel conte ?' }[x.type], emo: x.q, rep: x.r, anec: x.anec };
+      if (k === 'repliques') return { lab: { marque: 'De quelle marque est ce slogan ?', hist: 'Qui a dit ça ?' }[x.th] || 'D’où vient cette réplique ?', q: x.q, rep: x.r, anec: x.anec };
       if (k === 'voyelles') return { lab: x.type + ' sans voyelles', mot: sansVoyelles(x.q), rep: x.q };
       if (k === 'anagrammes') return { lab: x.type, mot: secouer(x.q), rep: x.q };
-      if (k === 'commun') return { lab: 'Quel est leur point commun ?', puces: melange(x.l).map(v => [v, 0]), rep: x.r, note: x.note };
-      if (k === 'images') return { lab: { Film: 'Quel film ?', 'Série': 'Quelle série ?', Anime: 'Quel anime ?', 'Dessin animé': 'Quel dessin animé ?', 'Jeu vidéo': 'Quel jeu vidéo ?', 'Célébrité': 'Qui est-ce ?', Lieu: 'Quel est ce lieu ?', Tableau: 'Quelle est cette œuvre ?' }[x.type], img: { url: x.img, cadre: x.cadre, cr: x.cr }, rep: x.r, note: x.note };
-      if (k === 'phrase') return { lab: x.th === 'marque' ? 'Finissez le slogan' : 'Finissez la phrase', q: x.q, rep: x.r };
-      if (k === 'traduit') return { lab: { Chanson: 'Quel est le vrai titre de cette chanson ?', Film: 'Quel est le vrai titre de ce film ?', 'Série': 'Quel est le vrai titre de cette série ?', 'Jeu vidéo': 'Quel est le vrai titre de ce jeu ?' }[x.type], q: `« ${x.q} »`, rep: x.r, note: x.note };
-      return { lab: THEMES[x.th], th: x.th, niv: x.niv, q: x.q, rep: x.r, note: x.note };
+      if (k === 'commun') return { lab: 'Quel est leur point commun ?', puces: melange(x.l).map(v => [v, 0]), rep: x.r, note: x.note, anec: x.anec };
+      if (k === 'images') return { lab: { Film: 'Quel film ?', 'Série': 'Quelle série ?', Anime: 'Quel anime ?', 'Dessin animé': 'Quel dessin animé ?', 'Jeu vidéo': 'Quel jeu vidéo ?', 'Célébrité': 'Qui est-ce ?', Lieu: 'Quel est ce lieu ?', Tableau: 'Quelle est cette œuvre ?' }[x.type], img: { url: x.img, cadre: x.cadre, cr: x.cr }, rep: x.r, note: x.note, anec: ANECDOTES.images?.[x.r] };
+      if (k === 'phrase') return { lab: x.th === 'marque' ? 'Finissez le slogan' : 'Finissez la phrase', q: x.q, rep: x.r, anec: x.anec };
+      if (k === 'traduit') return { lab: { Chanson: 'Quel est le vrai titre de cette chanson ?', Film: 'Quel est le vrai titre de ce film ?', 'Série': 'Quel est le vrai titre de cette série ?', 'Jeu vidéo': 'Quel est le vrai titre de ce jeu ?' }[x.type], q: `« ${x.q} »`, rep: x.r, anec: x.anec };
+      return { lab: THEMES[x.th], th: x.th, niv: x.niv, q: x.q, rep: x.r, anec: x.anec };
     })();
     f.src = x.q; return f;
   },
@@ -49,14 +50,14 @@ const buzzer = {
     if (x.ind) s.ind = x.ind.slice(0, R.nb);
     if (x.ind && !rev) s.info = `${pl(6 - R.nb, 'point')} en jeu`;
     if (x.m) s.disque = { on: R.son, cov: rev ? x.m.c : null };
-    if (rev) { s.rep = x.rep; s.note = x.note; s.res = R.res; if (x.ch) s.bon = x.ch.indexOf(x.rep); }
+    if (rev) { s.rep = x.rep; s.res = R.res; if (x.ch) s.bon = x.ch.indexOf(x.rep); }
     s.main = R.etape === 'main' ? R.main : null;
     if (x.puces) s.lu = 1;
     if (t) s.in = rev ? { k: 'attente', t: '' } : { k: 'buzz', main: R.main, ouvert: R.etape === 'ouvert', hors: R.hors.includes(t) };
     return s;
   },
   mj(R, H) {
-    const x = R.items[R.i], o = { sec: h(x.rep), note: x.note, btns: [], plus: '' };
+    const x = R.items[R.i], o = { sec: h(x.rep), note: x.note, anec: x.anec, btns: [], plus: '' };
     if (x.m && (R.son || R.etape === 'reveal')) o.plus += `<div class="mj-ligne">${R.son ? '<button data-a="pause" class="b moyen">Pause</button>' : `<button data-a="jouer" class="b moyen go">${R.etape === 'reveal' ? 'Écouter la suite' : 'Lancer l’extrait'}</button>`}<button data-a="debut" class="b moyen">Reprendre au début</button></div>`;
     if (R.etape === 'ouvert') {
       if (x.ind && R.nb < 5) o.btns.push(B('indice', 'Indice suivant', 'go', 'plus'));
@@ -92,17 +93,17 @@ const buzzer = {
 const fmt = n => n.toLocaleString('fr-FR', { useGrouping: n >= 10000, maximumFractionDigits: 2 });
 const saisie = {
   init(R, H, n) { R.items = H.tirer(R.k, n).map(saisie.fiche); saisie.prep(R, H); },
-  fiche: x => ({ th: x.th, q: x.q, n: x.n, unite: x.unite, note: x.note }),
+  fiche: x => ({ th: x.th, q: x.q, n: x.n, unite: x.unite, anec: x.anec }),
   prep(R) { R.rep = {}; R.res = []; R.etape = 'lire'; },
   scene(R, t) {
     const x = R.items[R.i], rev = R.etape === 'reveal', s = { lab: THEMES[x.th], th: x.th, q: x.q };
     if (R.etape === 'lire' && t) s.in = { k: 'attente', t: 'Préparez-vous…' };
     if (R.etape === 'ouvert' && t) s.in = { k: 'nombre', unite: x.unite, fait: R.rep[t]?.v };
-    if (rev) { s.rep = `${x.unite ? fmt(x.n) : x.n} ${x.unite || ''}`; s.note = x.note; s.res = R.res; if (t) s.in = { k: 'attente', t: '' }; }
+    if (rev) { s.rep = `${x.unite ? fmt(x.n) : x.n} ${x.unite || ''}`; s.res = R.res; if (t) s.in = { k: 'attente', t: '' }; }
     return s;
   },
   mj(R, H) {
-    const x = R.items[R.i], o = { sec: `${x.unite ? fmt(x.n) : x.n} ${h(x.unite || '')}`, note: x.note, btns: [], plus: '' };
+    const x = R.items[R.i], o = { sec: `${x.unite ? fmt(x.n) : x.n} ${h(x.unite || '')}`, anec: x.anec, btns: [], plus: '' };
     if (R.etape === 'lire') o.btns = [B('ouvrir', 'Lancer les réponses', 'go', 'timer')];
     if (R.etape === 'ouvert') { o.btns = [B('reveler', 'Révéler', 'go', 'eye')]; o.plus = suiviRep(R, H); o.plus += sansTel(H).map(e => `<label class="mj-num" style="--eq:0">${h(e.n)} <input type="number" inputmode="decimal" data-num="${e.id}" value="${R.rep[e.id]?.v ?? ''}"></label>`).join(''); }
     if (R.etape === 'reveal') o.btns = [suite(R)];
@@ -173,10 +174,10 @@ const oral = {
   fiche(k, x) {
     const f = (() => {
       if (k === 'drapeaux' || k === 'pays') { const f = melange(BANQUES[k].filter(y => y.nom !== x.nom && !jumeaux(x.code, y.code))).slice(0, 3).map(y => y.nom), ch = melange([x.nom, ...f]);
-        return { q: k === 'pays' ? 'Quel est ce pays ?' : 'À quel pays appartient ce drapeau ?', img: k === 'pays' ? { pays: x.n } : { dr: x.code }, ch, bon: ch.indexOf(x.nom) }; }
-      if (k === 'vf') return { th: x.th, q: x.q, ch: ['Vrai', 'Faux'], bon: x.v ? 0 : 1, note: x.note };
-      if (k === 'ordre') return { th: x.th, q: x.q ? x.consigne : '', l: x.l, mel: melange(x.l), note: x.note };
-      const ch = melange(x.c); return { th: x.th, niv: k === 'serieux' ? 0 : x.niv, vrai: x.niv, b: k === 'serieux' ? k : undefined, q: x.q, ch, bon: ch.indexOf(x.c[0]), note: x.note, titre: x.titre };
+        return { q: k === 'pays' ? 'Quel est ce pays ?' : 'À quel pays appartient ce drapeau ?', img: k === 'pays' ? { pays: x.n } : { dr: x.code }, ch, bon: ch.indexOf(x.nom), anec: ANECDOTES[k]?.[x.nom] }; }
+      if (k === 'vf') return { th: x.th, q: x.q, ch: ['Vrai', 'Faux'], bon: x.v ? 0 : 1, anec: x.anec };
+      if (k === 'ordre') return { th: x.th, q: x.q ? x.consigne : '', l: x.l, mel: melange(x.l), anec: x.anec };
+      const ch = melange(x.c); return { th: x.th, niv: k === 'serieux' ? 0 : x.niv, vrai: x.niv, b: k === 'serieux' ? k : undefined, q: x.q, ch, bon: ch.indexOf(x.c[0]), anec: x.anec, titre: x.titre };
     })();
     f.src = x.q; return f;
   },
@@ -190,12 +191,12 @@ const oral = {
     if (R.k === 'cash') { if (R.aide === 'carre' || rev) s.ch = x.ch; if (R.aide === 'duo' && !rev) s.ch = x.ch.filter((_, i) => i === x.bon || i === (x.bon + 1) % 4); } else if (R.etape !== 'mise') s.ch = x.ch;
     if (x.mel) { s.puces = x.mel.map(v => [v, 0]); s.lu = 1; }
     if (R.etape === 'ouvert' || R.etape === 'main') vol.scene(R, t, s);
-    if (rev) { if (x.l) { s.liste = x.l; delete s.puces; } else { s.bon = x.bon; s.rep = x.ch[x.bon]; } s.note = x.note; s.res = R.res; }
+    if (rev) { if (x.l) { s.liste = x.l; delete s.puces; } else { s.bon = x.bon; s.rep = x.ch[x.bon]; } s.res = R.res; }
     return s;
   },
   mj(R, H) {
-    const x = oral.q(R), o = { sec: x.l ? x.l.map((v, i) => `${i + 1}. ${h(v)}`).join('<br>') : h(x.ch[x.bon]), petit: !!x.l, note: x.note, btns: [], plus: '' };
-    if (R.etape === 'mise') { o.sec = ''; o.note = ''; o.btns = [1, 2, 3, 4, 5].map(n => B('mise', String(n), 'go', '', n)); }
+    const x = oral.q(R), o = { sec: x.l ? x.l.map((v, i) => `${i + 1}. ${h(v)}`).join('<br>') : h(x.ch[x.bon]), petit: !!x.l, anec: x.anec, btns: [], plus: '' };
+    if (R.etape === 'mise') { o.sec = ''; o.btns = [1, 2, 3, 4, 5].map(n => B('mise', String(n), 'go', '', n)); }
     if (R.etape === 'aide') o.btns = Object.entries(AIDES).map(([k, a]) => B('aide', `${a[0]} : ${pl(a[1], 'point')}`, 'go', '', k));
     if (R.etape === 'question') { o.btns = [B('faux', R.k === 'pari' ? `Faux −${R.mise}` : 'Faux', 'no', 'no'), ...(x.l ? [B('juste', '2 bien placés +1', '', '', '1')] : []), B('juste', `${x.l ? 'Parfait' : 'Juste'} +${oral.gain(R)}`, 'ok', 'ok')]; o.plus = R.chrono ? '' : sablier(); }
     vol.mj(R, H, o);
@@ -249,9 +250,10 @@ const themes = {
     if (R.etape === 'rival') o.plus = `<div class="mj-ligne">${H.eq().filter(e => e.id !== R.items[R.i]).map(e => H.puceEq(e, 'rival', e.id, '')).join('')}</div>`;
     if (R.etape === 'pret') o.btns = [B('partir', 'Lancer les 45 secondes', 'go', 'timer')];
     if (R.etape === 'question' && R.k === 'juke') { o.sec = h(`${x.w} — ${x.a}`); if (!R.son) o.btns.push(B('jouer', 'Lancer l’extrait', 'go', 'play')); else o.plus = '<div class="mj-ligne"><button data-a="pause" class="b moyen">Pause</button></div>'; o.btns.push(B('note', 'Rien', 'no', '', '0'), B('note', 'Titre', 'ok', '', '1'), B('note', 'Artiste', 'ok', '', '1'), B('note', 'Les deux +3', 'ok', '', '3')); }
-    else if (R.etape === 'question') { o.sec = h(x.r); o.note = x.ch ? `Si l’équipe est bloquée, vous pouvez lire : ${melangeFixe(x)}` : ''; o.btns = [B('note', 'Faux', 'no', 'no', '0'), B('note', `Juste +${themes.enjeu(R)}`, 'ok', 'ok', '1')]; o.plus = R.chrono ? '' : sablier(); }
+    else if (R.etape === 'question') { o.sec = h(x.r); o.note = x.ch ? `Si l’équipe est bloquée, vous pouvez lire : ${melangeFixe(x)}` : ''; o.anec = x.anec; o.btns = [B('note', 'Faux', 'no', 'no', '0'), B('note', `Juste +${themes.enjeu(R)}`, 'ok', 'ok', '1')]; o.plus = R.chrono ? '' : sablier(); }
     if (R.etape === 'jeu') { o.lire = x.q; o.sec = h(x.r); o.btns = [B('note', 'Faux / passe', 'no', 'no', '0'), B('note', 'Juste +1', 'ok', 'ok', '1')]; }
     if (R.etape === 'decide') o.btns = [B('stop', `On garde ${pl(R.pot, 'point')}`, 'ok', 'ok'), B('encore', `Quitte ou double pour ${2 ** R.c}`, 'go', 'quitte')];
+    if (['carte', 'quitte', 'cadeau'].includes(R.k) && ['decide', 'fin'].includes(R.etape) && R.v.length) { const y = R.qs[R.v.length - 1]; o.sec = h(y.r); o.anec = y.anec; }
     if (R.etape === 'fin') o.btns = [suiteTour(R, H)];
     return o;
   },
@@ -299,7 +301,7 @@ const grille = {
     return s;
   },
   mj(R, H) {
-    const o = { btns: [], plus: '' }; if (R.choix) o.sec = h(grille.q(R)[1]);
+    const o = { btns: [], plus: '' }; if (R.choix) { o.sec = h(grille.q(R)[1]); o.anec = grille.q(R)[2]; }
     if (R.etape === 'question') { o.btns = [B('faux', 'Faux', 'no', 'no'), B('juste', `Juste +${R.choix[1] + 1}`, 'ok', 'ok')]; o.plus = R.chrono ? '' : sablier(); }
     vol.mj(R, H, o); if (R.etape === 'reveal') o.btns = [suiteTour(R, H)];
     return o;
@@ -360,7 +362,7 @@ const echelle = {
     const o = { btns: [], plus: '' };
     if (R.etape === 'theme') o.btns = R.th.map(x => B('theme', x, 'go', '', x));
     if (R.etape === 'niveau') o.plus = `<div class="echelons">${Array.from({ length: 10 }, (_, i) => `<button data-a="niveau" data-v="${i + 1}">${i + 1}</button>`).join('')}</div>`;
-    if (R.niv) o.sec = h(echelle.q(R)[1]);
+    if (R.niv) { o.sec = h(echelle.q(R)[1]); o.anec = echelle.q(R)[2]; }
     if (R.etape === 'question') { o.btns = [B('faux', 'Faux', 'no', 'no'), B('juste', `Juste +${R.niv}`, 'ok', 'ok')]; o.plus = R.chrono ? '' : sablier(); }
     vol.mj(R, H, o); if (R.etape === 'reveal') o.btns = [suiteTour(R, H)];
     return o;

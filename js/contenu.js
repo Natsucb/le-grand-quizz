@@ -35,31 +35,31 @@ const mots = t => t.trim().split('|').map(m => ({ mot: m.trim() }));
 const groupes = t => t.split(/^# /m).slice(1).map(b => { const [tete, ...r] = b.trim().split('\n'); return { tete: tete.split('|').map(x => x.trim()), lignes: r.filter(Boolean).map(l => l.split('|').map(x => x.trim())) }; });
 
 export const BANQUES = {
-  qcm: L(qcm).map(([th, q, ...c]) => ({ ...tn(th), q, c })),
-  serieux: L(serieux).map(([th, q, a, b, c, d, note]) => ({ ...tn(th), q, c: [a, b, c, d], note })),
-  vf: L(vf).map(([th, q, r, note]) => ({ th, q, v: r === 'V', note })),
-  buzz: L(buzz).map(([th, q, r]) => ({ ...tn(th), q, r })),
-  duel: groupes(duel).map(g => ({ q: g.tete[0], ch: g.tete.slice(1), items: g.lignes.map(([p, n, note]) => ({ p, n: +n - 1, note })) })),
-  intrus: L(intrus).map(([th, q, a, b, c, d, note]) => ({ th, q, c: [a, b, c, d], note })),
-  nombre: L(nombre).map(([th, q, n, unite, note]) => ({ th, q, n: +n, unite, note })),
+  qcm: L(qcm).map(([th, q, a, b, c, d, anec]) => ({ ...tn(th), q, c: [a, b, c, d], anec })),
+  serieux: L(serieux).map(([th, q, a, b, c, d, note]) => ({ ...tn(th), q, c: [a, b, c, d], anec: note })),
+  vf: L(vf).map(([th, q, r, anec]) => ({ th, q, v: r === 'V', anec })),
+  buzz: L(buzz).map(([th, q, r, anec]) => ({ ...tn(th), q, r, anec })),
+  duel: groupes(duel).map(g => ({ q: g.tete[0], ch: g.tete.slice(1), items: g.lignes.map(([p, n, anec]) => ({ p, n: +n - 1, anec })) })),
+  intrus: L(intrus).map(([th, q, a, b, c, d, anec]) => ({ th, q, c: [a, b, c, d], anec })),
+  nombre: L(nombre).map(([th, q, n, unite, anec]) => ({ th, q, n: +n, unite, anec })),
   indices: L(indices).map(([th, r, ...ind]) => ({ th, q: r, r, ind })),
-  emoji: L(emoji).map(([th, q, r, type]) => ({ th, q, r, type })),
-  ordre: L(ordre).map(([th, consigne, a, b, c, d, note]) => ({ th, q: consigne + a, consigne, l: [a, b, c, d], note })),
-  repliques: L(repliques).map(([th, q, r, note]) => ({ th, q, r, note })),
+  emoji: L(emoji).map(([th, q, r, type, anec]) => ({ th, q, r, type, anec })),
+  ordre: L(ordre).map(([th, consigne, a, b, c, d, anec]) => ({ th, q: consigne + a, consigne, l: [a, b, c, d], anec })),
+  repliques: L(repliques).map(([th, q, r, anec]) => ({ th, q, r, anec })),
   encheres: L(encheres).map(([th, q, l]) => ({ th, q, plus: l.startsWith('+'), l: l.replace(/^\+/, '').split(';') })),
   interdit: L(interdit).map(([mot, i]) => ({ mot, non: i.split(';') })),
   mime: mots(mime), gribouille: mots(gribouille), fredonne: mots(fredonne),
   nioui: L(nioui).map(([q]) => ({ q })),
-  pari: L(pari).map(([th, titre, q, ...c]) => ({ th, titre, q, c })),
+  pari: L(pari).map(([th, titre, q, a, b, c, d, anec]) => ({ th, titre, q, c: [a, b, c, d], anec })),
   marathon: groupes(marathon).map(g => ({ q: g.tete[0], l: g.lignes })),
   rafale: L(rafale).map(([q, r]) => ({ q, r })),
   echelle: groupes(echelle).map(g => ({ q: g.tete[0], th: g.tete[1], l: g.lignes })),
   voyelles: L(voyelles).map(([th, q, type]) => ({ th, q, type })),
   anagrammes: L(anagrammes).map(([th, q, type]) => ({ th, q, type })),
-  commun: L(commun).map(([th, q, r, ok, note]) => ({ th, q, l: q.split(';'), r, note: `On accepte aussi : ${ok.split(';').join(', ')}.${note ? ' ' + note : ''}` })),
-  phrase: L(phrase).map(([th, q, r]) => ({ th, q, r })),
-  traduit: L(traduit).map(([type, q, r, note]) => ({ th: { Chanson: 'zik', Film: 'cine', 'Série': 'serie', 'Jeu vidéo': 'jv' }[type], type, q, r, note })),
-  plusmoins: L(plusmoins).map(([th, q, a, b, note]) => ({ th, q: q, c: [a, b], note })),
+  commun: L(commun).map(([th, q, r, ok, anec]) => ({ th, q, l: q.split(';'), r, note: ok ? `On accepte aussi : ${ok.split(';').join(', ')}.` : '', anec })),
+  phrase: L(phrase).map(([th, q, r, anec]) => ({ th, q, r, anec })),
+  traduit: L(traduit).map(([type, q, r, anec]) => ({ th: { Chanson: 'zik', Film: 'cine', 'Série': 'serie', 'Jeu vidéo': 'jv' }[type], type, q, r, anec })),
+  plusmoins: L(plusmoins).map(([th, q, a, b, anec]) => ({ th, q: q, c: [a, b], anec })),
   drapeaux: drapeaux.map(([code, nom]) => ({ q: nom, code, nom })),
   pays: pays.map(([nom], n) => ({ q: nom, n, nom })),
   images: L(images).map(([type, r, ok, img, cadre, cr]) => ({ th: { Film: 'cine', 'Série': 'serie', Anime: 'anime', 'Dessin animé': 'disney', 'Jeu vidéo': 'jv', 'Célébrité': 'hist', Lieu: 'geo', Tableau: 'art' }[type], type, q: `${type} : ${r}`, r, note: ok ? `On accepte aussi : ${ok.split(';').join(', ')}.` : '', img, cadre: cadre.split(',').map(Number), cr })),
@@ -127,7 +127,7 @@ export function tirer(banque, n, exclus = [], marquer = true, plan = null) {
 /* ---------- Tirage par thème choisi ---------- */
 // Questions qu'on peut poser à voix haute sans propositions : buzzer, et quatre choix quand l'énoncé se suffit.
 const FERMEE = /\b(lequel|laquelle|lesquels|lesquelles|parmi|ces|celui|celle)\b/i;
-const ORALES = [...BANQUES.buzz.map(x => ({ b: 'buzz', th: x.th, niv: x.niv, q: x.q, r: x.r })), ...BANQUES.qcm.filter(x => !FERMEE.test(x.q)).map(x => ({ b: 'qcm', th: x.th, niv: x.niv, q: x.q, r: x.c[0], ch: x.c }))];
+const ORALES = [...BANQUES.buzz.map(x => ({ b: 'buzz', th: x.th, niv: x.niv, q: x.q, r: x.r, anec: x.anec })), ...BANQUES.qcm.filter(x => !FERMEE.test(x.q)).map(x => ({ b: 'qcm', th: x.th, niv: x.niv, q: x.q, r: x.c[0], ch: x.c, anec: x.anec }))];
 const neuve = v => x => !(v[x.b] || []).includes(cle(x)) && bonne(x.b)(x);
 /** n thèmes au hasard, d'abord ceux qui ont encore au moins min questions jamais posées. */
 export function tirerThemes(n, deja = [], exclus = [], min = 4) {

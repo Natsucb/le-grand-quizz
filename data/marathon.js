@@ -196,7 +196,7 @@ Que met-on dans une raclette, à part les patates ?|Du fromage
 Quel pays a inventé la pizza ?|L'Italie
 Quel fruit fait-on fermenter pour le cidre ?|La pomme
 Quelle pâte à tartiner est aux noisettes ?|Le Nutella
-Combien d'œufs dans une douzaine ?|Douze
+Combien d'heures dans une journée ?|Vingt-quatre
 Que mange-t-on à la Chandeleur ?|Des crêpes
 # Le wagon du sport
 Combien de joueurs dans une équipe de foot sur le terrain ?|Onze
@@ -312,7 +312,7 @@ Qui coupe les cheveux ?|Le coiffeur
 Qui fait le pain ?|Le boulanger
 Qui répare les robinets ?|Le plombier
 Qui soigne les animaux ?|Le vétérinaire
-Qui vend des fleurs ?|Le fleuriste
+Qui construit les murs d'une maison ?|Le maçon
 Qui défend l'accusé ?|L'avocat
 Qui apporte le courrier ?|Le facteur
 # Le wagon des monuments

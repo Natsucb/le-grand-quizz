@@ -74,7 +74,7 @@ rafale~Pays du Machu Picchu ?|buzz~Dans quel pays est le Machu Picchu ?
 rafale~Pays de Lionel Messi ?|marathon~De quel pays vient Lionel Messi ?
 rafale~Langue des anciens Romains ?|echelle~Quelle langue parlaient les Romains ?
 rafale~Plus haute montagne des Alpes ?|marathon~Quelle est la plus haute montagne de France ?
-rafale~Lac du monstre Nessie ?|echelle~Dans quel lac d'Écosse un monstre vivrait-il ?
+rafale~Lac écossais au célèbre monstre ?|echelle~Dans quel lac d'Écosse un monstre vivrait-il ?|buzz~Quelle créature vivrait dans un lac écossais ?
 rafale~Ville de la Statue de la Liberté ?|marathon~Dans quelle ville est la statue de la Liberté ?
 rafale~Ville de la Tour Eiffel ?|marathon~Dans quelle ville est la tour Eiffel ?
 rafale~Ville de la Sagrada Família ?|echelle~Dans quelle ville se trouve la Sagrada Família ?|buzz~Dans quelle ville se trouve la Sagrada Família ?
@@ -279,6 +279,7 @@ echelle~Quel trio d'humoristes est derrière « La Cité de la peur » ?|buzz~Qu
 echelle~Quel insecte fabrique le miel ?|marathon~Quel insecte produit du miel ?|marathon~Quel animal produit du miel ?
 echelle~Quelle fleur pleine d'épines offre-t-on à la Saint-Valentin ?|buzz~Quelle fleur offre-t-on le plus à la Saint-Valentin ?
 echelle~Dans quel jeu télé achète-t-on des voyelles ?|buzz~Dans quel jeu achète-t-on des voyelles ?
+echelle~Dans quel jeu télé croise-t-on Passe-Partout et le père Fouras ?|qcm~Quel jeu télé a pour gardien le père Fouras ?
 echelle~Comment s'appelle le jardinier et fidèle ami de Frodon ?|buzz~Quel ami fidèle accompagne Frodon jusqu'au bout ?
 echelle~Quel scientifique se transforme en Hulk ?|qcm~Quel scientifique devient Hulk ?
 echelle~Quel acteur joue Iron Man ?|marathon~Qui joue Iron Man ?
@@ -389,6 +390,7 @@ echelle~Quel lieutenant à l'imperméable parle toujours de sa femme ?|buzz~Quel
 echelle~Quel commissaire fume la pipe dans les romans de Simenon ?|buzz~Quel commissaire à la pipe est né sous la plume de Simenon ?
 echelle~Quel détective vit au 221B Baker Street ?|buzz~Quel détective habite au 221B Baker Street ?
 echelle~Quel sport se joue sur des balais ?|marathon~Quel sport se joue sur un balai ?
+echelle~Dans quelle maison de Poudlard est Drago Malefoy ?|buzz~Quelle est la maison de Drago Malefoy ?
 echelle~Quel ingrédient fait gonfler le pain ?|marathon~Quel ingrédient fait lever le pain ?
 echelle~Quel gâteau très beurré et caramélisé vient de Douarnenez ?|buzz~Quel gâteau breton est très, très riche en beurre ?
 echelle~Quel gangster de Chicago est tombé pour fraude fiscale ?|buzz~Quel gangster régnait sur Chicago ?
@@ -428,5 +430,6 @@ marathon~Quel organe bat ?|buzz~Quel organe bat dans la poitrine ?
 buzz~De quel pays vient H&M ?|qcm~De quel pays vient le groupe ABBA ?
 buzz~Quelle princesse de Galles est morte à Paris, sous le pont de l'Alma ?|buzz~Quelle princesse est morte à Paris en 1997 ?
 buzz~Quelle émission de vulgarisation présentaient Fred et Jamy ?|buzz~Quelle émission expliquait les sciences avec Fred, Jamy et un camion ?
+buzz~Quel duo réunissait un gros et un maigre, en noir et blanc, avec chapeaux melon ?|qcm~Quel duo comique avait un maigre et un gros, en noir et blanc ?
 buzz~Quelle est la phrase de la famille Stark dans « Game of Thrones », en anglais ou en français ?|qcm~Dans « Game of Thrones », quelle est la devise de la maison Stark ?
 `;

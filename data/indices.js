@@ -42,7 +42,7 @@ disney|La Reine des neiges (Elsa)|Je m'inspire d'un conte d'Andersen|Mes parents
 serie|Homer Simpson|Mon deuxième prénom est Jay|J'ai eu plus de cent métiers|Je travaille dans le nucléaire|J'adore les donuts|Je dis « D'oh ! »
 serie|Walter White|Mon nom de famille est une couleur, en anglais|Je conduis une Pontiac Aztek|Je suis professeur de chimie|Mon associé s'appelle Jesse|Je suis Heisenberg
 impro|Le smartphone|On me touche plus de 100 fois par jour|Je contiens un peu d'or|J'ai plusieurs yeux|On me cherche partout, parfois en me tenant|Je sers aussi à téléphoner
-impro|Le papier toilette|Je suis né en Chine|J'ai créé des disputes sur mon sens de montage|J'ai été dévalisé en mars 2020|Je suis souvent en triple épaisseur|Je vis aux toilettes
+impro|Le papier toilette|Je suis né en Chine|J'ai créé des disputes sur mon sens de montage|J'ai été dévalisé en mars 2020|Je suis souvent en triple épaisseur|On me déroule sans me compter
 region|La Bretagne|Mon drapeau s'appelle le Gwenn ha Du|J'ai ma propre langue celtique|J'ai des alignements de pierres à Carnac|On me taquine sur ma météo|Je suis le pays des crêpes
 region|Le Mont-Saint-Michel|Une omelette fait ma renommée|J'ai servi de prison|Un archange me surveille|Ma baie a des sables mouvants|Je suis une abbaye normande sur un rocher
 corps|Le cœur|J'ai quatre pièces|Je commence avant la naissance|Je m'emballe quand on est amoureux|Je travaille sans jamais dormir|Je pompe le sang
@@ -128,7 +128,7 @@ sport|Roland-Garros|Je porte le nom d'un aviateur|J'ai lieu au printemps|J'ai qu
 sport|Rafael Nadal|Je viens de Majorque|J'aligne mes bouteilles|J'écris de la main droite, mais je joue de la gauche|On m'appelle le roi de la terre battue|J'ai gagné quatorze fois Roland-Garros
 sport|Mohamed Ali|J'ai changé de nom en 1964|J'ai refusé d'aller au Viêtnam|J'ai allumé la flamme d'Atlanta|Je volais comme un papillon|J'étais boxeur
 foot|Kylian Mbappé|J'ai grandi à Bondy|Ma mère a joué au handball|J'ai gagné le mondial à 19 ans|J'ai joué à Monaco puis à Paris|Je suis passé au Real Madrid en 2024
-foot|Lionel Messi|Je viens de Rosario|J'ai eu un traitement pour grandir|On a signé mon premier contrat sur une serviette|J'ai huit Ballons d'or|Je suis l'Argentin du Barça
+foot|Lionel Messi|Je viens de Rosario|J'ai eu un traitement pour grandir|On a signé mon premier contrat sur une serviette|J'ai huit Ballons d'or|Je suis l'Argentin qui a longtemps porté le 10 du Barça
 foot|Cristiano Ronaldo|Je suis né à Madère|Mon prénom rend hommage à un président américain|J'ai cinq Ballons d'or|Je crie « Siuuu » quand je marque|Je suis portugais et porte le numéro 7
 foot|Le carton rouge|Je suis né grâce à un feu de circulation|J'ai débuté à la Coupe du monde 1970|Zidane m'a reçu en finale|J'ai un petit frère jaune|Je veux dire : expulsé
 food|Le camembert|Je suis né en Normandie|Je voyage dans une boîte en bois|On raconte que Marie Harel m'a inventé|Je sens fort|Je suis un fromage rond à croûte blanche

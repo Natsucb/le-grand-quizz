@@ -380,7 +380,7 @@ Pays du fromage gouda ?|Les Pays-Bas
 Pays du gaspacho ?|L'Espagne
 Pays du ceviche ?|Le Pérou
 Pays de la poutine, le plat ?|Le Canada
-Pays du bortsch ?|L'Ukraine
+Pays du bortsch ?|L'Ukraine (ou la Russie)
 Pays du tzatziki ?|La Grèce
 Pays du pho ?|Le Vietnam
 Pays du pad thaï ?|La Thaïlande
@@ -461,7 +461,7 @@ Volcan de Sicile ?|L'Etna
 Île des Baléares connue pour ses boîtes de nuit ?|Ibiza
 Île dont Ajaccio est la grande ville ?|La Corse
 Lac entre la France et la Suisse ?|Le lac Léman
-Lac du monstre Nessie ?|Le Loch Ness
+Lac écossais au célèbre monstre ?|Le Loch Ness
 Canal entre l'Atlantique et le Pacifique ?|Le canal de Panama
 État américain de Los Angeles ?|La Californie
 État américain de Miami ?|La Floride
@@ -690,10 +690,10 @@ Espèce de Nemo ?|Le poisson-clown
 Poisson fumé des fêtes ?|Le saumon
 Poisson de la brandade ?|La morue
 Plat du vendredi à la cantine, doré et croustillant ?|Le poisson pané
-Fruit du pommier ?|La pomme
-Fruit du palmier-dattier ?|La datte
-Fruit de l'olivier ?|L'olive
-Fruit du pin ?|La pomme de pin
+Fruit jaune sur lequel on glisse dans les dessins animés ?|La banane (la peau)
+Fruit du désert, souvent fourré à la pâte d'amande ?|La datte
+Petit fruit du Midi dont on tire de l'huile ?|L'olive
+Fruit rouge des tartes, qui pousse au ras du sol ?|La fraise
 Fruit poilu à chair verte ?|Le kiwi
 Fruit de Newton ?|La pomme
 Fruit de Blanche-Neige ?|La pomme
@@ -1100,13 +1100,13 @@ Héros de l'Odyssée ?|Ulysse
 Femme aux cheveux de serpents ?|Méduse
 Métier de celui qui fait le pain ?|Boulanger
 Métier de celui qui vend de la viande ?|Boucher
-Métier de celui qui vend du poisson ?|Poissonnier
+Métier de celui qui vend du cabillaud et des crevettes ?|Poissonnier
 Métier de celui qui répare les tuyaux ?|Plombier
 Métier de celui qui éteint les incendies ?|Pompier
 Métier de celui qui défend au tribunal ?|Avocat
 Métier de celui qui rend la justice ?|Juge (ou magistrat)
 Métier de celui qui dessine les bâtiments ?|Architecte
-Métier de celui qui pose les vitres ?|Vitrier
+Métier de celui qui remplace un carreau cassé ?|Vitrier
 Métier de celui qui pose les toits ?|Couvreur
 Métier de celui qui monte les murs ?|Maçon
 Métier de celui qui coupe les cheveux ?|Coiffeur
@@ -1114,21 +1114,21 @@ Métier de celui qui élève des abeilles ?|Apiculteur
 Métier de celui qui élève des huîtres ?|Ostréiculteur
 Métier de celui qui fait du vin ?|Vigneron (ou viticulteur)
 Métier de celui qui vend des médicaments ?|Pharmacien
-Métier de celui qui vend du fromage ?|Fromager (ou crémier)
+Métier de celui qui vend du comté et du brie ?|Fromager (ou crémier)
 Métier de celui qui vend des livres ?|Libraire
 Métier de celui qui grave dans la pierre ou le marbre ?|Sculpteur
-Métier de celui qui travaille au fond de la mine ?|Mineur
+Métier de celui qui descendait chercher le charbon ?|Mineur
 Métier de celui qui garde les moutons ?|Berger
 Métier de celui qui agite une baguette devant les musiciens ?|Chef d'orchestre
 Métier de celui qui traduit à l'oral, en direct ?|Interprète
 Métier de celle qui aide à accoucher ?|Sage-femme
-Métier de celui qui étudie les volcans ?|Volcanologue
+Métier de celui qui étudie la lave et les éruptions ?|Volcanologue
 Métier de celui qui étudie les dinosaures et les fossiles ?|Paléontologue
 Métier de celui qui étudie les insectes ?|Entomologiste
 Métier de celui qui étudie les vieux objets enfouis ?|Archéologue
-Métier de celui qui accorde les pianos ?|Accordeur
+Métier de celui qui règle un piano qui sonne faux ?|Accordeur
 Métier de celui qui fabrique des violons ?|Luthier
-Métier de celui qui fabrique des serrures ?|Serrurier
+Métier de celui qu'on appelle quand la porte a claqué ?|Serrurier
 Métier de celui qui empaille les animaux ?|Taxidermiste
 Métier de celui qui fait des chapeaux pour femmes ?|Modiste (ou chapelier)
 Métier de celui qui fait des tours de cartes ?|Magicien
@@ -1562,7 +1562,7 @@ Marque du Big Mac ?|McDonald's
 Marque du poulet du colonel ?|KFC
 Marque du café à la sirène ?|Starbucks
 Marque de la boisson qui donne des ailes ?|Red Bull
-Marque de l'orange à secouer ?|Orangina
+Soda français à secouer, avec de la pulpe ?|Orangina
 Fromage fondu en portions, avec un animal à boucles d'oreilles ?|La Vache qui rit
 Marque du chocolat triangulaire suisse ?|Toblerone
 Marque de la barre « Have a break » ?|KitKat
@@ -1658,7 +1658,7 @@ Adolescente juive au journal célèbre ?|Anne Frank
 Bandit anglais qui volait aux riches ?|Robin des Bois
 Bandit français dont la bande volait en auto, tué en 1912 ?|Bonnot
 Pharaon au masque d'or, trouvé en 1922 ?|Toutânkhamon
-Pirate anglais qui allumait des mèches dans sa barbe ?|Barbe-Noire
+Surnom du pirate Edward Teach ?|Barbe-Noire
 Fête du 25 décembre ?|Noël
 Fête du 14 juillet ?|La fête nationale
 Fête du 31 octobre ?|Halloween
@@ -1709,7 +1709,7 @@ Signe astrologique avec des plateaux ?|Balance
 Signe astrologique aquatique, au pluriel ?|Poissons
 Signe astrologique des natifs de Noël ?|Capricorne
 Signe astrologique qui voit rouge ?|Taureau
-Signe astrologique qui verse de l'eau ?|Verseau
+Signe astrologique juste avant Poissons ?|Verseau
 Lettre avant K ?|J
 Lettre après S ?|T
 Lettre avant V ?|U

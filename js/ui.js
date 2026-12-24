@@ -6,6 +6,8 @@ export const typo = s => h(String(s ?? '').replace(/'/g, '’').replace(/« /g, 
 export const COULEURS = { rouge: ['Rouge', '#E5342B', '#fff'], bleu: ['Bleu', '#2447F9', '#fff'], jaune: ['Jaune', '#FFC61A', '#16103A'], vert: ['Vert', '#0A8A5F', '#fff'], rose: ['Rose', '#FF7BB5', '#16103A'], orange: ['Orange', '#FF8A1F', '#16103A'], violet: ['Violet', '#7A3CF0', '#fff'], turquoise: ['Turquoise', '#22C3DD', '#16103A'] };
 export const teinte = c => { const x = COULEURS[c] || COULEURS.bleu; return `--eq:${x[1]};--eqt:${x[2]}`; };
 export const pl = (n, un, des) => `${n} ${Math.abs(n) > 1 ? (des || un + 's') : un}`;
+/** « A », « A et B », « A, B et C ». */
+export const liste = l => l.length < 3 ? l.join(' et ') : `${l.slice(0, -1).join(', ')} et ${l[l.length - 1]}`;
 export const pts = n => (n > 0 ? '+' : '') + n;
 export const logo = (c = '') => `<div class="logo ${c}" role="img" aria-label="Le grand Quizz"><span class="logo-h">Le grand</span><span class="logo-q"><svg viewBox="0 0 120 128" aria-hidden="true"><path d="M78 78l30 34" stroke="#FFC61A" stroke-width="24" stroke-linecap="round"/><circle cx="58" cy="58" r="56" fill="#FFC61A"/><circle cx="58" cy="58" r="37" fill="#16103A"/><circle cx="58" cy="61" r="28" fill="#A81E17"/><circle cx="58" cy="55" r="28" fill="#F0412E"/><path d="M42 47a19 19 0 0 1 17-11" stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none"/></svg><span>uizz</span></span></div>`;
 export const decor = () => `<svg class="decor" viewBox="0 0 800 800" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="46"><circle cx="400" cy="400" r="70"/><circle cx="400" cy="400" r="165"/><circle cx="400" cy="400" r="260"/><circle cx="400" cy="400" r="355"/></g></svg>`;

@@ -1,133 +1,133 @@
 // theme|consigne|1er|2e|3e|4e    (dans le BON ordre)|explication
 export default `
-hist|Du plus ancien au plus récent|Bataille de Marignan|Révolution française|Bataille de Waterloo|Première Guerre mondiale|1515, 1789, 1815, 1914
-hist|Du plus ancien au plus récent|Charlemagne|Jeanne d'Arc|Louis XIV|Napoléon|An 800, XVe, XVIIe, XIXe siècle
-hist|Présidents français, du premier au dernier|Georges Pompidou|François Mitterrand|Jacques Chirac|François Hollande|1969, 1981, 1995, 2012
-hist|Inventions, de la plus ancienne à la plus récente|L'imprimerie de Gutenberg|La machine à vapeur de Watt|Le téléphone|La télévision|vers 1450, 1769, 1876, années 1920
-hist|Du plus ancien au plus récent|Pyramide de Khéops|Colisée de Rome|Notre-Dame de Paris|Tour Eiffel|vers −2560, 80, 1163-1345, 1889
-geo|Du plus petit au plus grand pays|Belgique|France|Inde|Russie
-geo|D'ouest en est|New York|Paris|Moscou|Tokyo
-geo|Du nord au sud|Lille|Paris|Lyon|Marseille
-geo|De la moins haute à la plus haute montagne|Puy de Dôme|Mont Blanc|Kilimandjaro|Everest|1 465, 4 807, 5 895, 8 849 m
-geo|De la ville la moins peuplée à la plus peuplée|Bordeaux|Marseille|Paris|Tokyo
-geo|Du plus court au plus long fleuve|La Seine|La Loire|Le Danube|Le Nil|777, 1 006, 2 850, environ 6 650 km
-sci|De la plus proche à la plus éloignée du Soleil|Vénus|Mars|Jupiter|Neptune
-sci|Du plus petit au plus grand|Atome|Bactérie|Fourmi|Souris
-sci|Du plus lent au plus rapide|Marcheur|Cycliste du Tour|TGV|Le son
-sci|Du plus froid au plus chaud|Azote liquide|Glace qui fond|Corps humain|Surface du Soleil
-sci|Du plus léger au plus lourd, à volume égal|Liège|Eau|Fer|Or
-sci|De la plus courte à la plus longue unité|Nanomètre|Millimètre|Mile|Année-lumière
-nat|Du plus léger au plus lourd|Chat|Loup|Lion|Hippopotame
-nat|De la plus courte à la plus longue vie|Souris|Chien|Éléphant|Requin du Groenland
-nat|De la plus courte à la plus longue grossesse|Lapine|Chienne|Femme|Éléphante|1, 2, 9 et 22 mois environ
-nat|Du plus lent au plus rapide|Escargot|Éléphant|Lièvre|Guépard
-nat|Du moins de pattes au plus de pattes|Serpent|Autruche|Fourmi|Araignée|0, 2, 6, 8
-cine|Du plus ancien au plus récent|Star Wars|Jurassic Park|Matrix|Avatar|1977, 1993, 1999, 2009
-cine|Du plus ancien au plus récent|La Grande Vadrouille|Les Bronzés font du ski|La Cité de la peur|Bienvenue chez les Ch'tis|1966, 1979, 1994, 2008
-cine|James Bond, du premier au dernier|Sean Connery|Roger Moore|Pierce Brosnan|Daniel Craig
-disney|Du plus ancien au plus récent|Blanche-Neige|Le Livre de la jungle|Le Roi lion|La Reine des neiges|1937, 1967, 1994, 2013
-disney|Pixar, du plus ancien au plus récent|Toy Story|Le Monde de Nemo|Là-haut|Vice-versa|1995, 2003, 2009, 2015
-serie|Du premier lancement au plus récent|Columbo|X-Files|Lost|Squid Game|1968, 1993, 2004, 2021
-zik|De la plus ancienne à la plus récente|La Vie en rose|Yesterday|Thriller|Rolling in the Deep|1946, 1965, 1982, 2010
-zik|Du plus ancien au plus récent compositeur|Bach|Mozart|Chopin|Debussy
-zik|Supports, du plus ancien au plus récent|Vinyle|Cassette audio|CD|MP3
-art|Du plus ancien au plus récent artiste|Léonard de Vinci|Rembrandt|Claude Monet|Andy Warhol
-lit|Du plus ancien au plus récent auteur|Homère|Molière|Victor Hugo|Albert Camus
-lit|Harry Potter, dans l'ordre des tomes|La Chambre des secrets|La Coupe de feu|L'Ordre du Phénix|Les Reliques de la Mort
-sport|Du moins au plus de joueurs par équipe sur le terrain|Beach-volley|Basket|Football|Rugby à XV|2, 5, 11, 15
-sport|Du plus léger au plus lourd|Balle de ping-pong|Balle de tennis|Ballon de foot|Boule de bowling
-sport|De la plus courte à la plus longue épreuve|110 m haies|1 500 m|Semi-marathon|Tour de France
-food|Du moins au plus calorique, à poids égal|Concombre|Banane|Camembert|Beurre
-food|Du moins au plus alcoolisé|Cidre|Vin|Porto|Whisky
-food|Du moins au plus piquant|Poivron|Piment d'Espelette|Habanero|Carolina Reaper
-jv|Consoles, de la plus ancienne à la plus récente|Game Boy|Nintendo 64|Wii|Switch|1989, 1996, 2006, 2017
-jv|Du plus ancien au plus récent|Pong|Tetris|Les Sims|Fortnite|1972, 1984, 2000, 2017
-tech|Du plus ancien au plus récent|Facebook|iPhone|Instagram|TikTok|2004, 2007, 2010, 2016
-anime|Débuts du manga, du plus ancien au plus récent|Astro Boy|Dragon Ball|One Piece|Demon Slayer|1952, 1984, 1997, 2016
-region|D'ouest en est|Brest|Rennes|Paris|Strasbourg
-region|Du nord au sud|Calais|Dijon|Avignon|Bastia
-corps|Du plus haut au plus bas dans le corps|Crâne|Sternum|Rotule|Orteils
-corps|Dans l'ordre du trajet des aliments|Œsophage|Estomac|Intestin grêle|Côlon
-espace|De la plus petite à la plus grande planète|Mercure|Terre|Neptune|Jupiter
-espace|Conquête spatiale, dans l'ordre|Spoutnik|Gagarine en orbite|Armstrong sur la Lune|Première pièce de l'ISS|1957, 1961, 1969, 1998
-marque|De la plus ancienne à la plus récente marque|Peugeot|Coca-Cola|Nike|Google|1810, 1886, 1971, 1998
-nostal|Du plus ancien au plus récent|Minitel|Tamagotchi|MSN Messenger|Hand spinner|1980, 1996, 1999, 2017
-nostal|Émissions, de la plus ancienne à la plus récente|Des chiffres et des lettres|Le Juste Prix|Loft Story|The Voice en France|1972 (1965 sous un autre nom), 1987, 2001, 2012
-quot|Du lavage le plus froid au plus chaud|Laine|Couleurs fragiles|Linge de lit|Torchons très tachés|30, 40, 60, 90 °C
-hist|Du plus ancien au plus récent|Cléopâtre|Charlemagne|Christophe Colomb|Marie-Antoinette
-hist|Inventions, dans l'ordre|La roue|Le papier|La montgolfière|L'ampoule électrique|Préhistoire récente, Antiquité, 1783, vers 1879
-cine|Tarantino, du plus ancien au plus récent|Reservoir Dogs|Pulp Fiction|Kill Bill|Django Unchained|1992, 1994, 2003, 2012
-cine|Star Wars, dans l'ordre de sortie|Un nouvel espoir|L'Empire contre-attaque|La Menace fantôme|Le Réveil de la Force|1977, 1980, 1999, 2015
-geo|Du moins peuplé au plus peuplé|Islande|Belgique|France|Inde
-geo|Du plus petit au plus grand océan|Arctique|Indien|Atlantique|Pacifique
-zik|Naissance, du plus âgé au plus jeune|Elvis Presley|Madonna|Beyoncé|Billie Eilish|1935, 1958, 1981, 2001
-zik|Voix, de la plus grave à la plus aiguë|Basse|Baryton|Ténor|Soprano
-sport|Du plus petit au plus grand terrain|Table de ping-pong|Ring de boxe|Terrain de basket|Terrain de football
-food|Du plus court au plus long temps de cuisson|Œuf à la coque|Œuf dur|Poulet rôti|Bœuf bourguignon
-lit|Du plus ancien au plus récent livre|Don Quichotte|Les Misérables|Le Petit Prince|Harry Potter|1605, 1862, 1943, 1997
-jv|Zelda, du plus ancien au plus récent|Link's Awakening|Ocarina of Time|The Wind Waker|Breath of the Wild|1993, 1998, 2002, 2017
-monde|Du nombre d'habitants le plus petit au plus grand|Tunisie|Maroc|Nigeria|Chine|Environ 12, 37, plus de 220 et 1 400 millions
-fete|Dans l'ordre de l'année civile|Épiphanie|Chandeleur|Fête nationale française|Halloween|6 janvier, 2 février, 14 juillet, 31 octobre
-nostal|Du plus ancien au plus récent|Édith Piaf chante « La Vie en rose »|Premier homme sur la Lune|Arrivée de la gauche au pouvoir avec Mitterrand|Passage à l'euro en pièces et billets|1946, 1969, 1981, 2002
-nostal|Voitures, de la plus ancienne à la plus récente|Citroën 2 CV|Citroën DS|Renault 5|Renault Twingo|1948, 1955, 1972, 1993
-zik|Naissance, du plus âgé au plus jeune|Édith Piaf|Johnny Hallyday|Jean-Jacques Goldman|Angèle|1915, 1943, 1951, 1995
-zik|Du plus ancien au plus récent|Rock Around the Clock|Stayin' Alive|Wannabe|Gangnam Style|1954, 1977, 1996, 2012
-hist|Luttes et libertés, dans l'ordre|Abolition définitive de l'esclavage en France|Premier vote des Françaises|Loi Veil|Mariage pour tous|1848, 1945, 1975, 2013
-tech|Du plus ancien au plus récent|Radio|Télévision en couleur|Téléphone portable|Tablette tactile iPad|L'iPad date de 2010
-hist|Du plus ancien au plus récent|La prise de la Bastille|Le sacre de Napoléon|La Commune de Paris|Le Front populaire|1789, 1804, 1871, 1936
-hist|Du plus ancien au plus récent|Vercingétorix|Clovis|Hugues Capet|Saint Louis|52 av. J.-C., vers 500, 987, XIIIe siècle
-hist|Du plus ancien au plus récent|La construction du mur de Berlin|Mai 68|L'abolition de la peine de mort en France|La chute du mur de Berlin|1961, 1968, 1981, 1989
-hist|Rois de France, du premier au dernier|François Ier|Henri IV|Louis XV|Louis-Philippe|1515, 1589, 1715, 1830
-hist|Du plus ancien au plus récent|Le naufrage du Titanic|L'armistice de 14-18|Le krach de Wall Street|Le débarquement en Normandie|1912, 1918, 1929, 1944
-hist|Présidents américains, du premier au dernier|John F. Kennedy|Richard Nixon|Ronald Reagan|Barack Obama|1961, 1969, 1981, 2009
-geo|Du nord au sud|Oslo|Berlin|Rome|Tunis
-geo|D'ouest en est|Lisbonne|Madrid|Rome|Athènes
-geo|Du plus petit au plus grand|Le Vatican|Monaco|Le Luxembourg|La Suisse|0,5 ; 2 ; 2 586 ; 41 285 km²
-region|Du nord au sud|Dunkerque|Orléans|Clermont-Ferrand|Perpignan
-region|De la moins peuplée à la plus peuplée|Brest|Strasbourg|Toulouse|Marseille|140 000, 290 000, 520 000, 890 000 environ
-sci|Du plus petit au plus grand|Un atome|Une bactérie|Un grain de sable|Une bille
-sci|Du plus lent au plus rapide|Un marcheur|Un TGV|Le son dans l'air|La lumière|5, 320, 1 235 km/h, et un milliard pour la lumière
-sci|De la plus petite à la plus grande quantité|Un gramme|Un hectogramme|Un kilo|Une tonne
-sci|Du plus petit au plus grand nombre|Un million|Un milliard|Un billion|Un trillion
-nat|Du plus petit au plus grand|La souris|Le chat|Le mouton|Le cheval
-nat|Du plus lent au plus rapide|La tortue|Le cochon|Le lièvre|Le guépard
-nat|Du plus léger au plus lourd|Le moineau|Le pigeon|L'oie|L'autruche|30 g, 300 g, 4 kg, 120 kg environ
-nat|Vie du papillon, dans l'ordre|L'œuf|La chenille|La chrysalide|Le papillon
-nat|De la plus courte à la plus longue vie|Le moustique|La souris|Le chien|La tortue géante
-corps|Du plus haut au plus bas|Le front|Le menton|Le nombril|Le genou
-corps|Âges de la vie, dans l'ordre|Le nourrisson|L'enfant|L'adolescent|L'adulte
-cine|Du plus ancien au plus récent|Les Temps modernes|La Grande Vadrouille|Le père Noël est une ordure|Les Visiteurs|1936, 1966, 1982, 1993
-cine|DiCaprio, du plus ancien au plus récent|Titanic|Arrête-moi si tu peux|Inception|The Revenant|1997, 2002, 2010, 2015
-cine|Spielberg, du plus ancien au plus récent|Les Dents de la mer|E.T.|Jurassic Park|Il faut sauver le soldat Ryan|1975, 1982, 1993, 1998
-cine|Du plus ancien au plus récent|Shrek|Avatar|Intouchables|Barbie|2001, 2009, 2011, 2023
-zik|Du plus ancien au plus récent tube français|La Vie en rose|Ne me quitte pas|Femme libérée|Papaoutai|1946, 1959, 1984, 2013
-zik|Du plus ancien au plus récent groupe|Les Beatles|ABBA|Les Spice Girls|One Direction|1960, 1972, 1994, 2010
-zik|Du plus petit au plus grand instrument|Le violon|L'alto|Le violoncelle|La contrebasse
-zik|Du moins au plus de musiciens|Un duo|Un trio|Un quatuor|Un quintette
-lit|De la plus petite à la plus grande partie d'un livre|Le mot|La phrase|Le paragraphe|Le chapitre
-art|Du plus ancien au plus récent|Les peintures de Lascaux|La Joconde|La Nuit étoilée|Guernica|Vers −19000, 1503, 1889, 1937
-sport|De la plus petite à la plus grosse balle|Tennis de table|Tennis|Handball|Basket
-sport|Coupes du monde de foot, dans l'ordre|France|Allemagne|Brésil|Russie|1998, 2006, 2014, 2018 : les pays qui ont accueilli
-sport|Jeux d'été, du plus ancien au plus récent|Sydney|Athènes|Londres|Rio|2000, 2004, 2012, 2016
-sport|Ceintures de judo, du débutant à l'expert|Blanche|Jaune|Verte|Noire
-food|Repas, dans l'ordre|L'entrée|Le plat|Le fromage|Le dessert
-food|Cuisson de la viande, de la moins à la plus cuite|Bleue|Saignante|À point|Bien cuite
-food|De la plus petite à la plus grande cuillère|À café|À dessert|À soupe|La louche
-food|De la plus petite à la plus grande bouteille|La demi-bouteille|La bouteille|Le magnum|Le jéroboam|37,5 cl, 75 cl, 1,5 l, 3 l
-disney|Du plus ancien au plus récent|Pinocchio|Le Livre de la jungle|Aladdin|Vaiana|1940, 1967, 1992, 2016
-swars|Vie d'Anakin, dans l'ordre|Esclave sur Tatooine|Élève d'Obi-Wan|Mari de Padmé|Dark Vador
-heros|Héros, du plus ancien au plus récent|Superman|Captain America|Spider-Man|Deadpool|1938, 1941, 1962, 1991
-auto|Du moins de roues au plus de roues|Le monocycle|Le vélo|Le tricycle|La voiture
-auto|Du plus lent au plus rapide|La trottinette électrique|Le scooter 50|Le TGV|L'avion de ligne|25, 45, 320, 900 km/h
-auto|De la plus ancienne à la plus récente Renault|La 4L|La R5|La Twingo|La Zoé|1961, 1972, 1993, 2012
-jeux|Au poker, de la moins forte à la plus forte|La paire|Le brelan|Le full|Le carré
-jeux|Aux échecs, de la moins forte à la plus forte|Le pion|Le cavalier|La tour|La dame|1, 3, 5 et 9 points
-amour|Noces, dans l'ordre|Coton|Bois|Argent|Or|1, 5, 25 et 50 ans
-amour|Le mariage, dans l'ordre|La demande|Les fiançailles|La cérémonie|La lune de miel
-voyage|De la moins haute à la plus haute|L'Arc de triomphe|La statue de la Liberté|La tour Eiffel|Burj Khalifa|50, 93, 330 et 828 m
-tele|Émissions, de la plus ancienne à la plus récente|Intervilles|Fort Boyard|Star Academy|The Voice|1962, 1990, 2001, 2012
-tech|Apple, du plus ancien au plus récent|Le Macintosh|L'iPod|L'iPhone|L'iPad|1984, 2001, 2007, 2010
-tech|De la plus petite à la plus grande mémoire|Le kilo-octet|Le mégaoctet|Le gigaoctet|Le téraoctet
-quot|La lessive, dans l'ordre|Trier|Laver|Étendre|Plier
-fete|Les jours fériés, dans l'ordre de l'année|Le 1er mai|Le 14 Juillet|Le 15 août|Le 11 novembre
+hist|Du plus ancien au plus récent|Bataille de Marignan|Révolution française|Bataille de Waterloo|Première Guerre mondiale|1515, 1789, 1815, 1914. À Waterloo, Napoléon a perdu en une seule journée ce qu'il avait repris en cent jours.
+hist|Du plus ancien au plus récent|Charlemagne|Jeanne d'Arc|Louis XIV|Napoléon|L'an 800, puis le 15e, le 17e et le 19e siècle. Il n'y a que 54 ans entre la mort de Louis XIV et la naissance de Napoléon.
+hist|Présidents français, du premier au dernier|Georges Pompidou|François Mitterrand|Jacques Chirac|François Hollande|1969, 1981, 1995 et 2012. Entre les deux premiers, il y a eu Giscard. Et Pompidou est mort pendant son mandat.
+hist|Inventions, de la plus ancienne à la plus récente|L'imprimerie de Gutenberg|La machine à vapeur de Watt|Le téléphone|La télévision|Vers 1450, 1769, 1876, et les années 1920. Watt n'a pas inventé la machine à vapeur, il a rendu la première enfin utile.
+hist|Du plus ancien au plus récent|Pyramide de Khéops|Colisée de Rome|Notre-Dame de Paris|Tour Eiffel|Vers 2560 avant notre ère, l'an 80, 1163 à 1345, et 1889. La pyramide a été le plus haut monument du monde pendant plus de 3 800 ans.
+geo|Du plus petit au plus grand pays|Belgique|France|Inde|Russie|La Russie, c'est plus de 500 fois la Belgique, et plus de 30 fois la France.
+geo|D'ouest en est|New York|Paris|Moscou|Tokyo|Quand il est midi à Paris, il est 6 heures du matin à New York et 19 ou 20 heures à Tokyo.
+geo|Du nord au sud|Lille|Paris|Lyon|Marseille|Il y a 1 000 kilomètres entre Lille et Marseille, et souvent une bonne dizaine de degrés.
+geo|De la moins haute à la plus haute montagne|Puy de Dôme|Mont Blanc|Kilimandjaro|Everest|1 465, 4 807, 5 895 et 8 849 mètres. Le Kilimandjaro est en Tanzanie, avec de la neige au sommet, presque sous l'équateur.
+geo|De la ville la moins peuplée à la plus peuplée|Bordeaux|Marseille|Paris|Tokyo|Tokyo et ses environs, c'est 37 millions d'habitants : plus de la moitié de la France dans une seule ville.
+geo|Du plus court au plus long fleuve|La Seine|La Loire|Le Danube|Le Nil|777, 1 006, 2 850 et environ 6 650 kilomètres. Le Danube traverse dix pays, un record mondial.
+sci|De la plus proche à la plus éloignée du Soleil|Vénus|Mars|Jupiter|Neptune|Vénus est la plus proche de nous et la plus chaude. Neptune, elle, met 165 ans à faire son tour.
+sci|Du plus petit au plus grand|Atome|Bactérie|Fourmi|Souris|Il faudrait aligner environ dix mille atomes pour faire la longueur d'une bactérie.
+sci|Du plus lent au plus rapide|Marcheur|Cycliste du Tour|TGV|Le son|Environ 5, 40, 320 et 1 235 km/h. Le Concorde, lui, allait deux fois plus vite que le son.
+sci|Du plus froid au plus chaud|Azote liquide|Glace qui fond|Corps humain|Surface du Soleil|Moins 196, zéro, 37, et environ 5 500 degrés. L'azote liquide sert aussi à faire des glaces très vite.
+sci|Du plus léger au plus lourd, à volume égal|Liège|Eau|Fer|Or|Un litre d'or pèse plus de 19 kilos. Au cinéma, les voleurs qui courent avec un sac plein de lingots sont très forts.
+sci|De la plus courte à la plus longue unité|Nanomètre|Millimètre|Mile|Année-lumière|Un nanomètre, c'est ce dont un ongle pousse en une seconde. Une année-lumière, c'est presque dix mille milliards de kilomètres.
+nat|Du plus léger au plus lourd|Chat|Loup|Lion|Hippopotame|Quatre kilos, 40, 200 et une tonne et demie. Et malgré son poids, l'hippopotame court plus vite que nous.
+nat|De la plus courte à la plus longue vie|Souris|Chien|Éléphant|Requin du Groenland|Deux ans, 13 ans, 65 ans, et sans doute plus de 270 pour le requin. Certains étaient peut-être nés avant la Révolution.
+nat|De la plus courte à la plus longue grossesse|Lapine|Chienne|Femme|Éléphante|1, 2, 9 et 22 mois environ. La lapine, elle, peut retomber enceinte le jour même.
+nat|Du plus lent au plus rapide|Escargot|Éléphant|Lièvre|Guépard|L'escargot met environ une semaine pour faire un kilomètre. L'éléphant va à 40 km/h, mais ne sait pas sauter.
+nat|Du moins de pattes au plus de pattes|Serpent|Autruche|Fourmi|Araignée|0, 2, 6 et 8. Le vrai champion, c'est un mille-pattes trouvé en Australie, avec plus de 1 300 pattes.
+cine|Du plus ancien au plus récent|Star Wars|Jurassic Park|Matrix|Avatar|1977, 1993, 1999 et 2009. James Cameron a attendu plus de dix ans que la technique soit prête pour « Avatar ».
+cine|Du plus ancien au plus récent|La Grande Vadrouille|Les Bronzés font du ski|La Cité de la peur|Bienvenue chez les Ch'tis|1966, 1979, 1994 et 2008. « Les Bronzés font du ski » n'avait pas si bien marché en salle : c'est la télé qui l'a rendu culte.
+cine|James Bond, du premier au dernier|Sean Connery|Roger Moore|Pierce Brosnan|Daniel Craig|Entre les deux premiers, il y a eu George Lazenby, un seul film. Et Timothy Dalton avant Brosnan.
+disney|Du plus ancien au plus récent|Blanche-Neige|Le Livre de la jungle|Le Roi lion|La Reine des neiges|1937, 1967, 1994 et 2013. On appelait le premier « la folie de Disney » : tout Hollywood pariait sur la faillite.
+disney|Pixar, du plus ancien au plus récent|Toy Story|Le Monde de Nemo|Là-haut|Vice-versa|1995, 2003, 2009 et 2015. Le mot « Pixar » a été inventé pour sonner comme un faux verbe espagnol, « faire des images ».
+serie|Du premier lancement au plus récent|Columbo|X-Files|Lost|Squid Game|1968, 1993, 2004 et 2021. Un épisode de « Columbo » a été tourné par un débutant : Steven Spielberg.
+zik|De la plus ancienne à la plus récente|La Vie en rose|Yesterday|Thriller|Rolling in the Deep|1946, 1965, 1982 et 2010. Paul McCartney a rêvé la musique de « Yesterday ». Au début, les paroles parlaient d'œufs brouillés.
+zik|Du plus ancien au plus récent compositeur|Bach|Mozart|Chopin|Debussy|Mozart est mort en 1791, Chopin est né en 1810. Bach, lui, a eu vingt enfants.
+zik|Supports, du plus ancien au plus récent|Vinyle|Cassette audio|CD|MP3|Le premier est revenu à la mode : il se vend de nouveau plus que le CD dans plusieurs pays.
+art|Du plus ancien au plus récent artiste|Léonard de Vinci|Rembrandt|Claude Monet|Andy Warhol|Vinci a vécu en même temps que François Ier, qui l'a fait venir en France avec la Joconde dans ses bagages.
+lit|Du plus ancien au plus récent auteur|Homère|Molière|Victor Hugo|Albert Camus|On ne sait même pas si Homère a vraiment existé. Molière, lui, est né en 1622, Hugo en 1802 et Camus en 1913.
+lit|Harry Potter, dans l'ordre des tomes|La Chambre des secrets|La Coupe de feu|L'Ordre du Phénix|Les Reliques de la Mort|Tomes 2, 4, 5 et 7. « L'Ordre du Phénix » est le plus gros, avec près de 1 000 pages.
+sport|Du moins au plus de joueurs par équipe sur le terrain|Beach-volley|Basket|Football|Rugby à XV|2, 5, 11 et 15. Au rugby, il y a aussi une version à 7, celle des Jeux olympiques.
+sport|Du plus léger au plus lourd|Balle de ping-pong|Balle de tennis|Ballon de foot|Boule de bowling|2,7 grammes, 58, 430, et jusqu'à 7 kilos. La plus légère a d'abord été un bouchon de champagne, dit-on.
+sport|De la plus courte à la plus longue épreuve|110 m haies|1 500 m|Semi-marathon|Tour de France|Au Tour de France, un coureur peut brûler 7 000 calories dans une étape de montagne : trois fois plus que nous en une journée.
+food|Du moins au plus calorique, à poids égal|Concombre|Banane|Camembert|Beurre|15, 90, 280 et 740 calories pour 100 grammes environ. Le concombre, c'est 95 % d'eau.
+food|Du moins au plus alcoolisé|Cidre|Vin|Porto|Whisky|Environ 4, 12, 20 et 40 degrés. Le porto est un vin où on a ajouté de l'eau-de-vie.
+food|Du moins au plus piquant|Poivron|Piment d'Espelette|Habanero|Carolina Reaper|Le dernier a longtemps eu le record du monde. L'un de ses concurrents a fini à l'hôpital après un concours.
+jv|Consoles, de la plus ancienne à la plus récente|Game Boy|Nintendo 64|Wii|Switch|1989, 1996, 2006 et 2017. Un Game Boy qui a survécu à une bombe pendant la guerre du Golfe marche encore, à New York.
+jv|Du plus ancien au plus récent|Pong|Tetris|Les Sims|Fortnite|1972, 1984, 2000 et 2017. « Pong » avait l'air si simple qu'une machine est tombée en panne : elle était pleine de pièces.
+tech|Du plus ancien au plus récent|Facebook|iPhone|Instagram|TikTok|2004, 2007, 2010 et 2016. Instagram avait 13 salariés quand il a été vendu un milliard de dollars.
+anime|Débuts du manga, du plus ancien au plus récent|Astro Boy|Dragon Ball|One Piece|Demon Slayer|1952, 1984, 1997 et 2016. « One Piece » dure depuis si longtemps que certains lecteurs le lisent maintenant avec leurs enfants.
+region|D'ouest en est|Brest|Rennes|Paris|Strasbourg|Entre Brest et Strasbourg, le soleil se couche avec presque 50 minutes d'écart.
+region|Du nord au sud|Calais|Dijon|Avignon|Bastia|Bastia est à peu près à la même hauteur que Perpignan : la Corse est très au sud.
+corps|Du plus haut au plus bas dans le corps|Crâne|Sternum|Rotule|Orteils|Le plus petit os, lui, est dans l'oreille : trois millimètres.
+corps|Dans l'ordre du trajet des aliments|Œsophage|Estomac|Intestin grêle|Côlon|Le voyage complet dure entre un et trois jours. L'intestin grêle, lui, mesure environ six mètres.
+espace|De la plus petite à la plus grande planète|Mercure|Terre|Neptune|Jupiter|On pourrait mettre 1 300 Terres dans Jupiter.
+espace|Conquête spatiale, dans l'ordre|Spoutnik|Gagarine en orbite|Armstrong sur la Lune|Première pièce de l'ISS|1957, 1961, 1969 et 1998. Il n'y a que douze ans entre un petit « bip » et un homme sur la Lune.
+marque|De la plus ancienne à la plus récente marque|Peugeot|Coca-Cola|Nike|Google|1810, 1886, 1971 et 1998. Peugeot a commencé avec des scies et des moulins à café.
+nostal|Du plus ancien au plus récent|Minitel|Tamagotchi|MSN Messenger|Hand spinner|1980, 1996, 1999 et 2017. Le dernier a duré un été, et beaucoup dorment au fond d'un tiroir.
+nostal|Émissions, de la plus ancienne à la plus récente|Des chiffres et des lettres|Le Juste Prix|Loft Story|The Voice en France|1972, 1987, 2001 et 2012. La première existait déjà en 1965 sous un autre nom : « Le Mot le plus long ».
+quot|Du lavage le plus froid au plus chaud|Laine|Couleurs fragiles|Linge de lit|Torchons très tachés|30, 40, 60 et 90 degrés. À 60, on tue déjà les acariens.
+hist|Du plus ancien au plus récent|Cléopâtre|Charlemagne|Christophe Colomb|Marie-Antoinette|Elle est morte en 30 avant notre ère. Charlemagne savait à peine écrire : il s'entraînait la nuit, avec une ardoise sous l'oreiller.
+hist|Inventions, dans l'ordre|La roue|Le papier|La montgolfière|L'ampoule électrique|La Préhistoire, l'Antiquité, 1783 et vers 1879. Les premiers passagers de la montgolfière étaient un mouton, un canard et un coq.
+cine|Tarantino, du plus ancien au plus récent|Reservoir Dogs|Pulp Fiction|Kill Bill|Django Unchained|1992, 1994, 2003 et 2012. Il dit depuis toujours qu'il s'arrêtera à dix films.
+cine|Star Wars, dans l'ordre de sortie|Un nouvel espoir|L'Empire contre-attaque|La Menace fantôme|Le Réveil de la Force|1977, 1980, 1999 et 2015. Ce sont les épisodes 4, 5, 1 et 7. Ne cherchez pas.
+geo|Du moins peuplé au plus peuplé|Islande|Belgique|France|Inde|En Islande, ils sont moins de 400 000. Ils ont même une application pour vérifier qu'on ne sort pas avec un cousin.
+geo|Du plus petit au plus grand océan|Arctique|Indien|Atlantique|Pacifique|Le Pacifique est plus grand que toutes les terres du monde réunies.
+zik|Naissance, du plus âgé au plus jeune|Elvis Presley|Madonna|Beyoncé|Billie Eilish|1935, 1958, 1981 et 2001. Elvis avait un frère jumeau, mort à la naissance.
+zik|Voix, de la plus grave à la plus aiguë|Basse|Baryton|Ténor|Soprano|Entre la basse et le ténor, il y a le baryton : la voix la plus courante chez les hommes.
+sport|Du plus petit au plus grand terrain|Table de ping-pong|Ring de boxe|Terrain de basket|Terrain de football|Un terrain de football pourrait contenir environ 17 terrains de basket.
+food|Du plus court au plus long temps de cuisson|Œuf à la coque|Œuf dur|Poulet rôti|Bœuf bourguignon|Trois minutes, dix minutes, un peu plus d'une heure et trois heures. Le dernier est encore meilleur le lendemain.
+lit|Du plus ancien au plus récent livre|Don Quichotte|Les Misérables|Le Petit Prince|Harry Potter|1605, 1862, 1943 et 1997. Un des plus vieux romans du monde moderne se moquait déjà des gens qui lisent trop.
+jv|Zelda, du plus ancien au plus récent|Link's Awakening|Ocarina of Time|The Wind Waker|Breath of the Wild|1993, 1998, 2002 et 2017. Le deuxième est souvent cité comme le meilleur jeu de tous les temps.
+monde|Du nombre d'habitants le plus petit au plus grand|Tunisie|Maroc|Nigeria|Chine|Environ 12, 37, plus de 220 et 1 400 millions. Et depuis 2023, l'Inde est passée devant la Chine.
+fete|Dans l'ordre de l'année civile|Épiphanie|Chandeleur|Fête nationale française|Halloween|6 janvier, 2 février, 14 juillet et 31 octobre. Donc galette, crêpes, bal et bonbons.
+nostal|Du plus ancien au plus récent|Édith Piaf chante « La Vie en rose »|Premier homme sur la Lune|Arrivée de la gauche au pouvoir avec Mitterrand|Passage à l'euro en pièces et billets|1946, 1969, 1981 et 2002. S'il y a des anciens dans la salle, demandez-leur où ils étaient ce jour-là.
+nostal|Voitures, de la plus ancienne à la plus récente|Citroën 2 CV|Citroën DS|Renault 5|Renault Twingo|1948, 1955, 1972 et 1993. Au Salon, la DS a été commandée 12 000 fois en une seule journée.
+zik|Naissance, du plus âgé au plus jeune|Édith Piaf|Johnny Hallyday|Jean-Jacques Goldman|Angèle|1915, 1943, 1951 et 1995. La légende veut que Piaf soit née dans la rue, sous un lampadaire.
+zik|Du plus ancien au plus récent|Rock Around the Clock|Stayin' Alive|Wannabe|Gangnam Style|1954, 1977, 1996 et 2012. « Stayin' Alive » a le bon rythme pour un massage cardiaque. Ça peut servir.
+hist|Luttes et libertés, dans l'ordre|Abolition définitive de l'esclavage en France|Premier vote des Françaises|Loi Veil|Mariage pour tous|1848, 1945, 1975 et 2013. Pour le vote des femmes, la France est passée après la Turquie, en 1934.
+tech|Du plus ancien au plus récent|Radio|Télévision en couleur|Téléphone portable|Tablette tactile iPad|L'iPad date de 2010. Le premier téléphone portable, en 1973, pesait plus d'un kilo et tenait à peine une demi-heure.
+hist|Du plus ancien au plus récent|La prise de la Bastille|Le sacre de Napoléon|La Commune de Paris|Le Front populaire|1789, 1804, 1871 et 1936. Au dernier, on doit deux semaines de congés payés.
+hist|Du plus ancien au plus récent|Vercingétorix|Clovis|Hugues Capet|Saint Louis|52 avant notre ère, vers 500, 987 et le 13e siècle. Saint Louis rendait la justice sous un chêne, à Vincennes.
+hist|Du plus ancien au plus récent|La construction du mur de Berlin|Mai 68|L'abolition de la peine de mort en France|La chute du mur de Berlin|1961, 1968, 1981 et 1989. Le mur est tombé un peu par erreur : un porte-parole s'était trompé de date en direct.
+hist|Rois de France, du premier au dernier|François Ier|Henri IV|Louis XV|Louis-Philippe|1515, 1589, 1715 et 1830. Le dernier se disait « roi des Français », et on le dessinait en forme de poire.
+hist|Du plus ancien au plus récent|Le naufrage du Titanic|L'armistice de 14-18|Le krach de Wall Street|Le débarquement en Normandie|1912, 1918, 1929 et 1944. Il n'y a que 26 ans entre la fin d'une guerre et le Débarquement de l'autre.
+hist|Présidents américains, du premier au dernier|John F. Kennedy|Richard Nixon|Ronald Reagan|Barack Obama|1961, 1969, 1981 et 2009. En 1960, Kennedy avait battu Nixon de très peu, aidé par la télévision : Nixon transpirait.
+geo|Du nord au sud|Oslo|Berlin|Rome|Tunis|D'Oslo à Tunis, il y a plus de 2 500 kilomètres, et une mer à traverser à la fin.
+geo|D'ouest en est|Lisbonne|Madrid|Rome|Athènes|Lisbonne est une des villes les plus à l'ouest d'Europe. Et Rome est presque pile sous Copenhague.
+geo|Du plus petit au plus grand|Le Vatican|Monaco|Le Luxembourg|La Suisse|Un demi, 2, 2 586 et 41 285 kilomètres carrés. Au Vatican, il y a plus de deux papes au kilomètre carré, disent les farceurs.
+region|Du nord au sud|Dunkerque|Orléans|Clermont-Ferrand|Perpignan|Mille kilomètres. À Perpignan, on est plus près de Barcelone que de Toulouse.
+region|De la moins peuplée à la plus peuplée|Brest|Strasbourg|Toulouse|Marseille|Environ 140 000, 290 000, 520 000 et 890 000. Toulouse a gagné plus de 100 000 habitants en trente ans.
+sci|Du plus petit au plus grand|Un atome|Une bactérie|Un grain de sable|Une bille|Il y a plus d'atomes dans un seul grain de sable que de grains de sable sur une plage.
+sci|Du plus lent au plus rapide|Un marcheur|Un TGV|Le son dans l'air|La lumière|5, 320, 1 235 km/h, et un milliard pour la lumière. C'est pour ça qu'on voit l'éclair avant d'entendre le tonnerre.
+sci|De la plus petite à la plus grande quantité|Un gramme|Un hectogramme|Un kilo|Une tonne|Un hectogramme, c'est 100 grammes. En Italie, on commande encore son jambon comme ça : « un etto ».
+sci|Du plus petit au plus grand nombre|Un million|Un milliard|Un billion|Un trillion|Attention : ce qu'on appelle un milliard se dit « billion » en anglais. Les journalistes se trompent souvent.
+nat|Du plus petit au plus grand|La souris|Le chat|Le mouton|Le cheval|La souris peut passer dans un trou de la taille d'un stylo.
+nat|Du plus lent au plus rapide|La tortue|Le cochon|Le lièvre|Le guépard|Le cochon va quand même à 17 km/h. Ne le défiez pas.
+nat|Du plus léger au plus lourd|Le moineau|Le pigeon|L'oie|L'autruche|30 grammes, 300 grammes, 4 kilos et 120 kilos environ. L'autruche pèse donc 4 000 moineaux.
+nat|Vie du papillon, dans l'ordre|L'œuf|La chenille|La chrysalide|Le papillon|Dans la chrysalide, la chenille se transforme presque en soupe avant de se reconstruire.
+nat|De la plus courte à la plus longue vie|Le moustique|La souris|Le chien|La tortue géante|Quelques semaines, deux ans, 13 ans et plus de 100 ans. La plus vieille connue a fêté ses 190 ans.
+corps|Du plus haut au plus bas|Le front|Le menton|Le nombril|Le genou|On a le même nombre de poils qu'un chimpanzé, les nôtres sont juste plus fins.
+corps|Âges de la vie, dans l'ordre|Le nourrisson|L'enfant|L'adolescent|L'adulte|Un nouveau-né dort environ 16 heures par jour. L'adolescent aurait besoin de 9 heures, mais son horloge le fait s'endormir plus tard.
+cine|Du plus ancien au plus récent|Les Temps modernes|La Grande Vadrouille|Le père Noël est une ordure|Les Visiteurs|1936, 1966, 1982 et 1993. Dans le premier, Chaplin refuse encore de parler, alors que le cinéma est parlant depuis neuf ans.
+cine|DiCaprio, du plus ancien au plus récent|Titanic|Arrête-moi si tu peux|Inception|The Revenant|1997, 2002, 2010 et 2015. Le dernier lui a enfin donné son Oscar. Il y a mangé du vrai foie de bison cru.
+cine|Spielberg, du plus ancien au plus récent|Les Dents de la mer|E.T.|Jurassic Park|Il faut sauver le soldat Ryan|1975, 1982, 1993 et 1998. Le requin mécanique tombait tout le temps en panne : c'est pour ça qu'on le voit si peu.
+cine|Du plus ancien au plus récent|Shrek|Avatar|Intouchables|Barbie|2001, 2009, 2011 et 2023. Shrek devait être doublé par un autre acteur, mort avant la fin. On a tout refait.
+zik|Du plus ancien au plus récent tube français|La Vie en rose|Ne me quitte pas|Femme libérée|Papaoutai|1946, 1959, 1984 et 2013. La troisième est chantée par un seul homme, malgré le nom du groupe : Cookie Dingler.
+zik|Du plus ancien au plus récent groupe|Les Beatles|ABBA|Les Spice Girls|One Direction|1960, 1972, 1994 et 2010. One Direction est né dans une émission télé : cinq candidats éliminés tout seuls, repêchés ensemble.
+zik|Du plus petit au plus grand instrument|Le violon|L'alto|Le violoncelle|La contrebasse|Pour les différencier de loin : les deux premiers se tiennent sous le menton, les deux autres par terre.
+zik|Du moins au plus de musiciens|Un duo|Un trio|Un quatuor|Un quintette|2, 3, 4 et 5. Un quatuor à cordes, c'est deux violons, un alto et un violoncelle.
+lit|De la plus petite à la plus grande partie d'un livre|Le mot|La phrase|Le paragraphe|Le chapitre|La plus longue phrase de Proust compte plus de 800 mots. Prenez votre respiration.
+art|Du plus ancien au plus récent|Les peintures de Lascaux|La Joconde|La Nuit étoilée|Guernica|Environ 19 000 ans avant notre ère, 1503, 1889 et 1937. Lascaux a été trouvé par quatre ados en 1940.
+sport|De la plus petite à la plus grosse balle|Tennis de table|Tennis|Handball|Basket|40 millimètres, 67, puis environ 19 et 24 centimètres.
+sport|Coupes du monde de foot, dans l'ordre|France|Allemagne|Brésil|Russie|1998, 2006, 2014 et 2018 : ce sont les pays qui ont accueilli. Le premier et le dernier ont porté chance aux Bleus.
+sport|Jeux d'été, du plus ancien au plus récent|Sydney|Athènes|Londres|Rio|2000, 2004, 2012 et 2016. Il manque Pékin, en 2008. Une ville doit attendre parfois un siècle, comme Paris.
+sport|Ceintures de judo, du débutant à l'expert|Blanche|Jaune|Verte|Noire|Dans l'ordre complet : blanche, jaune, orange, verte, bleue, marron, noire. Et après, il y a encore des dans.
+food|Repas, dans l'ordre|L'entrée|Le plat|Le fromage|Le dessert|En Angleterre et en Italie, on fait souvent autrement. En France, le fromage passe toujours avant le dessert, on ne discute pas.
+food|Cuisson de la viande, de la moins à la plus cuite|Bleue|Saignante|À point|Bien cuite|Le steak « bleu » est chaud dehors et presque froid dedans. À l'étranger, demandez-le, et regardez la tête du serveur.
+food|De la plus petite à la plus grande cuillère|À café|À dessert|À soupe|La louche|5, 10 et 15 millilitres, puis un bon décilitre. Trois petites valent une grande.
+food|De la plus petite à la plus grande bouteille|La demi-bouteille|La bouteille|Le magnum|Le jéroboam|37,5 centilitres, 75, 1,5 litre et 3 litres. Les suivantes ont des noms de rois : Mathusalem, Salmanazar, Balthazar.
+disney|Du plus ancien au plus récent|Pinocchio|Le Livre de la jungle|Aladdin|Vaiana|1940, 1967, 1992 et 2016. Robin Williams a tant improvisé en Génie qu'il restait 16 heures de blagues inutilisées.
+swars|Vie d'Anakin, dans l'ordre|Esclave sur Tatooine|Élève d'Obi-Wan|Mari de Padmé|Dark Vador|« Vader » ressemble au mot « père » en néerlandais. On peut donc dire qu'on nous avait prévenus.
+heros|Héros, du plus ancien au plus récent|Superman|Captain America|Spider-Man|Deadpool|1938, 1941, 1962 et 1991. Captain America mettait un coup de poing à Hitler sur la première couverture.
+auto|Du moins de roues au plus de roues|Le monocycle|Le vélo|Le tricycle|La voiture|Une, deux, trois et quatre. Le premier vélo, lui, n'avait pas de pédales : on poussait avec les pieds.
+auto|Du plus lent au plus rapide|La trottinette électrique|Le scooter 50|Le TGV|L'avion de ligne|25, 45, 320 et 900 km/h. Et les deux premiers se font souvent débrider, mais ça, on ne l'a pas dit.
+auto|De la plus ancienne à la plus récente Renault|La 4L|La R5|La Twingo|La Zoé|1961, 1972, 1993 et 2012. La 4L s'est vendue à plus de huit millions d'exemplaires.
+jeux|Au poker, de la moins forte à la plus forte|La paire|Le brelan|Le full|Le carré|Deux, trois, trois plus deux, et quatre. Au-dessus, il n'y a que la quinte flush, une chance sur 65 000 environ.
+jeux|Aux échecs, de la moins forte à la plus forte|Le pion|Le cavalier|La tour|La dame|1, 3, 5 et 9 points. À l'origine, la dame était un conseiller du roi, et n'avançait que d'une case.
+amour|Noces, dans l'ordre|Coton|Bois|Argent|Or|1, 5, 25 et 50 ans. Pour 80 ans de mariage, ce sont les noces de chêne.
+amour|Le mariage, dans l'ordre|La demande|Les fiançailles|La cérémonie|La lune de miel|La bague à l'annulaire gauche viendrait d'une veine : on croyait qu'elle allait tout droit jusqu'au cœur.
+voyage|De la moins haute à la plus haute|L'Arc de triomphe|La statue de la Liberté|La tour Eiffel|Burj Khalifa|50, 93, 330 et 828 mètres. La tour Eiffel perd quelques centimètres l'hiver, avec le froid.
+tele|Émissions, de la plus ancienne à la plus récente|Intervilles|Fort Boyard|Star Academy|The Voice|1962, 1990, 2001 et 2012. Le premier faisait courir des gens devant des vachettes.
+tech|Apple, du plus ancien au plus récent|Le Macintosh|L'iPod|L'iPhone|L'iPad|1984, 2001, 2007 et 2010. La pub pour le Macintosh, façon « 1984 » d'Orwell, a été filmée par Ridley Scott.
+tech|De la plus petite à la plus grande mémoire|Le kilo-octet|Le mégaoctet|Le gigaoctet|Le téraoctet|Chacun vaut environ mille fois le précédent. L'ordinateur d'Apollo 11 avait 4 kilo-octets de mémoire vive.
+quot|La lessive, dans l'ordre|Trier|Laver|Étendre|Plier|La seule question du quiz où certains vont apprendre quelque chose d'utile. Il manque « perdre une chaussette ».
+fete|Les jours fériés, dans l'ordre de l'année|Le 1er mai|Le 14 Juillet|Le 15 août|Le 11 novembre|En mai, on peut avoir jusqu'à quatre jours fériés, quand l'Ascension et la Pentecôte tombent bien.
 `;

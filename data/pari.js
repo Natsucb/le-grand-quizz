@@ -1,173 +1,173 @@
 // theme|intitulé vu AVANT de miser|question|BONNE|mauvaise|mauvaise|mauvaise
 export default `
-geo|Les drapeaux|Quel pays a un drapeau qui n'est ni carré ni rectangulaire ?|Le Népal|La Suisse|Le Bhoutan|Le Qatar
-geo|Les îles|Quelle est la plus grande île du monde, hors continents ?|Le Groenland|Madagascar|Bornéo|La Nouvelle-Guinée
-geo|L'Afrique|Quel pays africain est entièrement enclavé dans l'Afrique du Sud ?|Le Lesotho|L'Eswatini|Le Botswana|Le Malawi
-geo|Les villes de France|D'après l'Insee, quelle ville est passée devant Lyon fin 2026 et devient la troisième de France ?|Toulouse|Nice|Nantes|Montpellier
-hist|Les rois de France|Quel roi a signé l'édit de Nantes ?|Henri IV|Louis XIII|François Ier|Henri III
-hist|Les pharaons|Quel pharaon a tenté d'imposer le culte unique d'Aton ?|Akhenaton|Ramsès II|Khéops|Séthi Ier
-hist|La Seconde Guerre mondiale|Quel était le nom de code du débarquement de Normandie ?|Overlord|Barbarossa|Market Garden|Dragoon
-hist|Les grandes femmes|Qui a écrit la « Déclaration des droits de la femme et de la citoyenne » ?|Olympe de Gouges|Louise Michel|George Sand|Madame de Staël
-sci|La chimie|Quel élément a pour symbole K ?|Le potassium|Le krypton|Le calcium|Le cobalt
-sci|L'espace|Quelle planète tourne presque couchée sur le côté ?|Uranus|Neptune|Saturne|Mars
-sci|Le cerveau|Quel lobe du cerveau traite surtout la vision ?|Occipital|Frontal|Temporal|Pariétal
-sci|Les inventions|Que doit-on à Alfred Nobel ?|La dynamite|Le stéthoscope|Le parachute|La boussole
-nat|Les oiseaux|Quel oiseau effectue la plus longue migration annuelle ?|La sterne arctique|La cigogne|L'oie cendrée|L'hirondelle
-nat|Les poisons|Quel petit animal coloré d'Amérique porte un poison mortel sur sa peau ?|La dendrobate|Le caméléon|Le gecko|L'iguane
-nat|Les cris d'animaux|Quel animal « glapit » ?|Le renard|Le hibou|Le mouton|Le crocodile
-cine|Les Oscars|Quel film a gagné onze Oscars en 2004 ?|Le Retour du roi|Gladiator|Master and Commander|Mystic River
-cine|Tarantino|Quel est le premier long métrage de Tarantino sorti en salles ?|Reservoir Dogs|Pulp Fiction|Jackie Brown|Kill Bill
-cine|Les comédies françaises|Dans quel film entend-on « Vous voulez un whisky ? — Juste un doigt » ?|La Cité de la peur|Les Visiteurs|Le Père Noël est une ordure|OSS 117
-cine|Les méchants|Quel est le métier d'Hannibal Lecter ?|Psychiatre|Boucher|Chirurgien|Avocat
-serie|Les séries des années 90|Dans quelle ville se passe « Urgences » ?|Chicago|Boston|Seattle|New York
-serie|Les séries cultes|Quel est le nom du bar de « How I Met Your Mother » ?|MacLaren's|Central Perk|Moe's|Paddy's
-serie|Kaamelott|Quel chevalier dit sans cesse « C'est pas faux » ?|Perceval|Léodagan|Bohort|Lancelot
-zik|Les Beatles|Quel est le premier album studio des Beatles ?|Please Please Me|Help!|Abbey Road|Rubber Soul
-zik|La chanson française|Qui chante « La Bohème » ?|Charles Aznavour|Jacques Brel|Georges Brassens|Yves Montand
-zik|La musique classique|Qui a composé « Le Lac des cygnes » ?|Tchaïkovski|Prokofiev|Stravinsky|Rachmaninov
-zik|L'électro française|Quel DJ français a produit « I Gotta Feeling » pour les Black Eyed Peas ?|David Guetta|Martin Solveig|Bob Sinclar|DJ Snake
-art|Les impressionnistes|Quel tableau de Monet, moqué par un critique en 1874, a donné son nom à tout un mouvement ?|Impression, soleil levant|Les Coquelicots|La Pie|Femme à l'ombrelle
-art|Les couleurs|À quel artiste associe-t-on un bleu déposé sous son nom ?|Yves Klein|Pierre Soulages|Henri Matisse|Marc Chagall
-art|L'architecture|Dans quelle ville se trouve le musée Guggenheim de Frank Gehry ?|Bilbao|Barcelone|Berlin|Boston
-lit|Le prix Goncourt|Quel écrivain l'a reçu deux fois, dont une sous pseudonyme ?|Romain Gary|Marcel Proust|André Malraux|Michel Houellebecq
-lit|Les contes|Qui a écrit « La Petite Sirène » ?|Hans Christian Andersen|Les frères Grimm|Charles Perrault|Lewis Carroll
-lit|La poésie|Quel poète a cessé d'écrire vers 20 ans avant de partir en Afrique ?|Arthur Rimbaud|Paul Verlaine|Charles Baudelaire|Guillaume Apollinaire
-sport|Le tennis|Quel joueur a gagné le plus de titres du Grand Chelem en simple messieurs ?|Novak Djokovic|Rafael Nadal|Roger Federer|Pete Sampras
-sport|Les règles bizarres|Au curling, avec quoi frotte-t-on la glace ?|Un balai|Une crosse|Une éponge|Un râteau
-sport|Le Tour de France|Qui a gagné cinq Tours, le premier à atteindre ce total ?|Jacques Anquetil|Eddy Merckx|Bernard Hinault|Miguel Indurain
-food|Les desserts|De quelle région vient le far ?|La Bretagne|L'Alsace|La Provence|Le Jura
-food|Les épices|De quelle fleur vient le safran ?|Le crocus|La rose|Le lys|L'iris
-food|La cuisine du monde|De quel pays vient le kimchi ?|La Corée|Le Japon|La Thaïlande|Le Vietnam
-jv|Les consoles|Quelle est la console de salon la plus vendue de l'histoire ?|La PlayStation 2|La Wii|La PlayStation 4|La NES
-jv|Zelda|Comment s'appelle le royaume de Zelda ?|Hyrule|Azeroth|Tamriel|Midgar
-anime|Studio Ghibli|Dans « Princesse Mononoké », quel animal a élevé San ?|Une louve|Une ourse|Un cerf|Une renarde
-anime|Naruto|Quel est le plat préféré de Naruto ?|Les ramen|Les sushis|Les takoyaki|Le curry
-disney|Les chansons Disney|Dans quel film chante-t-on « Sous l'océan » ?|La Petite Sirène|Vaiana|Le Monde de Nemo|Peter Pan
-disney|Les méchants Disney|Quelle méchante veut la fourrure des dalmatiens ?|Cruella d'Enfer|Maléfique|Ursula|Yzma
-myth|L'Égypte|Quel dieu égyptien a une tête de faucon ?|Horus|Seth|Osiris|Sobek
-myth|Les Nordiques|Comment s'appelle la fin du monde nordique ?|Ragnarök|Valhalla|Yggdrasil|Asgard
-lang|L'orthographe|Dans le mot « accueillir », quelle lettre vient juste après les deux C ?|Le U|Le E|Le I|Le L
-lang|Les origines|De quelle langue vient le mot « ketchup », à l'origine ?|D'un dialecte chinois|De l'espagnol|De l'allemand|Du russe
-tech|Internet|Dans quel organisme est né le Web ?|Le CERN|La NASA|Le MIT|Le CNRS
-impro|Les records|Quel est l'animal le plus lourd parmi ceux-ci ?|L'éléphant d'Afrique|Le rhinocéros blanc|L'hippopotame|La girafe
-impro|Les phobies|De quoi a peur un coulrophobe ?|Des clowns|Des couleuvres|Des couleurs|Des couloirs
-region|La Corse|Quelle est la préfecture de la Corse-du-Sud ?|Ajaccio|Bastia|Calvi|Bonifacio
-region|Les châteaux de la Loire|Quel château enjambe le Cher avec sa galerie ?|Chenonceau|Chambord|Amboise|Blois
-region|Les départements|Quel département porte le numéro 33 ?|La Gironde|La Haute-Garonne|Le Gard|Les Landes
-corps|Les os|Où se trouve l'os hyoïde ?|Dans le cou|Dans l'oreille|Dans le pied|Dans la main
-corps|La médecine|Quel instrument Laennec a-t-il inventé ?|Le stéthoscope|Le scalpel|Le thermomètre|La seringue
-espace|Les planètes|Combien de planètes compte le système solaire ?|8|9|7|10
-espace|La Lune|Quel est le nom du module lunaire d'Apollo 11 ?|Eagle|Columbia|Challenger|Discovery
-marque|L'automobile|Quelle marque italienne a pour logo un taureau ?|Lamborghini|Ferrari|Alfa Romeo|Maserati
-marque|Les slogans|Quelle enseigne promettait « la vie, la vraie » ?|Auchan|Leclerc|Carrefour|Casino
-nostal|Les jouets|Dans quel pays est né le Tamagotchi ?|Le Japon|La Chine|La Corée du Sud|Les États-Unis
-quot|Le bricolage|Quel outil sert à vérifier qu'une étagère est droite ?|Le niveau à bulle|Le trusquin|Le rabot|La clé à molette
-quot|Le code de la route|Quelle est la vitesse maximale en ville, sauf indication contraire ?|50 km/h|30 km/h|60 km/h|70 km/h
-geo|Les volcans|Sur quelle île se trouve l'Etna ?|La Sicile|La Sardaigne|La Crète|Santorin
-hist|Les inventions chinoises|Que n'ont PAS inventé les Chinois ?|Le télescope|La boussole|La poudre à canon|Le papier
-sport|La Formule 1|Quel pilote a gagné sept titres, comme Michael Schumacher ?|Lewis Hamilton|Ayrton Senna|Alain Prost|Sebastian Vettel
-food|Le chocolat|Quel pays est le premier producteur mondial de cacao ?|La Côte d'Ivoire|La Suisse|Le Brésil|La Belgique
-nat|Les chats|Comment appelle-t-on un chat sans poils originaire du Canada ?|Le sphynx|Le siamois|Le persan|Le maine coon
-cine|Les Oscars des acteurs|Quel Français a gagné l'Oscar du meilleur acteur en 2012 ?|Jean Dujardin|Omar Sy|Vincent Cassel|Gérard Depardieu
-tech|L'intelligence artificielle|Qui a battu Garry Kasparov aux échecs en 1997 ?|Deep Blue|AlphaGo|Watson|Siri
-monde|Les mots du monde|Que veut dire « arigatō » en japonais ?|Merci|Bonjour|Au revoir|Pardon
-monde|Les monnaies|Quelle est la monnaie du Maroc ?|Le dirham|Le dinar|La livre|Le franc CFA
-fete|Les fêtes du monde|De quel pays saint Patrick est-il le patron ?|L'Irlande|L'Écosse|La Norvège|Le Canada
-nostal|La télé d'autrefois|Qui présentait « Apostrophes » ?|Bernard Pivot|Michel Drucker|Guy Lux|Léon Zitrone
-nostal|Les yéyés|Qui chantait « Tous les garçons et les filles » ?|Françoise Hardy|Sylvie Vartan|Sheila|France Gall
-zik|La K-pop|Quel groupe chante « Dynamite » ?|BTS|BLACKPINK|Stray Kids|SEVENTEEN
-zik|La musique classique|Qui a composé « Les Quatre Saisons » ?|Vivaldi|Mozart|Chopin|Verdi
-tech|Les réseaux sociaux|Que veut dire « DM » ?|Message privé (direct message)|Données mobiles|Deuxième mention|Date maximum
-sport|Le sport féminin|Dans quel sport les Françaises ont-elles été championnes olympiques à Tokyo ?|Le handball|Le football|Le volley|Le rugby à XV
-region|L'outre-mer|Quelle est la spécialité épicée des Antilles à base de viande ou de poisson ?|Le colombo|Le cassoulet|Le rougail|Le poke bowl
-geo|Les capitales d'Asie|Quelle est la capitale du Sri Lanka, pour l'administration ?|Sri Jayawardenapura|Colombo|Kandy|Katmandou
-geo|Les capitales d'Europe|Quelle est la capitale de la Slovénie ?|Ljubljana|Bratislava|Zagreb|Skopje
-geo|Les volcans|Dans quel pays se trouve le Popocatépetl ?|Le Mexique|Le Chili|L'Équateur|Le Guatemala
-geo|Les océans|Quel est le plus petit des cinq océans ?|L'océan Arctique|L'océan Indien|L'Atlantique|L'océan Austral
-geo|Les déserts|Dans quel pays se trouve surtout le désert de Gobi, avec la Chine ?|La Mongolie|L'Inde|L'Iran|Le Pakistan
-region|Les fleuves de France|Où la Loire prend-elle sa source ?|Au mont Gerbier-de-Jonc|Au mont Lozère|Au puy de Dôme|Au Ballon d'Alsace
-region|Les plats régionaux|De quelle région vient l'aligot ?|L'Aubrac|La Savoie|L'Alsace|La Provence
-region|Les villes de France|Quelle ville est la préfecture du Finistère ?|Quimper|Brest|Morlaix|Lorient
-hist|Les rois de France|Quel était le surnom de Louis XV ?|Le Bien-Aimé|Le Juste|Le Pieux|Le Hutin
-hist|Napoléon|Où a eu lieu la bataille des Trois Empereurs ?|Austerlitz|Iéna|Wagram|Eylau
-hist|Le XXe siècle|En quelle année l'URSS a-t-elle disparu ?|1991|1989|1993|1986
-hist|L'Antiquité|Quelle ville grecque était célèbre pour ses soldats ?|Sparte|Corinthe|Thèbes|Delphes
-hist|Les présidents|Quel président a créé le quinquennat par référendum en 2000 ?|Jacques Chirac|François Mitterrand|Nicolas Sarkozy|Valéry Giscard d'Estaing
-sci|La chimie|Quel est le symbole chimique de l'étain ?|Sn|Et|Ti|Es
-sci|Les découvertes|Qui a découvert la pénicilline en 1928 ?|Alexander Fleming|Louis Pasteur|Marie Curie|Robert Koch
-sci|Les mathématiques|Combien vaut la somme des nombres de 1 à 10 ?|55|50|45|60
-sci|Les mesures|Combien de centimètres mesure un pouce ?|2,54|1,54|3,28|2
-nat|Les records d'animaux|Quel animal peut tirer une langue plus longue que son corps ?|Le caméléon|Le chien|La girafe|Le chat
-nat|Les chats|Combien de moustaches a un chat, en moyenne ?|24|12|40|50
-nat|Les arbres|Quel arbre est le plus haut du monde ?|Le séquoia|Le baobab|Le chêne|L'eucalyptus
-nat|Les serpents|Quel serpent venimeux peut dresser un tiers de son corps ?|Le cobra royal|La vipère|Le mamba vert|Le crotale
-corps|Le corps en chiffres|Quelle part d'eau contient le corps d'un adulte ?|Environ 60 %|Environ 30 %|Environ 90 %|Environ 45 %
-corps|Les organes|Quel est le plus gros organe interne ?|Le foie|L'estomac|Le poumon|Le cerveau
-cine|James Bond|Quel acteur a joué James Bond une seule fois au cinéma officiel ?|George Lazenby|Timothy Dalton|Roger Moore|Pierce Brosnan
-cine|Les Oscars|Quel film a gagné l'Oscar du meilleur film en 1998 ?|« Titanic »|« Pulp Fiction »|« Gladiator »|« Fargo »
-cine|Les films français|Quel film a gagné la Palme d'or 2008 avec des collégiens parisiens ?|« Entre les murs »|« La Haine »|« Les Choristes »|« Polisse »
-cine|Les méchants de cinéma|Comment s'appelle le méchant de « Die Hard » joué par Alan Rickman ?|Hans Gruber|Le Chiffre|Scaramanga|Max Zorin
-serie|« Friends »|Quel est le métier de Ross ?|Paléontologue|Archéologue|Avocat|Professeur de sport
-serie|Les séries françaises|Quel acteur joue Malotru dans « Le Bureau des légendes » ?|Mathieu Kassovitz|Omar Sy|Jean Dujardin|François Cluzet
-serie|« Les Simpson »|Quel instrument joue Lisa ?|Du saxophone|De la trompette|Du piano|Du violon
-zik|Les années 80|Quel groupe chante « Marcia Baïla » ?|Les Rita Mitsouko|Indochine|Niagara|Jeanne Mas
-zik|Les Beatles|Quel Beatle a été assassiné en 1980 ?|John Lennon|George Harrison|Paul McCartney|Ringo Starr
-zik|La chanson française|Qui a écrit et composé « Ne me quitte pas » ?|Jacques Brel|Georges Brassens|Léo Ferré|Barbara
-zik|Le rap français|De quelle ville vient le groupe IAM ?|Marseille|Paris|Lyon|Strasbourg
-zik|Les chanteuses|Quel est le nom de famille de la chanteuse Adele ?|Adkins|Jones|Winehouse|Allen
-art|La peinture|Quel peintre a peint « Le Déjeuner sur l'herbe » exposé en 1863 ?|Édouard Manet|Claude Monet|Edgar Degas|Paul Cézanne
-art|Les musées|Dans quelle ville se trouve le musée de l'Ermitage ?|Saint-Pétersbourg|Moscou|Vienne|Prague
-lit|Victor Hugo|Sur quelle île Victor Hugo a-t-il vécu en exil quinze ans ?|Guernesey|Ré|Sainte-Hélène|Malte
-lit|Les contes|En quoi la marraine transforme-t-elle la citrouille de Cendrillon ?|En carrosse|En robe|En cheval|En château
-lit|Tintin|Quel est le métier de Tryphon Tournesol ?|Savant|Médecin|Capitaine|Détective
-sport|Le tennis|Quel tournoi du Grand Chelem se joue sur gazon ?|Wimbledon|Roland-Garros|L'US Open|L'Open d'Australie
-sport|Les Jeux olympiques|Quelle ville a accueilli les Jeux d'été 2000 ?|Sydney|Atlanta|Athènes|Pékin
-sport|Le Tour de France|Quel Australien a gagné le Tour en 2011 ?|Cadel Evans|Andy Schleck|Alberto Contador|Chris Froome
-sport|Les surnoms de sportifs|Quel boxeur était surnommé « The Greatest » ?|Mohamed Ali|Mike Tyson|Joe Frazier|George Foreman
-food|Les fromages|Dans quel département se trouve Meaux, la ville du brie ?|La Seine-et-Marne|Le Calvados|Le Jura|La Marne
-food|Les épices|Avec quoi fait-on le paprika ?|Du piment doux|De la tomate|Du safran|De la betterave
-food|Les vins|Quel cépage blanc est le plus cultivé en Bourgogne ?|Le chardonnay|Le merlot|Le riesling|Le muscat
-food|Les desserts|Quel dessert a été créé pour une danseuse russe, en meringue et en fruits ?|La pavlova|Le Paris-Brest|L'opéra|Le financier
-jv|Mario|Dans quel jeu Mario apparaît-il pour la première fois ?|« Donkey Kong »|« Super Mario Bros. »|« Mario Kart »|« Tetris »
-jv|Pokémon|Quel est le Pokémon numéro 1 ?|Bulbizarre|Pikachu|Salamèche|Mew
-jv|Les jeux de rôle|Quel héros aux cheveux blonds en pointe porte une énorme épée dans « Final Fantasy VII » ?|Cloud|Zidane|Squall|Tidus
-anime|One Piece|Quel est le métier de Sanji sur le bateau ?|Cuisinier|Médecin|Navigateur|Charpentier
-disney|Les méchants Disney|Quelle méchante veut le diamant dans « Les Aventures de Bernard et Bianca » ?|Médusa|Ursula|Yzma|Cruella
-disney|Les chansons Disney|Dans quel film chante-t-on « Il en faut peu pour être heureux » ?|« Le Livre de la jungle »|« Le Roi lion »|« Robin des Bois »|« Les Aristochats »
-marque|Les slogans|Quelle marque dit « Impossible is nothing » ?|Adidas|Nike|Puma|Reebok
-marque|Les logos|Quel animal est sur le logo de Peugeot ?|Un lion|Un cheval|Un taureau|Un jaguar
-lang|Les synonymes|Que veut dire « pugnace » ?|Combatif|Poli|Puant|Peureux
-lang|Le latin|Que veut dire « alea jacta est » ?|Le sort en est jeté|La vie est courte|L'union fait la force|Le vin dit la vérité
-lang|Les langues du monde|Combien de langues officielles compte la Suisse, romanche compris ?|Quatre|Deux|Trois|Cinq
-myth|Les dieux grecs|Quel dieu boiteux est le forgeron de l'Olympe ?|Héphaïstos|Arès|Hermès|Dionysos
-myth|Les héros grecs|Quel héros a rapporté la Toison d'or ?|Jason|Persée|Ulysse|Achille
-tech|Les géants d'Internet|Quelle entreprise possède YouTube ?|Google|Amazon|Microsoft|Netflix
-tech|Les réseaux sociaux|De quel pays vient l'entreprise de TikTok ?|La Chine|Les États-Unis|La Corée du Sud|Le Japon
-espace|Les planètes|Combien de temps met Jupiter à tourner sur elle-même ?|Environ 10 heures|24 heures|3 jours|Un mois
-espace|Les astronautes|Quel Français a été le premier à aller dans l'espace ?|Jean-Loup Chrétien|Patrick Baudry|Thomas Pesquet|Philippe Perrin
-monde|Les danses|De quel pays vient la polka ?|La Bohême, aujourd'hui en Tchéquie|La Pologne|La Russie|L'Autriche
-monde|Les fêtes du monde|Dans quelle ville lance-t-on des tomates pendant la Tomatina ?|Buñol|Valence|Pampelune|Séville
-fete|Noël|Dans quelle région de Finlande vit le père Noël ?|La Laponie|La Carélie|L'Ostrobotnie|Les îles Åland
-quot|La maison|Que signifie le triangle barré sur une étiquette de linge ?|Pas de javel|Pas de sèche-linge|Pas de repassage|Pas de lavage
-quot|Le Code de la route|Quelle forme a un panneau de danger ?|Un triangle|Un rond|Un carré|Un losange
-swars|Le côté obscur|Quel seigneur Sith est l'empereur ?|Palpatine|Dooku|Snoke|Maul
-swars|Les droïdes|Quel petit droïde répare le X-Wing de Luke ?|R2-D2|C-3PO|BB-8|K-2SO
-heros|Batman|Comment s'appelle le commissaire ami de Batman ?|Gordon|Harvey|Alfred|Wayne
-heros|Les Avengers|Quel archer fait partie des Avengers ?|Œil-de-Faucon|Green Arrow|Ant-Man|Falcon
-fanta|Les sorts|Quel sort de Harry Potter tue instantanément ?|Avada Kedavra|Expelliarmus|Lumos|Accio
-fanta|Tolkien|Quel dragon garde un trésor dans « Le Hobbit » ?|Smaug|Norbert|Drogon|Saphira
-foot|Les Bleus|Quel sélectionneur dirigeait les Bleus lors de la grève de Knysna en 2010 ?|Raymond Domenech|Laurent Blanc|Jacques Santini|Roger Lemerre
-foot|Les clubs|Dans quelle ville joue le Celtic ?|Glasgow|Dublin|Londres|Édimbourg
-auto|Les logos de voitures|Combien d'anneaux a le logo d'Audi ?|Quatre|Trois|Cinq|Six
-auto|Les trains|Comment s'appelle le train à grande vitesse espagnol ?|L'AVE|L'ICE|Le Shinkansen|Le Pendolino
-jeux|Le poker|Combien de cartes reçoit chaque joueur au Texas Hold'em ?|Deux|Cinq|Trois|Sept
-jeux|Les échecs|Comment appelle-t-on le coup où le roi et la tour bougent ensemble ?|Le roque|Le mat|Le gambit|La promotion
-polar|Les romans policiers|Où se passe « Ils étaient dix » d'Agatha Christie ?|Sur une île|Dans un train|Sur un paquebot|Dans un hôtel de montagne
-voyage|Les merveilles du monde|Quelle merveille antique se trouvait à Alexandrie ?|Le phare|Le colosse|Le mausolée|Les jardins suspendus
-voyage|Les gratte-ciel|Dans quelle ville se trouvent les tours Petronas ?|Kuala Lumpur|Singapour|Bangkok|Jakarta
-amour|Les couples célèbres|Avec qui John Lennon s'est-il mis au lit pour la paix ?|Yoko Ono|Linda Eastman|Pattie Boyd|Jane Asher
-tele|Les animateurs|Qui a présenté « Motus » ?|Thierry Beccaro|Nagui|Julien Lepers|Laurent Romejko
-rire|Les répliques de comédie|Dans quel film dit-on « C'est cela, oui » ?|« Le père Noël est une ordure »|« Les Visiteurs »|« La Cité de la peur »|« Le Dîner de cons »
-myst|Les phobies|De quoi a peur un triskaïdékaphobe ?|Du nombre 13|Des araignées|Du noir|Des clowns
-celeb|Les vrais noms|Quelle chanteuse s'appelle en réalité Robyn Fenty ?|Rihanna|Beyoncé|Shakira|Madonna
+geo|Les drapeaux|Quel pays a un drapeau qui n'est ni carré ni rectangulaire ?|Le Népal|La Suisse|Le Bhoutan|Le Qatar|Deux triangles l'un sur l'autre, pour les montagnes de l'Himalaya. Celui de la Suisse est carré : c'est le piège.
+geo|Les îles|Quelle est la plus grande île du monde, hors continents ?|Le Groenland|Madagascar|Bornéo|La Nouvelle-Guinée|Quatre fois la France, avec moins de 60 000 habitants. L'Australie est plus grande, mais on la compte comme un continent.
+geo|L'Afrique|Quel pays africain est entièrement enclavé dans l'Afrique du Sud ?|Le Lesotho|L'Eswatini|Le Botswana|Le Malawi|On l'appelle « le royaume dans le ciel » : tout le pays est à plus de 1 000 mètres.
+geo|Les villes de France|D'après l'Insee, quelle ville est passée devant Lyon fin 2026 et devient la troisième de France ?|Toulouse|Nice|Nantes|Montpellier|Elle gagne des milliers d'habitants par an, en partie grâce à l'aéronautique. À Lyon, on précise toujours qu'avec la banlieue, c'est une autre histoire.
+hist|Les rois de France|Quel roi a signé l'édit de Nantes ?|Henri IV|Louis XIII|François Ier|Henri III|En 1598, pour arrêter les guerres entre catholiques et protestants. Lui-même avait changé de religion plusieurs fois.
+hist|Les pharaons|Quel pharaon a tenté d'imposer le culte unique d'Aton ?|Akhenaton|Ramsès II|Khéops|Séthi Ier|Le mari de Néfertiti. Après sa mort, on a effacé son nom partout, et son fils Toutânkhamon a remis les anciens dieux.
+hist|La Seconde Guerre mondiale|Quel était le nom de code du débarquement de Normandie ?|Overlord|Barbarossa|Market Garden|Dragoon|Barbarossa, c'était l'invasion de l'URSS par les Allemands. Et Dragoon, le débarquement en Provence, deux mois plus tard.
+hist|Les grandes femmes|Qui a écrit la « Déclaration des droits de la femme et de la citoyenne » ?|Olympe de Gouges|Louise Michel|George Sand|Madame de Staël|En 1791. « La femme a le droit de monter sur l'échafaud, elle doit avoir celui de monter à la tribune. » Elle a été guillotinée deux ans après.
+sci|La chimie|Quel élément a pour symbole K ?|Le potassium|Le krypton|Le calcium|Le cobalt|K, pour « kalium ». Le krypton, c'est Kr, et Superman n'y est pour rien.
+sci|L'espace|Quelle planète tourne presque couchée sur le côté ?|Uranus|Neptune|Saturne|Mars|Sans doute une énorme collision, il y a très longtemps. Ses pôles passent des dizaines d'années au soleil, puis dans le noir.
+sci|Le cerveau|Quel lobe du cerveau traite surtout la vision ?|Occipital|Frontal|Temporal|Pariétal|Tout à l'arrière de la tête. C'est pour ça qu'on voit des étoiles quand on se cogne là.
+sci|Les inventions|Que doit-on à Alfred Nobel ?|La dynamite|Le stéthoscope|Le parachute|La boussole|Son frère est mort dans une explosion à l'usine : il cherchait à rendre la nitroglycérine moins dangereuse.
+nat|Les oiseaux|Quel oiseau effectue la plus longue migration annuelle ?|La sterne arctique|La cigogne|L'oie cendrée|L'hirondelle|D'un pôle à l'autre, et retour. Dans toute sa vie, elle fait l'équivalent de trois allers-retours vers la Lune.
+nat|Les poisons|Quel petit animal coloré d'Amérique porte un poison mortel sur sa peau ?|La dendrobate|Le caméléon|Le gecko|L'iguane|Une seule peut contenir de quoi tuer une dizaine d'hommes. En captivité, sans ses insectes habituels, elle perd son poison.
+nat|Les cris d'animaux|Quel animal « glapit » ?|Le renard|Le hibou|Le mouton|Le crocodile|On dit aussi qu'il jappe. Et le hibou, lui, hulule ou bouboule.
+cine|Les Oscars|Quel film a gagné onze Oscars en 2004 ?|Le Retour du roi|Gladiator|Master and Commander|Mystic River|Onze nominations, onze victoires : un carton plein, que personne d'autre n'a fait.
+cine|Tarantino|Quel est le premier long métrage de Tarantino sorti en salles ?|Reservoir Dogs|Pulp Fiction|Jackie Brown|Kill Bill|Tarantino travaillait dans un vidéoclub. Le film devait se tourner en noir et blanc avec ses copains, pour presque rien.
+cine|Les comédies françaises|Dans quel film entend-on « Vous voulez un whisky ? — Juste un doigt » ?|La Cité de la peur|Les Visiteurs|Le Père Noël est une ordure|OSS 117|Sortie en 1994. Elle lui apporte alors un verre et… mieux vaut l'avoir vu.
+cine|Les méchants|Quel est le métier d'Hannibal Lecter ?|Psychiatre|Boucher|Chirurgien|Avocat|Le personnage est inspiré d'un vrai médecin que l'auteur avait rencontré dans une prison du Mexique.
+serie|Les séries des années 90|Dans quelle ville se passe « Urgences » ?|Chicago|Boston|Seattle|New York|C'est la série qui a rendu George Clooney célèbre. L'idée était de l'auteur de « Jurassic Park », qui avait fait médecine.
+serie|Les séries cultes|Quel est le nom du bar de « How I Met Your Mother » ?|MacLaren's|Central Perk|Moe's|Paddy's|Inspiré d'un vrai bar de New York, McGee's, où les créateurs de la série traînaient.
+serie|Kaamelott|Quel chevalier dit sans cesse « C'est pas faux » ?|Perceval|Léodagan|Bohort|Lancelot|Avec Karadoc, c'est leur astuce pour ne pas avouer qu'ils n'ont pas compris un mot.
+zik|Les Beatles|Quel est le premier album studio des Beatles ?|Please Please Me|Help!|Abbey Road|Rubber Soul|Enregistré presque entièrement en une seule journée, en 1963. John Lennon avait un gros rhume.
+zik|La chanson française|Qui chante « La Bohème » ?|Charles Aznavour|Jacques Brel|Georges Brassens|Yves Montand|Il parle d'un peintre de Montmartre qui ne retrouve plus rien de sa jeunesse.
+zik|La musique classique|Qui a composé « Le Lac des cygnes » ?|Tchaïkovski|Prokofiev|Stravinsky|Rachmaninov|La première, en 1877, a été un échec. Le compositeur est mort sans savoir que ça deviendrait le ballet le plus célèbre du monde.
+zik|L'électro française|Quel DJ français a produit « I Gotta Feeling » pour les Black Eyed Peas ?|David Guetta|Martin Solveig|Bob Sinclar|DJ Snake|Quatorze semaines numéro un aux États-Unis, en 2009. Avec Oprah, ils ont fait danser 20 000 personnes dans la rue.
+art|Les impressionnistes|Quel tableau de Monet, moqué par un critique en 1874, a donné son nom à tout un mouvement ?|Impression, soleil levant|Les Coquelicots|La Pie|Femme à l'ombrelle|Le journaliste disait que du papier peint pas fini était mieux fait que ce tableau.
+art|Les couleurs|À quel artiste associe-t-on un bleu déposé sous son nom ?|Yves Klein|Pierre Soulages|Henri Matisse|Marc Chagall|L'IKB, « International Klein Blue ». Il faisait aussi des tableaux avec des femmes comme pinceaux.
+art|L'architecture|Dans quelle ville se trouve le musée Guggenheim de Frank Gehry ?|Bilbao|Barcelone|Berlin|Boston|Il est en titane et a changé toute la ville. On parle même de « l'effet Bilbao ».
+lit|Le prix Goncourt|Quel écrivain l'a reçu deux fois, dont une sous pseudonyme ?|Romain Gary|Marcel Proust|André Malraux|Michel Houellebecq|Normalement, on ne peut l'avoir qu'une fois. Il a signé « La Vie devant soi » Émile Ajar, et son petit-cousin jouait le rôle de l'auteur.
+lit|Les contes|Qui a écrit « La Petite Sirène » ?|Hans Christian Andersen|Les frères Grimm|Charles Perrault|Lewis Carroll|Dans son histoire, elle ne se marie pas avec le prince : elle se change en écume.
+lit|La poésie|Quel poète a cessé d'écrire vers 20 ans avant de partir en Afrique ?|Arthur Rimbaud|Paul Verlaine|Charles Baudelaire|Guillaume Apollinaire|Il a vendu des armes et du café. Verlaine lui avait tiré dessus deux ans avant qu'il arrête.
+sport|Le tennis|Quel joueur a gagné le plus de titres du Grand Chelem en simple messieurs ?|Novak Djokovic|Rafael Nadal|Roger Federer|Pete Sampras|24 titres. Nadal s'est arrêté à 22 et Federer à 20.
+sport|Les règles bizarres|Au curling, avec quoi frotte-t-on la glace ?|Un balai|Une crosse|Une éponge|Un râteau|En frottant, ils font fondre un tout petit peu la glace, et la pierre va plus loin et plus droit. Elle vient presque toujours d'une île écossaise.
+sport|Le Tour de France|Qui a gagné cinq Tours, le premier à atteindre ce total ?|Jacques Anquetil|Eddy Merckx|Bernard Hinault|Miguel Indurain|Il était aussi connu pour bien manger et boire un peu de champagne pendant la course.
+food|Les desserts|De quelle région vient le far ?|La Bretagne|L'Alsace|La Provence|Le Jura|Avec des pruneaux, le plus souvent. Les puristes le font sans.
+food|Les épices|De quelle fleur vient le safran ?|Le crocus|La rose|Le lys|L'iris|Il faut environ 150 000 fleurs pour un seul kilo. D'où son prix.
+food|La cuisine du monde|De quel pays vient le kimchi ?|La Corée|Le Japon|La Thaïlande|Le Vietnam|Du chou, du piment, et de la patience. Beaucoup de familles le préparent encore ensemble en novembre.
+jv|Les consoles|Quelle est la console de salon la plus vendue de l'histoire ?|La PlayStation 2|La Wii|La PlayStation 4|La NES|Environ 160 millions. Beaucoup l'avaient achetée parce qu'elle lisait aussi les DVD.
+jv|Zelda|Comment s'appelle le royaume de Zelda ?|Hyrule|Azeroth|Tamriel|Midgar|Les trois autres viennent de « World of Warcraft », de « Skyrim » et de « Final Fantasy VII ».
+anime|Studio Ghibli|Dans « Princesse Mononoké », quel animal a élevé San ?|Une louve|Une ourse|Un cerf|Une renarde|La déesse louve Moro. San se considère elle-même comme une louve et déteste les humains.
+anime|Naruto|Quel est le plat préféré de Naruto ?|Les ramen|Les sushis|Les takoyaki|Le curry|Avec beaucoup de porc. Son stand préféré s'appelle Ichiraku, et un vrai restaurant du même nom a inspiré l'auteur.
+disney|Les chansons Disney|Dans quel film chante-t-on « Sous l'océan » ?|La Petite Sirène|Vaiana|Le Monde de Nemo|Peter Pan|« La vie est bien mieux au fond de l'eau. » Elle a eu l'Oscar de la meilleure chanson.
+disney|Les méchants Disney|Quelle méchante veut la fourrure des dalmatiens ?|Cruella d'Enfer|Maléfique|Ursula|Yzma|Son nom de famille anglais, « De Vil », ça se lit aussi « devil » : diable.
+myth|L'Égypte|Quel dieu égyptien a une tête de faucon ?|Horus|Seth|Osiris|Sobek|Ses deux yeux étaient le soleil et la lune. L'œil d'Horus est encore un porte-bonheur dans toute la Méditerranée.
+myth|Les Nordiques|Comment s'appelle la fin du monde nordique ?|Ragnarök|Valhalla|Yggdrasil|Asgard|Presque tous les dieux y meurent, mangés ou brûlés. Et après, le monde recommence.
+lang|L'orthographe|Dans le mot « accueillir », quelle lettre vient juste après les deux C ?|Le U|Le E|Le I|Le L|Et l'E arrive après : a-c-c-u-e-i-l. Si on inverse, le mot ne se prononce plus pareil.
+lang|Les origines|De quelle langue vient le mot « ketchup », à l'origine ?|D'un dialecte chinois|De l'espagnol|De l'allemand|Du russe|Au départ, c'était une sauce de poisson fermenté. Pas une tomate dedans.
+tech|Internet|Dans quel organisme est né le Web ?|Le CERN|La NASA|Le MIT|Le CNRS|Le premier serveur avait une étiquette : « Cette machine est un serveur, NE PAS ÉTEINDRE ».
+impro|Les records|Quel est l'animal le plus lourd parmi ceux-ci ?|L'éléphant d'Afrique|Le rhinocéros blanc|L'hippopotame|La girafe|Six tonnes environ, et parfois bien plus. L'hippopotame et le rhinocéros blanc se disputent la place d'après.
+impro|Les phobies|De quoi a peur un coulrophobe ?|Des clowns|Des couleuvres|Des couleurs|Des couloirs|Du grec, « celui qui marche sur des échasses ».
+region|La Corse|Quelle est la préfecture de la Corse-du-Sud ?|Ajaccio|Bastia|Calvi|Bonifacio|C'est la ville natale de Napoléon. Bastia est en Haute-Corse, et on ne plaisante pas avec ça.
+region|Les châteaux de la Loire|Quel château enjambe le Cher avec sa galerie ?|Chenonceau|Chambord|Amboise|Blois|On l'appelle « le château des Dames ». Pendant la guerre, la rivière séparait les deux zones : on y a fait passer des gens.
+region|Les départements|Quel département porte le numéro 33 ?|La Gironde|La Haute-Garonne|Le Gard|Les Landes|Les numéros suivent l'ordre alphabétique, à peu près. D'où le Gard en 30 et la Haute-Garonne en 31.
+corps|Les os|Où se trouve l'os hyoïde ?|Dans le cou|Dans l'oreille|Dans le pied|Dans la main|Il n'est accroché à aucun autre os : il tient grâce à des muscles et des ligaments. Et il nous sert à parler et à avaler.
+corps|La médecine|Quel instrument Laennec a-t-il inventé ?|Le stéthoscope|Le scalpel|Le thermomètre|La seringue|En 1816, il n'osait pas poser l'oreille sur la poitrine d'une jeune femme. Il a roulé une feuille de papier.
+espace|Les planètes|Combien de planètes compte le système solaire ?|8|9|7|10|Neuf, c'était avant 2006. Pour s'en souvenir : « Mon Vieux, Tu M'as Jeté Sur Une Nappe ».
+espace|La Lune|Quel est le nom du module lunaire d'Apollo 11 ?|Eagle|Columbia|Challenger|Discovery|« L'Aigle a atterri. » Columbia, c'était la capsule restée en orbite. Et les deux autres sont des navettes.
+marque|L'automobile|Quelle marque italienne a pour logo un taureau ?|Lamborghini|Ferrari|Alfa Romeo|Maserati|Le fondateur était du signe du Taureau et adorait la corrida.
+marque|Les slogans|Quelle enseigne promettait « la vie, la vraie » ?|Auchan|Leclerc|Carrefour|Casino|Une enseigne née dans le Nord, à Roubaix, dans le quartier des Hauts-Champs : de là vient le nom.
+nostal|Les jouets|Dans quel pays est né le Tamagotchi ?|Le Japon|La Chine|La Corée du Sud|Les États-Unis|En 1996. Le nom mélange « œuf » et « montre », en japonais.
+quot|Le bricolage|Quel outil sert à vérifier qu'une étagère est droite ?|Le niveau à bulle|Le trusquin|Le rabot|La clé à molette|Un tout petit peu d'air dans un liquide jaune. Le téléphone le fait aussi, mais il glisse.
+quot|Le code de la route|Quelle est la vitesse maximale en ville, sauf indication contraire ?|50 km/h|30 km/h|60 km/h|70 km/h|Paris et beaucoup d'autres villes sont maintenant à 30. Et si on dépasse de peu, c'est quand même une amende.
+geo|Les volcans|Sur quelle île se trouve l'Etna ?|La Sicile|La Sardaigne|La Crète|Santorin|Il est en éruption très souvent. On cultive du vin et des pistaches sur ses pentes.
+hist|Les inventions chinoises|Que n'ont PAS inventé les Chinois ?|Le télescope|La boussole|La poudre à canon|Le papier|Il vient des Pays-Bas, vers 1608. Galilée l'a tout de suite copié et amélioré.
+sport|La Formule 1|Quel pilote a gagné sept titres, comme Michael Schumacher ?|Lewis Hamilton|Ayrton Senna|Alain Prost|Sebastian Vettel|Hamilton en a gagné six avec Mercedes et un avec McLaren. Il est même le pilote avec le plus de victoires.
+food|Le chocolat|Quel pays est le premier producteur mondial de cacao ?|La Côte d'Ivoire|La Suisse|Le Brésil|La Belgique|La Suisse n'en fait pas pousser un seul gramme, ça ne l'empêche pas d'en manger plus que tout le monde.
+nat|Les chats|Comment appelle-t-on un chat sans poils originaire du Canada ?|Le sphynx|Le siamois|Le persan|Le maine coon|Né à Toronto en 1966, à cause d'un hasard génétique. Il a froid et attrape des coups de soleil.
+cine|Les Oscars des acteurs|Quel Français a gagné l'Oscar du meilleur acteur en 2012 ?|Jean Dujardin|Omar Sy|Vincent Cassel|Gérard Depardieu|Le seul Français à avoir gagné ça, pour un rôle presque sans paroles.
+tech|L'intelligence artificielle|Qui a battu Garry Kasparov aux échecs en 1997 ?|Deep Blue|AlphaGo|Watson|Siri|Un ordinateur d'IBM de plus d'une tonne. Kasparov a longtemps pensé qu'un humain aidait la machine.
+monde|Les mots du monde|Que veut dire « arigatō » en japonais ?|Merci|Bonjour|Au revoir|Pardon|On dit parfois que ça vient de « obrigado », en portugais. C'est faux, mais c'est joli.
+monde|Les monnaies|Quelle est la monnaie du Maroc ?|Le dirham|Le dinar|La livre|Le franc CFA|Le mot vient de la drachme grecque. On n'a pas le droit d'en sortir beaucoup du pays.
+fete|Les fêtes du monde|De quel pays saint Patrick est-il le patron ?|L'Irlande|L'Écosse|La Norvège|Le Canada|Il n'était même pas irlandais, et a été enlevé par des pirates à 16 ans. À Chicago, on teint la rivière en vert.
+nostal|La télé d'autrefois|Qui présentait « Apostrophes » ?|Bernard Pivot|Michel Drucker|Guy Lux|Léon Zitrone|En 15 ans, Pivot a reçu Nabokov, qui buvait du whisky caché dans une théière, et Bukowski, complètement ivre.
+nostal|Les yéyés|Qui chantait « Tous les garçons et les filles » ?|Françoise Hardy|Sylvie Vartan|Sheila|France Gall|Elle avait 18 ans, et elle l'avait écrite elle-même. Mick Jagger et Bob Dylan étaient sous le charme.
+zik|La K-pop|Quel groupe chante « Dynamite » ?|BTS|BLACKPINK|Stray Kids|SEVENTEEN|Leur première chanson toute en anglais. Ils l'ont sortie pour redonner le moral pendant l'épidémie.
+zik|La musique classique|Qui a composé « Les Quatre Saisons » ?|Vivaldi|Mozart|Chopin|Verdi|Chaque concerto a son petit poème, avec le chien qui aboie, les patineurs, les ivrognes.
+tech|Les réseaux sociaux|Que veut dire « DM » ?|Message privé (direct message)|Données mobiles|Deuxième mention|Date maximum|« Glisser en DM », c'est envoyer un message privé, souvent pour draguer.
+sport|Le sport féminin|Dans quel sport les Françaises ont-elles été championnes olympiques à Tokyo ?|Le handball|Le football|Le volley|Le rugby à XV|En battant la Russie. Et les garçons avaient gagné la veille : le doublé.
+region|L'outre-mer|Quelle est la spécialité épicée des Antilles à base de viande ou de poisson ?|Le colombo|Le cassoulet|Le rougail|Le poke bowl|C'est aussi le nom du mélange d'épices, arrivé avec les travailleurs venus d'Inde.
+geo|Les capitales d'Asie|Quelle est la capitale du Sri Lanka, pour l'administration ?|Sri Jayawardenapura|Colombo|Kandy|Katmandou|Tout le monde répond Colombo. Celle-ci est juste à côté, et c'est là que siège le Parlement.
+geo|Les capitales d'Europe|Quelle est la capitale de la Slovénie ?|Ljubljana|Bratislava|Zagreb|Skopje|Une ville verte, avec des dragons sur un pont. On la confond souvent avec celle de la Slovaquie.
+geo|Les volcans|Dans quel pays se trouve le Popocatépetl ?|Le Mexique|Le Chili|L'Équateur|Le Guatemala|Le nom veut dire « montagne qui fume ». Il est à 70 kilomètres de Mexico et crache encore.
+geo|Les océans|Quel est le plus petit des cinq océans ?|L'océan Arctique|L'océan Indien|L'Atlantique|L'océan Austral|Et il est en grande partie gelé. Il tiendrait plusieurs fois dans l'Atlantique, et plus de dix fois dans le Pacifique.
+geo|Les déserts|Dans quel pays se trouve surtout le désert de Gobi, avec la Chine ?|La Mongolie|L'Inde|L'Iran|Le Pakistan|L'hiver, il y neige et il peut faire moins 40. On y a trouvé les premiers œufs de dinosaure reconnus.
+region|Les fleuves de France|Où la Loire prend-elle sa source ?|Au mont Gerbier-de-Jonc|Au mont Lozère|Au puy de Dôme|Au Ballon d'Alsace|En Ardèche, dans une ferme. Plus de 1 000 kilomètres plus loin, elle arrive à Saint-Nazaire.
+region|Les plats régionaux|De quelle région vient l'aligot ?|L'Aubrac|La Savoie|L'Alsace|La Provence|Pommes de terre et tome fraîche. Bien fait, il file sur plus d'un mètre au bout de la cuillère.
+region|Les villes de France|Quelle ville est la préfecture du Finistère ?|Quimper|Brest|Morlaix|Lorient|Brest est bien plus grande et ne s'en est jamais remise. La ville de Quimper est connue pour ses bols avec un prénom.
+hist|Les rois de France|Quel était le surnom de Louis XV ?|Le Bien-Aimé|Le Juste|Le Pieux|Le Hutin|À la fin de sa vie, on l'aimait beaucoup moins : on l'a enterré de nuit.
+hist|Napoléon|Où a eu lieu la bataille des Trois Empereurs ?|Austerlitz|Iéna|Wagram|Eylau|Le 2 décembre 1805, un an jour pour jour après son sacre. Napoléon, le tsar et l'empereur d'Autriche étaient là.
+hist|Le XXe siècle|En quelle année l'URSS a-t-elle disparu ?|1991|1989|1993|1986|Le drapeau rouge a été descendu du Kremlin le soir de Noël.
+hist|L'Antiquité|Quelle ville grecque était célèbre pour ses soldats ?|Sparte|Corinthe|Thèbes|Delphes|Les garçons quittaient leur mère à sept ans pour la caserne. On dit encore « à la spartiate ».
+hist|Les présidents|Quel président a créé le quinquennat par référendum en 2000 ?|Jacques Chirac|François Mitterrand|Nicolas Sarkozy|Valéry Giscard d'Estaing|Sept Français sur dix ne sont pas allés voter. C'est pour ça que tout le monde l'a oublié.
+sci|La chimie|Quel est le symbole chimique de l'étain ?|Sn|Et|Ti|Es|De « stannum », en latin. Les Romains en avaient besoin pour faire du bronze.
+sci|Les découvertes|Qui a découvert la pénicilline en 1928 ?|Alexander Fleming|Louis Pasteur|Marie Curie|Robert Koch|Une moisissure, dans une boîte oubliée pendant ses vacances. Elle a sauvé des millions de gens.
+sci|Les mathématiques|Combien vaut la somme des nombres de 1 à 10 ?|55|50|45|60|1 + 10, 2 + 9, 3 + 8… cinq fois onze. On raconte que Gauss a trouvé cette astuce à l'école.
+sci|Les mesures|Combien de centimètres mesure un pouce ?|2,54|1,54|3,28|2|Une télé de 55 pouces, ça fait 140 centimètres, en diagonale.
+nat|Les records d'animaux|Quel animal peut tirer une langue plus longue que son corps ?|Le caméléon|Le chien|La girafe|Le chat|Et elle part en moins d'un dixième de seconde.
+nat|Les chats|Combien de moustaches a un chat, en moyenne ?|24|12|40|50|Elles lui servent à savoir s'il passe dans un trou. Il ne faut jamais les couper.
+nat|Les arbres|Quel arbre est le plus haut du monde ?|Le séquoia|Le baobab|Le chêne|L'eucalyptus|Hypérion, 116 mètres, en Californie. On garde l'endroit secret, et y aller coûte une grosse amende.
+nat|Les serpents|Quel serpent venimeux peut dresser un tiers de son corps ?|Le cobra royal|La vipère|Le mamba vert|Le crotale|C'est le plus long serpent venimeux du monde : jusqu'à cinq mètres. Il mange surtout d'autres serpents.
+corps|Le corps en chiffres|Quelle part d'eau contient le corps d'un adulte ?|Environ 60 %|Environ 30 %|Environ 90 %|Environ 45 %|Un nouveau-né en a encore plus, 75 % environ. Et même les os en contiennent.
+corps|Les organes|Quel est le plus gros organe interne ?|Le foie|L'estomac|Le poumon|Le cerveau|Un kilo et demi, et il repousse : on peut en donner un morceau. La peau, elle, est plus lourde, mais c'est dehors.
+cine|James Bond|Quel acteur a joué James Bond une seule fois au cinéma officiel ?|George Lazenby|Timothy Dalton|Roger Moore|Pierce Brosnan|« Au service secret de Sa Majesté ». Il s'y marie, et sa femme est tuée à la fin.
+cine|Les Oscars|Quel film a gagné l'Oscar du meilleur film en 1998 ?|« Titanic »|« Pulp Fiction »|« Gladiator »|« Fargo »|Cameron, en recevant le prix, a crié « Je suis le roi du monde ! ». Onze Oscars ce soir-là.
+cine|Les films français|Quel film a gagné la Palme d'or 2008 avec des collégiens parisiens ?|« Entre les murs »|« La Haine »|« Les Choristes »|« Polisse »|De Laurent Cantet. Le prof est joué par l'auteur du livre, qui a vraiment enseigné.
+cine|Les méchants de cinéma|Comment s'appelle le méchant de « Die Hard » joué par Alan Rickman ?|Hans Gruber|Le Chiffre|Scaramanga|Max Zorin|C'était son premier rôle au cinéma. Et quand il tombe de l'immeuble, on l'avait lâché une seconde plus tôt que prévu, exprès.
+serie|« Friends »|Quel est le métier de Ross ?|Paléontologue|Archéologue|Avocat|Professeur de sport|À la fac et au musée, il est capable de parler des dinosaures pendant des heures. Ses amis font semblant d'écouter.
+serie|Les séries françaises|Quel acteur joue Malotru dans « Le Bureau des légendes » ?|Mathieu Kassovitz|Omar Sy|Jean Dujardin|François Cluzet|« Malotru », c'est son nom de code. Tous les agents ont un surnom d'insulte à la capitaine Haddock.
+serie|« Les Simpson »|Quel instrument joue Lisa ?|Du saxophone|De la trompette|Du piano|Du violon|Elle suit les pas de son héros, Gencives Sanglantes, un vieux joueur de jazz.
+zik|Les années 80|Quel groupe chante « Marcia Baïla » ?|Les Rita Mitsouko|Indochine|Niagara|Jeanne Mas|Elle parle de Marcia Moretto, une danseuse argentine morte d'un cancer, avec qui la chanteuse avait travaillé.
+zik|Les Beatles|Quel Beatle a été assassiné en 1980 ?|John Lennon|George Harrison|Paul McCartney|Ringo Starr|Devant chez lui, à New York, par un homme à qui il avait donné un autographe quelques heures avant.
+zik|La chanson française|Qui a écrit et composé « Ne me quitte pas » ?|Jacques Brel|Georges Brassens|Léo Ferré|Barbara|Il disait que ce n'était pas une chanson d'amour, mais sur la lâcheté des hommes. Nina Simone l'a chantée aussi.
+zik|Le rap français|De quelle ville vient le groupe IAM ?|Marseille|Paris|Lyon|Strasbourg|Akhenaton, Shurik'n et les autres. « L'école du micro d'argent », en 1997, s'est vendu à plus d'un million.
+zik|Les chanteuses|Quel est le nom de famille de la chanteuse Adele ?|Adkins|Jones|Winehouse|Allen|Adele Laurie Blue Adkins. Elle dit avoir écrit « Someone Like You » en fumant, malade, au lit.
+art|La peinture|Quel peintre a peint « Le Déjeuner sur l'herbe » exposé en 1863 ?|Édouard Manet|Claude Monet|Edgar Degas|Paul Cézanne|Une femme nue à côté de deux hommes habillés : le public était furieux. L'empereur lui-même l'avait trouvé choquant.
+art|Les musées|Dans quelle ville se trouve le musée de l'Ermitage ?|Saint-Pétersbourg|Moscou|Vienne|Prague|Si on passe une minute devant chaque objet, il faudrait des années. Des dizaines de chats y vivent, contre les souris.
+lit|Victor Hugo|Sur quelle île Victor Hugo a-t-il vécu en exil quinze ans ?|Guernesey|Ré|Sainte-Hélène|Malte|Dans une maison où il écrivait tout en haut, dans une pièce de verre. Il voyait la France au loin.
+lit|Les contes|En quoi la marraine transforme-t-elle la citrouille de Cendrillon ?|En carrosse|En robe|En cheval|En château|Et les souris en chevaux, et le rat en cocher. Tout ça jusqu'à minuit.
+lit|Tintin|Quel est le métier de Tryphon Tournesol ?|Savant|Médecin|Capitaine|Détective|« Ils me prennent pour un guignol ! » Hergé s'est inspiré d'un vrai savant, Auguste Piccard.
+sport|Le tennis|Quel tournoi du Grand Chelem se joue sur gazon ?|Wimbledon|Roland-Garros|L'US Open|L'Open d'Australie|Il a aussi un faucon, Rufus, qui chasse les pigeons du terrain.
+sport|Les Jeux olympiques|Quelle ville a accueilli les Jeux d'été 2000 ?|Sydney|Atlanta|Athènes|Pékin|Les derniers jeux avec Marie-José Pérec, qui est partie juste avant sa course. Cathy Freeman a gagné le 400 mètres pour l'Australie.
+sport|Le Tour de France|Quel Australien a gagné le Tour en 2011 ?|Cadel Evans|Andy Schleck|Alberto Contador|Chris Froome|À 34 ans, il est l'un des vainqueurs les plus âgés. Thomas Voeckler, cette année-là, avait gardé le maillot jaune dix jours.
+sport|Les surnoms de sportifs|Quel boxeur était surnommé « The Greatest » ?|Mohamed Ali|Mike Tyson|Joe Frazier|George Foreman|Il se l'était donné lui-même, avant même d'être champion.
+food|Les fromages|Dans quel département se trouve Meaux, la ville du brie ?|La Seine-et-Marne|Le Calvados|Le Jura|La Marne|Les vrais viennent de Meaux ou de Melun. On l'a appelé « le roi des fromages » au congrès de Vienne, en 1815.
+food|Les épices|Avec quoi fait-on le paprika ?|Du piment doux|De la tomate|Du safran|De la betterave|C'est l'épice nationale en Hongrie. Un savant hongrois en a tiré assez de vitamine C pour l'étudier, et il a eu le prix Nobel.
+food|Les vins|Quel cépage blanc est le plus cultivé en Bourgogne ?|Le chardonnay|Le merlot|Le riesling|Le muscat|Le village de Chardonnay existe, dans le coin de Mâcon.
+food|Les desserts|Quel dessert a été créé pour une danseuse russe, en meringue et en fruits ?|La pavlova|Le Paris-Brest|L'opéra|Le financier|Pour Anna Pavlova, dans les années 20. L'Australie et la Nouvelle-Zélande se disputent encore l'invention.
+jv|Mario|Dans quel jeu Mario apparaît-il pour la première fois ?|« Donkey Kong »|« Super Mario Bros. »|« Mario Kart »|« Tetris »|En 1981. Il était charpentier et devait sauver Pauline, pas Peach.
+jv|Pokémon|Quel est le Pokémon numéro 1 ?|Bulbizarre|Pikachu|Salamèche|Mew|La première dessinée ne serait pourtant pas lui, mais Rhinoféros, d'après une artiste de l'équipe.
+jv|Les jeux de rôle|Quel héros aux cheveux blonds en pointe porte une énorme épée dans « Final Fantasy VII » ?|Cloud|Zidane|Squall|Tidus|Son épée mesure presque sa taille. Le jeu tenait sur trois CD, en 1997, et la mort d'un personnage a fait pleurer tout le monde.
+anime|One Piece|Quel est le métier de Sanji sur le bateau ?|Cuisinier|Médecin|Navigateur|Charpentier|S'il reste un peu de nourriture, il la donne : enfant, il a failli mourir de faim.
+disney|Les méchants Disney|Quelle méchante veut le diamant dans « Les Aventures de Bernard et Bianca » ?|Médusa|Ursula|Yzma|Cruella|Elle utilise la petite Penny pour descendre dans un trou. Elle vit dans une épave, avec deux crocodiles.
+disney|Les chansons Disney|Dans quel film chante-t-on « Il en faut peu pour être heureux » ?|« Le Livre de la jungle »|« Le Roi lion »|« Robin des Bois »|« Les Aristochats »|C'est Baloo qui la chante. Le film est le dernier que Walt Disney ait suivi.
+marque|Les slogans|Quelle marque dit « Impossible is nothing » ?|Adidas|Nike|Puma|Reebok|« Rien n'est impossible ». Avec Mohamed Ali et Zidane dans la pub.
+marque|Les logos|Quel animal est sur le logo de Peugeot ?|Un lion|Un cheval|Un taureau|Un jaguar|Il vient de la scie : la marque disait que ses lames étaient solides comme les dents d'un lion.
+lang|Les synonymes|Que veut dire « pugnace » ?|Combatif|Poli|Puant|Peureux|Du latin « pugnus », le poing. Il a la même racine que « pugilat ».
+lang|Le latin|Que veut dire « alea jacta est » ?|Le sort en est jeté|La vie est courte|L'union fait la force|Le vin dit la vérité|César l'aurait dit en franchissant le Rubicon. « Le vin dit la vérité », c'est « in vino veritas ».
+lang|Les langues du monde|Combien de langues officielles compte la Suisse, romanche compris ?|Quatre|Deux|Trois|Cinq|L'allemand, le français, l'italien et le romanche, parlé par moins de 1 % des Suisses.
+myth|Les dieux grecs|Quel dieu boiteux est le forgeron de l'Olympe ?|Héphaïstos|Arès|Hermès|Dionysos|Sa mère, Héra, l'avait trouvé laid et l'avait jeté de l'Olympe. Il est quand même marié à Aphrodite.
+myth|Les héros grecs|Quel héros a rapporté la Toison d'or ?|Jason|Persée|Ulysse|Achille|Avec l'équipage de l'« Argo » : les Argonautes. Il a eu l'aide d'une magicienne, Médée, et l'a payé cher.
+tech|Les géants d'Internet|Quelle entreprise possède YouTube ?|Google|Amazon|Microsoft|Netflix|Achetée en 2006, un an et demi après sa création, pour 1,65 milliard de dollars.
+tech|Les réseaux sociaux|De quel pays vient l'entreprise de TikTok ?|La Chine|Les États-Unis|La Corée du Sud|Le Japon|ByteDance. Là-bas, l'application s'appelle Douyin et n'est pas la même.
+espace|Les planètes|Combien de temps met Jupiter à tourner sur elle-même ?|Environ 10 heures|24 heures|3 jours|Un mois|La plus grosse, et la plus rapide à tourner. Du coup, elle est un peu aplatie.
+espace|Les astronautes|Quel Français a été le premier à aller dans l'espace ?|Jean-Loup Chrétien|Patrick Baudry|Thomas Pesquet|Philippe Perrin|En 1982, avec les Soviétiques. Il avait emporté des petits plats français, dont du civet de lièvre.
+monde|Les danses|De quel pays vient la polka ?|La Bohême, aujourd'hui en Tchéquie|La Pologne|La Russie|L'Autriche|Le nom viendrait d'un « demi-pas » en tchèque. La Pologne, elle, a donné la polonaise.
+monde|Les fêtes du monde|Dans quelle ville lance-t-on des tomates pendant la Tomatina ?|Buñol|Valence|Pampelune|Séville|Le dernier mercredi d'août. Il faut écraser la tomate avant de la lancer, c'est la règle.
+fete|Noël|Dans quelle région de Finlande vit le père Noël ?|La Laponie|La Carélie|L'Ostrobotnie|Les îles Åland|À Rovaniemi, sur le cercle polaire. On peut le voir tous les jours de l'année.
+quot|La maison|Que signifie le triangle barré sur une étiquette de linge ?|Pas de javel|Pas de sèche-linge|Pas de repassage|Pas de lavage|Le bassin, c'est le lavage, le fer, c'est le fer. Et le carré, le séchage.
+quot|Le Code de la route|Quelle forme a un panneau de danger ?|Un triangle|Un rond|Un carré|Un losange|Le rond bordé de rouge, c'est une interdiction. Et le seul à huit côtés, c'est le stop.
+swars|Le côté obscur|Quel seigneur Sith est l'empereur ?|Palpatine|Dooku|Snoke|Maul|Il se faisait passer pour un gentil homme politique. L'acteur n'avait que 38 ans quand il a joué ce vieillard pour la première fois.
+swars|Les droïdes|Quel petit droïde répare le X-Wing de Luke ?|R2-D2|C-3PO|BB-8|K-2SO|Il ne parle qu'en bips, et C-3PO traduit poliment. On n'a pas toujours tout le texte.
+heros|Batman|Comment s'appelle le commissaire ami de Batman ?|Gordon|Harvey|Alfred|Wayne|Dans certaines versions, sa fille devient Batgirl.
+heros|Les Avengers|Quel archer fait partie des Avengers ?|Œil-de-Faucon|Green Arrow|Ant-Man|Falcon|Clint Barton. L'acteur, Jeremy Renner, s'est fait écraser par une déneigeuse en 2023, et il a survécu.
+fanta|Les sorts|Quel sort de Harry Potter tue instantanément ?|Avada Kedavra|Expelliarmus|Lumos|Accio|Un des trois Sortilèges impardonnables. Le nom vient de « abracadabra ».
+fanta|Tolkien|Quel dragon garde un trésor dans « Le Hobbit » ?|Smaug|Norbert|Drogon|Saphira|En anglais, c'est Benedict Cumberbatch qui le joue, et il a fait les mouvements aussi.
+foot|Les Bleus|Quel sélectionneur dirigeait les Bleus lors de la grève de Knysna en 2010 ?|Raymond Domenech|Laurent Blanc|Jacques Santini|Roger Lemerre|Les joueurs avaient refusé de descendre du bus. C'est lui qui a dû lire leur lettre aux journalistes.
+foot|Les clubs|Dans quelle ville joue le Celtic ?|Glasgow|Dublin|Londres|Édimbourg|Les catholiques contre les protestants, face aux Rangers. Un des matchs les plus chauds du monde.
+auto|Les logos de voitures|Combien d'anneaux a le logo d'Audi ?|Quatre|Trois|Cinq|Six|Un pour chacune des marques réunies en 1932 : Audi, DKW, Horch et Wanderer.
+auto|Les trains|Comment s'appelle le train à grande vitesse espagnol ?|L'AVE|L'ICE|Le Shinkansen|Le Pendolino|« Alta Velocidad Española ». Et « ave », en espagnol, veut dire oiseau.
+jeux|Le poker|Combien de cartes reçoit chaque joueur au Texas Hold'em ?|Deux|Cinq|Trois|Sept|Et cinq cartes communes au milieu de la table. On fait la meilleure main de cinq.
+jeux|Les échecs|Comment appelle-t-on le coup où le roi et la tour bougent ensemble ?|Le roque|Le mat|Le gambit|La promotion|Il y a un petit et un grand roque. C'est le seul moment où deux pièces bougent ensemble.
+polar|Les romans policiers|Où se passe « Ils étaient dix » d'Agatha Christie ?|Sur une île|Dans un train|Sur un paquebot|Dans un hôtel de montagne|Dix invités, et personne d'autre que l'assassin. Plus de 100 millions d'exemplaires vendus : un des livres les plus vendus au monde.
+voyage|Les merveilles du monde|Quelle merveille antique se trouvait à Alexandrie ?|Le phare|Le colosse|Le mausolée|Les jardins suspendus|Plus de cent mètres de haut. Il a donné son nom à tous les autres : « pharos ».
+voyage|Les gratte-ciel|Dans quelle ville se trouvent les tours Petronas ?|Kuala Lumpur|Singapour|Bangkok|Jakarta|452 mètres, jumelles, avec un pont entre les deux. Elles ont été les plus hautes du monde jusqu'en 2004.
+amour|Les couples célèbres|Avec qui John Lennon s'est-il mis au lit pour la paix ?|Yoko Ono|Linda Eastman|Pattie Boyd|Jane Asher|En 1969, pour leur lune de miel, à Amsterdam puis à Montréal. « Give Peace a Chance » a été enregistré dans la chambre.
+tele|Les animateurs|Qui a présenté « Motus » ?|Thierry Beccaro|Nagui|Julien Lepers|Laurent Romejko|Pendant presque trente ans, sur France 2. Avec les boules à piocher, et la noire qui faisait râler tout le monde.
+rire|Les répliques de comédie|Dans quel film dit-on « C'est cela, oui » ?|« Le père Noël est une ordure »|« Les Visiteurs »|« La Cité de la peur »|« Le Dîner de cons »|Joué par Thierry Lhermitte. « C'est cela, oui, c'est cela… »
+myst|Les phobies|De quoi a peur un triskaïdékaphobe ?|Du nombre 13|Des araignées|Du noir|Des clowns|Le mot contient « triskaideka » : trois et dix, en grec.
+celeb|Les vrais noms|Quelle chanteuse s'appelle en réalité Robyn Fenty ?|Rihanna|Beyoncé|Shakira|Madonna|Son deuxième prénom, c'est Rihanna. Sa patrie, la Barbade, l'a nommée héroïne nationale.
 `;

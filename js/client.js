@@ -1,5 +1,5 @@
 // Écrans des équipes (téléphone, tablette) et écran TV.
-import { h, ico, logo, decor, COULEURS, teinte, scene, resultats, bandeauParole, badgeMode, minuteur, battre, podium, classement, confettis, garderEveille, mel, pl, icoTheme, leverTitre } from './ui.js';
+import { h, ico, logo, decor, COULEURS, teinte, scene, resultats, bandeauParole, badgeMode, minuteur, battre, podium, classement, confettis, garderEveille, mel, pl, liste, icoTheme, leverTitre } from './ui.js';
 import { creerClient } from './net.js'; import * as son from './audio.js'; import qrcode from '../vendor/qrcode.mjs';
 const app = document.getElementById('app');
 const AMPOULES = Array.from({ length: 18 }, (_, i) => { const a = i / 9 * Math.PI; return `<circle class="amp" style="--i:${i}" cx="${(200 + 165 * Math.cos(a)).toFixed(1)}" cy="${(262 + 72 * Math.sin(a)).toFixed(1)}" r="7"/>`; }).join('');
@@ -134,7 +134,7 @@ export function ouvrirTv(code) {
     if (V.phase === 'intro') c = `<main class="intro">${decor()}<p class="etiq">Épreuve ${V.ep.no} sur ${V.ep.sur}</p><span class="grosse-ico">${ico(V.ep.k)}</span><h1>${h(V.ep.nom)}</h1>${badgeMode(V.ep.mode)}<ul class="regles">${V.ep.regle.map(r => `<li>${r}</li>`).join('')}</ul></main>${leverTitre(V.ep)}`;
     if (V.phase === 'jeu') { precharger(V.sc.pre); const g = V.sc.main && V.eq.find(e => e.id === V.sc.main); c = `<main class="tv-jeu">${decor()}<header><span>${ico(V.ep.k)}${h(V.ep.nom)}</span></header>${bandeauParole(V.par, V.eq)}<section class="tv-scene ${V.sc.res?.length ? 'rev' : ''}">${V.sc.th ? `<span class="fond-th">${ico(icoTheme(V.sc.th))}</span>` : ''}${scene(V.sc, 'tv', V.eq)}${resultats(V.sc.res, V.eq)}</section>${minuteur(V.chrono)}${g ? `<div class="main-a" style="${teinte(g.c)}">${ico('buzz')}<span>${h(g.n)}${V.qui ? ` <small>${h(V.qui)}</small>` : ''}</span></div>` : ''}${scores()}</main>`; }
     if (V.phase === 'scores') c = `<main class="tv-podium">${decor()}<h1>Classement</h1>${podium(V.eq, 'tv' + V.suiv)}${V.suiv ? `<p class="suivante">Prochaine épreuve : <b>${h(V.suiv)}</b></p>` : ''}</main>`;
-    if (V.phase === 'final') { const w = classement(V.eq).filter(e => e.rang === 1); if (w[0]) theme(w[0].c); c = `<main class="tv-podium final">${decor()}<p class="sous">${w.length > 1 ? 'Égalité au sommet' : 'Victoire de'}</p><h1>${w.map(e => h(e.n)).join(' et ')}</h1>${podium(V.eq)}</main>`; }
+    if (V.phase === 'final') { const w = classement(V.eq).filter(e => e.rang === 1); if (w[0]) theme(w[0].c); c = `<main class="tv-podium final">${decor()}<p class="sous">${w.length > 1 ? 'Égalité au sommet' : 'Victoire de'}</p><h1>${liste(w.map(e => h(e.n)))}</h1>${podium(V.eq)}</main>`; }
     app.innerHTML = bandeau(net) + c; battre(net.heureHote());
   }
   son.lecteur.addEventListener('error', () => { if (url && son.lecteur.src === url) net.envoyer({ t: 'panne' }); });

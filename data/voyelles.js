@@ -176,7 +176,7 @@ espace|Étoile filante|Dans le ciel
 nostal|Récré A2|Une émission
 lang|Accent circonflexe|De la grammaire
 lang|Point d'interrogation|De la ponctuation
-fete|Feu d'artifice|Une fête
+fete|Feu d'artifice|Dans le ciel
 fete|Poisson d'avril|Une farce
 corps|Colonne vertébrale|Le corps
 corps|Cage thoracique|Le corps
