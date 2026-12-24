@@ -102,7 +102,7 @@ cine|Jean Dujardin|J'ai été serrurier|J'ai été surfeur au cinéma|J'ai form�
 cine|Titanic|Je suis un film de plus de trois heures|Ma musique est de James Horner|J'ai reçu onze Oscars|Mon histoire finit mal pour Jack|Mon bateau heurte un iceberg
 cine|E.T.|J'aime les bonbons|Je bois de la bière en cachette|Je me cache parmi les peluches|Mon doigt s'allume|Je veux téléphoner maison
 serie|Bob l'éponge|Je suis né en 1999 à la télé|J'ai un escargot qui miaule|Je travaille au Crabe croustillant|J'habite un ananas|Je suis jaune et carré
-serie|Columbo|Je viens de Los Angeles|J'ai un chien sans vrai nom|Je conduis une vieille Peugeot|Je parle toujours de ma femme|Je porte un imperméable froissé
+serie|Columbo|Je travaille à Los Angeles|J'ai un chien sans vrai nom|Je conduis une vieille Peugeot|Je parle toujours de ma femme|Je porte un imperméable froissé
 lit|Tintin|Je suis né en 1929|J'habite au 26, rue du Labrador|Je suis reporter|Mon ami jure beaucoup et boit|Mon chien s'appelle Milou
 lit|Le Petit Prince|J'ai trois volcans|Je demande qu'on me dessine un mouton|J'ai apprivoisé un renard|J'aime une rose|Mon auteur est Saint-Exupéry
 lit|Pinocchio|Mon histoire est italienne|Mon père est pauvre et menuisier|Un grillon me conseille|J'ai été avalé par un monstre marin|Mon nez s'allonge

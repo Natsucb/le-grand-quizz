@@ -672,7 +672,7 @@ rire1|Quel humoriste marocain a fait un sketch culte sur « le blond » ?|Gad El
 rire1|Quel jour fait-on des blagues avec des poissons en papier ?|Le 1er avril
 rire1|Quel objet lance-t-on à la figure dans les vieux films comiques ?|Une tarte à la crème
 rire2|Quelle humoriste blonde a présenté les César en 2020 ?|Florence Foresti
-rire2|Quel trio jouait « Le Pari » et « Les Trois Frères » ?|Les Inconnus
+rire2|Quel trio jouait dans « Les Trois Frères » et « Les Rois mages » ?|Les Inconnus
 rire2|Quel trio de Canal+ avait Alain Chabat, Dominique Farrugia et Chantal Lauby ?|Les Nuls
 rire2|Quel humoriste a fait le sketch du « Schmilblick » ?|Coluche
 rire2|Quel humoriste a créé le journal « L'Os à moelle » ?|Pierre Dac
@@ -700,7 +700,7 @@ myst2|Dans quelle ville américaine un ovni se serait-il écrasé en 1947 ?|Rosw
 myst2|Quelle base secrète du Nevada cacherait des extraterrestres ?|La zone 51
 myst2|Quel astrologue de Salon-de-Provence écrivait des prophéties ?|Nostradamus
 myst2|Quel prisonnier mystérieux de Louis XIV avait le visage caché ?|L'homme au masque de fer
-myst2|Quel comte roumain a inspiré Dracula ?|Vlad Tepes (l'Empaleur)
+myst2|Quel prince de Valachie, dans l'actuelle Roumanie, a donné son nom à Dracula ?|Vlad Tepes (l'Empaleur)
 myst2|Dans quelle ancienne région une bête a-t-elle terrorisé les villages vers 1765 ?|Le Gévaudan (la Lozère)
 myst2|Quel animal géant à grands pieds hanterait les forêts américaines ?|Bigfoot (Sasquatch)
 myst2|Quelles cartes au nom d'une ville du Sud utilise-t-on pour lire l'avenir ?|Le tarot de Marseille
@@ -718,7 +718,7 @@ geo1|Quelle mer borde Nice et Marseille ?|La Méditerranée
 geo1|Dans quel pays se trouve Barcelone ?|L'Espagne
 geo2|Quelle capitale européenne est traversée par le Tage ?|Lisbonne
 geo1|Quel pays est situé juste au nord des États-Unis ?|Le Canada
-geo2|Quelle est la plus grande ville d'Australie ?|Sydney
+geo2|Quelle est la plus grande ville d'Australie ?|Sydney (acceptez Melbourne, devant selon une autre façon de compter)
 geo2|Quel pays a pour capitale Nairobi ?|Le Kenya
 geo2|Quelle est la plus grande île de la Méditerranée ?|La Sicile
 geo2|Quel pays d'Afrique a la forme d'une longue bande autour d'un fleuve et est entouré par le Sénégal ?|La Gambie
@@ -877,7 +877,7 @@ jv2|Quel Pokémon évolue en Raichu ?|Pikachu
 jv2|Dans quel jeu dit-on « Hadoken » ?|Street Fighter
 jv3|Quel héros sans bras ni jambes a créé le Français Michel Ancel ?|Rayman
 jv3|Dans quel jeu incarne-t-on un scientifique nommé Gordon Freeman ?|Half-Life
-jv3|Quel jeu de tir mythique de 1993 se passe sur Mars avec des démons ?|Doom
+jv3|Quel jeu de tir mythique de 1993 envoie un soldat tuer des démons sur les lunes de Mars ?|Doom
 jv3|Comment s'appellent les champignons ambulants, ennemis de Mario ?|Les Goombas
 jv3|Quel studio japonais a créé « Elden Ring » et « Dark Souls » ?|FromSoftware
 anime1|Quel monstre de Nintendo est l'ami de Sacha ?|Pikachu
@@ -978,7 +978,7 @@ region2|Quelle ville de l'Aveyron a un viaduc géant ?|Millau
 region2|Quelle île bretonne est chantée par Laurent Voulzy ?|Belle-Île-en-Mer
 region3|Quel est le département le moins peuplé de France métropolitaine ?|La Lozère
 region3|Quelle rivière a creusé les plus grandes gorges de Provence ?|Le Verdon
-region3|Dans quelle ville se trouve la tapisserie de la conquête de 1066 ?|Bayeux
+region3|Quelle ville normande a donné son nom à la tapisserie qui raconte la conquête de 1066 ?|Bayeux
 nostal1|Quel animal virtuel japonais fallait-il nourrir dans un œuf en plastique ?|Le Tamagotchi
 nostal1|Avec quoi rembobinait-on une cassette audio à la main ?|Un crayon (un stylo)
 nostal1|Qui présentait le « Club » du mercredi avec Ariane et Jacky ?|Dorothée

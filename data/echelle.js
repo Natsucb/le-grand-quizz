@@ -1198,7 +1198,7 @@ Comment appelait-on les expéditions chrétiennes vers Jérusalem ?|Les croisade
 Quel conflit franco-anglais a duré plus d'un siècle ?|La guerre de Cent Ans
 Comment appelle-t-on la tour principale d'un château fort ?|Le donjon
 Quel était le surnom de Richard Ier d'Angleterre, héros des croisades ?|Cœur de Lion
-Quelle ville conserve la broderie de 70 mètres sur la conquête de l'Angleterre en 1066 ?|Bayeux
+Quelle ville normande a prêté à Londres, en 2026, sa broderie de 70 mètres sur la conquête de 1066 ?|Bayeux
 Quel ordre de moines chevaliers Philippe le Bel a-t-il fait arrêter en 1307 ?|Les Templiers
 # Les présidents et la politique|hist
 Où vit le président de la République ?|À l'Élysée
@@ -1559,7 +1559,7 @@ Comment appelle-t-on un pain au chocolat dans le Sud-Ouest ?|Une chocolatine
 Que tartine-t-on, faite de fruits et de sucre ?|De la confiture
 Quelle poudre blanche est la base du pain ?|La farine
 Quel ingrédient fait gonfler le pain ?|La levure (ou le levain)
-Quelle brioche très beurrée et caramélisée vient de Douarnenez ?|Le kouign-amann
+Quel gâteau très beurré et caramélisé vient de Douarnenez ?|Le kouign-amann
 Dans quelle ville mange-t-on les « bouchons » et la brioche aux pralines roses ?|Lyon
 Quel pain allemand noué se couvre de gros sel ?|Le bretzel
 Quelle spécialité alsacienne ressemble à une pizza très fine à la crème et aux lardons ?|La flammekueche (tarte flambée)

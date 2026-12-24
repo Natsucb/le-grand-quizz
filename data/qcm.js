@@ -380,7 +380,7 @@ tele1|Quelle chaîne diffuse « Koh-Lanta » ?|TF1|M6|France 2|Canal+
 tele1|Quel agent immobilier a animé des émissions sur M6 ?|Stéphane Plaza|Cyril Lignac|Norbert Tarayre|Karine Le Marchand
 tele2|Quelle émission voit des candidats traverser des pays avec un euro par jour ?|« Pékin Express »|« Koh-Lanta »|« Fort Boyard »|« Mask Singer »
 tele2|Qui a présenté le journal de 20 heures de TF1 de 1987 à 2008 ?|Patrick Poivre d'Arvor|Claire Chazal|Bruno Masure|David Pujadas
-tele2|Quel petit personnage muet et longiligne aide les candidats de « Fort Boyard » ?|Passe-Partout|Passe-Muraille|Passe-Temps|Passe-Montagne
+tele2|Quel personnage de « Fort Boyard » guide les candidats jusqu'aux cellules, son trousseau de clés à la main ?|Passe-Partout|La Boule|Félindra|Le père Fouras
 tele3|Quel jeu animait Thierry Beccaro, avec une grosse boule noire ?|« Motus »|« Pyramide »|« Fa si la chanter »|« Le Bigdil »
 rire2|Quelle actrice joue Zézette dans « Le père Noël est une ordure » ?|Marie-Anne Chazel|Josiane Balasko|Anémone|Dominique Lavanant
 rire2|Quel duo joue dans « La Tour Montparnasse infernale » ?|Éric et Ramzy|Omar et Fred|Kad et Olivier|Chevallier et Laspalès

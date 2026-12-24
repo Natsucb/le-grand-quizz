@@ -390,6 +390,7 @@ echelle~Quel commissaire fume la pipe dans les romans de Simenon ?|buzz~Quel com
 echelle~Quel détective vit au 221B Baker Street ?|buzz~Quel détective habite au 221B Baker Street ?
 echelle~Quel sport se joue sur des balais ?|marathon~Quel sport se joue sur un balai ?
 echelle~Quel ingrédient fait gonfler le pain ?|marathon~Quel ingrédient fait lever le pain ?
+echelle~Quel gâteau très beurré et caramélisé vient de Douarnenez ?|buzz~Quel gâteau breton est très, très riche en beurre ?
 echelle~Quel gangster de Chicago est tombé pour fraude fiscale ?|buzz~Quel gangster régnait sur Chicago ?
 echelle~Quel train français roule à 320 km/h ?|buzz~Comment appelle-t-on le train rapide français ?
 echelle~Quelle marque dit « Parce que vous le valez bien » ?|qcm~Quelle marque a pour slogan « Parce que je le vaux bien » ?

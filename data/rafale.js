@@ -987,7 +987,7 @@ Prénom de Prost ?|Alain
 Prénom de Schumacher, le pilote sept fois champion du monde ?|Michael
 Prénom de Bolt ?|Usain
 Prénom de Jordan, la légende du basket ?|Michael
-Prénom de James, la star des Lakers ?|LeBron
+Prénom de James, la star du basket américain ?|LeBron
 Prénom de Wembanyama ?|Victor
 Prénom de Batum ?|Nicolas
 Prénom de Hinault ?|Bernard

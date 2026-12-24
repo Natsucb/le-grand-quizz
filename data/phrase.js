@@ -69,7 +69,6 @@ fete|Petit papa Noël, quand tu descendras du ciel…|avec des jouets par millie
 fete|Vive le vent, vive le vent…|vive le vent d'hiver
 marque|Dubo, Dubon…|Dubonnet
 marque|Ticket chic…|ticket choc
-marque|Dop, dop, dop…|adoptez Dop
 zik|Non, rien de rien…|non, je ne regrette rien
 zik|Ne me quitte pas…|il faut oublier
 lang|Qui se ressemble…|s'assemble
