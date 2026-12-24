@@ -20,7 +20,7 @@ cine|James Bond|Mon créateur a pris mon nom à un ornithologue|J'ai été mari�
 cine|Joker|Mes origines changent sans cesse|J'ai valu un Oscar à deux acteurs|J'ai les cheveux verts|Je ris beaucoup|Je suis l'ennemi de Batman
 lit|Victor Hugo|J'ai vécu en exil à Guernesey|J'ai perdu ma fille Léopoldine|J'ai lutté contre la peine de mort|Mes funérailles ont réuni une foule immense|J'ai écrit « Les Misérables »
 lit|Sherlock Holmes|Je joue du violon|Mon frère s'appelle Mycroft|Mon pire ennemi est Moriarty|J'habite au 221B Baker Street|Mon ami est le docteur Watson
-lit|Astérix|Je suis né en 1959|Mon village résiste|Mon chien n'est pas à moi, mais à mon ami|Je bois de la potion|Mon meilleur ami porte des menhirs
+lit|Astérix|Je suis né en 1959|Mon village résiste|Un petit chien nous suit, mais il est à mon ami|Je bois de la potion|Mon meilleur ami porte des menhirs
 lit|Le Père Noël|J'ai une adresse au Canada avec le code H0H 0H0|Je m'inspire d'un évêque|J'ai beaucoup d'employés de petite taille|Je travaille une seule nuit par an|Je descends par la cheminée
 nat|Le chat|J'ai environ 30 muscles dans les oreilles|Je ne perçois pas le goût sucré|Les Égyptiens me vénéraient|Je dors les deux tiers de ma vie|Je ronronne
 nat|La pieuvre|Mon sang est bleu|J'ai trois cœurs|Je passe dans de tout petits trous|Je crache de l'encre|J'ai huit bras
@@ -129,7 +129,7 @@ sport|Rafael Nadal|Je viens de Majorque|J'aligne mes bouteilles|J'écris de la m
 sport|Mohamed Ali|J'ai changé de nom en 1964|J'ai refusé d'aller au Viêtnam|J'ai allumé la flamme d'Atlanta|Je volais comme un papillon|J'étais boxeur
 foot|Kylian Mbappé|J'ai grandi à Bondy|Ma mère a joué au handball|J'ai gagné le mondial à 19 ans|J'ai joué à Monaco puis à Paris|Je suis passé au Real Madrid en 2024
 foot|Lionel Messi|Je viens de Rosario|J'ai eu un traitement pour grandir|On a signé mon premier contrat sur une serviette|J'ai huit Ballons d'or|Je suis l'Argentin du Barça
-foot|Cristiano Ronaldo|Je suis né à Madère|J'ai un prénom de président américain|J'ai cinq Ballons d'or|Je crie « Siuuu » quand je marque|Je suis portugais et porte le numéro 7
+foot|Cristiano Ronaldo|Je suis né à Madère|Mon prénom rend hommage à un président américain|J'ai cinq Ballons d'or|Je crie « Siuuu » quand je marque|Je suis portugais et porte le numéro 7
 foot|Le carton rouge|Je suis né grâce à un feu de circulation|J'ai débuté à la Coupe du monde 1970|Zidane m'a reçu en finale|J'ai un petit frère jaune|Je veux dire : expulsé
 food|Le camembert|Je suis né en Normandie|Je voyage dans une boîte en bois|On raconte que Marie Harel m'a inventé|Je sens fort|Je suis un fromage rond à croûte blanche
 food|La pizza|On me jette en l'air|Une reine m'a donné un prénom|Je viens de Naples|On me livre en scooter|Je suis ronde et on me coupe en parts

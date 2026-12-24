@@ -155,37 +155,19 @@ Papillote|chocolat;Noël;Lyon;emballage
 Tajine|Maroc;plat;terre;légumes
 Zouk|Antilles;danse;musique;Kassav'
 Piscine|eau;nager;plonger;maillot
-Mariage|robe;alliance;église;mairie
 Boulangerie|pain;croissant;baguette;four
-Camping|tente;vacances;caravane;dormir
-Barbecue|viande;feu;saucisse;été
-Coiffeur|cheveux;ciseaux;couper;salon
-Dentiste|dent;carie;bouche;fauteuil
-Karaoké|chanter;micro;paroles;soirée
-Bouchon|voiture;bouteille;vin;route
-Ascenseur|monter;étage;immeuble;escalier
-Moustique|piquer;insecte;été;bouton
-Coup de soleil|peau;rouge;plage;crème
 Lune de miel|mariage;voyage;couple;amoureux
 Valise|voyage;vêtements;roulettes;avion
 Passeport|voyage;avion;identité;frontière
-Crêpe|poêle;Bretagne;sucre;Chandeleur
-Fondue|fromage;pain;Savoie;caquelon
 Mayonnaise|œuf;moutarde;frites;sauce
-Cornichon|vert;bocal;vinaigre;raclette
 Huître|mer;perle;citron;Noël
-Escargot|coquille;lent;jardin;ail
-Champagne|bulles;bouteille;fête;bouchon
 Apéro|boire;verre;cacahuètes;amis
 Gueule de bois|alcool;lendemain;tête;soirée
 Régime|maigrir;manger;poids;salade
 Fast-food|hamburger;frites;McDonald's;rapide
-Pique-nique|panier;nappe;manger;herbe
 Chewing-gum|mâcher;bulle;menthe;coller
 Glace|froid;cornet;boule;vanille
-Moustache|poil;lèvre;nez;raser
 Perruque|cheveux;fausse;tête;chauve
-Chatouilles|rire;pieds;doigts;toucher
 Hoquet|respirer;eau;peur;bruit
 Rhume|nez;mouchoir;malade;hiver
 Pharmacie|médicament;croix;verte;ordonnance
@@ -200,14 +182,9 @@ Stage|entreprise;étudiant;travail;café
 Chômage|travail;emploi;perdre;argent
 Retraite|travail;vieux;âge;arrêter
 Réunion|travail;salle;bureau;collègues
-Imprimante|papier;encre;ordinateur;feuille
-Mot de passe|secret;ordinateur;code;connexion
 Émoticône|message;visage;smiley;téléphone
 Télécommande|télé;bouton;chaîne;piles
 Wi-Fi|Internet;box;connexion;code
-GPS|route;voiture;carte;itinéraire
-Trottinette|roues;ville;électrique;guidon
-Permis de conduire|voiture;code;auto-école;examen
 Radar|vitesse;flash;route;amende
 Créneau|voiture;garer;place;trottoir
 Taxi|voiture;client;chauffeur;Uber
@@ -224,34 +201,22 @@ Girafe|cou;long;Afrique;tache
 Kangourou|poche;Australie;sauter;boxe
 Pingouin|banquise;froid;noir;blanc
 Paresseux|animal;lent;dormir;arbre
-Licorne|corne;cheval;magique;arc-en-ciel
 Dragon|feu;cracher;ailes;chevalier
-Vampire|sang;dents;ail;Dracula
-Fantôme|drap;maison;hantée;mort
 Sorcière|balai;chapeau;magie;chaudron
-Père Noël|cadeaux;barbe;rouge;traîneau
 Poisson d'avril|blague;dos;papier;farce
 Halloween|citrouille;bonbons;déguisement;octobre
 Saint-Valentin|amour;février;fleurs;couple
 Feu d'artifice|14 Juillet;ciel;couleurs;exploser
-Marathon|courir;kilomètres;longue;sport
 Arbitre|sifflet;carton;match;règles
 Penalty|football;but;tirer;gardien
 Hors-jeu|football;attaquant;arbitre;ligne
 Ski|neige;montagne;piste;bâtons
-Pétanque|boule;cochonnet;sud;pastis
-Yoga|souplesse;posture;tapis;respirer
 Musculation|muscle;salle;haltères;poids
 Vestiaire|se changer;sport;douche;équipe
 Kylian Mbappé|football;Bleus;Real Madrid;PSG
-Zinédine Zidane|football;coup de tête;chauve;1998
 Johnny Hallyday|chanteur;rock;Laeticia;moto
 Céline Dion|Titanic;chanteuse;Québec;René
-Harry Potter|sorcier;lunettes;Poudlard;baguette
 James Bond|007;espion;agent;smoking
-Titanic|bateau;iceberg;couler;Jack
-Star Wars|sabre;Vador;espace;Jedi
-Astérix|Obélix;gaulois;potion;romain
 Barbie|poupée;Ken;rose;blonde
 La Joconde|tableau;Louvre;sourire;Vinci
 Statue de la Liberté|New York;flamme;Amérique;couronne
@@ -262,13 +227,11 @@ Bretagne|crêpe;pluie;cidre;Finistère
 Corse|île;Ajaccio;Napoléon;beauté
 Marseille|OM;Vieux-Port;savon;sud
 Belgique|frite;bière;Bruxelles;chocolat
-Volcan|lave;éruption;cratère;feu
 Arc-en-ciel|pluie;soleil;couleurs;ciel
 Tremblement de terre|bouger;séisme;sol;maison
 Orage|éclair;tonnerre;pluie;foudre
 Sieste|dormir;après-midi;lit;repos
 Grasse matinée|dormir;tard;lit;dimanche
-Embouteillage|voitures;route;attendre;bouchon
 Belle-sœur|frère;famille;mari;femme
 Jumeaux|deux;pareils;frères;naissance
 Baiser|bouche;lèvres;embrasser;amour
@@ -279,14 +242,11 @@ Facteur|lettre;courrier;chien;vélo
 Pompier|feu;camion;échelle;caserne
 Plombier|eau;fuite;tuyau;robinet
 Déménagement|cartons;maison;camion;meubles
-Bricolage|marteau;outils;maison;réparer
-Lave-vaisselle|assiettes;laver;cuisine;machine
 Papier toilette|WC;rouleau;essuyer;blanc
 Brosse à dents|dentifrice;bouche;laver;matin
 Déodorant|aisselle;odeur;transpirer;parfum
 Épilation|poil;cire;jambe;rasoir
 Talons aiguilles|chaussure;haut;femme;marcher
-Slip|sous-vêtement;caleçon;fesses;homme
 Cravate|cou;costume;nœud;homme
 Tupperware|boîte;plastique;reste;nourriture
 Loterie|gagner;numéros;argent;ticket
@@ -294,7 +254,6 @@ Impôts|payer;État;argent;déclaration
 Soldes|prix;magasin;réduction;janvier
 Télé-réalité|caméra;émission;candidats;Loft
 Pub|télé;marque;vendre;affiche
-Paparazzi|photo;stars;journal;cacher
 Ouija|esprits;planche;lettres;morts
 Horoscope|signe;astrologie;journal;avenir
 `;

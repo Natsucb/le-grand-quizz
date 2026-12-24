@@ -145,7 +145,7 @@ disney|Laquelle n'est pas une princesse Disney ?|Fiona|Ariel|Belle|Mulan|Fiona v
 disney|Quel film n'est pas de Disney ?|« Shrek »|« Dumbo »|« Mulan »|« Bambi »|« Shrek » est de DreamWorks.
 disney|Quel animal n'est pas un ami de Winnie l'ourson ?|Baloo|Porcinet|Tigrou|Bourriquet|Baloo est dans « Le Livre de la jungle ».
 marque|Quelle marque ne fabrique pas de voitures ?|Michelin|Opel|Skoda|Hyundai|Michelin fabrique des pneus.
-marque|Quelle marque ne fait pas de sport ?|Rolex|Adidas|Puma|Reebok|Rolex fait des montres.
+marque|Quelle marque ne vend pas de baskets ?|Rolex|Adidas|Puma|Reebok|Rolex fait des montres.
 marque|Quelle enseigne n'est pas un supermarché ?|Sephora|Carrefour|Leclerc|Intermarché|Sephora vend du parfum et du maquillage.
 myth|Qui n'est pas un dieu grec ?|Odin|Zeus|Apollon|Hermès|Odin est un dieu nordique.
 myth|Laquelle n'est pas une créature à corps de cheval ?|La sirène|Le centaure|La licorne|Pégase|La sirène a une queue de poisson, ou des ailes chez les Grecs.
@@ -172,7 +172,7 @@ polar|Qui n'est pas un détective ou un policier ?|Moriarty|Hercule Poirot|Maigr
 voyage|Quel monument n'est pas à Londres ?|Le Colisée|Big Ben|Tower Bridge|Buckingham|Le Colisée est à Rome.
 amour|Quel couple n'est pas un couple de légende ?|Tom et Jerry|Roméo et Juliette|Tristan et Iseut|Orphée et Eurydice|Tom et Jerry se tapent dessus.
 tele|Quelle émission n'est pas un concours de cuisine ?|« The Voice »|« Top Chef »|« MasterChef »|« Le Meilleur Pâtissier »|« The Voice » est un concours de chant.
-rire|Qui n'est pas humoriste ?|Zinédine Zidane|Florence Foresti|Gad Elmaleh|Élie Semoun
+rire|Qui n'est pas humoriste ?|Zinédine Zidane|Florence Foresti|Gad Elmaleh|Élie Semoun|Zidane, c'est le football.
 myst|Qu'est-ce qui ne porte pas malheur ?|Un trèfle à quatre feuilles|Un miroir cassé|Un chat noir|Une échelle|Le trèfle porte chance.
-celeb|Qui n'est pas de la famille royale britannique ?|Albert|William|Kate|Charles|Le prince Albert règne à Monaco.
+celeb|Qui n'est pas de la famille royale britannique ?|Caroline|William|Kate|Charles|Caroline est de la famille princière de Monaco.
 `;

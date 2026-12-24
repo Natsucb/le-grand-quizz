@@ -19,7 +19,7 @@ Que boit-on avec des bulles au Nouvel An ?|Du champagne
 De quel instrument joue Ringo Starr ?|La batterie
 Combien de lettres dans l'alphabet ?|26
 # Le wagon vert
-Quelle est la couleur d'une émeraude ?|Vert
+De quelle couleur est un saphir, le plus souvent ?|Bleu
 Quel insecte produit du miel ?|L'abeille
 Combien de jours en février, hors année bissextile ?|28
 Qui vit dans un ananas sous la mer ?|Bob l'éponge
@@ -37,7 +37,7 @@ De quelle couleur est un Schtroumpf ?|Bleu
 Quel fromage met-on dans un croque-monsieur ?|Du gruyère (ou emmental)
 Quel est le mois de Noël ?|Décembre
 # Le wagon orange
-Quel fruit donne son nom à une couleur ?|L'orange
+Quel fruit vert à la peau poilue vient souvent de Nouvelle-Zélande ?|Le kiwi
 Combien font 9 × 9 ?|81
 Quel animal est Babar ?|Un éléphant
 Quelle est la capitale de la Grèce ?|Athènes
@@ -52,7 +52,7 @@ Combien de roues a un tricycle ?|Trois
 Quelle est la capitale du Royaume-Uni ?|Londres
 Que lance Cupidon ?|Des flèches
 Que souffle-t-on à son anniversaire ?|Des bougies
-Quelle sœur de Ross est cuisinière ?|Monica
+Comment s'appelle la sœur de Ross, dans « Friends » ?|Monica
 Quel est le contraire de « jour » ?|Nuit
 # Le wagon noir
 Quel animal a des rayures noires et blanches ?|Le zèbre
@@ -154,7 +154,7 @@ De quel pays vient le fado ?|Le Portugal
 Dans quel pays se trouve la Grande Muraille ?|La Chine
 Sur quel continent se trouve le Pérou ?|L'Amérique du Sud
 # Le wagon des générations
-Quel appareil faisait tourner les vinyles ?|Un tourne-disque (platine)
+Sur quel appareil écoute-t-on un vinyle ?|Un tourne-disque (platine)
 Quel réseau social a une note de musique pour logo ?|TikTok
 Prénom du chanteur Trenet ?|Charles
 Quel plombier est la star de Nintendo ?|Mario
@@ -299,7 +299,7 @@ Quelle maison a un lion pour emblème ?|Gryffondor
 Quel elfe aime les chaussettes ?|Dobby
 # Le wagon des années 80 et 90
 Quel petit animal virtuel fallait-il nourrir ?|Le Tamagotchi
-Quel cube a six couleurs ?|Le Rubik's Cube
+Quel casse-tête a six faces de couleurs différentes ?|Le Rubik's Cube
 Qui animait un club pour enfants sur TF1 ?|Dorothée
 Avec quoi rembobinait-on une cassette ?|Un stylo
 Quel boys band chantait « Partir un jour » ?|Les 2Be3
@@ -330,7 +330,7 @@ Combien de roues a une moto ?|Deux
 Quelle marque a un lion sur son logo ?|Peugeot
 Que paie-t-on sur l'autoroute ?|Le péage
 Que met-on autour de la taille en voiture ?|La ceinture
-Quel train va très vite en France ?|Le TGV
+Quel numéro porte l'autoroute du Soleil, vers Lyon ?|L'A6
 Que met-on dans le réservoir ?|De l'essence
 Qui conduit un avion ?|Le pilote
 # Le wagon du corps

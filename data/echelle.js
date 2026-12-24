@@ -124,7 +124,7 @@ Sur quelle planète glacée se cache la base rebelle au début de « L'Empire co
 Comment s'appelle la planète d'origine des Wookiees ?|Kashyyyk
 # La cuisine française|food
 Quel est l'ingrédient principal d'une omelette ?|L'œuf
-Quel plat savoyard fait-on en trempant du pain dans du fromage fondu ?|La fondue
+Pour quel plat savoyard trempe-t-on des bouts de pain au bout d'une longue fourchette ?|La fondue
 De quelle région vient la quiche au lard la plus célèbre ?|La Lorraine
 Quel légume sec est à la base du cassoulet ?|Le haricot blanc
 Quel dessert renversé doit son nom à deux sœurs ?|La tarte Tatin
@@ -304,9 +304,9 @@ Quel événement a eu lieu sur les plages normandes le 6 juin 1944 ?|Le débarqu
 Avec quelle farine fait-on les galettes bretonnes ?|Le sarrasin (blé noir)
 Quel est l'alcool de pomme normand ?|Le calvados
 Quelles falaises normandes ont une célèbre aiguille ?|Étretat
-Quel duc de Normandie a conquis l'Angleterre en 1066 ?|Guillaume le Conquérant
+Quel duc de Normandie est devenu roi d'Angleterre en 1066 ?|Guillaume le Conquérant
 Comment s'appelle la forêt légendaire de Merlin ?|Brocéliande
-Quelle duchesse de Bretagne a été deux fois reine de France ?|Anne de Bretagne
+Quelle duchesse a été deux fois reine de France, en épousant Charles VIII puis Louis XII ?|Anne de Bretagne
 Quelle île du Finistère a donné son nom au plus petit mouton de France ?|Ouessant
 Quel chef viking a reçu les terres qui deviendront la Normandie, en 911 ?|Rollon
 # Le Sud|region
@@ -332,7 +332,7 @@ Quels engins Lamborghini fabriquait-il avant les voitures de sport ?|Des tracteu
 Quelle marque a été fondée par Rudolf Dassler, le frère du créateur d'Adidas ?|Puma
 Comment s'appelait Nike à ses débuts, en 1964 ?|Blue Ribbon Sports
 # Retour en enfance|nostal
-Quel jeu consiste à se cacher pendant qu'un autre compte ?|Cache-cache
+Quel jeu commence quand un enfant compte les yeux fermés contre un arbre ?|Cache-cache
 Quels petits êtres bleus vivent dans des champignons ?|Les Schtroumpfs
 Quel ours aime le miel et porte un petit T-shirt rouge ?|Winnie l'ourson
 Quel jeu de société consiste à acheter la rue de la Paix ?|Le Monopoly
@@ -533,29 +533,29 @@ Quelle actrice de Hollywood a imaginé une technique de transmission utilisée e
 Quel légume orange pousse sous la terre ?|La carotte
 Quel insecte fabrique le miel ?|L'abeille
 Quelle fleur pleine d'épines offre-t-on à la Saint-Valentin ?|La rose
-Quelle grande fleur jaune se tourne vers le soleil ?|Le tournesol
+Quelle grande fleur jaune donne des graines à grignoter et de l'huile ?|Le tournesol
 Quelle petite bête à points protège les rosiers des pucerons ?|La coccinelle
-Comment appelle-t-on un arbre qui garde ses feuilles en hiver ?|Un arbre à feuilles persistantes
+Un arbre toujours vert en hiver a un feuillage... comment ?|Persistant
 Quels saints de la mi-mai annoncent les dernières gelées ?|Les saints de glace
 De quelle fleur vient la vanille ?|D'une orchidée
 À quelle sainte, fin novembre, « tout bois prend racine » ?|Sainte Catherine
 Comment s'appelle l'art de tailler les arbustes en forme d'animaux ?|L'art topiaire
 # Les jeux télé|nostal
-Dans quel jeu télé tourne-t-on une roue pour deviner des phrases ?|La Roue de la fortune
-Quel jeu se déroule dans un fort au milieu de la mer ?|Fort Boyard
+Dans quel jeu télé achète-t-on des voyelles ?|La Roue de la fortune
+Dans quel jeu télé croise-t-on Passe-Partout et des tigres ?|Fort Boyard
 Dans quel jeu peut-on « appeler un ami » ?|Qui veut gagner des millions ?
 Dans quel jeu de Nagui chante-t-on en karaoké jusqu'à ce que le texte disparaisse ?|N'oubliez pas les paroles
 Quel animateur présente « Les 12 Coups de midi » ?|Jean-Luc Reichmann
 Quel animateur a présenté « Questions pour un champion » de 1988 à 2016 ?|Julien Lepers
 Dans quel jeu des villes s'affrontaient-elles, parfois au milieu des vachettes ?|Intervilles
-Dans quel jeu des années 80 cherchait-on l'âme sœur derrière un décor tournant ?|Tournez manège !
+Dans quel jeu des années 80 cherchait-on l'âme sœur sans la voir, avec Évelyne Leclercq ?|Tournez manège !
 Quel animateur a créé « Intervilles » et présenté « Le Schmilblic » à la télé ?|Guy Lux
 Sous quel nom est né le jeu « Des chiffres et des lettres », en 1965 ?|Le Mot le plus long
 # Le Seigneur des anneaux|cine
 Quel bijou faut-il absolument détruire ?|L'Anneau unique
 De quelle petite race aux pieds poilus est Frodon ?|Les hobbits
 Comment s'appelle le vieux magicien à la barbe grise ?|Gandalf
-Quel objet ou animal Gollum appelle-t-il « mon précieux » ?|L'Anneau
+Qu'est-ce que Gollum appelle « mon précieux » ?|L'Anneau
 Quel elfe archer Orlando Bloom joue-t-il ?|Legolas
 Comment s'appelle le jardinier et fidèle ami de Frodon ?|Sam (Samsagace Gamegie)
 Quel nain à la hache fait partie de la Communauté ?|Gimli
@@ -563,7 +563,7 @@ Dans quel pays les films ont-ils été tournés ?|La Nouvelle-Zélande
 Comment s'appelle la verte région où vivent les hobbits ?|La Comté
 Comment s'appelle l'araignée géante qui attaque Frodon ?|Arachne (Shelob)
 # Marvel et les Avengers|cine
-Quel super-héros porte un bouclier rond aux couleurs de l'Amérique ?|Captain America
+Quel super-héros a pour arme un bouclier rond avec une étoile au centre ?|Captain America
 Quel dieu nordique fait partie des Avengers ?|Thor
 Quel scientifique se transforme en Hulk ?|Bruce Banner
 Quel acteur joue Iron Man ?|Robert Downey Jr.
@@ -605,7 +605,7 @@ Quelle phrase Perceval et Karadoc répètent-ils quand ils ne savent pas quoi r�
 Qui est la femme d'Arthur ?|Guenièvre
 Quel personnage râleur est le père de Guenièvre ?|Léodagan
 Sur quelle chaîne la série a-t-elle été diffusée à l'origine ?|M6
-De quel pays, aujourd'hui, Perceval vient-il ?|Le pays de Galles
+En quelle année est sorti le premier film « Kaamelott » au cinéma ?|2021
 # Breaking Bad et les séries cultes|serie
 Quel métier exerce Walter White au début de « Breaking Bad » ?|Professeur (de chimie)
 Dans quelle série un médecin boiteux résout-il des cas impossibles ?|« Dr House »
@@ -619,7 +619,7 @@ Dans quelle série trouve-t-on Don Draper, publicitaire à New York ?|« Mad Men
 Dans quelle ville du Nouveau-Mexique se passe « Breaking Bad » ?|Albuquerque
 # Les dessins animés cultes|nostal
 Quelles petites créatures bleues vivent dans des champignons ?|Les Schtroumpfs
-Quel détective dit « Go go gadgeto » ?|L'inspecteur Gadget
+Quel détective en imperméable a un hélicoptère caché dans son chapeau ?|L'inspecteur Gadget
 Quels héros à carapace vivent dans les égouts de New York ?|Les Tortues Ninja
 Quel dessin animé met en scène deux jeunes footballeurs aux terrains interminables ?|« Olive et Tom »
 Quel robot géant crie « Fulguropoing » ?|Goldorak
@@ -737,7 +737,7 @@ Quel animal en carton rempli de bonbons casse-t-on à coups de bâton au Mexique
 Comment appelle-t-on la fête entre filles avant un mariage ?|L'enterrement de vie de jeune fille (EVJF)
 Combien d'années de mariage fête-t-on aux noces de diamant ?|60
 En quelle matière sont les noces de 5 ans ?|Le bois
-Dans quel pays d'Amérique une fille fête-t-elle en grand ses 15 ans, la « quinceañera » ?|Le Mexique
+Dans quel pays d'Amérique une fille fête-t-elle en grand ses 15 ans, la « quinceañera » ?|Le Mexique (ou un autre pays d'Amérique latine)
 # Halloween et l'horreur|fete
 Quel légume creuse-t-on pour y mettre une bougie ?|La citrouille
 Quelle créature craint l'ail et la lumière du jour ?|Le vampire
@@ -805,7 +805,7 @@ Au Québec, qu'est-ce qu'une « tuque » ?|Un bonnet
 Quel fleuve traverse Montréal et Québec ?|Le Saint-Laurent
 Quelle est la devise du Québec ?|« Je me souviens »
 # La Belgique et la Suisse|monde
-Quelle est la spécialité frite des Belges, en bâtonnets ?|Les frites
+Que mange-t-on en cornet, avec de la mayonnaise, dans les baraques belges ?|Des frites
 Quel petit garçon de Bruxelles fait pipi ?|Le Manneken-Pis
 Quel dessert quadrillé vient de Bruxelles ou de Liège ?|La gaufre
 Quels objets de poignet font la fierté des Suisses ?|Les montres
@@ -847,7 +847,7 @@ Quel studio a fait « Mon voisin Totoro » ?|Ghibli
 Quel objet tue ceux dont on y écrit le nom ?|Le Death Note
 Comment s'appelle le héros de « Demon Slayer » ?|Tanjiro
 Quel héros au crâne rasé bat tout le monde d'un seul coup de poing ?|Saitama (One Punch Man)
-Dans quel manga des lycéens étudient-ils à l'académie Yuei pour devenir super-héros ?|« My Hero Academia »
+Dans quel manga des lycéens étudient-ils à Yuei pour devenir super-héros ?|« My Hero Academia »
 # Le studio Ghibli|anime
 De quel pays est le studio Ghibli ?|Le Japon
 Quelle grosse créature grise attend le bus sous la pluie ?|Totoro
@@ -928,7 +928,7 @@ Sur quelle île Johnny est-il enterré ?|Saint-Barthélemy
 # Les divas et la pop|zik
 Quelle chanteuse a fait « Umbrella » ?|Rihanna
 Quelle chanteuse est surnommée « Queen B » ?|Beyoncé
-Quelle chanteuse a pour fans les « Swifties » ?|Taylor Swift
+Quelle chanteuse a fait le tour du monde avec l'« Eras Tour » ?|Taylor Swift
 Quelle chanteuse a porté une robe en viande ?|Lady Gaga
 Quelle reine de la pop a chanté « Like a Prayer » ?|Madonna
 Quelle chanteuse colombienne ondule sur « Hips Don't Lie » ?|Shakira
@@ -942,7 +942,7 @@ Quel groupe suédois chante « Dancing Queen » ?|ABBA
 Quel groupe forme des lettres avec les bras sur « Y.M.C.A. » ?|Village People
 Quel chanteur a rendu célèbre le moonwalk ?|Michael Jackson
 Quel film disco a révélé John Travolta ?|« La Fièvre du samedi soir »
-Quel chanteur français faisait danser les Claudettes ?|Claude François
+Quel chanteur français à paillettes a créé « Magnolias for Ever » ?|Claude François
 Quel trio de frères aux voix aiguës chante « Stayin' Alive » ?|Les Bee Gees
 Quelle chanteuse française de « Désenchantée » est rousse ?|Mylène Farmer
 Quel groupe chante « L'Aventurier » en 1982 ?|Indochine
@@ -1018,7 +1018,7 @@ Combien de roues a un vélo ?|Deux
 De quelle couleur est le maillot du premier du Tour ?|Jaune
 Sur quelle avenue le Tour se termine-t-il presque toujours ?|Les Champs-Élysées
 Quel motif décore le maillot du meilleur grimpeur ?|Des pois (rouges)
-Quel mois se court surtout le Tour ?|Juillet
+En quel mois se court surtout le Tour ?|Juillet
 Quel coureur français était surnommé « l'éternel second » ?|Raymond Poulidor
 Quel Américain a perdu ses sept victoires pour dopage ?|Lance Armstrong
 Quel est le dernier Français à avoir gagné le Tour, en 1985 ?|Bernard Hinault
@@ -1062,7 +1062,7 @@ Quel acteur français grimaçant a fait rire des générations dans « Rabbi Jac
 Quel métier exerce Cruchot dans la série de films de Saint-Tropez ?|Gendarme
 Quel est le prénom de Belmondo ?|Jean-Paul
 Quel acteur formait un duo avec de Funès dans « La Grande Vadrouille » ?|Bourvil
-Dans quel objet vert et collant de Funès tombe-t-il, à l'usine de « Rabbi Jacob » ?|Du chewing-gum
+Dans quelle matière verte et collante de Funès tombe-t-il, à l'usine de « Rabbi Jacob » ?|Du chewing-gum
 Quel super-criminel masqué de Funès poursuit-il en commissaire Juve ?|Fantômas
 Quel film montre Belmondo en agent secret ridicule et romancier ?|« Le Magnifique »
 Quel acteur jouait avec Belmondo dans « Borsalino » ?|Alain Delon
@@ -1086,7 +1086,7 @@ Quel gentil extraterrestre veut « téléphoner maison » ?|E.T.
 Quels animaux préhistoriques peuplent « Jurassic Park » ?|Les dinosaures
 Quel acteur joue Jack dans « Titanic » ?|Leonardo DiCaprio
 Quelle actrice joue Rose dans « Titanic » ?|Kate Winslet
-Quel film de Spielberg a fait peur des bains de mer ?|« Les Dents de la mer »
+Quel film de Spielberg a donné peur de se baigner en mer ?|« Les Dents de la mer »
 Quel film avec Omar Sy et François Cluzet a dépassé 19 millions d'entrées en France ?|« Intouchables »
 Dans quel film tout rose joue Margot Robbie en 2023 ?|« Barbie »
 Quel film de 1939 reste le plus grand succès de tous les temps, inflation comprise ?|« Autant en emporte le vent »
@@ -1176,7 +1176,7 @@ Quelle créature de pierre au corps de lion garde les pyramides ?|Le Sphinx
 Comment appelle-t-on l'écriture des Égyptiens ?|Les hiéroglyphes
 Quel jeune pharaon est célèbre pour son masque d'or ?|Toutânkhamon
 Quel Français a déchiffré les hiéroglyphes ?|Champollion
-Quelle ville du delta a donné son nom à la pierre qui l'a aidé ?|Rosette
+Quelle ville du delta du Nil a donné son nom à la pierre qui a aidé Champollion ?|Rosette
 Quel dieu à tête de chacal veille sur les momies ?|Anubis
 # Les deux guerres mondiales|hist
 En quelle année commence la Première Guerre mondiale ?|1914
@@ -1341,7 +1341,7 @@ Quel grand singe se frappe la poitrine ?|Le gorille
 Quel félin est le plus rapide à la course ?|Le guépard
 Quel singe est notre plus proche cousin, avec le bonobo ?|Le chimpanzé
 Comment appelle-t-on un groupe de lions ?|Une troupe
-Quel animal africain à cou de zèbre est cousin de la girafe ?|L'okapi
+Quel animal africain aux pattes rayées comme un zèbre est cousin de la girafe ?|L'okapi
 Quel serpent géant d'Amazonie est le plus lourd du monde ?|L'anaconda (vert)
 # Les oiseaux|nat
 Quel oiseau noir et blanc glisse sur la banquise ?|Le manchot
@@ -1450,7 +1450,7 @@ Comment appelle-t-on le petit dessin jaune qui exprime une émotion ?|Un émoji 
 Comment s'appelle l'assistante vocale d'Apple ?|Siri
 Quelle voix répond sur les enceintes d'Amazon ?|Alexa
 Quelle marque finlandaise a créé le 3310, réputé indestructible ?|Nokia
-Quel jeu de reptile a-t-on tous joué sur ce téléphone ?|Snake (le serpent)
+Quel jeu de reptile trouvait-on sur le Nokia 3310 ?|Snake (le serpent)
 Quel ancêtre français d'Internet avait un clavier et un annuaire ?|Le Minitel
 Quel numéro tapait-on avant « Ulla » sur le Minitel ?|3615
 # L'intelligence artificielle et les robots|tech
@@ -1482,7 +1482,7 @@ Quel animal bat le lièvre à la course dans la fable ?|La tortue
 Quel détective anglais fume la pipe avec Watson ?|Sherlock Holmes
 Qui a écrit « Les Misérables » ?|Victor Hugo
 Quel petit garçon parisien aide les barricades en chantant dans « Les Misérables » ?|Gavroche
-Quel pensionnaire de Marseille s'évade du château d'If ?|Edmond Dantès (le comte de Monte-Cristo)
+Quel prisonnier de roman s'évade du château d'If, à Marseille ?|Edmond Dantès (le comte de Monte-Cristo)
 Quel écrivain a créé Hercule Poirot ? C'est une femme.|Agatha Christie
 Quel prix littéraire est remis chez Drouant en novembre ?|Le Goncourt
 Dans quel roman de Camus lit-on « Aujourd'hui, maman est morte » ?|« L'Étranger »

@@ -70,7 +70,7 @@ impro|Il est interdit de mourir dans certaines communes.|V|Plusieurs maires ont 
 impro|Il existe un championnat du monde de porter d'épouse.|V|En Finlande, et on gagne le poids de sa partenaire en bière.
 impro|Un pigeon a reçu la croix de guerre française.|V|Cher Ami, pour sa bravoure pendant la Première Guerre mondiale.
 impro|Se ronger les ongles est puni d'une amende à Singapour.|F|En revanche, la vente de chewing-gum y est très encadrée.
-impro|La Suisse impose d'avoir au moins deux cochons d'Inde.|V|Animal social, il doit avoir un congénère.
+impro|En Suisse, il est interdit d'avoir un seul cochon d'Inde.|V|Animal social, il doit avoir au moins un congénère.
 impro|En Finlande, certaines amendes routières dépendent du salaire.|V|Des automobilistes ont payé plus de 100 000 €.
 tech|La première souris d'ordinateur était en bois.|V|Créée par Douglas Engelbart dans les années 1960.
 tech|Google s'appelait d'abord BackRub.|V|C'était le nom du projet à Stanford.
@@ -150,7 +150,6 @@ tech|Le premier programme informatique publié est attribué à une femme.|V|Ada
 sport|Raymond Poulidor n'a jamais porté le maillot jaune du Tour de France.|V|Malgré huit podiums à Paris.
 nat|Un crocodile ne peut pas tirer la langue.|V|Elle est attachée au fond de sa gueule.
 nat|Le cœur d'une baleine bleue pèse à peu près le poids d'une petite moto.|V|Autour de 180 kilos.
-nat|Les taureaux foncent parce qu'ils voient rouge.|F|Ils distinguent mal le rouge. C'est le mouvement de la cape qui les excite.
 nat|Les araignées sont des insectes.|F|Ce sont des arachnides : huit pattes, pas d'ailes.
 nat|Les dauphins sont des poissons.|F|Ce sont des mammifères.
 nat|Certaines tortues peuvent respirer par leur derrière.|V|Sous l'eau, elles absorbent un peu d'oxygène par le cloaque.
@@ -182,7 +181,6 @@ hist|Le Titanic a coulé pendant son premier voyage.|V|En avril 1912.
 sci|Le son se propage dans le vide de l'espace.|F|Il lui faut de l'air, de l'eau ou une matière.
 sci|Le verre est fabriqué à partir de sable.|V|Fondu à très haute température.
 espace|On voit toujours la même face de la Lune depuis la Terre.|V|Elle tourne sur elle-même au même rythme qu'autour de nous.
-espace|Il fait nuit en permanence sur la face cachée de la Lune.|F|Elle reçoit autant de soleil que l'autre.
 espace|Le Soleil est une planète.|F|C'est une étoile.
 espace|Saturne est la seule planète à avoir des anneaux.|F|Jupiter, Uranus et Neptune en ont aussi, bien plus discrets.
 sport|Un match de tennis à Wimbledon a duré plus de onze heures.|V|Isner contre Mahut, en 2010, sur trois jours.
@@ -225,7 +223,7 @@ foot|Zlatan Ibrahimović a gagné la Coupe du monde.|F|La Suède ne l'a jamais r
 foot|Lionel Messi a gagné la Coupe du monde.|V|En 2022, au Qatar.
 foot|Un gardien peut marquer un but.|V|Certains en ont même marqué plus de cent, comme Rogério Ceni.
 swars|George Lucas a joué le rôle de Yoda.|F|C'est Frank Oz qui l'animait et lui donnait sa voix.
-swars|Le premier film sorti est l'épisode IV.|V|En 1977.
+swars|Le tout premier film « Star Wars » sorti au cinéma est l'épisode IV.|V|En 1977.
 heros|Batman a des super-pouvoirs.|F|Il n'a que son entraînement et sa fortune.
 heros|Superman peut voler depuis sa toute première apparition en 1938.|F|Au début, il sautait seulement très haut.
 auto|Il est interdit de rouler pieds nus en France, noir sur blanc dans le Code de la route.|F|Rien ne l'interdit expressément, mais il faut pouvoir conduire sans gêne.

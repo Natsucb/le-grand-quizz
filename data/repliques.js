@@ -106,11 +106,10 @@ cine|« Franchement, ma chère, c'est le cadet de mes soucis. »|Autant en empor
 nostal|« Ah que coucou ! »|Les Guignols de l'info|La marionnette de Johnny Hallyday
 marque|« Parce que je le vaux bien. »|L'Oréal|Slogan
 cine|« Alors, on n'attend pas Patrick ? »|Camping|Patrick Chirac
-cine|« On ne nous dit pas tout ! »|Anne Roumanoff|Dans ses sketches
+rire|« On ne nous dit pas tout ! »|Anne Roumanoff|Dans ses sketches
 cine|« Je t'aime. — Je sais. »|Star Wars : L'Empire contre-attaque|Leia et Han Solo
 cine|« Dites bonjour à mon petit copain ! »|Scarface|Tony Montana, avec son arme
 cine|« Gardez vos amis près de vous, et vos ennemis encore plus près. »|Le Parrain, 2e partie|Michael Corleone
-cine|« Cours, Forrest, cours ! »|Forrest Gump|Jenny à Forrest
 cine|« Voici Johnny ! »|Shining|Jack Nicholson, à travers la porte
 cine|« Il va nous falloir un plus gros bateau. »|Les Dents de la mer|En voyant le requin
 cine|« Je reviendrai. »|Terminator|Arnold Schwarzenegger
@@ -122,7 +121,7 @@ cine|« Jusqu'ici tout va bien. »|La Haine|L'homme qui tombe d'un immeuble
 cine|« But… alors, you are French ? »|La Grande Vadrouille|Au bain turc
 cine|« Que trépasse si je faiblis ! »|Les Visiteurs|Godefroy de Montmirail
 cine|« Montjoie ! Saint-Denis ! »|Les Visiteurs|Le cri de guerre de Godefroy
-cine|« Père Noël, Zézette épouse X. »|Le père Noël est une ordure|Zézette et ses papiers
+cine|« C'est fin, c'est très fin, ça se mange sans faim. »|Le Père Noël est une ordure|À propos des doubitchous
 cine|« Quand te reverrai-je, pays merveilleux… »|Les Bronzés font du ski|Chanté sur le télésiège
 cine|« Mon nom est Maximus Decimus Meridius. »|Gladiator|Devant l'empereur
 cine|« Ce soir, nous dînerons en enfer ! »|300|Léonidas à ses soldats
@@ -153,7 +152,7 @@ serie|« Telle est la voie. »|The Mandalorian|Les Mandaloriens
 disney|« Tu es un jouet ! »|Toy Story|Woody à Buzz
 disney|« Souviens-toi de qui tu es. »|Le Roi lion|Mufasa dans les nuages
 disney|« Des câlins ? J'aime les gros câlins ! »|La Reine des neiges|Olaf
-disney|« Sésame, ouvre-toi ! »|Ali Baba et les Quarante Voleurs|La formule de la caverne
+lit|« Sésame, ouvre-toi ! »|Ali Baba et les Quarante Voleurs|La formule de la caverne
 disney|« Bibbidi-bobbidi-bou ! »|Cendrillon|La bonne fée
 disney|« Je suis en retard, en retard, en retard ! »|Alice au pays des merveilles|Le Lapin blanc
 disney|« Qu'on lui coupe la tête ! »|Alice au pays des merveilles|La Reine de cœur

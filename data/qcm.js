@@ -44,7 +44,7 @@ nat3|De quelle forme sont les crottes du wombat ?|Cubiques|Sphériques|Triangula
 nat1|Quel est le plus grand animal ayant jamais vécu, à notre connaissance ?|La baleine bleue|Le diplodocus|Le mégalodon|Le cachalot
 nat1|Que mange presque exclusivement le panda géant ?|Du bambou|De l'eucalyptus|Des fourmis|Du poisson
 nat2|Quel oiseau est capable de voler à reculons ?|Le colibri|Le martinet|L'hirondelle|Le faucon
-nat3|Comment s'appelle le cri du chameau ?|Il blatère|Il brame|Il barrit|Il glapit
+nat3|Que fait le chameau quand il crie ?|Il blatère|Il brame|Il barrit|Il glapit
 nat1|Quel animal est sur le logo de la marque Lacoste ?|Un crocodile|Une tortue|Un serpent|Un dragon
 cine1|Qui a réalisé « Pulp Fiction » ?|Quentin Tarantino|Martin Scorsese|David Fincher|Guy Ritchie
 cine3|Quel film a remporté l'Oscar du meilleur film en 2020 ?|Parasite|1917|Joker|Once Upon a Time… in Hollywood
@@ -202,7 +202,7 @@ marque2|Que signifie le nom de la marque Volkswagen ?|Voiture du peuple|Voiture 
 nostal2|Quelles rondelles de carton empilait-on dans la cour de récré ?|Les pogs|Les billes|Les Crados|Les osselets
 nostal2|Sur quelle chaîne passait le « Club Dorothée » ?|TF1|Antenne 2|La Cinq|M6
 nostal1|Quel service en ligne français a précédé Internet dans les foyers ?|Le Minitel|Le Bi-Bop|Le Tam-Tam|Caramail
-nostal2|Quelle peluche bavarde à grandes oreilles a envahi Noël 1998 ?|Furby|Bisounours|Popples|Kiki
+nostal2|Quelle peluche électronique bavarde a envahi les Noëls de la fin des années 90 ?|Furby|Bisounours|Popples|Kiki
 nostal2|Combien de francs valait un euro lors du passage à la nouvelle monnaie ?|6,55957|10|5,5|7,12345
 nostal2|Quel réseau social de blogs faisait lâcher des « com's » aux ados français ?|Skyblog|Myspace|Copains d'avant|MSN
 nostal1|Quel jeu télé a pour gardien le père Fouras ?|Fort Boyard|Koh-Lanta|Intervilles|La Carte aux trésors
@@ -346,7 +346,6 @@ celeb3|À quelle famille appartient Charlotte Casiraghi ?|La famille princière 
 celeb3|Quel est le deuxième prénom de Barack Obama ?|Hussein|Ali|John|Joseph
 auto1|De quel côté est le volant dans une voiture française ?|À gauche|À droite|Au milieu|Ça dépend de la marque
 auto2|Quelle marque fabrique la Panda et la 500 ?|Fiat|Seat|Opel|Lancia
-auto2|Que transporte principalement un pétrolier ?|Du pétrole|Des voitures|Des passagers|Du charbon
 auto2|Quelle voiture conduit Mr Bean ?|Une Mini|Une Fiat 500|Une Coccinelle|Une 2 CV
 auto2|Combien de temps dure la période probatoire du permis classique en France ?|Trois ans|Un an|Cinq ans|Six mois
 auto3|Quel pays a le plus long réseau de trains à grande vitesse ?|La Chine|Le Japon|La France|L'Espagne
@@ -405,7 +404,7 @@ hist1|Quel était le métier de Molière ?|Comédien et auteur|Médecin|Notaire|
 hist2|En quelle année a été prise la Bastille ?|1789|1792|1799|1815
 hist2|Quelle ville Néron est-il accusé d'avoir laissé brûler ?|Rome|Pompéi|Athènes|Carthage
 hist2|Dans quel pays a eu lieu la révolution des Œillets en 1974 ?|Le Portugal|L'Espagne|La Grèce|Le Chili
-hist3|Quel roi a succédé à Louis XIV ?|Louis XV, son arrière-petit-fils|Louis XV, son fils|Louis XVI, son petit-fils|Philippe d'Orléans, son frère
+hist3|Qui était Louis XV pour Louis XIV ?|Son arrière-petit-fils|Son fils|Son petit-fils|Son neveu
 hist3|En quelle année les femmes ont-elles pu ouvrir un compte bancaire seules en France ?|1965|1945|1981|1920
 hist3|Quel pharaon a fait construire la plus grande pyramide de Gizeh ?|Khéops|Ramsès II|Toutânkhamon|Khéphren
 sci1|Quel est l'état de l'eau à 120 °C, à l'air libre ?|Gazeux|Solide|Liquide|Gélatineux
@@ -446,7 +445,6 @@ lit2|Quel est le vrai nom de Molière ?|Jean-Baptiste Poquelin|François-Marie A
 lit3|Quel est le vrai nom de Voltaire ?|François-Marie Arouet|Jean-Baptiste Poquelin|Henri Beyle|Romain Kacew
 lit3|Quel auteur a gagné deux fois le Goncourt, grâce à un pseudonyme ?|Romain Gary|Boris Vian|Albert Camus|André Malraux
 sport1|Dans quel sport marque-t-on des paniers ?|Le basket|Le handball|Le volley|Le tennis
-sport1|Combien d'anneaux y a-t-il sur le drapeau olympique ?|Cinq|Quatre|Six|Sept
 sport2|Dans quel sport frappe-t-on une petite balle dure avec une crosse, sur l'herbe ?|Le hockey|Le cricket|Le polo|Le baseball
 sport2|Quelle est la durée d'un match de handball ?|60 minutes|80 minutes|90 minutes|40 minutes
 sport3|Combien de joueurs a une équipe de water-polo dans l'eau ?|Sept|Cinq|Neuf|Onze
@@ -473,14 +471,10 @@ disney2|Comment s'appelle le chat de Cendrillon ?|Lucifer|Berlioz|Figaro|Duchess
 disney2|Quel animal est Pumbaa ?|Un phacochère|Un suricate|Un hippopotame|Un rhinocéros
 disney3|Dans quel film Disney voit-on le bandit Flynn Rider ?|« Raiponce »|« Robin des Bois »|« Aladdin »|« Hercule »
 disney3|Comment s'appelle le tigre de Jasmine ?|Rajah|Shere Khan|Tigrou|Sahara
-corps2|Quel organe se trouve dans la boîte crânienne ?|Le cerveau|Le foie|La rate|Le pancréas
-corps3|Combien de litres de sang a un adulte, environ ?|Cinq litres|Deux litres|Dix litres|Quinze litres
-espace1|Quelle planète habite-t-on ?|La Terre|Mars|Vénus|Saturne
-espace2|Combien de temps met la lumière du Soleil pour nous parvenir ?|Environ 8 minutes|8 secondes|1 heure|1 jour
 espace2|Quelle mission a posé les premiers hommes sur la Lune ?|Apollo 11|Apollo 13|Gemini 4|Spoutnik 1
 espace3|Quel est le plus grand satellite du système solaire ?|Ganymède|La Lune|Titan|Europe
-lang1|Quel est le féminin de « cheval » ?|Jument|Chevalle|Poulain|Ânesse
-lang2|Combien font « quatre-vingt-dix » en Belgique, en un mot ?|Nonante|Huitante|Septante|Octante
+lang1|Comment appelle-t-on la femelle du cheval ?|La jument|La chevalle|La pouliche|L'ânesse
+lang2|Comment dit-on « quatre-vingt-dix » en Belgique ?|Nonante|Huitante|Septante|Octante
 lang2|Que veut dire « avoir le cafard » ?|Être triste|Avoir faim|Être malin|Avoir peur
 lang3|Quel est le sens de « ipso facto » ?|Par le fait même|À la fin|Par cœur|Contre la loi
 lang3|Quel mot est un oxymore dans « Le Cid » : « cette obscure... » ?|Clarté|Nuit|Lune|Lumière
@@ -505,11 +499,11 @@ region2|Quelle île se trouve en face de La Rochelle, avec des ânes en culotte 
 region2|Quelle ville est la capitale du champagne avec Reims ?|Épernay|Troyes|Beaune|Colmar
 region3|Dans quel département se trouve le Mont-Saint-Michel ?|La Manche|L'Ille-et-Vilaine|Le Calvados|Les Côtes-d'Armor
 region3|Quel est le plus haut sommet du Massif central ?|Le puy de Sancy|Le puy de Dôme|Le plomb du Cantal|Le mont Lozère
-nostal3|Quel jeu télé avait pour héros virtuel un petit homme moustachu dirigé au téléphone ?|« Hugo Délire »|« Le Bigdil »|« Motus »|« Télévisator 2 »
+nostal3|Quel jeu télé avait pour héros un petit troll virtuel, dirigé avec les touches du téléphone ?|« Hugo Délire »|« Le Bigdil »|« Motus »|« Télévisator 2 »
 quot1|Combien de fois par jour conseille-t-on de se laver les dents ?|Deux|Une|Quatre|Cinq
 quot2|Quel jour le facteur ne passe-t-il pas en France ?|Le dimanche|Le mardi|Le jeudi|Le samedi
 quot3|Quelle est la durée légale du travail par semaine en France ?|35 heures|39 heures|40 heures|32 heures
-monde1|Avec quoi mange-t-on traditionnellement en Chine ?|Des baguettes|Une fourchette|Les pieds|Une louche
+monde1|Avec quoi mange-t-on traditionnellement en Chine ?|Des baguettes|Une fourchette|Les doigts|Un couteau
 monde2|Quel geste veut dire « oui » en Bulgarie, à l'inverse de chez nous ?|Secouer la tête de gauche à droite|Lever le pouce|Cligner des yeux|Baisser les mains
 monde3|Quel pays fête son Nouvel An en s'aspergeant d'eau en avril ?|La Thaïlande|Le Japon|La Corée|Les Philippines
 fete1|Quel jour ouvre-t-on la dernière case du calendrier de l'Avent ?|Le 24 décembre|Le 25 décembre|Le 31 décembre|Le 6 janvier
@@ -524,7 +518,6 @@ swars3|Quelle couleur a le sabre de Mace Windu ?|Violet|Vert|Bleu|Jaune
 swars3|Qui a tué Qui-Gon Jinn ?|Dark Maul|Dooku|Grievous|Boba Fett
 swars2|Quel âge a Yoda à sa mort ?|900 ans|100 ans|500 ans|2 000 ans
 swars3|Quel cinéaste a réalisé « Le Réveil de la Force » ?|J. J. Abrams|George Lucas|Steven Spielberg|Ridley Scott
-swars1|De quelle taille est Yoda ?|Tout petit|Géant|Comme un adulte|Il n'a pas de corps
 heros1|Quel héros grimpe aux murs ?|Spider-Man|Superman|Thor|Hulk
 heros2|Comment s'appelle la petite amie de Superman ?|Lois Lane|Mary Jane|Pepper Potts|Selina Kyle
 heros2|Quel scientifique devient Hulk ?|Bruce Banner|Bruce Wayne|Reed Richards|Peter Quill
@@ -544,7 +537,7 @@ fanta2|Que désire Gollum plus que tout ?|L'Anneau|Une couronne|Une épée|Du po
 fanta3|Dans quel pays a-t-on tourné « Le Seigneur des anneaux » ?|La Nouvelle-Zélande|L'Irlande|L'Islande|Le Canada
 fanta2|Combien d'enfants Pevensie entrent à Narnia ?|Quatre|Deux|Trois|Six
 fanta3|Quel animal est Norbert, élevé par Hagrid ?|Un dragon|Un hippogriffe|Une araignée|Un loup
-fanta2|Quel joueur attrape le Vif d'or au quidditch ?|L'attrapeur|Le batteur|Le gardien|Le poursuiveur
+fanta2|Au quidditch, quel poste occupe Harry Potter ?|L'attrapeur|Le batteur|Le gardien|Le poursuiveur
 fanta3|Quel roi est caché sous le nom de Grands-Pas ?|Aragorn|Boromir|Legolas|Théoden
 fanta2|Quelle créature est Dobby ?|Un elfe de maison|Un gobelin|Un nain|Un fantôme
 foot1|Combien de points rapporte une victoire en championnat ?|3|1|2|4
@@ -552,16 +545,14 @@ foot2|Quel pays a accueilli la Coupe du monde 2022 ?|Le Qatar|La Russie|Le Brés
 foot2|Quel club français a gagné sept titres de champion à la suite dans les années 2000 ?|Lyon|Paris|Marseille|Bordeaux
 foot2|Dans quel pays joue le Bayern ?|L'Allemagne|L'Autriche|La Suisse|Les Pays-Bas
 foot3|Quel gardien a reçu le Ballon d'or en 1963 ?|Lev Yachine|Gianluigi Buffon|Dino Zoff|Gordon Banks
-foot2|Que se passe-t-il après deux cartons jaunes ?|Un carton rouge|Un penalty|Un corner|Une amende
+foot2|Que reçoit un joueur averti deux fois dans le même match ?|Un carton rouge|Un penalty|Un corner|Une amende
 foot3|Quel club Michel Platini a-t-il rejoint en Italie en 1982 ?|La Juventus|Le Milan|Naples|La Roma
 celeb2|Quelle actrice a joué dans « Pretty Woman » ?|Julia Roberts|Sandra Bullock|Meg Ryan|Demi Moore
 celeb2|Quel acteur a été gouverneur de Californie ?|Arnold Schwarzenegger|Sylvester Stallone|Bruce Willis|Clint Eastwood
 celeb2|Dans quelle ville trouve-t-on des étoiles de stars sur le trottoir ?|Los Angeles|Las Vegas|New York|Miami
 celeb2|Où voit-on des statues de cire de vedettes à Paris ?|Au musée Grévin|Au musée d'Orsay|Au Palais de Tokyo|Au musée Rodin
 celeb2|De quel pays vient l'actrice Penélope Cruz ?|L'Espagne|Le Mexique|L'Italie|L'Argentine
-celeb2|Quel acteur français est le papa de Julie Depardieu ?|Gérard|Guillaume|Jean|Philippe
 celeb2|Quel est le prénom de Mme Macron ?|Brigitte|Bernadette|Carla|Cécilia
-celeb3|Quel tapis monte-t-on à Cannes ?|Le tapis rouge|Le tapis bleu|Le tapis volant|Le tapis d'or
 auto1|Que signifie un panneau rond barré rouge et blanc à l'horizontale ?|Sens interdit|Stationnement libre|Priorité|Parking
 auto2|Quelle marque fabrique la Mustang ?|Ford|Chevrolet|Dodge|Ferrari
 auto2|Quelle marque fabrique la 911 ?|Porsche|Audi|BMW|Jaguar
@@ -599,8 +590,6 @@ voyage3|Dans quel pays se trouve Zanzibar ?|La Tanzanie|Le Kenya|Madagascar|Le M
 voyage2|Quel château a inspiré Walt Disney en Bavière ?|Neuschwanstein|Chambord|Windsor|Versailles
 voyage2|Quel opéra a des toits en forme de voiles ?|Celui de Sydney|Celui de Milan|Celui de Vienne|Celui d'Oslo
 voyage3|Quelle ville du Mexique est célèbre pour ses plages et ses fêtes d'étudiants ?|Cancún|Guadalajara|Puebla|Monterrey
-voyage2|Quel est le pays le plus visité du monde ?|La France|L'Espagne|Les États-Unis|L'Italie
-voyage2|Quelle compagnie est française ?|Air France|Lufthansa|Emirates|KLM
 amour1|Quel jour est la Saint-Valentin ?|Le 14 février|Le 1er mars|Le 14 mars|Le 1er février
 amour2|Quelles noces fête-t-on après un an de mariage ?|De coton|De bois|De cuir|De diamant
 amour2|Quelles noces fête-t-on après 60 ans ?|De diamant|De perle|D'or|De coton
@@ -616,7 +605,7 @@ tele2|De quelle couleur sont les deux équipes au début de Koh-Lanta, le plus s
 tele2|Quelle chaîne diffuse « The Voice » en France ?|TF1|France 2|M6|Canal+
 tele2|Quelle chaîne diffuse « Top Chef » ?|M6|TF1|France 3|Arte
 tele2|Quel animal était la vedette de « Flipper » ?|Un dauphin|Un phoque|Un requin|Une otarie
-tele3|Quel animateur a créé « Intervilles » avec Léon Zitrone ?|Guy Lux|Jacques Martin|Michel Drucker|Pierre Tchernia
+tele3|Quel animateur présentait « Intervilles » avec Léon Zitrone ?|Guy Lux|Jacques Martin|Michel Drucker|Pierre Tchernia
 tele2|Quel animateur présentait « L'École des fans » ?|Jacques Martin|Philippe Bouvard|Patrick Sabatier|Pascal Sevran
 tele2|Dans quel jeu redoute-t-on la case « Banqueroute » ?|La Roue de la fortune|Une famille en or|Motus|Pyramide
 tele2|Dans quel jeu estimait-on combien coûtent les objets ?|Le Juste Prix|Le Bigdil|Burger Quiz|Le Maillon faible
@@ -624,7 +613,7 @@ tele2|Qui a créé et présenté « Burger Quiz » ?|Alain Chabat|Arthur|Dominiq
 tele2|Quel extraterrestre accompagnait Vincent Lagaf' dans « Le Bigdil » ?|Bill|Alf|E.T.|Roger
 rire2|Qui joue François Pignon dans « Le Dîner de cons » ?|Jacques Villeret|Thierry Lhermitte|Daniel Prévost|Francis Huster
 rire2|Quel acteur joue Jacquouille dans « Les Visiteurs » ?|Christian Clavier|Jean Reno|Gérard Jugnot|Michel Blanc
-rire2|Quel humoriste a pour prénom Gad ?|Elmaleh|Semoun|Debbouze|Boon
+rire2|Quel est le nom de l'humoriste prénommé Gad ?|Elmaleh|Semoun|Debbouze|Boon
 rire2|Quel personnage de Louis de Funès est gendarme ?|Cruchot|Pivert|Rabbi Jacob|Septime
 rire2|Quel duo comique avait un maigre et un gros, en noir et blanc ?|Laurel et Hardy|Omar et Fred|Éric et Ramzy|Chevallier et Laspalès
 rire2|Quelle série se passe devant un distributeur, dans une entreprise ?|Caméra Café|Kaamelott|Scènes de ménages|Bref

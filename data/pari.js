@@ -26,7 +26,7 @@ zik|Les Beatles|Quel est le premier album studio des Beatles ?|Please Please Me|
 zik|La chanson française|Qui chante « La Bohème » ?|Charles Aznavour|Jacques Brel|Georges Brassens|Yves Montand
 zik|La musique classique|Qui a composé « Le Lac des cygnes » ?|Tchaïkovski|Prokofiev|Stravinsky|Rachmaninov
 zik|L'électro française|Quel DJ français a produit « I Gotta Feeling » pour les Black Eyed Peas ?|David Guetta|Martin Solveig|Bob Sinclar|DJ Snake
-art|Les impressionnistes|Quel tableau a donné son nom à l'impressionnisme ?|Impression, soleil levant|Le Déjeuner sur l'herbe|Bal du moulin de la Galette|Les Coquelicots
+art|Les impressionnistes|Quel tableau de Monet, moqué par un critique en 1874, a donné son nom à tout un mouvement ?|Impression, soleil levant|Les Coquelicots|La Pie|Femme à l'ombrelle
 art|Les couleurs|À quel artiste associe-t-on un bleu déposé sous son nom ?|Yves Klein|Pierre Soulages|Henri Matisse|Marc Chagall
 art|L'architecture|Dans quelle ville se trouve le musée Guggenheim de Frank Gehry ?|Bilbao|Barcelone|Berlin|Boston
 lit|Le prix Goncourt|Quel écrivain l'a reçu deux fois, dont une sous pseudonyme ?|Romain Gary|Marcel Proust|André Malraux|Michel Houellebecq
@@ -75,7 +75,7 @@ monde|Les monnaies|Quelle est la monnaie du Maroc ?|Le dirham|Le dinar|La livre|
 fete|Les fêtes du monde|De quel pays saint Patrick est-il le patron ?|L'Irlande|L'Écosse|La Norvège|Le Canada
 nostal|La télé d'autrefois|Qui présentait « Apostrophes » ?|Bernard Pivot|Michel Drucker|Guy Lux|Léon Zitrone
 nostal|Les yéyés|Qui chantait « Tous les garçons et les filles » ?|Françoise Hardy|Sylvie Vartan|Sheila|France Gall
-zik|La K-pop|Dans quelle langue sont chantés la plupart des tubes de K-pop ?|Le coréen|Le japonais|Le mandarin|Le thaï
+zik|La K-pop|Quel groupe chante « Dynamite » ?|BTS|BLACKPINK|Stray Kids|SEVENTEEN
 zik|La musique classique|Qui a composé « Les Quatre Saisons » ?|Vivaldi|Mozart|Chopin|Verdi
 tech|Les réseaux sociaux|Que veut dire « DM » ?|Message privé (direct message)|Données mobiles|Deuxième mention|Date maximum
 sport|Le sport féminin|Dans quel sport les Françaises ont-elles été championnes olympiques à Tokyo ?|Le handball|Le football|Le volley|Le rugby à XV
@@ -124,7 +124,7 @@ sport|Le tennis|Quel tournoi du Grand Chelem se joue sur gazon ?|Wimbledon|Rolan
 sport|Les Jeux olympiques|Quelle ville a accueilli les Jeux d'été 2000 ?|Sydney|Atlanta|Athènes|Pékin
 sport|Le Tour de France|Quel Australien a gagné le Tour en 2011 ?|Cadel Evans|Andy Schleck|Alberto Contador|Chris Froome
 sport|Les surnoms de sportifs|Quel boxeur était surnommé « The Greatest » ?|Mohamed Ali|Mike Tyson|Joe Frazier|George Foreman
-food|Les fromages|Dans quel département se trouve la ville du brie de Meaux ?|La Seine-et-Marne|Le Calvados|Le Jura|La Marne
+food|Les fromages|Dans quel département se trouve Meaux, la ville du brie ?|La Seine-et-Marne|Le Calvados|Le Jura|La Marne
 food|Les épices|Avec quoi fait-on le paprika ?|Du piment doux|De la tomate|Du safran|De la betterave
 food|Les vins|Quel cépage blanc est le plus cultivé en Bourgogne ?|Le chardonnay|Le merlot|Le riesling|Le muscat
 food|Les desserts|Quel dessert a été créé pour une danseuse russe, en meringue et en fruits ?|La pavlova|Le Paris-Brest|L'opéra|Le financier

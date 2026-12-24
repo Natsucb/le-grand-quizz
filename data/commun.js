@@ -137,7 +137,7 @@ espace|Mars;Vénus;Saturne;Uranus|Des planètes|des dieux romains|
 fete|Sapin;Bûche;Crèche;Guirlande|Noël||
 fete|Masque;Confetti;Char;Serpentin|Le carnaval|la fête|
 swars|Yoda;Luke;Obi-Wan;Mace Windu|Des Jedi|« Star Wars »|
-heros|Cyclope;Wolverine;Tornade;Magneto|Les X-Men|des personnages de Marvel|
+heros|Cyclope;Wolverine;Tornade;Magneto|Des personnages des « X-Men »|Marvel;des mutants;des super-héros|
 heros|Joker;Pingouin;Bane;L'Homme-Mystère|Des ennemis de Batman|des méchants|
 fanta|Gryffondor;Serpentard;Serdaigle;Poufsouffle|Les maisons de Poudlard|« Harry Potter »|
 fanta|Elfe;Nain;Orque;Hobbit|Des peuples du « Seigneur des anneaux »|des créatures fantastiques|

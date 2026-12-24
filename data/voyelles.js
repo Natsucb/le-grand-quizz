@@ -118,7 +118,6 @@ hist|Jules César|Un personnage
 nat|Rouge-gorge|Un oiseau
 nat|Coquelicot|Une fleur
 sport|Saut à la perche|Un sport
-sport|Natation synchronisée|Un sport
 sport|Roland-Garros|Un tournoi
 sport|Antoine Dupont|Un sportif
 foot|Olympique de Marseille|Un club

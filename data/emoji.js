@@ -137,11 +137,11 @@ cine|👮‍♂️🏖️🇫🇷🌞|Le Gendarme de Saint-Tropez|Film
 cine|👗🎀💖🏠|Barbie|Film
 cine|🎭🎶👻🏛️🌹|Le Fantôme de l'Opéra|Film
 cine|🧙‍♀️💚🧹👠|Wicked|Film
-cine|👳‍♂️❓💰🏆|Slumdog Millionaire|Film
+cine|🇮🇳❓💰🏆|Slumdog Millionaire|Film
 cine|🏠🏚️🇰🇷🍑🪨|Parasite|Film
 serie|⚔️Ⓩ🐎🌙|Zorro|Série
 serie|🏠🌾👨‍👩‍👧‍👧🐴|La Petite Maison dans la prairie|Série
-disney|🎎🐉⚔️🇨🇳|Mulan|Film
+disney|👧🐉⚔️🇨🇳|Mulan|Film
 disney|🏠🦋🇨🇴🕯️|Encanto|Film
 zik|🌊🎻🇫🇷|La Mer|Chanson
 zik|🦅⚫|L'Aigle noir|Chanson
@@ -228,14 +228,14 @@ zik|🔴🔥🌶️🎸|Red Hot Chili Peppers|Groupe
 lang|🐔🥶|Avoir la chair de poule|Expression
 lang|🐺🍽️|Avoir une faim de loup|Expression
 lang|🏃‍♂️🐇🐇|Courir deux lièvres à la fois|Expression
-lang|🔪💧|Un coup d'épée dans l'eau|Expression
+lang|🗡️💧|Un coup d'épée dans l'eau|Expression
 lang|🫒🔥|Mettre de l'huile sur le feu|Expression
-lang|👨‍🍳🥗😜|Raconter des salades|Expression
+lang|🗣️🥗🥗|Raconter des salades|Expression
 lang|🐜🐜🦵|Avoir des fourmis dans les jambes|Expression
 lang|🦷📏|Avoir les dents longues|Expression
 lang|🕷️🏠|Avoir une araignée au plafond|Expression
 lang|🧠❄️|Garder la tête froide|Expression
-lang|🐂🌽|Prendre le taureau par les cornes|Expression
+lang|🤲🐂📯|Prendre le taureau par les cornes|Expression
 lang|🍐✂️🍐|Couper la poire en deux|Expression
 lang|🐒💰|Payer en monnaie de singe|Expression
 lang|🌙🪝⭐|Décrocher la lune|Expression

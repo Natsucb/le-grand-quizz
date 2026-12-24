@@ -115,7 +115,7 @@ region|Combien de ponts franchissent la Seine à Paris ?|37|ponts|Passerelles co
 hist|À quel âge Louis XIV est-il devenu roi ?|4|ans|Quatre ans et huit mois.
 hist|Quel âge avait Napoléon à sa mort ?|51|ans
 hist|Combien de jours a duré la Commune de Paris ?|72|jours
-hist|Combien de temps a duré le règne d'Élisabeth II ?|70|ans
+hist|Combien d'années a duré le règne d'Élisabeth II ?|70|ans
 sci|Combien de degrés fait un tour complet ?|360|degrés
 sci|Quelle est la température la plus basse possible, en degrés Celsius sous zéro ?|273|degrés sous zéro|Le zéro absolu : −273,15 °C.
 sci|Combien de kilomètres parcourt la lumière en une seconde, à peu près ?|300000|kilomètres
@@ -129,7 +129,7 @@ corps|Combien de dents a un adulte, dents de sagesse comprises ?|32|dents
 corps|Combien de vertèbres compte la colonne d'un enfant, avant qu'elles se soudent ?|33|vertèbres
 corps|Combien de mètres mesure l'intestin grêle, environ ?|6|mètres
 corps|Combien d'os y a-t-il dans une main, poignet compris ?|27|os
-corps|Quelle taille mesurait l'homme le plus grand de l'histoire, Robert Wadlow ?|272|centimètres
+corps|Combien mesurait l'homme le plus grand de l'histoire, Robert Wadlow ?|272|centimètres
 cine|Combien de films officiels « Star Wars » racontent la saga principale des Skywalker ?|9|films
 cine|Combien d'Oscars a reçus Walt Disney dans sa vie, en comptant les prix d'honneur ?|26|Oscars|C'est le record.
 serie|Combien de saisons compte « Stranger Things » ?|5|saisons
@@ -139,7 +139,7 @@ zik|Combien de cordes a une harpe de concert ?|47|cordes
 lit|En quelle année est paru « Le Petit Prince » ?|1943||À New York d'abord.
 lit|Combien de travaux doit accomplir Hercule ?|12|travaux
 lit|En combien de jours Phileas Fogg doit-il faire le tour du monde ?|80|jours
-sport|Combien de kilomètres fait exactement un marathon, arrondi au plus proche ?|42|kilomètres|42,195 km.
+sport|Combien de kilomètres fait un marathon, sans les décimales ?|42|kilomètres|42,195 km.
 sport|Combien de buts Just Fontaine a-t-il marqués à la Coupe du monde 1958 ?|13|buts
 sport|Combien de médailles d'or a gagnées Michael Phelps aux Jeux olympiques ?|23|médailles
 sport|Combien de fois Rafael Nadal a-t-il gagné Roland-Garros ?|14|fois
@@ -150,7 +150,7 @@ sport|Quel est le record du monde du 100 mètres hommes, en centièmes de second
 food|Combien de calories contient une banane moyenne, environ ?|90|calories
 food|Combien de grammes de sel par jour recommande au maximum l'OMS ?|5|grammes
 food|Combien de litres de lait faut-il pour faire un kilo d'emmental, environ ?|12|litres
-food|Combien de raisin faut-il pour une bouteille de vin, en grammes, environ ?|1000|grammes|Entre un kilo et 1,3 kilo.
+food|Combien de grammes de raisin faut-il pour une bouteille de vin, environ ?|1000|grammes|Entre un kilo et 1,3 kilo.
 jv|Combien de Pokémon comptait la première génération ?|151|Pokémon
 jv|Combien de joueurs s'affrontent dans une partie classique de Fortnite Battle Royale ?|100|joueurs
 espace|Combien de lunes a Mars ?|2|lunes|Phobos et Déimos.

@@ -25,7 +25,7 @@ corps|Qu'est-ce qui pousse le plus vite ?|Les cheveux|Les ongles|Environ 1 cm pa
 corps|Où y a-t-il le plus d'os ?|Dans une main|Dans un pied|27 contre 26.
 food|Quel aliment est le plus calorique, à poids égal ?|Le beurre de cacahuète|Le miel|Environ 600 kcal contre 300 pour 100 g.
 food|Lequel contient le plus de vitamine C, à poids égal ?|Le poivron rouge|L'orange|Deux à trois fois plus.
-food|Quelle boisson contient le plus de caféine, par tasse ?|Une tasse de café filtre|Un expresso|La tasse est plus grande : l'expresso est seulement plus concentré.
+food|Qu'est-ce qui contient le plus de caféine en tout ?|Une tasse de café filtre|Un petit expresso|La tasse est plus grande : l'expresso est seulement plus concentré.
 food|Quel piment est le plus fort ?|Le habanero|Le jalapeño|Des dizaines de fois plus fort.
 cine|Quel film de science-fiction est sorti en premier ?|Alien|E.T.|1979 contre 1982.
 cine|Quel film dure le plus longtemps ?|Titanic|Avatar|3 h 14 contre 2 h 42.

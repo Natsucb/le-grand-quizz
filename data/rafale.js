@@ -52,7 +52,6 @@ Prénom de Picasso ?|Pablo
 Prénom de Beethoven ?|Ludwig
 Prénom de Schwarzenegger ?|Arnold
 Nom du chien d'Obélix ?|Idéfix
-Nom du chat des Schtroumpfs ?|Azraël
 Nom du cheval de Lucky Luke ?|Jolly Jumper
 Meilleur ami de Bob l'éponge ?|Patrick
 Meilleur ami de Shrek ?|L'âne
@@ -151,7 +150,7 @@ Os de la cuisse ?|Le fémur
 Organe qui fabrique l'urine ?|Le rein
 Dents pointues des vampires ?|Les canines
 Saison où tombent les feuilles ?|L'automne
-Premier mois de l'été ?|Juin
+Mois où commence l'été ?|Juin
 Dernier mois de l'année ?|Décembre
 Signe astrologique avec une crinière ?|Lion
 Signe astrologique avec des pinces et un dard ?|Scorpion
@@ -351,7 +350,6 @@ Pays dont la capitale est Niamey ?|Le Niger
 Pays dont la capitale est Ouagadougou ?|Le Burkina Faso
 Pays dont la capitale est Kinshasa ?|La République démocratique du Congo
 Pays dont la capitale est Amman ?|La Jordanie
-Pays dont la capitale est Singapour ?|Singapour
 Pays dont la capitale est Minsk ?|La Biélorussie
 Pays dont la capitale est Tbilissi ?|La Géorgie
 Pays dont la capitale est Erevan ?|L'Arménie
@@ -533,7 +531,6 @@ Région de la choucroute ?|L'Alsace
 Région des crêpes ?|La Bretagne
 Région du camembert ?|La Normandie
 Région de la fondue française ?|La Savoie
-Région du bœuf bourguignon ?|La Bourgogne
 8 × 8 ?|64
 6 × 8 ?|48
 5 × 15 ?|75
@@ -692,10 +689,9 @@ Animal du bocal, gagné à la fête foraine ?|Le poisson rouge
 Espèce de Nemo ?|Le poisson-clown
 Poisson fumé des fêtes ?|Le saumon
 Poisson de la brandade ?|La morue
-Carré blanc et croustillant des cantines ?|Le poisson pané
+Plat du vendredi à la cantine, doré et croustillant ?|Le poisson pané
 Fruit du pommier ?|La pomme
 Fruit du palmier-dattier ?|La datte
-Fruit du châtaignier ?|La châtaigne
 Fruit de l'olivier ?|L'olive
 Fruit du pin ?|La pomme de pin
 Fruit poilu à chair verte ?|Le kiwi
@@ -734,20 +730,19 @@ Alcool de l'Irish coffee ?|Le whisky
 Alcool anisé de Marseille ?|Le pastis
 Alcool de la Russie ?|La vodka
 Alcool à bulles français ?|Le champagne
-Alcool du gin tonic ?|Le gin
 Fromage de la salade grecque ?|La feta
 Fromage râpé sur les pâtes ?|Le parmesan (ou l'emmental)
 Fromage orange du Nord, tout rond ?|La mimolette
-Fromage que l'on racle avec des patates ?|La raclette
+Fromage fondu servi avec patates et charcuterie ?|La raclette
 Gâteau aux marrons et chantilly ?|Le Mont-Blanc
 Gâteau de l'Épiphanie ?|La galette des rois
 Gâteau en forme de petite coquille, chez Proust ?|La madeleine
 Gâteau alsacien en couronne ?|Le kouglof
-Gâteau au café en forme de double chou ?|La religieuse
+Pâtisserie faite de deux choux, un petit sur un gros ?|La religieuse
 Gâteau de mariage en choux ?|La pièce montée (croquembouche)
 Gâteau long fourré au chocolat, qui porte un nom d'orage ?|L'éclair
-Pâtisserie feuilletée, crème et glaçage marbré ?|Le mille-feuille
-Gâteau bordelais cannelé ?|Le canelé
+Pâtisserie à étages, crème et glaçage marbré ?|Le mille-feuille
+Petit gâteau bordelais au rhum et à la vanille ?|Le canelé
 Biscuit rond noir et blanc à tremper dans le lait ?|L'Oreo
 Pâtes en forme de petits tubes ?|Les penne (ou macaronis)
 Pâtes en plaques ?|Les lasagnes
@@ -1011,7 +1006,7 @@ Prénom de Bezos ?|Jeff
 Prénom de Gates ?|Bill
 Prénom de Lagerfeld ?|Karl
 Prénom de Dior ?|Christian
-Prénom de Chanel, le surnom ?|Coco
+Surnom de Gabrielle Chanel ?|Coco
 Prénom de Saint Laurent ?|Yves
 Prénom de Lignac ?|Cyril
 Prénom de Bocuse ?|Paul
@@ -1030,12 +1025,12 @@ Nom de famille de Hermione ?|Granger
 Nom de famille de Ron, l'ami de Harry ?|Weasley
 Nom de famille de Katniss, dans « Hunger Games » ?|Everdeen
 Nom de famille de Forrest ?|Gump
-Nom de famille de Fred, mari de Wilma, à l'âge de pierre ?|Pierrafeu
+Nom de famille de Fred et Wilma, en dessin animé ?|Pierrafeu
 Nom de famille d'Indiana, l'archéologue ?|Jones
 Prénom du capitaine Sparrow ?|Jack
 Prénom de l'héroïne de « Titanic » ?|Rose
 Prénom du héros de « Titanic » ?|Jack
-Prénom de l'héroïne de « Dirty Dancing » ?|Bébé
+Surnom de l'héroïne de « Dirty Dancing » ?|Bébé
 Prénom de la sirène rousse de Disney ?|Ariel
 Prénom de la Belle au bois dormant ?|Aurore
 Prénom de la princesse aux cheveux très longs ?|Raiponce
@@ -1044,10 +1039,10 @@ Prénom du ranger de l'espace de « Toy Story » ?|Buzz (l'Éclair)
 Prénom du rat cuisinier ?|Rémy
 Prénom du robot amoureux d'Ève ?|WALL-E
 Prénom du faon de Disney ?|Bambi
-Prénom de l'ours de « Le Livre de la jungle » ?|Baloo
-Prénom de la panthère de « Le Livre de la jungle » ?|Bagheera
-Prénom du serpent de « Le Livre de la jungle » ?|Kaa
-Prénom de l'enfant de « Le Livre de la jungle » ?|Mowgli
+Nom de l'ours du « Livre de la jungle » ?|Baloo
+Nom de la panthère du « Livre de la jungle » ?|Bagheera
+Nom du serpent du « Livre de la jungle » ?|Kaa
+Nom de l'enfant du « Livre de la jungle » ?|Mowgli
 Prénom de l'âne de Winnie l'ourson ?|Bourriquet
 Nom du dragon de « Dragons » ?|Krokmou
 Nom du chien de Mickey ?|Pluto
@@ -1058,7 +1053,7 @@ Nom du chien blanc de Charlie Brown ?|Snoopy
 Nom du chien de Wallace ?|Gromit
 Nom du chat de Gargamel ?|Azraël
 Nom du chat de Kiki la petite sorcière ?|Jiji
-Nom du chat de Titi ?|Grosminet (ou Sylvestre)
+Nom du chat qui veut manger Titi ?|Grosminet (ou Sylvestre)
 Nom du singe d'Aladdin ?|Abu
 Nom du cheval ailé d'Hercule ?|Pégase
 Nom du cheval de Zorro ?|Tornado
@@ -1086,13 +1081,13 @@ Nom de l'homme qui se change en bête à la pleine lune ?|Le loup-garou
 Nom du monstre des neiges de l'Himalaya ?|Le yéti
 Nom du gorille géant sur l'Empire State Building ?|King Kong
 Nom du lézard géant qui détruit Tokyo ?|Godzilla
-Dieu grec des dieux ?|Zeus
+Roi des dieux grecs ?|Zeus
 Dieu grec des Enfers ?|Hadès
 Dieu grec du vin ?|Dionysos
 Dieu grec messager ?|Hermès
 Dieu romain du vin ?|Bacchus
 Dieu romain de l'amour ?|Cupidon
-Dieu romain des dieux ?|Jupiter
+Roi des dieux romains ?|Jupiter
 Dieu romain messager ?|Mercure
 Dieu nordique borgne, père de Thor ?|Odin
 Dieu égyptien du soleil ?|Râ
@@ -1213,13 +1208,12 @@ Sport du Tour d'Italie, le Giro ?|Le cyclisme
 Sport du Ballon d'or ?|Le football
 Sport de la Ryder Cup ?|Le golf
 Sport de la Coupe Davis ?|Le tennis
-Sport des sumotoris ?|Le sumo
 Sport où l'on fait un « birdie » ?|Le golf
 Sport où l'on crie « touché » avec un fleuret ?|L'escrime
 Sport avec un cochonnet ?|La pétanque
 Sport avec un palet et des patins ?|Le hockey sur glace
 Sport avec des gants et un ring ?|La boxe
-Sport avec un arc ?|Le tir à l'arc
+Sport de Robin des Bois ?|Le tir à l'arc
 Sport avec un kimono et des ippons ?|Le judo
 Sport avec un ballon ovale ?|Le rugby
 Sport à cheval avec des maillets ?|Le polo
@@ -1247,7 +1241,7 @@ Surnom des joueurs de l'équipe de France de foot ?|Les Bleus
 Surnom des rugbymen néo-zélandais ?|Les All Blacks
 Surnom des rugbymen sud-africains ?|Les Springboks
 Surnom des rugbymen australiens ?|Les Wallabies
-Surnom des handballeurs français champions du monde 2017 ?|Les Experts
+Surnom des handballeurs français champions olympiques en 2008 et 2012 ?|Les Experts
 Surnom du foot brésilien, « la … » ?|La Seleção
 Club de foot du Vélodrome ?|L'OM
 Club de foot du Parc des Princes ?|Le PSG
@@ -1484,7 +1478,7 @@ Appareil pour peser ?|La balance
 Instrument pour mesurer les angles ?|Le rapporteur
 Instrument pour tracer un cercle ?|Le compas
 Os du bras, du coude à l'épaule ?|L'humérus
-Os devant la gorge, entre l'épaule et le cou ?|La clavicule
+Os fin entre l'épaule et le haut du torse ?|La clavicule
 Os de la tête ?|Le crâne
 Os qui protègent les poumons ?|Les côtes
 Os tout en bas de la colonne ?|Le coccyx
@@ -1569,9 +1563,9 @@ Marque du poulet du colonel ?|KFC
 Marque du café à la sirène ?|Starbucks
 Marque de la boisson qui donne des ailes ?|Red Bull
 Marque de l'orange à secouer ?|Orangina
-Fromage en portions à la vache hilare et rouge ?|La Vache qui rit
+Fromage fondu en portions, avec un animal à boucles d'oreilles ?|La Vache qui rit
 Marque du chocolat triangulaire suisse ?|Toblerone
-Marque de la barre « avoir un break » ?|KitKat
+Marque de la barre « Have a break » ?|KitKat
 Marque des bonbons au petit ours d'or ?|Haribo
 Marque des sucettes au logo de Dalí ?|Chupa Chups
 Marque de l'eau en bouteille au nom d'une ville du lac Léman ?|Evian
@@ -1662,9 +1656,9 @@ Ministre de l'école gratuite et obligatoire ?|Jules Ferry
 Résistant panthéonisé avec le discours de Malraux ?|Jean Moulin
 Adolescente juive au journal célèbre ?|Anne Frank
 Bandit anglais qui volait aux riches ?|Robin des Bois
-Bandit français à la Citroën, traqué par les brigades en 1912 ?|Bonnot
+Bandit français dont la bande volait en auto, tué en 1912 ?|Bonnot
 Pharaon au masque d'or, trouvé en 1922 ?|Toutânkhamon
-Pirate à la barbe de couleur sombre ?|Barbe-Noire
+Pirate anglais qui allumait des mèches dans sa barbe ?|Barbe-Noire
 Fête du 25 décembre ?|Noël
 Fête du 14 juillet ?|La fête nationale
 Fête du 31 octobre ?|Halloween
@@ -1672,7 +1666,7 @@ Fête du 11 novembre ?|L'armistice
 Fête du 8 mai ?|La victoire de 1945
 Fête des crêpes ?|La Chandeleur
 Fête du poisson dans le dos ?|Le 1er avril
-Fête mexicaine des morts aux crânes en sucre ?|Le Jour des morts
+Fête mexicaine aux crânes en sucre ?|Le Jour des morts
 Fête juive aux neuf branches du chandelier ?|Hanoucca
 Fête indienne des couleurs ?|Holi
 Jour des Rois ?|Le 6 janvier
@@ -1685,7 +1679,7 @@ Fleur emblème des rois de France ?|Le lys
 Fleur des Pays-Bas ?|La tulipe
 Fleur rouge des champs ?|Le coquelicot
 Fleur jaune de début de printemps, aussi appelée narcisse ?|La jonquille
-Fleur de Grasse et des sachets d'armoire, violette ?|La lavande
+Fleur violette de Provence, en sachet dans les armoires ?|La lavande
 Arbre aux glands ?|Le chêne
 Arbre au tronc blanc ?|Le bouleau
 Arbre pleureur au bord de l'eau ?|Le saule
@@ -1702,14 +1696,14 @@ Champignon rouge à pois blancs ?|L'amanite tue-mouches
 Champignon noir hors de prix ?|La truffe
 Premier jour de la semaine en France ?|Lundi
 Jour après jeudi ?|Vendredi
-Jour de Robinson Crusoé ?|Vendredi
+Jour qui a donné son nom à l'ami de Robinson Crusoé ?|Vendredi
 Mois le plus court ?|Février
 Mois de la rentrée des classes ?|Septembre
 Mois avant août ?|Juillet
 Septième mois ?|Juillet
 Dixième mois ?|Octobre
 Saison des vendanges ?|L'automne (ou la fin de l'été)
-Signe astrologique des jumeaux ?|Gémeaux
+Signe astrologique juste après Taureau ?|Gémeaux
 Signe astrologique avec un arc ?|Sagittaire
 Signe astrologique avec des plateaux ?|Balance
 Signe astrologique aquatique, au pluriel ?|Poissons
@@ -1729,7 +1723,7 @@ Chiffre romain V ?|Cinq
 Chiffre romain C ?|100
 Chiffre romain M ?|1 000
 Chiffre romain D ?|500
-Chiffre porte-malheur ?|13
+Nombre porte-malheur ?|13
 Numéro du SAMU ?|Le 15
 Numéro des pompiers ?|Le 18
 Numéro de la police ?|Le 17
@@ -1743,8 +1737,8 @@ Pièce la plus puissante des échecs ?|La dame (ou la reine)
 Jeu où l'on cherche l'assassin avec le colonel Moutarde ?|Le Cluedo
 Jeu de lettres sur un plateau ?|Le Scrabble
 Jeu où l'on conquiert le monde aux dés ?|Le Risk
-Jeu de cartes avec des bornes et des crevaisons ?|Le Mille Bornes
-Jeu de cartes de Pagnol, avec belote et rebelote ?|La belote
+Jeu de cartes avec des crevaisons et des feux rouges ?|Le Mille Bornes
+Jeu de cartes où l'on compte le « dix de der » ?|La belote
 Jeu de cartes avec 21 atouts et l'excuse ?|Le tarot
 Jeu de cartes de Las Vegas avec le « flop » ?|Le poker
 Jeu de cartes où il faut faire 21 ?|Le blackjack
@@ -1755,8 +1749,8 @@ Jeu où l'on pose les mains et les pieds sur des ronds de couleur ?|Le Twister
 Jeu où l'on opère un patient au nez rouge ?|Docteur Maboul
 Jeu où l'on aligne quatre jetons ?|Puissance 4
 Jeu de grilles de chiffres japonais ?|Le sudoku
-Jeu où le loup se cache dans le village ?|Les Loups-garous (de Thiercelieux)
-Jeu de rails et de wagons à travers les États-Unis ?|Les Aventuriers du rail
+Jeu de bluff où « le village s'endort » ?|Les Loups-garous (de Thiercelieux)
+Jeu de société où l'on pose des wagons entre les villes américaines ?|Les Aventuriers du rail
 Jeu où l'on construit des colonies avec du blé et des moutons ?|Catane
 Jeu de cour avec un ciel et une terre ?|La marelle
 Jeu de dés où l'on cherche le full et la grande suite ?|Le Yahtzee (ou Yam's)

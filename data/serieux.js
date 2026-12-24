@@ -78,7 +78,7 @@ nat2|Combien de cœurs a une pieuvre ?|Trois|Un|Deux|Huit|Et neuf cerveaux, si l
 nat3|Pourquoi certaines fourmis explosent-elles ?|Pour défendre la colonie|Parce qu'elles ont trop mangé|À cause de la chaleur|Pour pondre|Elles aspergent l'ennemi d'un liquide collant.
 nat2|Que fait l'opossum quand il a très peur ?|Il fait le mort|Il chante|Il crache du feu|Il danse|Il sent même mauvais, pour être crédible.
 nat3|Quel animal a survécu à un voyage dans le vide spatial ?|Le tardigrade|Le cafard|La mouche|Le ver de terre|Il mesure moins d'un millimètre. On l'appelle aussi « ourson d'eau ».
-hist3|Que fallait-il payer pour garder, en Russie, sous Pierre le Grand ?|Sa barbe|Son chapeau|Son chien|Sa fenêtre|On recevait un jeton pour prouver qu'on avait payé.
+hist3|En Russie, sous Pierre le Grand, que fallait-il payer une taxe pour garder ?|Sa barbe|Son chapeau|Son chien|Sa fenêtre|On recevait un jeton pour prouver qu'on avait payé.
 hist2|Que gagnait un vainqueur aux Jeux olympiques antiques, à Olympie ?|Une couronne d'olivier|Une médaille d'or|Un cheval|Une statue de chocolat|L'or est arrivé bien plus tard.
 hist3|Avec quoi les Romains lavaient-ils leurs vêtements ?|De l'urine|Du vin|Du miel|De l'huile d'olive|L'ammoniaque nettoie bien. On taxait même la collecte.
 hist2|Combien de temps la Joconde a-t-elle disparu après le vol de 1911 ?|Plus de deux ans|Deux jours|Deux semaines|Vingt ans|Le voleur l'avait gardée dans une malle, chez lui, à Paris.
