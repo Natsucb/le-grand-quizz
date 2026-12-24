@@ -516,4 +516,125 @@ fete1|Quel jour ouvre-t-on la dernière case du calendrier de l'Avent ?|Le 24 d�
 fete2|Que devient celui qui trouve la fève ?|Roi ou reine|Cuisinier|Bouffon|Parrain
 fete3|De quel pays vient la tradition du sapin de Noël décoré ?|L'Allemagne|La France|Les États-Unis|La Russie
 impro2|Quel animal peut rester sans boire plus longtemps qu'un chameau ?|Le rat-kangourou|Le lion|Le cheval|Le chien
+swars1|Que dit-on à un Jedi pour lui porter chance ?|Que la Force soit avec toi|Longue vie et prospérité|Abracadabra|Bonne chance, cow-boy
+swars2|Quel acteur a doublé la voix de Dark Vador en version originale ?|James Earl Jones|Morgan Freeman|Anthony Hopkins|Christopher Lee
+swars2|Qui tue l'Empereur dans « Le Retour du Jedi » ?|Dark Vador|Luke|Han Solo|Yoda
+swars2|Quel est le nom du vaisseau de Han Solo ?|Le Faucon Millenium|Le Nautilus|L'Enterprise|Le Galactica
+swars3|Quelle couleur a le sabre de Mace Windu ?|Violet|Vert|Bleu|Jaune
+swars3|Qui a tué Qui-Gon Jinn ?|Dark Maul|Dooku|Grievous|Boba Fett
+swars2|Quel âge a Yoda à sa mort ?|900 ans|100 ans|500 ans|2 000 ans
+swars3|Quel cinéaste a réalisé « Le Réveil de la Force » ?|J. J. Abrams|George Lucas|Steven Spielberg|Ridley Scott
+swars1|De quelle taille est Yoda ?|Tout petit|Géant|Comme un adulte|Il n'a pas de corps
+heros1|Quel héros grimpe aux murs ?|Spider-Man|Superman|Thor|Hulk
+heros2|Comment s'appelle la petite amie de Superman ?|Lois Lane|Mary Jane|Pepper Potts|Selina Kyle
+heros2|Quel scientifique devient Hulk ?|Bruce Banner|Bruce Wayne|Reed Richards|Peter Quill
+heros2|Quel est le nom du marteau de Thor ?|Mjöllnir|Excalibur|Gungnir|Durandal
+heros2|Quel raton laveur fait partie des Gardiens de la galaxie ?|Rocket|Groot|Drax|Yondu
+heros3|Qui a tué les parents de Batman, dans la plupart des versions ?|Joe Chill|Le Pingouin|Bane|Double-Face
+heros3|Quelle actrice joue Wonder Woman au cinéma en 2017 ?|Gal Gadot|Margot Robbie|Scarlett Johansson|Brie Larson
+heros2|Quelle héroïne parisienne se transforme en coccinelle ?|Ladybug|Fantômette|Catwoman|Wonder Woman
+heros2|Quelle équipe réunit la Chose, la Torche et la Femme invisible ?|Les Quatre Fantastiques|Les X-Men|Les Avengers|La Ligue des justiciers
+heros3|En quelle année est sorti le premier « Iron Man » avec Robert Downey Jr. ?|2008|2002|2012|1998
+heros2|Quel ennemi de Spider-Man a quatre bras mécaniques ?|Le docteur Octopus|Le Bouffon vert|Venom|Le Lézard
+fanta2|Quel animal garde la pierre philosophale en premier ?|Un chien à trois têtes|Un dragon|Un serpent|Une araignée
+fanta2|Quelle matière enseigne Minerva McGonagall ?|La métamorphose|Les potions|La botanique|Le vol
+fanta2|Quel est le lien entre Bilbon et Frodon ?|Ils sont de la même famille|Ils sont ennemis|Ils sont frères jumeaux|Ils ne se connaissent pas
+fanta3|Quel sort allume la baguette ?|Lumos|Nox|Accio|Riddikulus
+fanta2|Que désire Gollum plus que tout ?|L'Anneau|Une couronne|Une épée|Du poisson cuit
+fanta3|Dans quel pays a-t-on tourné « Le Seigneur des anneaux » ?|La Nouvelle-Zélande|L'Irlande|L'Islande|Le Canada
+fanta2|Combien d'enfants Pevensie entrent à Narnia ?|Quatre|Deux|Trois|Six
+fanta3|Quel animal est Norbert, élevé par Hagrid ?|Un dragon|Un hippogriffe|Une araignée|Un loup
+fanta2|Quel joueur attrape le Vif d'or au quidditch ?|L'attrapeur|Le batteur|Le gardien|Le poursuiveur
+fanta3|Quel roi est caché sous le nom de Grands-Pas ?|Aragorn|Boromir|Legolas|Théoden
+fanta2|Quelle créature est Dobby ?|Un elfe de maison|Un gobelin|Un nain|Un fantôme
+foot1|Combien de points rapporte une victoire en championnat ?|3|1|2|4
+foot2|Quel pays a accueilli la Coupe du monde 2022 ?|Le Qatar|La Russie|Le Brésil|L'Arabie saoudite
+foot2|Quel club français a gagné sept titres de champion à la suite dans les années 2000 ?|Lyon|Paris|Marseille|Bordeaux
+foot2|Dans quel pays joue le Bayern ?|L'Allemagne|L'Autriche|La Suisse|Les Pays-Bas
+foot3|Quel gardien a reçu le Ballon d'or en 1963 ?|Lev Yachine|Gianluigi Buffon|Dino Zoff|Gordon Banks
+foot2|Que se passe-t-il après deux cartons jaunes ?|Un carton rouge|Un penalty|Un corner|Une amende
+foot3|Quel club Michel Platini a-t-il rejoint en Italie en 1982 ?|La Juventus|Le Milan|Naples|La Roma
+celeb2|Quelle actrice a joué dans « Pretty Woman » ?|Julia Roberts|Sandra Bullock|Meg Ryan|Demi Moore
+celeb2|Quel acteur a été gouverneur de Californie ?|Arnold Schwarzenegger|Sylvester Stallone|Bruce Willis|Clint Eastwood
+celeb2|Dans quelle ville trouve-t-on des étoiles de stars sur le trottoir ?|Los Angeles|Las Vegas|New York|Miami
+celeb2|Où voit-on des statues de cire de vedettes à Paris ?|Au musée Grévin|Au musée d'Orsay|Au Palais de Tokyo|Au musée Rodin
+celeb2|De quel pays vient l'actrice Penélope Cruz ?|L'Espagne|Le Mexique|L'Italie|L'Argentine
+celeb2|Quel acteur français est le papa de Julie Depardieu ?|Gérard|Guillaume|Jean|Philippe
+celeb2|Quel est le prénom de Mme Macron ?|Brigitte|Bernadette|Carla|Cécilia
+celeb3|Quel tapis monte-t-on à Cannes ?|Le tapis rouge|Le tapis bleu|Le tapis volant|Le tapis d'or
+auto1|Que signifie un panneau rond barré rouge et blanc à l'horizontale ?|Sens interdit|Stationnement libre|Priorité|Parking
+auto2|Quelle marque fabrique la Mustang ?|Ford|Chevrolet|Dodge|Ferrari
+auto2|Quelle marque fabrique la 911 ?|Porsche|Audi|BMW|Jaguar
+auto2|Quel pays a inventé le Shinkansen ?|Le Japon|La Chine|La Corée du Sud|L'Allemagne
+auto3|Quel aviateur a traversé la Manche le premier, en 1909 ?|Louis Blériot|Charles Lindbergh|Jean Mermoz|Clément Ader
+auto3|Quel aviateur a traversé l'Atlantique seul en 1927 ?|Charles Lindbergh|Louis Blériot|Antoine de Saint-Exupéry|Roland Garros
+auto2|Quelle voiture conduit Columbo ?|Une Peugeot 403|Une 2 CV|Une Mustang|Une Coccinelle
+auto2|Dans quelle ville est né le métro le plus ancien du monde ?|Londres|Paris|New York|Budapest
+auto2|Que veut dire « ABS » en voiture ?|Que les roues ne se bloquent pas|Que l'air est froid|Que le moteur est éteint|Que les vitres montent seules
+auto2|Quel pays est célèbre pour ses Fiat et ses Vespa ?|L'Italie|L'Espagne|La Grèce|Le Portugal
+jeux1|Combien de cases a un échiquier ?|64|49|81|100
+jeux2|Quel suspect du Cluedo porte un nom de sauce ?|Le colonel Moutarde|Mademoiselle Rose|Le docteur Olive|Madame Leblanc
+jeux2|Que vaut un as au blackjack ?|1 ou 11|10 seulement|0|21
+jeux2|Combien de familles a un jeu de cartes classique ?|Quatre|Trois|Cinq|Six
+jeux3|De quel roi le roi de cœur porte-t-il le nom, sur les cartes françaises ?|Charles|David|César|Alexandre
+jeux2|Combien de points faut-il pour gagner un set au ping-pong ?|11|15|21|25
+jeux2|Combien de numéros gagnants a le Loto, hors numéro Chance ?|5|6|7|4
+jeux2|Quelle pièce est la plus puissante aux échecs ?|La dame|Le roi|La tour|Le cavalier
+jeux2|Quel jeu demande de dessiner pour faire deviner ?|Le Pictionary|Le Taboo|Le Dobble|Le Risk
+jeux2|Quel jeu fait conquérir le monde avec des armées ?|Le Risk|Le Monopoly|Catan|Stratego
+polar2|Quelle arme n'est pas dans le Cluedo ?|Le fusil|Le chandelier|La corde|La clé anglaise
+polar2|Comment s'appelle le grand ennemi de Sherlock Holmes ?|Moriarty|Watson|Lestrade|Mycroft
+polar2|De quel pays vient Hercule Poirot ?|La Belgique|La France|La Suisse|Le Royaume-Uni
+polar2|Quel objet fume Maigret ?|Une pipe|Un cigare|Une cigarette|Il ne fume pas
+polar2|Dans quelle ville se trouvait la prison d'Alcatraz ?|San Francisco|New York|Los Angeles|Chicago
+polar3|Qui a vendu de faux Vermeer aux nazis ?|Han van Meegeren|Elmyr de Hory|Victor Lustig|Frank Abagnale
+polar3|Quel film raconte la vie du faussaire Frank Abagnale ?|Arrête-moi si tu peux|Ocean's Eleven|Les Affranchis|L'Arnaque
+polar2|Comment appelle-t-on celui qui vole dans les poches ?|Un pickpocket|Un receleur|Un faussaire|Un maître chanteur
+polar2|Que veut dire « ADN » pour un enquêteur ?|Une trace qui identifie quelqu'un|Une sorte d'arme|Un code de la police|Un type de prison
+polar3|Quel braquage a eu lieu à Nice en 1976, par les égouts ?|Celui de la Société générale|Celui du casino|Celui d'une bijouterie|Celui de La Poste
+voyage2|Dans quel pays se trouve Bali ?|L'Indonésie|La Thaïlande|La Malaisie|Les Philippines
+voyage2|Quel monument indien est un tombeau par amour ?|Le Taj Mahal|Le temple d'Or|Le fort Rouge|La porte de l'Inde
+voyage2|Combien d'étages accessibles a la tour Eiffel ?|3|2|4|5
+voyage3|Dans quel pays se trouve Zanzibar ?|La Tanzanie|Le Kenya|Madagascar|Le Mozambique
+voyage2|Quel château a inspiré Walt Disney en Bavière ?|Neuschwanstein|Chambord|Windsor|Versailles
+voyage2|Quel opéra a des toits en forme de voiles ?|Celui de Sydney|Celui de Milan|Celui de Vienne|Celui d'Oslo
+voyage3|Quelle ville du Mexique est célèbre pour ses plages et ses fêtes d'étudiants ?|Cancún|Guadalajara|Puebla|Monterrey
+voyage2|Quel est le pays le plus visité du monde ?|La France|L'Espagne|Les États-Unis|L'Italie
+voyage2|Quelle compagnie est française ?|Air France|Lufthansa|Emirates|KLM
+amour1|Quel jour est la Saint-Valentin ?|Le 14 février|Le 1er mars|Le 14 mars|Le 1er février
+amour2|Quelles noces fête-t-on après un an de mariage ?|De coton|De bois|De cuir|De diamant
+amour2|Quelles noces fête-t-on après 60 ans ?|De diamant|De perle|D'or|De coton
+amour2|Qui a chanté « Je t'aime… moi non plus » avec Gainsbourg en 1969 ?|Jane Birkin|Brigitte Bardot|Vanessa Paradis|France Gall
+amour3|Quel animal fait une danse et offre un poisson pour séduire ?|La sterne|Le renard|Le castor|Le cheval
+amour2|Qui est la femme d'Homer Simpson ?|Marge|Lois|Wilma|Lisa
+amour2|Qui est l'amoureuse de Mickey ?|Minnie|Daisy|Clarabelle|Betty
+amour2|Quel bijou offre-t-on pour une demande en mariage ?|Une bague|Une montre|Un collier|Un bracelet
+amour2|Qui célèbre un mariage civil en France ?|Le maire|Le notaire|Le curé|Le juge
+amour2|Combien de témoins au maximum par époux à la mairie ?|Deux|Un|Quatre|Dix
+tele2|Que gagne-t-on dans les épreuves de Fort Boyard ?|Des clés|Des bagues|Des drapeaux|Des couronnes
+tele2|De quelle couleur sont les deux équipes au début de Koh-Lanta, le plus souvent ?|Jaune et rouge|Bleu et vert|Noir et blanc|Rose et gris
+tele2|Quelle chaîne diffuse « The Voice » en France ?|TF1|France 2|M6|Canal+
+tele2|Quelle chaîne diffuse « Top Chef » ?|M6|TF1|France 3|Arte
+tele2|Quel animal était la vedette de « Flipper » ?|Un dauphin|Un phoque|Un requin|Une otarie
+tele3|Quel animateur a créé « Intervilles » avec Léon Zitrone ?|Guy Lux|Jacques Martin|Michel Drucker|Pierre Tchernia
+tele2|Quel animateur présentait « L'École des fans » ?|Jacques Martin|Philippe Bouvard|Patrick Sabatier|Pascal Sevran
+tele2|Dans quel jeu redoute-t-on la case « Banqueroute » ?|La Roue de la fortune|Une famille en or|Motus|Pyramide
+tele2|Dans quel jeu estimait-on combien coûtent les objets ?|Le Juste Prix|Le Bigdil|Burger Quiz|Le Maillon faible
+tele2|Qui a créé et présenté « Burger Quiz » ?|Alain Chabat|Arthur|Dominique Farrugia|Nagui
+tele2|Quel extraterrestre accompagnait Vincent Lagaf' dans « Le Bigdil » ?|Bill|Alf|E.T.|Roger
+rire2|Qui joue François Pignon dans « Le Dîner de cons » ?|Jacques Villeret|Thierry Lhermitte|Daniel Prévost|Francis Huster
+rire2|Quel acteur joue Jacquouille dans « Les Visiteurs » ?|Christian Clavier|Jean Reno|Gérard Jugnot|Michel Blanc
+rire2|Quel humoriste a pour prénom Gad ?|Elmaleh|Semoun|Debbouze|Boon
+rire2|Quel personnage de Louis de Funès est gendarme ?|Cruchot|Pivert|Rabbi Jacob|Septime
+rire2|Quel duo comique avait un maigre et un gros, en noir et blanc ?|Laurel et Hardy|Omar et Fred|Éric et Ramzy|Chevallier et Laspalès
+rire2|Quelle série se passe devant un distributeur, dans une entreprise ?|Caméra Café|Kaamelott|Scènes de ménages|Bref
+myst2|Combien de signes compte le zodiaque ?|12|10|13|7
+myst2|Quel signe est né début août ?|Lion|Bélier|Capricorne|Poissons
+myst2|Que jette-t-on par-dessus l'épaule gauche quand on renverse du sel ?|Une pincée de sel|De l'eau|Du pain|Un verre
+myst2|Quel objet en fer porte bonheur sur une porte ?|Un fer à cheval|Une clé|Un clou|Une cloche
+myst2|Que voit-on dans une boule de cristal, dit-on ?|L'avenir|Son poids|La météo|Le passé des autres seulement
+myst3|Quel vol a disparu en 2014 au-dessus de l'océan Indien ?|Le MH370 de Malaysia Airlines|Le Rio-Paris|Un Concorde|Un vol de la Pan Am
+myst2|Quel mot ne dit-on jamais au théâtre ?|Corde|Rideau|Scène|Costume
+myst2|Quel animal ne prononce-t-on pas sur un bateau ?|Le lapin|Le chat|Le rat|Le requin
+myst3|Quelle ville américaine est célèbre pour son procès de sorcières ?|Salem|Roswell|Boston|Atlanta
 `;

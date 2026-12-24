@@ -1039,4 +1039,226 @@ impro2|Quel objet de poche lance-t-on lors d'un championnat du monde en Finlande
 impro2|Quel animal dort debout ?|Le cheval
 impro3|Quel aliment, laissé au fond des pyramides, serait encore mangeable ?|Le miel
 impro3|Que porte-t-on sur le dos dans une course d'hommes en Finlande ?|Sa femme
+swars1|Quel est le métier de Han Solo au début de la saga ?|Contrebandier
+swars1|Quelle est la couleur du sabre de Dark Vador ?|Rouge
+swars2|Quel est le prénom du fils de Han Solo et de Leia ?|Ben, alias Kylo Ren
+swars2|Comment s'appellent les petits ours d'Endor ?|Les Ewoks
+swars3|Quel monde la première Étoile de la mort détruit-elle ?|Alderaan
+swars2|Quelle jeune ferrailleuse vit sur Jakku ?|Rey
+swars2|Quel est le prénom de la mère de Luke et Leia ?|Padmé
+swars1|Comment appelle-t-on l'apprenti d'un maître Jedi ?|Un padawan
+swars2|Comment s'appelle le petit être vert, ami du Mandalorien ?|Grogu, ou Bébé Yoda
+swars3|Quel gaffeur aux longues oreilles apparaît dans l'épisode I ?|Jar Jar Binks
+heros1|Quel héros s'appelle Peter Parker ?|Spider-Man
+heros1|De quelle ville Batman est-il le protecteur ?|Gotham City
+heros2|De quel métal est fait le bouclier de Captain America ?|Le vibranium
+heros2|Quel est le vrai nom d'Iron Man ?|Tony Stark
+heros2|Quel méchant veut réunir les six pierres d'infinité ?|Thanos
+heros2|Quel est le frère adoptif de Thor ?|Loki
+heros2|De quel pays Black Panther est-il le roi ?|Le Wakanda
+heros2|Quel est le métier de Clark Kent ?|Journaliste
+heros3|Quel acteur joue le Joker face à Christian Bale ?|Heath Ledger
+heros2|Comment s'appelle le majordome de Batman ?|Alfred
+heros2|De quelle île vient Wonder Woman ?|Themyscira, l'île des Amazones
+heros2|Quel héros peut rétrécir à la taille d'une fourmi ?|Ant-Man
+fanta1|Comment s'appelle la chouette de Harry Potter ?|Hedwige
+fanta2|Quelle est la maison de Drago Malefoy ?|Serpentard
+fanta2|Quel est le vrai nom de Voldemort ?|Tom Jedusor
+fanta2|Quel animal est l'Animagus de Sirius Black ?|Un chien noir
+fanta2|Combien d'anneaux ont reçu les Elfes chez Tolkien ?|Trois
+fanta2|Quel ami fidèle accompagne Frodon jusqu'au bout ?|Sam
+fanta2|Par quel meuble entre-t-on à Narnia ?|Une armoire
+fanta2|Comment s'appelle le lion de Narnia ?|Aslan
+fanta1|Quelle boisson mousseuse aiment les élèves à Pré-au-Lard ?|De la Bièraubeurre
+fanta3|Quelle autrice a créé Harry Potter ?|J. K. Rowling
+fanta2|Quel professeur enseigne les potions à Harry la première année ?|Rogue
+fanta3|Comment s'appelle l'épée de Bilbon et de Frodon qui brille bleu ?|Dard
+fanta2|Combien de Reliques de la Mort y a-t-il ?|Trois
+foot1|Combien de temps dure un match, sans les prolongations ?|90 minutes
+foot1|Quel pays a gagné la Coupe du monde 2018 ?|La France
+foot2|Quel club joue à l'Orange Vélodrome ?|L'OM, l'Olympique de Marseille
+foot2|Comment s'appelle le stade du PSG ?|Le Parc des Princes
+foot2|Où les Bleus jouent-ils le plus souvent, en Île-de-France ?|Au Stade de France
+foot2|Quel entraîneur a mené la France à la victoire en 2018 ?|Didier Deschamps
+foot3|Qui était l'entraîneur des Bleus en 1998 ?|Aimé Jacquet
+foot2|Quel gardien chauve se faisait embrasser le crâne ?|Fabien Barthez
+foot2|De quel pays vient Pelé ?|Le Brésil
+foot3|Quel club français a gagné la Ligue des champions en 1993 ?|L'OM, l'Olympique de Marseille
+foot3|Qui a marqué le but en or de l'Euro 2000 pour les Bleus ?|David Trezeguet
+foot2|Quel club porte un maillot bleu et grenat en Espagne ?|Le FC Barcelone
+foot3|Quel est le surnom de l'équipe d'Italie ?|La Squadra Azzurra, ou les Azzurri
+foot2|Quel surnom donne-t-on à l'équipe du Brésil ?|La Seleção
+celeb1|Quel est le prénom de la femme du prince William ?|Kate
+celeb2|Avec quelle chanteuse Jay-Z est-il marié ?|Beyoncé
+celeb2|Quel est le prénom de la plus célèbre des sœurs Kardashian ?|Kim
+celeb2|Avec quelle mannequin Nicolas Sarkozy s'est-il marié en 2008 ?|Carla Bruni
+celeb2|Quelle princesse est morte à Paris en 1997 ?|Diana, ou Lady Di
+celeb3|Quel couturier allemand dirigeait Chanel avec un catogan blanc ?|Karl Lagerfeld
+celeb2|Quel milliardaire a acheté Twitter ?|Elon Musk
+celeb3|Quel est le prénom du fils aîné de Johnny Hallyday ?|David
+celeb2|Quel président américain a été acteur ?|Ronald Reagan
+celeb2|Quel chanteur anglais collectionne les lunettes extravagantes ?|Elton John
+auto1|Combien de roues a un tricycle ?|Trois
+auto1|Que fait-on à un feu orange, si l'on peut ?|On s'arrête
+auto2|Quelle marque italienne a un cheval cabré ?|Ferrari
+auto2|Quelle marque allemande a une étoile à trois branches ?|Mercedes
+auto2|Quelle marque française a deux chevrons ?|Citroën
+auto2|Quelle marque suédoise a inventé la ceinture à trois points ?|Volvo
+auto2|Quelle pédale est tout à gauche dans une voiture manuelle ?|L'embrayage
+auto2|Quel avion supersonique reliait Paris à New York ?|Le Concorde
+auto2|Quelle grande course auto a lieu dans la Sarthe, de jour comme de nuit ?|Les 24 Heures du Mans
+auto2|Quel moyen de transport passe sous la Manche ?|L'Eurostar, ou la navette
+auto2|Où range-t-on les papiers, devant le passager ?|La boîte à gants
+auto2|Quel pilote allemand a gagné sept titres de Formule 1, surtout avec Ferrari ?|Michael Schumacher
+auto3|Quel constructeur a créé la Coccinelle ?|Volkswagen
+auto2|Quel véhicule a deux roues, un guidon et pas de moteur ?|Le vélo
+auto2|Que doit-on enfiler et poser quand on tombe en panne sur la route ?|Le gilet jaune et le triangle
+auto2|De quel côté roule-t-on en Angleterre ?|À gauche
+auto2|Quel fabricant américain a sorti la Model 3 ?|Tesla
+jeux2|Quelle pièce avance en L aux échecs ?|Le cavalier
+jeux2|Quelle est la rue la plus chère du Monopoly français ?|La rue de la Paix
+jeux2|Quel jeu consiste à retirer des blocs de bois d'une tour ?|Le Jenga
+jeux2|Quel jeu consiste à couler les bateaux de l'autre ?|La bataille navale
+jeux2|Quelle couleur commence aux échecs ?|Les blancs
+jeux2|Quel jeu de casino a une bille et des numéros ?|La roulette
+jeux2|Citez une lettre qui vaut dix points au Scrabble.|K, W, X, Y ou Z
+jeux2|Quel jeu de cartes oppose un preneur et le chien ?|Le tarot
+jeux2|À quoi joue-t-on quand on annonce que l'on a le roi et la dame d'atout ?|La belote
+jeux2|Quel jeu de cartes se joue avec des bottes, des pannes et des kilomètres ?|Les Mille Bornes
+jeux2|Quelle ville américaine est la capitale du jeu ?|Las Vegas
+jeux2|Combien de cartes a un jeu de belote ?|32
+polar1|Quel détective habite au 221B Baker Street ?|Sherlock Holmes
+polar1|Qui est le fidèle ami docteur de Sherlock Holmes ?|Watson
+polar2|Quel voleur a laissé une aiguille creuse à Étretat ?|Arsène Lupin
+polar2|Quel auteur a créé le commissaire Maigret ?|Georges Simenon
+polar2|Quel gangster régnait sur Chicago ?|Al Capone
+polar2|Quel tueur en série a terrorisé Londres en 1888 ?|Jack l'Éventreur
+polar2|Quel organisme international traque les criminels depuis Lyon ?|Interpol
+polar2|Quelles traces relève-t-on avec de la poudre ?|Les empreintes digitales
+polar2|Quel couple de braqueurs américains est mort en 1934 ?|Bonnie et Clyde
+polar2|Quel voleur anglais prenait aux riches pour donner aux pauvres ?|Robin des Bois
+polar3|Quel « ennemi public n° 1 » a été abattu à Paris en 1979 ?|Jacques Mesrine
+polar2|Quel mot désigne la preuve qu'on était ailleurs ?|Un alibi
+polar3|Quel tueur a séduit et brûlé une dizaine de femmes pendant la guerre de 14 ?|Landru
+voyage1|Dans quel pays est le Machu Picchu ?|Le Pérou
+voyage1|Quel bateau prend-on à Venise pour une balade romantique ?|Une gondole
+voyage2|Dans quelle ville se trouve la Sagrada Família ?|Barcelone
+voyage2|Quel temple domine Athènes sur l'Acropole ?|Le Parthénon
+voyage2|Quelle montagne porte les visages de quatre présidents américains ?|Le mont Rushmore
+voyage2|Quel document demande-t-on pour entrer dans certains pays, en plus du passeport ?|Un visa
+voyage2|Quelle statue ouvre les bras au-dessus de Rio ?|Le Christ Rédempteur
+voyage2|Dans quelle ville se trouve la Petite Sirène de bronze ?|Copenhague
+voyage2|Quelle immense gorge visite-t-on en Arizona ?|Le Grand Canyon
+voyage2|Quel mal ressent-on après un long vol vers l'est ?|Le décalage horaire
+voyage2|Quel archipel espagnol abrite Tenerife ?|Les Canaries
+amour1|Quelle fleur offre-t-on le plus à la Saint-Valentin ?|La rose rouge
+amour2|Quels amoureux de Vérone meurent à la fin ?|Roméo et Juliette
+amour2|Quelle ville surnomme-t-on « la ville de l'amour » ?|Paris
+amour2|Que lance la mariée à ses amies ?|Son bouquet
+amour2|Que fête-t-on après 25 ans de mariage ?|Les noces d'argent
+amour2|Où les amoureux accrochaient-ils des cadenas, à Paris ?|Le pont des Arts
+amour2|Comment appelle-t-on la fête avant le mariage, entre amis ?|L'enterrement de vie de garçon ou de jeune fille
+amour2|Que fait-on sous le gui, par tradition ?|On s'embrasse
+tele1|Dans quelle émission des naufragés s'affrontent-ils sur des poteaux ?|Koh-Lanta
+tele1|Dans quelle émission des fauteuils se retournent-ils ?|The Voice
+tele2|Dans quel jeu dit-on « Top ! Je suis » ?|Questions pour un champion
+tele2|Quelle émission a révélé Jenifer et Nolwenn Leroy ?|La Star Academy
+tele2|Quelle émission cuisine avec des brigades et Philippe Etchebest ?|Top Chef
+tele2|Quel jeu d'aventure a lieu en mer, près de l'île d'Oléron ?|Fort Boyard
+tele3|Quel animateur présente « Vivement dimanche » ?|Michel Drucker
+tele2|Quelle émission pour enfants expliquait tout en marchant, avec Jamy ?|C'est pas sorcier
+rire2|Citez un membre des Inconnus.|Didier Bourdon, Bernard Campan ou Pascal Légitimus
+rire2|Quel est le prénom du complice de Kad, à ses débuts ?|Olivier
+rire2|Dans quelle série d'hôpital jouaient Éric, Ramzy et Jamel ?|H
+rire2|Quel acteur anglais joue Mr Bean ?|Rowan Atkinson
+rire2|Quelle humoriste a créé le spectacle « Mother Fucker » ?|Florence Foresti
+rire2|Quel humoriste a créé le personnage de Chouchou ?|Gad Elmaleh
+rire2|Quel ventriloque a un singe nommé Jean-Marc ?|Jeff Panacloc
+rire2|Quel festival québécois d'humour est célèbre ?|Juste pour rire
+rire2|Quelle troupe a créé « Le père Noël est une ordure » ?|Le Splendid
+rire3|Quels humoristes ont écrit « La Cité de la peur » ?|Les Nuls
+rire2|Quel humoriste de Trappes a lancé son propre Comedy Club à Paris ?|Jamel Debbouze
+rire2|Quel élève est le héros de blagues d'école, avec sa tête à zéro ?|Toto
+myst1|Combien de feuilles a le trèfle porte-bonheur ?|Quatre
+myst2|Combien d'années de malheur pour un miroir cassé ?|Sept
+myst2|Quelle créature vivrait dans un lac écossais ?|Le monstre du Loch Ness, Nessie
+myst2|Quel homme des neiges vivrait dans l'Himalaya ?|Le yéti
+myst2|Quelle cité engloutie est racontée par Platon ?|L'Atlantide
+myst2|Quel liquide fait fuir les vampires à l'église ?|L'eau bénite
+myst2|Quel aliment repousse les vampires ?|L'ail
+myst2|Quel métal tue les loups-garous ?|L'argent
+myst2|Quel objet ne faut-il pas ouvrir dans la maison ?|Un parapluie
+myst2|Quelles cartes lit une voyante ?|Le tarot
+myst2|Quel aliment ne faut-il pas poser à l'envers sur la table ?|Le pain
+myst2|Quel voyant français a écrit des prédictions au XVIe siècle ?|Nostradamus
+myst3|Comment s'appelle le navire fantôme de la légende, condamné à errer ?|Le Hollandais volant
+myth2|Quelle femme a des serpents à la place des cheveux ?|Méduse
+myth2|Quel géant n'a qu'un œil chez Homère ?|Le cyclope Polyphème
+myth2|Quel chien à trois têtes garde les Enfers ?|Cerbère
+myth2|Quelle déesse est sortie de l'écume de la mer ?|Aphrodite, ou Vénus
+myth2|Quel dieu règne sur les Enfers ?|Hadès, ou Pluton
+myth2|Quelle partie du corps était le point faible d'Achille ?|Le talon
+myth2|Qui a ouvert la jarre de tous les malheurs ?|Pandore
+myth2|Qui s'est noyé dans son reflet ?|Narcisse
+myth3|Quel serviteur fait passer le Styx dans sa barque ?|Charon
+myth2|Quelle épouse d'Ulysse tisse en l'attendant ?|Pénélope
+myth2|Quels bébés ont été élevés par une louve ?|Romulus et Rémus
+myth2|Quel héros a accompli douze travaux ?|Hercule
+myth3|Quel est l'arbre du monde chez les Vikings ?|Yggdrasil
+myth2|Quel dieu indien a une tête d'éléphant ?|Ganesh
+myth2|Quelle épée le roi Arthur retire-t-il d'un rocher ?|Excalibur
+myth2|Quel enchanteur aide le roi Arthur ?|Merlin
+monde1|Quel pays a inventé les sushis tels qu'on les connaît ?|Le Japon
+monde2|Dans quel pays danse-t-on le flamenco ?|L'Espagne
+monde2|De quel pays vient le sauna ?|La Finlande
+monde2|Quelle boisson prépare-t-on lors de la grande cérémonie japonaise ?|Le thé
+monde2|Dans quel pays porte-t-on le kilt ?|L'Écosse
+monde2|Quel lutteur japonais pèse souvent plus de 150 kilos ?|Le sumo
+monde2|Dans quelle ville a lieu la fête de la bière ?|Munich
+monde2|Quelle fête indienne se fait avec des poudres de couleur ?|Holi
+monde2|Quel animal est sacré en Inde ?|La vache
+monde2|Quelle est la monnaie du Japon ?|Le yen
+monde2|Quelle est la monnaie du Royaume-Uni ?|La livre sterling
+monde2|Quelle danse argentine se danse serré ?|Le tango
+monde2|Quel instrument australien souffle grave ?|Le didgeridoo
+monde2|Quelle maison de neige construisent les Inuits ?|L'igloo
+monde2|Comment dit-on « bonjour » en espagnol ?|Hola, ou buenos días
+monde2|De quel pays vient le haka ?|La Nouvelle-Zélande
+monde3|Quel arbre nain cultive-t-on au Japon ?|Le bonsaï
+monde2|Quel pays ne fête pas Noël en hiver, mais sur la plage ?|L'Australie
+art2|Quel artiste a peint des montres molles ?|Dalí
+art2|Quel peintre a fait le plafond de la chapelle Sixtine ?|Michel-Ange
+art2|Qui a peint « Le Cri » ?|Edvard Munch
+art2|Quel peintre avait un jardin à Giverny ?|Monet
+art2|Quelle peintre mexicaine avait de gros sourcils ?|Frida Kahlo
+art3|Quel peintre a écrit « Ceci n'est pas une pipe » ?|Magritte
+art2|Quelles couleurs mélange-t-on pour avoir du vert ?|Bleu et jaune
+art2|Quelles couleurs mélange-t-on pour avoir du violet ?|Bleu et rouge
+art3|Quel peintre hollandais a fait « La Jeune Fille à la perle » ?|Vermeer
+art2|Quelle œuvre de Picasso montre un bombardement ?|Guernica
+art3|Quel peintre a fait « La Liberté guidant le peuple » ?|Delacroix
+art2|Que met un peintre sur son chevalet ?|Une toile
+anime1|Quel héros mange le fruit du caoutchouc ?|Luffy
+anime2|Combien de boules de cristal faut-il réunir dans « Dragon Ball » ?|Sept
+anime2|Quel ninja blond rêve de devenir Hokage ?|Naruto
+anime2|Quel dragon exauce les vœux de Goku ?|Shenron
+anime2|Quel studio a fait « Mon voisin Totoro » ?|Ghibli
+anime2|Quel footballeur de dessin animé court des heures sur le terrain ?|Olivier Atton
+anime2|Quel est le rival de Goku, prince des Saiyans ?|Vegeta
+anime2|Dans quel anime écrit-on un nom pour tuer quelqu'un ?|Death Note
+anime2|Quel chevalier porte l'armure de Pégase ?|Seiya
+anime2|Quel détective privé de Tokyo court après les filles ?|Nicky Larson
+anime2|Quels géants mangeurs d'hommes attaquent les murs dans un manga célèbre ?|Les Titans
+anime2|Quel dresseur accompagne Pikachu ?|Sacha
+anime2|En quoi est le chapeau de Luffy ?|En paille
+anime2|Quel robot géant pilote Actarus ?|Goldorak
+anime2|Quelle joueuse de volley de dessin animé avait un père entraîneur ?|Jeanne
+impro2|Quel jour de la semaine a le plus mauvaise réputation ?|Le lundi
+impro2|Quel objet cherche-t-on alors qu'on l'a sur le nez ?|Ses lunettes
+impro2|Que fait-on avec le petit doigt levé, au salon de thé ?|On boit
+impro2|Sur quelle face tombe toujours la tartine, dit-on ?|Celle qui est beurrée
+impro2|Quel légume fait pleurer quand on le coupe ?|L'oignon
+impro2|Quelle phrase dit-on avant de faire une bêtise entre amis : « Tiens-moi ma… » ?|Bière
+impro2|Que met-on sous le sapin sans jamais l'arroser ?|Les cadeaux
+impro2|Quel meuble rencontre toujours le petit orteil ?|La table basse, ou un pied de lit
 `;
