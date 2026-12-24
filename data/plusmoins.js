@@ -71,7 +71,7 @@ geo|Quel fleuve est le plus long ?|La Loire|La Seine|1 006 kilomètres contre 77
 geo|Quel pays est le plus grand ?|Le Brésil|L'Argentine|Trois fois plus grand.
 geo|Quel océan est le plus grand ?|L'Atlantique|L'océan Indien|Environ 106 millions de km² contre 70.
 geo|Quel lac est le plus grand ?|Le lac Victoria|Le lac Léman|68 800 km² contre 580.
-region|Quelle ville a le plus d'habitants ?|Marseille|Lyon|Près de 880 000 contre un peu plus de 520 000.
+region|Quelle ville a le plus d'habitants ?|Marseille|Lyon|Environ 890 000 contre un peu moins de 520 000.
 region|Quelle ville est la plus au nord ?|Lille|Strasbourg|50,6° contre 48,6°.
 region|Quelle île est la plus grande ?|La Corse|La Réunion|8 700 km² contre 2 500.
 region|Quel sommet est le plus haut ?|Le Vignemale|Le puy de Sancy|3 298 mètres contre 1 885.

@@ -84,7 +84,7 @@ geo|Du nord au sud|Oslo|Berlin|Rome|Tunis
 geo|D'ouest en est|Lisbonne|Madrid|Rome|Athènes
 geo|Du plus petit au plus grand|Le Vatican|Monaco|Le Luxembourg|La Suisse|0,5 ; 2 ; 2 586 ; 41 285 km²
 region|Du nord au sud|Dunkerque|Orléans|Clermont-Ferrand|Perpignan
-region|De la moins peuplée à la plus peuplée|Brest|Strasbourg|Toulouse|Marseille|140 000, 290 000, 510 000, 880 000 environ
+region|De la moins peuplée à la plus peuplée|Brest|Strasbourg|Toulouse|Marseille|140 000, 290 000, 520 000, 890 000 environ
 sci|Du plus petit au plus grand|Un atome|Une bactérie|Un grain de sable|Une bille
 sci|Du plus lent au plus rapide|Un marcheur|Un TGV|Le son dans l'air|La lumière|5, 320, 1 235 km/h, et un milliard pour la lumière
 sci|De la plus petite à la plus grande quantité|Un gramme|Un hectogramme|Un kilo|Une tonne
