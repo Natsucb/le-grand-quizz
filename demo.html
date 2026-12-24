@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Le grand Quizz : démonstration</title>
+<meta name="theme-color" content="#16103A">
+<link rel="icon" href="img/icone.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:"Bagel Fat One";src:url(fonts/bagel-latin.woff2)}
+*{box-sizing:border-box;margin:0}body{height:100dvh;background:#16103A;color:#fff;font:600 15px/1.3 system-ui,sans-serif;display:flex;flex-direction:column;overflow:hidden}
+header{display:flex;align-items:center;gap:8px 18px;padding:10px 16px;flex-wrap:wrap}h1{font:400 24px/1 "Bagel Fat One",sans-serif}header p{flex:1;min-width:200px}
+a,button{font:inherit;color:#16103A;background:#FFC61A;border:0;border-radius:12px;padding:10px 14px;text-decoration:none;cursor:pointer}
+main{flex:1;min-height:0;display:grid;gap:12px;padding:0 16px 14px;grid-template:"m t t" 43fr "m a b" 57fr/2.1fr 1fr 1fr}
+section{min-width:0;min-height:0;display:flex;flex-direction:column;gap:5px}.m{grid-area:m}.t{grid-area:t}.a{grid-area:a}.b{grid-area:b}
+h2{font-size:14px}.cadre{flex:1;min-height:0;position:relative;overflow:hidden;border-radius:14px;background:#0C0824}iframe{position:absolute;border:0;transform-origin:0 0;background:#2447F9;border-radius:10px}
+nav{display:none}
+@media(max-width:900px){header{padding:8px 10px;flex-wrap:nowrap}header a,header button{padding:9px 11px;font-size:14px;white-space:nowrap}header p{display:none}h1{flex:1;font-size:20px}main{display:block;position:relative;padding:0}section{position:absolute;inset:0;visibility:hidden}section.on{visibility:visible}h2{display:none}.cadre{border-radius:0}iframe{border-radius:0}
+nav{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:8px 8px calc(8px + env(safe-area-inset-bottom))}nav button{padding:12px 2px;font-size:13px;background:#2B2360;color:#fff}nav .on{background:#FFC61A;color:#16103A}}
+</style>
+</head>
+<body>
+<header><h1>Démonstration</h1><p>Une vraie partie, tous les écrans réunis. Touchez « Lancer la partie » côté maître du jeu, puis buzzez avec les téléphones.</p><button id="neuf">Recommencer</button><a href="./">Le vrai jeu</a></header>
+<main>
+<section class="m on" data-r="mj" data-l="1180" data-h="820"><h2>Maître du jeu (l’iPad)</h2><div class="cadre"></div></section>
+<section class="t" data-r="tv" data-l="1280" data-h="720"><h2>La télé</h2><div class="cadre"></div></section>
+<section class="a" data-r="e1" data-l="390" data-h="700"><h2>Téléphone des Cornichons</h2><div class="cadre"></div></section>
+<section class="b" data-r="e2" data-l="390" data-h="700"><h2>Téléphone de la Team Rocket</h2><div class="cadre"></div></section>
+</main>
+<nav><button class="on">Maître du jeu</button><button>Télé</button><button>Cornichons</button><button>Rocket</button></nav>
+<script>
+const S = [...document.querySelectorAll('section')], N = [...document.querySelectorAll('nav button')], etroit = matchMedia('(max-width:900px)');
+function partie() {
+  const L = 'ABCDEFGHJKLMNPRSTUVWXYZ', c = Array.from({ length: 4 }, () => L[Math.random() * L.length | 0]).join('');
+  for (const s of S) { const f = document.createElement('iframe'); f.title = s.querySelector('h2').textContent; f.allow = 'autoplay; fullscreen; screen-wake-lock'; f.src = `./?demo=${s.dataset.r}&c=${c}`; s.querySelector('.cadre').replaceChildren(f); }
+  taille();
+}
+// Sur grand écran, chaque appareil garde sa vraie taille et on le réduit ; sur téléphone, il occupe tout l'écran (sauf la télé, réduite en largeur).
+function taille() {
+  for (const s of S) {
+    const k = s.querySelector('.cadre'), f = k.firstChild, w = k.clientWidth, h = k.clientHeight, plein = etroit.matches && s.dataset.r !== 'tv', l = plein ? w : +s.dataset.l, t = plein ? h : +s.dataset.h, e = Math.min(w / l, h / t);
+    const L = plein || s.dataset.r === 'tv' ? l : Math.max(l, w / e), H = plein || s.dataset.r === 'tv' ? t : h / e; f.style.cssText = `width:${Math.min(L, l * 1.25)}px;height:${H}px;transform:scale(${e});left:${(w - Math.min(L, l * 1.25) * e) / 2}px;top:${(h - H * e) / 2}px`;
+  }
+}
+N.forEach((b, i) => b.onclick = () => { N.forEach((x, j) => x.classList.toggle('on', i === j)); S.forEach((x, j) => x.classList.toggle('on', i === j)); });
+document.getElementById('neuf').onclick = partie; addEventListener('resize', taille); partie();
+</script>
+</body>
+</html>
