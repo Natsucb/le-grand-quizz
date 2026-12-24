@@ -1,7 +1,7 @@
 // thème|question|BONNE|l’autre|note
 export default `
 geo|Quel pays est le plus grand ?|Le Canada|Les États-Unis|Le Canada est le deuxième plus grand pays du monde.
-geo|Quel pays a le plus d'habitants ?|Le Japon|L'Allemagne|Environ 124 millions contre 84.
+geo|Quel pays a le plus d'habitants ?|Le Japon|L'Allemagne|Environ 123 millions contre 84.
 geo|Quelle ville est la plus au nord ?|Paris|Montréal|Paris est à 48,9° de latitude nord, Montréal à 45,5°.
 geo|Quelle montagne est la plus haute ?|Le Kilimandjaro|Le mont Blanc|5 895 mètres contre un peu plus de 4 800.
 geo|Quelle île est la plus grande ?|Madagascar|La Grande-Bretagne|Madagascar est plus de deux fois plus grande.
