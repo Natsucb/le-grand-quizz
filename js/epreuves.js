@@ -1,5 +1,5 @@
 // Les 40 épreuves. Chaque moteur décrit : init, scène publique, commandes du maître du jeu, actions, messages des équipes.
-import { BANQUES, BAC, THEMES, STYLES, melange, tirer, marquerVue, estNulle, ligneEchelle, lignesMarathon, categorie } from './contenu.js';
+import { BANQUES, BAC, THEMES, STYLES, melange, tirer, marquerVue, marquerLigne, estNulle, ligneEchelle, lignesMarathon, categorie } from './contenu.js';
 import { h, pl } from './ui.js';
 
 const nettoie = s => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
@@ -307,7 +307,7 @@ const grille = {
   buzz: vol.buzz,
   act(R, H, a, v) {
     if (vol.act(R, H, a, v)) return; const e = R.items[R.i];
-    if (a === 'case' && R.etape === 'theme' && !R.pris.includes(v)) { R.pris.push(v); R.choix = v.split('-').map(Number); R.etape = 'question'; H.sfx('revele'); }
+    if (a === 'case' && R.etape === 'theme' && !R.pris.includes(v)) { R.pris.push(v); R.choix = v.split('-').map(Number); marquerLigne('echelle', grille.q(R)[0]); R.etape = 'question'; H.sfx('revele'); }
     if (a === 'presser') H.chrono(15);
     if (R.etape === 'question' && a === 'juste') { H.stop(); H.gagne(e, R.choix[1] + 1, 'Bonne réponse'); R.etape = 'reveal'; H.sfx('juste'); return; }
     if (R.etape === 'question' && a === 'faux') { H.stop(); H.sfx('faux'); H.gagne(e, 0, 'Raté'); return vol.rater(R, H, e, Math.ceil((R.choix[1] + 1) / 2)); }
@@ -369,7 +369,7 @@ const echelle = {
   act(R, H, a, v) {
     if (vol.act(R, H, a, v)) return; const e = R.items[R.i];
     if (a === 'theme' && R.etape === 'theme' && R.th.includes(v)) { R.choisi = v; R.pris.push(v); marquerVue('echelle', { q: v }); R.etape = 'niveau'; H.sfx('revele'); }
-    if (a === 'niveau' && R.etape === 'niveau' && +v >= 1 && +v <= 10) { R.niv = +v; R.etape = 'question'; H.sfx('roulement'); }
+    if (a === 'niveau' && R.etape === 'niveau' && +v >= 1 && +v <= 10) { R.niv = +v; marquerLigne('echelle', echelle.q(R)[0]); R.etape = 'question'; H.sfx('roulement'); }
     if (a === 'presser') H.chrono(15);
     if (R.etape === 'question' && a === 'juste') { H.stop(); H.gagne(e, R.niv, `Niveau ${R.niv}`); R.haut = true; R.etape = 'reveal'; H.sfx(R.niv >= 8 ? 'hourra' : 'juste'); return; }
     if (R.etape === 'question' && a === 'faux') { H.stop(); H.sfx('faux'); H.gagne(e, 0, `Niveau ${R.niv} raté`); R.haut = false; return vol.rater(R, H, e, Math.ceil(R.niv / 2)); }
@@ -403,7 +403,7 @@ const cartes = {
     if (a === 'suivant') avancerTour(R, H, cartes.prep);
   },
   msg(R, H, t, m) { if (t !== R.items[R.i]) return; if (m.k === 'partir') cartes.act(R, H, 'partir'); if ((m.k === 'trouve' || m.k === 'passe') && m.c === R.c) cartes.act(R, H, m.k); },
-  temps(R, H) { if (R.etape !== 'jeu') return; H.fond(null); H.sfx('temps'); R.etape = 'fin'; H.gagne(R.items[R.i], R.nb, pl(R.nb, 'mot trouvé', 'mots trouvés')); }
+  temps(R, H) { if (R.etape !== 'jeu') return; marquerVue(R.k, R.cartes[R.c]); H.fond(null); H.sfx('temps'); R.etape = 'fin'; H.gagne(R.items[R.i], R.nb, pl(R.nb, 'mot trouvé', 'mots trouvés')); }
 };
 
 const rafale = {
@@ -427,7 +427,7 @@ const rafale = {
     if ((a === 'trouve' || a === 'passe') && R.etape === 'jeu') { marquerVue('rafale', R.qs[R.c]); if (a === 'trouve') { R.nb++; H.sfx('points'); } else H.sfx('tap'); if (++R.c >= R.qs.length) R.qs.push(...H.tirer('rafale', 12, false, R.qs.map(x => x.q))); }
     if (a === 'suivant') avancerTour(R, H, rafale.prep);
   },
-  msg() {}, temps(R, H) { if (R.etape !== 'jeu') return; H.fond(null); H.sfx('temps'); R.etape = 'fin'; H.gagne(R.items[R.i], R.nb, pl(R.nb, 'bonne réponse', 'bonnes réponses')); }
+  msg() {}, temps(R, H) { if (R.etape !== 'jeu') return; marquerVue('rafale', R.qs[R.c]); H.fond(null); H.sfx('temps'); R.etape = 'fin'; H.gagne(R.items[R.i], R.nb, pl(R.nb, 'bonne réponse', 'bonnes réponses')); }
 };
 
 const encheres = {
@@ -498,7 +498,7 @@ const toutesFinies = (R, H) => H.eq().filter(e => e.cid).every(e => R.rep[e.id]?
 
 const marathon = {
   init(R, H) { R.items = tours(H, 1); marathon.prep(R, H); },
-  prep(R, H) { R.res = []; R.etape = 'pret'; const g = H.tirer('marathon', 1)[0]; R.nom = g.q; R.l = lignesMarathon(g); R.c = 0; R.v = []; },
+  prep(R, H) { R.res = []; R.etape = 'pret'; const g = H.tirer('marathon', 1)[0]; R.nom = g.q; R.l = lignesMarathon(g); R.l.forEach(x => marquerLigne('marathon', x[0])); R.c = 0; R.v = []; },
   scene(R, t, H) {
     const e = R.items[R.i], n = H.team(e)?.n || '', s = { tour: e, lab: `${R.nom} : ${n}` };
     if (R.etape === 'pret') { s.dit = 'Qui joue pour l’équipe ?'; s.info = 'Huit questions à la suite, puis huit réponses dans l’ordre.'; }

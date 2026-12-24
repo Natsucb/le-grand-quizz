@@ -5,7 +5,7 @@ import ordre from '../data/ordre.js'; import repliques from '../data/repliques.j
 import mime from '../data/mime.js'; import gribouille from '../data/gribouille.js'; import fredonne from '../data/fredonne.js'; import pari from '../data/pari.js';
 import bac from '../data/bac.js'; import marathon from '../data/marathon.js'; import rafale from '../data/rafale.js'; import echelle from '../data/echelle.js';
 import voyelles from '../data/voyelles.js'; import anagrammes from '../data/anagrammes.js'; import commun from '../data/commun.js'; import phrase from '../data/phrase.js'; import traduit from '../data/traduit.js'; import plusmoins from '../data/plusmoins.js';
-import drapeaux from '../data/drapeaux.js'; import pays from '../data/pays.js'; import serieux from '../data/serieux.js'; import musique from '../data/musique.js'; import ecran from '../data/ecran.js'; import images from '../data/images.js';
+import drapeaux from '../data/drapeaux.js'; import pays from '../data/pays.js'; import serieux from '../data/serieux.js'; import musique from '../data/musique.js'; import ecran from '../data/ecran.js'; import images from '../data/images.js'; import jumeaux from '../data/jumeaux.js';
 
 export const THEMES = { geo: 'Géographie', hist: 'Histoire', sci: 'Sciences', nat: 'Animaux et nature', cine: 'Cinéma', serie: 'Séries', zik: 'Musique', art: 'Art', lit: 'Livres et BD', sport: 'Sport', food: 'Cuisine', jv: 'Jeux vidéo', anime: 'Manga et anime', disney: 'Disney et Pixar', impro: 'Improbable', lang: 'Mots et langues', myth: 'Mythologie', tech: 'Techno', region: 'France et régions', corps: 'Corps et santé', espace: 'Espace', marque: 'Marques et pubs', nostal: 'Nostalgie', quot: 'Vie quotidienne', monde: 'Cultures du monde', fete: 'Fêtes et traditions' };
 // Les styles sont rangés par famille, pour l'affichage et pour varier les propositions du juke-box. Leur fréquence dépend de POIDS.
@@ -71,10 +71,17 @@ export const total = Object.values(BANQUES).reduce((n, b) => n + b.reduce((k, x)
 
 export const melange = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const cle = x => (x.q || x.mot) + (x.c?.length === 2 ? x.c.join() : '');
-const lireVues = () => { try { return JSON.parse(localStorage.getItem('lgq-vues')) || {}; } catch { return {}; } };
-export const oublierVues = () => localStorage.removeItem('lgq-vues');
-export const nbVues = () => Object.values(lireVues()).reduce((n, v) => n + v.length, 0);
-export function marquerVue(banque, x) { const v = lireVues(); (v[banque] = v[banque] || []).includes(cle(x)) || v[banque].push(cle(x)); try { localStorage.setItem('lgq-vues', JSON.stringify(v)); } catch {} }
+// Mémoire des questions posées, de la plus ancienne à la plus récente. Si le navigateur refuse de garder des données, elle tient au moins toute la soirée.
+let secours = {};
+const lireVues = () => { try { return JSON.parse(localStorage.getItem('lgq-vues')) || secours; } catch { return secours; } };
+const garderVues = v => { secours = v; try { localStorage.setItem('lgq-vues', JSON.stringify(v)); } catch {} };
+export const oublierVues = () => { secours = {}; try { localStorage.removeItem('lgq-vues'); } catch {} };
+// Une même information posée dans deux épreuves : quand l'une est sortie, l'autre est mise de côté aussi.
+const JUMELLES = {}; jumeaux.trim().split('\n').filter(Boolean).forEach(l => { const g = l.split('|').map(x => x.split('~')); g.forEach(([b, q]) => { (JUMELLES[b + '~' + q] ||= []).push(...g.filter(y => y[0] !== b || y[1] !== q)); }); });
+export const nbVues = () => Object.entries(lireVues()).reduce((n, [b, v]) => n + (b === 'lignes' ? 0 : v.length), 0);
+export function marquerVue(banque, x) { const v = lireVues(), k = cle(x), noter = (b, q) => { v[b] = (v[b] || []).filter(y => y !== q); v[b].push(q); }; noter(banque, k); (JUMELLES[banque + '~' + k] || []).forEach(([b, q]) => noter(b === 'echelle' || b === 'marathon' ? 'lignes' : b, q)); garderVues(v); }
+/** Une ligne de L'Échelle ou du Grand Huit vient d'être lue : ses jumelles des autres épreuves sont mises de côté. */
+export function marquerLigne(banque, q) { const l = JUMELLES[banque + '~' + q]; if (!l) return; l.forEach(([b, y]) => { if (b !== 'echelle' && b !== 'marathon') marquerVue(b, { q: y }); }); }
 
 /* ---------- Questions signalées ----------  Retirées du jeu sur cet appareil : { b : banque, id, q, r, motif, d } */
 const lireNulles = () => { try { const l = JSON.parse(localStorage.getItem('lgq-nulles')); return Array.isArray(l) ? l : []; } catch { return []; } };
@@ -86,9 +93,9 @@ export const signaler = x => { if (!estNulle(x.b, x.id)) garderNulles([...nulles
 export const remettre = i => garderNulles(nulles.filter((_, j) => j !== i));
 const bonne = b => x => !estNulle(b, x.q || x.mot);
 /** Question [énoncé, réponse] d'un niveau de L'Échelle ; si elle a été retirée, celle du niveau le plus proche. */
-export const ligneEchelle = (th, niv) => { const l = BANQUES.echelle.find(x => x.q === th).l; return [0, -1, 1, -2, 2, -3, 3].map(d => l[niv - 1 + d]).find(x => x && !estNulle('echelle', x[0])) || l[niv - 1]; };
+export const ligneEchelle = (th, niv) => { const l = BANQUES.echelle.find(x => x.q === th).l; const vues = new Set(lireVues().lignes || []), ok = [0, -1, 1, -2, 2, -3, 3].map(d => l[niv - 1 + d]).filter(x => x && !estNulle('echelle', x[0])); return ok.slice(0, 3).find(x => !vues.has(x[0])) || ok[0] || l[niv - 1]; };
 /** Les huit questions d'un Grand Huit ; une question retirée est remplacée par celle d'une autre série. */
-export const lignesMarathon = g => { const libres = melange(BANQUES.marathon.filter(x => x !== g).flatMap(x => x.l).filter(x => !estNulle('marathon', x[0]))); return g.l.map(x => estNulle('marathon', x[0]) && libres.length ? libres.pop() : x); };
+export const lignesMarathon = g => { const libres = melange(BANQUES.marathon.filter(x => x !== g).flatMap(x => x.l).filter(x => !estNulle('marathon', x[0]))); const vues = new Set(lireVues().lignes || []), dite = x => estNulle('marathon', x[0]) || vues.has(x[0]); return g.l.map(x => dite(x) ? libres.find((y, i) => !dite(y) && libres.splice(i, 1)) || x : x); };
 
 /* ---------- Difficulté ---------- */
 export const DOSES = { facile: 'Facile', moyen: 'Équilibrée', corse: 'Corsée' };
@@ -109,9 +116,9 @@ export function tirer(banque, n, exclus = [], marquer = true, plan = null) {
   const choisir = (liste, k) => { if (plan) return parNiveau(liste, plan.slice(-k)); if (banque === 'btm' || banque === 'bte') return doser(liste, k); const pris = [], nb = {}, poids = x => nb[x.th] || 0; liste = melange(liste);
     while (pris.length < k && liste.length) { let m = 0; for (let i = 1; i < liste.length; i++) if (poids(liste[i]) < poids(liste[m])) m = i; const [x] = liste.splice(m, 1); nb[x.th] = (nb[x.th] || 0) + 1; pris.push(x); } return pris; };
   let out = choisir(base.filter(x => !vues.has(cle(x))), n);
-  if (out.length < n) { // banque épuisée : on repart à zéro pour cette épreuve
-    const v = lireVues(); delete v[banque]; try { localStorage.setItem('lgq-vues', JSON.stringify(v)); } catch {}
-    out = out.concat(choisir(base.filter(x => !out.includes(x)), n - out.length));
+  if (out.length < n) { // tout est déjà passé : on reprend les plus anciennes, jamais celles des dernières parties
+    const rang = new Map((lireVues()[banque] || []).map((k, i) => [k, i])), reste = base.filter(x => !out.includes(x)).sort((a, b) => (rang.get(cle(a)) ?? -1) - (rang.get(cle(b)) ?? -1)), m = n - out.length;
+    out = out.concat(choisir(reste.slice(0, Math.max(m * 2, Math.ceil(reste.length / 3))), m));
   }
   if (marquer) out.forEach(x => marquerVue(banque, x));
   return out;
