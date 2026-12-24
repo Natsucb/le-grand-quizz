@@ -232,7 +232,7 @@ Combien de côtés a un hexagone ?|Six
 Combien de jours en février, une année normale ?|28
 Combien de mousquetaires avec d'Artagnan ?|Quatre
 Combien font la moitié de 90 ?|45
-Combien de doigts a une personne, pieds compris ?|Vingt
+Combien a-t-on de doigts et d'orteils en tout ?|Vingt
 Combien de mois dans une année ?|Douze
 # Le wagon des contraires
 Quel est le contraire de « chaud » ?|Froid

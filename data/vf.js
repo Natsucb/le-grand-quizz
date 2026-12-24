@@ -238,7 +238,6 @@ voyage|Le Machu Picchu se trouve au Mexique.|F|Il est au Pérou.
 voyage|La tour de Pise penche depuis sa construction.|V|Le sol s'est affaissé dès les premiers étages.
 myst|Le vendredi 13 porte malheur aussi en Espagne.|F|Là-bas, c'est le mardi 13.
 myst|Le « monstre du Loch Ness » de la photo de 1934 était un jouet.|V|Un sous-marin miniature avec une tête ajoutée.
-tele|Le père Fouras parle français avec les candidats de « Fort Boyard ».|V|Il pose ses énigmes depuis la vigie.
 rire|Charlie Chaplin a gagné un concours de sosies de Charlie Chaplin.|F|La légende dit même qu'il aurait perdu, mais rien n'est prouvé.
 celeb|Albert Einstein a refusé de devenir président d'Israël.|V|On le lui a proposé en 1952.
 food|Les carottes ont toujours été orange.|F|Il y en avait surtout des violettes et des jaunes.

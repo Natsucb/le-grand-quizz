@@ -104,7 +104,7 @@ monde|Combien de langues parle-t-on dans le monde, environ ?|7000|langues
 hist|Combien de pièces compte le château de Versailles ?|2300|pièces
 hist|Combien de personnes se trouvaient à bord du Titanic, environ ?|2200|personnes
 geo|Quelle est l'altitude de l'Everest ?|8849|mètres
-geo|Combien d'États comptent les États-Unis ?|50|États
+geo|Combien y a-t-il d'États aux États-Unis ?|50|États
 geo|Combien de pays partagent une frontière terrestre avec la Chine ?|14|pays|Autant que la Russie.
 geo|Combien mesure le Nil, selon la valeur la plus citée ?|6650|kilomètres
 geo|Combien de fuseaux horaires couvre la Russie ?|11|fuseaux

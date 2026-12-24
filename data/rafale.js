@@ -974,7 +974,7 @@ Prénom de Federer ?|Roger
 Prénom de Djokovic ?|Novak
 Prénom de Noah, le tennisman chanteur ?|Yannick
 Prénom de Platini ?|Michel
-Prénom de Deschamps, le sélectionneur ?|Didier
+Prénom de Deschamps, sélectionneur champion en 2018 ?|Didier
 Prénom de Griezmann ?|Antoine
 Prénom de Giroud ?|Olivier
 Prénom de Pogba ?|Paul

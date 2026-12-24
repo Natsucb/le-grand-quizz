@@ -1261,4 +1261,7 @@ impro2|Quel légume fait pleurer quand on le coupe ?|L'oignon
 impro2|Quelle phrase dit-on avant de faire une bêtise entre amis : « Tiens-moi ma… » ?|Bière
 impro2|Que met-on sous le sapin sans jamais l'arroser ?|Les cadeaux
 impro2|Quel meuble rencontre toujours le petit orteil ?|La table basse, ou un pied de lit
+foot2|Quel ancien numéro 10 est devenu sélectionneur des Bleus en 2026 ?|Zinédine Zidane
+foot3|Quel Anglais du Bayern a reçu le Ballon d'or 2026 ?|Harry Kane
+foot2|Quel club français a gagné la Ligue des champions en 2025 et en 2026 ?|Le PSG
 `;
