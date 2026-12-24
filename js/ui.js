@@ -26,7 +26,11 @@ export function scene(s, role, eq) {
   if (s.ech) { const { ech, ...r } = s; return `<div class="cote">${echelle(ech, role, eq)}<div>${scene(r, role)}</div></div>`; }
   let o = '';
   if (s.lab) o += `<p class="etiq">${pastilleTh(s.th)}<span>${typo(s.lab)}</span>${s.niv ? `<span class="niv" role="img" aria-label="Question ${NIVEAUX[s.niv]}">${[1, 2, 3].map(i => `<i class="${i <= s.niv ? 'on' : ''}"></i>`).join('')}</span>` : ''}</p>`;
-  if (s.img) o += s.img.dr ? `<div class="visuel drapeau"><img src="img/drapeaux/${h(s.img.dr)}.svg" alt="Drapeau à deviner"></div>` : `<div class="visuel pays"><svg viewBox="0 0 300 300" role="img" aria-label="Silhouette de pays à deviner"><path d="${PAYS[s.img.pays]?.[1] || ''}"/></svg></div>`;
+  if (s.img?.url) { // cadre : la partie utile de l'image (gauche, haut, largeur, hauteur), puis sa forme (largeur / hauteur)
+    const [x, y, l, t, r] = s.img.cadre, p = (a, b) => (100 * a / b).toFixed(2) + '%';
+    o += `<figure class="visuel photo" style="--r:${r}"><div><img src="${h(s.img.url)}" alt="Image à deviner" referrerpolicy="no-referrer" decoding="sync" style="width:${p(1, l)};height:${p(1, t)};left:-${p(x, l)};top:-${p(y, t)}" onerror="if(this.src.includes('upload.wiki')&&this.src.includes('/thumb/'))this.src=this.src.replace('upload.wiki','thumb.wiki');else this.parentNode.classList.add('panne')"></div><figcaption>${h(s.img.cr || '')}</figcaption></figure>`;
+  }
+  else if (s.img) o += s.img.dr ? `<div class="visuel drapeau"><img src="img/drapeaux/${h(s.img.dr)}.svg" alt="Drapeau à deviner"></div>` : `<div class="visuel pays"><svg viewBox="0 0 300 300" role="img" aria-label="Silhouette de pays à deviner"><path d="${PAYS[s.img.pays]?.[1] || ''}"/></svg></div>`;
   if (s.disque) o += `<div class="disque ${s.disque.on ? 'tourne' : ''} ${s.disque.cov ? 'pochette' : ''}">${s.disque.cov ? `<img src="${h(s.disque.cov)}" alt="" onerror="this.remove()">` : ''}<i></i></div>`;
   if (s.emo) o += `<div class="emo">${h(s.emo)}</div>`;
   if (s.mot) o += `<div class="lettres">${h(s.mot)}</div>`;

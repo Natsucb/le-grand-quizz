@@ -5,7 +5,7 @@ import ordre from '../data/ordre.js'; import repliques from '../data/repliques.j
 import mime from '../data/mime.js'; import gribouille from '../data/gribouille.js'; import fredonne from '../data/fredonne.js'; import pari from '../data/pari.js';
 import bac from '../data/bac.js'; import marathon from '../data/marathon.js'; import rafale from '../data/rafale.js'; import echelle from '../data/echelle.js';
 import voyelles from '../data/voyelles.js'; import anagrammes from '../data/anagrammes.js'; import commun from '../data/commun.js'; import phrase from '../data/phrase.js'; import traduit from '../data/traduit.js'; import plusmoins from '../data/plusmoins.js';
-import drapeaux from '../data/drapeaux.js'; import pays from '../data/pays.js'; import serieux from '../data/serieux.js'; import musique from '../data/musique.js'; import ecran from '../data/ecran.js';
+import drapeaux from '../data/drapeaux.js'; import pays from '../data/pays.js'; import serieux from '../data/serieux.js'; import musique from '../data/musique.js'; import ecran from '../data/ecran.js'; import images from '../data/images.js';
 
 export const THEMES = { geo: 'Géographie', hist: 'Histoire', sci: 'Sciences', nat: 'Animaux et nature', cine: 'Cinéma', serie: 'Séries', zik: 'Musique', art: 'Art', lit: 'Livres et BD', sport: 'Sport', food: 'Cuisine', jv: 'Jeux vidéo', anime: 'Manga et anime', disney: 'Disney et Pixar', impro: 'Improbable', lang: 'Mots et langues', myth: 'Mythologie', tech: 'Techno', region: 'France et régions', corps: 'Corps et santé', espace: 'Espace', marque: 'Marques et pubs', nostal: 'Nostalgie', quot: 'Vie quotidienne', monde: 'Cultures du monde', fete: 'Fêtes et traditions' };
 // Les styles sont rangés par famille, pour l'affichage et pour varier les propositions du juke-box. Leur fréquence dépend de POIDS.
@@ -62,6 +62,7 @@ export const BANQUES = {
   plusmoins: L(plusmoins).map(([th, q, a, b, note]) => ({ th, q: q, c: [a, b], note })),
   drapeaux: drapeaux.map(([code, nom]) => ({ q: nom, code, nom })),
   pays: pays.map(([nom], n) => ({ q: nom, n, nom })),
+  images: L(images).map(([type, r, ok, img, cadre, cr]) => ({ th: { Film: 'cine', 'Série': 'serie', Anime: 'anime', 'Dessin animé': 'disney', 'Jeu vidéo': 'jv', 'Célébrité': 'hist', Lieu: 'geo', Tableau: 'art' }[type], type, q: `${type} : ${r}`, r, note: ok ? `On accepte aussi : ${ok.split(';').join(', ')}.` : '', img, cadre: cadre.split(',').map(Number), cr })),
   btm: musique.map(m => ({ ...m, q: m.w + m.a, th: m.s })),
   bte: ecran.map(m => ({ ...m, q: m.o + m.w, th: m.s }))
 };

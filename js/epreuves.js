@@ -1,4 +1,4 @@
-// Les 39 épreuves. Chaque moteur décrit : init, scène publique, commandes du maître du jeu, actions, messages des équipes.
+// Les 40 épreuves. Chaque moteur décrit : init, scène publique, commandes du maître du jeu, actions, messages des équipes.
 import { BANQUES, BAC, THEMES, STYLES, melange, tirer, marquerVue, estNulle, ligneEchelle, lignesMarathon, categorie } from './contenu.js';
 import { h, pl } from './ui.js';
 
@@ -14,7 +14,7 @@ const toutes = (R, H) => { const l = H.eq().filter(e => e.cid && H.enLigne(e)); 
 const JUMEAUX = [['mc', 'id', 'pl', 'sg'], ['nl', 'lu'], ['ro', 'td'], ['ie', 'ci'], ['au', 'nz'], ['si', 'sk']];
 const jumeaux = (a, b) => JUMEAUX.some(g => g.includes(a) && g.includes(b));
 /* ---------- Buzzer ---------- */
-const VALEUR = { buzz: 2, emoji: 2, repliques: 2, bte: 2, duel: 1, voyelles: 2, anagrammes: 2, commun: 2, phrase: 2, traduit: 2 };
+const VALEUR = { buzz: 2, emoji: 2, repliques: 2, bte: 2, duel: 1, voyelles: 2, anagrammes: 2, commun: 2, phrase: 2, traduit: 2, images: 2 };
 const majus = s => s.toUpperCase().replace(/Œ/g, 'OE').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 const sansVoyelles = s => majus(s).replace(/[’'-]/g, ' ').replace(/[AEIOUY]/g, '').split(/\s+/).filter(Boolean).join('  ');
 const secouer = s => { const a = [...majus(s)]; let m; do m = melange(a); while (m.join('') === a.join('')); return m.join(' '); };
@@ -35,6 +35,7 @@ const buzzer = {
       if (k === 'voyelles') return { lab: x.type + ' sans voyelles', mot: sansVoyelles(x.q), rep: x.q };
       if (k === 'anagrammes') return { lab: x.type, mot: secouer(x.q), rep: x.q };
       if (k === 'commun') return { lab: 'Quel est leur point commun ?', puces: melange(x.l).map(v => [v, 0]), rep: x.r, note: x.note };
+      if (k === 'images') return { lab: { Film: 'Quel film ?', 'Série': 'Quelle série ?', Anime: 'Quel anime ?', 'Dessin animé': 'Quel dessin animé ?', 'Jeu vidéo': 'Quel jeu vidéo ?', 'Célébrité': 'Qui est-ce ?', Lieu: 'Quel est ce lieu ?', Tableau: 'Quelle est cette œuvre ?' }[x.type], img: { url: x.img, cadre: x.cadre, cr: x.cr }, rep: x.r, note: x.note };
       if (k === 'phrase') return { lab: x.th === 'marque' ? 'Finissez le slogan' : 'Finissez la phrase', q: x.q, rep: x.r };
       if (k === 'traduit') return { lab: { Chanson: 'Quel est le vrai titre de cette chanson ?', Film: 'Quel est le vrai titre de ce film ?', 'Série': 'Quel est le vrai titre de cette série ?', 'Jeu vidéo': 'Quel est le vrai titre de ce jeu ?' }[x.type], q: `« ${x.q} »`, rep: x.r, note: x.note };
       return { lab: THEMES[x.th], th: x.th, niv: x.niv, q: x.q, rep: x.r, note: x.note };
@@ -44,6 +45,7 @@ const buzzer = {
   prep(R, H) { R.res = []; R.hors = []; R.main = null; R.nb = 1; R.etape = 'ouvert'; R.son = false; const x = R.items[R.i]; if (x.m) H.extrait('charger', x.m); H.ouvrir(); },
   scene(R, t, H) {
     const x = R.items[R.i], rev = R.etape === 'reveal', s = { lab: x.lab, th: x.th, niv: x.niv, q: x.q, emo: x.emo, ch: x.ch, mot: x.mot, puces: x.puces, gros: !!x.puces };
+    if (x.img) { s.img = { ...x.img, cr: rev ? x.img.cr : '' }; s.pre = R.items[R.i + 1]?.img.url; }
     if (x.ind) s.ind = x.ind.slice(0, R.nb);
     if (x.ind && !rev) s.info = `${pl(6 - R.nb, 'point')} en jeu`;
     if (x.m) s.disque = { on: R.son, cov: rev ? x.m.c : null };
@@ -538,7 +540,7 @@ export function publique(s, role) {
   const rien = !s.q && !s.ind; delete s.q; delete s.ind; delete s.ch; delete s.lu; delete s.gros;
   if (role === 'tv') { if (!rien && !s.rep && !s.img && !s.emo && !s.mot && !s.big) s.dit = s.dit || 'Écoutez bien le maître du jeu'; return s; }
   // Téléphones : ni images, ni propositions, ni réponses. On regarde les autres joueurs, pas son écran.
-  for (const k of ['puces', 'liste', 'rep', 'note', 'bon', 'emo', 'mot', 'img', 'disque']) delete s[k];
+  for (const k of ['puces', 'liste', 'rep', 'note', 'bon', 'emo', 'mot', 'img', 'pre', 'disque']) delete s[k];
   if (!s.tour) { delete s.lab; delete s.th; } delete s.niv; if (s.in?.k === 'buzz') delete s.ech;
   return s;
 }
@@ -610,7 +612,7 @@ export function aFaire(R, H) {
   if (m === themes) { const c = H.team(R.cible)?.n; return { theme: R.k === 'cadeau' ? `Lisez les trois thèmes. ${n} choisit le pire pour une équipe adverse.` : `Lisez les trois ${R.k === 'juke' ? 'styles' : 'thèmes'}. ${n} en choisit un.`, rival: `${n} désigne l’équipe qui reçoit le cadeau.`, pret: `${n} désigne la personne qui répond. Lisez ensuite les questions à la suite, sans pause.`, jeu: 'Lisez la question, touchez Juste ou Faux, et la suivante arrive aussitôt.', decide: `Demandez à ${n} : vous gardez vos points, ou vous continuez ?`, question: R.k === 'juke' ? `Lancez l’extrait. ${n} donne le titre et l’artiste.` : `Lisez la question. Seule ${c || n} répond.` }[t]; }
   if (m === grille) return t === 'theme' ? `${n} choisit un thème et un niveau, affichés sur les téléphones. Touchez la case ici.` : `Lisez la question. Seule ${n} répond.`;
   if (m === nioui) return t === 'pret' ? `${n} choisit une personne. Elle devra tenir 45 secondes.` : 'Posez vite les questions. À la première erreur, touchez « Il l’a dit ! ».';
-  if (m === buzzer) return x.ch ? `${x.neuf ? 'Nouvelle série : annoncez d’abord les trois cases. ' : ''}Lisez « ${x.q} » et attendez qu’une équipe buzze.` : x.m ? (R.son ? 'Écoutez : la musique s’arrête dès qu’une équipe buzze.' : 'Montez le son et lancez l’extrait.') : x.ind ? 'Lisez l’indice. Si personne ne buzze, donnez le suivant.' : x.emo || x.mot ? montre : x.puces ? 'Lisez les quatre mots et attendez qu’une équipe buzze.' : 'Lisez à voix haute et attendez qu’une équipe buzze.';
+  if (m === buzzer) return x.ch ? `${x.neuf ? 'Nouvelle série : annoncez d’abord les trois cases. ' : ''}Lisez « ${x.q} » et attendez qu’une équipe buzze.` : x.m ? (R.son ? 'Écoutez : la musique s’arrête dès qu’une équipe buzze.' : 'Montez le son et lancez l’extrait.') : x.ind ? 'Lisez l’indice. Si personne ne buzze, donnez le suivant.' : x.img ? 'Tout le monde regarde la télé. La première équipe qui reconnaît l’image buzze.' : x.emo || x.mot ? montre : x.puces ? 'Lisez les quatre mots et attendez qu’une équipe buzze.' : 'Lisez à voix haute et attendez qu’une équipe buzze.';
   if (m === saisie) return t === 'lire' ? 'Lisez la question à voix haute, puis lancez les réponses.' : 'Attendez les réponses sur les téléphones. Tout s’arrête à la fin du temps.';
   if (m === echelle) return { theme: `Lisez les trois thèmes. ${n} en choisit un.`, niveau: `${n} choisit un niveau de 1 à 10.`, question: `Lisez la question. Seule ${n} répond.` }[t];
   if (m === cartes) return t === 'pret' ? `Une personne de ${n} fait deviner. Lancez quand elle est prête.` : 'Touchez « Trouvé » à chaque bonne réponse, ici ou sur le téléphone de l’équipe.';
@@ -631,6 +633,7 @@ export const EPREUVES = {
   vf: E('Vrai ou Faux', oral, 'orange', 'Une affirmation étonnante : on y croit ou pas ?', ['On lit à chaque équipe une affirmation un peu étonnante.', 'Décidez ensemble si elle est vraie ou fausse, puis répondez à voix haute.', 'Si vous avez raison, vous gagnez 2 points. Si vous avez tort, vous ne perdez rien.'], 2, 'affirmations', .5, true),
   btm: E('Blind Test Musique', buzzer, 'violet', 'Reconnaissez des chansons de tous les styles et de toutes les époques', ['On passe un extrait de chanson. Buzzez dès que vous le reconnaissez : la musique s’arrête et vous répondez.', 'Le titre ou l’artiste rapporte 1 point. Si vous donnez les deux, vous gagnez 3 points.', 'Vous n’avez droit qu’à un essai par extrait. Si vous vous trompez, la musique reprend pour les autres.'], 10, 'extraits', .7),
   bte: E('Blind Test Écran', buzzer, 'rouge', 'Musiques de films, de séries, de Disney, d’animes et de jeux vidéo', ['On passe la musique d’un film, d’une série, d’un Disney, d’un anime ou d’un jeu vidéo.', 'Buzzez et dites de quelle œuvre elle vient. On ne vous demande pas le titre du morceau.', 'Une bonne réponse rapporte 2 points. Si vous vous trompez, la musique reprend pour les autres.'], 10, 'extraits', .7),
+  images: { ...E('Arrêt sur image', buzzer, 'turquoise', 'Un film, une star, un lieu… une image s’affiche sur la télé, à vous de la reconnaître', ['Une image s’affiche sur la télé : un film, une série, un anime, un jeu vidéo, un lieu, un tableau ou une célébrité.', 'Buzzez dès que vous la reconnaissez, puis dites ce que c’est. Une bonne réponse rapporte 2 points.', 'Si vous vous trompez, les autres équipes peuvent encore buzzer.'], 8, 'images', .5), ecran: true },
   serieux: E('Sérieusement ?!', oral, 'rose', 'Des histoires incroyables, et pourtant vraies', ['On pose à chaque équipe une question sur une histoire vraie, mais difficile à croire. Il y a quatre réponses possibles.', 'Personne n’est censé savoir : discutez, éliminez, tentez. Une bonne réponse rapporte 2 points.', 'Si vous vous trompez, les autres équipes peuvent buzzer pour prendre 1 point. On vous raconte ensuite toute l’histoire.'], 2, 'histoires', .9, true),
   nombre: E('Au Pif', saisie, 'turquoise', 'La réponse est un nombre, approchez-vous le plus possible', ['La réponse à chaque question est un nombre. Mettez-vous d’accord et tapez votre estimation sur le téléphone, sans la dire tout haut.', 'L’équipe la plus proche gagne 3 points, la deuxième 1 point.', 'Si vous tombez exactement sur le bon nombre, vous gagnez 5 points.'], 6, 'questions', .9),
   indices: E('Qui suis-je ?', buzzer, 'bleu', 'Cinq indices pour trouver un personnage, un lieu ou un objet', ['Il faut trouver qui ou quoi se cache derrière cinq indices. Le premier est difficile, le dernier est facile.', 'Avec un seul indice, la bonne réponse vaut 5 points. Elle perd 1 point à chaque indice de plus.', 'Buzzez quand vous voulez, mais vous n’avez qu’un essai par énigme : si vous vous trompez, les autres continuent sans vous.'], 5, 'énigmes', 1.3),
