@@ -35,9 +35,6 @@ export function creerPlateau() {
     });
   }
   let der = null;
-  // Télé peu puissante : si l'image saccade, les décors arrêtent de bouger et tout le reste devient plus fluide.
-  let images = 0, lent = 0; const compte = () => { images++; requestAnimationFrame(compte); }; compte();
-  const veille = setInterval(() => { const n = images / 4; images = 0; if (document.visibilityState !== 'visible') return; lent = n < 24 ? lent + 1 : 0; if (lent >= 2) { document.body.classList.add('leger'); clearInterval(veille); } }, 4000);
   return {
     /** V : la vue reçue ; av : la précédente ; petit : l'écran a une image à montrer, le plateau se fait discret. */
     montrer(V, av, petit) {
