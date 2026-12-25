@@ -1218,4 +1218,364 @@ impro2|Quel meuble rencontre toujours le petit orteil ?|La table basse, ou un pi
 foot2|Quel ancien numéro 10 est devenu sélectionneur des Bleus en 2026 ?|Zinédine Zidane|Il a pris la suite de Didier Deschamps, après quatorze ans de règne.
 foot3|Quel Anglais du Bayern a reçu le Ballon d'or 2026 ?|Harry Kane|Attaquant du Bayern et capitaine de l'Angleterre. Il a longtemps été connu comme le grand joueur sans trophée.
 foot2|Quel club français a gagné la Ligue des champions en 2025 et en 2026 ?|Le PSG|La finale 2025 avait fini à 5-0 contre l'Inter Milan : le plus gros écart jamais vu en finale.
+argent1|Comment appelle-t-on l'argent qu'on laisse en plus au serveur ?|Le pourboire|Au départ, c'était vraiment « pour boire » : de quoi se payer un verre.
+argent1|Où retire-t-on des billets avec sa carte, dans la rue ?|Au distributeur|Le premier a été installé à Londres en 1967. On y mettait un papier spécial, pas une carte.
+argent1|Combien de chiffres compose-t-on pour payer avec sa carte bancaire ?|Quatre|On raconte que l'inventeur en voulait six, mais que sa femme n'en retenait que quatre.
+argent1|Avec quel bout de papier signé paie-t-on encore, surtout dans les associations ?|Un chèque|La France est l'un des derniers pays d'Europe à en utiliser autant.
+argent1|Comment appelle-t-on l'argent que la banque vous prête pour acheter une maison ?|Un crédit (un prêt, un emprunt)|Le mot vient du latin « credere », croire. La banque croit que vous allez rembourser.
+argent1|Quand le compte passe sous zéro, on dit qu'on est à quoi ?|À découvert|Et ça coûte cher : la banque prend des frais, justement à ceux qui n'ont plus rien.
+argent1|Comment appelle-t-on la somme versée chaque mois au propriétaire d'un appartement ?|Le loyer|On le paie souvent en début de mois. C'est le premier poste de dépense de beaucoup de familles.
+argent1|Quelle monnaie utilise-t-on aux États-Unis ?|Le dollar|Le nom vient du « thaler », une vieille pièce d'argent d'Europe centrale.
+argent2|Que donne-t-on pour recevoir un virement, un long code qui commence par FR en France ?|L'IBAN (ou le RIB)|Il compte 27 caractères en France. En Norvège, il n'en faut que 15.
+argent2|Comment appelle-t-on la personne qui possède des morceaux d'une entreprise ?|Un actionnaire|Avec une seule action, on a déjà le droit de venir à l'assemblée générale.
+argent2|Quel impôt local paie le propriétaire d'un logement chaque automne ?|La taxe foncière|À la Révolution, on taxait aussi les portes et les fenêtres. Du coup, certains les muraient.
+argent2|Comment appelle-t-on le fait de rendre honnête, en apparence, de l'argent sale ?|Le blanchiment|Les escrocs aiment les commerces qui encaissent beaucoup de billets : personne ne compte les clients.
+argent2|Comment appelle-t-on un pays où l'on cache son argent pour échapper à l'impôt ?|Un paradis fiscal|En anglais, c'est un « tax haven », un havre, un refuge. En français, on en a fait un paradis.
+argent2|Quel quartier de Paris désigne le ministère de l'Économie ?|Bercy|Le bâtiment a les pieds dans la Seine. Avant 1989, le ministère était dans le palais du Louvre.
+argent2|Quel aliment se cache à l'origine du mot « salaire » ?|Le sel|« Salarium », en latin. Le lien exact avec la paie des soldats romains reste discuté.
+argent3|Quel ingénieur célèbre figurait sur le dernier billet de 200 francs ?|Gustave Eiffel|Au dos, on voyait le pied de sa tour. Le billet de 100 francs, lui, montrait Paul Cézanne.
+argent2|Dans quel fort américain dort une énorme réserve d'or ?|Fort Knox|Il est dans le Kentucky. Dans « Goldfinger », le méchant veut rendre cet or radioactif.
+argent3|Quelle banque américaine a fait faillite en septembre 2008, en pleine crise ?|Lehman Brothers|Elle avait plus de 150 ans. Tout était parti de prêts immobiliers accordés à des gens qui ne pouvaient pas rembourser.
+argent3|Quel pays d'Afrique a imprimé un billet de cent mille milliards de dollars ?|Le Zimbabwe|En 2009. Il ne valait presque rien. Aujourd'hui, les collectionneurs l'achètent plus cher.
+argent3|Dans quelle ville de Gironde fabrique-t-on les pièces de monnaie françaises ?|Pessac|L'usine de la Monnaie de Paris y est installée depuis 1973. Elle frappe aussi des pièces pour d'autres pays.
+argent3|Quel investisseur américain est surnommé « l'oracle d'Omaha » ?|Warren Buffett|Milliardaire, il a gardé la maison qu'il avait achetée en 1958.
+argent3|Quel ministre de Louis XIV a remis de l'ordre dans les caisses du royaume ?|Colbert|Il a pris la place de Fouquet, arrêté pour avoir vécu un peu trop richement au goût du roi.
+argent3|Quel Bangladais a eu le prix Nobel de la paix en 2006 pour ses tout petits prêts aux pauvres ?|Muhammad Yunus|C'est le microcrédit. Ses premiers prêts : 27 dollars, sortis de sa poche, pour 42 personnes.
+maths1|Combien font 9 fois 9 ?|81|Dans la table de 9, les chiffres du résultat font toujours 9 quand on les additionne : 8 + 1.
+maths1|Combien de côtés a un pentagone ?|Cinq|Comme le bâtiment de l'armée américaine, près de Washington.
+maths1|Quel est le double de 75 ?|150|Pour aller vite : deux fois 70, puis deux fois 5.
+maths1|Combien y a-t-il de centimètres dans un mètre ?|100|Le mètre est né pendant la Révolution française. Avant, chaque région avait ses mesures.
+maths1|Quel instrument sert à tracer des cercles ?|Le compas|Et à se piquer le doigt, comme tout écolier l'a découvert.
+maths1|Quel instrument en demi-cercle mesure les angles ?|Le rapporteur|Rien à voir avec celui qui va tout raconter à la maîtresse.
+maths1|Quelle figure a quatre côtés égaux et quatre angles droits ?|Le carré|Un losange a aussi quatre côtés égaux. Ce sont les angles droits qui changent tout.
+maths1|Combien font la moitié et le quart de 100, additionnés ?|75|Cinquante plus vingt-cinq.
+maths2|Quel nombre peut-on multiplier par n'importe quoi sans jamais changer de valeur ?|Zéro|Il est venu d'Inde, puis du monde arabe. Les Romains comptaient sans lui.
+maths2|Quel savant grec aurait crié « Eurêka » dans son bain ?|Archimède|Il venait de comprendre pourquoi les objets flottent. Il serait sorti nu dans la rue.
+maths2|Combien d'arêtes a un cube ?|12|Six faces, huit sommets, douze arêtes.
+maths2|Quelle est la racine carrée de 81 ?|9|Parce que 9 × 9 font 81. Le signe √ est apparu au 16e siècle.
+maths2|Combien font 15 % de 200 ?|30|Dix pour cent, c'est 20. La moitié, c'est 10. On additionne.
+maths2|Comment appelle-t-on la distance du centre au bord d'un cercle ?|Le rayon|Le diamètre fait le double.
+maths2|Combien font deux à la puissance dix ?|1 024|D'où la vieille habitude des informaticiens : un kilo-octet de 1 024 octets.
+maths2|Dans une division, comment appelle-t-on ce qui n'a pas pu être partagé ?|Le reste|Quand il est de zéro, on dit que la division « tombe juste ».
+maths2|Quel jour fête-t-on le nombre pi ?|Le 14 mars|À l'américaine, ça s'écrit 3/14. C'est aussi l'anniversaire d'Einstein.
+maths3|Combien font tous les nombres de 1 à 100, additionnés ?|5 050|On raconte que Gauss a trouvé en quelques secondes, enfant : 50 paires qui font 101.
+maths3|Quel mathématicien français est mort à 20 ans après un duel, en 1832 ?|Évariste Galois|La nuit d'avant, il a écrit à un ami pour résumer ses découvertes. On les étudie encore.
+maths3|Quel théorème, posé vers 1637, n'a été démontré qu'en 1994 ?|Le grand théorème de Fermat|Fermat disait avoir la preuve, mais pas la place dans la marge. L'Anglais Andrew Wiles l'a trouvée.
+maths3|Quelle femme antique enseignait les mathématiques à Alexandrie ?|Hypatie|Elle a été tuée par une foule en 415. Le film « Agora » raconte son histoire.
+maths3|Quel philosophe français a donné son nom au repère avec un axe x et un axe y ?|Descartes|On dit « repère cartésien ». C'est aussi lui, « Je pense, donc je suis ».
+maths3|Combien de zéros y a-t-il dans un milliard ?|Neuf|Attention à l'anglais : « billion » veut dire milliard, pas billion.
+maths3|Quel mot, venu de l'arabe, désigne le calcul avec des lettres ?|L'algèbre|« Al-jabr », dans le titre d'un livre d'Al-Khwarizmi, vers 820. Son nom à lui a donné « algorithme ».
+droit1|Comment appelle-t-on l'habit noir des avocats ?|La robe|Elle avait 33 boutons, dit-on, comme l'âge du Christ. Les avocats étaient souvent des hommes d'Église.
+droit1|Quel petit marteau frappe le juge dans les films américains ?|Le maillet|Les juges français n'en ont pas. Ils ont une sonnette, ou leur voix.
+droit1|Que jure un témoin avant de parler au tribunal ?|De dire la vérité|« Toute la vérité, rien que la vérité ». Mentir ensuite peut coûter cinq ans de prison.
+droit1|Comment appelle-t-on la personne qui a vu la scène et vient la raconter au juge ?|Un témoin|Et la mémoire est traître : beaucoup d'erreurs judiciaires viennent de témoins sincères.
+droit1|Comment appelle-t-on la somme à payer quand on se gare mal ?|Une amende (un PV, une contravention)|Le PV, c'est le « procès-verbal ». Depuis 2018, chaque ville fixe le prix du stationnement non payé.
+droit1|Jusqu'à la preuve du contraire, tout suspect est présumé quoi ?|Innocent|C'est écrit dans la Déclaration des droits de l'homme de 1789.
+droit1|Comment appelle-t-on l'enfermement d'un suspect au commissariat, le temps de l'interroger ?|La garde à vue|Vingt-quatre heures, souvent renouvelables une fois. On a droit à un avocat et au silence.
+droit2|Quel métier signe les ventes de maisons et s'occupe des héritages ?|Notaire|Les fameux « frais de notaire » sont surtout des taxes : l'essentiel part à l'État et aux collectivités.
+droit2|Quel métier vient constater un dégât ou saisir des meubles ?|Huissier (commissaire de justice)|Depuis 2022, huissiers et commissaires-priseurs judiciaires font un seul métier.
+droit2|Comment appelle-t-on le magistrat qui enquête sur les affaires les plus graves ?|Le juge d'instruction|Il enquête « à charge et à décharge » : il cherche aussi ce qui peut innocenter.
+droit2|Comment appelle-t-on un second procès, demandé par quelqu'un qui n'est pas d'accord avec le premier ?|Un appel|On dit « faire appel ». Le délai est court : dix jours après une condamnation pénale.
+droit2|Quelle loi de 1975 porte le nom de la ministre qui l'a défendue, sur l'avortement ?|La loi Veil|Simone Veil a parlé devant une Assemblée où il n'y avait presque que des hommes.
+droit2|Comment appelle-t-on une preuve qui montre qu'on était ailleurs au moment du crime ?|Un alibi|En latin, ça veut tout simplement dire « ailleurs ».
+droit2|Comment appelle-t-on un crime dont la justice ne peut plus s'occuper parce qu'il est trop ancien ?|Prescrit (il y a prescription)|En France, un meurtre se prescrit en général au bout de 20 ans. Un crime contre l'humanité, jamais.
+droit2|Quel écrivain a publié « J'accuse » en une de L'Aurore ?|Émile Zola|En janvier 1898. Condamné pour ça, il a dû partir se cacher à Londres.
+droit2|Quel bracelet permet de purger sa peine à la maison ?|Le bracelet électronique|Il se porte à la cheville. S'il s'éloigne trop du boîtier, une alarme sonne.
+droit2|Comment appelle-t-on l'accord signé devant notaire avant un mariage pour séparer les biens ?|Un contrat de mariage|Sans contrat, ce qu'on gagne pendant le mariage est à moitié à l'autre.
+droit3|Quel célèbre recueil de lois a été gravé sur une pierre noire à Babylone ?|Le Code d'Hammurabi|Il a plus de 3 700 ans. On peut le voir au Louvre.
+droit3|Quelle loi exigeait « œil pour œil, dent pour dent » ?|La loi du talion|Au départ, elle servait à limiter la vengeance : un œil, mais pas plus.
+droit3|Dans quelle ville allemande a-t-on jugé les chefs nazis après la guerre ?|Nuremberg|En 1945 et 1946. C'est là qu'on a jugé pour la première fois des crimes contre l'humanité.
+droit3|Quelle expression latine désigne le droit, pour un détenu, d'être présenté à un juge ?|Habeas corpus|« Que tu aies le corps ». Une loi anglaise de 1679 en a fait une protection contre l'arbitraire.
+droit3|Quel sage de la République défend les citoyens en conflit avec l'administration ?|Le Défenseur des droits|C'est gratuit. Avant 2011, on l'appelait le médiateur de la République.
+droit3|Comment appelle-t-on l'ensemble des décisions des juges qui servent d'exemple ?|La jurisprudence|En Angleterre et aux États-Unis, elle pèse encore plus lourd que chez nous.
+moto1|Quel vêtement épais protège le motard, en peau de vache le plus souvent ?|Le blouson en cuir (ou la combinaison)|Marlon Brando l'a rendu célèbre dans « L'Équipée sauvage », en 1953.
+moto1|Comment appelle-t-on la petite cabine à une roue accrochée sur le côté d'une moto ?|Le side-car|Les Allemands en ont beaucoup utilisé pendant la guerre. Wallace et Gromit aussi.
+moto1|Comment appelle-t-on la figure du motard qui lève l'avant de sa moto en roulant ?|Un wheeling (une roue arrière)|C'est interdit sur la route.
+moto1|Que se font les motards qui se croisent sur la route ?|Un signe de la main (le V)|Deux doigts vers le bas, de la main gauche. La droite tient les gaz.
+moto2|Quelle marque allemande de voitures fabrique aussi des motos ?|BMW|Elle a même commencé par les moteurs d'avion, puis les motos en 1923, avant les voitures.
+moto2|Quelle marque autrichienne est reconnaissable à ses motos orange ?|KTM|Elle a gagné le Dakar à moto dix-huit fois de suite.
+moto2|Quel petit deux-roues français avait son moteur posé sur la roue avant ?|Le Solex (VéloSoleX)|« La bicyclette qui roule toute seule », disait la pub. On en a fabriqué plus de sept millions.
+moto2|Quel nom de marque est devenu le mot courant pour un petit cyclomoteur ?|Mobylette (« mob »)|La marque appartenait à Motobécane. La plus connue était toute bleue.
+moto2|Que tourne-t-on avec la main droite pour accélérer à moto ?|La poignée (des gaz)|La main gauche, elle, tient l'embrayage.
+moto2|Avec quel membre change-t-on les vitesses sur la plupart des motos ?|Le pied gauche|Sur les vieilles anglaises, c'était souvent le pied droit. De quoi se tromper au feu rouge.
+moto2|Quel acteur s'évade à moto dans « La Grande Évasion » ?|Steve McQueen|Le fameux saut au-dessus des barbelés, c'est son ami cascadeur Bud Ekins qui l'a fait.
+moto2|Quel humoriste, fondateur des Restos du cœur, est mort à moto en 1986 ?|Coluche|L'année d'avant, il avait battu un record du monde de vitesse à moto.
+moto2|Comment appelle-t-on la discipline où l'on saute des bosses dans la boue ?|Le motocross (le cross)|En salle, dans un stade, ça devient du supercross.
+moto2|Quel championnat est la Formule 1 de la moto ?|Le MotoGP|Les motos dépassent 360 km/h, et les pilotes frottent le coude par terre dans les virages.
+moto2|Comment appelle-t-on une moto au guidon très haut et à la fourche très longue ?|Un chopper|De l'anglais « to chop », couper : on enlevait tout ce qui ne servait à rien.
+moto2|Quel gang de motards est né en Californie en 1948 ?|Les Hells Angels|Leur emblème est une tête de mort avec des ailes.
+moto2|Quel permis faut-il pour conduire une grosse moto ?|Le permis A (ou A2)|On commence par le A2. Il faut attendre deux ans et refaire une formation pour les plus puissantes.
+moto3|Quel pilote italien détient quinze titres mondiaux de vitesse, le record ?|Giacomo Agostini|Presque tous avec MV Agusta, entre 1966 et 1975.
+moto3|Quel pilote espagnol, numéro 93, est surnommé « la fourmi de Cervera » ?|Marc Márquez|Il a la fourmi dessinée sur son casque et sa combinaison.
+moto3|Quel Français a gagné six fois le Dakar à moto, avant de gagner en voiture ?|Stéphane Peterhansel|On l'appelle « Monsieur Dakar ». Il a ensuite gagné huit fois en auto.
+moto3|Quel cascadeur américain sautait par-dessus des rangées d'autobus à moto ?|Evel Knievel|Il s'est cassé tellement d'os qu'il est entré dans le Guinness.
+moto3|Quelle marque indienne, née en Angleterre, fabrique la Bullet ?|Royal Enfield|La Bullet existe depuis les années 30. C'est l'une des motos les plus anciennes encore en vente.
+moto3|Quelle BD raconte les défis de quatre motards qui se retrouvent au comptoir ?|Joe Bar Team|Son créateur signe Bar2. Ils passent leur temps à se défier, et à tomber.
+rap1|Quel rappeur a donné son nom à un signe fait avec trois doigts et un pouce ?|Jul|Tout le monde l'a fait, même des footballeurs après un but.
+rap1|Quel rappeur à lunettes noires a chanté « Bella » ?|Gims (Maître Gims)|Il vient de Sexion d'Assaut. Son nom complet est Gandhi Djuna.
+rap1|Quelle rappeuse a chanté « Jeune demoiselle » ?|Diam's|Elle a arrêté le rap après l'album « S.O.S. », en 2009.
+rap1|Quel groupe a chanté « La Fièvre » et « Ma Benz » ?|NTM (Suprême NTM)|Le NTM veut dire quelque chose de très poli sur votre mère. Certaines télés n'osaient pas le traduire.
+rap1|Quel rappeur a chanté « Bande organisée » avec tout Marseille ?|Jul|C'est le plus gros tube de 2020. La phrase « Oh la zone » a fait le tour des mariages.
+rap2|Quel rappeur a chanté « Bouge de là » en 1990 ?|MC Solaar|C'est l'un des premiers grands tubes du rap français.
+rap2|Quel rappeur, ancien de Lunatic, est surnommé « le Duc de Boulogne » ?|Booba|Il a pris son nom d'artiste à un cousin sénégalais, Boubacar.
+rap2|Quel rappeur a fini en prison avec Booba après une bagarre dans un aéroport en 2018 ?|Kaaris|C'était dans une boutique d'Orly, au milieu des parfums. Des avions ont eu du retard.
+rap2|Quel membre de NTM joue un policier dans « Polisse » ?|JoeyStarr|Il a été nommé deux fois aux César.
+rap2|Quel rappeur d'IAM porte un nom de pharaon ?|Akhenaton|Shurik'n et Kheops font aussi partie du groupe. Marseille et l'Égypte, une histoire d'amour.
+rap2|Que veut dire « PNL » ?|Peace N' Lovés|Les « lovés », en argot, c'est l'argent, un mot venu du romani.
+rap2|Quel rappeur marseillais raconte une histoire de mafia dans la trilogie « JVLIVS » ?|SCH|Entre les morceaux, une voix de film de gangsters raconte la suite.
+rap2|Quel groupe de Vitry a chanté « Tonton du bled » ?|113|Avec Rim'K, qui raconte l'été au pays, la voiture chargée jusqu'au toit.
+rap2|Quel rappeur a chanté « Basique » et « La Terre est ronde » ?|Orelsan|Son petit frère a filmé sa vie pendant vingt ans : c'est la série « Montre jamais ça à personne ».
+rap2|Quel rappeur a chanté « On verra » et « Ma dope » ?|Nekfeu|Il est aussi passé par le collectif L'Entourage et le groupe 1995.
+rap2|Quelle émission de radio, sur Skyrock, a lancé des dizaines de rappeurs ?|Planète Rap|Elle existe depuis 1996, avec Fred aux commandes. Un artiste la prend toute la semaine.
+rap2|Quel groupe marseillais a chanté « Sans rémission » et « Mystère et suspense » ?|La Fonky Family|On dit « la FF ». Le Rat Luciano en fait partie.
+rap2|Quel slameur, connu pour sa béquille, a sorti « Midi 20 » ?|Grand Corps Malade|Il a été blessé dans une piscine à presque 20 ans. Il mesure 1,94 mètre, d'où le nom.
+rap3|Quel rappeur est surnommé « le Black Jacques Brel » ?|Oxmo Puccino|C'est lui, « L'Enfant seul ». Il est né au Mali et a grandi dans le 19e arrondissement de Paris.
+rap3|Quel collectif du Val-de-Marne réunissait Rohff, Kery James et le 113 ?|La Mafia K'1 Fry|« K'1 Fry », c'est « africain » en verlan, à peu près.
+rap3|Quel rappeur du groupe Ideal J a chanté « Banlieusards » ?|Kery James|Il en a aussi fait un film pour Netflix, autour d'un concours d'éloquence.
+rap3|Quel rappeur du Havre a chanté « Alger pleure » ?|Médine|Il aime les textes sur l'histoire. Le Havre revient souvent dans ses chansons.
+rap3|Quel groupe avait pour rappeurs les frères Lino et Calbo ?|Ärsenik|Leur survêtement Lacoste a marqué les années 90. La marque, elle, n'avait rien demandé.
+rap3|Quel film de 1995 de Mathieu Kassovitz a eu un album de rap inspiré de son histoire ?|La Haine|Le disque s'appelait « La Haine, musiques inspirées du film ».
+rap3|Quel rappeur du Ministère A.M.E.R. a chanté « Mon papa à moi est un gangster » ?|Stomy Bugsy|Il est devenu acteur ensuite. Passi et Doc Gynéco viennent du même coin, Sarcelles.
+relig1|Comment appelle-t-on le lieu de culte des musulmans ?|La mosquée|On enlève ses chaussures à l'entrée.
+relig1|Quel jour de la semaine les catholiques vont-ils surtout à la messe ?|Le dimanche|Le jour de la Résurrection. Pour les juifs, le jour saint est le samedi ; pour les musulmans, la grande prière est le vendredi.
+relig1|Comment s'appelle le mois où les musulmans jeûnent du lever au coucher du soleil ?|Le ramadan|Il avance d'une dizaine de jours chaque année, parce que le calendrier suit la lune.
+relig1|Qui a construit une arche pour sauver les animaux du Déluge ?|Noé|Deux de chaque espèce. La Mésopotamie racontait déjà une histoire très proche.
+relig1|Dans la Bible, qui sont le premier homme et la première femme ?|Adam et Ève|Le texte ne parle pas d'une pomme, juste d'un « fruit ».
+relig1|Comment s'appelle la mère de Jésus ?|Marie|Le Coran parle d'elle aussi : un chapitre entier porte son nom.
+relig1|Qui a trahi Jésus pour trente pièces d'argent ?|Judas|C'est de là que vient le « judas », le petit trou de la porte, pour voir sans être vu.
+relig1|Quel petit bâton de cire allume-t-on dans une église pour faire un vœu ou une prière ?|Un cierge|Du latin « cera », la cire. Le plus gros de l'année est allumé dans la nuit de Pâques.
+relig2|Quelle nourriture est interdite aux juifs et aux musulmans pratiquants ?|Le porc|Elle est interdite par la Torah et par le Coran.
+relig2|Comment appelle-t-on la nourriture autorisée par la religion juive ?|Casher|Entre autres règles : jamais de viande et de lait dans le même repas.
+relig2|Quel pèlerinage un musulman doit-il faire une fois dans sa vie, s'il le peut ?|Le hadj (La Mecque)|C'est l'un des cinq piliers de l'islam.
+relig2|Quel chemin de pèlerinage mène à une cathédrale de Galice, en Espagne ?|Saint-Jacques-de-Compostelle|On le reconnaît à la coquille. Des centaines de milliers de marcheurs y arrivent chaque année.
+relig2|Quelle ville des Pyrénées attire des millions de pèlerins depuis 1858 ?|Lourdes|Bernadette Soubirous, 14 ans, y a dit avoir vu la Vierge dans une grotte.
+relig2|Comment appelle-t-on l'élection d'un pape ?|Un conclave|De « cum clave », « avec une clé » : on enfermait les cardinaux jusqu'à ce qu'ils se décident.
+relig2|De quelle couleur est la fumée quand un pape est élu ?|Blanche|Noire, c'est raté. Un produit est ajouté pour qu'on ne se trompe plus de couleur.
+relig2|Quel chef spirituel tibétain vit en exil en Inde depuis 1959 ?|Le dalaï-lama|Il a eu le prix Nobel de la paix en 1989.
+relig2|Comment s'appelle le chandelier à sept branches, symbole du judaïsme ?|La menorah|Il est sur les armoiries d'Israël. Celui de Hanoucca a neuf branches.
+relig2|Qui a ouvert la mer Rouge en deux, d'après la Bible ?|Moïse|Pour faire passer les Hébreux, poursuivis par l'armée de Pharaon.
+relig2|Quel guerrier géant David a-t-il battu avec une fronde ?|Goliath|David est ensuite devenu roi. Michel-Ange l'a sculpté juste avant le combat.
+relig3|Quel archange a parlé à Marie, et à Mahomet pour les musulmans ?|Gabriel (Djibril)|C'est aussi le patron des facteurs et des télécommunications, chez les catholiques.
+relig3|Quel jour commence le carême chez les catholiques ?|Le mercredi des Cendres|Le lendemain de Mardi gras. Le prêtre trace une croix de cendre sur le front.
+relig3|Quelle est la religion traditionnelle du Japon, avec ses portiques rouges ?|Le shintoïsme|Beaucoup de Japonais fêtent les naissances au sanctuaire shinto, et les enterrements au temple bouddhiste.
+relig3|Comment appelle-t-on celui qui ne sait pas si Dieu existe et ne tranche pas ?|Un agnostique|L'athée, lui, pense que Dieu n'existe pas.
+relig3|Quel philosophe chinois a dit « Ce que tu ne veux pas pour toi, ne le fais pas aux autres » ?|Confucius|On retrouve presque la même phrase dans beaucoup de religions.
+relig3|En quelle année la France a-t-elle séparé les Églises et l'État ?|1905|L'Alsace et la Moselle, allemandes à l'époque, ont gardé leurs propres règles.
+pol2|Comment appelle-t-on un vote où l'on glisse une enveloppe vide ou un papier sans nom ?|Le vote blanc|En France, il est compté à part depuis 2014, mais il ne change pas le résultat.
+pol1|Dans quel bâtiment de la commune se marie-t-on et vote-t-on souvent ?|La mairie|Il y a près de 35 000 communes en France : c'est un record en Europe.
+pol1|Dans quelle boîte transparente glisse-t-on son bulletin de vote ?|L'urne|Elle est transparente depuis 1988, pour éviter les bulletins cachés au fond à l'avance.
+pol1|Comment s'appelle le buste de femme qui représente la République dans les mairies ?|Marianne|Brigitte Bardot, Catherine Deneuve et Laetitia Casta lui ont prêté leur visage.
+pol1|Quel jour vote-t-on toujours en France métropolitaine ?|Le dimanche|Les Américains, eux, votent un mardi. Au 19e siècle, ça laissait le lundi pour venir à cheval.
+pol1|Comment s'appelle la maison du président des États-Unis ?|La Maison-Blanche|Elle a 132 pièces, dont 35 salles de bains.
+pol1|Que chante-t-on avant un match de l'équipe de France ?|La Marseillaise|Elle a été écrite à Strasbourg, en une nuit, pour l'armée du Rhin.
+pol1|Comment appelle-t-on un vote où l'on répond par oui ou par non ?|Un référendum|En 1969, de Gaulle en a perdu un. Il a démissionné le lendemain.
+pol2|Combien d'étoiles y a-t-il sur le drapeau européen ?|Douze|Ça n'a jamais été le nombre de pays. Douze est un symbole de perfection, comme les heures d'une montre.
+pol2|Quel président a construit la pyramide du Louvre et aboli la peine de mort ?|François Mitterrand|Quatorze ans à l'Élysée : le record sous la Ve République.
+pol2|Quel président a joué de l'accordéon et s'est invité à dîner chez les Français ?|Valéry Giscard d'Estaing|Le menu était simple, mais le voisinage, au courant, attendait devant la porte.
+pol2|Comment appelle-t-on les élus qui siègent à l'Assemblée nationale ?|Les députés|Ils sont 577.
+pol2|Quel mot désigne une période où le président et le Premier ministre sont de bords opposés ?|La cohabitation|Il y en a eu trois sous la Ve République : 1986, 1993 et 1997.
+pol2|Quelle femme politique britannique était surnommée la Dame de fer ?|Margaret Thatcher|Le surnom vient d'un journal soviétique. Elle a adoré.
+pol2|Quel scandale a fait démissionner Richard Nixon en 1974 ?|Le Watergate|C'est le nom de l'immeuble cambriolé. Depuis, chaque scandale américain finit en « gate ».
+pol2|Quelle couleur associe-t-on aux partis écologistes ?|Le vert|En Allemagne, le parti s'appelle tout simplement « les Verts ».
+pol2|Quelle fleur est l'emblème du Parti socialiste français ?|La rose|Dans un poing fermé. En 1981, Mitterrand en a déposé au Panthéon le jour de son arrivée au pouvoir.
+pol3|Quel président du Conseil a créé les congés payés avec le Front populaire ?|Léon Blum|En 1936. Deux semaines, et des milliers de familles ont vu la mer pour la première fois.
+pol3|Quel auteur du « Prince » conseillait les puissants de Florence ?|Machiavel|Il a écrit le livre à la campagne, chassé de son poste. D'où l'adjectif « machiavélique ».
+pol3|Quel futur Premier ministre de De Gaulle a dirigé la rédaction de la Constitution de 1958 ?|Michel Debré|Elle est toujours en vigueur. Les étudiants en droit en rêvent la nuit.
+pol3|Quel « tigre » a dirigé la France à la fin de la Première Guerre mondiale ?|Georges Clemenceau|Il avait aussi publié « J'accuse », de Zola, dans son journal. C'est même lui qui a trouvé le titre, dit-on.
+pol3|Quelle est la durée du mandat d'un sénateur français ?|Six ans|C'était neuf ans avant 2003. Ils sont élus par les élus, pas par les citoyens.
+mode1|Quel vêtement porte la mariée, blanc le plus souvent en France ?|Une robe|C'est la reine Victoria qui a lancé la mode du blanc, en 1840.
+mode1|Quel objet de couture donne son nom aux talons très hauts et très fins ?|L'aiguille (les talons aiguilles)|Certains musées et bateaux les interdisent : ils abîment les planchers.
+mode1|Quel pull tricoté par mamie, à rennes et à flocons, porte-t-on en décembre ?|Le pull de Noël|Il y a même une journée pour le porter, en décembre. Plus il est moche, mieux c'est.
+mode1|Quel accessoire tient un pantalon trop grand ?|Une ceinture (ou des bretelles)|Porter les deux à la fois, c'est l'image même de la prudence.
+mode1|Quelle marque suédoise de vêtements porte deux lettres ?|H&M|« Hennes » veut dire « à elle ». Au départ, il n'y avait que des habits pour femmes.
+mode2|Quel homme d'affaires espagnol a fondé Zara ?|Amancio Ortega|Fils de cheminot, il a commencé à 13 ans comme coursier dans une chemiserie.
+mode2|De quelle ville italienne vient Prada ?|Milan|Le premier magasin vendait des valises, en 1913.
+mode2|Quelle marque de lunettes de soleil a créé l'Aviator pour les pilotes ?|Ray-Ban|Le nom veut dire « qui bannit les rayons ».
+mode2|Quelle maison a pour motif les lettres LV entrelacées ?|Louis Vuitton|Louis était malletier. Il a eu l'idée des malles plates, faciles à empiler dans les trains.
+mode2|Quel créateur a habillé Madonna d'un soutien-gorge conique ?|Jean Paul Gaultier|En 1990. Il porte lui-même la marinière et le kilt.
+mode2|Quel parfum Marilyn Monroe disait-elle porter pour dormir ?|Le N° 5 de Chanel|Quelques gouttes, et rien d'autre.
+mode2|Comment appelle-t-on les vêtements d'occasion remis à la mode ?|Le vintage (la friperie)|Au départ, le mot vient de l'anglais et parle de l'année d'un vin.
+mode2|Quelle appli lituanienne sert à vendre ses vieux vêtements ?|Vinted|Son idée est née d'un déménagement, à Vilnius : trop d'habits dans les cartons.
+mode2|Quel mannequin britannique a été découverte à 14 ans dans un aéroport ?|Kate Moss|À New York, en 1988, au retour de vacances en famille.
+mode2|Quel motif écossais à carreaux porte un nom de tissu de kilt ?|Le tartan|Chaque clan a le sien.
+mode2|Quelle coiffure consiste à croiser trois mèches ?|La tresse (la natte)|On en a retrouvé sur des sculptures de plus de 20 000 ans.
+mode2|Quel petit nœud se porte autour du cou avec un smoking ?|Le nœud papillon|Le vrai se noue à la main. Les autres ont un élastique, et personne ne dit rien.
+mode3|Quel couturier a créé une robe inspirée des tableaux de Mondrian ?|Yves Saint Laurent|En 1965. Rouge, jaune, bleu, et de grosses lignes noires.
+mode3|Quel couturier habillait Audrey Hepburn à l'écran et à la ville ?|Hubert de Givenchy|Quand on lui a annoncé Miss Hepburn, il attendait Katharine.
+mode3|Quel métier fabrique des chapeaux pour femmes ?|Modiste|Coco Chanel a commencé comme ça. Pour les hommes, on dit plutôt chapelier.
+mode3|Quel ingénieur a lancé le bikini en 1946 ?|Louis Réard|Aucun mannequin ne voulait le porter. C'est une danseuse du Casino de Paris qui a accepté.
+mode3|Quel couturier est connu pour ses robes en plaques de métal, dans les années 60 ?|Paco Rabanne|Chanel l'appelait « le métallurgiste ». Il portait bien son surnom.
+boire1|Quelle boisson à bulles ouvre-t-on au Nouvel An ?|Le champagne|Le bouchon peut partir à 50 km/h. On vise le plafond, pas la belle-mère.
+boire1|Que dit-on en France en levant son verre ?|Santé (« à la vôtre », « tchin-tchin »)|« Chin chin » veut dire autre chose au Japon : là-bas, évitez.
+boire1|Quel petit amuse-gueule vert ou noir à noyau sert-on à l'apéro ?|L'olive|La verte et la noire viennent du même arbre : la noire est juste plus mûre.
+boire1|Avec quelle céréale fait-on le plus souvent la bière ?|L'orge|On la fait germer, puis sécher : ça devient du malt.
+boire1|Quel objet met-on dans le verre pour garder une boisson fraîche ?|Un glaçon|Au 19e siècle, on expédiait la glace des lacs américains jusqu'en Inde, par bateau.
+boire1|Quelle fête de novembre fait goûter un vin tout juste fait ?|Le beaujolais nouveau|C'est le troisième jeudi de novembre. Le « goût de banane » vient de la façon de le fermenter.
+boire1|Quelle boisson des marchés de Noël sent la cannelle et l'orange ?|Le vin chaud|Les Romains en buvaient déjà une version, avec du miel et des épices.
+boire2|Quel apéritif jaune et amer est fait avec de la racine de gentiane ?|La suze|Picasso a peint sa bouteille en 1912.
+boire2|Quel alcool russe a un nom qui veut dire « petite eau » ?|La vodka|« Voda », c'est l'eau, en russe. Les Polonais disent qu'ils l'ont inventée avant.
+boire2|Quel cocktail James Bond veut-il « au shaker, pas à la cuillère » ?|La vodka martini|Les barmans disent qu'il a tort : la secouer dilue la boisson.
+boire2|Quel alcool met-on dans un irish coffee ?|Du whiskey|Avec un « e » quand il est irlandais, sans « e » quand il est écossais.
+boire2|Avec quoi prépare-t-on un ti-punch, en plus du rhum ?|Du citron vert et du sucre|Aux Antilles, « chacun prépare sa propre mort » : on se sert soi-même.
+boire2|Quel vin blanc accompagne les huîtres, du côté de Nantes ?|Le muscadet|Rien à voir avec le muscat, malgré le nom.
+boire2|Quelle eau-de-vie de Charente est célèbre dans le monde entier ?|Le cognac|La grande majorité part à l'étranger. Les rappeurs américains ont beaucoup aidé.
+boire2|Quelle eau-de-vie du Gers est la rivale du cognac ?|L'armagnac|C'est la plus ancienne des deux.
+boire2|Quelle bière mexicaine boit-on avec un quartier de citron dans le goulot ?|La Corona (la Desperados est française)|La Desperados, elle, est née près de Strasbourg.
+boire2|Quel cocktail se boit au brunch, avec du champagne et du jus d'orange ?|Le mimosa|Le nom vient de la fleur jaune. Le Ritz de Paris en revendique l'invention.
+boire2|Quel cocktail mélange du rhum, du cola et du citron vert ?|Le Cuba libre|Il est né à La Havane, après l'indépendance de l'île.
+boire2|Quel alcool aromatisé à la baie de genièvre boit-on avec du tonic ?|Le gin|Le tonic contenait de la quinine contre le paludisme. Le gin aidait à faire passer le goût.
+boire2|Quel pays produit le saké ?|Le Japon|C'est du riz fermenté. On le boit froid, tiède ou chaud.
+boire3|Quel savant français a étudié la fermentation de la bière et du vin ?|Louis Pasteur|On chauffait d'abord le vin pour mieux le conserver. Le lait est venu après.
+boire3|Quelle boisson verte surnommait-on « la fée verte » ?|L'absinthe|Interdite en France en 1915. Elle est revenue depuis, en plus sage.
+boire3|Quel cépage blanc donne les grands bourgognes et beaucoup de champagnes ?|Le chardonnay|C'est aussi le nom d'un village du Mâconnais.
+boire3|Quel insecte a détruit presque tout le vignoble français au 19e siècle ?|Le phylloxéra|Le remède : greffer nos vignes sur des racines américaines. On le fait toujours.
+boire3|Quelle partie du champagne trouve-t-on sous le bouchon, en fil de fer ?|Le muselet|La petite plaque dessus se collectionne. On appelle ces fans des placomusophiles.
+maison1|Quel outil a des dents et coupe le bois ?|La scie|Et si vous dormez en faisant le même bruit, on vous le fera savoir.
+maison1|Avec quoi serre-t-on une vis ?|Un tournevis|Plat ou cruciforme : le bon est toujours resté dans la boîte.
+maison1|Quel appareil nettoie les assiettes et les verres à notre place ?|Le lave-vaisselle|Il utilise moins d'eau qu'une vaisselle à la main sous le robinet. L'inventrice, Josephine Cochrane, était américaine.
+maison1|Quel meuble du salon se déplie pour faire dormir les invités ?|Le canapé-lit (le clic-clac, le BZ)|« Clic-clac », c'est le bruit du dossier qui bascule.
+maison1|Avec quel appareil enlève-t-on les plis d'une chemise ?|Un fer à repasser|En Chine, on repassait déjà avec des casseroles remplies de braises.
+maison1|Que met-on sur un mur, en rouleau, avec des motifs ?|Du papier peint|Il revient à la mode tous les vingt ans. Le décoller, par contre, n'est jamais à la mode.
+maison2|Que faut-il couper avant de changer une prise ?|Le courant (au disjoncteur)|Et on vérifie avec un testeur, même quand on est sûr de soi.
+maison2|Quel objet en caoutchouc, avec un manche, débouche les toilettes ?|La ventouse|Celle à collerette marche mieux dans la cuvette. Oui, il existe plusieurs modèles.
+maison2|Quel fondateur d'Ikea a caché ses initiales dans le nom du magasin ?|Ingvar Kamprad|Ingvar Kamprad, puis Elmtaryd et Agunnaryd : la ferme et le village de son enfance.
+maison2|Quel plat vendu chez Ikea est presque aussi connu que ses meubles ?|Les boulettes (de viande)|Le fondateur trouvait qu'on ne négocie pas bien l'estomac vide.
+maison2|Quel papier rugueux sert à poncer le bois ?|Le papier de verre (l'abrasif)|Autrefois, on y collait vraiment du verre pilé.
+maison2|Quel liquide blanc et malodorant désinfecte les toilettes ?|La javel|Il ne faut jamais la mélanger avec du vinaigre ou un détartrant : ça dégage un gaz toxique.
+maison2|Quel arbre donne le bois clair le plus courant des meubles pas chers ?|Le pin|Il pousse vite, et il est tendre : un coup de talon, et il est marqué.
+maison2|Quel mot anglais désigne l'art de tout fabriquer soi-même, en trois lettres ?|DIY|« Do it yourself » : fais-le toi-même.
+maison3|Quelle Japonaise a appris au monde à plier ses tee-shirts et à jeter ce qui ne rend pas heureux ?|Marie Kondo|Après son troisième enfant, elle a avoué que chez elle, c'était un peu le bazar.
+maison3|Quel style de vie danois invite à se blottir sous un plaid avec des bougies ?|Le hygge|Ça se prononce à peu près « hugueu ».
+maison3|Quel art chinois place les meubles pour que l'énergie circule ?|Le feng shui|Les mots veulent dire « vent » et « eau ».
+maison3|Quel tissu imprimé de scènes en une seule couleur porte le nom d'une ville près de Versailles ?|La toile de Jouy|Jouy-en-Josas. La manufacture d'Oberkampf a même reçu Napoléon.
+maison3|Quelle école allemande d'art et de design a été fondée en 1919 à Weimar ?|Le Bauhaus|Les nazis l'ont fait fermer. Nos chaises en tube d'acier viennent de là.
+maison3|Quel gaz mortel, sans odeur, peut sortir d'un chauffage mal réglé ?|Le monoxyde de carbone|Il fait des dizaines de morts par an en France. Un petit détecteur suffit à se protéger.
+etr1|Comment dit-on « au revoir » en anglais ?|Goodbye|C'est la contraction de « God be with ye », Dieu soit avec vous.
+etr1|Que veut dire « Ich liebe dich » ?|Je t'aime|En allemand. Ça claque un peu, mais l'intention y est.
+etr1|Comment dit-on « rouge » en anglais ?|Red|Pour les cheveux roux aussi, on dit « redhead », tête rouge.
+etr1|Que veut dire « buongiorno » ?|Bonjour|En italien. Le soir, on passe à « buonasera ».
+etr1|Comment compte-t-on de un à trois en espagnol ?|Uno, dos, tres|Ricky Martin l'a appris à toute la planète en 1995, avec « María ».
+etr1|Comment dit-on « santé » en allemand, en trinquant ?|Prost|Et on se regarde dans les yeux, sinon c'est sept ans de malheur au lit.
+etr2|Que veut dire « Hakuna matata » en swahili ?|Il n'y a pas de problème|Bien avant « Le Roi lion », c'était déjà une chanson au Kenya.
+etr2|Comment dit-on « oui » en russe ?|Da|Et « non », c'est « niet ».
+etr2|Comment dit-on « je t'aime » en espagnol ?|Te quiero (te amo)|« Te amo » est plus fort : on ne le sort pas au premier rendez-vous.
+etr2|Quelle langue a donné « karaoké », « tsunami » et « emoji » ?|Le japonais|Karaoké veut dire « orchestre vide ».
+etr2|Quelle langue a donné « chiffre », « sucre » et « hasard » ?|L'arabe|« Magasin » et « matelas » aussi.
+etr2|Comment appelle-t-on l'alphabet utilisé en Russie ?|Le cyrillique|Du nom de saint Cyrille. On l'utilise aussi en Bulgarie, en Serbie et en Ukraine.
+etr2|Quelle est la langue la plus parlée en Suisse ?|L'allemand|Il y a quatre langues nationales. Le romanche est parlé par moins de 1 % des Suisses.
+etr2|Quelle langue parlent la plupart des habitants du Québec ?|Le français|Montréal est l'une des plus grandes villes francophones du monde.
+etr2|Quel mot anglais veut dire à la fois « fin de semaine » et repos ?|Week-end|Les Québécois disent « la fin de semaine ».
+etr2|Que veut dire « shalom » en hébreu ?|Paix|On le dit aussi pour bonjour et au revoir. C'est le cousin de « salam » en arabe.
+etr2|Comment dit-on « bonjour » au Japon, en journée ?|Konnichiwa|Le matin, on dit « ohayō », et le soir « konbanwa ».
+etr3|Quelle langue a le plus de locuteurs de naissance dans le monde ?|Le mandarin (le chinois)|L'anglais passe devant si l'on compte ceux qui l'ont appris plus tard.
+etr3|Quel mot portugais décrit une nostalgie douce, presque intraduisible ?|La saudade|C'est l'âme du fado.
+etr3|Quelle langue parlait-on dans la Rome antique ?|Le latin|Il est toujours langue officielle du Vatican, où un distributeur de billets a longtemps parlé latin.
+etr3|Quel mot allemand désigne la joie que donne le malheur des autres ?|Schadenfreude|Le français n'a pas de mot pour ça. La chose, par contre, existe très bien.
+etr3|Quelle pierre a permis à Champollion de lire les hiéroglyphes ?|La pierre de Rosette|Le même texte en trois écritures. Elle est au British Museum, à Londres.
+etr3|Quelle langue de l'Inde a donné « pyjama » et « shampooing » ?|Le hindi|« Champo » voulait dire « masser ».
+etr3|Quelle langue parle-t-on aux Pays-Bas et en Flandre ?|Le néerlandais|L'afrikaans, en Afrique du Sud, en est un descendant.
+boulot2|Quel métier double les acteurs dans les scènes dangereuses ?|Cascadeur|Belmondo, lui, tenait à faire ses cascades lui-même.
+boulot2|Quel métier découvre des villes enfouies avec une truelle et un pinceau ?|Archéologue|Indiana Jones a surtout le fouet. Les vrais ont surtout mal au dos.
+boulot2|Qui met les bébés au monde, à la maternité ?|La sage-femme (le maïeuticien)|« Sage-femme » veut dire « qui a la connaissance de la femme ». Un homme peut donc l'être aussi.
+boulot3|Quel métier garde et prête les livres au public ?|Bibliothécaire|Casanova l'a été à la fin de sa vie, dans un château de Bohême.
+boulot1|Quel métier fait le pain ?|Boulanger|Il commence souvent vers deux ou trois heures du matin.
+boulot1|Qui éteint les incendies ?|Le pompier|En France, environ quatre pompiers sur cinq sont volontaires.
+boulot1|Comment appelle-t-on la personne qui coupe les cheveux ?|Le coiffeur (la coiffeuse)|C'est aussi le champion de France des jeux de mots sur les vitrines.
+boulot1|Quel métier vend des fleurs ?|Fleuriste|La Saint-Valentin et la fête des Mères sont ses plus grosses journées.
+boulot1|Comment appelle-t-on le travail fait depuis chez soi, sur son ordinateur ?|Le télétravail|Chemise en haut, pyjama en bas.
+boulot1|Quel métier coupe et vend la viande ?|Boucher|Au Moyen Âge, les bouchers de Paris étaient si puissants qu'ils ont déclenché une révolte.
+boulot1|Comment appelle-t-on l'arrêt de travail des salariés pour se faire entendre ?|La grève|Du nom de la place de Grève, à Paris, où l'on venait chercher du travail.
+boulot2|Quel métier descendait sous terre chercher du charbon ?|Mineur|La dernière mine de charbon française a fermé en 2004, en Moselle.
+boulot2|Quel métier note les étoiles d'un restaurant en secret ?|Inspecteur (critique gastronomique)|Ceux du Michelin réservent sous un faux nom et paient l'addition.
+boulot2|Quel métier étudie les volcans ?|Volcanologue (vulcanologue)|Les plus célèbres étaient français : Haroun Tazieff, et Katia et Maurice Krafft.
+boulot2|Comment appelle-t-on quelqu'un qui travaille à son compte, sans patron ?|Un indépendant (freelance, auto-entrepreneur)|« Freelance » vient des chevaliers qui louaient leur lance au plus offrant.
+boulot2|Quel métier traduit en direct ce que dit quelqu'un d'autre ?|Interprète|Le traducteur, lui, travaille à l'écrit. Et il peut effacer.
+boulot2|Quel métier règle les pianos ?|Accordeur|Un piano a plus de 200 cordes. Il faut une bonne heure, et le silence.
+boulot2|Quelle lettre envoie-t-on avec son CV ?|La lettre de motivation|Beaucoup de recruteurs avouent ne pas la lire jusqu'au bout.
+boulot2|Que veut dire « RTT » ?|Réduction du temps de travail|Elle est arrivée avec les 35 heures, votées en 1998 et 2000.
+boulot3|Quel syndicat est né à Limoges en 1895 ?|La CGT|Le sigle veut dire Confédération générale du travail.
+boulot3|Quel médecin étudie les reins ?|Le néphrologue|L'urologue opère, le néphrologue soigne la maladie du rein.
+boulot3|Quel métier aiguisait les couteaux dans la rue ?|Rémouleur|Il en reste quelques-uns, avec leur petite cloche.
+boulot3|Comment appelle-t-on l'épuisement complet dû au travail ?|Le burn-out|En anglais, le mot se dit d'une bougie ou d'un moteur entièrement consumés.
+boulot3|Quel philosophe allemand a écrit « Le Capital » ?|Karl Marx|À Londres, à la bibliothèque du British Museum. Son ami Engels payait souvent les factures.
+boulot3|Quel métier surnomme-t-on « le nez » ?|Parfumeur|Il reconnaît des centaines d'odeurs, parfois des milliers.
+philo1|Comment appelle-t-on la peur des araignées ?|L'arachnophobie|C'est l'une des peurs les plus répandues. Presque toutes les araignées de France sont pourtant inoffensives.
+philo1|Comment appelle-t-on la peur d'être enfermé ?|La claustrophobie|Du latin « claustrum », la serrure. Le contraire, la peur des lieux publics, c'est l'agoraphobie.
+philo1|Quel mot désigne la peur du vide, quand la tête tourne ?|Le vertige (l'acrophobie)|Hitchcock en a fait un film, en 1958 : « Sueurs froides », dont le titre original est « Vertigo ».
+philo1|Quelle matière du bac commence par une question du genre « Peut-on être heureux seul ? » ?|La philo|L'épreuve dure quatre heures. Certains candidats rendent leur copie au bout de la première.
+philo2|Quel test à taches d'encre utilisent des psychologues ?|Le Rorschach|Son inventeur, suisse, avait un surnom à l'école : « Tache d'encre ».
+philo2|Que mesure le « QI » ?|L'intelligence|La moyenne est fixée à 100. Le premier test a été créé par un Français, Alfred Binet.
+philo2|Quel philosophe a écrit « Du contrat social » ?|Jean-Jacques Rousseau|Il a aussi écrit un grand livre sur l'éducation. Ses propres enfants, il les a abandonnés.
+philo2|Qui dirigeait « L'Encyclopédie » avec d'Alembert ?|Diderot|Vingt ans de travail, et la censure à ses trousses.
+philo2|Quel philosophe a écrit des « Essais » dans sa tour, près de Bordeaux ?|Montaigne|Il a aussi été maire de Bordeaux.
+philo2|Quel savant et philosophe a dit « Le cœur a ses raisons que la raison ne connaît point » ?|Blaise Pascal|Le même homme a inventé une machine à calculer, à 19 ans.
+philo2|Quel couple de philosophes se retrouvait au Café de Flore ?|Sartre et Beauvoir|Ils se sont vouvoyés toute leur vie.
+philo2|Quel héros grec pousse un rocher pour l'éternité, et qu'Albert Camus imagine heureux ?|Sisyphe|Il avait trompé la mort deux fois. Les dieux n'ont pas apprécié.
+philo2|Comment appelle-t-on le souvenir d'avoir déjà vécu l'instant présent ?|Le déjà-vu|Les Anglais utilisent les mots français. Ce serait un petit raté de la mémoire.
+philo2|Quel syndrome fait qu'un otage s'attache à son ravisseur ?|Le syndrome de Stockholm|D'après un braquage de banque de 1973. Les otages avaient plus peur de la police.
+philo2|Quel trouble porte le nom d'un jeune Grec amoureux de son reflet ?|Le narcissisme|Il est mort au bord de l'eau. Une fleur a poussé, et elle porte son nom.
+philo2|Quel mot grec veut dire « ami de la sagesse » ?|Philosophe|« Philo », c'est aimer. « Sophia », c'est la sagesse. Sophie s'en souviendra.
+philo3|Quelle école antique conseillait de supporter calmement ce qu'on ne peut pas changer ?|Le stoïcisme|Du mot « portique » en grec : ils enseignaient dessous, à Athènes.
+philo3|Quel empereur romain a écrit « Pensées pour moi-même » ?|Marc Aurèle|C'est le vieil empereur du début de « Gladiator ».
+philo3|Quelle philosophe a parlé de « la banalité du mal » ?|Hannah Arendt|Elle assistait au procès d'Eichmann, à Jérusalem, en 1961.
+philo3|Quel philosophe a refusé le prix Nobel de littérature en 1964 ?|Jean-Paul Sartre|Un écrivain, disait-il, ne doit pas devenir une institution.
+philo3|Quel philosophe allemand se promenait à heure si fixe qu'on réglait sa montre sur lui ?|Emmanuel Kant|On raconte qu'il n'a raté sa promenade qu'en lisant Rousseau.
+philo3|Quel philosophe néerlandais du 17e siècle polissait des lentilles pour vivre ?|Spinoza|Il a été chassé de sa communauté à 23 ans pour ses idées.
+philo3|Quel psychologue a inventé la pyramide des besoins ?|Abraham Maslow|Il parlait bien des besoins, mais la pyramide a été dessinée par d'autres après lui.
+philo3|Quel psychiatre suisse, ancien ami de Freud, parlait d'« inconscient collectif » ?|Carl Jung|C'est aussi lui qui a rendu célèbres les mots « introverti » et « extraverti ».
+philo3|Quel héros ne rattrape jamais la tortue, dans le paradoxe de Zénon ?|Achille|Chaque fois qu'il arrive où elle était, elle a avancé un peu. Dans la vraie vie, il gagne.
+mer1|Comment appelle-t-on celui qui commande un bateau ?|Le capitaine (le commandant)|Dans les films, il marie les gens. Sur un bateau français, il n'en a pas le droit.
+mer1|Que jette-t-on à l'eau pour que le bateau ne bouge plus ?|L'ancre|Celles des plus gros navires pèsent plus de vingt tonnes.
+mer1|Comment appelle-t-on les mouvements de la mer qui monte et qui descend deux fois par jour ?|Les marées|C'est surtout la Lune qui tire. En Méditerranée, on les voit à peine.
+mer1|Quel vêtement gonflable ou orange doit-on porter sur un petit bateau ?|Le gilet de sauvetage (la brassière)|Les pilotes de la guerre surnommaient le modèle gonflable « Mae West », à cause des formes de l'actrice.
+mer1|Quel engin de la marine peut rester des semaines sous l'eau ?|Un sous-marin|Les plus gros, nucléaires, partent pour plus de deux mois. Personne ne sait où.
+mer2|Que crie-t-on quand quelqu'un tombe à l'eau depuis un bateau ?|Un homme à la mer !|Quelqu'un doit garder le bras tendu vers la personne, sans jamais la quitter des yeux.
+mer2|Comment appelle-t-on l'avant d'un bateau ?|La proue|L'arrière, c'est la poupe.
+mer2|Comment s'appelle la cuisine sur un bateau ?|La cambuse (la coquerie)|La cambuse, c'est plutôt la réserve de nourriture. La coquerie, c'est la cuisine.
+mer2|Quelle maladie frappait les marins privés de fruits et de légumes frais ?|Le scorbut|Les Anglais ont fini par embarquer du citron. D'où leur surnom : les « Limeys », à cause du citron vert.
+mer2|Quel cap, tout au sud de l'Amérique, est redouté des marins ?|Le cap Horn|Les marins qui l'avaient passé pouvaient porter un anneau à l'oreille, dit-on.
+mer2|Quel est le plus grand port de commerce français ?|Marseille (Marseille-Fos)|Le Havre est premier pour les conteneurs.
+mer2|Quel corsaire de Saint-Malo faisait trembler les Anglais sous Napoléon ?|Surcouf|Un corsaire avait l'autorisation du roi ou de l'empereur. Un pirate travaillait pour lui-même.
+mer2|Quel numéro appelle-t-on en France depuis la côte pour un secours en mer ?|Le 196|À bord, on utilise plutôt la radio, sur le canal 16.
+mer2|Quel mot dit-on trois fois à la radio quand un bateau est en danger de mort ?|Mayday|Ça vient du français « m'aider ».
+mer2|Quelle grande voile en ballon, colorée, utilise-t-on par vent arrière ?|Le spi (le spinnaker)|Elle peut être plus grande qu'un court de tennis sur les bateaux de course.
+mer2|Quel bateau à fond plat, à Venise, avance avec une seule rame ?|La gondole|Elle est un peu tordue exprès, pour compenser le poids du gondolier.
+mer3|Quel navigateur a renoncé à gagner en 1969 pour « sauver son âme » et continuer vers Tahiti ?|Bernard Moitessier|Il menait presque la course. Il a prévenu par un message lancé au lance-pierre sur un cargo.
+mer3|Quelle navigatrice a été la première femme à gagner la Route du rhum, en 1990 ?|Florence Arthaud|On l'appelait « la petite fiancée de l'Atlantique ».
+mer3|Quelle navigatrice anglaise a fini deuxième du Vendée Globe à 24 ans ?|Ellen MacArthur|En 2001, derrière Michel Desjoyeaux. Il est le seul à l'avoir gagné deux fois.
+mer3|Quel naufrage de 1816 a inspiré un immense tableau de Géricault ?|La Méduse|Environ 150 personnes sur un radeau, une quinzaine de survivants.
+mer3|Quel pétrolier a pollué la Bretagne en 1978 ?|L'Amoco Cadiz|En 1999, ce fut l'Erika. Les plages se sont remplies de bénévoles à chaque fois.
+mer3|Quel paquebot de luxe français a été lancé par de Gaulle en 1960 ?|Le France|Sa femme, Yvonne, était la marraine. Michel Sardou en a fait une chanson.
+mer3|Combien de mètres environ mesure un mille marin ?|1 852|C'est une minute d'arc à la surface de la Terre. Voilà pourquoi ce n'est pas un chiffre rond.
+food2|Quelle sauce froide fait-on avec du jaune d'œuf, de la moutarde et de l'huile ?|La mayonnaise|Pour la rattraper quand elle est ratée, on recommence avec un jaune, et on y verse l'ancienne petit à petit.
+food1|Quel plat fait-on avec des œufs battus dans une poêle ?|Une omelette|Au Mont-Saint-Michel, celle de la mère Poulard se bat longtemps, en musique.
+food2|Quel grand chef était célèbre pour sa purée pleine de beurre ?|Joël Robuchon|Il a été le chef le plus étoilé du monde. Sa purée, c'était quatre ingrédients : pommes de terre, beurre, lait, sel.
+food2|Dans quelle région est née la quiche ?|La Lorraine|La vraie n'a pas de fromage : crème, œufs et lard.
+food2|Quel plat du Sud-Ouest réunit haricots blancs, saucisse et confit ?|Le cassoulet|Castelnaudary, Toulouse et Carcassonne se disputent la vraie recette depuis toujours.
+food2|Quelle pâte légère utilise-t-on pour les éclairs et les chouquettes ?|La pâte à choux|C'est l'eau qui, en devenant vapeur, fait gonfler les choux. On n'ouvre donc pas le four !
+food2|Quel gâteau de Bordeaux, caramélisé, est cuit dans un petit moule à côtes ?|Le canelé|Rhum et vanille arrivaient par le port de Bordeaux.
+food2|Quel ingrédient fait lever le pain ?|La levure (ou le levain)|Un champignon microscopique qui mange le sucre et rejette du gaz.
+food2|Quelle échelle mesure la force des piments ?|L'échelle de Scoville|Le poivron est à zéro. Le Carolina Reaper dépasse le million et demi.
+food3|Quel grand cuisinier a créé la pêche Melba ?|Auguste Escoffier|Pour une cantatrice australienne, Nellie Melba, dans un hôtel de Londres.
+food3|Quel condiment de Modène vieillit en tonneaux ?|Le vinaigre balsamique|Le vrai, le « traditionnel », attend au moins douze ans.
+food3|Quel poisson fumé devient un haddock ?|L'églefin|Le capitaine de Tintin doit son nom à ce poisson : la femme d'Hergé en préparait.
+food3|Quel est l'autre nom du chou-fleur vert en forme de fractale ?|Le chou romanesco|Chaque petite pointe ressemble au chou entier, en miniature.
+food2|Quelle émission oppose des cuisiniers professionnels sur M6 ?|Top Chef|L'émission a commencé en 2010.
+food2|Quel plat hongrois de viande est relevé au paprika ?|Le goulasch|Au départ, c'était la soupe des gardiens de troupeaux.
+food2|Quel dessert italien au café veut dire « tire-moi vers le haut » ?|Le tiramisu|Il est récent : on le date souvent des années 60 ou 70, du côté de Trévise.
+auto2|Quelle voiture de sport allemande porte le numéro 911 ?|La Porsche|Elle devait s'appeler 901. Peugeot avait déjà déposé tous les numéros avec un zéro au milieu.
+auto1|Quelle pièce chasse la pluie du pare-brise ?|L'essuie-glace|Une Américaine, Mary Anderson, l'a breveté en 1903. Les constructeurs n'en voulaient pas.
+auto1|Quel coussin se gonfle en cas d'accident ?|L'airbag|En une trentaine de millisecondes : plus vite qu'un clignement d'œil.
+auto2|Quelle marque roumaine a sorti la Logan et le Duster ?|Dacia|La Logan devait coûter 5 000 euros, au départ pour les pays de l'Est.
+auto2|Quelle petite voiture anglaise a gagné le rallye de Monte-Carlo dans les années 60 ?|La Mini|Trois victoires. En 1966, elle a été disqualifiée à cause de ses phares.
+auto2|Quelle Coccinelle porte le numéro 53 au cinéma ?|Choupette|En version originale, elle s'appelle Herbie.
+auto2|Quelle autoroute relie Paris à Lyon puis, avec l'A7, Marseille ?|L'A6|On parle de « l'autoroute du Soleil ». Les bouchons, eux, sont garantis même sous la pluie.
+auto2|Quel examen obligatoire passe une voiture à partir de quatre ans ?|Le contrôle technique|Puis tous les deux ans.
+auto2|Quel mot désigne une voiture sans toit, ou au toit repliable ?|Un cabriolet (une décapotable)|La capote se referme en quelques secondes. L'orage, lui, est souvent plus rapide.
+auto2|Quel célèbre circuit allemand est surnommé « l'Enfer vert » ?|Le Nürburgring|Le surnom vient du pilote Jackie Stewart. La grande boucle fait plus de 20 kilomètres.
+auto3|Quelle marque alsacienne a construit la Type 35, puis la Veyron ?|Bugatti|À Molsheim. Le fondateur, Ettore Bugatti, était italien.
+auto3|Quel Américain a fabriqué ses voitures à la chaîne, avec la Modèle T ?|Henry Ford|« De la couleur que vous voulez, pourvu que ce soit noir. »
+auto3|Quelle est la première femme à avoir terminé un tour du monde en voiture, une Allemande, en 1929 ?|Clärenore Stinnes|Un peu plus de deux ans de voyage. Elle a épousé le cameraman qui l'accompagnait.
+auto3|Quelle marque suédoise fabriquait aussi des avions de chasse ?|Saab|Le nom voulait dire « Société anonyme suédoise d'avions ». Les voitures ont disparu en 2014.
+auto3|Quel carrossier italien a dessiné la Ferrari Testarossa ?|Pininfarina|« Testarossa » veut dire « tête rouge ».
 `;

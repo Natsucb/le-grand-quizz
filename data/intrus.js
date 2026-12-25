@@ -175,4 +175,24 @@ tele|Quelle émission n'est pas un concours de cuisine ?|« The Voice »|« Top 
 rire|Qui n'est pas humoriste ?|Zinédine Zidane|Florence Foresti|Gad Elmaleh|Élie Semoun|Lui, c'est le football. Les trois autres ont tous rempli l'Olympia.
 myst|Qu'est-ce qui ne porte pas malheur ?|Un trèfle à quatre feuilles|Un miroir cassé|Un chat noir|Une échelle|Il porte chance : on en trouve un pour plusieurs milliers à trois feuilles.
 celeb|Qui n'est pas de la famille royale britannique ?|Caroline|William|Kate|Charles|Elle est de la famille princière de Monaco. C'est la fille de Grace Kelly.
+argent|Laquelle n'est pas une monnaie ?|Le berlingot|Le rouble|Le peso|Le forint|C'est un bonbon de Carpentras ou de Nantes. Le forint, lui, sert à payer en Hongrie.
+argent|Quel pays n'utilise pas l'euro ?|La Suède|La Finlande|L'Irlande|La Slovénie|Les Suédois ont voté non en 2003. Ils ont gardé leur couronne.
+maths|Quel nombre n'est pas premier ?|15|13|17|19|C'est 3 fois 5.
+maths|Laquelle n'est pas une figure plate ?|La pyramide|Le losange|Le trapèze|Le cercle|Elle a du volume. Les trois autres tiennent sur une feuille.
+droit|Qui ne travaille pas dans un tribunal ?|Le notaire|Le greffier|Le procureur|Le juge d'instruction|Il a son étude à lui. Le greffier, lui, note tout ce qui se dit au procès.
+moto|Quelle marque ne fabrique pas de motos ?|Skoda|Suzuki|Triumph|Kawasaki|Elle en a fabriqué à ses débuts, vers 1900, sous un autre nom : Laurin & Klement.
+rap|Qui ne vient pas de Marseille ?|Booba|Jul|SCH|Soprano|Il vient de Boulogne-Billancourt, près de Paris.
+rap|Qui n'a pas fait partie de Sexion d'Assaut ?|Nekfeu|Gims|Black M|Lefa|Son groupe à lui, c'était 1995, et aussi S-Crew.
+relig|Qui n'est pas un des quatre évangélistes ?|Pierre|Marc|Luc|Jean|Il est considéré comme le premier pape. Le quatrième évangéliste est Matthieu.
+relig|Laquelle n'est pas une fête juive ?|L'Épiphanie|Pessah|Hanoucca|Yom Kippour|C'est la fête chrétienne des Rois mages, celle de la galette.
+pol|Qui n'a pas été président des États-Unis ?|Al Gore|Gerald Ford|Jimmy Carter|Harry Truman|Il a perdu en 2000 pour quelques centaines de voix en Floride.
+mode|Lequel n'est pas un tissu ?|Le raphia|Le velours|Le satin|Le taffetas|C'est une fibre de palmier. On en fait des chapeaux et des paniers.
+boire|Lequel n'est pas un cépage ?|Le chablis|Le merlot|Le chardonnay|La syrah|C'est un vin de Bourgogne, fait justement avec du chardonnay.
+boire|Lequel est sans alcool ?|Le virgin mojito|Le spritz|La caïpirinha|Le negroni|« Virgin » devant un nom de cocktail, ça veut dire sans alcool.
+maison|Lequel n'est pas un outil ?|Le lustre|Le rabot|Le burin|La tenaille|Il pend au plafond et il éclaire.
+etr|Lequel ne veut pas dire « merci » ?|Bitte|Danke|Grazie|Obrigado|En allemand, « bitte » veut dire « s'il vous plaît », ou « de rien ».
+etr|Quelle langue ne vient pas du latin ?|Le grec|Le roumain|Le portugais|Le catalan|C'est l'une des plus vieilles langues écrites d'Europe.
+boulot|Lequel ne travaille pas le bois ?|Le forgeron|L'ébéniste|Le menuisier|Le charpentier|Lui, c'est le fer. D'ailleurs, c'est en forgeant qu'on le devient.
+philo|Qui n'est pas un philosophe ?|Phidias|Platon|Épicure|Diogène|C'était un sculpteur. On lui doit le décor du Parthénon.
+mer|Lequel n'est pas une partie d'un bateau ?|Le fuselage|La quille|Le mât|La coque|C'est le corps d'un avion.
 `;

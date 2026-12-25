@@ -1662,4 +1662,169 @@ Quelle marque dit « Just do it » ?|Nike|Le publicitaire s'est inspiré des der
 De quelle valeur était le plus gros billet en euros, violet, arrêté en 2019 ?|500 euros|On l'appelait « le Ben Laden » : tout le monde en parlait, personne ne l'avait vu.
 Quel personnage tout blanc fait la pub des pneus Michelin ?|Le Bibendum|Il est né en 1898 et il est blanc parce que les pneus l'étaient. Le noir est venu après.
 Dans quelle rue de New York se trouve la Bourse ?|Wall Street|Il y avait bien un mur, construit par les Hollandais pour protéger la ville.
+# Les impôts et la banque|argent
+Dans quel petit étui range-t-on ses billets et ses cartes ?|Un portefeuille|On dit aussi « porte-monnaie » pour les pièces. Et ceux qui les volent s'appellent des pickpockets.
+Quel animal, en tirelire, casse-t-on au marteau dans les dessins animés ?|Le cochon|En anglais, « pygg » était une argile dont on faisait des pots. On raconte que la tirelire cochon vient de là.
+Quelle couleur donne-t-on à la carte de paiement des Français, par habitude ?|Bleue|La « Carte bleue » date de 1967. La marque a presque disparu, le nom est resté.
+Quel papier remplit-on chaque printemps pour les impôts ?|La déclaration de revenus|Même avec le prélèvement à la source, il faut toujours la vérifier.
+Que veut dire le « B » de « RIB » ?|Bancaire|Relevé d'identité bancaire. C'est la carte d'identité de votre compte.
+Comment appelle-t-on celui qui promet de payer le loyer à la place du locataire ?|Un garant (une caution)|À faire seulement pour quelqu'un qu'on aime beaucoup.
+Quel impôt du Moyen Âge donnait à l'Église une part des récoltes ?|La dîme|Le mot veut dire « dixième », mais la part changeait selon les régions.
+Comment appelle-t-on une économie qui recule pendant au moins six mois ?|Une récession|En pratique, on dit souvent : deux trimestres de suite en baisse.
+Quel économiste britannique conseillait à l'État de dépenser pour sortir d'une crise ?|John Maynard Keynes|Une de ses phrases est restée : « À long terme, nous serons tous morts. »
+Dans quelle station du New Hampshire a-t-on réorganisé les monnaies du monde en 1944 ?|Bretton Woods|Quarante-quatre pays réunis dans un hôtel de montagne. Le FMI y est né.
+# Le calcul et la géométrie|maths
+Combien font 10 fois 10 ?|100|Dix dizaines, une centaine. On s'échauffe.
+Combien d'angles a un rectangle ?|Quatre|Tous droits. C'est même pour ça qu'on l'appelle comme ça.
+Combien font 9 fois 6 ?|54|L'astuce des doigts : on baisse le sixième. Il en reste cinq à gauche et quatre à droite.
+Combien de millimètres y a-t-il dans un centimètre ?|Dix|« Milli », c'est mille : il y en a donc mille dans un mètre.
+Combien font 25 % de 60 ?|15|Un quart de soixante.
+Comment appelle-t-on la ligne qui fait le tour d'un cercle ?|La circonférence (ou le périmètre)|Pour la calculer : le diamètre multiplié par pi.
+Combien vaut la racine carrée de 225 ?|15|Un quart d'heure, au carré.
+Comment appelle-t-on deux droites qui ne se croisent jamais, sur une feuille ?|Parallèles|Sur une boule, comme la Terre, c'est une autre histoire : les méridiens se croisent aux pôles.
+Combien font 2 puissance 8 ?|256|C'est le nombre de valeurs que peut prendre un octet.
+Comment s'appelle le ruban tordu qui n'a qu'une seule face ?|Le ruban de Möbius|Prenez une bande de papier, faites un demi-tour, collez. Un crayon fait tout le tour sans jamais lever la mine.
+# Le droit et les tribunaux|droit
+Qui porte une robe noire et vous défend au tribunal ?|L'avocat|En France, il porte aussi une bande de tissu blanc, le rabat.
+Quel bâtiment abrite les procès, dans les grandes villes ?|Le tribunal (le palais de justice)|Certains ressemblent à des temples grecs. C'était fait pour impressionner.
+Que dit-on d'une personne que le tribunal déclare non coupable ?|Qu'elle est acquittée (ou relaxée)|Acquittée aux assises, relaxée pour un délit. Le résultat est le même : on rentre chez soi.
+Quel papier faut-il signer pour louer un appartement ?|Un bail|On rend les clés, on refait l'état des lieux, et on découvre des trous dans les murs.
+Comment appelle-t-on la peine de prison qu'on ne fait que si l'on recommence ?|Le sursis|Si l'on ne refait pas de bêtise pendant plusieurs années, la peine s'efface.
+Quel mot désigne celui qui aide un criminel à agir ?|Un complice|En France, il risque la même peine que l'auteur.
+Combien de citoyens tirés au sort jugent aux assises, en première instance ?|Six|Avec trois juges professionnels. Ils étaient neuf avant 2012.
+Quelle institution vérifie que les lois respectent la Constitution ?|Le Conseil constitutionnel|Neuf membres nommés pour neuf ans. Il existe depuis 1958.
+Quel penseur, auteur de « De l'esprit des lois », voulait séparer les pouvoirs ?|Montesquieu|Faire la loi, l'appliquer, juger : jamais les trois dans la même main. Il était aussi vigneron près de Bordeaux.
+Quel juriste italien a dénoncé la torture dans « Des délits et des peines » en 1764 ?|Cesare Beccaria|Il avait 26 ans. Voltaire a adoré.
+# Les motos et les scooters|moto
+Que met-on obligatoirement sur la tête à moto ?|Un casque|Les motards français y sont obligés en ville comme sur route depuis 1973.
+Quel deux-roues à petit moteur conduit-on les pieds posés à plat devant soi ?|Un scooter|De l'anglais « to scoot », filer.
+Quel carburant met-on dans la plupart des motos ?|L'essence|Les électriques arrivent, mais les motards regrettent le bruit.
+Quelle marque de scooter italienne porte le nom d'un insecte ?|Vespa|« On dirait une guêpe ! », aurait dit le patron de Piaggio en voyant le premier modèle.
+Quelle marque américaine gronde dans « Easy Rider » ?|Harley-Davidson|Celle de Peter Fonda s'appelait « Captain America ».
+Quel accessoire déplie-t-on pour garer sa moto sans qu'elle tombe ?|La béquille|Oublier de la replier, c'est un classique des débutants.
+Quelle marque japonaise peint ses motos de course en vert ?|Kawasaki|À la fin des années 60, le vert portait malheur, disait-on. La marque l'a choisi exprès, pour se faire remarquer.
+Quel championnat Valentino Rossi a-t-il dominé dans les années 2000 ?|Le MotoGP|Sept titres dans la catégorie reine, dont cinq d'affilée, de 2001 à 2005.
+Quelle marque italienne a un aigle pour emblème et un moteur en V posé en travers ?|Moto Guzzi|L'aigle rend hommage à un ami pilote d'avion, mort juste après la Première Guerre mondiale.
+Quel ingénieur a dessiné la Vespa ?|Corradino D'Ascanio|Il détestait les motos : salissantes et pénibles à enfourcher. Alors il a fait tout le contraire.
+# Le rap, niveau connaisseur|rap
+Quel rappeur a sorti « Tchikita » ?|Jul|Sorti en 2016, sans clip : Jul voulait que chacun imagine le sien. Ça ne l'a pas empêché d'être un énorme succès.
+Quel duo de frères toulousains a chanté « Dommage » ?|Bigflo et Oli|Le grand s'appelle Florian, le petit Olivio. Leur père est un musicien argentin.
+Quel rappeur de Marseille a été coach dans « The Voice » ?|Soprano|Il l'a été aussi dans la version pour enfants.
+Quel groupe a chanté « Petit frère » ?|IAM|« Petit frère rêve de bagarres, de guerre… » Un gamin qui veut grandir trop vite.
+Quel rappeur a sorti « Or noir » en 2013 ?|Kaaris|C'est l'un des albums qui ont installé la trap en France.
+Quel chanteur de Sexion d'Assaut a sorti « Sur ma route » en solo ?|Black M|C'était l'un des tubes de 2014. Son vrai prénom est Alpha.
+Quel rappeur a sorti « Destin » et « Jefe » ?|Ninho|C'est l'un des artistes les plus certifiés de France. Il a fait des disques d'or à la chaîne.
+Quel rappeur d'origine comorienne a chanté « Qui est l'exemple ? » ?|Rohff|Il a grandi à Vitry-sur-Seine.
+Quel rappeur a sorti l'album « L'Arme de paix » en 2009 ?|Oxmo Puccino|Il a eu une Victoire de la musique pour cet album, en 2010.
+Quel groupe parisien, engagé, réunissait Rockin' Squat et Solo ?|Assassin|Rockin' Squat est le frère de Vincent Cassel, et le fils de l'acteur Jean-Pierre Cassel.
+# Les religions du monde|relig
+Quel symbole en forme de deux barres porte-t-on souvent au cou chez les chrétiens ?|La croix|Les orthodoxes russes en ont une à trois barres, dont une penchée.
+Comment appelle-t-on le chef de l'Église catholique ?|Le pape|Il est aussi le chef d'État du Vatican.
+Quelle fête chrétienne célèbre la naissance de Jésus ?|Noël|La date du 25 décembre n'est pas dans la Bible. Elle a été choisie des siècles plus tard.
+Quel est le livre sacré des juifs ?|La Torah|Le rouleau est copié à la main. Une seule faute, et il faut corriger avant de s'en servir.
+Quel prophète a reçu le Coran, d'après l'islam ?|Mahomet (Mohammed)|D'après la tradition, la première révélation a eu lieu dans une grotte, près de La Mecque.
+Comment appelle-t-on la cérémonie des 13 ans pour un garçon juif ?|La bar-mitsva|Pour les filles, c'est la bat-mitsva, souvent à 12 ans.
+Quel mot sanskrit désigne la libération finale des bouddhistes ?|Le nirvana|Un groupe de Seattle a trouvé que ça sonnait bien.
+Quelle construction noire en forme de cube se trouve au centre de La Mecque ?|La Kaaba|Les pèlerins en font sept fois le tour.
+Quelle est la branche de l'islam majoritaire en Iran ?|Le chiisme|Ailleurs dans le monde, la grande majorité des musulmans sont sunnites.
+Quelle religion, fondée par Zarathoustra, dominait la Perse antique ?|Le zoroastrisme (le mazdéisme)|Le feu y est sacré. Il reste de petites communautés en Iran et en Inde.
+# La politique et les institutions|pol
+Qui dirige une commune, avec une écharpe tricolore ?|Le maire|L'écharpe se porte avec le bleu près du cou.
+De quelles couleurs est le drapeau français ?|Bleu, blanc, rouge|Le blanc du roi entre les deux couleurs de Paris.
+À partir de quel âge peut-on voter en France ?|18 ans|L'Autriche a baissé l'âge à 16 ans dès 2007.
+Dans quel pays vote-t-on pour les républicains ou les démocrates ?|Les États-Unis|Un éléphant pour les uns, un âne pour les autres.
+Quel général a fondé la Ve République ?|Charles de Gaulle|En 1958, en pleine guerre d'Algérie.
+Quel ministère travaille place Beauvau ?|L'Intérieur|On y dirige la police et les préfets. La place est juste en face de l'Élysée, ou presque.
+Quel palais abrite le Sénat ?|Le palais du Luxembourg|Construit pour Marie de Médicis, qui s'ennuyait de Florence.
+Quel article de la Constitution permet de faire passer une loi sans vote ?|Le 49.3 (49 alinéa 3)|Le gouvernement met alors sa place en jeu : les députés peuvent le renverser.
+Quel premier président de la République a été élu en décembre 1848 ?|Louis-Napoléon Bonaparte|Quatre ans après, il se faisait empereur. Il est donc à la fois le premier président et le dernier monarque.
+Quel président du Sénat a été deux fois président par intérim, en 1969 et en 1974 ?|Alain Poher|Il remplaçait de Gaulle, qui avait démissionné, puis Pompidou, mort en fonction.
+# La haute couture|mode
+Sur quoi les mannequins défilent-ils ?|Un podium|En anglais, on dit « catwalk », le chemin du chat.
+Quel métier fabrique des vêtements sur mesure, avec aiguilles et ciseaux ?|Couturier (tailleur)|« Haute » ou pas, la couture commence toujours par des épingles.
+Quelle couturière portait des perles et des tailleurs en tweed ?|Coco Chanel|Le tweed, elle l'avait piqué aux tenues de chasse des Anglais.
+Quel magazine de mode américain porte un nom de tendance en cinq lettres ?|Vogue|Il existe depuis 1892.
+Quelle ville est la capitale de la haute couture ?|Paris|« Haute couture » est une appellation protégée : seules quelques maisons y ont droit.
+Quelle marque italienne a une tête de Méduse pour logo ?|Versace|Le fondateur, Gianni, a été assassiné devant chez lui, à Miami, en 1997.
+Quel couturier portait un catogan blanc et des gants sans doigts ?|Karl Lagerfeld|Il disait dessiner la nuit et lire le jour. Il possédait environ 300 000 livres.
+Quelle créatrice aux cheveux roux était la reine du pull rayé ?|Sonia Rykiel|Elle a ouvert sa boutique en mai 1968, et a dû la refermer presque aussitôt.
+Quel couturier espagnol, « maître » selon Dior, a fondé sa maison à Saint-Sébastien ?|Cristóbal Balenciaga|Il a fermé sa maison en 1968. Il trouvait que l'époque n'était plus faite pour lui.
+Quel Anglais installé à Paris est considéré comme le père de la haute couture ?|Charles Frederick Worth|Au 19e siècle. Il a eu l'idée des défilés sur de vraies femmes, et de la griffe cousue dans le vêtement.
+# Les vins et les apéros|boire
+Comment appelle-t-on la récolte du raisin ?|Les vendanges|Avec le réchauffement, elle commence de plus en plus souvent en août.
+De quelle couleur est un bordeaux, dans un pot de peinture ?|Rouge foncé|À New York, on dit « burgundy » : la couleur bourgogne. La guerre continue.
+Quel vin pétillant italien met-on dans le spritz ?|Le prosecco|Trois doses de vin, deux d'amer, une d'eau pétillante. Et une tranche d'orange.
+Quelle ville est réputée pour ses vins, avec un musée appelé la Cité du vin ?|Bordeaux|Le bâtiment tout en courbes fait penser à du vin qui tourne dans un verre.
+Quel apéritif espagnol mélange vin rouge, fruits et sucre ?|La sangria|Le nom vient de « sangre », le sang, à cause de la couleur.
+Comment appelle-t-on le vin qui a pris un mauvais goût de liège ?|Bouchonné|Une molécule du bouchon en est la cause. Quelques milliardièmes de gramme suffisent.
+Quel cépage rouge est celui des grands bourgognes ?|Le pinot noir|Une bouteille de Romanée-Conti de 1945 s'est vendue plus de 500 000 dollars.
+Quel titre prestigieux des châteaux de Bordeaux ont-ils reçu en 1855 ?|Grand cru classé|Napoléon III voulait une liste pour l'Exposition universelle. Elle n'a presque pas bougé depuis.
+Quel champignon rend le sauternes si sucré ?|Le botrytis (la pourriture noble)|Il dessèche le raisin et concentre le sucre.
+Quel château est passé de deuxième à premier cru classé en 1973 ?|Mouton Rothschild|Le seul grand changement du classement de 1855. Chaque année, un artiste dessine son étiquette.
+# Le bricolage|maison
+Avec quel petit objet pointu accroche-t-on un cadre au mur ?|Un clou|Le truc : un bout de ruban adhésif sur le mur pour ne pas abîmer le plâtre.
+Quel ruban colle les cartons de déménagement ?|Le scotch (le ruban adhésif)|En anglais, « Scotch » est une marque. En français, c'est devenu un verbe.
+Quel outil sert à étaler la peinture sur un grand mur ?|Le rouleau|On peint en croix, puis on lisse de haut en bas. Et on met une bâche, vraiment.
+Quel petit objet en plastique met-on dans le trou avant la vis ?|Une cheville|La plus connue a été inventée par l'Allemand Artur Fischer, en 1958.
+Quelle matière blanche en poudre mélange-t-on à l'eau pour boucher un trou ?|Le plâtre (l'enduit)|Celui de Paris est célèbre dans le monde entier : on l'extrayait sous Montmartre.
+Dans quelle boîte de la maison trouve-t-on les disjoncteurs ?|Le tableau électrique|Quand tout saute, on y va à tâtons. C'est là qu'on regrette de ne pas avoir mis d'étiquettes.
+Quel métier installe les prises et les fils ?|Électricien|Le premier réflexe du métier : couper le courant, puis vérifier.
+Quel outil en forme de L vérifie les angles droits ?|L'équerre|Sans elle, il reste Pythagore : un triangle de côtés 3, 4 et 5 a un angle droit.
+Quel mélange de ciment, de sable, de gravier et d'eau durcit pour faire des murs ?|Le béton|Les Romains avaient le leur : le Panthéon de Rome tient toujours.
+Comment appelle-t-on l'assemblage de bois en forme de dents emboîtées, sur les beaux tiroirs ?|La queue-d'aronde|« Aronde », c'est l'hirondelle en vieux français. Regardez la forme : c'est sa queue.
+# Les langues étrangères|etr
+Que veut dire « Hello » ?|Bonjour|Le mot s'est répandu avec le téléphone. Graham Bell, lui, voulait qu'on dise « Ahoy ! ».
+Comment dit-on « oui » en anglais ?|Yes|Le reste du temps, les Anglais disent « maybe », ce qui veut dire non.
+Dans quelle langue dit-on « Danke schön » ?|L'allemand|Et on répond « bitte schön ».
+Comment dit-on « bonne nuit » en espagnol ?|Buenas noches|Au pluriel, comme « buenos días ». Une seule nuit, ce serait trop peu.
+Que veut dire « Ti amo » ?|Je t'aime|Umberto Tozzi le répète une bonne trentaine de fois dans sa chanson.
+Que veut dire « breakfast » en anglais ?|Petit déjeuner|Mot à mot : « casser le jeûne ». Comme « déjeuner » en français.
+Comment dit-on « merci » en portugais ?|Obrigado (ou obrigada)|Un homme dit obrigado, une femme dit obrigada.
+Comment dit-on « cinq » en allemand ?|Fünf|Le « ü » se prononce comme notre u. Le « u » allemand, lui, se dit « ou ».
+Que veut dire « inshallah » en arabe ?|Si Dieu le veut|L'espagnol en a gardé un cousin : « ojalá », qui veut dire « pourvu que ».
+De quelle langue vient le mot « sauna » ?|Du finnois|La Finlande en compte environ trois millions, pour cinq millions et demi d'habitants.
+# Les métiers et le travail|boulot
+Quel métier fait la classe aux enfants ?|Professeur (maître, maîtresse)|En France, on les appelle officiellement « professeurs des écoles » depuis 1990.
+Qui commande au bureau ?|Le patron (le chef)|Et si personne ne sait qui c'est, c'est sans doute vous.
+Quel métier fabrique les perruques et les postiches ?|Perruquier|Sous Louis XIV, il ne manquait pas de clients.
+Quel papier résume les diplômes et les expériences ?|Le CV|« Curriculum vitæ » veut dire « le cours de la vie ».
+Comment appelle-t-on un travail de quelques semaines pour un étudiant qui apprend un métier ?|Un stage|En France, il doit être payé s'il dure plus de deux mois.
+Quel métier garde des enfants chez soi, dans la journée ?|Assistante maternelle (nounou)|On dit aussi « tata », au grand désespoir des vraies tantes.
+Quel métier pose les tuiles et les ardoises ?|Couvreur (zingueur)|Pour les toits en zinc, à Paris, on parle de zingueur. Leur savoir-faire est classé à l'Unesco.
+Quel métier fabrique et vend des bijoux ?|Joaillier (bijoutier)|Beaucoup de grandes maisons parisiennes sont installées place Vendôme.
+Quel métier recoud et recouvre les livres anciens ?|Relieur|Du fil, de la colle, du cuir, et beaucoup de patience.
+Quel métier dessine des cartes géographiques ?|Cartographe|Autrefois, il ajoutait des monstres là où il ne savait pas.
+# La philo et la psycho|philo
+Quel meuble trouve-t-on dans le cabinet d'un psychanalyste ?|Un divan|Celui de Freud, couvert d'un tapis persan, était le cadeau d'une patiente.
+Comment s'appelle le professionnel qu'on va voir pour parler de ses problèmes ?|Un psy (psychologue)|Le psychiatre, lui, est médecin : il peut prescrire des médicaments.
+Que fait-on la nuit, que Freud cherchait à interpréter ?|Des rêves|On en fait plusieurs par nuit, même quand on ne s'en souvient pas.
+Comment appelle-t-on la peur de prendre la parole devant du monde ?|Le trac|Brel vomissait avant presque chaque concert.
+Dans quel pays ont vécu Socrate et Platon ?|La Grèce|À Athènes, il y a environ 2 400 ans.
+Quel mot désigne une phrase vraie et fausse à la fois, comme « je mens » ?|Un paradoxe|Si la phrase est vraie, elle est fausse. Et si elle est fausse, elle est vraie. Bonne soirée.
+Quel philosophe cherchait un homme en plein jour, avec une lanterne ?|Diogène|On raconte qu'il a aussi présenté un poulet plumé à Platon, en disant : « Voici un homme. »
+Quel mouvement de pensée associe-t-on à Jean-Paul Sartre ?|L'existentialisme|« L'enfer, c'est les autres » vient de sa pièce « Huis clos ».
+Quel philosophe anglais a écrit « Léviathan » ?|Thomas Hobbes|Il a rendu célèbre une vieille formule latine : « L'homme est un loup pour l'homme. »
+Quel philosophe du langage a écrit « Ce dont on ne peut parler, il faut le taire » ?|Ludwig Wittgenstein|Il a aussi été jardinier, instituteur et architecte. Et il a donné sa fortune à ses frères et sœurs.
+# La mer et les marins|mer
+Quel vêtement rayé bleu et blanc portent les marins ?|La marinière|Une vieille règle de la Marine fixait même le nombre de rayures.
+Comment appelle-t-on l'endroit où s'abritent les bateaux ?|Le port|Le plus grand d'Europe est à Rotterdam.
+Que hisse-t-on sur le mât pour avancer avec le vent ?|Les voiles|Une grand-voile et un foc, c'est la base. Les pirates en avaient beaucoup plus.
+Comment appelle-t-on un bateau à deux coques ?|Un catamaran|Avec trois coques, c'est un trimaran.
+Comment dit-on « la droite » sur un bateau ?|Tribord|Le feu de ce côté est vert. À bâbord, il est rouge.
+Quel instrument indique toujours le nord ?|La boussole (le compas)|En mer, on dit « compas ». Le nord magnétique, lui, se promène un peu chaque année.
+Quel mal donne la nausée dès que ça tangue ?|Le mal de mer|Même l'amiral Nelson l'avait.
+Quel instrument servait à se repérer en visant le Soleil et l'horizon ?|Le sextant|Certains marins apprennent encore à s'en servir, au cas où le GPS tomberait en panne.
+Quel nœud marin fait une boucle qui ne se resserre pas ?|Le nœud de chaise|« Le serpent sort du puits, fait le tour de l'arbre et retourne dans le puits. »
+Quel célèbre trois-mâts de 1896 passe encore par Nantes, sa ville de naissance ?|Le Belem|Il transportait du cacao. En 2024, il a rapporté la flamme olympique de Grèce.
+# Les secrets de cuisine|food
+Quel ustensile sert à retourner les crêpes, si l'on n'ose pas les faire sauter ?|Une spatule|À la Chandeleur, il faut les faire sauter avec une pièce dans la main pour ne pas manquer d'argent.
+Quel récipient en métal utilise-t-on pour cuire des pâtes ?|Une casserole (une marmite)|Un litre d'eau et dix grammes de sel pour cent grammes de pâtes.
+Avec quoi monte-t-on des blancs en neige ?|Un fouet (un batteur)|Une goutte de jaune, et c'est raté.
+Quel appareil cuit les plats sous pression, avec un sifflet ?|La cocotte-minute|« Cocotte-Minute » est une marque de Seb, lancée en 1953.
+Comment appelle-t-on une viande de bœuf servie presque crue, saisie très vite ?|Bleue|Dans l'ordre : bleue, saignante, à point, bien cuite.
+Que met-on dans un pot-au-feu, du thym et du laurier ficelés ensemble ?|Un bouquet garni|On le retire avant de servir. Il y a toujours quelqu'un pour tomber sur le laurier.
+Que fait-on quand on « déglace » une poêle ?|On ajoute un liquide pour décoller les sucs|Vin, vinaigre ou eau. Tout le goût est au fond.
+Comment appelle-t-on un mélange de beurre et de farine cuits, base des sauces ?|Un roux|Blanc, blond ou brun : tout dépend du temps de cuisson.
+Quel gélifiant vient d'une algue rouge ?|L'agar-agar|Il remplace la gélatine, qui vient des os et de la peau d'animaux.
+Quel terme désigne le fait de cuire sous une feuille, dans sa propre vapeur, un poisson par exemple ?|En papillote|Le papier gonfle au four. On l'ouvre à table, et tout le parfum sort d'un coup.
 `;

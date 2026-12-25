@@ -1754,4 +1754,56 @@ Jeu de société où l'on pose des wagons entre les villes américaines ?|Les Av
 Jeu où l'on construit des colonies avec du blé et des moutons ?|Catane
 Jeu de cour avec un ciel et une terre ?|La marelle
 Jeu de dés où l'on cherche le full et la grande suite ?|Le Yahtzee (ou Yam's)
+Le CAC 40 suit quelle Bourse ?|Paris
+Le contraire de vendre ?|Acheter
+Le tiers de 90 ?|30
+Combien de côtés a un losange ?|Quatre
+Quel nombre s'écrit X en chiffres romains ?|10
+Le contraire de coupable ?|Innocent
+Le contraire de légal ?|Illégal
+Pays de Ducati ?|L'Italie
+Pays de Yamaha ?|Le Japon
+Pays de Harley-Davidson ?|Les États-Unis
+Pays de Triumph ?|Le Royaume-Uni (l'Angleterre)
+Ville du groupe NTM ?|Saint-Denis
+Ville de Soprano ?|Marseille
+Livre sacré des chrétiens ?|La Bible
+Jour sacré des juifs ?|Le samedi
+Où vit le pape ?|Au Vatican
+Religion du dalaï-lama ?|Le bouddhisme
+Pays de Gucci ?|L'Italie
+Couleur de la semelle Louboutin ?|Rouge
+Pays de la vodka Zubrowka ?|La Pologne
+Pays du porto ?|Le Portugal
+Outil pour visser ?|Le tournevis
+« Bonsoir » en italien ?|Buonasera
+« Non » en russe ?|Niet
+« Trois » en anglais ?|Three
+Il soigne la peau ?|Le dermatologue
+Il soigne le cœur ?|Le cardiologue
+Maître de Platon ?|Socrate
+Gauche sur un bateau ?|Bâbord
+Capitaine du Nautilus ?|Nemo
+Bateau à trois coques ?|Un trimaran
+Logo de Lamborghini ?|Un taureau
+Pays de Volvo ?|La Suède
+Pays de Seat ?|L'Espagne
+Pays de Hyundai ?|La Corée du Sud
+Pays de Jaguar ?|Le Royaume-Uni (l'Angleterre)
+Où siègent les députés ?|À l'Assemblée nationale (palais Bourbon)
+Combien font 8 fois 9 ?|72
+Combien font 13 plus 28 ?|41
+Pays de Kawasaki ?|Le Japon
+Pays de Vespa ?|L'Italie
+Pays de Bugatti ?|La France
+Prénom de Givenchy ?|Hubert
+Prénom d'Armani ?|Giorgio
+Pays de Prada ?|L'Italie
+« Bonne nuit » en anglais ?|Good night
+L'avant d'un bateau ?|La proue
+L'arrière d'un bateau ?|La poupe
+Il répare les dents ?|Le dentiste
+Pays du saké ?|Le Japon
+Pays de la tequila ?|Le Mexique
+Pays du whiskey Jameson ?|L'Irlande
 `;

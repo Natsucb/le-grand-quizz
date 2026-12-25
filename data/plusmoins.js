@@ -146,4 +146,18 @@ voyage|Quel monument est le plus ancien ?|Stonehenge|Le Taj Mahal|Plus de 4 000 
 celeb|Qui est né en premier ?|Brad Pitt|Leonardo DiCaprio|1963 contre 1974. Ils ont joué ensemble dans « Once Upon a Time… in Hollywood ».
 polar|Quel détective est apparu en premier ?|Sherlock Holmes|Hercule Poirot|1887 contre 1920. Hercule Poirot est le seul personnage inventé à avoir eu droit à un avis de décès dans le « New York Times ».
 amour|Quelles noces arrivent en premier ?|Les noces de coton|Les noces d'or|Un an contre cinquante. Entre les deux, il y a cuir, blé, cire, bois, étain, et bien d'autres.
+argent|Quel billet en euros est le plus grand ?|Celui de 100 euros|Celui de 20 euros|Les billets grandissent avec leur valeur. Ça aide les personnes aveugles à les reconnaître.
+maths|Qu'est-ce qui est le plus grand ?|Trois quarts|Deux tiers|75 % contre environ 67 %. Un restaurateur américain aurait perdu des clients avec un tiers de livre : ils préféraient un quart.
+maths|Qu'est-ce qui est le plus long ?|Un million de secondes|Dix jours|Onze jours et demi. Un milliard de secondes, c'est presque 32 ans.
+droit|Lequel est le plus grave, en droit français ?|Un crime|Un délit|Contravention, délit, crime : trois marches. Le vol simple est un délit, le meurtre un crime.
+moto|Quelle marque est la plus ancienne ?|Harley-Davidson|Honda|1903 contre 1948. Honda est aujourd'hui le plus gros fabricant de motos du monde.
+rap|Quelle chanson est sortie en premier ?|« Bouge de là », de MC Solaar|« Je danse le Mia », d'IAM|1990 contre 1993. Le Mia raconte les soirées de Marseille dans les années 80.
+relig|Quelle religion est la plus ancienne ?|Le judaïsme|Le christianisme|Le christianisme est né chez des juifs, au premier siècle. L'islam est arrivé au septième.
+pol|Qui a été président le plus longtemps ?|François Mitterrand|Jacques Chirac|Quatorze ans contre douze.
+mode|Quelle marque a été créée en premier ?|Louis Vuitton|Chanel|1854 contre 1910.
+boire|Quel alcool est en général le plus fort ?|Le whisky|Le porto|Au moins 40 degrés contre une vingtaine.
+maison|Qu'est-ce qui utilise le plus d'eau ?|Un bain|Une douche de cinq minutes|Environ 150 litres contre une soixantaine. Sauf si l'on chante trois chansons sous la douche.
+etr|Quel alphabet a le plus de lettres ?|L'alphabet russe|L'alphabet français|33 contre 26.
+philo|Qui est né en premier ?|Platon|Aristote|Aristote a été son élève pendant une vingtaine d'années.
+mer|Quel océan est le plus grand ?|L'Atlantique|L'océan Indien|Environ 106 millions de km² contre 70. Le Pacifique les bat largement tous les deux.
 `;

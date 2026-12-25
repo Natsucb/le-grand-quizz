@@ -181,4 +181,20 @@ myst|Le chat noir|J'ai été un cabaret de Montmartre|Une nouvelle d'Edgar Poe p
 myst|Le yéti|Je vis dans l'Himalaya|Tintin m'a rencontré|On a surtout trouvé mes traces de pas|Mon cousin américain est Bigfoot|On m'appelle l'abominable homme des neiges
 marque|McDonald's|Mes fondateurs étaient deux frères|Un vendeur de machines à milk-shake m'a fait grandir|J'ai un clown|Mon logo est un grand M|Je vends des Big Mac
 marque|IKEA|Je suis né en 1943|Mes premières lettres sont celles de mon créateur|Mes couleurs sont bleu et jaune|J'ai aussi des boulettes|Il manque toujours une vis dans mes cartons
+argent|L'euro|Mon symbole s'inspire d'une lettre grecque|Je suis né pour les banques en 1999|Je montre des ponts et des fenêtres|J'ai remplacé le franc|Je suis la monnaie de la France
+maths|Pythagore|J'interdisais, dit-on, à mes élèves de manger des fèves|Je suis né sur l'île de Samos|J'ai fondé une école en Italie du Sud|Je suis un savant grec de l'Antiquité|Mon théorème parle du triangle rectangle
+maths|Zéro|Je suis pair|Les Romains ne m'écrivaient pas|Je viens d'Inde|Si l'on m'ajoute, rien ne change|C'est la pire note à l'école
+droit|Un avocat|Je porte un rabat blanc|J'ai prêté serment|Je garde vos secrets|Je plaide|J'ai le même nom qu'un fruit vert
+moto|La Vespa|Mon créateur dessinait des hélicoptères|Je suis née en 1946|Mon nom veut dire « guêpe »|Audrey Hepburn est montée sur moi à Rome|Je suis un scooter italien
+rap|Orelsan|J'ai été gardien de nuit dans un hôtel|J'ai doublé Saitama dans « One Punch Man »|Mon petit frère m'a filmé pendant vingt ans|J'ai grandi en Normandie|J'ai chanté « Basique »
+rap|Diam's|Je suis née à Nicosie|J'ai chanté « DJ » en 2003|J'ai arrêté la musique pour ma vie de famille et ma foi|Mon album s'appelait « Dans ma bulle »|J'ai chanté « La Boulette »
+relig|Moïse|J'ai été trouvé dans un panier sur le Nil|J'ai parlé à un buisson en feu|J'ai annoncé dix plaies|J'ai traversé la mer Rouge|J'ai reçu les Dix Commandements
+pol|Simone Veil|Je suis née à Nice|J'ai survécu au camp d'Auschwitz|J'ai été la première présidente élue du Parlement européen au suffrage direct|Je repose au Panthéon|J'ai donné mon nom à la loi sur l'avortement
+mode|Coco Chanel|J'ai grandi dans un orphelinat|J'ai commencé par des chapeaux|Je vivais à l'hôtel Ritz|J'ai rendu célèbre la petite robe noire|Mon parfum porte le numéro 5
+boire|Le champagne|On me compte en flûtes|J'ai besoin de deux fermentations|Mes caves de Reims sont creusées dans la craie|Je baptise les bateaux|On me fait sauter au Nouvel An
+maison|La poubelle|J'existe en plusieurs couleurs|Mon nom est celui d'un préfet|Je suis née à Paris en 1884|On me sort le soir|Je contiens vos ordures
+etr|L'espagnol|Je mets des points d'interrogation à l'envers|J'ai une lettre avec une petite vague|Shakira chante dans ma langue|On me parle au Mexique|On me parle à Madrid
+boulot|Un facteur|L'un de nous a construit un palais avec des cailloux|Je connais bien les chiens|Je me lève tôt|Je passe devant chaque maison|J'apporte le courrier
+philo|Sigmund Freud|Je fumais une vingtaine de cigares par jour|J'ai dû fuir Vienne en 1938|J'ai écrit sur les rêves|On s'allongeait sur mon divan|J'ai inventé la psychanalyse
+mer|Le Nautilus|Mon nom vient d'un mollusque|Je marche à l'électricité|Un orgue résonne dans mon salon|Mon capitaine s'appelle Nemo|Je suis un sous-marin de Jules Verne
 `;

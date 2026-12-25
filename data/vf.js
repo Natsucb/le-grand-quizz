@@ -239,4 +239,46 @@ myst|Le « monstre du Loch Ness » de la photo de 1934 était un jouet.|V|Un sou
 rire|Charlie Chaplin a gagné un concours de sosies de Charlie Chaplin.|F|La légende dit même qu'il aurait perdu, mais on n'en a aucune preuve. Lui-même en riait.
 celeb|Albert Einstein a refusé de devenir président d'Israël.|V|On le lui a proposé en 1952. Il a répondu qu'il était touché, mais qu'il ne savait pas s'occuper des gens.
 food|Les carottes ont toujours été orange.|F|Il y en avait surtout des violettes, des blanches et des jaunes. L'orange s'est imposée grâce aux Hollandais.
+argent|Les billets en euros sont en papier de bois.|F|Ils sont en coton. C'est pour ça qu'ils survivent à un passage en machine à laver.
+argent|On peut refuser d'être payé avec un énorme tas de pièces.|V|En zone euro, un commerçant peut refuser plus de 50 pièces en une seule fois.
+argent|Les ponts dessinés sur les premiers billets en euros existaient vraiment.|F|Ils étaient inventés, pour ne vexer aucun pays. Une ville des Pays-Bas les a ensuite construits pour de vrai.
+maths|Zéro est un nombre pair.|V|On peut le partager en deux parts égales : zéro et zéro.
+maths|Il existe un plus grand nombre premier.|F|Il y en a une infinité. Euclide l'a prouvé il y a plus de deux mille ans.
+maths|Dans un groupe de 23 personnes, il y a une chance sur deux que deux d'entre elles soient nées le même jour de l'année.|V|Ça paraît fou, mais 23 personnes, ça fait 253 paires possibles.
+maths|Le chiffre 1 est un nombre premier.|F|Il faut deux diviseurs différents. 1 n'en a qu'un : lui-même.
+droit|En France, un avocat peut révéler ce que son client lui a avoué.|F|C'est couvert par le secret professionnel, même si le client est coupable.
+droit|En France, il est interdit de déshériter totalement ses enfants.|V|Une part leur est réservée : la moitié des biens pour un seul enfant, les deux tiers pour deux.
+droit|En France, il est interdit d'appeler un cochon Napoléon.|F|C'est une légende tenace. Aucun texte de loi ne le dit.
+moto|Harley-Davidson a essayé de déposer le bruit de ses moteurs.|V|La demande date de 1994. Après des années de batailles avec les concurrents, la marque a laissé tomber.
+moto|En France, on peut conduire une moto en ville sans gants.|F|Les gants homologués sont obligatoires depuis 2016. Sinon, c'est 68 euros et un point.
+moto|Le Dakar se court toujours en Afrique.|F|Il est parti en Amérique du Sud en 2009, puis en Arabie saoudite en 2020.
+rap|Booba est né aux États-Unis.|F|Il est né à Sèvres, tout près de Boulogne-Billancourt. Mais il vit à Miami depuis des années.
+rap|MC Solaar est né au Sénégal.|V|À Dakar, de parents tchadiens. Il est arrivé en banlieue parisienne tout bébé.
+rap|Diam's est née à Chypre.|V|À Nicosie. Son vrai prénom est Mélanie.
+relig|Le Vatican a sa propre équipe de football.|V|Elle ne fait pas partie de la Fifa. Les gardes suisses en sont.
+relig|Dans la Bible, Ève mange une pomme.|F|Le texte dit seulement « un fruit ». En latin, « malum » veut dire à la fois mal et pomme : d'où, peut-être, la confusion.
+relig|Jésus est cité dans le Coran.|V|Sous le nom d'Issa. Les musulmans le considèrent comme un prophète.
+relig|Le gros Bouddha rieur des restaurants chinois est le vrai Bouddha.|F|C'est Budai, un moine chinois du 10e siècle, toujours de bonne humeur.
+pol|Le président de la République française est aussi prince d'Andorre.|V|Il est coprince, avec un évêque espagnol. Un vieux partage du Moyen Âge.
+pol|En France, voter est obligatoire.|F|En Belgique, oui. Au Luxembourg aussi. Chez nous, on peut rester couché.
+mode|Les talons hauts ont d'abord été portés par des hommes.|V|Des cavaliers perses, pour tenir dans l'étrier. Louis XIV en portait aussi, avec la semelle rouge.
+mode|Le jean a été inventé pour les cow-boys d'Hollywood.|F|Pour des ouvriers et des mineurs. Le brevet des rivets date de 1873.
+mode|Au début du 20e siècle, le rose était parfois conseillé aux garçons.|V|On le voyait comme un petit rouge, la couleur de la force.
+boire|Le vin blanc peut être fait avec du raisin noir.|V|La couleur est dans la peau. Le blanc de noirs, en Champagne, est fait comme ça.
+boire|Boire de l'alcool réchauffe le corps.|F|On a chaud à la peau, mais le corps perd sa chaleur plus vite. Le saint-bernard et son tonneau, c'est une légende.
+boire|Une petite cuillère dans le goulot garde les bulles du champagne.|F|Des chercheurs ont mesuré : ça ne change rien. Un bouchon, oui.
+maison|Le mot « bricoler » vient d'un inventeur nommé Bricole.|F|Une bricole était une machine de guerre, puis un coup au jeu de paume, avec rebond.
+maison|Une chasse d'eau qui coule peut gaspiller des centaines de litres par jour.|V|Un filet d'eau suffit. Pour vérifier : un peu de colorant dans le réservoir, et on regarde la cuvette.
+maison|On peut mélanger de la javel et du vinaigre pour mieux nettoyer.|F|Surtout pas : ça dégage du chlore, un gaz toxique.
+etr|En japonais, il n'y a pas de L comme le nôtre.|V|Leur son est entre le R et le L. D'où les petites confusions au karaoké.
+etr|Les États-Unis n'ont jamais eu de langue officielle dans leur Constitution.|V|L'anglais a été déclaré officiel par un décret de 2025, mais la Constitution n'en dit rien.
+etr|Le chinois s'écrit avec un alphabet de 200 lettres.|F|Ce sont des caractères, et il y en a des milliers. Il en faut environ 3 000 pour lire un journal.
+boulot|En France, la loi interdit en principe de déjeuner à son poste de travail.|V|Le Code du travail le dit toujours. Il y a des exceptions, surtout dans les petites entreprises.
+boulot|Le goûteur de nourriture pour chiens est un vrai métier.|V|Certains fabricants font tester les croquettes à des humains. En général, ils recrachent.
+boulot|Le travail du dimanche est interdit à tout le monde en France.|F|Les hôpitaux, les restaurants, les boulangeries, les musées… Plusieurs millions de gens travaillent le dimanche.
+philo|Nous n'utilisons que 10 % de notre cerveau.|F|On utilise presque toutes les zones, même en dormant. Ce mythe a quand même donné un film à Luc Besson, « Lucy ».
+philo|Socrate n'a jamais écrit de livre.|V|On le connaît surtout grâce à son élève Platon.
+philo|Freud avait souvent un chien avec lui pendant ses séances.|V|Un chow-chow nommé Jofi. Quand elle se levait, la séance était finie.
+mer|Le porte-avions Charles-de-Gaulle est propulsé à l'énergie nucléaire.|V|C'est le seul au monde, en dehors de ceux des États-Unis.
+mer|Le rhum était distribué chaque jour aux marins britanniques jusqu'en 1970.|V|Le dernier jour s'appelle le « Black Tot Day ». Certains portaient un brassard noir.
 `;

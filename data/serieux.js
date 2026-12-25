@@ -126,4 +126,8 @@ celeb2|Que Nicolas Cage a-t-il dû rendre à la Mongolie ?|Un crâne de dinosaur
 lit2|Que faisait Victor Hugo pour s'obliger à écrire, d'après sa femme ?|Il enfermait ses vêtements|Il s'attachait à sa chaise|Il jeûnait|Il se rasait la moitié de la tête|Sans habits, il ne pouvait pas sortir. Il s'était acheté un gros châle.
 heros2|De quelle couleur était Hulk dans son tout premier numéro ?|Gris|Vert|Rouge|Bleu|L'imprimeur n'arrivait pas à garder un gris régulier.
 swars2|Avec quoi a-t-on fait le bruit des tirs de laser dans « Star Wars » ?|Un câble de pylône frappé|Un sèche-cheveux|Un chat|Une cocotte-minute|Le créateur du son l'a trouvé pendant une randonnée.
+droit2|Au Moyen Âge, qui pouvait-on voir au tribunal, avec un avocat, en France ?|Un cochon|Un arbre|Un moulin|Une épée|On jugeait vraiment les animaux. À Falaise, à la fin du 14e siècle, une truie a été condamnée et exécutée.
+droit3|En 1962, trois hommes s'évadent d'Alcatraz. Qu'ont-ils laissé dans leurs lits ?|De fausses têtes|Des chats|Des briques|Une lettre d'excuses|En papier et en savon, avec de vrais cheveux du salon de coiffure. On ne les a jamais retrouvés.
+relig2|Comment les cardinaux ont-ils été poussés à élire un pape à Viterbe, vers 1270 ?|On a enlevé le toit|On a lâché des chiens|On a inondé la salle|On a sonné les cloches jour et nuit|Ils traînaient depuis près de trois ans. On les a aussi mis au pain et à l'eau.
+boulot2|À Londres, quel animal a le titre officiel de chasseur de souris chez le Premier ministre ?|Un chat|Un furet|Un hibou|Un chien|Larry est arrivé en 2011 au 10 Downing Street. Il a vu passer plusieurs Premiers ministres.
 `;

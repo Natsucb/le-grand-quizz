@@ -626,4 +626,195 @@ myst3|Quel vol a disparu en 2014 au-dessus de l'océan Indien ?|Le MH370 de Mala
 myst2|Quel mot ne dit-on jamais au théâtre ?|Corde|Rideau|Scène|Costume|Dans les coulisses, c'étaient d'anciens marins qui tiraient les cordages, et une corde, pour eux, ça servait à pendre. On dit fil, guinde ou drisse.
 myst2|Quel animal ne prononce-t-on pas sur un bateau ?|Le lapin|Le chat|Le rat|Le requin|Les lapins embarqués pour être mangés rongeaient les cordages et parfois la coque. On dit « la bête aux longues oreilles ».
 myst3|Quelle ville américaine est célèbre pour son procès de sorcières ?|Salem|Roswell|Boston|Atlanta|En 1692, une vingtaine de personnes ont été exécutées. Aujourd'hui, la ville vit très bien d'Halloween.
+argent1|Quel impôt paie-t-on à chaque achat dans un magasin, déjà compté dans le prix ?|La TVA|La taxe foncière|La vignette|La CSG|Inventée par un Français, Maurice Lauré, en 1954. La plupart des pays du monde l'ont copiée depuis.
+argent1|Comment s'appelle la hausse générale des prix ?|L'inflation|La récession|La dévaluation|La spéculation|Le record fait peur : en Allemagne, fin 1923, un pain coûtait des centaines de milliards de marks.
+argent1|Quel est le placement le plus répandu chez les Français ?|Le Livret A|L'assurance-vie|Le plan épargne logement|Les actions|Il date de 1818, sous Louis XVIII. L'idée était de rembourser les dettes laissées par les guerres de Napoléon.
+argent2|Quel indice donne chaque jour la température de la Bourse de Paris ?|Le CAC 40|Le Dow Jones|Le DAX|Le Nikkei|Il est né fin 1987 avec 1 000 points au départ. CAC veut dire « cotation assistée en continu ».
+argent2|Comment appelle-t-on la part des bénéfices versée aux actionnaires ?|Le dividende|L'intérêt|La commission|Le pourboire|Rien n'oblige une entreprise à en verser. Beaucoup préfèrent garder l'argent pour grandir.
+argent2|Quel animal représente une Bourse qui monte ?|Le taureau|L'ours|Le lion|L'aigle|Il frappe de bas en haut avec ses cornes. L'ours, lui, frappe vers le bas : c'est le symbole de la baisse.
+argent2|Dans quelle ville se trouve la Banque centrale européenne ?|Francfort|Bruxelles|Strasbourg|Luxembourg|C'est elle qui décide des taux d'intérêt de la zone euro. Son siège est dans une tour de 185 mètres.
+argent2|En quelle année les pièces et les billets en euros sont-ils arrivés dans les porte-monnaie ?|2002|1999|2000|2004|Pour convertir, on divisait par 6,55957. Certains font encore le calcul de tête.
+argent3|Quel escroc a donné son nom au système où l'argent des nouveaux clients sert à payer les anciens ?|Charles Ponzi|Bernard Madoff|Al Capone|Frank Abagnale|Un Italien installé à Boston, en 1920. Bernard Madoff a fait la même chose bien plus tard, avec des milliards.
+argent2|Quelle fleur a rendu fous les Hollandais, au point de provoquer une bulle financière en 1637 ?|La tulipe|La rose|L'orchidée|Le lys|Un seul bulbe rare pouvait valoir le prix d'une maison. Puis tout s'est écroulé en quelques jours.
+argent3|Quel jour de la semaine a commencé le krach de Wall Street, le 24 octobre 1929 ?|Un jeudi|Un lundi|Un vendredi|Un dimanche|Le fameux « jeudi noir ». Mais le pire est venu ensuite : le lundi et le mardi suivants.
+argent3|Sous quel nom se cache l'inventeur du bitcoin ?|Satoshi Nakamoto|Vitalik Buterin|Hiroshi Yamauchi|Kenji Tanaka|Personne ne sait qui c'est, ni même si c'est une seule personne. Et presque aucun de ses bitcoins n'a bougé depuis.
+maths1|Combien de côtés a un hexagone ?|Six|Cinq|Sept|Huit|Les abeilles l'ont choisi pour leurs alvéoles : ça tient beaucoup de miel avec peu de cire.
+maths1|Comment appelle-t-on le résultat d'une multiplication ?|Le produit|La somme|Le quotient|La différence|La somme, c'est pour l'addition. Le quotient, pour la division.
+maths1|Combien font 12 fois 5 ?|60|50|65|72|Comme les minutes d'une heure : la grande aiguille passe douze chiffres de cinq minutes.
+maths1|Comment appelle-t-on un triangle qui a juste deux côtés égaux ?|Isocèle|Équilatéral|Scalène|Rectangle|Du grec « jambes égales ». Scalène, c'est quand les trois côtés sont différents.
+maths2|Combien font 20 % de 80 ?|16|20|8|24|L'astuce qui sauve : 20 % de 80, c'est pareil que 80 % de 20.
+maths2|Comment appelle-t-on le grand côté d'un triangle rectangle ?|L'hypoténuse|La médiane|La bissectrice|Le diamètre|Il est toujours en face de l'angle droit. Pythagore ne jure que par lui.
+maths2|Quel symbole couché ressemble à un huit ?|L'infini|La racine carrée|L'intégrale|L'angle|Un mathématicien anglais, John Wallis, l'a utilisé le premier, en 1655.
+maths2|Quel nombre écrit-on XL en chiffres romains ?|40|60|90|15|Dix avant cinquante. Rien à voir avec la taille de votre tee-shirt.
+maths3|Combien de faces a un dodécaèdre ?|12|20|10|8|Chaque face est un pentagone. Les joueurs de jeux de rôle en ont un dans leur sac de dés.
+maths3|Quel nombre vaut environ 1,618 ?|Le nombre d'or|Pi|La racine de deux|Le nombre e|On le note phi. On le voit partout, même là où il n'est pas : pour le Parthénon, c'est très discuté.
+maths3|Quelle récompense est souvent appelée « le Nobel des maths » ?|La médaille Fields|Le prix Turing|Le prix Pulitzer|La médaille Copernic|Il faut avoir moins de 40 ans. La France en a gagné plus d'une douzaine.
+droit1|Qui réclame une peine contre l'accusé pendant un procès ?|Le procureur|L'avocat de la défense|Le greffier|Le juré|On dit aussi l'avocat général, aux assises. Il parle debout.
+droit1|À quel âge devient-on majeur en France ?|18 ans|16 ans|20 ans|21 ans|C'était 21 ans avant 1974. Valéry Giscard d'Estaing l'a abaissé juste après son élection.
+droit1|Quel objet tient la statue de la Justice, avec son épée ?|Une balance|Un livre|Une clé|Une torche|Elle pèse le pour et le contre. Souvent, elle a aussi les yeux bandés, pour ne favoriser personne.
+droit2|Comment appelle-t-on les citoyens tirés au sort pour juger un crime ?|Les jurés|Les greffiers|Les huissiers|Les témoins|Ils sont tirés au sort sur les listes électorales. On ne peut refuser qu'avec une bonne raison.
+droit2|Quel tribunal juge les crimes les plus graves en France, avec des citoyens tirés au sort ?|La cour d'assises|Le tribunal de police|Le tribunal correctionnel|Le conseil de prud'hommes|Les meurtres, par exemple. Les vols et les bagarres passent devant le tribunal correctionnel.
+droit2|Devant quel tribunal va un salarié en conflit avec son patron ?|Les prud'hommes|Les assises|Le tribunal de commerce|Le Conseil d'État|Les juges y sont des salariés et des employeurs, à égalité. L'idée vient des soyeux de Lyon.
+droit2|Quel chef a fait rédiger le Code civil de 1804 ?|Napoléon|Louis XVI|Robespierre|Charles X|Il en était plus fier que de ses victoires. Beaucoup de pays s'en sont inspirés.
+droit1|Comment appelle-t-on le document où l'on dit à qui iront ses biens après sa mort ?|Un testament|Un contrat|Un procès-verbal|Un acte de naissance|En France, on peut l'écrire seul, mais tout entier à la main, avec la date et la signature.
+droit3|Quelle affaire de 1894 a coupé la France en deux, autour d'un officier accusé à tort ?|L'affaire Dreyfus|L'affaire Stavisky|L'affaire Calas|L'affaire Landru|Il a été envoyé sur l'île du Diable. Zola l'a défendu avec son article « J'accuse ».
+droit3|Quel mot désigne l'annulation d'une loi par une autre ?|L'abrogation|La cassation|La promulgation|L'amnistie|La promulgation, c'est le contraire : le président signe, et la loi entre en vie.
+droit3|Quelle juridiction française vérifie que le droit a été bien appliqué, sans refaire le procès ?|La Cour de cassation|La cour d'appel|La cour d'assises|La Cour des comptes|Le procès n'est pas rejoué. Si une règle a été mal appliquée, elle « casse » la décision.
+droit3|Dans quelle ville siège la Cour internationale de justice de l'ONU ?|La Haye|Genève|Strasbourg|Bruxelles|Elle juge des États, pas des personnes. À Strasbourg, c'est la Cour européenne des droits de l'homme.
+moto1|Quelle marque de motos américaine est née à Milwaukee ?|Harley-Davidson|Indian|Triumph|Buell|En 1903, dans une cabane en planches. Il y avait bien un Harley et des Davidson.
+moto1|De quel pays viennent Honda, Yamaha, Suzuki et Kawasaki ?|Le Japon|La Corée du Sud|La Chine|L'Italie|Yamaha fabriquait d'abord des orgues. Son logo, ce sont trois diapasons.
+moto1|Quelle marque italienne fabrique la Vespa ?|Piaggio|Ducati|Aprilia|Fiat|Vespa veut dire « guêpe » en italien. Il suffit de regarder sa taille fine.
+moto2|Quelle marque de motos rouges vient de Bologne ?|Ducati|MV Agusta|Moto Guzzi|Gilera|Avant les motos, elle fabriquait des pièces pour les radios.
+moto2|Quel pilote italien, numéro 46, a gagné neuf titres mondiaux ?|Valentino Rossi|Max Biaggi|Giacomo Agostini|Loris Capirossi|Il avait gardé le numéro de son père, pilote lui aussi. On le surnomme « le Docteur ».
+moto2|Quelle épreuve réunit des motos toute une journée et toute une nuit, dans la Sarthe ?|Les 24 Heures Motos|Le Bol d'or|L'Enduropale|Le Tourist Trophy|Au départ, pendant longtemps, les pilotes ont couru vers leur moto pour la démarrer.
+moto2|Sur quelle plage du nord de la France court-on une énorme course de motos dans le sable ?|Le Touquet|Deauville|Dunkerque|Berck|L'Enduropale. Plus de mille pilotes partent en même temps.
+moto3|Quelle île britannique accueille la course de motos la plus dangereuse du monde ?|L'île de Man|Jersey|L'île de Wight|Guernesey|Le Tourist Trophy : 60 kilomètres de vraies routes, entre les murs et les maisons.
+moto2|Quel Français a été champion du monde de MotoGP en 2021 ?|Fabio Quartararo|Johann Zarco|Randy de Puniet|Sylvain Guintoli|Le Niçois est le premier Français titré dans la catégorie reine. Son surnom : « El Diablo ».
+moto3|Dans quel film de 1969 deux motards traversent-ils l'Amérique en chopper ?|Easy Rider|L'Équipée sauvage|Mad Max|La Grande Évasion|Plusieurs des motos du tournage ont été volées avant la sortie.
+moto3|Quelle marque britannique fabrique la Bonneville ?|Triumph|Norton|Royal Enfield|BSA|Le nom vient d'un lac de sel de l'Utah, où l'on bat des records de vitesse.
+rap1|De quelle ville vient Jul ?|Marseille|Nice|Paris|Lille|Il enchaîne les albums, parfois deux ou trois par an. C'est le rappeur qui a vendu le plus de disques en France.
+rap1|Dans quelle ville a grandi Orelsan, celle dont il parle dans « La pluie » ?|Caen|Rennes|Rouen|Le Havre|Né à Alençon, il a fait ses études à Caen. Son nom mélange son prénom, Aurélien, et « san », comme en japonais.
+rap2|À quel groupe appartenaient Gims, Black M et Lefa ?|Sexion d'Assaut|113|Mafia K'1 Fry|S-Crew|Leur album « L'Apogée », en 2012, a rempli les cours de récréation.
+rap2|Quel rappeur a chanté « Caroline » en 1991 ?|MC Solaar|Doc Gynéco|Passi|Kool Shen|« J'suis l'as de trèfle qui pique ton cœur » : toutes les cartes du jeu y passent.
+rap2|Quel rappeur belge a grandi à Bruxelles et chanté « Macarena » en 2017 ?|Damso|Hamza|Roméo Elvis|Caballero|Né à Kinshasa, il est arrivé en Belgique enfant. Booba l'a fait connaître.
+rap2|Quel groupe a chanté « Nés sous la même étoile » ?|IAM|NTM|Assassin|Fonky Family|Elle est sur « L'École du micro d'argent », et elle parle de l'injustice de naître au bon ou au mauvais endroit.
+rap2|Quelle rappeuse a chanté « La Boulette » en 2006 ?|Diam's|Keny Arkana|Shay|Chilla|Le disque « Dans ma bulle » a été l'album le plus vendu de l'année en France.
+rap2|Quel département donne son titre à « 93 Hardcore », de Tandem ?|La Seine-Saint-Denis|Le Val-de-Marne|Les Hauts-de-Seine|L'Essonne|C'est aussi celui de NTM, venus de Saint-Denis.
+rap2|Quel album de Doc Gynéco, sorti en 1996, contient « Nirvana » et « Né ici » ?|Première consultation|Quality Street|Liaisons dangereuses|Menu Best Of|Plus d'un million vendus. Il l'a enregistré en partie à Los Angeles.
+rap3|Quel duo a sorti « Mauvais Œil » en 2000 ?|Lunatic|Ärsenik|Les Sages Poètes de la rue|Expression Direkt|Booba et Ali. Aucune maison de disques n'en voulait, alors ils l'ont sorti eux-mêmes.
+rap3|Quel rappeur a tourné « Comment c'est loin » avec Orelsan ?|Gringe|Nekfeu|Oxmo Puccino|Médine|Ensemble, ils formaient les Casseurs Flowters.
+rap2|Quel rappeur a joué dans « Tout nous sépare » avec Catherine Deneuve ?|Nekfeu|Sofiane|Kool Shen|Orelsan|En 2017. Il sortait alors tout juste de l'album « Cyborg », annoncé par surprise en plein concert.
+relig1|Quel est le livre sacré des musulmans ?|Le Coran|La Torah|La Bible|Les Vedas|Il compte 114 chapitres, appelés sourates.
+relig1|Comment appelle-t-on le lieu de culte des juifs ?|La synagogue|La mosquée|La pagode|Le temple|Le mot vient du grec, et veut dire « assemblée ».
+relig1|Dans quelle ville est né Jésus, d'après les Évangiles ?|Bethléem|Nazareth|Jérusalem|Jéricho|Il a grandi à Nazareth, d'où son surnom, « le Nazaréen ». Bethléem veut dire « maison du pain » en hébreu.
+relig1|Combien y a-t-il de commandements dans la Bible, donnés à Moïse ?|Dix|Sept|Douze|Trois|D'après le récit, ils étaient gravés sur deux tables de pierre. Moïse a cassé les premières, de colère.
+relig2|Vers quelle ville les musulmans se tournent-ils pour prier ?|La Mecque|Médine|Jérusalem|Le Caire|Dans beaucoup d'hôtels, une petite flèche au plafond montre la direction.
+relig2|Quelle est la fête juive des Lumières, avec un chandelier à neuf branches ?|Hanoucca|Pessah|Kippour|Pourim|On allume une bougie de plus chaque soir pendant huit jours. Et on mange des beignets.
+relig2|De quelle religion la plupart des Indiens sont-ils ?|L'hindouisme|Le bouddhisme|Le sikhisme|L'islam|Environ huit Indiens sur dix. Et l'Inde compte aussi l'une des plus grandes populations musulmanes du monde.
+relig2|Quel moine allemand a lancé la Réforme protestante en 1517 ?|Martin Luther|Jean Calvin|Ulrich Zwingli|Thomas Müntzer|Il critiquait la vente du pardon des péchés. Il aurait cloué ses 95 thèses sur une porte d'église.
+relig2|Que fête-t-on à Pâques, chez les chrétiens ?|La résurrection de Jésus|Sa naissance|Son baptême|Son mariage|C'est la plus grande fête chrétienne, avant même Noël.
+relig2|Comment appelle-t-on les quatre textes qui racontent la vie de Jésus ?|Les Évangiles|Les Psaumes|Les Épîtres|Les Actes|Ils sont signés Matthieu, Marc, Luc et Jean. Le mot veut dire « bonne nouvelle » en grec.
+relig3|Quel était le vrai nom du Bouddha avant son éveil ?|Siddhartha Gautama|Tenzin Gyatso|Ashoka|Mahavira|Un prince, d'après la tradition. Il aurait quitté son palais à 29 ans en découvrant la vieillesse et la mort.
+relig3|Quelle religion a pour lieu saint le Temple d'or d'Amritsar ?|Le sikhisme|Le jaïnisme|L'hindouisme|Le bouddhisme|Sa cantine sert des dizaines de milliers de repas gratuits par jour, à tout le monde.
+relig3|Quel concile a permis de dire la messe en français au lieu du latin ?|Vatican II|Le concile de Trente|Vatican I|Le concile de Nicée|De 1962 à 1965. Le prêtre s'est aussi tourné vers les fidèles.
+pol1|Comment appelle-t-on l'endroit fermé par un rideau où l'on vote ?|L'isoloir|Le parloir|Le confessionnal|Le vestiaire|Il date de 1913 en France. Avant, on pouvait surveiller votre bulletin.
+pol2|Qui remplace le président français s'il démissionne ou s'il meurt ?|Le président du Sénat|Le Premier ministre|Le ministre de l'Intérieur|Le maire de Paris|Juste le temps d'organiser une élection.
+pol1|Pour combien d'années le président de la République est-il élu en France ?|Cinq|Sept|Quatre|Six|C'était sept ans avant 2002. Un référendum a raccourci le mandat en 2000.
+pol1|Où travaille et habite le président français ?|À l'Élysée|À Matignon|Au palais Bourbon|Au Louvre|Le palais a appartenu à Madame de Pompadour, la favorite de Louis XV.
+pol1|Quelle est la devise de la France ?|Liberté, Égalité, Fraternité|Travail, Famille, Patrie|Unis dans la diversité|Dieu et mon droit|« Unis dans la diversité », c'est l'Europe. « Dieu et mon droit », le roi d'Angleterre.
+pol2|Quel palais abrite l'Assemblée nationale ?|Le palais Bourbon|Le palais du Luxembourg|Le palais de l'Élysée|Le palais Brongniart|Il a été construit pour une fille de Louis XIV. Le Sénat, lui, est au palais du Luxembourg.
+pol2|Quel président français a été élu à 39 ans ?|Emmanuel Macron|Valéry Giscard d'Estaing|Nicolas Sarkozy|Jacques Chirac|En 2017. Avant lui, le plus jeune président était Louis-Napoléon Bonaparte, élu à 40 ans.
+pol3|Quel président français est mort à l'Élysée en 1899, en galante compagnie, dit-on ?|Félix Faure|Sadi Carnot|Émile Loubet|Jules Grévy|Clemenceau, qui ne l'aimait pas, aurait dit : « Il se croyait César, il n'est mort que Pompée. »
+pol3|Qui était Premier ministre de Jacques Chirac pendant la cohabitation, de 1997 à 2002 ?|Lionel Jospin|Alain Juppé|Laurent Fabius|Édouard Balladur|Cinq ans ensemble : la plus longue cohabitation de la Ve République.
+pol2|Quelle femme a dirigé l'Allemagne pendant seize ans ?|Angela Merkel|Ursula von der Leyen|Margaret Thatcher|Annegret Kramp-Karrenbauer|Avant la politique, elle était chercheuse en chimie. Elle a grandi en Allemagne de l'Est.
+pol2|Quel parti américain a un éléphant pour symbole ?|Le Parti républicain|Le Parti démocrate|Le Parti vert|Le Parti libertarien|Les démocrates ont un âne. Les deux animaux viennent de dessins de presse du 19e siècle.
+pol3|Quelle femme a été la première Première ministre en France, en 1991 ?|Édith Cresson|Simone Veil|Élisabeth Borne|Ségolène Royal|Elle est restée moins d'un an. La suivante, Élisabeth Borne, est arrivée trente ans après.
+mode1|Quelle marque a pour logo un crocodile ?|Lacoste|Le Coq sportif|Puma|Ralph Lauren|C'était le surnom du joueur de tennis René Lacoste. Il en portait un, brodé sur sa veste.
+mode1|Quel accessoire un homme noue-t-il autour du cou avec une chemise ?|La cravate|La ceinture|La bretelle|La pochette|Le mot vient des Croates : au 17e siècle, leurs soldats portaient un foulard noué.
+mode1|Dans quel tissu fait-on les jeans ?|Le denim|Le velours|Le lin|Le satin|Ce n'est qu'un coton très solide. Les petits rivets, c'est une idée d'un tailleur du Nevada.
+mode2|Quelle créatrice a rendu célèbre la petite robe noire ?|Coco Chanel|Elsa Schiaparelli|Jeanne Lanvin|Sonia Rykiel|En 1926, « Vogue » l'a comparée à une Ford T : simple, et faite pour tout le monde.
+mode2|Quel couturier a lancé le style « New Look » en 1947 ?|Christian Dior|Pierre Cardin|Hubert de Givenchy|Yves Saint Laurent|Des mètres de tissu en jupe large, juste après les années de tickets de rationnement. Ça a fait scandale.
+mode2|Quelle maison est connue pour ses carrés de soie et son sac Birkin ?|Hermès|Chanel|Louis Vuitton|Céline|Au départ, elle fabriquait des harnais pour les chevaux. Il y a encore une calèche dans son logo.
+mode2|Quelle marque de chaussures a une semelle rouge ?|Louboutin|Jimmy Choo|Manolo Blahnik|Prada|Le créateur aurait pris le vernis à ongles d'une assistante pour peindre la première.
+mode2|Quelle Britannique a lancé la minijupe à Londres dans les années 60 ?|Mary Quant|Twiggy|Vivienne Westwood|Stella McCartney|Elle lui a donné le nom de sa voiture préférée, la Mini. En France, Courrèges en revendiquait aussi l'idée.
+mode2|Quel est le nom du soin des ongles et des mains ?|La manucure|La pédicure|Le brushing|Le gommage|La pédicure, c'est pour les pieds.
+mode3|Quel créateur allemand a dirigé Chanel pendant plus de trente ans ?|Karl Lagerfeld|Hugo Boss|Wolfgang Joop|Tom Ford|Sa chatte, Choupette, avait deux femmes de chambre et un compte Instagram.
+mode3|Quelle créatrice a dessiné la robe-homard et le chapeau-chaussure ?|Elsa Schiaparelli|Coco Chanel|Madeleine Vionnet|Jeanne Paquin|Elle travaillait avec Salvador Dalí. Le rose shocking, c'est elle aussi.
+mode3|Quelle ville de Drôme est la capitale française de la chaussure ?|Romans-sur-Isère|Cholet|Fougères|Montélimar|On y trouve un grand musée de la chaussure, avec des modèles vieux de 4 000 ans.
+mode2|Quelle ville du sud de la France est la capitale mondiale du parfum ?|Grasse|Cannes|Menton|Antibes|Au départ, on y tannait le cuir. Il sentait si mauvais qu'on s'est mis à parfumer les gants.
+boire1|Avec quel fruit fait-on le cidre ?|La pomme|La poire|Le raisin|La prune|Avec la poire, on fait du poiré. Et le cidre distillé donne du calvados.
+boire1|Quelle boisson anisée sent bon Marseille et se trouble avec l'eau ?|Le pastis|Le gin|Le porto|La suze|Le mot vient du provençal et veut dire « mélange », ou « pagaille ».
+boire1|Quel pays organise l'Oktoberfest, la plus grande fête de la bière ?|L'Allemagne|La Belgique|La Tchéquie|L'Autriche|Malgré son nom, elle commence en septembre. À Munich, on y boit des litres : la chope en contient un.
+boire2|Quelle plante donne son amertume à la bière ?|Le houblon|Le malt|Le seigle|La gentiane|Il sert aussi à la conserver. C'est un cousin du cannabis.
+boire2|Quelle région produit le chablis ?|La Bourgogne|L'Alsace|Le Jura|La Loire|Dans l'Yonne. Le sol est plein de petites huîtres fossiles.
+boire2|Comment appelle-t-on la personne qui conseille les vins au restaurant ?|Le sommelier|Le caviste|L'œnologue|Le vigneron|L'œnologue, lui, travaille à faire le vin. Le caviste le vend.
+boire2|Quel vin espagnol vient d'Andalousie, autour de Jerez ?|Le xérès|Le madère|Le marsala|Le moscato|Les Anglais n'arrivaient pas à dire « Jerez » : ils en ont fait « sherry ».
+boire2|Avec quoi fait-on le rhum ?|La canne à sucre|La betterave|Le maïs|La noix de coco|Le rhum agricole des Antilles vient du jus frais, les autres surtout de la mélasse.
+boire2|Dans quel pays est née la Guinness ?|L'Irlande|L'Écosse|Le pays de Galles|L'Angleterre|Arthur Guinness a signé en 1759 un bail de 9 000 ans pour sa brasserie de Dublin.
+boire3|Quel cépage rouge domine dans les vins du Beaujolais ?|Le gamay|Le pinot noir|Le merlot|La syrah|Un duc de Bourgogne l'avait interdit en 1395 : il le trouvait déloyal.
+boire3|Quel moine bénédictin est associé au champagne ?|Dom Pérignon|Dom Bosco|Frère Tuck|Dom Juan|Il n'a pas inventé les bulles. Au contraire, il essayait de s'en débarrasser.
+boire3|Quelle liqueur verte est fabriquée en secret par des moines, près de Grenoble ?|La chartreuse|L'absinthe|Le génépi|La bénédictine|130 plantes. Seuls deux ou trois moines connaissent la recette entière.
+boire3|Quelle bouteille contient six litres de bordeaux ?|L'impériale|Le magnum|Le jéroboam|Le nabuchodonosor|Soit huit bouteilles. En Champagne, la même taille s'appelle un mathusalem.
+maison1|Quel outil sert à enfoncer un clou ?|Un marteau|Une scie|Une pince|Un rabot|Et à viser son pouce, une fois sur dix.
+maison1|Quel outil vérifie qu'une étagère est bien droite, avec une bulle ?|Le niveau|L'équerre|Le mètre|Le fil à plomb|La bulle monte toujours au plus haut. L'idée est d'un savant français du 17e siècle, Melchisédech Thévenot.
+maison2|Quel meuble suédois d'Ikea s'est vendu à des dizaines de millions d'exemplaires pour ranger des livres ?|Billy|Klippan|Malm|Lack|Il existe depuis 1979. Il porte le prénom d'un employé de la maison, Billy Liljedahl.
+maison2|Quelle couleur a le fil électrique de terre en France ?|Vert et jaune|Bleu|Rouge|Noir|Le bleu, c'est le neutre. Et avant de toucher à quoi que ce soit, on coupe le courant.
+maison2|Quel produit de cuisine, mélangé au vinaigre, fait de la mousse ?|Le bicarbonate|Le sel|La farine|Le sucre|C'est joli, mais les deux s'annulent en grande partie. Mieux vaut les utiliser l'un après l'autre.
+maison2|Quelle clé en L livre-t-on avec les meubles à monter ?|La clé Allen|La clé à molette|La clé à pipe|La clé anglaise|Une fois le meuble monté, elle finit dans un tiroir avec ses vingt sœurs.
+maison2|Quel appareil de la maison consomme le plus d'électricité, en général, quand tout est électrique ?|Le chauffage|Le réfrigérateur|La télé|Le lave-linge|Loin devant tout le reste. Un degré de moins, c'est environ 7 % d'économie.
+maison2|Que veut dire « T3 » dans une annonce d'appartement ?|Trois pièces, sans la cuisine ni la salle de bains|Troisième étage|Trois chambres|Trente mètres carrés|Donc deux chambres et un salon, le plus souvent.
+maison3|Quel bois léger sert aux maquettes ?|Le balsa|Le chêne|L'ébène|Le hêtre|Il vient surtout d'Équateur. Un tronc de deux mètres se porte presque d'une main.
+maison3|Qui a inventé l'ancêtre de l'aspirateur sans sac, après plus de 5 000 prototypes ?|James Dyson|Hubert Booth|William Hoover|Hans Grohe|Il s'était inspiré de la machine d'une scierie qui séparait la poussière de l'air.
+maison2|Quel mois passe-t-on à l'heure d'hiver ?|Octobre|Mars|Septembre|Décembre|Le dernier dimanche. On gagne une heure de sommeil, qu'on rend en mars.
+maison3|Quelle pièce coupe l'eau quand la chasse est pleine ?|Le flotteur|Le siphon|Le clapet|Le mitigeur|Quand la chasse fuit, c'est souvent lui, ou le joint. Une chasse qui coule, c'est des centaines de litres par jour.
+etr1|Comment dit-on « merci » en espagnol ?|Gracias|Grazie|Danke|Obrigado|« Grazie », c'est de l'italien, « danke » de l'allemand, « obrigado » du portugais.
+etr1|Que veut dire « Wunderbar » en allemand ?|Merveilleux|Un bar ouvert|Bonjour|Une saucisse|Mot à mot, c'est « plein de merveille ». Rien à voir avec un comptoir.
+etr1|Comment dit-on « chat » en anglais ?|Cat|Dog|Cow|Duck|Attention, « chat » en anglais, ça veut dire bavarder.
+etr1|Dans quelle langue dit-on « Ciao » ?|L'italien|L'espagnol|Le grec|Le roumain|Ça vient d'un mot vénitien qui voulait dire « je suis votre esclave ». Très poli.
+etr2|Comment dit-on « bière » en espagnol ?|Cerveza|Birra|Bier|Pivo|« Pivo » marche dans presque tous les pays slaves. À retenir pour les vacances.
+etr2|Comment dit-on « bibliothèque » en anglais ?|Library|Bookstore|Bookshelf|Lecture|C'est un faux ami : la librairie se dit « bookshop » ou « bookstore ».
+etr2|Que veut dire « actually » en anglais ?|En fait|Actuellement|Activement|Enfin|C'est le grand piège des Français. « Actuellement » se dit « currently ».
+etr2|Quelle langue inventée en 1887 devait permettre à tout le monde de se comprendre ?|L'espéranto|Le volapük|L'interlingua|Le klingon|Son inventeur, un médecin polonais, signait « docteur Espéranto » : celui qui espère.
+etr2|Combien de lettres compte l'alphabet grec ?|24|26|22|33|De alpha à oméga. L'alphabet russe en a 33.
+etr2|Quelle langue parle-t-on à Vienne ?|L'allemand|L'autrichien|Le hongrois|Le tchèque|Avec un accent et des mots bien à eux. Les Allemands ne comprennent pas toujours.
+etr3|Quelle langue du Pays basque ne ressemble à aucune autre ?|L'euskara (le basque)|Le catalan|L'occitan|Le galicien|Elle était là avant le latin. Personne ne sait d'où elle vient.
+etr3|Dans laquelle de ces langues « tak » veut-il dire « merci » ?|Le danois|Le néerlandais|Le hongrois|Le portugais|En polonais, « tak » veut dire « oui ». De quoi se mélanger.
+boulot1|Quel métier répare les dents ?|Dentiste|Opticien|Vétérinaire|Pédicure|Au Moyen Âge, c'était souvent le barbier qui arrachait les dents.
+boulot1|Qui apporte le courrier ?|Le facteur|Le notaire|Le concierge|Le livreur de pizzas|L'un d'eux, le facteur Cheval, a bâti un palais dans la Drôme avec les cailloux de sa tournée.
+boulot1|Quel métier soigne les animaux ?|Vétérinaire|Pharmacien|Dompteur|Éleveur|La toute première école vétérinaire du monde a ouvert à Lyon, en 1761.
+boulot2|Quel métier s'occupe des abeilles ?|Apiculteur|Horticulteur|Sylviculteur|Pisciculteur|L'horticulteur s'occupe des plantes, le sylviculteur des forêts, le pisciculteur des poissons.
+boulot2|Que veut dire « CDI » sur un contrat ?|Contrat à durée indéterminée|Contrat à durée immédiate|Convention d'intérim|Contrat de début d'intégration|C'est le sésame pour louer un appartement.
+boulot2|Quel métier ferre les chevaux ?|Maréchal-ferrant|Palefrenier|Jockey|Bourrelier|Le mot « maréchal » désignait au départ un simple valet d'écurie. Il a fait carrière.
+boulot2|Quel métier abat des arbres en forêt ?|Bûcheron|Menuisier|Ébéniste|Charpentier|C'est l'un des métiers les plus dangereux qui soient.
+boulot2|Quel jour férié fête les travailleurs en France ?|Le 1er mai|Le 8 mai|Le 14 juillet|Le 11 novembre|Il est né d'une grève à Chicago, en 1886, pour la journée de huit heures.
+boulot2|Combien de jours de congés payés a-t-on au minimum en France, quand on travaille du lundi au vendredi ?|25|20|30|35|Cinq semaines depuis 1982. Aux États-Unis, la loi n'en impose aucun.
+boulot2|Quel docteur s'occupe des yeux ?|Ophtalmologue|Cardiologue|Dermatologue|Urologue|L'opticien vend les lunettes, l'ophtalmologue est médecin.
+boulot3|Quel métier fait des meubles de luxe ?|Ébéniste|Charpentier|Couvreur|Tapissier|Le nom vient de l'ébène, un bois noir et très dur.
+boulot3|Quel métier d'autrefois tapait aux fenêtres anglaises pour réveiller les ouvriers ?|Le « knocker-up » (le réveilleur)|Le crieur public|Le ramoneur|Le rémouleur|Avec une longue perche, ou une sarbacane et des petits pois. Le réveil était trop cher.
+boulot3|Que fait un taxidermiste ?|Il empaille des animaux|Il conduit un taxi|Il soigne la peau|Il calcule les taxes|Le mot vient du grec : « arranger la peau ».
+philo1|Quel philosophe a dit « Je pense, donc je suis » ?|Descartes|Voltaire|Socrate|Kant|En 1637. Il l'a écrit d'abord en français, pour être lu par tout le monde.
+philo1|Quel médecin viennois a inventé la psychanalyse ?|Sigmund Freud|Carl Jung|Alfred Adler|Ivan Pavlov|Son divan existe encore : il est à Londres, où il s'était réfugié en 1938.
+philo2|Quel philosophe grec est mort en buvant de la ciguë ?|Socrate|Platon|Aristote|Épicure|On l'accusait de corrompre la jeunesse. Il aurait pu fuir, il a refusé.
+philo2|De qui Aristote a-t-il été le professeur ?|Alexandre le Grand|Jules César|Platon|Périclès|Lui-même avait été l'élève de Platon, qui avait été l'élève de Socrate.
+philo2|Quel animal Pavlov faisait-il saliver ?|Des chiens|Des rats|Des singes|Des chats|Il étudiait la digestion. Ce sont les chiens qui lui ont soufflé l'idée, en salivant trop tôt.
+philo2|Quel philosophe français a écrit « Candide » ?|Voltaire|Rousseau|Diderot|Montaigne|Il finit par « il faut cultiver notre jardin ». On raconte qu'il buvait des dizaines de cafés par jour.
+philo2|Quel philosophe grec vivait dans un tonneau ?|Diogène|Zénon|Héraclite|Thalès|En fait une grande jarre. À Alexandre le Grand, il aurait dit : « Ôte-toi de mon soleil. »
+philo2|Quel complexe porte le nom d'un héros grec qui a tué son père et épousé sa mère ?|Œdipe|Icare|Achille|Narcisse|L'idée est de Freud. Œdipe, lui, ne savait pas qui ils étaient.
+philo3|Quel philosophe a dit « Dieu est mort » ?|Nietzsche|Marx|Sartre|Schopenhauer|Dans « Le Gai Savoir ». Le reste de la phrase : « Et c'est nous qui l'avons tué ! »
+philo3|Qui a écrit « Le Deuxième Sexe » ?|Simone de Beauvoir|Simone Weil|Hannah Arendt|Élisabeth Badinter|« On ne naît pas femme, on le devient. » Le livre date de 1949.
+philo3|Quel philosophe raconte l'histoire de prisonniers qui prennent des ombres pour la réalité ?|Platon|Descartes|Pascal|Épicure|C'est l'allégorie de la caverne. « Matrix » lui doit beaucoup.
+philo3|Quel nom porte l'effet d'un faux médicament qui soigne quand même ?|L'effet placebo|L'effet papillon|L'effet Streisand|L'effet tunnel|« Placebo » veut dire « je plairai » en latin. Son contraire, l'effet nocebo, rend malade.
+mer2|Quelle mer borde la Corse ?|La Méditerranée|La mer Noire|La mer Rouge|La mer du Nord|L'île a environ mille kilomètres de côtes.
+mer1|Quel oiseau blanc et gris crie au-dessus des ports de pêche ?|La mouette|Le corbeau|La cigogne|Le pigeon|Le goéland est plus gros, et il vole les frites.
+mer2|Comment appelle-t-on la ligne où le ciel et la mer se touchent ?|L'horizon|Le méridien|Le tropique|La houle|Depuis la plage, les yeux à hauteur d'homme, elle est à moins de cinq kilomètres.
+mer3|Comment appelle-t-on le cuisinier d'un navire ?|Le coq|Le mousse|Le bosco|La vigie|Du néerlandais « kok », cuisinier. Aucun rapport avec la basse-cour.
+mer2|Quel jeune garçon apprend le métier à bord, dans les vieux romans de marins ?|Le mousse|Le bosco|L'amiral|Le corsaire|« Il était un petit navire » raconte son histoire, et elle finit presque dans la casserole.
+mer1|Quel paquebot a coulé en 1912 après avoir heurté un iceberg ?|Le Titanic|Le Lusitania|Le Normandie|Le France|Il lui a fallu deux heures quarante pour couler. L'épave a été retrouvée en 1985.
+mer1|Quel côté du bateau est bâbord, quand on regarde vers l'avant ?|La gauche|La droite|L'arrière|L'avant|L'astuce des marins : le mot « batterie ». BA à gauche, TRI à droite.
+mer1|Quel bâtiment guide les bateaux la nuit avec sa lumière ?|Le phare|La capitainerie|Le sémaphore|La bouée|Le mot vient de l'île de Pharos, à Alexandrie, où se dressait l'une des sept merveilles du monde.
+mer2|De quelle ville part le Vendée Globe ?|Les Sables-d'Olonne|La Rochelle|Saint-Malo|Brest|Le tour du monde seul, sans escale et sans aide. Tous les quatre ans.
+mer2|Quelle course à la voile relie Saint-Malo à la Guadeloupe ?|La Route du rhum|La Transat Jacques-Vabre|La Solitaire du Figaro|La Volvo Ocean Race|En 1978, la première s'est jouée à 98 secondes, après 23 jours de mer.
+mer2|Quel est le nom du bateau du commandant Cousteau ?|La Calypso|Le Belem|La Jeanne|Le Nautilus|C'était un ancien dragueur de mines. L'équipage portait un bonnet rouge.
+mer2|Quelle unité mesure la vitesse d'un bateau ?|Le nœud|Le mille|La brasse|Le pied|On lançait une corde à nœuds dans l'eau, et on comptait ceux qui filaient. Un nœud, c'est 1,852 km/h.
+mer2|Quel mot est interdit à bord d'un bateau ?|Lapin|Chat|Tempête|Requin|Il rongeait les cordages et les caisses. On dit « l'animal aux longues oreilles ».
+mer3|Quel navigateur breton a disparu en mer en 1998, tombé de son bateau ?|Éric Tabarly|Alain Colas|Loïck Peyron|Philippe Poupon|Il naviguait sur Pen Duick, le bateau de son enfance.
+food2|Quelle sauce fait-on avec du beurre fondu, des jaunes d'œufs et du citron ?|La hollandaise|La béchamel|La béarnaise|La gribiche|La béarnaise est sa sœur, avec de l'estragon et de l'échalote.
+food1|Avec quoi fait-on une béchamel, en plus du beurre et de la farine ?|Du lait|De la crème|Du vin blanc|Du bouillon|Ajoutez du fromage, et ça devient une sauce Mornay.
+food2|Quelle recette alsacienne mélange chou fermenté, saucisses et pommes de terre ?|La choucroute|Le baeckeoffe|La potée|La flammekueche|Le chou fermenté se gardait tout l'hiver. Les marins en emportaient contre le scorbut.
+food2|Que veut dire « al dente » ?|À la dent|À point|Au beurre|À l'ancienne|Les pâtes doivent encore résister un peu quand on croque.
+food2|Comment appelle-t-on le fait de cuire doucement dans une casserole posée dans l'eau chaude ?|Le bain-marie|L'étouffée|Le braisage|Le pochage|La Marie en question serait une alchimiste de l'Antiquité.
+food3|Quel ingrédient ajoute-t-on aux blancs d'œufs et au sucre pour faire des macarons ?|La poudre d'amandes|La farine de blé|La noix de coco|La maïzena|La version parisienne, collée deux par deux, date du début du 20e siècle.
+food3|Quel mot désigne une découpe en tout petits dés ?|La brunoise|La julienne|La mirepoix|La chiffonnade|La julienne, ce sont des bâtonnets fins. Personne ne sait vraiment qui était Julienne.
+food3|Quelle réaction donne leur goût à la croûte du pain et à la viande grillée ?|La réaction de Maillard|La caramélisation|La fermentation|L'émulsion|Du nom d'un chimiste français, en 1912. C'est elle, l'odeur du barbecue.
+auto1|Quelle marque française a un lion pour emblème ?|Peugeot|Renault|Citroën|Alpine|Avant les voitures, elle fabriquait des scies et des moulins à café. Le lion vantait la solidité des lames.
+auto1|Quelle énergie recharge une Renault Zoe ou une Tesla ?|L'électricité|Le diesel|L'hydrogène|Le gaz|La première voiture à dépasser 100 km/h était électrique : la « Jamais contente », en 1899.
+auto2|Quelle marque de luxe a un taureau pour emblème ?|Lamborghini|Ferrari|Bugatti|Aston Martin|Monsieur Lamborghini fabriquait des tracteurs. Il s'est lancé après une dispute avec Ferrari, raconte-t-on.
+auto2|Quelle voiture conduit James Bond dans « Goldfinger » ?|Une Aston Martin DB5|Une Jaguar Type E|Une Lotus Esprit|Une BMW Z3|Avec siège éjectable, plaques tournantes et mitrailleuses. L'option n'est pas au catalogue.
+auto2|Quelle voiture sert de machine à voyager dans le temps dans « Retour vers le futur » ?|La DeLorean|La Mustang|La Corvette|La Cadillac|Fabriquée en Irlande du Nord, à environ 9 000 exemplaires. L'usine avait déjà fermé quand le film est sorti.
+auto2|Que veut dire « BMW » ?|Usines bavaroises de moteurs|Bolides mécaniques de Wolfsburg|Berlin Motor Werke|Belle machine de Westphalie|Bayerische Motoren Werke. La marque est à Munich, en Bavière.
+auto2|Quelle Renault, sortie en 1961, a été vendue à plus de huit millions d'exemplaires ?|La 4L|La Clio|La R5|La Twingo|Elle devait concurrencer la 2 CV. Chaque année, des étudiants traversent encore le Maroc avec.
+auto3|Quel constructeur a produit la voiture la plus vendue de l'histoire, la Corolla ?|Toyota|Honda|Volkswagen|Ford|Plus de 50 millions depuis 1966. Il s'en est vendu bien plus que de Coccinelle.
+auto3|Dans quel pays est née la marque Skoda ?|La Tchéquie (République tchèque)|La Pologne|La Roumanie|La Slovénie|Le groupe Volkswagen l'a rachetée dans les années 90. Avant, on s'en moquait. Plus maintenant.
+auto3|Lequel de ces pays roule à gauche ?|Le Japon|La Corée du Sud|Le Mexique|La Chine|Comme l'Australie, l'Inde et une cinquantaine d'autres pays et territoires.
+auto3|Quel moteur porte le nom de son inventeur allemand, né à Paris ?|Le diesel|Le moteur Wankel|Le moteur Otto|Le moteur Stirling|Rudolf Diesel a disparu d'un bateau en 1913, en traversant la Manche. Mystère complet.
 `;

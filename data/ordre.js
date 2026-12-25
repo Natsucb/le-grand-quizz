@@ -130,4 +130,19 @@ tech|Apple, du plus ancien au plus récent|Le Macintosh|L'iPod|L'iPhone|L'iPad|1
 tech|De la plus petite à la plus grande mémoire|Le kilo-octet|Le mégaoctet|Le gigaoctet|Le téraoctet|Chacun vaut environ mille fois le précédent. L'ordinateur d'Apollo 11 avait 4 kilo-octets de mémoire vive.
 quot|La lessive, dans l'ordre|Trier|Laver|Étendre|Plier|La seule question du quiz où certains vont apprendre quelque chose d'utile. Il manque « perdre une chaussette ».
 fete|Les jours fériés, dans l'ordre de l'année|Le 1er mai|Le 14 Juillet|Le 15 août|Le 11 novembre|En mai, on peut avoir jusqu'à quatre jours fériés, quand l'Ascension et la Pentecôte tombent bien.
+argent|Pièces en euros, de la moins à la plus lourde|1 centime|2 centimes|5 centimes|10 centimes|2,3 grammes, 3 grammes, 3,9 grammes et 4,1 grammes. La pièce de 2 euros pèse 8,5 grammes.
+maths|Du moins de côtés au plus de côtés|Triangle|Pentagone|Hexagone|Octogone|3, 5, 6 et 8. Le panneau stop est un octogone.
+maths|Du plus petit au plus grand|Un dixième|Un quart|Un tiers|Un demi|0,1 puis 0,25 puis 0,33 puis 0,5.
+droit|De la moins grave à la plus grave, en droit français|Stationnement gênant|Vol à l'étalage|Vol à main armée|Assassinat|Une contravention, un délit, puis deux crimes. L'assassinat, c'est un meurtre préparé.
+moto|Marques, de la plus ancienne à la plus récente|Harley-Davidson|BMW Motos|Vespa|Yamaha Motor|1903, 1923, 1946 et 1955.
+rap|Tubes, du plus ancien au plus récent|« Je danse le Mia » d'IAM|« La Boulette » de Diam's|« Sapés comme jamais » de Gims|« Bande organisée »|1993, 2006, 2015 et 2020.
+relig|De la plus ancienne à la plus récente|Naissance du Bouddha|Naissance de Jésus|Naissance de Mahomet|Naissance de Martin Luther|Vers le 5e ou 6e siècle avant notre ère, autour de l'an 0, vers 570 et en 1483.
+pol|Premiers ministres, du plus ancien au plus récent|Georges Pompidou|Pierre Mauroy|Lionel Jospin|François Fillon|1962, 1981, 1997 et 2007.
+mode|Créations, de la plus ancienne à la plus récente|Le jean à rivets|Le N° 5 de Chanel|Le New Look de Dior|La robe Mondrian|1873, 1921, 1947 et 1965.
+boire|Bouteilles, de la plus petite à la plus grande|La demie (« fillette »)|Le magnum|Le jéroboam|Le nabuchodonosor|37,5 cl, 1,5 litre, 3 litres et 15 litres en Champagne.
+maison|Objets, du plus ancien au plus récent|La clé|Le miroir de verre de Murano|L'ampoule électrique|Le micro-ondes|L'Antiquité, la Renaissance, 1879 et les années 1940.
+etr|« Un, deux, trois, quatre » en allemand|Eins|Zwei|Drei|Vier|Les fans de Rammstein le chantent très bien.
+boulot|Semaines de congés payés en France, dans l'ordre des lois|Deux semaines|Trois semaines|Quatre semaines|Cinq semaines|1936, 1956, 1969 et 1982.
+philo|Philosophes, du plus ancien au plus récent|Socrate|Montaigne|Voltaire|Sartre|Le 5e siècle avant notre ère, puis le 16e, le 18e et le 20e siècle.
+mer|Du plus petit au plus grand|Barque|Chalutier|Ferry|Porte-conteneurs|Les plus grands porte-conteneurs font 400 mètres : plus que la tour Eiffel couchée.
 `;

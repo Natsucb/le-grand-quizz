@@ -159,4 +159,17 @@ nostal|Franc;Sou;Écu;Louis|D'anciennes monnaies|de l'argent|Le premier franc a 
 celeb|William;Harry;Charles;Kate|La famille royale britannique|la royauté|Leur nom de famille, Windsor, a été choisi en 1917 : l'ancien faisait trop allemand.
 monde|Tango;Valse;Flamenco;Samba|Des danses||La valse a fait scandale : on se tenait beaucoup trop près.
 monde|Yourte;Igloo;Tipi;Case|Des maisons du monde|des habitations|Dans un igloo, il peut faire plus de 15 degrés, quand il fait moins 40 dehors.
+argent|Livret A;Tirelire;Matelas;Coffre-fort|On y met ses économies|l'argent;garder son argent;l'épargne|Le matelas ne rapporte rien, mais certains y croient encore.
+maths|Thalès;Pythagore;Euclide;Archimède|Des savants grecs|des mathématiciens;des Grecs de l'Antiquité;ils ont un théorème|Thalès aurait mesuré la grande pyramide grâce à son ombre.
+droit|Avocat;Prune;Fraise;Pêche|Ce ne sont pas que des fruits|des fruits;ils ont un autre sens;des mots à double sens|Un défenseur, une contravention, l'outil du dentiste et un loisir au bord de l'eau.
+moto|Casque;Gants;Blouson;Bottes|L'équipement du motard|la moto;des vêtements;des protections|Le casque et les gants sont obligatoires en France. Le reste, non, mais c'est vivement conseillé.
+rap|Jul;SCH;Soprano;Alonzo|Des rappeurs marseillais|ils viennent de Marseille;des rappeurs;« Bande organisée »|Soprano et Alonzo étaient ensemble dans le groupe Psy 4 de la rime.
+relig|Matthieu;Marc;Luc;Jean|Les quatre évangélistes|des prénoms;des saints;ils ont écrit la Bible|Chacun a son animal ou sa figure : l'homme, le lion, le taureau et l'aigle.
+pol|Élysée;Matignon;Beauvau;Bercy|Des lieux du pouvoir|la politique;Paris;des ministères;le gouvernement|Un président, un Premier ministre, l'Intérieur et l'Économie.
+mode|Melon;Haut-de-forme;Panama;Canotier|Des chapeaux|ils se portent sur la tête|Le panama vient en fait d'Équateur.
+boire|Magnum;Jéroboam;Mathusalem;Nabuchodonosor|Des tailles de bouteilles|du champagne;du vin;des rois de la Bible|Sauf Magnum, ce sont des noms de la Bible.
+maison|Requin;Clou;Faucille;Thor|Ils vont avec un marteau|le marteau|Le requin-marteau, le marteau et le clou, la faucille et le marteau, et le marteau du dieu Thor.
+etr|Hola;Ciao;Hello;Guten Tag|Des façons de dire bonjour|bonjour;des salutations;des langues étrangères|« Ciao » sert aussi à dire au revoir.
+philo|Claustrophobie;Arachnophobie;Agoraphobie;Coulrophobie|Des peurs|des phobies|Être enfermé, les araignées, les lieux publics et les clowns.
+mer|Horn;Bonne-Espérance;Fréhel;Corse|On les trouve après le mot « cap »|des caps;des lieux au bord de la mer|Le cap Corse est la grande pointe au nord de l'île.
 `;

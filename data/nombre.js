@@ -211,4 +211,22 @@ cine|En quelle année est sorti « Intouchables » ?|2011||Inspiré d'une histoi
 cine|En quelle année est sorti « Matrix » ?|1999||Will Smith avait refusé le rôle : il n'avait rien compris à l'histoire.
 cine|En quelle année est sorti « Les Bronzés » ?|1978||Tiré d'une pièce du Splendid, « Amours, coquillages et crustacés ». Ils jouaient dans une toute petite salle.
 tech|En quelle année le premier iPhone est-il sorti ?|2007||Le jour de sa présentation, il plantait sans arrêt : Steve Jobs devait suivre un ordre précis pour que ça marche.
+argent|Combien de billets différents a comptés la toute première série en euros ?|7|billets|5, 10, 20, 50, 100, 200 et 500 euros. Celui de 500 n'est plus fabriqué : il plaisait trop aux trafiquants.
+maths|Combien font 12 au cube, donc 12 × 12 × 12 ?|1728||Autrefois, on disait « une grosse » pour douze douzaines, soit 144. Ici, ce sont douze grosses.
+maths|Combien y a-t-il de minutes dans une semaine ?|10080|minutes|Sept jours de 1 440 minutes.
+droit|En quelle année a-t-on guillotiné quelqu'un pour la dernière fois en France ?|1977||Le 10 septembre, à la prison des Baumettes, à Marseille. « La Guerre des étoiles » était déjà sortie.
+moto|Combien de centimètres cubes au maximum a le moteur d'un cyclomoteur ?|50|cm³|D'où son surnom de « cinquante ». En France, il ne doit pas dépasser 45 km/h.
+moto|En quelle année est née la Vespa ?|1946||L'Italie sortait de la guerre et il fallait un engin pas cher. Un ingénieur d'hélicoptères l'a dessinée.
+rap|En quelle année est sorti « L'École du micro d'argent », d'IAM ?|1997||« Petit frère » et « Demain, c'est loin » sont dessus. Ce dernier morceau dure presque neuf minutes, sans refrain.
+relig|Combien de chapitres, appelés sourates, compte le Coran ?|114|sourates|La première est récitée dans chaque prière.
+relig|Combien d'apôtres étaient autour de Jésus lors de son dernier repas ?|12|apôtres|Avec lui, ça fait treize à table. D'où la superstition.
+pol|Combien de députés siègent à l'Assemblée nationale ?|577|députés|Il y a 577 élus, mais les jours de petite séance, on compte surtout les sièges vides.
+mode|En quelle année est sorti le parfum N° 5 de Chanel ?|1921||Chanel aurait choisi le cinquième échantillon. Et le 5 était son chiffre porte-bonheur.
+boire|Combien de bouteilles normales contient un jéroboam de champagne ?|4|bouteilles|Trois litres. À Bordeaux, le même nom désigne une bouteille plus grande.
+maison|Combien de mètres carrés doit faire au minimum une pièce principale pour être louée en France ?|9|m²|Avec au moins 2,20 mètres sous plafond. En dessous, c'est un placard, même à Paris.
+etr|Combien de langues officielles compte l'Union européenne ?|24|langues|Des milliers de traducteurs y travaillent. La dernière arrivée est le croate, en 2013.
+boulot|En quelle année les Français ont-ils eu leurs premiers congés payés ?|1936||Deux semaines. Un billet de train à prix réduit a permis à beaucoup de voir la mer.
+boulot|Quelle est la durée légale du travail par semaine en France ?|35|heures|C'était 39 heures avant 2000, et 40 en 1936.
+philo|Quel âge avait Pascal quand il a commencé à inventer sa machine à calculer ?|19|ans|C'était pour aider son père, qui comptait les impôts à Rouen.
+mer|Combien de jours a duré la victoire de Charlie Dalin au Vendée Globe 2024-2025, sans compter les heures ?|64|jours|64 jours et 19 heures. Le record d'avant était de 74 jours.
 `;

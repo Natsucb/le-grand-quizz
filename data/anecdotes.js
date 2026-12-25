@@ -183,6 +183,22 @@ Le chat noir|Au Japon aussi, il porte plutôt chance.
 Le yéti|Des chercheurs ont analysé des « poils de yéti » : c'étaient des ours.
 McDonald's|Les deux frères ont vendu pour 2,7 millions de dollars. Une mauvaise affaire.
 IKEA|À cinq ans, le fondateur vendait déjà des allumettes à ses voisins.
+L'euro|Son symbole € vient de la lettre grecque epsilon. Les deux barres veulent dire la stabilité.
+Pythagore|Il n'a laissé aucun texte. Tout ce qu'on sait de lui vient de ses élèves, et ils en rajoutaient.
+Zéro|En français, « zéro » et « chiffre » viennent du même mot arabe, « sifr », qui veut dire vide.
+Un avocat|Les deux mots n'ont rien à voir : le fruit vient d'une langue du Mexique, le métier du latin « advocatus ».
+La Vespa|On en a vendu plus de 18 millions depuis 1946. « Vacances romaines » lui a fait une énorme publicité.
+Orelsan|Son vrai nom est Aurélien Cotentin. Et le Cotentin, c'est justement en Normandie.
+Diam's|Elle s'appelle Mélanie Georgiades. En 2022, elle a raconté son histoire dans un film, « Salam ».
+Moïse|C'est aussi le prophète le plus cité dans le Coran. Michel-Ange l'a sculpté avec des cornes, à cause d'une erreur de traduction.
+Simone Veil|Au Panthéon, son mari Antoine est à côté d'elle. Elle n'a jamais fait effacer le numéro tatoué au camp.
+Coco Chanel|Elle a habité au Ritz pendant plus de trente ans, et elle y est morte en 1971.
+Le champagne|Dans la bouteille, la pression est de cinq à six bars : plus du double d'un pneu de voiture.
+La poubelle|Le préfet demandait déjà de trier : les restes, les papiers et chiffons, et enfin le verre et les coquilles d'huîtres.
+L'espagnol|C'est la langue de naissance de près de 500 millions de personnes. Seul le mandarin fait mieux.
+Un facteur|Ferdinand Cheval a mis 33 ans à bâtir son Palais idéal, à Hauterives, dans la Drôme.
+Sigmund Freud|Il voulait que ses chiens assistent aux séances. Il disait qu'ils jugeaient très bien les gens.
+Le Nautilus|En 1954, les Américains ont donné ce nom au premier sous-marin nucléaire du monde.
 `),
   images: L(`
 Titanic|Le film a gagné onze Oscars. Et DiCaprio n'était même pas nommé.

@@ -170,4 +170,16 @@ tele|Les animateurs|Qui a présenté « Motus » ?|Thierry Beccaro|Nagui|Julien 
 rire|Les répliques de comédie|Dans quel film dit-on « C'est cela, oui » ?|« Le père Noël est une ordure »|« Les Visiteurs »|« La Cité de la peur »|« Le Dîner de cons »|Joué par Thierry Lhermitte. « C'est cela, oui, c'est cela… »
 myst|Les phobies|De quoi a peur un triskaïdékaphobe ?|Du nombre 13|Des araignées|Du noir|Des clowns|Le mot contient « triskaideka » : trois et dix, en grec.
 celeb|Les vrais noms|Quelle chanteuse s'appelle en réalité Robyn Fenty ?|Rihanna|Beyoncé|Shakira|Madonna|Son deuxième prénom, c'est Rihanna. Sa patrie, la Barbade, l'a nommée héroïne nationale.
+argent|La Bourse|Dans quelle ville est née la plus ancienne Bourse d'actions moderne, vers 1602 ?|Amsterdam|Londres|Venise|New York|Elle est née pour vendre les parts d'une compagnie qui rapportait des épices d'Asie.
+maths|Les suites|Quel nombre vient après 1, 4, 9, 16, 25 ?|36|30|34|49|Ce sont les carrés : 1 × 1, 2 × 2, 3 × 3… donc 6 × 6.
+maths|Les symboles|Quel savant a popularisé la lettre grecque pi pour ce fameux nombre ?|Leonhard Euler|Isaac Newton|Blaise Pascal|Archimède|Un Gallois, William Jones, l'avait déjà fait en 1706. Euler était si célèbre que tout le monde l'a suivi.
+moto|Les marques de motos|Quel instrument de musique fabriquait Yamaha à ses débuts ?|Des orgues|Des guitares|Des violons|Des batteries|Des harmoniums, en 1887. La première moto n'est arrivée qu'en 1955.
+rap|Les vrais noms|Quel rappeur s'appelle Okou Gnakouri ?|Kaaris|Booba|Rohff|SCH|C'est même le titre d'un de ses albums, en 2016.
+relig|La Bible|Quel est le premier livre de la Bible ?|La Genèse|L'Exode|Le Lévitique|Les Psaumes|Il raconte la création du monde en six jours, avec repos le septième.
+pol|Les présidents|Quel président français a survécu à l'attentat du Petit-Clamart ?|Charles de Gaulle|Georges Pompidou|René Coty|François Mitterrand|En 1962. « Ils tirent comme des cochons », aurait-il lâché en sortant de la voiture.
+mode|Les tissus|De quel animal vient le cachemire ?|La chèvre|Le mouton|Le lama|Le lapin|Il faut souvent le duvet de plusieurs chèvres pour un seul pull.
+boire|Les alcools du monde|Quel pays produit la grappa ?|L'Italie|La Grèce|L'Espagne|La Croatie|C'est une eau-de-vie faite avec ce qui reste du raisin après le pressage.
+maison|Les meubles|Dans quel pays est née la marque Ikea ?|La Suède|Le Danemark|La Norvège|La Finlande|En 1943, le fondateur avait 17 ans. Il vendait d'abord des stylos et des montres.
+boulot|Les vieux métiers|Que vendait un « bougnat » à Paris ?|Du charbon et du vin|Des boutons|Des journaux|Des chapeaux|C'était souvent un Auvergnat. Beaucoup de cafés parisiens ont commencé comme ça.
+mer|Les explorateurs des mers|Quel navigateur a commandé la première expédition à faire le tour du monde, mais est mort en route ?|Magellan|Vasco de Gama|Christophe Colomb|Jacques Cartier|Tué aux Philippines en 1521. Sur cinq bateaux et plus de 230 hommes, un seul navire est rentré, avec 18 marins.
 `;
