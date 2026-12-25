@@ -720,7 +720,7 @@ mode2|Quelle Britannique a lancé la minijupe à Londres dans les années 60 ?|M
 mode2|Quel est le nom du soin des ongles et des mains ?|La manucure|La pédicure|Le brushing|Le gommage|La pédicure, c'est pour les pieds.
 mode3|Quel créateur allemand a dirigé Chanel pendant plus de trente ans ?|Karl Lagerfeld|Hugo Boss|Wolfgang Joop|Tom Ford|Sa chatte, Choupette, avait deux femmes de chambre et un compte Instagram.
 mode3|Quelle créatrice a dessiné la robe-homard et le chapeau-chaussure ?|Elsa Schiaparelli|Coco Chanel|Madeleine Vionnet|Jeanne Paquin|Elle travaillait avec Salvador Dalí. Le rose shocking, c'est elle aussi.
-mode3|Quelle ville de Drôme est la capitale française de la chaussure ?|Romans-sur-Isère|Cholet|Fougères|Montélimar|On y trouve un grand musée de la chaussure, avec des modèles vieux de 4 000 ans.
+mode3|Quelle ville de la Drôme est la capitale française de la chaussure ?|Romans-sur-Isère|Cholet|Fougères|Montélimar|On y trouve un grand musée de la chaussure, avec des modèles vieux de 4 000 ans.
 mode2|Quelle ville du sud de la France est la capitale mondiale du parfum ?|Grasse|Cannes|Menton|Antibes|Au départ, on y tannait le cuir. Il sentait si mauvais qu'on s'est mis à parfumer les gants.
 boire1|Avec quel fruit fait-on le cidre ?|La pomme|La poire|Le raisin|La prune|Avec la poire, on fait du poiré. Et le cidre distillé donne du calvados.
 boire1|Quelle boisson anisée sent bon Marseille et se trouble avec l'eau ?|Le pastis|Le gin|Le porto|La suze|Le mot vient du provençal et veut dire « mélange », ou « pagaille ».
@@ -748,7 +748,7 @@ maison3|Qui a inventé l'ancêtre de l'aspirateur sans sac, après plus de 5 000
 maison2|Quel mois passe-t-on à l'heure d'hiver ?|Octobre|Mars|Septembre|Décembre|Le dernier dimanche. On gagne une heure de sommeil, qu'on rend en mars.
 maison3|Quelle pièce coupe l'eau quand la chasse est pleine ?|Le flotteur|Le siphon|Le clapet|Le mitigeur|Quand la chasse fuit, c'est souvent lui, ou le joint. Une chasse qui coule, c'est des centaines de litres par jour.
 etr1|Comment dit-on « merci » en espagnol ?|Gracias|Grazie|Danke|Obrigado|« Grazie », c'est de l'italien, « danke » de l'allemand, « obrigado » du portugais.
-etr1|Que veut dire « Wunderbar » en allemand ?|Merveilleux|Un bar ouvert|Bonjour|Une saucisse|Mot à mot, c'est « plein de merveille ». Rien à voir avec un comptoir.
+etr1|Que veut dire « wunderbar » en allemand ?|Merveilleux|Un bar ouvert|Bonjour|Une saucisse|Mot à mot, c'est « plein de merveille ». Rien à voir avec un comptoir.
 etr1|Comment dit-on « chat » en anglais ?|Cat|Dog|Cow|Duck|Attention, « chat » en anglais, ça veut dire bavarder.
 etr1|Dans quelle langue dit-on « Ciao » ?|L'italien|L'espagnol|Le grec|Le roumain|Ça vient d'un mot vénitien qui voulait dire « je suis votre esclave ». Très poli.
 etr2|Comment dit-on « bière » en espagnol ?|Cerveza|Birra|Bier|Pivo|« Pivo » marche dans presque tous les pays slaves. À retenir pour les vacances.

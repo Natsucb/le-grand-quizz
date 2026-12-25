@@ -240,7 +240,7 @@ const themes = {
     if (R.etape === 'pret') { s.dit = 'Qui répond pour l’équipe ?'; s.info = 'Une seule personne, pendant 45 secondes'; }
     if (R.etape === 'question') {
       if (R.k === 'juke') { s.disque = { on: R.son }; s.info = `Extrait ${R.c + 1} sur 3`; }
-      else { s.q = x.q; s.info = R.k === 'cadeau' ? `Un cadeau de ${H.team(R.items[R.i])?.n}` : R.k === 'carte' ? `Question ${R.c + 1} sur 3, pour ${pl(R.c + 1, 'point')}` : `Question à ${pl(2 ** R.c, 'point')}`; }
+      else { s.q = x.q; s.info = R.k === 'cadeau' ? `Un cadeau ${deEq(H.team(R.items[R.i])?.n || '')}` : R.k === 'carte' ? `Question ${R.c + 1} sur 3, pour ${pl(R.c + 1, 'point')}` : `Question à ${pl(2 ** R.c, 'point')}`; }
     }
     if (R.etape === 'jeu') { s.big = String(R.pot); s.info = R.pot > 1 ? 'bonnes réponses' : 'bonne réponse'; s.q = ''; }
     if (R.etape === 'decide') { s.big = pl(R.pot, 'point'); s.info = `On s’arrête, ou on tente ${2 ** R.c} ?`; }
@@ -604,16 +604,18 @@ export function carton(R, H, id) {
   R.hors.push(id); if (R.etape === 'ouvert' && H.eq().every(e => R.hors.includes(e.id))) m.act(R, H, 'reveler');
 }
 /** Ce que le maître du jeu doit faire maintenant, en une phrase. */
-export function aFaire(R, H) {
-  const m = EPREUVES[R.k].m, t = R.etape, x = R.items[R.i], n = H.team(t === 'main' ? R.main : m === encheres ? R.eq : x)?.n || 'l’équipe';
+export const aFaire = (R, H) => { const t = consigneMj(R, H); return t && t.replace(/(^|[.!?] )(\p{Ll})/gu, (_, a, b) => a + b.toUpperCase()); };
+const equipe = n => !n ? 'l’équipe' : /équipe/i.test(n) ? n : `l’équipe ${n}`;
+function consigneMj(R, H) {
+  const m = EPREUVES[R.k].m, t = R.etape, x = R.items[R.i], n = equipe(H.team(t === 'main' ? R.main : m === encheres ? R.eq : x)?.n);
   if (t === 'main') return `${R.k === 'btm' ? `Écoutez la réponse de ${n}, puis touchez ce qui est juste.` : `Écoutez la réponse de ${n}, puis touchez Juste ou Faux.`}`;
-  if (R.k === 'depart' && t === 'reveal') return R.res.length ? `C’est gagné pour ${H.team(R.res[0].id)?.n || 'cette équipe'} !` : 'Personne n’a trouvé : on repart avec une autre question.';
+  if (R.k === 'depart' && t === 'reveal') return R.res.length ? `C’est gagné pour ${equipe(H.team(R.res[0].id)?.n)} !` : 'Personne n’a trouvé : on repart avec une autre question.';
   if (R.k === 'depart') return 'Lisez la question. Seules les équipes à égalité peuvent buzzer, et la première bonne réponse gagne la partie.';
   if (t === 'reveal' || t === 'fin') return 'Les points sont comptés. Passez à la suite quand vous voulez.';
   const montre = H.tele() ? 'L’image est sur la télé.' : 'Touchez « Montrer à tous » et tournez l’écran vers les équipes.';
   if (t === 'ouvert' && m !== buzzer && m.buzz) return 'Raté ! Les autres équipes peuvent buzzer pour reprendre la question.';
   if (m === oral) return { mise: `Annoncez le sujet. ${n} mise de 1 à 5 points.`, aide: `Lisez la question sans les propositions. ${n} choisit cash, carré ou duo.`, question: x && oral.q(R).img ? `${montre} Seule ${n} répond.` : R.k === 'cash' ? (R.aide === 'cash' ? `${n} répond sans aide.` : `Lisez les propositions affichées. ${n} répond.`) : R.k === 'vf' ? `Lisez l’affirmation. ${n} répond « vrai » ou « faux ».` : R.k === 'ordre' ? `Lisez les quatre éléments. ${n} donne son ordre à voix haute.` : `Lisez la question et les propositions. Seule ${n} répond.` }[t];
-  if (m === themes) { const c = H.team(R.cible)?.n; return { theme: R.k === 'cadeau' ? `Lisez les trois thèmes. ${n} choisit le pire pour une équipe adverse.` : `Lisez les trois ${R.k === 'juke' ? 'styles' : 'thèmes'}. ${n} en choisit un.`, rival: `${n} désigne l’équipe qui reçoit le cadeau.`, pret: `${n} désigne la personne qui répond. Lisez ensuite les questions à la suite, sans pause.`, jeu: 'Lisez la question, touchez Juste ou Faux, et la suivante arrive aussitôt.', decide: `Demandez à ${n} : vous gardez vos points, ou vous continuez ?`, question: R.k === 'juke' ? `Lancez l’extrait. ${n} donne le titre et l’artiste.` : `Lisez la question. Seule ${c || n} répond.` }[t]; }
+  if (m === themes) { const c = R.cible && equipe(H.team(R.cible)?.n); return { theme: R.k === 'cadeau' ? `Lisez les trois thèmes. ${n} choisit le pire pour une équipe adverse.` : `Lisez les trois ${R.k === 'juke' ? 'styles' : 'thèmes'}. ${n} en choisit un.`, rival: `${n} désigne l’équipe qui reçoit le cadeau.`, pret: `${n} désigne la personne qui répond. Lisez ensuite les questions à la suite, sans pause.`, jeu: 'Lisez la question, touchez Juste ou Faux, et la suivante arrive aussitôt.', decide: `Demandez à ${n} : vous gardez vos points, ou vous continuez ?`, question: R.k === 'juke' ? `Lancez l’extrait. ${n} donne le titre et l’artiste.` : `Lisez la question. Seule ${c || n} répond.` }[t]; }
   if (m === grille) return t === 'theme' ? `${n} choisit un thème et un niveau, affichés sur les téléphones. Touchez la case ici.` : `Lisez la question. Seule ${n} répond.`;
   if (m === nioui) return t === 'pret' ? `${n} choisit une personne. Elle devra tenir 45 secondes.` : 'Posez vite les questions. À la première erreur, touchez « Il l’a dit ! ».';
   if (m === buzzer) return x.ch ? `${x.neuf ? 'Nouvelle série : annoncez d’abord les trois cases. ' : ''}Lisez « ${x.q} » et attendez qu’une équipe buzze.` : x.m ? (R.son ? 'Écoutez : la musique s’arrête dès qu’une équipe buzze.' : 'Montez le son et lancez l’extrait.') : x.ind ? 'Lisez l’indice. Si personne ne buzze, donnez le suivant.' : x.img ? 'Tout le monde regarde la télé. La première équipe qui reconnaît l’image buzze.' : x.emo || x.mot ? (H.tele() ? 'C’est affiché sur la télé. La première équipe qui trouve buzze.' : montre) : x.puces ? 'Lisez les quatre mots et attendez qu’une équipe buzze.' : 'Lisez à voix haute et attendez qu’une équipe buzze.';
