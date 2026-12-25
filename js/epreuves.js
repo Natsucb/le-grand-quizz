@@ -29,7 +29,7 @@ const buzzer = {
   },
   fiche(k, x) {
     const f = (() => {
-      if (k === 'btm') return { lab: STYLES[x.s], m: x, rep: `${x.w} — ${x.a}`, titre: x.w, art: x.a };
+      if (k === 'btm') return { lab: x.e && ['fr', 'fr1'].includes(x.s) ? `Chanson française, ${STYLES[x.e].toLowerCase()}` : STYLES[x.s], m: x, rep: `${x.w} — ${x.a}`, titre: x.w, art: x.a };
       if (k === 'bte') return { lab: { Film: 'Quel film ?', 'Série': 'Quelle série ?', Disney: 'Quel Disney ?', Anime: 'Quel anime ?', 'Dessin animé': 'Quel dessin animé ?', 'Jeu vidéo': 'Quel jeu vidéo ?' }[x.s], m: x, rep: x.o, anec: `« ${x.w} », ${x.a}` };
       if (k === 'indices') return { lab: 'Qui suis-je ?', ind: x.ind, rep: x.r, anec: ANECDOTES.indices?.[x.r] };
       if (k === 'emoji') return { lab: { Film: 'Quel film ?', 'Série': 'Quelle série ?', Chanson: 'Quelle chanson ?', 'Jeu vidéo': 'Quel jeu vidéo ?', Anime: 'Quel anime ?', Expression: 'Quelle expression ?', Livre: 'Quel livre ?', Conte: 'Quel conte ?' }[x.type], emo: x.q, rep: x.r, anec: x.anec };

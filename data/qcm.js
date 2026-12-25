@@ -815,6 +815,6 @@ auto2|Que veut dire « BMW » ?|Usines bavaroises de moteurs|Bolides mécaniques
 auto2|Quelle Renault, sortie en 1961, a été vendue à plus de huit millions d'exemplaires ?|La 4L|La Clio|La R5|La Twingo|Elle devait concurrencer la 2 CV. Chaque année, des étudiants traversent encore le Maroc avec.
 auto3|Quel constructeur a produit la voiture la plus vendue de l'histoire, la Corolla ?|Toyota|Honda|Volkswagen|Ford|Plus de 50 millions depuis 1966. Il s'en est vendu bien plus que de Coccinelle.
 auto3|Dans quel pays est née la marque Skoda ?|La Tchéquie (République tchèque)|La Pologne|La Roumanie|La Slovénie|Le groupe Volkswagen l'a rachetée dans les années 90. Avant, on s'en moquait. Plus maintenant.
-auto3|Lequel de ces pays roule à gauche ?|Le Japon|La Corée du Sud|Le Mexique|La Chine|Comme l'Australie, l'Inde et une cinquantaine d'autres pays et territoires.
+auto2|Dans lequel de ces pays conduit-on à gauche ?|Le Japon|La Corée du Sud|Le Mexique|La Chine|Comme l'Australie, l'Inde et une cinquantaine d'autres pays et territoires.
 auto3|Quel moteur porte le nom de son inventeur allemand, né à Paris ?|Le diesel|Le moteur Wankel|Le moteur Otto|Le moteur Stirling|Rudolf Diesel a disparu d'un bateau en 1913, en traversant la Manche. Mystère complet.
 `;

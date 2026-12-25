@@ -87,49 +87,49 @@ electro|Blue (Da Ba Dee)|Eiffel 65
 electro|Sandstorm|Darude
 electro|Midnight City|M83
 fr|Alors on danse|Stromae
-fr|Papaoutai|Stromae
-fr|Djadja|Aya Nakamura
-fr|Désenchantée|Mylène Farmer
-fr|Allumer le feu|Johnny Hallyday
-fr1|Que je t'aime|Johnny Hallyday
-fr|Les lacs du Connemara|Michel Sardou
-fr1|Alexandrie Alexandra|Claude François
-fr1|Les Champs-Élysées|Joe Dassin
+fr|Papaoutai|Stromae||2010
+fr|Djadja|Aya Nakamura||2010
+fr|Désenchantée|Mylène Farmer||90
+fr|Allumer le feu|Johnny Hallyday||90
+fr1|Que je t'aime|Johnny Hallyday||60
+fr|Les lacs du Connemara|Michel Sardou||80
+fr1|Alexandrie Alexandra|Claude François||70
+fr1|Les Champs-Élysées|Joe Dassin||60
 fr1|La vie en rose|Édith Piaf
-fr1|Ne me quitte pas|Jacques Brel
-fr1|La bohème|Charles Aznavour
-fr|L'aventurier|Indochine
-fr|J'ai demandé à la lune|Indochine
-fr|Un autre monde|Téléphone
-fr|Envole-moi|Jean-Jacques Goldman
-fr|Voyage voyage|Desireless
-fr|Joe le taxi|Vanessa Paradis
-fr|Les démons de minuit|Images
-fr|Femme libérée|Cookie Dingler
-fr|Nuit de folie|Début de Soirée
-fr|Ella, elle l'a|France Gall
-fr|Marcia Baïla|Les Rita Mitsouko
-fr|Mistral gagnant|Renaud
-fr|Foule sentimentale|Alain Souchon
-fr|Moi... Lolita|Alizée
-fr|Je veux|Zaz
-fr|Dernière danse|Indila
-fr|Balance ton quoi|Angèle
-fr|Christine|Christine and the Queens
-fr|L'enfer|Stromae
-fr|Pour que tu m'aimes encore|Céline Dion
-fr|Il est où le bonheur|Christophe Maé
-fr|Ramenez la coupe à la maison|Vegedream
-rapfr|Bande organisée|13 Organisé
-rapfr|Je danse le mia|IAM
-rapfr|Bouge de là|MC Solaar
-rapfr|Laisse pas traîner ton fils|Suprême NTM
-rapfr|Basique|Orelsan
-rapfr|Au DD|PNL
-rapfr|Désolé|Sexion d'Assaut
-fr|Ma philosophie|Amel Bent
-rapfr|Sapés comme jamais|Gims et Niska
-rapfr|La tribu de Dana|Manau
+fr1|Ne me quitte pas|Jacques Brel||50
+fr1|La bohème|Charles Aznavour||60
+fr|L'aventurier|Indochine||80
+fr|J'ai demandé à la lune|Indochine||2000
+fr|Un autre monde|Téléphone||80
+fr|Envole-moi|Jean-Jacques Goldman||80
+fr|Voyage voyage|Desireless||80
+fr|Joe le taxi|Vanessa Paradis||80
+fr|Les démons de minuit|Images||80
+fr|Femme libérée|Cookie Dingler||80
+fr|Nuit de folie|Début de Soirée||80
+fr|Ella, elle l'a|France Gall||80
+fr|Marcia Baïla|Les Rita Mitsouko||80
+fr|Mistral gagnant|Renaud||80
+fr|Foule sentimentale|Alain Souchon||90
+fr|Moi... Lolita|Alizée||2000
+fr|Je veux|Zaz||2010
+fr|Dernière danse|Indila||2010
+fr|Balance ton quoi|Angèle||2010
+fr|Christine|Christine and the Queens||2010
+fr|L'enfer|Stromae||2020
+fr|Pour que tu m'aimes encore|Céline Dion||90
+fr|Il est où le bonheur|Christophe Maé||2010
+fr|Ramenez la coupe à la maison|Vegedream||2010
+rapfr|Bande organisée|13 Organisé||2020
+rapfr|Je danse le mia|IAM||90
+rapfr|Bouge de là|MC Solaar||90
+rapfr|Laisse pas traîner ton fils|Suprême NTM||90
+rapfr|Basique|Orelsan||2010
+rapfr|Au DD|PNL||2010
+rapfr|Désolé|Sexion d'Assaut||2010
+fr|Ma philosophie|Amel Bent||2000
+rapfr|Sapés comme jamais|Gims et Niska||2010
+rapfr|La tribu de Dana|Manau||90
 60|These Boots Are Made for Walkin'|Nancy Sinatra
 60|Oh, Pretty Woman|Roy Orbison
 60|I Want You Back|The Jackson 5
@@ -260,49 +260,49 @@ ete|Gasolina|Daddy Yankee
 ete|Ai Se Eu Te Pego|Michel Teló
 afro|Yé ké yé ké|Mory Kanté
 ete|Sarà perché ti amo|Ricchi E Poveri
-ete|L'été indien|Joe Dassin
-fr|Partenaire particulier|Partenaire Particulier
-fr1|La groupie du pianiste|Michel Berger
-fr|Quand la musique est bonne|Jean-Jacques Goldman
-fr|Résiste|France Gall
-fr1|Cette année-là|Claude François
-fr1|Il est cinq heures, Paris s'éveille|Jacques Dutronc
-fr1|La maladie d'amour|Michel Sardou
-fr1|Siffler sur la colline|Joe Dassin
-fr|Sous le vent|Garou et Céline Dion
-fr|Tomber la chemise|Zebda
-fr|Week-end à Rome|Étienne Daho
-fr|Libertine|Mylène Farmer
-fr1|Le Sud|Nino Ferrer
-fr|Capitaine abandonné|Gold
-fr|Cœur de loup|Philippe Lafontaine
-fr|Confidence pour confidence|Jean Schultheis
-fr|Toi + moi|Grégoire
-fr|Fous ta cagoule|Fatal Bazooka
-fr|Respire|Mickey 3D
-fr|Tout oublier|Angèle et Roméo Elvis
-fr|Dommage|Bigflo & Oli
-fr|Voilà|Barbara Pravi
-fr|Makeba|Jain
-fr1|Tous les garçons et les filles|Françoise Hardy
-fr1|Non, je ne regrette rien|Édith Piaf
+ete|L'été indien|Joe Dassin||70
+fr|Partenaire particulier|Partenaire Particulier||80
+fr1|La groupie du pianiste|Michel Berger||80
+fr|Quand la musique est bonne|Jean-Jacques Goldman||80
+fr|Résiste|France Gall||80
+fr1|Cette année-là|Claude François||70
+fr1|Il est cinq heures, Paris s'éveille|Jacques Dutronc||60
+fr1|La maladie d'amour|Michel Sardou||70
+fr1|Siffler sur la colline|Joe Dassin||60
+fr|Sous le vent|Garou et Céline Dion||2000
+fr|Tomber la chemise|Zebda||90
+fr|Week-end à Rome|Étienne Daho||80
+fr|Libertine|Mylène Farmer||80
+fr1|Le Sud|Nino Ferrer||70
+fr|Capitaine abandonné|Gold||80
+fr|Cœur de loup|Philippe Lafontaine||80
+fr|Confidence pour confidence|Jean Schultheis||80
+fr|Toi + moi|Grégoire||2000
+fr|Fous ta cagoule|Fatal Bazooka||2000
+fr|Respire|Mickey 3D||2000
+fr|Tout oublier|Angèle et Roméo Elvis||2010
+fr|Dommage|Bigflo & Oli||2010
+fr|Voilà|Barbara Pravi||2020
+fr|Makeba|Jain||2010
+fr1|Tous les garçons et les filles|Françoise Hardy||60
+fr1|Non, je ne regrette rien|Édith Piaf||60
 fr1|La mer|Charles Trenet
-fr|Formidable|Stromae
-fr|Ça m'énerve|Helmut Fritz
-fr|New York avec toi|Téléphone
-fr|Le jerk|Thierry Hazard
-rapfr|Petit frère|IAM
-rapfr|Caroline|MC Solaar
-rapfr|La fièvre|Suprême NTM
-rapfr|La quête|Orelsan
-rapfr|Tchikita|Jul
-rapfr|Réseaux|Niska
-rapfr|Θ. Macarena|Damso
-rapfr|Confessions nocturnes|Diam's et Vitaa
-rapfr|La boulette|Diam's
-rapfr|DKR|Booba
-rapfr|Gravé dans la roche|Sniper
-rapfr|Bella|GIMS
+fr|Formidable|Stromae||2010
+fr|Ça m'énerve|Helmut Fritz||2000
+fr|New York avec toi|Téléphone||80
+fr|Le jerk|Thierry Hazard||90
+rapfr|Petit frère|IAM||90
+rapfr|Caroline|MC Solaar||90
+rapfr|La fièvre|Suprême NTM||90
+rapfr|La quête|Orelsan||2020
+rapfr|Tchikita|Jul||2010
+rapfr|Réseaux|Niska||2010
+rapfr|Θ. Macarena|Damso||2010
+rapfr|Confessions nocturnes|Diam's et Vitaa||2000
+rapfr|La boulette|Diam's||2000
+rapfr|DKR|Booba||2010
+rapfr|Gravé dans la roche|Sniper||2000
+rapfr|Bella|GIMS||2010
 50|Rock Around the Clock|Bill Haley
 50|Jailhouse Rock|Elvis Presley
 50|Johnny B. Goode|Chuck Berry
@@ -315,38 +315,38 @@ rapfr|Bella|GIMS
 50|Only You (And You Alone)|The Platters
 60|Hit the Road Jack|Ray Charles
 60|Can't Help Falling in Love|Elvis Presley
-fr1|Les copains d'abord|Georges Brassens
-fr1|L'aigle noir|Barbara
-fr1|Bambino|Dalida
-fr1|Laissez-moi danser|Dalida
-fr1|Et maintenant|Gilbert Bécaud
-fr1|Le poinçonneur des Lilas|Serge Gainsbourg
-fr1|La plus belle pour aller danser|Sylvie Vartan
-fr1|L'école est finie|Sheila
-fr1|Poupée de cire, poupée de son|France Gall
-fr1|Mille colombes|Mireille Mathieu
-fr1|Avec le temps|Léo Ferré
+fr1|Les copains d'abord|Georges Brassens||60
+fr1|L'aigle noir|Barbara||70
+fr1|Bambino|Dalida||50
+fr1|Laissez-moi danser|Dalida||70
+fr1|Et maintenant|Gilbert Bécaud||60
+fr1|Le poinçonneur des Lilas|Serge Gainsbourg||50
+fr1|La plus belle pour aller danser|Sylvie Vartan||60
+fr1|L'école est finie|Sheila||60
+fr1|Poupée de cire, poupée de son|France Gall||60
+fr1|Mille colombes|Mireille Mathieu||70
+fr1|Avec le temps|Léo Ferré||70
 fr1|Les feuilles mortes|Yves Montand
-fr1|L'oiseau et l'enfant|Marie Myriam
-fr1|Comme d'habitude|Claude François
-fr1|Emmenez-moi|Charles Aznavour
-fr1|Hymne à l'amour|Édith Piaf
+fr1|L'oiseau et l'enfant|Marie Myriam||70
+fr1|Comme d'habitude|Claude François||60
+fr1|Emmenez-moi|Charles Aznavour||60
+fr1|Hymne à l'amour|Édith Piaf||50
 fr1|Y'a d'la joie|Charles Trenet
-fr1|J'ai encore rêvé d'elle|Il était une fois
-fr1|Aline|Christophe
-fr1|Capri c'est fini|Hervé Vilard
-fr1|Santiano|Hugues Aufray
-fr|Je l'aime à mourir|Francis Cabrel
-fr|Andalouse|Kendji Girac
-fr|Avenir|Louane
-fr|Recommence-moi|Santa
-fr|Ceux qu'on était|Pierre Garnier
-fr|Mon amour|Slimane
-rapfr|La kiffance|Naps
-rapfr|Fade up|ZEG P, Hamza et SCH
-rapfr|Tonton du bled|113
-rapfr|J'pète les plombs|Disiz
-rapfr|Suavemente|Soolking
+fr1|J'ai encore rêvé d'elle|Il était une fois||70
+fr1|Aline|Christophe||60
+fr1|Capri c'est fini|Hervé Vilard||60
+fr1|Santiano|Hugues Aufray||60
+fr|Je l'aime à mourir|Francis Cabrel||70
+fr|Andalouse|Kendji Girac||2010
+fr|Avenir|Louane||2010
+fr|Recommence-moi|Santa||2020
+fr|Ceux qu'on était|Pierre Garnier||2020
+fr|Mon amour|Slimane||2020
+rapfr|La kiffance|Naps||2020
+rapfr|Fade up|ZEG P, Hamza et SCH||2020
+rapfr|Tonton du bled|113||90
+rapfr|J'pète les plombs|Disiz||2000
+rapfr|Suavemente|Soolking||2020
 rapus|Still D.R.E.|Dr. Dre et Snoop Dogg
 rapus|California Love|2Pac et Dr. Dre
 rapus|Juicy|The Notorious B.I.G.
@@ -413,26 +413,26 @@ afro|Calm Down|Rema
 afro|Essence|Wizkid
 afro|Last Last|Burna Boy
 afro|7 Seconds|Youssou N'Dour et Neneh Cherry
-afro|Premier gaou|Magic System
-afro|Magic in the Air|Magic System
+afro|Premier gaou|Magic System||2000
+afro|Magic in the Air|Magic System||2010
 afro|Jerusalema|Master KG et Nomcebo Zikode
 afro|Soul Makossa|Manu Dibango
 afro|Sodade|Cesária Évora
 afro|love nwantiti (ah ah ah)|CKay
 afro|Alane|Wes
 antilles|Zouk la sé sèl médikaman nou ni|Kassav'
-antilles|C'est bon pour le moral|La Compagnie créole
-antilles|Maldòn|Zouk Machine
+antilles|C'est bon pour le moral|La Compagnie créole||80
+antilles|Maldòn|Zouk Machine||80
 antilles|Could You Be Loved|Bob Marley
 antilles|I Can See Clearly Now|Jimmy Cliff
 antilles|Red Red Wine|UB40
 antilles|It Wasn't Me|Shaggy
 antilles|Get Busy|Sean Paul
-antilles|Laisse parler les gens|Jocelyne Labylle
+antilles|Laisse parler les gens|Jocelyne Labylle||2000
 antilles|Sweat (A La La La La Long)|Inner Circle
-antilles|Le bal masqué|La Compagnie créole
+antilles|Le bal masqué|La Compagnie créole||80
 orient|Didi|Khaled
-orient|Aïcha|Khaled
+orient|Aïcha|Khaled||90
 orient|C'est la vie|Khaled
 orient|Abdel Kader|Khaled
 orient|Ya Rayah|Rachid Taha
@@ -442,7 +442,7 @@ orient|Zina|Babylone
 orient|Nassam Alayna El Hawa|Fairuz
 orient|Enta Omri|Oum Kalthoum|3624936022
 orient|Mundian To Bach Ke|Panjabi MC
-orient|Partir loin|113 et Reda Taliani
+orient|Partir loin|113 et Reda Taliani||2000
 europe|Ti amo|Umberto Tozzi
 europe|Gloria|Umberto Tozzi
 europe|Felicità|Al Bano et Romina Power
@@ -526,7 +526,6 @@ noel|It's Beginning to Look a Lot Like Christmas|Michael Bublé
 70|Rocket Man|Elton John|1144863
 70|Stairway to Heaven|Led Zeppelin|88003859
 70|Angie|The Rolling Stones|2124880
-70|Wish You Were Here|Pink Floyd|116914042
 70|Roxanne|The Police|2525877
 70|Sunny|Boney M.|364953
 70|Rivers of Babylon|Boney M.|968798
@@ -777,16 +776,16 @@ soul|I'm So Excited|The Pointer Sisters|346967941
 soul|Ain't Nobody|Chaka Khan|776220
 soul|Just the Two of Us|Grover Washington Jr. et Bill Withers|3821992
 ete|Samba de Janeiro|Bellini|1822997377
-ete|Dur dur d'être bébé !|Jordy|3068705921
-ete|La danse des canards|J.J. Lionel|254954
+ete|Dur dur d'être bébé !|Jordy|3068705921|90
+ete|La danse des canards|J.J. Lionel|254954|80
 ete|Bella ciao|Naestro, GIMS, Vitaa, Dadju et Slimane|571858272
 ete|Loca People|Sak Noel|82721730
-ete|On va s'aimer|Gilbert Montagné|1142340
-ete|Les Sunlights des tropiques|Gilbert Montagné|1142341
+ete|On va s'aimer|Gilbert Montagné|1142340|80
+ete|Les Sunlights des tropiques|Gilbert Montagné|1142341|80
 ete|Suavemente|Elvis Crespo|13211608
 ete|Tic, Tic Tac|Carrapicho|3030263841
 ete|Sway|Michael Bublé|782937
-ete|Les sardines|Patrick Sébastien|2445471485
+ete|Les sardines|Patrick Sébastien|2445471485|2000
 ete|Boys (Summertime Love)|Sabrina|127364653
 ete|Sunshine Reggae|Laid Back|3528853
 rapus|Without Me|Eminem|916424
@@ -808,207 +807,207 @@ rapus|Gettin' Jiggy Wit It|Will Smith|626418
 rapus|Miami|Will Smith|626419
 rapus|Ms. Jackson|Outkast|963042
 rapus|Changes|2Pac|910693
-fr|Ça plane pour moi|Plastic Bertrand|12216125
-fr|L'amour à la plage|Niagara|984876
-fr|Il jouait du piano debout|France Gall|46300831
-fr|Évidemment|France Gall|61397215
-fr|Je te donne|Jean-Jacques Goldman et Michael Jones|730166752
-fr|Il suffira d'un signe|Jean-Jacques Goldman|596760
-fr|Au bout de mes rêves|Jean-Jacques Goldman|7120484
-fr|Cendrillon|Téléphone|3256397
-fr|Ça (c'est vraiment toi)|Téléphone|111851366
-fr|Trois nuits par semaine|Indochine|1132215
-fr|3e sexe|Indochine|1077176
-fr|Tatoue-moi|Mikelangelo Loconte (Mozart, l'opéra rock)|3664980
+fr|Ça plane pour moi|Plastic Bertrand|12216125|70
+fr|L'amour à la plage|Niagara|984876|80
+fr|Il jouait du piano debout|France Gall|46300831|80
+fr|Évidemment|France Gall|61397215|80
+fr|Je te donne|Jean-Jacques Goldman et Michael Jones|730166752|80
+fr|Il suffira d'un signe|Jean-Jacques Goldman|596760|80
+fr|Au bout de mes rêves|Jean-Jacques Goldman|7120484|80
+fr|Cendrillon|Téléphone|3256397|80
+fr|Ça (c'est vraiment toi)|Téléphone|111851366|80
+fr|Trois nuits par semaine|Indochine|1132215|80
+fr|3e sexe|Indochine|1077176|80
+fr|Tatoue-moi|Mikelangelo Loconte (Mozart, l'opéra rock)|3664980|2000
 fr|L'assasymphonie|Florent Mothe (Mozart, l'opéra rock)|3664988
-fr|Sans contrefaçon|Mylène Farmer|1989122397
-fr|Pourvu qu'elles soient douces|Mylène Farmer|7313318
-fr|S'il suffisait d'aimer|Céline Dion|627441
-fr|J'irai où tu iras|Céline Dion et Jean-Jacques Goldman|13163988
-fr|On ne change pas|Céline Dion|627432
-fr|Belle|Garou, Daniel Lavoie et Patrick Fiori|226758
-fr|Le temps des cathédrales|Bruno Pelletier|226740
-fr|Vivo per lei|Hélène Ségara et Andrea Bocelli|907382
-fr|Les rois du monde|Damien Sargue (Roméo et Juliette)|5104476
-fr|Savoir aimer|Florent Pagny|984192
-fr|Ma liberté de penser|Florent Pagny|983377
-fr|Chanter|Florent Pagny|984203
-fr|La nuit je mens|Alain Bashung|921901
-fr|Gaby oh Gaby|Alain Bashung|519997762
-fr|Osez Joséphine|Alain Bashung|983903
-fr|Hexagone|Renaud|2518026
-fr|Laisse béton|Renaud|2518028
-fr|Dès que le vent soufflera|Renaud|2518038
-fr|Morgane de toi|Renaud|2518039
-fr|Allô maman bobo|Alain Souchon|2246521
-fr|J'ai dix ans|Alain Souchon|2242551
-fr|L'encre de tes yeux|Francis Cabrel|72064755
-fr|La corrida|Francis Cabrel|72066525
-fr|Petite Marie|Francis Cabrel|551991
-fr|Je suis de celles|Bénabar|838081
-fr|Le dîner|Bénabar|583033
-fr|Manhattan-Kaboul|Renaud et Axelle Red|624630922
-fr|Seul|Garou|871452
-fr|Je fais de toi mon essentiel|Emmanuel Moire (Le Roi Soleil)|778351
-fr|Caravane|Raphaël|3129431
-fr|Aux arbres citoyens|Yannick Noah|365234
-fr|Saga Africa|Yannick Noah|897928
-fr|On ira|Zaz|65220769
-fr|Je m'en vais|Vianney|612486382
-fr|Pas là|Vianney|605642462
-fr|Beau-papa|Vianney|1086722842
-fr|La Grenade|Clara Luciani|615570352
-fr|Le reste|Clara Luciani|1366461792
-fr|Respire encore|Clara Luciani|1366461822
-fr|Sur ma route|Black M|76395840
-fr|Jour 1|Louane|3027762121
-fr|Si t'étais là|Louane|416171312
-fr|On était beau|Louane|416171292
-fr|La même|GIMS et Vianney|469896122
-fr|Tous les mêmes|Stromae|1910408597
-fr|Santé|Stromae|1522205252
-fr|Ta fête|Stromae|1667182842
-fr|Bruxelles je t'aime|Angèle|1573406502
-fr|Copines|Aya Nakamura|576851242
-fr|Pookie|Aya Nakamura|576851252
-fr|Né quelque part|Maxime Le Forestier|2270444
-fr|Mon fils ma bataille|Daniel Balavoine|886320
-fr|L'Aziza|Daniel Balavoine|886349
-fr|Le chanteur|Daniel Balavoine|886301
-fr|Tous les cris les S.O.S.|Daniel Balavoine|886347
-fr|Les mots bleus|Christophe|3783163382
-fr|Elle est d'ailleurs|Pierre Bachelet|1060044
-fr|Les corons|Pierre Bachelet|100936224
-fr|Ouragan|Stéphanie de Monaco|745829972
-fr|Besoin de rien, envie de toi|Peter et Sloane|3923721831
-fr|T'en va pas|Elsa|6915000
-fr|Macumba|Jean-Pierre Mader|99095998
-fr|Boule de flipper|Corynne Charby|3931647221
-fr|Je suis malade|Lara Fabian|80921568
-fr|Je t'aime|Lara Fabian|80921604
-fr|Lucie|Pascal Obispo|3471092231
-fr|Donne-moi ton cœur|Louane|1006856112
-fr|Carmen|Stromae|4039470451
-fr|Pour oublier|Kendji Girac|532968192
-fr|Color Gitano|Kendji Girac|98356862
-fr|Le coach|Soprano|581222452
-fr|Me gustas tú|Manu Chao|71608366
-fr|Bongo Bong|Manu Chao|71590747
-fr|La Seine|Vanessa Paradis et -M-|794969812
-fr|Quelqu'un m'a dit|Carla Bruni|78749541
-fr|Dis-moi|BB Brunes|714554
-fr|Louxor j'adore|Katerine|2459887
-fr|Femme like U|K.Maro|2165492407
-fr|Parce qu'on vient de loin|Corneille|138782813
-fr|Tourner dans le vide|Indila|74427068
-fr|Ta douleur|Camille|355636791
-fr|Danser encore|HK|3068604731
-fr|Nuit magique|Catherine Lara|2297773
-fr1|Le pénitencier|Johnny Hallyday|2329884
-fr1|L'envie|Johnny Hallyday|2178582
-fr1|Marie|Johnny Hallyday|7371095
-fr1|Quelque chose de Tennessee|Johnny Hallyday|2461757
-fr1|Gabrielle|Johnny Hallyday|2254111
-fr1|Je te promets|Johnny Hallyday|2308590
-fr1|Magnolias for Ever|Claude François|743754
-fr1|Le lundi au soleil|Claude François|535660
-fr1|Le téléphone pleure|Claude François|535698
-fr1|Belles ! Belles ! Belles !|Claude François|1118096
-fr1|Et si tu n'existais pas|Joe Dassin|561686
-fr1|L'Amérique|Joe Dassin|561698
-fr1|Salut les amoureux|Joe Dassin|561682
-fr1|Je vais à Rio|Claude François|793837
-fr1|Être une femme|Michel Sardou|882931
-fr1|En chantant|Michel Sardou|908789
-fr1|Je vais t'aimer|Michel Sardou|774810272
-fr1|La java de Broadway|Michel Sardou|2294374
-fr1|Ces gens-là|Jacques Brel|1523343152
-fr1|Quand on n'a que l'amour|Jacques Brel|931797
-fr1|La valse à mille temps|Jacques Brel|70780721
-fr1|For me formidable|Charles Aznavour|89572149
-fr1|Hier encore|Charles Aznavour|89311277
-fr1|Milord|Édith Piaf|3156607
-fr1|Padam padam|Édith Piaf|3129934
-fr1|La foule|Édith Piaf|3129949
-fr1|Paroles paroles|Dalida et Alain Delon|1582058
-fr1|Gigi l'amoroso|Dalida|1165859
-fr1|Il venait d'avoir 18 ans|Dalida|1165845
-fr1|Mourir sur scène|Dalida|1165849
-fr1|Nathalie|Gilbert Bécaud|3105016
-fr1|La montagne|Jean Ferrat|1820871617
-fr1|Que serais-je sans toi|Jean Ferrat|1820871687
-fr1|La mauvaise réputation|Georges Brassens|1087308
-fr1|Le gorille|Georges Brassens|90649353
-fr1|Chanson pour l'Auvergnat|Georges Brassens|4550574
+fr|Sans contrefaçon|Mylène Farmer|1989122397|80
+fr|Pourvu qu'elles soient douces|Mylène Farmer|7313318|80
+fr|S'il suffisait d'aimer|Céline Dion|627441|90
+fr|J'irai où tu iras|Céline Dion et Jean-Jacques Goldman|13163988|90
+fr|On ne change pas|Céline Dion|627432|90
+fr|Belle|Garou, Daniel Lavoie et Patrick Fiori|226758|90
+fr|Le temps des cathédrales|Bruno Pelletier|226740|90
+fr|Vivo per lei|Hélène Ségara et Andrea Bocelli|907382|90
+fr|Les rois du monde|Damien Sargue (Roméo et Juliette)|5104476|2000
+fr|Savoir aimer|Florent Pagny|984192|90
+fr|Ma liberté de penser|Florent Pagny|983377|2000
+fr|Chanter|Florent Pagny|984203|90
+fr|La nuit je mens|Alain Bashung|921901|90
+fr|Gaby oh Gaby|Alain Bashung|519997762|80
+fr|Osez Joséphine|Alain Bashung|983903|90
+fr|Hexagone|Renaud|2518026|70
+fr|Laisse béton|Renaud|2518028|70
+fr|Dès que le vent soufflera|Renaud|2518038|80
+fr|Morgane de toi|Renaud|2518039|80
+fr|Allô maman bobo|Alain Souchon|2246521|70
+fr|J'ai dix ans|Alain Souchon|2242551|70
+fr|L'encre de tes yeux|Francis Cabrel|72064755|80
+fr|La corrida|Francis Cabrel|72066525|90
+fr|Petite Marie|Francis Cabrel|551991|70
+fr|Je suis de celles|Bénabar|838081|2000
+fr|Le dîner|Bénabar|583033|2000
+fr|Manhattan-Kaboul|Renaud et Axelle Red|624630922|2000
+fr|Seul|Garou|871452|2000
+fr|Je fais de toi mon essentiel|Emmanuel Moire (Le Roi Soleil)|778351|2000
+fr|Caravane|Raphaël|3129431|2000
+fr|Aux arbres citoyens|Yannick Noah|365234|2000
+fr|Saga Africa|Yannick Noah|897928|90
+fr|On ira|Zaz|65220769|2010
+fr|Je m'en vais|Vianney|612486382|2010
+fr|Pas là|Vianney|605642462|2010
+fr|Beau-papa|Vianney|1086722842|2020
+fr|La Grenade|Clara Luciani|615570352|2010
+fr|Le reste|Clara Luciani|1366461792|2020
+fr|Respire encore|Clara Luciani|1366461822|2020
+fr|Sur ma route|Black M|76395840|2010
+fr|Jour 1|Louane|3027762121|2010
+fr|Si t'étais là|Louane|416171312|2010
+fr|On était beau|Louane|416171292|2010
+fr|La même|GIMS et Vianney|469896122|2010
+fr|Tous les mêmes|Stromae|1910408597|2010
+fr|Santé|Stromae|1522205252|2020
+fr|Ta fête|Stromae|1667182842|2010
+fr|Bruxelles je t'aime|Angèle|1573406502|2020
+fr|Copines|Aya Nakamura|576851242|2010
+fr|Pookie|Aya Nakamura|576851252|2010
+fr|Né quelque part|Maxime Le Forestier|2270444|80
+fr|Mon fils ma bataille|Daniel Balavoine|886320|80
+fr|L'Aziza|Daniel Balavoine|886349|80
+fr|Le chanteur|Daniel Balavoine|886301|70
+fr|Tous les cris les S.O.S.|Daniel Balavoine|886347|80
+fr|Les mots bleus|Christophe|3783163382|70
+fr|Elle est d'ailleurs|Pierre Bachelet|1060044|80
+fr|Les corons|Pierre Bachelet|100936224|80
+fr|Ouragan|Stéphanie de Monaco|745829972|80
+fr|Besoin de rien, envie de toi|Peter et Sloane|3923721831|80
+fr|T'en va pas|Elsa|6915000|80
+fr|Macumba|Jean-Pierre Mader|99095998|80
+fr|Boule de flipper|Corynne Charby|3931647221|80
+fr|Je suis malade|Lara Fabian|80921568|90
+fr|Je t'aime|Lara Fabian|80921604|90
+fr|Lucie|Pascal Obispo|3471092231|90
+fr|Donne-moi ton cœur|Louane|1006856112|2020
+fr|Carmen|Stromae|4039470451|2010
+fr|Pour oublier|Kendji Girac|532968192|2010
+fr|Color Gitano|Kendji Girac|98356862|2010
+fr|Le coach|Soprano|581222452|2010
+fr|Me gustas tú|Manu Chao|71608366|2000
+fr|Bongo Bong|Manu Chao|71590747|90
+fr|La Seine|Vanessa Paradis et -M-|794969812|2010
+fr|Quelqu'un m'a dit|Carla Bruni|78749541|2000
+fr|Dis-moi|BB Brunes|714554|2000
+fr|Louxor j'adore|Katerine|2459887|2000
+fr|Femme like U|K.Maro|2165492407|2000
+fr|Parce qu'on vient de loin|Corneille|138782813|2000
+fr|Tourner dans le vide|Indila|74427068|2010
+fr|Ta douleur|Camille|355636791|2000
+fr|Danser encore|HK|3068604731|2020
+fr|Nuit magique|Catherine Lara|2297773|80
+fr1|Le pénitencier|Johnny Hallyday|2329884|60
+fr1|L'envie|Johnny Hallyday|2178582|80
+fr1|Marie|Johnny Hallyday|7371095|2000
+fr1|Quelque chose de Tennessee|Johnny Hallyday|2461757|80
+fr1|Gabrielle|Johnny Hallyday|2254111|70
+fr1|Je te promets|Johnny Hallyday|2308590|80
+fr1|Magnolias for Ever|Claude François|743754|70
+fr1|Le lundi au soleil|Claude François|535660|70
+fr1|Le téléphone pleure|Claude François|535698|70
+fr1|Belles ! Belles ! Belles !|Claude François|1118096|60
+fr1|Et si tu n'existais pas|Joe Dassin|561686|70
+fr1|L'Amérique|Joe Dassin|561698|70
+fr1|Salut les amoureux|Joe Dassin|561682|70
+fr1|Je vais à Rio|Claude François|793837|70
+fr1|Être une femme|Michel Sardou|882931|80
+fr1|En chantant|Michel Sardou|908789|70
+fr1|Je vais t'aimer|Michel Sardou|774810272|70
+fr1|La java de Broadway|Michel Sardou|2294374|70
+fr1|Ces gens-là|Jacques Brel|1523343152|60
+fr1|Quand on n'a que l'amour|Jacques Brel|931797|50
+fr1|La valse à mille temps|Jacques Brel|70780721|50
+fr1|For me formidable|Charles Aznavour|89572149|60
+fr1|Hier encore|Charles Aznavour|89311277|60
+fr1|Milord|Édith Piaf|3156607|50
+fr1|Padam padam|Édith Piaf|3129934|50
+fr1|La foule|Édith Piaf|3129949|50
+fr1|Paroles paroles|Dalida et Alain Delon|1582058|70
+fr1|Gigi l'amoroso|Dalida|1165859|70
+fr1|Il venait d'avoir 18 ans|Dalida|1165845|70
+fr1|Mourir sur scène|Dalida|1165849|80
+fr1|Nathalie|Gilbert Bécaud|3105016|60
+fr1|La montagne|Jean Ferrat|1820871617|60
+fr1|Que serais-je sans toi|Jean Ferrat|1820871687|60
+fr1|La mauvaise réputation|Georges Brassens|1087308|50
+fr1|Le gorille|Georges Brassens|90649353|50
+fr1|Chanson pour l'Auvergnat|Georges Brassens|4550574|50
 fr1|Douce France|Charles Trenet|413669852
-fr1|Je suis venu te dire que je m'en vais|Serge Gainsbourg|89077407
-fr1|La javanaise|Serge Gainsbourg|508426542
-fr1|Mirza|Nino Ferrer|2628773
-fr1|Les cornichons|Nino Ferrer|2628774
-fr1|Et moi, et moi, et moi|Jacques Dutronc|539703
-fr1|J'aime les filles|Jacques Dutronc|540429
-fr1|Les cactus|Jacques Dutronc|540428
-fr1|San Francisco|Maxime Le Forestier|2439440
-fr1|Les Bêtises|Sabine Paturel|769250892
-fr1|Les rois mages|Sheila|739619
-fr1|Vous les copains|Sheila|5511399
-fr1|Mon amie la rose|Françoise Hardy|7956107
-fr1|Mexico|Luis Mariano|3105007
-fr1|La ballade des gens heureux|Gérard Lenorman|513829202
-fr1|Si j'étais président|Gérard Lenorman|3418035441
-fr1|Laisse-moi t'aimer|Mike Brant|936960382
-fr1|Pour un flirt|Michel Delpech|2546103
-fr1|Chez Laurette|Michel Delpech|2232685
-fr1|Quand j'étais chanteur|Michel Delpech|1160498
-fr1|Le Loir-et-Cher|Michel Delpech|3812307172
-fr1|Oh les filles|Au Bonheur des Dames|2528533
-fr1|Le téléfon|Nino Ferrer|2628776
-fr1|Les marionnettes|Christophe|3786121322
-fr1|Big Bisou|Carlos|705016622
+fr1|Je suis venu te dire que je m'en vais|Serge Gainsbourg|89077407|70
+fr1|La javanaise|Serge Gainsbourg|508426542|60
+fr1|Mirza|Nino Ferrer|2628773|60
+fr1|Les cornichons|Nino Ferrer|2628774|60
+fr1|Et moi, et moi, et moi|Jacques Dutronc|539703|60
+fr1|J'aime les filles|Jacques Dutronc|540429|60
+fr1|Les cactus|Jacques Dutronc|540428|60
+fr1|San Francisco|Maxime Le Forestier|2439440|70
+fr1|Les Bêtises|Sabine Paturel|769250892|80
+fr1|Les rois mages|Sheila|739619|70
+fr1|Vous les copains|Sheila|5511399|60
+fr1|Mon amie la rose|Françoise Hardy|7956107|60
+fr1|Mexico|Luis Mariano|3105007|50
+fr1|La ballade des gens heureux|Gérard Lenorman|513829202|70
+fr1|Si j'étais président|Gérard Lenorman|3418035441|80
+fr1|Laisse-moi t'aimer|Mike Brant|936960382|70
+fr1|Pour un flirt|Michel Delpech|2546103|70
+fr1|Chez Laurette|Michel Delpech|2232685|60
+fr1|Quand j'étais chanteur|Michel Delpech|1160498|70
+fr1|Le Loir-et-Cher|Michel Delpech|3812307172|70
+fr1|Oh les filles|Au Bonheur des Dames|2528533|70
+fr1|Le téléfon|Nino Ferrer|2628776|60
+fr1|Les marionnettes|Christophe|3786121322|60
+fr1|Big Bisou|Carlos|705016622|70
 fr1|Tirelipimpon|Carlos|3409757
-fr1|Merci patron|Les Charlots|2280698
-fr1|Mon vieux|Daniel Guichard|1126298
-fr1|Le premier pas|Claude-Michel Schönberg|6015488
-fr1|Made in Normandie|Stone et Charden|1882283597
-fr1|L'avventura|Stone et Charden|1882283587
-fr1|Une belle histoire|Michel Fugain|3786034662
-fr1|Fais comme l'oiseau|Michel Fugain|3786033532
-fr1|Attention mesdames et messieurs|Michel Fugain|3786033362
-fr1|Chante|Michel Fugain|2307760985
-fr1|Vanina|Dave|3923715151
-fr1|La maison près de la fontaine|Nino Ferrer|509781482
-rapfr|Demain c'est loin|IAM|73956365
-rapfr|Nés sous la même étoile|IAM|73956350
-rapfr|Ma Benz|Suprême NTM|870857
-rapfr|Jeune demoiselle|Diam's|3437122
-rapfr|Wati by Night|Sexion d'Assaut|5639255
-rapfr|Ma direction|Sexion d'Assaut|71844509
-rapfr|Avant qu'elle parte|Sexion d'Assaut|16186932
-rapfr|Casquette à l'envers|Sexion d'Assaut|5639242
-rapfr|J'me tire|GIMS|72717406
-rapfr|Zombie|GIMS|72717423
-rapfr|Nouveau western|MC Solaar|1490805692
-rapfr|Solaar pleure|MC Solaar|15003613
-rapfr|Angela|Saïan Supa Crew|3135183
-rapfr|Pour ceux|Mafia K'1 Fry|614058
-rapfr|Simple et funky|Alliance Ethnik|3088069
-rapfr|Belsunce Breakdown|Bouga|15642227
-rapfr|La terre est ronde|Orelsan|13789085
-rapfr|Jour meilleur|Orelsan|1544258382
-rapfr|Tout va bien|Orelsan|414838132
-rapfr|À nos héros du quotidien|Soprano|770294422
-rapfr|En feu|Soprano|576857882
-rapfr|Fresh Prince|Soprano|576822232
-rapfr|À l'ammoniaque|PNL|783256972
-rapfr|Midi 20|Grand Corps Malade|142750164
-rapfr|Mesdames|Grand Corps Malade|1483940222
-rapfr|Dans ma paranoïa|Jul|75867423
-rapfr|Ma jolie|Jul|378114151
-rapfr|On m'appelle l'ovni|Jul|137261720
-rapfr|Alors la zone|Jul|1393203982
-rapfr|Djomb|Bosh|943928002
-rapfr|Tchoin|Kaaris|135949706
-rapfr|Spider|GIMS et DYSTINCT|2781673612
+fr1|Merci patron|Les Charlots|2280698|70
+fr1|Mon vieux|Daniel Guichard|1126298|70
+fr1|Le premier pas|Claude-Michel Schönberg|6015488|70
+fr1|Made in Normandie|Stone et Charden|1882283597|70
+fr1|L'avventura|Stone et Charden|1882283587|70
+fr1|Une belle histoire|Michel Fugain|3786034662|70
+fr1|Fais comme l'oiseau|Michel Fugain|3786033532|70
+fr1|Attention mesdames et messieurs|Michel Fugain|3786033362|70
+fr1|Chante|Michel Fugain|2307760985|70
+fr1|Vanina|Dave|3923715151|70
+fr1|La maison près de la fontaine|Nino Ferrer|509781482|70
+rapfr|Demain c'est loin|IAM|73956365|90
+rapfr|Nés sous la même étoile|IAM|73956350|90
+rapfr|Ma Benz|Suprême NTM|870857|90
+rapfr|Jeune demoiselle|Diam's|3437122|2000
+rapfr|Wati by Night|Sexion d'Assaut|5639255|2010
+rapfr|Ma direction|Sexion d'Assaut|71844509|2010
+rapfr|Avant qu'elle parte|Sexion d'Assaut|16186932|2010
+rapfr|Casquette à l'envers|Sexion d'Assaut|5639242|2010
+rapfr|J'me tire|GIMS|72717406|2010
+rapfr|Zombie|GIMS|72717423|2010
+rapfr|Nouveau western|MC Solaar|1490805692|90
+rapfr|Solaar pleure|MC Solaar|15003613|2000
+rapfr|Angela|Saïan Supa Crew|3135183|90
+rapfr|Pour ceux|Mafia K'1 Fry|614058|2000
+rapfr|Simple et funky|Alliance Ethnik|3088069|90
+rapfr|Belsunce Breakdown|Bouga|15642227|2000
+rapfr|La terre est ronde|Orelsan|13789085|2010
+rapfr|Jour meilleur|Orelsan|1544258382|2020
+rapfr|Tout va bien|Orelsan|414838132|2010
+rapfr|À nos héros du quotidien|Soprano|770294422|2010
+rapfr|En feu|Soprano|576857882|2010
+rapfr|Fresh Prince|Soprano|576822232|2010
+rapfr|À l'ammoniaque|PNL|783256972|2010
+rapfr|Midi 20|Grand Corps Malade|142750164|2000
+rapfr|Mesdames|Grand Corps Malade|1483940222|2020
+rapfr|Dans ma paranoïa|Jul|75867423|2010
+rapfr|Ma jolie|Jul|378114151|2010
+rapfr|On m'appelle l'ovni|Jul|137261720|2010
+rapfr|Alors la zone|Jul|1393203982|2020
+rapfr|Djomb|Bosh|943928002|2020
+rapfr|Tchoin|Kaaris|135949706|2010
+rapfr|Spider|GIMS et DYSTINCT|2781673612|2020
 latino|Guantanamera|Compay Segundo|785591
 latino|Mi gente|J Balvin et Willy William|376989861
 latino|Conga|Gloria Estefan|15175797
@@ -1018,9 +1017,9 @@ antilles|Is This Love|Bob Marley|2293791
 antilles|Three Little Birds|Bob Marley|530300641
 antilles|Jamming|Bob Marley|530300751
 antilles|Boombastic|Shaggy|73323486
-antilles|Ça fait rire les oiseaux|La Compagnie créole|13025820
+antilles|Ça fait rire les oiseaux|La Compagnie créole|13025820|80
 antilles|Vive le douanier Rousseau|La Compagnie créole|13025823
-fr|Sensualité|Axelle Red|811201692
+fr|Sensualité|Axelle Red|811201692|90
 europe|Un'estate italiana|Gianna Nannini et Edoardo Bennato|1035794992
 europe|Senza una donna|Zucchero|956225402
 europe|Tu vuò fà l'americano|Renato Carosone|3727445
@@ -1038,51 +1037,51 @@ folk|La jument de Michao|Nolwenn Leroy|14396027
 50|La Bamba|Ritchie Valens|13975941
 50|Put Your Head on My Shoulder|Paul Anka|967077
 50|The Great Pretender|The Platters|2520305
-fr1|Vesoul|Jacques Brel|2266776
-fr1|Ma préférence|Julien Clerc|3105622
-fr1|Femmes... je vous aime|Julien Clerc|68641704
-fr1|Ce n'est rien|Julien Clerc|3105615
-fr1|Holidays|Michel Polnareff|1117109
-fr1|On ira tous au paradis|Michel Polnareff|1117125
-fr1|Lettre à France|Michel Polnareff|1117105
-fr1|La poupée qui fait non|Michel Polnareff|1150885
-fr1|Love Me, Please Love Me|Michel Polnareff|1150880
-fr1|Göttingen|Barbara|125538468
-fr1|Ma plus belle histoire d'amour|Barbara|61033399
-fr|Chacun fait (c'qui lui plaît)|Chagrin d'amour|565581622
-fr|Vertige de l'amour|Alain Bashung|2238913
-fr|Banana Split|Lio|2417394
-fr|Amoureux solitaires|Lio|122545118
-fr|Mise au point|Jakie Quartz|14763490
-fr|Toute première fois|Jeanne Mas|3099813
-fr|En rouge et noir|Jeanne Mas|3099820
-fr|Eve lève-toi|Julie Pietri|3923714001
-fr|Il est libre Max|Hervé Cristiani|6427339
-fr|Sarbacane|Francis Cabrel|72066478
-fr|C'est comme ça|Les Rita Mitsouko|355704321
-fr|Andy|Les Rita Mitsouko|355704311
-fr|Elle a les yeux revolver|Marc Lavoine|993913
-fr|Tombé pour elle|Pascal Obispo|3471272911
+fr1|Vesoul|Jacques Brel|2266776|60
+fr1|Ma préférence|Julien Clerc|3105622|70
+fr1|Femmes... je vous aime|Julien Clerc|68641704|80
+fr1|Ce n'est rien|Julien Clerc|3105615|70
+fr1|Holidays|Michel Polnareff|1117109|70
+fr1|On ira tous au paradis|Michel Polnareff|1117125|70
+fr1|Lettre à France|Michel Polnareff|1117105|70
+fr1|La poupée qui fait non|Michel Polnareff|1150885|60
+fr1|Love Me, Please Love Me|Michel Polnareff|1150880|60
+fr1|Göttingen|Barbara|125538468|60
+fr1|Ma plus belle histoire d'amour|Barbara|61033399|60
+fr|Chacun fait (c'qui lui plaît)|Chagrin d'amour|565581622|80
+fr|Vertige de l'amour|Alain Bashung|2238913|80
+fr|Banana Split|Lio|2417394|70
+fr|Amoureux solitaires|Lio|122545118|80
+fr|Mise au point|Jakie Quartz|14763490|80
+fr|Toute première fois|Jeanne Mas|3099813|80
+fr|En rouge et noir|Jeanne Mas|3099820|80
+fr|Eve lève-toi|Julie Pietri|3923714001|80
+fr|Il est libre Max|Hervé Cristiani|6427339|80
+fr|Sarbacane|Francis Cabrel|72066478|80
+fr|C'est comme ça|Les Rita Mitsouko|355704321|80
+fr|Andy|Les Rita Mitsouko|355704311|80
+fr|Elle a les yeux revolver|Marc Lavoine|993913|80
+fr|Tombé pour elle|Pascal Obispo|3471272911|90
 fr|Onde sensuelle|M|3129679
-fr|Je dis aime|M|3129678
-fr|J't'emmène au vent|Louise Attaque|983238
-fr|Ton invitation|Louise Attaque|983242
-fr|Encore un matin|Jean-Jacques Goldman|730187082
-fr|Comme toi|Jean-Jacques Goldman|7120485
-fr|On ira|Jean-Jacques Goldman|581854
-fr|À nos actes manqués|Fredericks Goldman Jones|730170052
-fr|Elle me dit|Mika|60716248
-fr|Ego|Willy William|1532967882
-fr|Voilà c'est fini|Jean-Louis Aubert|3089507
-fr|Alter ego|Jean-Louis Aubert|3088341
-fr|Cassé|Nolwenn Leroy|1095798
-fr|Saint-Claude|Christine and the Queens|441137162
-fr|Tout le bonheur du monde|Sinsemilia|1096654652
-fr|Si maman si|France Gall|61424388
-fr|Le paradis blanc|Michel Berger|46307091
-fr|Quelques mots d'amour|Michel Berger|46280471
-fr|Chanter pour ceux qui sont loin de chez eux|Michel Berger|46279231
-fr|SOS d'un terrien en détresse|Grégory Lemarchal|1143619
+fr|Je dis aime|M|3129678|90
+fr|J't'emmène au vent|Louise Attaque|983238|90
+fr|Ton invitation|Louise Attaque|983242|90
+fr|Encore un matin|Jean-Jacques Goldman|730187082|80
+fr|Comme toi|Jean-Jacques Goldman|7120485|80
+fr|On ira|Jean-Jacques Goldman|581854|90
+fr|À nos actes manqués|Fredericks Goldman Jones|730170052|90
+fr|Elle me dit|Mika|60716248|2010
+fr|Ego|Willy William|1532967882|2010
+fr|Voilà c'est fini|Jean-Louis Aubert|3089507|80
+fr|Alter ego|Jean-Louis Aubert|3088341|2000
+fr|Cassé|Nolwenn Leroy|1095798|2000
+fr|Saint-Claude|Christine and the Queens|441137162|2010
+fr|Tout le bonheur du monde|Sinsemilia|1096654652|2000
+fr|Si maman si|France Gall|61424388|70
+fr|Le paradis blanc|Michel Berger|46307091|90
+fr|Quelques mots d'amour|Michel Berger|46280471|80
+fr|Chanter pour ceux qui sont loin de chez eux|Michel Berger|46279231|80
+fr|SOS d'un terrien en détresse|Grégory Lemarchal|1143619|2000
 2000|Relax, Take It Easy|Mika|2333803305
 2000|Grace Kelly|Mika|646870592
 2000|Rockstar|Nickelback|71828725
@@ -1141,7 +1140,110 @@ fr|SOS d'un terrien en détresse|Grégory Lemarchal|1143619
 80|Kids in America|Kim Wilde|2891799832
 ete|Around the World (La La La La La)|ATC|140013769
 ete|We No Speak Americano|Yolanda Be Cool|1147324742
-ete|Les jolies colonies de vacances|Pierre Perret|3487044821
+ete|Les jolies colonies de vacances|Pierre Perret|3487044821|60
 ete|Chihuahua|DJ Bobo|918244542
 europe|Marina|Rocco Granata|372120221
 europe|Euphoria|Loreen|67466760
+fr1|Retiens la nuit|Johnny Hallyday||60
+fr1|Noir c'est noir|Johnny Hallyday||60
+fr1|Adieu monsieur le professeur|Hugues Aufray||60
+fr1|Bébé requin|France Gall||60
+fr1|Laisse tomber les filles|France Gall||60
+fr1|Les play-boys|Jacques Dutronc||60
+fr1|Biche ô ma biche|Frank Alamo||60
+fr1|Kilimandjaro|Pascal Danel||60
+fr1|Toute la musique que j'aime|Johnny Hallyday||70
+fr1|Chanson sur ma drôle de vie|Véronique Sanson||70
+fr1|Vancouver|Véronique Sanson||70
+fr1|La dernière séance|Eddy Mitchell||70
+fr1|Pas de boogie woogie|Eddy Mitchell||70
+fr1|Manureva|Alain Chamfort||70
+fr1|Prendre un enfant|Yves Duteil||70
+fr1|Rockollection|Laurent Voulzy|2170507|70
+fr1|Le France|Michel Sardou||70
+fr1|La bombe humaine|Téléphone||70
+fr1|Quand t'es dans le désert|Jean-Patrick Capdevielle||70
+fr|Couleur menthe à l'eau|Eddy Mitchell||80
+fr|Cœur de rocker|Julien Clerc||80
+fr|Pour le plaisir|Herbert Léonard||80
+fr|Africa|Rose Laurens||80
+fr|Le géant de papier|Jean-Jacques Lafon||80
+fr|C'est l'amour|Léopold Nord et Vous||80
+fr|Les brunes comptent pas pour des prunes|Lio||80
+fr|Je marche seul|Jean-Jacques Goldman||80
+fr|Elle a fait un bébé toute seule|Jean-Jacques Goldman||80
+fr|Là-bas|Jean-Jacques Goldman et Sirima||80
+fr|Débranche|France Gall||80
+fr|Babacar|France Gall||80
+fr|Sauver l'amour|Daniel Balavoine||80
+fr|Vivre ou survivre|Daniel Balavoine||80
+fr|Je ne suis pas un héros|Daniel Balavoine||80
+fr|Antisocial|Trust||80
+fr|Canary Bay|Indochine||80
+fr|Tes yeux noirs|Indochine||80
+fr|Tombé pour la France|Étienne Daho||80
+fr|Épaule Tattoo|Étienne Daho||80
+fr|Les valses de Vienne|François Feldman||80
+fr|Goodbye Marylou|Michel Polnareff||80
+fr|Pull marine|Isabelle Adjani||80
+fr|Toi mon toit|Elli Medeiros||80
+fr|Cargo|Axel Bauer||80
+fr|Étienne|Guesch Patti||80
+fr|J'aime regarder les filles|Patrick Coutin||80
+fr|Belle-Île-en-Mer, Marie-Galante|Laurent Voulzy||80
+fr|Le soleil donne|Laurent Voulzy||80
+fr|Place des grands hommes|Patrick Bruel||80
+fr|Casser la voix|Patrick Bruel||80
+fr|Mon mec à moi|Patricia Kaas||80
+fr|Mademoiselle chante le blues|Patricia Kaas||80
+fr|Encore et encore|Francis Cabrel||80
+fr|Chante|Les Forbans||80
+fr|Les divas du dancing|Philippe Cataldo||80
+fr|Tu m'oublieras|Larusso||90
+fr|Partir un jour|2Be3||90
+fr|Mangez-moi ! Mangez-moi !|Billy Ze Kick||90
+fr|Zen|Zazie||90
+fr|Une femme avec une femme|Mecano||90
+fr|Il me dit que je suis belle|Patricia Kaas||90
+fr|À toutes les filles|Didier Barbelivien et Félix Gray||90
+fr|Le pouvoir des fleurs|Laurent Voulzy||90
+fr|Alors regarde|Patrick Bruel||90
+fr|Le lion est mort ce soir|Pow woW||90
+fr|Je m'appelle Hélène|Hélène Rollès||90
+fr|Pour l'amour d'un garçon|Hélène Rollès||90
+fr|Né en 17 à Leidenstadt|Fredericks Goldman Jones||90
+fr|Je serai (ta meilleure amie)|Lorie||2000
+fr|En apesanteur|Calogero||2000
+fr|Si seulement je pouvais lui manquer|Calogero||2000
+fr|Face à la mer|Calogero et Passi||2000
+fr|Rue de la Paix|Zazie||2000
+fr|Je suis un homme|Zazie||2000
+fr|Elle, tu l'aimes|Hélène Ségara||2000
+fr|Toutes les femmes de ta vie|L5||2000
+fr|Double je|Christophe Willem||2000
+fr|On s'attache|Christophe Maé||2000
+fr|Comme des enfants|Cœur de pirate||2000
+fr|Jardin d'hiver|Henri Salvador||2000
+fr|À nos souvenirs|Trois Cafés Gourmands||2010
+fr|Je vole|Louane||2010
+rapfr|Est-ce que tu m'aimes ?|GIMS||2010
+fr|Le sens de la vie|Tal||2010
+fr|On écrit sur les murs|Kids United||2010
+fr|La Loi de Murphy|Angèle||2010
+fr|Ta marinière|Hoshi||2010
+fr|L'amour en solitaire|Juliette Armanet||2010
+fr|Jolie nana|Aya Nakamura||2020
+fr|Baby|Aya Nakamura||2020
+fr|La symphonie des éclairs|Zaho de Sagazan||2020
+fr|Popcorn salé|Santa||2020
+fr|Le dernier jour du disco|Juliette Armanet||2020
+fr|Libre|Angèle||2020
+fr|Sois pas timide|GIMS||2020
+fr|Ciel|GIMS||2020
+fr|Ninao|GIMS||2020
+fr|Soleil bleu|Bleu Soleil et Luiza||2020
+rapfr|Casanova|Soolking et Gazo||2020
+rapfr|Laisse-moi|KeBlack||2020
+rapfr|Petit génie|Jungeli||2020
+rapfr|Saiyan|Heuss l'Enfoiré et Gazo||2020
+rapfr|Mélodrama|Disiz et Theodora||2020
