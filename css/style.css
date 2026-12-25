@@ -283,3 +283,4 @@ body.eq .question{font-family:var(--texte);line-height:1.22}
 .tv-jeu>header span{display:inline-flex;align-items:center;background:var(--encre);color:#fff;border-radius:99px;padding:.32em .8em .42em;font-size:.86em}.tv-jeu>header{padding:2vmin 1.6vw}.tv-jeu.visuelle.a-main .tv-scene{padding-top:2.4vh}.tv-jeu.a-main .photo{--h:min(48vh,60vw)}.tv-jeu .photo{gap:.5vh}.tel:has(>.ma-masc) h1{text-align:center}
 .eteint .masc{animation:none}
 .tv-scene.rev .platine.devoilee{--p:min(41vh,42vw);margin:1.5vh auto}
+.son-tv{position:fixed;left:50%;top:3vh;translate:-50% 0;z-index:40;background:#fff;color:var(--encre);font-weight:800;font-size:3.2vh;padding:.7em 1.2em;border-radius:99px;box-shadow:0 0 0 .6vh var(--encre);display:flex;gap:.6em;align-items:center;cursor:pointer}.son-tv[hidden]{display:none}.son-tv svg{width:1.4em;height:1.4em}

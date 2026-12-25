@@ -7,16 +7,18 @@ let ctx, maitre, fond, volume = 0.9, muet = false; const tampons = {}, enCours =
 export const lecteur = new Audio(); lecteur.preload = 'auto';
 const SILENCE = 'data:audio/wav;base64,UklGRigAAABXQVZFZm10IBAAAAABAAEARKwAAIhYAQACABAAZGF0YQQAAAAAAAAA';
 
+let beni = false; // vrai quand le navigateur accepte aussi les extraits, après un premier geste
 export function debloquer() {
   if (!ctx) {
     try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch {}
     ctx = new (window.AudioContext || window.webkitAudioContext)(); maitre = ctx.createGain(); maitre.gain.value = muet ? 0 : volume; maitre.connect(ctx.destination);
     NOMS.forEach(charger);
-    if (!lecteur.src) { lecteur.src = SILENCE; lecteur.play().catch(() => {}); }
   }
+  if (!beni && (!lecteur.src || lecteur.src === SILENCE)) { lecteur.src = SILENCE; lecteur.play().then(() => { beni = true; }, () => {}); }
   if (ctx.state !== 'running') ctx.resume().catch(() => {});
 }
-export const pret = () => !!ctx && ctx.state === 'running';
+export const pret = () => !!ctx && ctx.state === 'running' && beni;
+export const bloque = () => { beni = false; lecteur.pause(); lecteur.src = SILENCE; };
 function charger(n) { return tampons[n] = tampons[n] || fetch(new URL(`../sounds/${n}.mp3`, import.meta.url)).then(r => r.arrayBuffer()).then(b => new Promise((ok, no) => ctx.decodeAudioData(b, ok, no))).catch(() => { delete tampons[n]; return null; }); }
 export async function jouer(nom, { boucle = false, gain = 1 } = {}) {
   if (nom.startsWith('jingles/')) return jingle(nom);
