@@ -1,5 +1,5 @@
 // Écrans des équipes (téléphone, tablette) et écran TV.
-import { h, ico, logo, decor, COULEURS, teinte, scene, resultats, bandeauParole, badgeMode, minuteur, battre, podium, classement, confettis, garderEveille, mel, pl, liste, icoTheme, leverTitre } from './ui.js';
+import { h, ico, logo, decor, COULEURS, teinte, scene, resultats, bandeauParole, badgeMode, minuteur, battre, podium, classement, confettis, garderEveille, mel, pl, liste, devoilement, icoTheme, leverTitre } from './ui.js';
 import { creerClient } from './net.js'; import * as son from './audio.js'; import qrcode from '../vendor/qrcode.mjs';
 const app = document.getElementById('app');
 const AMPOULES = Array.from({ length: 18 }, (_, i) => { const a = i / 9 * Math.PI; return `<circle class="amp" style="--i:${i}" cx="${(200 + 165 * Math.cos(a)).toFixed(1)}" cy="${(262 + 72 * Math.sin(a)).toFixed(1)}" r="7"/>`; }).join('');
@@ -31,9 +31,9 @@ export function ouvrirEquipe(code) {
     if (s?.in?.k === 'buzz' && s.main === V.moi && avant?.sc?.main !== V.moi) vibre([80, 40, 160]);
     if (s?.in?.k === 'bilan' && avant?.sc?.in?.k !== 'bilan') vibre(s.in.juste ? [40, 30, 40] : 250);
     if (V.phase === 'final' && avant && avant.phase !== 'final' && e && classement(V.eq).find(x => x.id === e.id).rang === 1) confettis();
-    const n = JSON.stringify([V.phase, V.cle, V.par, V.sc, V.moi, V.prin, V.qui, principalAbsent(), V.ep, V.phase === 'jeu' || V.phase === 'intro' ? [e?.n, e?.c] : V.eq]);
+    const n = JSON.stringify([V.phase, V.cle, V.par, V.sc, V.moi, V.prin, V.qui, principalAbsent(), V.ep, V.voile, V.sus, V.phase === 'jeu' || V.phase === 'intro' ? [e?.n, e?.c] : V.eq]);
     if (n !== sig) { if (!avant || avant.cle !== V.cle) { buzze = 0; if (s?.in?.k !== 'bac') brouillon = {}; } if (!edition || V.phase !== 'salon') rendre(); sig = n; }
-    else { const x = app.querySelector('.eq-score'); if (x && e) x.textContent = e.s; const t = app.querySelector('.minuteur'); if (!!t !== !!V.chrono) rendre(); else if (t) { t.dataset.fin = V.chrono.fin; t.dataset.dur = V.chrono.dur; } }
+    else { const x = app.querySelector('.eq-score'); if (x && e) x.textContent = e.s ?? '?'; const t = app.querySelector('.minuteur'); if (!!t !== !!V.chrono) rendre(); else if (t) { t.dataset.fin = V.chrono.fin; t.dataset.dur = V.chrono.dur; } }
   }
   const principalAbsent = () => { const e = moi(); return !!e && !V.prin && !e.on; };
   // Un nouveau téléphone crée une équipe ou en rejoint une ; rejoindre donne un buzzer de plus.
@@ -71,11 +71,13 @@ export function ouvrirEquipe(code) {
     document.body.className = 'eq'; const e = moi(); let c = '';
     if (!V) { theme('bleu'); c = `<main class="tel centre">${logo()}<p class="patience">Connexion à la partie ${h(code)}…</p><a class="lien" href="${location.pathname}">Changer de code</a></main>`; app.innerHTML = c; return; }
     if (!e || edition) { app.innerHTML = bandeau(net) + formulaire(); return; }
-    theme(e.c); const tete = `<header class="eq-tete"><b>${h(e.n)}</b><strong class="eq-score">${e.s}</strong></header>${principalAbsent() ? `<button class="relais" data-r="${e.id}">${ico('tel')}<span>Téléphone principal absent. Répondre depuis celui-ci ?</span></button>` : ''}`;
+    theme(e.c); const tete = `<header class="eq-tete"><b>${h(e.n)}</b><strong class="eq-score">${e.s ?? '?'}</strong></header>${principalAbsent() ? `<button class="relais" data-r="${e.id}">${ico('tel')}<span>Téléphone principal absent. Répondre depuis celui-ci ?</span></button>` : ''}`;
     if (V.phase === 'salon') c = `<main class="tel centre"><h1>${V.prin ? 'Vous êtes inscrits !' : 'Buzzer prêt !'}</h1><p>${V.prin ? 'Posez ce téléphone au milieu de l’équipe : il sert de buzzer. Le maître du jeu lit les questions, vous répondez à voix haute.' : 'Votre téléphone sert de buzzer. Le maître du jeu lit les questions, vous répondez à voix haute.'}</p><p><b>Essayez votre buzzer :</b></p><button class="buzzer" data-essai aria-label="Tester le buzzer">${champignon('Buzz')}</button>${V.prin ? `<button class="b" data-edit>${ico('edit')}<span>Modifier l’équipe</span></button>` : `<button class="b" data-quitter>${ico('undo')}<span>Changer d’équipe</span></button>`}</main>`;
     if (V.phase === 'intro') c = `<main class="tel intro" style="${teinte(V.ep.coul)}"><p class="etiq">Épreuve ${V.ep.no} sur ${V.ep.sur}</p><span class="grosse-ico">${ico(V.ep.k)}</span><h1>${h(V.ep.nom)}</h1>${badgeMode(V.ep.mode)}<ul class="regles">${V.ep.regle.map(r => `<li>${r}</li>`).join('')}</ul></main>`;
     if (V.phase === 'jeu') { const s = V.sc, seul = ['carte', 'dessin', 'bac'].includes(s.in?.k); c = `<main class="tel jeu ${s.in ? 'k-' + s.in.k : ''}">${minuteur(V.chrono)}${seul ? '' : scene(s, V.prin || s.in?.k !== 'attente' ? 'equipe' : 'buzzer', V.eq)}${s.in ? saisie(s.in) : ''}${resultats(s.res, V.eq)}</main>`; }
-    if (V.phase === 'scores') { const r = classement(V.eq).find(x => x.id === e.id); c = `<main class="tel"><h1>${r.rang === 1 ? (V.eq.filter(x => x.s === e.s).length > 1 ? 'À égalité en tête !' : 'En tête !') : `${r.rang}e place`}</h1>${podium(V.eq, 'tel' + V.suiv)}${V.suiv ? `<p class="patience">Prochaine épreuve : ${h(V.suiv)}</p>` : ''}</main>`; }
+    if (V.phase === 'scores' && V.voile) c = `<main class="tel centre"><h1>Scores cachés !</h1><p class="patience">${V.suiv ? 'Tout peut encore changer. On les dévoile après la dernière épreuve.' : 'La partie est finie. Le maître du jeu va les dévoiler.'}</p>${V.suiv ? `<p class="patience">Dernière épreuve : ${h(V.suiv)}</p>` : ''}</main>`;
+    else if (V.phase === 'scores') { const r = classement(V.eq).find(x => x.id === e.id); c = `<main class="tel"><h1>${r.rang === 1 ? (V.eq.filter(x => x.s === e.s).length > 1 ? 'À égalité en tête !' : 'En tête !') : `${r.rang}e place`}</h1>${podium(V.eq, 'tel' + V.suiv)}${V.suiv ? `<p class="patience">Prochaine épreuve : ${h(V.suiv)}</p>` : ''}</main>`; }
+    if (V.phase === 'suspense') { const r = V.sus.l.find(x => x.id === e.id); c = `<main class="tel">${r ? `<p class="ma-place">Vous finissez ${r.rang}e</p>` : ''}${devoilement(V.sus, 'tel', e.id)}</main>`; }
     if (V.phase === 'final') { const r = classement(V.eq).find(x => x.id === e.id); c = `<main class="tel"><h1>${r.rang === 1 ? 'Victoire !' : `${r.rang}e place`}</h1>${podium(V.eq)}<p class="patience">Merci d’avoir joué au grand Quizz</p></main>`; }
     app.innerHTML = bandeau(net) + tete + (V.phase === 'jeu' ? bandeauParole(V.par, V.eq, V.moi) : '') + c; const t = app.querySelector('canvas'); if (t) toile(t); battre(net.heureHote());
   }
@@ -125,7 +127,7 @@ export function ouvrirTv(code) {
   } });
   document.addEventListener('pointerdown', () => son.debloquer());
   const charge = {}; const precharger = u => { if (u && !charge[u]) { const i = charge[u] = new Image(); i.referrerPolicy = 'no-referrer'; i.src = u; } };
-  const scores = () => { const a = V.sc?.main || V.sc?.tour; return `<ul class="tv-scores">${V.eq.map(e => `<li style="${teinte(e.c)}" class="${a === e.id ? 'actif' : ''}"><b>${h(e.n)}</b><strong>${e.s}</strong></li>`).join('')}</ul>`; };
+  const scores = () => { const a = V.sc?.main || V.sc?.tour; return `<ul class="tv-scores">${V.eq.map(e => `<li style="${teinte(e.c)}" class="${a === e.id ? 'actif' : ''}"><b>${h(e.n)}</b><strong>${e.s ?? '?'}</strong></li>`).join('')}</ul>`; };
   function rendre() {
     document.body.className = 'tv'; let c = '';
     if (!V) { theme('bleu'); app.innerHTML = `<main class="tv-centre">${decor()}${logo()}<p>Connexion à la partie ${h(code)}…</p><a class="lien" href="${location.pathname}">Changer de code</a></main>`; return; }
@@ -133,7 +135,9 @@ export function ouvrirTv(code) {
     if (V.phase === 'salon') { const q = qrcode(0, 'M'); q.addData(`${location.origin}${location.pathname}?c=${V.code}`); q.make(); c = `<main class="tv-salon">${decor()}<div>${logo()}<ul class="tv-eqs">${V.eq.map(e => `<li style="${teinte(e.c)}">${h(e.n)}</li>`).join('')}</ul></div><div class="tv-invite"><div class="qr">${q.createSvgTag({ cellSize: 4, margin: 0, scalable: true })}</div><p>Scannez pour jouer, ou ouvrez<br>${h((location.host + location.pathname).replace(/\/$/, ''))}</p><p class="code">${V.code}</p></div></main>`; }
     if (V.phase === 'intro') c = `<main class="intro">${decor()}<p class="etiq">Épreuve ${V.ep.no} sur ${V.ep.sur}</p><span class="grosse-ico">${ico(V.ep.k)}</span><h1>${h(V.ep.nom)}</h1>${badgeMode(V.ep.mode)}<ul class="regles">${V.ep.regle.map(r => `<li>${r}</li>`).join('')}</ul></main>${leverTitre(V.ep)}`;
     if (V.phase === 'jeu') { precharger(V.sc.pre); const g = V.sc.main && V.eq.find(e => e.id === V.sc.main); c = `<main class="tv-jeu">${decor()}<header><span>${ico(V.ep.k)}${h(V.ep.nom)}</span></header>${bandeauParole(V.par, V.eq)}<section class="tv-scene ${V.sc.res?.length ? 'rev' : ''}">${V.sc.th ? `<span class="fond-th">${ico(icoTheme(V.sc.th))}</span>` : ''}${scene(V.sc, 'tv', V.eq)}${resultats(V.sc.res, V.eq)}</section>${minuteur(V.chrono)}${g ? `<div class="main-a" style="${teinte(g.c)}">${ico('buzz')}<span>${h(g.n)}${V.qui ? ` <small>${h(V.qui)}</small>` : ''}</span></div>` : ''}${scores()}</main>`; }
-    if (V.phase === 'scores') c = `<main class="tv-podium">${decor()}<h1>Classement</h1>${podium(V.eq, 'tv' + V.suiv)}${V.suiv ? `<p class="suivante">Prochaine épreuve : <b>${h(V.suiv)}</b></p>` : ''}</main>`;
+    if (V.phase === 'suspense') c = `<main class="tv-podium">${decor()}${devoilement(V.sus, 'tv')}</main>`;
+    if (V.phase === 'scores' && V.voile) c = `<main class="tv-podium">${decor()}<h1>Scores cachés !</h1><p class="suivante">${V.suiv ? 'Tout peut encore changer. On les dévoile après la dernière épreuve.' : 'La partie est finie. Le maître du jeu va les dévoiler.'}</p>${V.suiv ? `<p class="suivante">Dernière épreuve : <b>${h(V.suiv)}</b></p>` : ''}</main>`;
+    else if (V.phase === 'scores') c = `<main class="tv-podium">${decor()}<h1>Classement</h1>${podium(V.eq, 'tv' + V.suiv)}${V.suiv ? `<p class="suivante">Prochaine épreuve : <b>${h(V.suiv)}</b></p>` : ''}</main>`;
     if (V.phase === 'final') { const w = classement(V.eq).filter(e => e.rang === 1); if (w[0]) theme(w[0].c); c = `<main class="tv-podium final">${decor()}<p class="sous">${w.length > 1 ? 'Égalité au sommet' : 'Victoire de'}</p><h1>${liste(w.map(e => h(e.n)))}</h1>${podium(V.eq)}</main>`; }
     app.innerHTML = bandeau(net) + c; battre(net.heureHote());
   }

@@ -79,6 +79,12 @@ export function leverTitre(ep) {
 export const podium = (eq, lieu = '') => {
   const av = e => e.av ?? e.s, max = Math.max(1, ...eq.map(e => Math.max(e.s, av(e)))), l = n => Math.max(0, n / max * 100).toFixed(1), l1 = classement(eq), avant = classement(eq.map(e => ({ ...e, s: av(e) }))), course = !!lieu && eq.some(e => av(e) !== e.s), anime = course && encours('podium', lieu + eq.map(e => e.s).join());
   return `<ol class="classement ${anime ? 'course' : ''}" style="--nb:${eq.length};--t:-${anime || 0}ms">${l1.map((e, i) => { const d = avant.findIndex(x => x.id === e.id) - i, g = e.s - av(e), saut = avant[i + d].rang - e.rang; return `<li style="${teinte(e.c)};--i:${i};--l:${l(e.s)};--l0:${l(av(e))};--d:${d}"><span class="rang">${e.rang === 1 && e.s > 0 ? ico('couronne') : e.rang}</span><div class="barre"><i></i><b>${h(e.n)}</b></div><strong>${e.s}</strong>${course ? `<em>${g ? pts(g) : ''}${saut > 0 ? ico('up') : saut < 0 ? ico('down') : ''}</em>` : ''}</li>`; }).join('')}</ol>`; };
+/** Les scores dévoilés un par un, du dernier au premier. s : { l : équipes dévoilées, r : équipes encore en course, egal, roule } */
+export function devoilement(s, lieu, moi) {
+  const seul = s.r.length < 2, der = s.l[0], t = der ? encours('dev' + lieu, der.id + s.l.length, 900) : 0;
+  return `<div class="devoile"><h1>${s.roule ? 'Et la victoire revient à…' : s.egal ? 'Égalité en tête !' : s.l.length ? 'Encore en course' : 'L’heure des scores'}</h1>${s.r.some(e => e.id === moi) && !s.roule ? `<p class="sous">${s.egal ? 'Vous êtes à égalité' : 'Vous êtes encore en course'}</p>` : ''}<ul class="en-course ${s.roule ? 'roule' : ''} ${seul ? 'seul' : ''}">${s.r.map((e, i) => `<li style="${teinte(e.c)};--i:${i}">${h(e.n)}</li>`).join('')}</ul>
+  ${s.l.length ? `<ol class="tombes" style="--t:-${t}ms">${s.l.map(e => `<li style="${teinte(e.c)}" class="${t && e.rang === der.rang ? 'neuf' : ''}"><span>${e.rang}e</span><b>${h(e.n)}</b><strong>${e.s}</strong></li>`).join('')}</ol>` : ''}</div>`;
+}
 export function confettis() {
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const c = document.createElement('canvas'); c.className = 'confettis'; document.body.append(c); const x = c.getContext('2d'); c.width = innerWidth; c.height = innerHeight;

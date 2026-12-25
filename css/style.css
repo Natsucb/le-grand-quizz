@@ -222,3 +222,16 @@ body.eq .question{font-family:var(--texte);line-height:1.22}
 .tv-scene .info{font-size:3.7vmin}
 .tv-scene:not(.rev) .visuel.drapeau img{height:min(38vh,50vw)}.tv-scene:not(.rev) .visuel.pays svg{height:42vh}.tv-scene .emo{font-size:min(21vh,11vw);line-height:1.1}.tv-scene .lettres{font-size:min(14vh,6.6vw)}
 .tv-jeu:has(>.main-a) .tv-scene:has(.visuel,.emo,.lettres){padding-bottom:18vmin}.tv-jeu:has(>.main-a) .visuel.drapeau img,.tv-jeu:has(>.main-a) .visuel.pays svg{height:30vh}
+
+/* fin de partie : les scores se dévoilent un par un */
+.devoile{display:grid;justify-items:center;gap:clamp(14px,3vmin,30px);width:100%;text-align:center}.devoile h1{font-size:clamp(38px,9vmin,104px);overflow-wrap:anywhere}
+.en-course{display:flex;flex-wrap:wrap;justify-content:center;gap:.5em;font:800 clamp(24px,5.4vmin,62px)/1.1 var(--titre)}.en-course li{background:var(--eq);color:var(--eqt);padding:.3em .75em .42em;border-radius:.6em;box-shadow:0 0 0 4px #fff;overflow-wrap:anywhere}.en-course.seul{font-size:clamp(34px,8vmin,90px)}
+.en-course.roule li{animation:suspense .32s calc(var(--i)*-.16s) infinite alternate ease-in-out}@keyframes suspense{from{transform:scale(.94) rotate(-1.5deg)}to{transform:scale(1.06) rotate(1.5deg)}}
+.tombes{display:grid;gap:8px;width:min(760px,100%);font-size:clamp(17px,2.9vmin,32px)}.tombes li{display:grid;grid-template-columns:2.4em 1fr auto;gap:.7em;align-items:center;background:var(--eq);color:var(--eqt);border-radius:.7em;padding:.32em .9em .42em;text-align:left;box-shadow:0 0 0 3px #fff}.tombes b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.tombes strong{font:800 1.4em/1 var(--titre)}
+.tombes .neuf{animation:devoiler .7s var(--t) cubic-bezier(.2,1.4,.4,1) both}@keyframes devoiler{from{transform:rotateX(-100deg) scale(1.15);opacity:0}}
+.tv .tombes{width:min(1100px,100%);font-size:3.6vmin}.ma-place{font:800 30px/1.1 var(--titre);text-align:center}.final .devoile h1{font-size:clamp(38px,8vmin,84px)}.final .a-faire{max-width:760px}.colonne{display:grid;gap:18px;align-content:center;min-width:0}
+/* « Tout est prêt ? » */
+.verdict{display:flex;align-items:center;gap:.5em;font:800 26px/1.15 var(--titre);padding:.5em .7em .6em;border-radius:18px;margin-bottom:14px;background:#EEF0FB}.verdict.v-ok{background:#0A8A5F;color:#fff}.verdict.v-non{background:#C92A22;color:#fff}.verdict.v-faire{background:var(--jaune)}
+.volet .controle{margin-bottom:18px}.controle{display:grid;gap:2px;font-size:17px;line-height:1.35}.controle>li{display:grid;grid-template-columns:auto 1fr;gap:14px;padding:8px 4px;border-top:2px solid #EEF0FB}.controle>li>.ico{font-size:26px;margin-top:1px;color:#6A6790}.controle>.v-ok>.ico{color:#0A8A5F}.controle>.v-non>.ico{color:#C92A22}.controle>.v-faire>.ico{color:#B36B00}.controle .mj-ligne{margin-top:9px}.controle .b.petit{margin-top:9px}.controle .mj-ligne .b.petit{margin-top:0}
+.salon-pied{gap:14px}.salon-pied [data-g=verifier]{flex:0 1 280px}
+@media(max-width:560px){.salon-pied{gap:9px;padding-inline:10px}.salon-pied .b{font-size:17px;padding-inline:8px;min-width:0}.salon-pied .ico{display:none}.verdict{font-size:21px}}
