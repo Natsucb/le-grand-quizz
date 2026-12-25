@@ -1238,7 +1238,7 @@ argent2|Dans quel fort américain dort une énorme réserve d'or ?|Fort Knox|Il 
 argent3|Quelle banque américaine a fait faillite en septembre 2008, en pleine crise ?|Lehman Brothers|Elle avait plus de 150 ans. Tout était parti de prêts immobiliers accordés à des gens qui ne pouvaient pas rembourser.
 argent3|Quel pays d'Afrique a imprimé un billet de cent mille milliards de dollars ?|Le Zimbabwe|En 2009. Il ne valait presque rien. Aujourd'hui, les collectionneurs l'achètent plus cher.
 argent3|Dans quelle ville de Gironde fabrique-t-on les pièces de monnaie françaises ?|Pessac|L'usine de la Monnaie de Paris y est installée depuis 1973. Elle frappe aussi des pièces pour d'autres pays.
-argent3|Quel investisseur américain est surnommé « l'oracle d'Omaha » ?|Warren Buffett|Milliardaire, il a gardé la maison qu'il avait achetée en 1958.
+argent3|Quel investisseur américain était surnommé « l'oracle d'Omaha » ?|Warren Buffett|Milliardaire, il a gardé toute sa vie la maison qu'il avait achetée en 1958.
 argent3|Quel ministre de Louis XIV a remis de l'ordre dans les caisses du royaume ?|Colbert|Il a pris la place de Fouquet, arrêté pour avoir vécu un peu trop richement au goût du roi.
 argent3|Quel Bangladais a eu le prix Nobel de la paix en 2006 pour ses tout petits prêts aux pauvres ?|Muhammad Yunus|C'est le microcrédit. Ses premiers prêts : 27 dollars, sortis de sa poche, pour 42 personnes.
 maths1|Combien font 9 fois 9 ?|81|Dans la table de 9, les chiffres du résultat font toujours 9 quand on les additionne : 8 + 1.
@@ -1282,7 +1282,7 @@ droit2|Comment appelle-t-on un crime dont la justice ne peut plus s'occuper parc
 droit2|Quel écrivain a publié « J'accuse » en une de L'Aurore ?|Émile Zola|En janvier 1898. Condamné pour ça, il a dû partir se cacher à Londres.
 droit2|Quel bracelet permet de purger sa peine à la maison ?|Le bracelet électronique|Il se porte à la cheville. S'il s'éloigne trop du boîtier, une alarme sonne.
 droit2|Comment appelle-t-on l'accord signé devant notaire avant un mariage pour séparer les biens ?|Un contrat de mariage|Sans contrat, ce qu'on gagne pendant le mariage est à moitié à l'autre.
-droit3|Quel célèbre recueil de lois a été gravé sur une pierre noire à Babylone ?|Le Code d'Hammurabi|Il a plus de 3 700 ans. On peut le voir au Louvre.
+droit3|Quel célèbre recueil de lois de Babylone a été gravé sur une pierre noire ?|Le Code d'Hammurabi|Il a plus de 3 700 ans. On peut le voir au Louvre.
 droit3|Quelle loi exigeait « œil pour œil, dent pour dent » ?|La loi du talion|Au départ, elle servait à limiter la vengeance : un œil, mais pas plus.
 droit3|Dans quelle ville allemande a-t-on jugé les chefs nazis après la guerre ?|Nuremberg|En 1945 et 1946. C'est là qu'on a jugé pour la première fois des crimes contre l'humanité.
 droit3|Quelle expression latine désigne le droit, pour un détenu, d'être présenté à un juge ?|Habeas corpus|« Que tu aies le corps ». Une loi anglaise de 1679 en a fait une protection contre l'arbitraire.
@@ -1333,7 +1333,7 @@ rap3|Quel rappeur est surnommé « le Black Jacques Brel » ?|Oxmo Puccino|C'est
 rap3|Quel collectif du Val-de-Marne réunissait Rohff, Kery James et le 113 ?|La Mafia K'1 Fry|« K'1 Fry », c'est « africain » en verlan, à peu près.
 rap3|Quel rappeur du groupe Ideal J a chanté « Banlieusards » ?|Kery James|Il en a aussi fait un film pour Netflix, autour d'un concours d'éloquence.
 rap3|Quel rappeur du Havre a chanté « Alger pleure » ?|Médine|Il aime les textes sur l'histoire. Le Havre revient souvent dans ses chansons.
-rap3|Quel groupe avait pour rappeurs les frères Lino et Calbo ?|Ärsenik|Leur survêtement Lacoste a marqué les années 90. La marque, elle, n'avait rien demandé.
+rap3|Quel groupe avait pour rappeurs les frères Lino et Calbo ?|Ärsenik|Leur survêtement Lacoste a marqué les années 90. Au départ, la marque n'avait rien demandé.
 rap3|Quel film de 1995 de Mathieu Kassovitz a eu un album de rap inspiré de son histoire ?|La Haine|Le disque s'appelait « La Haine, musiques inspirées du film ».
 rap3|Quel rappeur du Ministère A.M.E.R. a chanté « Mon papa à moi est un gangster » ?|Stomy Bugsy|Il est devenu acteur ensuite. Passi et Doc Gynéco viennent du même coin, Sarcelles.
 relig1|Comment appelle-t-on le lieu de culte des musulmans ?|La mosquée|On enlève ses chaussures à l'entrée.
@@ -1449,7 +1449,7 @@ maison3|Quel style de vie danois invite à se blottir sous un plaid avec des bou
 maison3|Quel art chinois place les meubles pour que l'énergie circule ?|Le feng shui|Les mots veulent dire « vent » et « eau ».
 maison3|Quel tissu imprimé de scènes en une seule couleur porte le nom d'une ville près de Versailles ?|La toile de Jouy|Jouy-en-Josas. La manufacture d'Oberkampf a même reçu Napoléon.
 maison3|Quelle école allemande d'art et de design a été fondée en 1919 à Weimar ?|Le Bauhaus|Les nazis l'ont fait fermer. Nos chaises en tube d'acier viennent de là.
-maison3|Quel gaz mortel, sans odeur, peut sortir d'un chauffage mal réglé ?|Le monoxyde de carbone|Il fait des dizaines de morts par an en France. Un petit détecteur suffit à se protéger.
+maison3|Quel gaz mortel, sans odeur, peut sortir d'un chauffage mal réglé ?|Le monoxyde de carbone|Il fait une centaine de morts par an en France. Un petit détecteur suffit à se protéger.
 etr1|Comment dit-on « au revoir » en anglais ?|Goodbye|C'est la contraction de « God be with ye », Dieu soit avec vous.
 etr1|Que veut dire « Ich liebe dich » ?|Je t'aime|En allemand. Ça claque un peu, mais l'intention y est.
 etr1|Comment dit-on « rouge » en anglais ?|Red|Pour les cheveux roux aussi, on dit « redhead », tête rouge.
@@ -1534,7 +1534,7 @@ mer2|Comment appelle-t-on l'avant d'un bateau ?|La proue|L'arrière, c'est la po
 mer2|Comment s'appelle la cuisine sur un bateau ?|La cambuse (la coquerie)|La cambuse, c'est plutôt la réserve de nourriture. La coquerie, c'est la cuisine.
 mer2|Quelle maladie frappait les marins privés de fruits et de légumes frais ?|Le scorbut|Les Anglais ont fini par embarquer du citron. D'où leur surnom : les « Limeys », à cause du citron vert.
 mer2|Quel cap, tout au sud de l'Amérique, est redouté des marins ?|Le cap Horn|Les marins qui l'avaient passé pouvaient porter un anneau à l'oreille, dit-on.
-mer2|Quel est le plus grand port de commerce français ?|Marseille (Marseille-Fos)|Le Havre est premier pour les conteneurs.
+mer2|Quel est le plus grand port français de la Méditerranée ?|Marseille (Marseille-Fos)|En France, il se dispute la première place avec Le Havre, qui additionne ses chiffres avec ceux de Rouen et de Paris.
 mer2|Quel corsaire de Saint-Malo faisait trembler les Anglais sous Napoléon ?|Surcouf|Un corsaire avait l'autorisation du roi ou de l'empereur. Un pirate travaillait pour lui-même.
 mer2|Quel numéro appelle-t-on en France depuis la côte pour un secours en mer ?|Le 196|À bord, on utilise plutôt la radio, sur le canal 16.
 mer2|Quel mot dit-on trois fois à la radio quand un bateau est en danger de mort ?|Mayday|Ça vient du français « m'aider ».
@@ -1558,7 +1558,7 @@ food2|Quel ingrédient fait lever le pain ?|La levure (ou le levain)|Un champign
 food2|Quelle échelle mesure la force des piments ?|L'échelle de Scoville|Le poivron est à zéro. Le Carolina Reaper dépasse le million et demi.
 food3|Quel grand cuisinier a créé la pêche Melba ?|Auguste Escoffier|Pour une cantatrice australienne, Nellie Melba, dans un hôtel de Londres.
 food3|Quel condiment de Modène vieillit en tonneaux ?|Le vinaigre balsamique|Le vrai, le « traditionnel », attend au moins douze ans.
-food3|Quel poisson fumé devient un haddock ?|L'églefin|Le capitaine de Tintin doit son nom à ce poisson : la femme d'Hergé en préparait.
+food3|Quel poisson fumé devient un haddock ?|L'églefin|On raconte que le capitaine de Tintin doit son nom à ce poisson, servi un soir par la femme d'Hergé.
 food3|Quel est l'autre nom du chou-fleur vert en forme de fractale ?|Le chou romanesco|Chaque petite pointe ressemble au chou entier, en miniature.
 food2|Quelle émission oppose des cuisiniers professionnels sur M6 ?|Top Chef|L'émission a commencé en 2010.
 food2|Quel plat hongrois de viande est relevé au paprika ?|Le goulasch|Au départ, c'était la soupe des gardiens de troupeaux.

@@ -261,7 +261,7 @@ relig|Jésus est cité dans le Coran.|V|Sous le nom d'Issa. Les musulmans le con
 relig|Le gros Bouddha rieur des restaurants chinois est le vrai Bouddha.|F|C'est Budai, un moine chinois du 10e siècle, toujours de bonne humeur.
 pol|Le président de la République française est aussi prince d'Andorre.|V|Il est coprince, avec un évêque espagnol. Un vieux partage du Moyen Âge.
 pol|En France, voter est obligatoire.|F|En Belgique, oui. Au Luxembourg aussi. Chez nous, on peut rester couché.
-mode|Les talons hauts ont d'abord été portés par des hommes.|V|Des cavaliers perses, pour tenir dans l'étrier. Louis XIV en portait aussi, avec la semelle rouge.
+mode|Les talons hauts ont d'abord été portés par des hommes.|V|Des cavaliers perses, pour tenir dans l'étrier. Louis XIV en portait aussi, et les siens étaient rouges.
 mode|Le jean a été inventé pour les cow-boys d'Hollywood.|F|Pour des ouvriers et des mineurs. Le brevet des rivets date de 1873.
 mode|Au début du 20e siècle, le rose était parfois conseillé aux garçons.|V|On le voyait comme un petit rouge, la couleur de la force.
 boire|Le vin blanc peut être fait avec du raisin noir.|V|La couleur est dans la peau. Le blanc de noirs, en Champagne, est fait comme ça.
