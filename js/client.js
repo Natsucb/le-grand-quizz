@@ -1,6 +1,6 @@
 // Écrans des équipes (téléphone, tablette) et écran TV.
-import { h, ico, logo, decor, COULEURS, teinte, scene, resultats, bandeauParole, badgeMode, minuteur, battre, podium, classement, confettis, garderEveille, mel, pl, liste, devoilement, icoTheme, leverTitre } from './ui.js';
-import { creerClient } from './net.js'; import * as son from './audio.js'; import qrcode from '../vendor/qrcode.mjs';
+import { h, ico, logo, decor, COULEURS, teinte, scene, resultats, bandeauParole, badgeMode, minuteur, battre, podium, classement, confettis, garderEveille, mel, pl, devoilement, victoire, humeur, deEq, icoTheme, leverTitre } from './ui.js';
+import { mascotte, MASCOTTES, LISTE_MASCOTTES } from './mascottes.js'; import { creerPlateau } from './plateau.js'; import { creerClient } from './net.js'; import * as son from './audio.js'; import qrcode from '../vendor/qrcode.mjs';
 const app = document.getElementById('app');
 const AMPOULES = Array.from({ length: 18 }, (_, i) => { const a = i / 9 * Math.PI; return `<circle class="amp" style="--i:${i}" cx="${(200 + 165 * Math.cos(a)).toFixed(1)}" cy="${(262 + 72 * Math.sin(a)).toFixed(1)}" r="7"/>`; }).join('');
 const champignon = mot => `<svg viewBox="0 50 400 350" aria-hidden="true"><ellipse cx="200" cy="345" rx="196" ry="50" opacity=".22"/><path d="M14 262v52a186 84 0 0 0 372 0v-52z" fill="var(--socleo)"/><ellipse cx="200" cy="262" rx="186" ry="84" fill="var(--socle)"/><ellipse cx="200" cy="260" rx="146" ry="62" fill="#16103A"/>${AMPOULES}<clipPath id="fente"><path d="M0-80H400V258H336A136 57 0 0 1 64 258H0z"/></clipPath><g clip-path="url(#fente)"><g class="champ"><path d="M72 170v110a128 54 0 0 0 256 0v-110z" fill="var(--capo)"/><path d="M72 170C72 62 328 62 328 170A128 54 0 0 1 72 170z" fill="var(--cap)"/><path d="M104 138C118 104 160 94 196 93" stroke="var(--capl)" stroke-width="13" stroke-linecap="round" fill="none"/><text x="200" y="190">${mot}</text></g></g></svg>`;
@@ -12,6 +12,7 @@ function impact(x, y, zone) {
   zone.animate([[0, 0], [-3, 5], [3, -2], [-1, 1], [0, 0]].map(([a, b]) => ({ transform: `translate(${a}px,${b}px)` })), 300);
 }
 const vibre = m => { try { navigator.vibrate?.(m); } catch {} };
+const hasard = l => l[Math.floor(Math.random() * l.length)];
 const lireId = () => { let c; try { c = localStorage.getItem('lgq-id'); if (!c) { c = Math.random().toString(36).slice(2, 12); localStorage.setItem('lgq-id', c); } } catch { c = Math.random().toString(36).slice(2, 12); } return c; };
 const lirePrenom = () => { try { return localStorage.getItem('lgq-prenom') || ''; } catch { return ''; } };
 const theme = c => { document.body.dataset.sc = c; document.body.style.cssText = teinte(c).replace('--eq:', '--sc:').replace('--eqt:', '--sct:'); };
@@ -27,7 +28,8 @@ export function ouvrirEquipe(code) {
   function recu(m) {
     if (m.t === 'plein') return mel('Cette équipe a déjà dix téléphones');
     if (m.t !== 'vue' || (V && m.seq < V.seq)) return; const avant = V; V = m;
-    const e = moi(), s = V.sc;
+    const e = moi(), s = V.sc, a = avant?.eq.find(x => x.id === V.moi);
+    if (e && a && V.phase === 'jeu' && avant.phase === 'jeu') { const p = e.s != null && a.s != null ? e.s - a.s : s.res?.length && !avant.sc?.res?.length ? s.res.filter(r => r.id === e.id).reduce((n, r) => n + r.p, 0) : 0; if (p) setTimeout(() => envol(p), 30); }
     if (s?.in?.k === 'buzz' && s.main === V.moi && avant?.sc?.main !== V.moi) vibre([80, 40, 160]);
     if (s?.in?.k === 'bilan' && avant?.sc?.in?.k !== 'bilan') vibre(s.in.juste ? [40, 30, 40] : 250);
     if (V.phase === 'final' && avant && avant.phase !== 'final' && e && classement(V.eq).find(x => x.id === e.id).rang === 1) confettis();
@@ -46,10 +48,11 @@ export function ouvrirEquipe(code) {
   function formulaire() {
     if (!moi() && V.eq.length && choixEq !== 'neuve') return accueilEquipe();
     const e = moi(), pris = V.eq.filter(x => x.id !== V.moi).map(x => x.c), libres = Object.keys(COULEURS).filter(c => !pris.includes(c));
-    forme = forme || { n: e?.n || '', c: e?.c || libres[0], b: e?.b || Object.keys(son.BUZZERS)[Math.floor(Math.random() * 8)] }; if (pris.includes(forme.c)) forme.c = libres[0] || forme.c; theme(forme.c);
+    forme = forme || { n: e?.n || '', c: e?.c || libres[0], m: e?.m || hasard(LISTE_MASCOTTES.filter(m => !V.eq.some(x => x.m === m))), b: e?.b || Object.keys(son.BUZZERS)[Math.floor(Math.random() * 8)] }; if (pris.includes(forme.c)) forme.c = libres[0] || forme.c; const prises = V.eq.filter(x => x.id !== V.moi).map(x => x.m); if (prises.includes(forme.m)) forme.m = hasard(LISTE_MASCOTTES.filter(m => !prises.includes(m))); theme(forme.c);
     if (!e && V.eq.length >= 8) return `<main class="tel centre"><h1>Déjà huit équipes</h1><p>C’est le maximum, mais vous pouvez en rejoindre une.</p><button class="b go enorme" data-vers="liste">Rejoindre une équipe</button></main>`;
     return `<main class="tel forme">${logo('petit')}<form data-f="moi"><label for="nom">Nom de l’équipe</label><input id="nom" name="n" maxlength="18" value="${h(forme.n)}" placeholder="Les Incollables" autocomplete="off" required>
     <fieldset><legend>Couleur</legend><div class="couleurs">${Object.entries(COULEURS).map(([k, c]) => `<button type="button" data-c="${k}" style="${teinte(k)}" class="${forme.c === k ? 'on' : ''}" ${pris.includes(k) ? 'disabled' : ''} aria-label="${c[0]}" aria-pressed="${forme.c === k}"></button>`).join('')}</div></fieldset>
+    <fieldset><legend>Mascotte</legend><div class="mascs">${LISTE_MASCOTTES.map(k => `<button type="button" data-m="${k}" class="${forme.m === k ? 'on' : ''}" ${prises.includes(k) ? 'disabled' : ''} aria-label="${MASCOTTES[k].n}" aria-pressed="${forme.m === k}">${mascotte(k, forme.m === k ? 'joie' : 'calme')}</button>`).join('')}</div></fieldset>
     <fieldset><legend>Son du buzzer</legend><div class="choixps">${Object.entries(son.BUZZERS).map(([k, n]) => `<button type="button" data-b="${k}" class="choixp ${forme.b === k ? 'on' : ''}" aria-pressed="${forme.b === k}">${n}</button>`).join('')}</div></fieldset>
     <button class="b go enorme">${ico('ok')}<span>${e ? 'Enregistrer' : 'Rejoindre la partie'}</span></button></form>
     ${!e && V.eq.length ? '<button class="b" data-vers="">Retour</button>' : ''}</main>`;
@@ -72,14 +75,19 @@ export function ouvrirEquipe(code) {
     if (!V) { theme('bleu'); c = `<main class="tel centre">${logo()}<p class="patience">Connexion à la partie ${h(code)}…</p><a class="lien" href="${location.pathname}">Changer de code</a></main>`; app.innerHTML = c; return; }
     if (!e || edition) { app.innerHTML = bandeau(net) + formulaire(); return; }
     theme(e.c); const tete = `<header class="eq-tete"><b>${h(e.n)}</b><strong class="eq-score">${e.s ?? '?'}</strong></header>${principalAbsent() ? `<button class="relais" data-r="${e.id}">${ico('tel')}<span>Téléphone principal absent. Répondre depuis celui-ci ?</span></button>` : ''}`;
-    if (V.phase === 'salon') c = `<main class="tel centre"><h1>${V.prin ? 'Vous êtes inscrits !' : 'Buzzer prêt !'}</h1><p>${V.prin ? 'Posez ce téléphone au milieu de l’équipe : il sert de buzzer. Le maître du jeu lit les questions, vous répondez à voix haute.' : 'Votre téléphone sert de buzzer. Le maître du jeu lit les questions, vous répondez à voix haute.'}</p><p><b>Essayez votre buzzer :</b></p><button class="buzzer" data-essai aria-label="Tester le buzzer">${champignon('Buzz')}</button>${V.prin ? `<button class="b" data-edit>${ico('edit')}<span>Modifier l’équipe</span></button>` : `<button class="b" data-quitter>${ico('undo')}<span>Changer d’équipe</span></button>`}</main>`;
+    if (V.phase === 'salon') c = `<main class="tel centre inscrit"><div class="ma-masc">${mascotte(e.m, 'joie')}</div><h1>${V.prin ? 'Vous êtes inscrits !' : 'Buzzer prêt !'}</h1><p>${V.prin ? 'Posez ce téléphone au milieu de l’équipe : il sert de buzzer. Le maître du jeu lit les questions, vous répondez à voix haute.' : 'Votre téléphone sert de buzzer. Le maître du jeu lit les questions, vous répondez à voix haute.'}</p><p><b>Essayez votre buzzer :</b></p><button class="buzzer" data-essai aria-label="Tester le buzzer">${champignon('Buzz')}</button>${V.prin ? `<button class="b" data-edit>${ico('edit')}<span>Modifier l’équipe</span></button>` : `<button class="b" data-quitter>${ico('undo')}<span>Changer d’équipe</span></button>`}</main>`;
     if (V.phase === 'intro') c = `<main class="tel intro" style="${teinte(V.ep.coul)}"><p class="etiq">Épreuve ${V.ep.no} sur ${V.ep.sur}</p><span class="grosse-ico">${ico(V.ep.k)}</span><h1>${h(V.ep.nom)}</h1>${badgeMode(V.ep.mode)}<ul class="regles">${V.ep.regle.map(r => `<li>${r}</li>`).join('')}</ul></main>`;
-    if (V.phase === 'jeu') { const s = V.sc, seul = ['carte', 'dessin', 'bac'].includes(s.in?.k); c = `<main class="tel jeu ${s.in ? 'k-' + s.in.k : ''}">${minuteur(V.chrono)}${seul ? '' : scene(s, V.prin || s.in?.k !== 'attente' ? 'equipe' : 'buzzer', V.eq)}${s.in ? saisie(s.in) : ''}${resultats(s.res, V.eq)}</main>`; }
-    if (V.phase === 'scores' && V.voile) c = `<main class="tel centre"><h1>Scores cachés !</h1><p class="patience">${V.suiv ? 'Tout peut encore changer. On les dévoile après la dernière épreuve.' : 'La partie est finie. Le maître du jeu va les dévoiler.'}</p>${V.suiv ? `<p class="patience">Dernière épreuve : ${h(V.suiv)}</p>` : ''}</main>`;
+    if (V.phase === 'jeu') { const s = V.sc, seul = ['carte', 'dessin', 'bac'].includes(s.in?.k); const seule = s.in?.k === 'attente' && !s.gril && !s.ech; c = `<main class="tel jeu ${s.in ? 'k-' + s.in.k : ''}">${minuteur(V.chrono)}${seule ? `<div class="ma-masc">${mascotte(e.m, humeur(V, e.id))}</div>` : ''}${seul ? '' : scene(s, V.prin || s.in?.k !== 'attente' ? 'equipe' : 'buzzer', V.eq)}${s.in ? saisie(s.in) : ''}${resultats(s.res, V.eq)}</main>`; }
+    if (V.phase === 'scores' && V.voile) c = `<main class="tel centre"><div class="ma-masc">${mascotte(e.m, 'parle')}</div><h1>Scores cachés !</h1><p class="patience">${V.suiv ? 'Tout peut encore changer. On les dévoile après la dernière épreuve.' : 'La partie est finie. Le maître du jeu va les dévoiler.'}</p>${V.suiv ? `<p class="patience">Dernière épreuve : ${h(V.suiv)}</p>` : ''}</main>`;
     else if (V.phase === 'scores') { const r = classement(V.eq).find(x => x.id === e.id); c = `<main class="tel"><h1>${r.rang === 1 ? (V.eq.filter(x => x.s === e.s).length > 1 ? 'À égalité en tête !' : 'En tête !') : `${r.rang}e place`}</h1>${podium(V.eq, 'tel' + V.suiv)}${V.suiv ? `<p class="patience">Prochaine épreuve : ${h(V.suiv)}</p>` : ''}</main>`; }
     if (V.phase === 'suspense') { const r = V.sus.l.find(x => x.id === e.id); c = `<main class="tel">${r ? `<p class="ma-place">Vous finissez ${r.rang}e</p>` : ''}${devoilement(V.sus, 'tel', e.id)}</main>`; }
-    if (V.phase === 'final') { const r = classement(V.eq).find(x => x.id === e.id); c = `<main class="tel"><h1>${r.rang === 1 ? 'Victoire !' : `${r.rang}e place`}</h1>${podium(V.eq)}<p class="patience">Merci d’avoir joué au grand Quizz</p></main>`; }
+    if (V.phase === 'final') { const r = classement(V.eq).find(x => x.id === e.id); c = `<main class="tel"><div class="ma-masc">${mascotte(e.m, r.rang === 1 ? 'joie' : 'calme', r.rang === 1)}</div><h1>${r.rang === 1 ? 'Victoire !' : `${r.rang}e place`}</h1>${podium(V.eq)}<p class="patience">Merci d’avoir joué au grand Quizz</p></main>`; }
     app.innerHTML = bandeau(net) + tete + (V.phase === 'jeu' ? bandeauParole(V.par, V.eq, V.moi) : '') + c; const t = app.querySelector('canvas'); if (t) toile(t); battre(net.heureHote());
+  }
+  /** Les points gagnés ou perdus montent vers le score, en haut de l'écran. */
+  function envol(p) {
+    const x = app.querySelector('.eq-score'); if (!x || matchMedia('(prefers-reduced-motion:reduce)').matches) return; const b = x.getBoundingClientRect(), d = document.createElement('div'); d.className = 'vol' + (p < 0 ? ' perte' : ''); d.style.cssText = '--eq:#fff;--eqt:#16103A'; d.textContent = p > 0 ? '+' + p : '−' + -p; document.body.append(d);
+    const r = d.getBoundingClientRect(); d.animate([{ transform: 'scale(.2)', opacity: 0 }, { transform: 'scale(1.1)', opacity: 1, offset: .25 }, { transform: 'scale(1)', opacity: 1, offset: .55, easing: 'cubic-bezier(.6,0,.9,.5)' }, { transform: `translate(${b.x + b.width / 2 - r.x - r.width / 2}px,${b.y + b.height / 2 - r.y - r.height / 2}px) scale(.25)`, opacity: .9 }], { duration: 1050 }).finished.catch(() => {}).then(() => { d.remove(); app.querySelector('.eq-score')?.animate([{ transform: 'scale(1)' }, { transform: 'scale(1.7)' }, { transform: 'scale(1)' }], 380); });
   }
   function toile(c) {
     const r = c.getBoundingClientRect(), d = devicePixelRatio || 1; c.width = r.width * d; c.height = r.height * d; const x = c.getContext('2d'); x.scale(d, d); x.lineWidth = 6; x.lineCap = x.lineJoin = 'round'; let p = null;
@@ -99,7 +107,7 @@ export function ouvrirEquipe(code) {
   app.addEventListener('click', ev => {
     const b = ev.target.closest('button'); if (!b || b.disabled) return; const d = b.dataset;
     if (d.vers !== undefined) { choixEq = d.vers || null; rendre(); } else if (d.quitter !== undefined) { choixEq = 'liste'; net.envoyer({ t: 'quitter' }); }
-    else if (d.c) { forme.n = app.querySelector('#nom').value; forme.c = d.c; rendre(); } else if (d.b) { forme.n = app.querySelector('#nom').value; forme.b = d.b; son.jouer('buzz-' + d.b); rendre(); }
+    else if (d.c) { forme.n = app.querySelector('#nom').value; forme.c = d.c; rendre(); } else if (d.m) { forme.n = app.querySelector('#nom').value; forme.m = d.m; rendre(); } else if (d.b) { forme.n = app.querySelector('#nom').value; forme.b = d.b; son.jouer('buzz-' + d.b); rendre(); }
     else if (d.r) { net.envoyer({ t: 'rejoindre', reprend: d.r, p: prenom }); } else if (d.edit !== undefined) { edition = true; forme = null; rendre(); }
     else if (d.e) { encre = d.e; app.querySelectorAll('[data-e]').forEach(x => x.classList.toggle('on', x.dataset.e === encre)); } else if (d.gomme !== undefined) { const c = app.querySelector('canvas'); c.getContext('2d').clearRect(0, 0, c.width, c.height); }
     else if (d.j) { vibre(30); jeu({ k: d.j, v: d.s || +d.v || 0, c: d.n != null ? +d.n : undefined }); }
@@ -108,7 +116,7 @@ export function ouvrirEquipe(code) {
   app.addEventListener('input', ev => { const n = ev.target.name; if (!n) return; if (n === 'v') brouillon.nombre = ev.target.value; if (/^b\d$/.test(n)) { brouillon[n] = ev.target.value; clearTimeout(attente); attente = setTimeout(() => copie(false), 250); } if (n === 'n' && forme) forme.n = ev.target.value; });
   app.addEventListener('submit', ev => {
     ev.preventDefault(); const f = ev.target.dataset.f;
-    if (f === 'moi') { son.debloquer(); net.envoyer({ t: 'rejoindre', n: ev.target.n.value, c: forme.c, b: forme.b }); edition = false; sig = ''; }
+    if (f === 'moi') { son.debloquer(); net.envoyer({ t: 'rejoindre', n: ev.target.n.value, c: forme.c, b: forme.b, m: forme.m }); edition = false; sig = ''; }
     if (f === 'rejoindre') { son.debloquer(); prenom = ev.target.p.value.trim(); try { localStorage.setItem('lgq-prenom', prenom); } catch {} net.envoyer({ t: 'rejoindre', reprend: choixEq, p: prenom }); sig = ''; }
     if (f === 'nombre') { const v = parseFloat(ev.target.v.value.replace(/[\s\u202f]/g, '').replace(',', '.')); if (Number.isFinite(v)) jeu({ k: 'nombre', v }); else mel('Entrez un nombre'); }
     if (f === 'bac') { clearTimeout(attente); copie(true); }
@@ -118,27 +126,28 @@ export function ouvrirEquipe(code) {
 
 /* ================= TV ================= */
 export function ouvrirTv(code) {
-  const cid = 'tv' + Math.random().toString(36).slice(2, 10); let V = null, sig = '', url = null; garderEveille(); son.debloquer();
+  const cid = 'tv' + Math.random().toString(36).slice(2, 10); let V = null, sig = '', url = null; const plateau = creerPlateau(); garderEveille(); son.debloquer();
   const net = creerClient(code, cid, { etat: on => { const c = app.querySelector('.coupure'); if (c) c.hidden = on; if (on) net.envoyer({ t: 'salut', r: 'tv' }); }, message(m) {
-    if (m.t === 'son') return son.jouer(m.n); if (m.t === 'fond') return son.musique(m.n);
+    if (m.t === 'coucou') return plateau.coucou(m.id); if (m.t === 'son') return son.jouer(m.n); if (m.t === 'fond') return son.musique(m.n);
     if (m.t === 'extrait') { url = m.url; const p = son.extrait(m.cmd, m.url); p && p.catch && p.catch(e => { if (e.name === 'NotAllowedError') mel('Cliquez sur cet écran pour activer le son'); else if (e.name !== 'AbortError') net.envoyer({ t: 'panne' }); }); return; }
-    if (m.t !== 'vue' || (V && m.seq < V.seq)) return; const av = V; V = m; if (V.phase !== 'intro') { son.finJingle(); leverTitre(null); } son.preparer(V.pre); if (V.phase === 'final' && av && av.phase !== 'final') confettis();
-    const n = JSON.stringify({ ...V, seq: 0, chrono: 0, eq: V.eq.map(e => ({ ...e, s: V.phase === 'jeu' ? 0 : e.s })) }); if (n !== sig) { sig = n; rendre(); } else { const t = app.querySelector('.minuteur'); if (!!t !== !!V.chrono) rendre(); else if (t) t.dataset.fin = V.chrono.fin; const s = app.querySelector('.tv-scores'); if (s) s.outerHTML = scores(); }
+    if (m.t !== 'vue' || (V && m.seq < V.seq)) return; const av = V; V = m; if (V.phase !== 'intro') { son.finJingle(); leverTitre(null); } son.preparer(V.pre); if (V.phase === 'final' && av && av.phase !== 'final') confettis(); plateau.montrer(V, av, visuel());
+    const n = JSON.stringify({ ...V, seq: 0, chrono: 0, eq: V.eq.map(e => ({ ...e, s: V.phase === 'jeu' ? 0 : e.s })) }); if (n !== sig) { sig = n; rendre(); } else { const t = app.querySelector('.minuteur'); if (!!t !== !!V.chrono) rendre(); else if (t) t.dataset.fin = V.chrono.fin; }
   } });
   document.addEventListener('pointerdown', () => son.debloquer());
   const charge = {}; const precharger = u => { if (u && !charge[u]) { const i = charge[u] = new Image(); i.referrerPolicy = 'no-referrer'; i.src = u; } };
-  const scores = () => { const a = V.sc?.main || V.sc?.tour; return `<ul class="tv-scores">${V.eq.map(e => `<li style="${teinte(e.c)}" class="${a === e.id ? 'actif' : ''}"><b>${h(e.n)}</b><strong>${e.s ?? '?'}</strong></li>`).join('')}</ul>`; };
+  // Quelque chose à regarder à l'écran : le plateau se fait petit et rien ne doit cacher l'image.
+  const visuel = () => { const x = V?.phase === 'jeu' && V.sc; return !!x && !!(x.img || x.emo || x.mot || x.gril || x.disque || x.ech || x.res?.length > 2); };
   function rendre() {
-    document.body.className = 'tv'; let c = '';
-    if (!V) { theme('bleu'); app.innerHTML = `<main class="tv-centre">${decor()}${logo()}<p>Connexion à la partie ${h(code)}…</p><a class="lien" href="${location.pathname}">Changer de code</a></main>`; return; }
-    theme(V.ep ? V.ep.coul : 'bleu');
-    if (V.phase === 'salon') { const q = qrcode(0, 'M'); q.addData(`${location.origin}${location.pathname}?c=${V.code}`); q.make(); c = `<main class="tv-salon">${decor()}<div>${logo()}<ul class="tv-eqs">${V.eq.map(e => `<li style="${teinte(e.c)}">${h(e.n)}</li>`).join('')}</ul></div><div class="tv-invite"><div class="qr">${q.createSvgTag({ cellSize: 4, margin: 0, scalable: true })}</div><p>Scannez pour jouer, ou ouvrez<br>${h((location.host + location.pathname).replace(/\/$/, ''))}</p><p class="code">${V.code}</p></div></main>`; }
-    if (V.phase === 'intro') c = `<main class="intro">${decor()}<p class="etiq">Épreuve ${V.ep.no} sur ${V.ep.sur}</p><span class="grosse-ico">${ico(V.ep.k)}</span><h1>${h(V.ep.nom)}</h1>${badgeMode(V.ep.mode)}<ul class="regles">${V.ep.regle.map(r => `<li>${r}</li>`).join('')}</ul></main>${leverTitre(V.ep)}`;
-    if (V.phase === 'jeu') { precharger(V.sc.pre); const g = V.sc.main && V.eq.find(e => e.id === V.sc.main); c = `<main class="tv-jeu">${decor()}<header><span>${ico(V.ep.k)}${h(V.ep.nom)}</span></header>${bandeauParole(V.par, V.eq)}<section class="tv-scene ${V.sc.res?.length ? 'rev' : ''}">${V.sc.th ? `<span class="fond-th">${ico(icoTheme(V.sc.th))}</span>` : ''}${scene(V.sc, 'tv', V.eq)}${resultats(V.sc.res, V.eq)}</section>${minuteur(V.chrono)}${g ? `<div class="main-a" style="${teinte(g.c)}">${ico('buzz')}<span>${h(g.n)}${V.qui ? ` <small>${h(V.qui)}</small>` : ''}</span></div>` : ''}${scores()}</main>`; }
-    if (V.phase === 'suspense') c = `<main class="tv-podium">${decor()}${devoilement(V.sus, 'tv')}</main>`;
-    if (V.phase === 'scores' && V.voile) c = `<main class="tv-podium">${decor()}<h1>Scores cachés !</h1><p class="suivante">${V.suiv ? 'Tout peut encore changer. On les dévoile après la dernière épreuve.' : 'La partie est finie. Le maître du jeu va les dévoiler.'}</p>${V.suiv ? `<p class="suivante">Dernière épreuve : <b>${h(V.suiv)}</b></p>` : ''}</main>`;
-    else if (V.phase === 'scores') c = `<main class="tv-podium">${decor()}<h1>Classement</h1>${podium(V.eq, 'tv' + V.suiv)}${V.suiv ? `<p class="suivante">Prochaine épreuve : <b>${h(V.suiv)}</b></p>` : ''}</main>`;
-    if (V.phase === 'final') { const w = classement(V.eq).filter(e => e.rang === 1); if (w[0]) theme(w[0].c); c = `<main class="tv-podium final">${decor()}<p class="sous">${w.length > 1 ? 'Égalité au sommet' : 'Victoire de'}</p><h1>${liste(w.map(e => h(e.n)))}</h1>${podium(V.eq)}</main>`; }
+    document.body.classList.add('tv'); document.body.classList.remove('accueil'); let c = '';
+    if (!V) { theme('bleu'); app.innerHTML = `<main class="tv-centre">${logo()}<p>Connexion à la partie ${h(code)}…</p><a class="lien" href="${location.pathname}">Changer de code</a></main>`; return; }
+    theme(V.ep ? V.ep.coul : V.phase === 'salon' ? 'bleu' : 'nuit');
+    if (V.phase === 'salon') { const q = qrcode(0, 'M'); q.addData(`${location.origin}${location.pathname}?c=${V.code}`); q.make(); c = `<main class="tv-salon"><div>${logo()}<p class="tv-attente">${V.eq.length ? (V.eq.length > 1 ? `${V.eq.length} équipes sont prêtes. Essayez vos buzzers !` : 'Une équipe est là. Qui ose la défier ?') : 'On attend les équipes…'}</p></div><div class="tv-invite"><div class="qr">${q.createSvgTag({ cellSize: 4, margin: 0, scalable: true })}</div><p>Scannez pour jouer, ou ouvrez<br>${h((location.host + location.pathname).replace(/\/$/, ''))}</p><p class="code">${V.code}</p></div></main>`; }
+    if (V.phase === 'intro') c = `<main class="intro"><p class="etiq">Épreuve ${V.ep.no} sur ${V.ep.sur}</p><span class="grosse-ico">${ico(V.ep.k)}</span><h1>${h(V.ep.nom)}</h1>${badgeMode(V.ep.mode)}<ul class="regles">${V.ep.regle.map(r => `<li>${r}</li>`).join('')}</ul></main>${leverTitre(V.ep)}`;
+    if (V.phase === 'jeu') { precharger(V.sc.pre); const g = V.sc.main && V.eq.find(e => e.id === V.sc.main); c = `<main class="tv-jeu ${g ? 'a-main' : ''} ${visuel() ? 'visuelle' : ''}"><header><span>${ico(V.ep.k)}${h(V.ep.nom)}</span></header>${bandeauParole(V.par, V.eq)}<section class="tv-scene ${V.sc.res?.length ? 'rev' : ''}">${V.sc.th ? `<span class="fond-th">${ico(icoTheme(V.sc.th))}</span>` : ''}${scene(V.sc, 'tv', V.eq)}${resultats(V.sc.res, V.eq)}</section>${minuteur(V.chrono)}${g ? `<div class="main-a" style="${teinte(g.c)}">${ico('buzz')}<span>${h(g.n)}${V.qui ? ` <small>${h(V.qui)}</small>` : ''}</span></div>` : ''}</main>`; }
+    if (V.phase === 'suspense') c = `<main class="tv-podium">${devoilement(V.sus, 'tv')}</main>`;
+    if (V.phase === 'scores' && V.voile) c = `<main class="tv-podium"><h1>Scores cachés !</h1><p class="suivante">${V.suiv ? 'Tout peut encore changer. On les dévoile après la dernière épreuve.' : 'La partie est finie. Le maître du jeu va les dévoiler.'}</p>${V.suiv ? `<p class="suivante">Dernière épreuve : <b>${h(V.suiv)}</b></p>` : ''}</main>`;
+    else if (V.phase === 'scores') c = `<main class="tv-podium"><h1>Classement</h1>${podium(V.eq, 'tv' + V.suiv)}${V.suiv ? `<p class="suivante">Prochaine épreuve : <b>${h(V.suiv)}</b></p>` : ''}</main>`;
+    if (V.phase === 'final') { const w = classement(V.eq).filter(e => e.rang === 1); c = `<main class="tv-podium final"><h1>${w.length > 1 ? 'Égalité au sommet !' : `Victoire ${h(deEq(w[0].n))} !`}</h1>${victoire(V.eq)}</main>`; }
     app.innerHTML = bandeau(net) + c; battre(net.heureHote());
   }
   son.lecteur.addEventListener('error', () => { if (url && son.lecteur.src === url) net.envoyer({ t: 'panne' }); });

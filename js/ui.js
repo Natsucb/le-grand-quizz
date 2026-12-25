@@ -1,13 +1,27 @@
-import { ico } from './icones.js'; import PAYS from '../data/pays.js';
+import { ico } from './icones.js'; import PAYS from '../data/pays.js'; import { mascotte } from './mascottes.js';
 export { ico };
 export const h = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 /** Texte affiché : apostrophe courbe, et jamais de guillemet ou de point d'interrogation seul en début de ligne. */
 export const typo = s => h(String(s ?? '').replace(/'/g, '’').replace(/« /g, '«\u00a0').replace(/ ([»?!:;%€])/g, '\u00a0$1'));
 export const COULEURS = { rouge: ['Rouge', '#E5342B', '#fff'], bleu: ['Bleu', '#2447F9', '#fff'], jaune: ['Jaune', '#FFC61A', '#16103A'], vert: ['Vert', '#0A8A5F', '#fff'], rose: ['Rose', '#FF7BB5', '#16103A'], orange: ['Orange', '#FF8A1F', '#16103A'], violet: ['Violet', '#7A3CF0', '#fff'], turquoise: ['Turquoise', '#22C3DD', '#16103A'] };
-export const teinte = c => { const x = COULEURS[c] || COULEURS.bleu; return `--eq:${x[1]};--eqt:${x[2]}`; };
+const NUIT = ['Nuit', '#2A1D6B', '#fff']; // fond du classement et de la fin : toutes les couleurs d'équipe s'y détachent
+export const teinte = c => { const x = c === 'nuit' ? NUIT : COULEURS[c] || COULEURS.bleu; return `--eq:${x[1]};--eqt:${x[2]}`; };
 export const pl = (n, un, des) => `${n} ${Math.abs(n) > 1 ? (des || un + 's') : un}`;
 /** « A », « A et B », « A, B et C ». */
 export const liste = l => l.length < 3 ? l.join(' et ') : `${l.slice(0, -1).join(', ')} et ${l[l.length - 1]}`;
+/** « aux Cornichons », « au Gang », « à Team Rocket » ; de : « des », « du », « de », « d’ ». */
+export const aEq = n => /^les /i.test(n) ? 'aux ' + n.slice(4) : /^le /i.test(n) ? 'au ' + n.slice(3) : 'à ' + n;
+export const deEq = n => /^les /i.test(n) ? 'des ' + n.slice(4) : /^le /i.test(n) ? 'du ' + n.slice(3) : /^[aeiouyàâéèêëîïôöùûü]/i.test(n) ? 'd’' + n : 'de ' + n;
+/** L'humeur de la mascotte d'une équipe, d'après ce que tout le monde voit à l'écran. */
+export function humeur(V, id) {
+  const s = V.sc; if (V.phase === 'jeu' && s) {
+    const r = s.res?.filter(x => x.id === id) || []; if (s.res?.length) return r.length ? r.reduce((n, x) => n + x.p, 0) > 0 ? 'joie' : 'triste' : 'calme';
+    if (s.main === id) return 'parle'; if ((V.hors || []).includes(id)) return 'triste'; if (s.tour === id && !s.main) return 'parle'; return 'calme';
+  }
+  return 'calme';
+}
+/** Au classement : le premier jubile, le dernier s'endort. */
+const rangHumeur = (e, l) => e.rang === 1 && e.s > 0 ? 'joie' : l.length > 2 && e.s === l[l.length - 1].s && e.rang > 2 ? 'dodo' : 'calme';
 export const pts = n => (n > 0 ? '+' : '') + n;
 export const logo = (c = '') => `<div class="logo ${c}" role="img" aria-label="Le grand Quizz"><span class="logo-h">Le grand</span><span class="logo-q"><svg viewBox="0 0 120 128" aria-hidden="true"><path d="M78 78l30 34" stroke="#FFC61A" stroke-width="24" stroke-linecap="round"/><circle cx="58" cy="58" r="56" fill="#FFC61A"/><circle cx="58" cy="58" r="37" fill="#16103A"/><circle cx="58" cy="61" r="28" fill="#A81E17"/><circle cx="58" cy="55" r="28" fill="#F0412E"/><path d="M42 47a19 19 0 0 1 17-11" stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none"/></svg><span>uizz</span></span></div>`;
 export const decor = () => `<svg class="decor" viewBox="0 0 800 800" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="46"><circle cx="400" cy="400" r="70"/><circle cx="400" cy="400" r="165"/><circle cx="400" cy="400" r="260"/><circle cx="400" cy="400" r="355"/></g></svg>`;
@@ -33,7 +47,8 @@ export function scene(s, role, eq) {
     o += `<figure class="visuel photo" style="--r:${r}"><div><img src="${h(s.img.url)}" alt="Image à deviner" referrerpolicy="no-referrer" decoding="sync" style="width:${p(1, l)};height:${p(1, t)};left:-${p(x, l)};top:-${p(y, t)}" onerror="if(this.src.includes('upload.wiki')&&this.src.includes('/thumb/'))this.src=this.src.replace('upload.wiki','thumb.wiki');else this.parentNode.classList.add('panne')"></div><figcaption>${h(s.img.cr || '')}</figcaption></figure>`;
   }
   else if (s.img) o += s.img.dr ? `<div class="visuel drapeau"><img src="img/drapeaux/${h(s.img.dr)}.svg" alt="Drapeau à deviner"></div>` : `<div class="visuel pays"><svg viewBox="0 0 300 300" role="img" aria-label="Silhouette de pays à deviner"><path d="${PAYS[s.img.pays]?.[1] || ''}"/></svg></div>`;
-  if (s.disque) o += `<div class="disque ${s.disque.on ? 'tourne' : ''} ${s.disque.cov ? 'pochette' : ''}">${s.disque.cov ? `<img src="${h(s.disque.cov)}" alt="" onerror="this.remove()">` : ''}<i></i></div>`;
+  if (s.disque && role === 'tv') o += `<div class="platine ${s.disque.on ? 'joue' : ''} ${s.disque.cov ? 'devoilee' : ''}"><div class="barres">${Array.from({ length: 40 }, (_, i) => `<i style="--a:${i * 9}deg;--t:${(.38 + (i * 7 % 11) / 22).toFixed(2)}s;--h:${(.45 + (i * 5 % 9) / 14).toFixed(2)}"></i>`).join('')}</div><div class="disque ${s.disque.on ? 'tourne' : ''}"><i></i></div>${s.disque.cov ? `<img src="${h(s.disque.cov)}" alt="" onerror="this.parentNode.classList.remove('devoilee');this.remove()">` : ''}</div>`;
+  else if (s.disque) o += `<div class="disque ${s.disque.on ? 'tourne' : ''} ${s.disque.cov ? 'pochette' : ''}">${s.disque.cov ? `<img src="${h(s.disque.cov)}" alt="" onerror="this.remove()">` : ''}<i></i></div>`;
   if (s.emo) o += `<div class="emo">${h(s.emo)}</div>`;
   if (s.mot) o += `<div class="lettres">${h(s.mot)}</div>`;
   if (s.big) o += `<div class="geant">${h(s.big)}</div>${s.info ? `<p class="info">${h(s.info)}</p>` : ''}`;
@@ -55,7 +70,7 @@ const PAROLE = { ecrit: ['tel', 'En silence, on écrit'], buzz: ['buzz', 'On buz
 export function bandeauParole(p, eq, moi) {
   if (!p) return ''; const e = p.id && eq.find(x => x.id === p.id); if (p.id && !e) return '';
   if (p.k === 'carton') return `<p class="parole carton" role="status">${ico('chut')}<span>Carton pour ${e.id === moi ? 'vous' : h(e.n)} : −1 point</span></p>`;
-  if (p.k === 'eq') return e.id === moi ? `<p class="parole toi">${ico('mega')}<span>Vous avez la parole</span></p>` : `<p class="parole">${ico('chut')}<span>Silence, la parole est à ${h(e.n)}</span></p>`;
+  if (p.k === 'eq') return e.id === moi ? `<p class="parole toi">${ico('mega')}<span>Vous avez la parole</span></p>` : `<p class="parole">${ico('chut')}<span>Silence, la parole est ${h(aEq(e.n))}</span></p>`;
   return `<p class="parole">${ico(PAROLE[p.k][0])}<span>${PAROLE[p.k][1]}</span></p>`;
 }
 export const resultats = (res, eq) => !res || !res.length ? '' : `<ul class="res">${res.map(r => { const e = eq.find(x => x.id === r.id); return e ? `<li style="${teinte(e.c)}"><b>${h(e.n)}</b><span>${h(r.txt)}</span><em class="${r.p > 0 ? 'plus' : r.p < 0 ? 'moins' : ''}">${pts(r.p)}</em></li>` : ''; }).join('')}</ul>`;
@@ -78,12 +93,17 @@ export function leverTitre(ep) {
 /** Classement en forme de course : chaque équipe part de son score d'avant l'épreuve (av) et gagne sa nouvelle place. */
 export const podium = (eq, lieu = '') => {
   const av = e => e.av ?? e.s, max = Math.max(1, ...eq.map(e => Math.max(e.s, av(e)))), l = n => Math.max(0, n / max * 100).toFixed(1), l1 = classement(eq), avant = classement(eq.map(e => ({ ...e, s: av(e) }))), course = !!lieu && eq.some(e => av(e) !== e.s), anime = course && encours('podium', lieu + eq.map(e => e.s).join());
-  return `<ol class="classement ${anime ? 'course' : ''}" style="--nb:${eq.length};--t:-${anime || 0}ms">${l1.map((e, i) => { const d = avant.findIndex(x => x.id === e.id) - i, g = e.s - av(e), saut = avant[i + d].rang - e.rang; return `<li style="${teinte(e.c)};--i:${i};--l:${l(e.s)};--l0:${l(av(e))};--d:${d}"><span class="rang">${e.rang === 1 && e.s > 0 ? ico('couronne') : e.rang}</span><div class="barre"><i></i><b>${h(e.n)}</b></div><strong>${e.s}</strong>${course ? `<em>${g ? pts(g) : ''}${saut > 0 ? ico('up') : saut < 0 ? ico('down') : ''}</em>` : ''}</li>`; }).join('')}</ol>`; };
+  return `<ol class="classement ${anime ? 'course' : ''}" style="--nb:${eq.length};--t:-${anime || 0}ms">${l1.map((e, i) => { const d = avant.findIndex(x => x.id === e.id) - i, g = e.s - av(e), saut = avant[i + d].rang - e.rang; return `<li style="${teinte(e.c)};--i:${i};--l:${l(e.s)};--l0:${l(av(e))};--d:${d}"><span class="rang">${e.rang === 1 && e.s > 0 ? ico('couronne') : e.rang}</span><span class="tete">${mascotte(e.m, rangHumeur(e, l1))}</span><div class="barre"><i></i><b>${h(e.n)}</b></div><strong>${e.s}</strong>${course ? `<em>${g ? pts(g) : ''}${saut > 0 ? ico('up') : saut < 0 ? ico('down') : ''}</em>` : ''}</li>`; }).join('')}</ol>`; };
+/** L'image de la victoire : les mascottes sur le podium, à prendre en photo. */
+export function victoire(eq) {
+  const l = classement(eq), haut = l.filter(e => e.rang <= 3).slice(0, 5), reste = l.slice(haut.length), p = []; haut.forEach((e, i) => i % 2 ? p.unshift(e) : p.push(e));
+  return `<div class="victoire"><ol class="marches">${p.map(e => `<li class="m${e.rang}" style="${teinte(e.c)}">${mascotte(e.m, e.rang === 1 ? 'joie' : 'calme', e.rang === 1)}<div><strong>${e.rang}</strong><b>${h(e.n)}</b><small>${pl(e.s, 'point')}</small></div></li>`).join('')}</ol>${reste.length ? `<ol class="reste" start="${haut.length + 1}">${reste.map(e => `<li style="${teinte(e.c)}">${mascotte(e.m)}<span>${e.rang}e <b>${h(e.n)}</b></span><strong>${e.s}</strong></li>`).join('')}</ol>` : ''}</div>`;
+}
 /** Les scores dévoilés un par un, du dernier au premier. s : { l : équipes dévoilées, r : équipes encore en course, egal, roule } */
 export function devoilement(s, lieu, moi) {
   const seul = s.r.length < 2, der = s.l[0], t = der ? encours('dev' + lieu, der.id + s.l.length, 900) : 0;
-  return `<div class="devoile"><h1>${s.roule ? 'Et la victoire revient à…' : s.egal ? 'Égalité en tête !' : s.l.length ? 'Encore en course' : 'L’heure des scores'}</h1>${s.r.some(e => e.id === moi) && !s.roule ? `<p class="sous">${s.egal ? 'Vous êtes à égalité' : 'Vous êtes encore en course'}</p>` : ''}<ul class="en-course ${s.roule ? 'roule' : ''} ${seul ? 'seul' : ''}">${s.r.map((e, i) => `<li style="${teinte(e.c)};--i:${i}">${h(e.n)}</li>`).join('')}</ul>
-  ${s.l.length ? `<ol class="tombes" style="--t:-${t}ms">${s.l.map(e => `<li style="${teinte(e.c)}" class="${t && e.rang === der.rang ? 'neuf' : ''}"><span>${e.rang}e</span><b>${h(e.n)}</b><strong>${e.s}</strong></li>`).join('')}</ol>` : ''}</div>`;
+  return `<div class="devoile"><h1>${s.roule ? 'Et la victoire revient à…' : s.egal ? 'Égalité en tête !' : s.l.length ? 'Encore en course' : 'L’heure des scores'}</h1>${s.r.some(e => e.id === moi) && !s.roule ? `<p class="sous">${s.egal ? 'Vous êtes à égalité' : 'Vous êtes encore en course'}</p>` : ''}<ul class="en-course ${s.roule ? 'roule' : ''} ${seul ? 'seul' : ''}">${s.r.map((e, i) => `<li style="${teinte(e.c)};--i:${i}">${mascotte(e.m, s.roule ? 'parle' : 'calme')}<span>${h(e.n)}</span></li>`).join('')}</ul>
+  ${s.l.length ? `<ol class="tombes" style="--t:-${t}ms">${s.l.map(e => `<li style="${teinte(e.c)}" class="${t && e.rang === der.rang ? 'neuf' : ''}"><span>${e.rang}e</span><b>${mascotte(e.m, t && e.rang === der.rang ? 'triste' : 'calme')}<span>${h(e.n)}</span></b><strong>${e.s}</strong></li>`).join('')}</ol>` : ''}</div>`;
 }
 export function confettis() {
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;

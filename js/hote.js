@@ -1,8 +1,8 @@
 // Écran du maître du jeu : il détient l'état de la partie et l'envoie aux autres écrans.
-import { h, ico, logo, decor, COULEURS, teinte, pl, pts, scene, resultats, badgeMode, minuteur, battre, podium, classement, confettis, garderEveille, mel, liste, typo, devoilement } from './ui.js';
+import { h, ico, logo, decor, COULEURS, teinte, pl, pts, scene, resultats, badgeMode, minuteur, battre, podium, classement, confettis, garderEveille, mel, liste, typo, devoilement, victoire, aEq, deEq } from './ui.js';
 import { EPREUVES, FORMULES, duree, parole, publique, aFaire, carton, courante, remplacer, MODES, mode } from './epreuves.js';
 import { THEMES, STYLES, FAMILLES, ECRANS, tirer, tirerThemes, tirerDuTheme, tirerStyles, tirerDuStyle, total, nbVues, oublierVues, signalees, signaler, remettre, DOSES, progression } from './contenu.js';
-import { controler, tableau, ecouter, buzzers } from './controle.js'; import { creerHote } from './net.js'; import * as son from './audio.js'; import qrcode from '../vendor/qrcode.mjs';
+import { mascotte, MASCOTTES, LISTE_MASCOTTES } from './mascottes.js'; import { controler, tableau, ecouter, buzzers } from './controle.js'; import { creerHote } from './net.js'; import * as son from './audio.js'; import qrcode from '../vendor/qrcode.mjs';
 
 const CLE = 'lgq-partie', app = document.getElementById('app');
 let G, net, vus = {}, panneau = null, visee = null, minuterie, buzzEnCours = null, essai = null, etatNet = {}, signature = '';
@@ -24,9 +24,9 @@ const premiers = () => classement(G.eq).filter(e => e.rang === 1);
 const egalite = () => premiers().length > 1 && premiers()[0].s > 0;
 /** Ce qui est déjà dévoilé. On s'arrête aux deux derniers rangs, annoncés ensemble, ou aux équipes à égalité en tête. */
 function devoiles() {
-  const l = classement(G.eq), rangs = [...new Set(l.map(e => e.rang))], egal = egalite(), max = Math.max(0, rangs.length - (egal ? 1 : 2)), dev = Math.min(G.dev || 0, max), caches = rangs.slice(0, rangs.length - dev), court = ({ id, n, c, s, rang }) => ({ id, n, c, s, rang });
+  const l = classement(G.eq), rangs = [...new Set(l.map(e => e.rang))], egal = egalite(), max = Math.max(0, rangs.length - (egal ? 1 : 2)), dev = Math.min(G.dev || 0, max), caches = rangs.slice(0, rangs.length - dev), court = ({ id, n, c, m, s, rang }) => ({ id, n, c, m, s, rang });
   // L'ordre des équipes encore cachées est celui des inscriptions : il ne dit rien du classement.
-  return { l: l.filter(e => !caches.includes(e.rang)).map(court), r: G.eq.filter(e => caches.includes(l.find(x => x.id === e.id).rang)).map(({ id, n, c }) => ({ id, n, c })), egal: egal && dev === max, roule: !!G.roule, fini: dev === max, prochain: dev < max ? rangs[rangs.length - 1 - dev] : 0 };
+  return { l: l.filter(e => !caches.includes(e.rang)).map(court), r: G.eq.filter(e => caches.includes(l.find(x => x.id === e.id).rang)).map(({ id, n, c, m }) => ({ id, n, c, m })), egal: egal && dev === max, roule: !!G.roule, fini: dev === max, prochain: dev < max ? rangs[rangs.length - 1 - dev] : 0 };
 }
 function couronner() { G.duel = G.roule = null; G.R = null; G.phase = 'final'; sonner('fanfare'); confettis(); }
 function terminer() {
@@ -87,10 +87,10 @@ const cleJeu = () => `${G.duel ? 'd' : ''}${G.ri}.${G.R.i}.${G.R.etape}${G.R.rem
 const roles = {}; const clients = r => Object.keys(roles).filter(c => roles[c] === r && Date.now() - (vus[c] || 0) < 15000);
 function vue(cid) {
   const e = equipeDe(cid), R = G.R, ep = R && EPREUVES[R.k], cache = voile();
-  const v = { t: 'vue', seq: G.seq = Math.max((G.seq || 0) + 1, Date.now()), phase: G.phase, code: G.code, moi: e ? e.id : null, prin: !!e && e.cid === cid, eq: G.eq.map(x => ({ id: x.id, n: x.n, c: x.c, s: cache ? null : x.s, b: x.b, on: !!enLigne(x), t: nbTels(x), ...(G.phase === 'scores' && !cache && { av: x.av ?? x.s }) })), fond: G.sonTv ? G.fond : null };
+  const v = { t: 'vue', seq: G.seq = Math.max((G.seq || 0) + 1, Date.now()), phase: G.phase, code: G.code, moi: e ? e.id : null, prin: !!e && e.cid === cid, eq: G.eq.map(x => ({ id: x.id, n: x.n, c: x.c, m: x.m, s: cache ? null : x.s, b: x.b, on: !!enLigne(x), t: nbTels(x), ...(G.phase === 'scores' && !cache && { av: x.av ?? x.s }) })), fond: G.sonTv ? G.fond : null };
   if (cache) v.voile = 1; if (G.phase === 'suspense') v.sus = devoiles();
   if (G.phase === 'intro' || G.phase === 'jeu') { const p = encours(), x = EPREUVES[p.k]; v.ep = { k: G.duel ? 'buzz' : p.k, nom: x.nom, coul: x.coul, regle: x.regle, mode: MODES[mode(p.k)], no: G.ri + 1, sur: G.prog.length }; }
-  if (R && ep) { v.ep.i = R.i + 1; v.ep.n = R.items.length; v.cle = cleJeu(); v.sc = roles[cid] === 'tv' ? tele(R, ep.m.scene(R, null, H)) : telephone(R, e && e.cid !== cid ? sceneBuzzer(R, ep, e.id) : ep.m.scene(R, e ? e.id : null, H), e); if (R.etape === 'main') v.qui = R.qui || ''; v.par = parole(R); v.chrono = R.chrono; }
+  if (R && ep) { v.ep.i = R.i + 1; v.ep.n = R.items.length; v.cle = cleJeu(); v.sc = roles[cid] === 'tv' ? tele(R, ep.m.scene(R, null, H)) : telephone(R, e && e.cid !== cid ? sceneBuzzer(R, ep, e.id) : ep.m.scene(R, e ? e.id : null, H), e); if (R.etape === 'main') v.qui = R.qui || ''; if (R.hors?.length && (R.etape === 'main' || R.etape === 'ouvert')) v.hors = R.hors; v.par = parole(R); v.chrono = R.chrono; }
   if (G.phase === 'scores') { v.suiv = G.prog[G.ri + 1] ? EPREUVES[G.prog[G.ri + 1].k].nom : null; }
   if (roles[cid] === 'tv') v.pre = suivante();
   return v;
@@ -98,14 +98,14 @@ function vue(cid) {
 // Un téléphone dit seulement où en est le jeu : la question, les propositions et les images restent chez le maître du jeu.
 function telephone(R, s, e) {
   s = publique(s); const m = !!e && s.tour === e.id;
-  if (s.tour && (m ? !s.dit : !['pret', 'jeu', 'fin'].includes(R.etape)) && !s.big && (!s.in || s.in.k === 'attente')) { s.dit = R.etape === 'reveal' ? 'Écoutez la réponse' : m ? 'À vous !' : `Au tour de ${H.team(s.tour)?.n || ''}`; delete s.lab; delete s.info; }
+  if (s.tour && (m ? !s.dit : !['pret', 'jeu', 'fin'].includes(R.etape)) && !s.big && (!s.in || s.in.k === 'attente')) { s.dit = R.etape === 'reveal' ? 'Écoutez la réponse' : m ? 'À vous !' : `Au tour ${deEq(H.team(s.tour)?.n || '')}`; delete s.lab; delete s.info; }
   if (!s.in) s.in = { k: 'attente', t: R.etape === 'reveal' || R.etape === 'fin' ? '' : m && s.gril ? 'Annoncez votre thème et votre niveau au maître du jeu' : m ? 'Écoutez le maître du jeu, concertez-vous et répondez à voix haute' : s.tour ? 'Écoutez bien le maître du jeu' : '' };
   return s;
 }
 // La télé n'en dit pas plus que les téléphones, mais elle montre ce qui se devine avec les yeux : images, drapeaux, silhouettes, emojis, lettres.
 function tele(R, s) {
   const t = telephone(R, s, null), fini = R.etape === 'reveal' || R.etape === 'fin'; delete t.in;
-  if (s.disque) t.disque = { on: s.disque.on };
+  if (s.disque) t.disque = { on: s.disque.on, cov: fini ? s.disque.cov : null };
   if (s.img || s.emo || s.mot) { Object.assign(t, { img: s.img, emo: s.emo, mot: s.mot, pre: s.pre }); if (!s.tour) t.lab = s.lab; }
   else if (!t.dit && !t.lab && !t.big && !t.gril && !t.info && !t.disque) t.dit = fini ? 'Écoutez la réponse' : 'Écoutez bien le maître du jeu';
   if (!t.lab) delete t.th;
@@ -129,11 +129,11 @@ function recevoir(cid, m) {
   if (m.t === 'salut') { roles[cid] = m.r === 'tv' ? 'tv' : 'eq'; if (e || m.r === 'tv') maj(); else net.envoyer(cid, vue(cid)); return; }
   if (m.t === 'rejoindre') {
     const nom = String(m.n || '').trim().slice(0, 18) || 'Équipe', c = COULEURS[m.c] ? m.c : 'bleu', b = son.BUZZERS[m.b] ? m.b : 'marimba';
-    const libre = c0 => !G.eq.some(x => x.c === c0 && x !== e), coul = libre(c) ? c : Object.keys(COULEURS).find(libre) || c;
+    const libre = c0 => !G.eq.some(x => x.c === c0 && x !== e), coul = libre(c) ? c : Object.keys(COULEURS).find(libre) || c, masc = mascotteLibre(m.m, e);
     if (m.reprend) { // rejoindre une équipe existante : premier téléphone libre = téléphone principal, les suivants = buzzers
       const x = H.team(m.reprend), p = String(m.p || '').trim().slice(0, 14); if (!x) return;
       if (e === x) { if (!enLigne(x)) principal(x, cid); } else if (x.cid && nbTels(x) >= MAX_TELS) return net.envoyer(cid, { t: 'plein' }); else { detacher(cid); if (!x.cid) { x.cid = cid; x.p = p; } else { x.tels = [...(x.tels || []), { c: cid, p }]; if (G.phase !== 'salon' && !enLigne(x)) principal(x, cid); } sonner('buzz-' + x.b); }
-    } else if (e) { if (e.cid === cid) Object.assign(e, { n: nom, c: coul, b }); } else if (G.eq.length < 8) { G.eq.push({ id: id(), n: nom, c: coul, b, s: 0, cid }); sonner('buzz-' + b); }
+    } else if (e) { if (e.cid === cid) Object.assign(e, { n: nom, c: coul, b, m: masc }); } else if (G.eq.length < 8) { G.eq.push({ id: id(), n: nom, c: coul, b, m: masc, s: 0, cid }); sonner('buzz-' + b); }
     roles[cid] = 'eq'; maj(); return;
   }
   if (m.t === 'quitter') { if (e && e.cid !== cid && G.phase === 'salon') { detacher(cid); maj(); } return; }
@@ -144,10 +144,12 @@ function recevoir(cid, m) {
   if (e.cid !== cid) return;
   if (m.t === 'jeu' && G.phase === 'jeu' && (!m.cle || m.cle === cleJeu() || m.k === 'bac')) { moteur().msg(G.R, H, e.id, m); maj(); }
 }
+/** La mascotte demandée si elle est libre, sinon une autre au hasard. */
+const mascotteLibre = (k, e) => { const l = LISTE_MASCOTTES.filter(x => !G.eq.some(q => q !== e && q.m === x)); return l.includes(k) ? k : l[Math.floor(Math.random() * l.length)]; };
 const principal = (e, c) => { const t = (e.tels || []).find(x => x.c === c); if (!t) return; e.tels = e.tels.filter(x => x.c !== c); if (e.cid) e.tels.push({ c: e.cid, p: e.p || '' }); e.cid = c; e.p = t.p; };
 // Arbitrage : on attend 180 ms après le premier buzz reçu et on garde l'appui le plus ancien, réseau lent ou non.
 function buzzer(e, m, p) {
-  if (G.phase === 'salon') { sonner('buzz-' + e.b); return; }
+  if (G.phase === 'salon') { sonner('buzz-' + e.b); clients('tv').forEach(c => net.envoyer(c, { t: 'coucou', id: e.id })); return; }
   const R = G.R; if (G.phase !== 'jeu' || R.etape !== 'ouvert' || !moteur().buzz || R.hors.includes(e.id)) return;
   const t = Math.min(Date.now(), Math.max(R.ouvertA, Date.now() - 1500, m.at || Date.now()));
   if (buzzEnCours) { buzzEnCours.l.push({ e, t, p }); return; }
@@ -182,7 +184,7 @@ function salon() {
   const dispo = Object.keys(COULEURS).some(c => !G.eq.some(e => e.c === c));
   return `<div class="salon"><header class="salon-tete">${logo('petit')}<div class="outils">${outil('aide', 'eye', 'Comment jouer')}${outil('son', G.muet ? 'muet' : 'son', 'Son')}${outil('regler', 'gear', 'Réglages')}${outil('plein', 'full', 'Plein écran')}</div></header>
   <section class="bloc rejoindre"><h2><i class="pas-no">1</i>Les équipes</h2><div class="invite">${carteQr()}<div><p>Scannez avec un téléphone, ou ouvrez</p><p class="url">${h((location.host + location.pathname).replace(/\/$/, ''))}</p><p>et entrez le code</p><p class="code">${G.code}</p></div></div>
-  <ul class="eqs">${G.eq.map(e => `<li style="${teinte(e.c)}"><span class="etat ${e.cid ? (enLigne(e) ? 'on' : 'off') : 'sans'}"></span><b>${h(e.n)}</b><small>${e.cid ? (enLigne(e) ? '' : 'Hors ligne, ') + pl(nbTels(e), 'téléphone') : 'Sans téléphone'}</small><button data-g="suppr" data-v="${e.id}" aria-label="Retirer ${h(e.n)}">${ico('trash')}</button></li>`).join('') || '<li class="vide">Aucune équipe pour l’instant. Il en faut au moins deux.</li>'}</ul>
+  <ul class="eqs">${G.eq.map(e => `<li style="${teinte(e.c)}"><span class="etat ${e.cid ? (enLigne(e) ? 'on' : 'off') : 'sans'}"></span><button class="tete" data-g="masc" data-v="${e.id}" aria-label="Changer la mascotte ${h(deEq(e.n))}" title="Changer de mascotte">${mascotte(e.m)}</button><b>${h(e.n)}</b><small>${e.cid ? (enLigne(e) ? '' : 'Hors ligne, ') + pl(nbTels(e), 'téléphone') : 'Sans téléphone'}</small><button data-g="suppr" data-v="${e.id}" aria-label="Retirer ${h(e.n)}">${ico('trash')}</button></li>`).join('') || '<li class="vide">Aucune équipe pour l’instant. Il en faut au moins deux.</li>'}</ul>
   ${G.eq.length < 8 && dispo ? `<form data-f="eq" class="ajout"><input name="n" maxlength="18" placeholder="Équipe sans téléphone" aria-label="Nom d’une équipe sans téléphone" autocomplete="off"><button class="b petit">${ico('plus')}<span>Ajouter</span></button></form>` : ''}
   <p class="tv-lien">${ico('tel')}<span>Grande équipe ? Chacun peut scanner le même code et choisir « Rejoindre une équipe » : son téléphone devient un buzzer de plus.</span></p><p class="tv-lien">${ico('tv')}<span>${clients('tv').length ? 'Écran TV connecté.' : `Une TV ? Ouvrez l’adresse ci-dessus sur l’ordinateur relié, choisissez « Écran TV » et entrez <b>${G.code}</b>.`}</span></p></section>
   <section class="bloc programme"><h2><i class="pas-no">2</i>Le programme <small>environ ${duréeTxt(minutes())}</small></h2><div class="formules">${Object.entries(FORMULES).map(([k, f]) => `<button data-g="formule" data-v="${k}" class="${G.formule === k ? 'on' : ''}" aria-pressed="${G.formule === k}">${f.nom}</button>`).join('')}</div><p class="formule-d">${G.formule ? FORMULES[G.formule].pour : 'Votre programme, à votre goût.'}</p>${choixDose()}${choixRythme()}
@@ -196,19 +198,19 @@ const sceneTour = () => { const R = G.R; return R && EPREUVES[R.k].tour ? (R.eta
 const barre = (t, s) => `<header class="mj-barre"><div class="mj-titre">${t}<small>${s}</small></div><div class="outils">${G.phase === 'jeu' ? outil('carton', 'chut', 'Carton : une équipe parle sans la main', 'Carton') : ''}${G.phase === 'jeu' && courante(G.R) ? outil('nulle', 'nulle', 'Question nulle : la retirer du jeu', 'Nulle') : ''}${outil('boite', 'mega', 'Boîte à sons', 'Bruitages')}${outil('annuler', 'undo', 'Annuler les derniers points', 'Annuler')}${outil('son', G.muet ? 'muet' : 'son', 'Son')}${outil('inviter', 'qr', 'Code de la partie', 'Code')}${outil('menu', 'list', 'Menu de la partie', 'Menu')}</div></header>`;
 
 function rendre() {
-  const col = G.phase === 'intro' || G.phase === 'jeu' ? EPREUVES[encours().k].coul : 'bleu'; let c = '';
+  const col = G.phase === 'intro' || G.phase === 'jeu' ? EPREUVES[encours().k].coul : G.phase === 'salon' ? 'bleu' : 'nuit'; let c = '';
   document.body.className = 'mj ph-' + G.phase; document.body.dataset.sc = col; document.body.style.cssText = teinte(col).replace('--eq:', '--sc:').replace('--eqt:', '--sct:');
   if (G.phase === 'salon') c = salon();
   if (G.phase === 'intro') { const p = G.prog[G.ri], e = EPREUVES[p.k]; c = barre(`Épreuve ${G.ri + 1} sur ${G.prog.length}`, '') + `<main class="intro">${decor()}<span class="grosse-ico">${ico(p.k)}</span><h1>${h(e.nom)}</h1>${badgeMode(MODES[mode(p.k)])}<ul class="regles">${e.regle.map(r => `<li>${r}</li>`).join('')}</ul><p class="a-faire">${ico('next')}<span>${sansTv(p.k) ? `Il faut une télé pour cette épreuve. Ouvrez le site dessus, choisissez « Écran TV » et entrez ${G.code}. Sinon, touchez « Sauter ».` : 'Lisez les règles à voix haute, puis lancez l’épreuve.'}</span></p><div class="mj-btns"><button class="b" data-g="passer">${ico('skip')}<span>Sauter</span></button><button class="b go" data-g="demarrer">${ico('play')}<span>C’est parti</span></button></div></main>`; }
   if (G.phase === 'jeu') {
     const R = G.R, e = EPREUVES[R.k], s = e.m.scene(R, null, H), m = e.m.mj(R, H), g = R.etape === 'main' && H.team(R.main);
-    c = barre(h(e.nom), G.duel ? `entre ${liste(G.duel.map(i => h(H.team(i)?.n)))}` : `${R.i + 1} sur ${R.items.length}`) + `<main class="mj-jeu"><section class="mj-scene">${g ? `<div class="main-a" style="${teinte(g.c)}">${ico('buzz')}<span>La parole est à ${h(g.n)}${R.qui ? ` <small>(${h(R.qui)})</small>` : ''}</span></div>` : ''}${minuteur(R.chrono)}${m.lire ? `<h2 class="question">${h(m.lire)}</h2>` : scene({ ...s, rep: null, note: null }, 'mj', G.eq)}</section>
+    c = barre(h(e.nom), G.duel ? `entre ${liste(G.duel.map(i => h(H.team(i)?.n)))}` : `${R.i + 1} sur ${R.items.length}`) + `<main class="mj-jeu"><section class="mj-scene">${g ? `<div class="main-a" style="${teinte(g.c)}">${ico('buzz')}<span>La parole est ${h(aEq(g.n))}${R.qui ? ` <small>(${h(R.qui)})</small>` : ''}</span></div>` : ''}${minuteur(R.chrono)}${m.lire ? `<h2 class="question">${h(m.lire)}</h2>` : scene({ ...s, rep: null, note: null }, 'mj', G.eq)}</section>
     ${m.sec ? `<div class="secret ${m.petit ? 'petit' : ''}"><small>${ico('eye')} Pour vos yeux seulement</small><strong>${m.sec}</strong>${m.note ? `<p>${h(m.note)}</p>` : ''}${m.anec ? `<p class="anec"><b>À raconter</b>${typo(m.anec)}</p>` : ''}</div>` : ''}<div class="mj-plus">${amontrer(s) ? `<div class="mj-ligne"><button class="b moyen go" data-g="montrer">${ico('montrer')}<span>Montrer à tous</span></button></div>` : ''}${m.plus || ''}${resultats(s.res, G.eq)}</div>${m.anec && (R.etape === 'reveal' || R.etape === 'fin') ? '' : `<p class="a-faire" role="status">${ico('next')}<span>${h(aFaire(R, H))}</span></p>`}<div class="mj-btns">${m.btns.map(btn).join('')}</div></main>${rail()}`;
   }
   if (G.phase === 'scores') { const reste = G.prog.slice(G.ri + 1), n = G.ri + 1; c = barre('Classement', `après ${pl(n, 'épreuve')}`) + `<main class="mj-scores"><div class="colonne">${podium(G.eq, 'mj' + G.ri)}${voile() ? `<p class="a-faire">${ico('eye')}<span>${reste.length ? 'Dernière ligne droite : vous seul voyez les scores. Les joueurs les découvriront à la fin.' : 'Vous seul voyez les scores. Touchez le bouton jaune pour les dévoiler un par un.'}</span></p>` : ''}</div><section class="suite"><h2>${reste.length ? 'La suite' : 'C’était la dernière épreuve'}</h2><ol>${reste.map((p, i) => `<li><button data-g="aller" data-v="${n + i}" style="${teinte(EPREUVES[p.k].coul)}">${ico(p.k)}<span>${h(EPREUVES[p.k].nom)}</span></button></li>`).join('')}</ol><button class="b petit" data-g="catalogue">${ico('plus')}<span>Ajouter une épreuve</span></button></section><div class="mj-btns">${reste.length ? `<button class="b" data-g="finir">${ico('trophy')}<span>Finir la partie</span></button><button class="b go" data-g="aller" data-v="${n}">${ico('next')}<span>Suite : ${h(EPREUVES[reste[0].k].nom)}</span></button>` : `<button class="b go" data-g="finir">${ico('trophy')}<span>${voile() ? 'Dévoiler les scores' : 'Annoncer les vainqueurs'}</span></button>`}</div></main>`; }
   if (G.phase === 'suspense') { const s = devoiles(), b = (g, i, t, k = 'go') => `<button class="b ${k}" data-g="${g}">${ico(i)}<span>${t}</span></button>`;
     c = `<main class="final">${decor()}${logo('petit')}${devoilement(s, 'mj')}${s.roule ? '' : `<p class="a-faire">${ico('next')}<span>${s.egal ? 'Une question au buzzer, réservée aux équipes à égalité : la première bonne réponse gagne.' : s.fini ? 'Laissez monter la tension, puis annoncez la victoire.' : 'Dévoilez les scores un par un, du dernier au premier.'}</span></p><div class="mj-btns">${s.egal ? b('garder', 'trophy', 'Garder l’égalité', '') + b('departager', 'buzz', 'Départager') : s.fini ? b('couronner', 'trophy', 'Annoncer la victoire') : b('devoiler', 'eye', `Dévoiler la ${s.prochain}e place`)}</div>`}</main>`; }
-  if (G.phase === 'final') { const w = classement(G.eq).filter(e => e.rang === 1); c = `<main class="final">${decor()}${logo('petit')}<h1>${w.length > 1 ? 'Égalité !' : h(w[0]?.n || '')}</h1><p class="sous">${w.length > 1 ? liste(w.map(e => h(e.n))) : 'Victoire au grand Quizz !'}</p>${podium(G.eq)}${signalees().length ? `<button class="b petit" data-g="nulles">${ico('nulle')}<span>${pl(signalees().length, 'question signalée', 'questions signalées')}</span></button>` : ''}<div class="mj-btns"><button class="b" data-g="catalogue">${ico('plus')}<span>Une épreuve de plus</span></button><button class="b go" data-g="rejouer">${ico('play')}<span>Nouvelle partie, mêmes équipes</span></button></div></main>`; }
+  if (G.phase === 'final') { const w = classement(G.eq).filter(e => e.rang === 1); c = `<main class="final">${decor()}${logo('petit')}<h1>${w.length > 1 ? 'Égalité au sommet !' : `Victoire ${h(deEq(w[0]?.n || ''))} !`}</h1>${victoire(G.eq)}${signalees().length ? `<button class="b petit" data-g="nulles">${ico('nulle')}<span>${pl(signalees().length, 'question signalée', 'questions signalées')}</span></button>` : ''}<div class="mj-btns"><button class="b" data-g="catalogue">${ico('plus')}<span>Une épreuve de plus</span></button><button class="b go" data-g="rejouer">${ico('play')}<span>Nouvelle partie, mêmes équipes</span></button></div></main>`; }
   const yv = app.querySelector('.volet')?.dataset.p === panneau && app.querySelector('.volet').scrollTop || 0, y = app.querySelector('.salon,.mj-jeu,.mj-scores')?.scrollTop || 0, sy = scrollY, ae = document.activeElement, foc = ae?.name === 'n' ? ae.value : null, num = ae?.dataset?.num;
   app.innerHTML = c + (panneau ? volet() : ''); const z = app.querySelector('.salon,.mj-jeu,.mj-scores'); if (z) z.scrollTop = y; if (yv) app.querySelector('.volet').scrollTop = yv; scrollTo(0, sy);
   if (foc != null) { const i = app.querySelector('input[name=n]'); if (i) { i.value = foc; i.focus(); } }
@@ -255,6 +257,7 @@ const gestes = {
   suspense(v) { G.suspense = v === '1'; }, devoiler() { G.dev = (G.dev || 0) + 1; sonner(devoiles().egal ? 'oooh' : 'revele'); },
   couronner() { if (G.roule || G.phase !== 'suspense') return; const j = G.roule = Date.now(); sonner('roulement'); setTimeout(() => { if (G.roule === j) { couronner(); maj(); } }, 2300); },
   garder() { couronner(); }, departager() { if (!egalite()) return; G.duel = premiers().map(e => e.id); G.R = { k: 'depart', duel: G.duel, i: 0, res: [], gains: {}, chrono: null }; G.phase = 'jeu'; EPREUVES.depart.m.init(G.R, H, 1); },
+  masc(v) { const e = H.team(v), i = LISTE_MASCOTTES.indexOf(e?.m); if (e) e.m = [...LISTE_MASCOTTES.slice(i + 1), ...LISTE_MASCOTTES.slice(0, i + 1)].find(x => !G.eq.some(q => q !== e && q.m === x)); },
   aide() { panneau = 'aide'; }, rythme(v) { G.rythme = +v; }, dose(v) { if (DOSES[v]) G.dose = v; },
   formule(v) { G.formule = v; G.rythme = v === 'famille' ? 1.5 : 1; G.prog = FORMULES[v].liste.map(([k, n]) => ({ k, n })); },
   n(v) { const [i, d] = v.split(':'); const p = G.prog[i], tour = EPREUVES[p.k].tour; if (p.k === 'marathon') return; p.n = Math.max(1, Math.min(tour ? 5 : p.k === 'duel' || p.k === 'bac' ? 6 : 25, p.n + +d)); G.formule = ''; },
@@ -287,7 +290,7 @@ export function ouvrirHote(reprendre) {
     const avant = G.prog.slice(0, Math.max(0, G.ri)).filter(p => !EPREUVES[p.k]).length, vieux = G.v !== 3; if (G.ri > 0) G.ri -= avant;
     G.v = 3; G.R = null; if (G.phase === 'jeu') G.phase = 'intro'; G.prog = G.prog.filter(p => EPREUVES[p.k]).map(p => ({ k: p.k, n: vieux && EPREUVES[p.k].tour ? Math.min(p.n, 2) : p.n })); if (G.phase === 'intro' && G.ri >= G.prog.length) { G.ri = G.prog.length - 1; G.phase = 'scores'; }
   }
-  G.eq.forEach((e, i) => { if (!son.BUZZERS[e.b]) e.b = Object.keys(son.BUZZERS)[i % 8]; }); // partie commencée avec les anciens buzzers
+  G.eq.forEach((e, i) => { if (!son.BUZZERS[e.b]) e.b = Object.keys(son.BUZZERS)[i % 8]; if (!MASCOTTES[e.m]) e.m = mascotteLibre(); }); // partie commencée avec une ancienne version
   son.debloquer(); son.reglerVolume(G.vol, G.muet); garderEveille();
   if (G.roule) G.roule = null; // rechargé en plein roulement de tambour
   if (G.R) { G.R.chrono = null; G.R.son = false; const m = morceau(G.R); if (m) jouerExtrait('charger', m); }
@@ -299,7 +302,7 @@ export function ouvrirHote(reprendre) {
     if (b.dataset.g) { gestes[b.dataset.g]?.(b.dataset.v); if (!(b.dataset.g === 'bruit')) maj(); return; }
     if (G.phase === 'jeu') { moteur().act(G.R, H, b.dataset.a, b.dataset.v || ''); maj(); }
   });
-  app.addEventListener('submit', ev => { ev.preventDefault(); const f = ev.target; if (f.dataset.f === 'eq') { const n = f.n.value.trim(); if (!n) return; f.n.value = ''; const c = Object.keys(COULEURS).find(c => !G.eq.some(e => e.c === c)); const b = Object.keys(son.BUZZERS)[G.eq.length % 8]; G.eq.push({ id: id(), n, c, b, s: 0, cid: null }); sonner('buzz-' + b); maj(); } });
+  app.addEventListener('submit', ev => { ev.preventDefault(); const f = ev.target; if (f.dataset.f === 'eq') { const n = f.n.value.trim(); if (!n) return; f.n.value = ''; const c = Object.keys(COULEURS).find(c => !G.eq.some(e => e.c === c)); const b = Object.keys(son.BUZZERS)[G.eq.length % 8]; G.eq.push({ id: id(), n, c, b, m: mascotteLibre(), s: 0, cid: null }); sonner('buzz-' + b); maj(); } });
   app.addEventListener('input', ev => { if (ev.target.dataset.vol !== undefined) { G.vol = +ev.target.value; son.reglerVolume(G.vol, G.muet); sauver(); } if (ev.target.dataset.num) { moteur().act(G.R, H, 'num', `${ev.target.dataset.num}:${ev.target.value}`); sauver(); } });
   addEventListener('keydown', ev => { if (ev.key === 'Escape' && panneau) { panneau = null; maj(); } });
   son.jouer('jingle', { gain: .8 }); maj();

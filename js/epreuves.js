@@ -1,7 +1,7 @@
 // Les 40 épreuves. Chaque moteur décrit : init, scène publique, commandes du maître du jeu, actions, messages des équipes.
 import { BANQUES, BAC, THEMES, STYLES, melange, tirer, marquerVue, marquerLigne, estNulle, ligneEchelle, lignesMarathon, categorie } from './contenu.js';
 import ANECDOTES from '../data/anecdotes.js';
-import { h, pl, liste } from './ui.js';
+import { h, pl, liste, deEq } from './ui.js';
 
 const nettoie = s => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
 const B = (a, l, k = '', i = '', v = '') => ({ a, l, k, i, v });
@@ -234,7 +234,7 @@ const themes = {
   poser(R, H) { R.etape = 'question'; themes.noter(R); if (R.k === 'juke') { R.son = false; H.extrait('charger', R.qs[R.c]); } H.sfx('revele'); },
   clore(R, H, res) { H.stop(); R.son = false; R.etape = 'fin'; res.forEach(([id, p, txt]) => H.gagne(id, p, txt)); },
   scene(R, t, H) {
-    const e = themes.joue(R), n = H.team(e)?.n || '', s = { tour: e, lab: R.choisi ? `${nomTh(R, R.choisi)} : ${n}` : `Au tour de ${n}` }, x = themes.q(R); if (R.k !== 'juke' && R.choisi) s.th = R.choisi; if (R.k === 'cadeau' && R.etape === 'question') s.niv = x.niv;
+    const e = themes.joue(R), n = H.team(e)?.n || '', s = { tour: e, lab: R.choisi ? `${nomTh(R, R.choisi)} : ${n}` : `Au tour ${deEq(n)}` }, x = themes.q(R); if (R.k !== 'juke' && R.choisi) s.th = R.choisi; if (R.k === 'cadeau' && R.etape === 'question') s.niv = x.niv;
     if (R.etape === 'theme') { s.dit = R.k === 'cadeau' ? 'Quel thème allez-vous offrir ?' : R.k === 'juke' ? 'Quelle musique choisissez-vous ?' : 'Quel thème choisissez-vous ?'; s.puces = R.l.map(l => [nomTh(R, l), 0]); }
     if (R.etape === 'rival') { s.big = nomTh(R, R.choisi); s.info = 'À quelle équipe offrez-vous ce thème ?'; }
     if (R.etape === 'pret') { s.dit = 'Qui répond pour l’équipe ?'; s.info = 'Une seule personne, pendant 45 secondes'; }
@@ -296,7 +296,7 @@ const grille = {
   prep(R) { R.res = []; R.hors = []; R.main = null; R.etape = 'theme'; R.choix = null; R.lig = null; },
   q: R => R.lig ||= ligneEchelle(R.th[R.choix[0]], NIV[R.choix[1]]),
   scene(R, t, H) {
-    const e = R.items[R.i], n = H.team(e)?.n || '', s = { tour: e, lab: `Au tour de ${n}` };
+    const e = R.items[R.i], n = H.team(e)?.n || '', s = { tour: e, lab: `Au tour ${deEq(n)}` };
     if (R.etape === 'theme') s.gril = { th: R.th, ic: R.th.map(categorie), pris: R.pris };
     else { s.th = categorie(R.th[R.choix[0]]); s.lab = `${R.th[R.choix[0]]}, pour ${pl(R.choix[1] + 1, 'point')}`; s.q = grille.q(R)[0]; }
     if (R.etape === 'ouvert' || R.etape === 'main') vol.scene(R, t, s);
@@ -352,7 +352,7 @@ const echelle = {
   prep(R, H) { R.res = []; R.etape = 'theme'; R.niv = 0; R.haut = null; R.th = H.tirer('echelle', 3, false, R.pris).map(x => x.q); R.hors = []; R.main = null; R.lig = null; },
   q: R => R.lig ||= ligneEchelle(R.choisi, R.niv),
   scene(R, t, H) {
-    const e = R.items[R.i], n = H.team(e)?.n || '', s = { tour: e, lab: `Au tour de ${n}` };
+    const e = R.items[R.i], n = H.team(e)?.n || '', s = { tour: e, lab: `Au tour ${deEq(n)}` };
     if (R.etape === 'theme') { s.dit = 'Quel thème choisissez-vous ?'; s.puces = R.th.map(x => [x, 0]); }
     if (R.etape === 'niveau') { s.big = R.choisi; s.info = '1 : facile. 10 : très difficile. Le niveau choisi rapporte autant de points.'; }
     if (R.etape !== 'theme') { s.th = categorie(R.choisi); s.ech = { n: R.niv, haut: R.haut, eq: e, cle: `${R.i}.${R.niv}.${R.haut}` }; }
