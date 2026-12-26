@@ -5,7 +5,7 @@ import ordre from '../data/ordre.js'; import repliques from '../data/repliques.j
 import mime from '../data/mime.js'; import gribouille from '../data/gribouille.js'; import fredonne from '../data/fredonne.js'; import pari from '../data/pari.js';
 import bac from '../data/bac.js'; import marathon from '../data/marathon.js'; import rafale from '../data/rafale.js'; import echelle from '../data/echelle.js';
 import voyelles from '../data/voyelles.js'; import anagrammes from '../data/anagrammes.js'; import commun from '../data/commun.js'; import phrase from '../data/phrase.js'; import traduit from '../data/traduit.js'; import plusmoins from '../data/plusmoins.js';
-import drapeaux from '../data/drapeaux.js'; import pays from '../data/pays.js'; import serieux from '../data/serieux.js'; import musique from '../data/musique.js'; import ecran from '../data/ecran.js'; import images from '../data/images.js'; import jumeaux from '../data/jumeaux.js';
+import drapeaux from '../data/drapeaux.js'; import pays from '../data/pays.js'; import serieux from '../data/serieux.js'; import musique from '../data/musique.js'; import ecran from '../data/ecran.js'; import images from '../data/images.js'; import lieux from '../data/lieux.js'; import jumeaux from '../data/jumeaux.js';
 
 export const THEMES = { geo: 'Géographie', hist: 'Histoire', sci: 'Sciences', nat: 'Animaux et nature', cine: 'Cinéma', serie: 'Séries', zik: 'Musique', art: 'Art', lit: 'Livres et BD', sport: 'Sport', food: 'Cuisine', jv: 'Jeux vidéo', anime: 'Manga et anime', disney: 'Disney et Pixar', impro: 'Improbable', lang: 'Mots et langues', myth: 'Mythologie', tech: 'Techno', region: 'France et régions', corps: 'Corps et santé', espace: 'Espace', marque: 'Marques et pubs', nostal: 'Nostalgie', quot: 'Vie quotidienne', monde: 'Cultures du monde', fete: 'Fêtes et traditions', swars: 'Star Wars', heros: 'Super-héros', fanta: 'Harry Potter et fantasy', foot: 'Football', celeb: 'People et célébrités', auto: 'Voitures et transports', jeux: 'Jeux et hasard', polar: 'Crimes et enquêtes', voyage: 'Voyages et monuments', amour: 'Amour et mariage', tele: 'Télé et émissions', rire: 'Humour', myst: 'Mystères et superstitions', argent: 'Argent et finances', maths: 'Mathématiques', droit: 'Droit et justice', moto: 'Motos et deux-roues', rap: 'Rap français', relig: 'Religions', pol: 'Politique', mode: 'Mode et beauté', boire: 'Vins et apéro', maison: 'Maison et bricolage', etr: 'Langues étrangères', boulot: 'Métiers et travail', philo: 'Philo et psycho', mer: 'Mer et bateaux' };
 // Les styles sont rangés par famille, pour l'affichage et pour varier les propositions du juke-box. Leur fréquence dépend de POIDS.
@@ -33,6 +33,10 @@ const L = t => t.split('\n').map(l => l.trim()).filter(l => l && !l.startsWith('
 const tn = s => ({ th: s.replace(/\d$/, ''), niv: +(s.match(/\d$/) || [2])[0] });
 const mots = t => t.trim().split('|').map(m => ({ mot: m.trim() }));
 const groupes = t => t.split(/^# /m).slice(1).map(b => { const [tete, ...r] = b.trim().split('\n'); return { tete: tete.split('|').map(x => x.trim()), lignes: r.filter(Boolean).map(l => l.split('|').map(x => x.trim())) }; });
+
+// « Le Taj Mahal » : « Où est le Taj Mahal ? » ; « Le Caire » garde sa majuscule, « Les chutes du Niagara » prend le pluriel.
+const VILLE_ARTICLE = /^(Le (Caire|Cap|Havre|Mans)|La (Havane|Mecque|Nouvelle-Orléans|Rochelle))$/;
+const ouEst = n => `${/^Les /.test(n) ? 'Où sont' : 'Où est'} ${VILLE_ARTICLE.test(n) ? n : n.replace(/^(Le|La|Les|L['’])(?= |(?<=['’]))/, a => a.toLowerCase())} ?`;
 
 export const BANQUES = {
   qcm: L(qcm).map(([th, q, a, b, c, d, anec]) => ({ ...tn(th), q, c: [a, b, c, d], anec })),
@@ -62,6 +66,7 @@ export const BANQUES = {
   plusmoins: L(plusmoins).map(([th, q, a, b, anec]) => ({ th, q: q, c: [a, b], anec })),
   drapeaux: drapeaux.map(([code, nom]) => ({ q: nom, code, nom })),
   pays: pays.map(([nom], n) => ({ q: nom, n, nom })),
+  lieu: L(lieux).map(([c, nom, lat, lon, anec]) => ({ th: 'geo', c, nom, q: ouEst(nom), lat: +lat, lon: +lon, anec })),
   images: L(images).map(([type, r, ok, img, cadre, cr]) => ({ th: { Film: 'cine', 'Série': 'serie', Anime: 'anime', 'Dessin animé': 'disney', 'Jeu vidéo': 'jv', 'Célébrité': 'hist', Lieu: 'geo', Tableau: 'art' }[type], type, q: `${type} : ${r}`, r, note: ok ? `On accepte aussi : ${ok.split(';').join(', ')}.` : '', img, cadre: cadre.split(',').map(Number), cr })),
   btm: musique.map(m => ({ ...m, q: m.w + m.a, th: m.s })),
   bte: ecran.map(m => ({ ...m, q: m.o + m.w, th: m.s }))

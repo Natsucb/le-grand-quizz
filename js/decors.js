@@ -1,8 +1,8 @@
 // Les décors de la télé : un par famille d'épreuves, ton sur ton pour que le texte reste lisible sur toutes les couleurs.
 const N = 'fill="#000"', C = 'fill="#fff"', range = n => Array.from({ length: n }, (_, i) => i);
 const FAMILLES = {
-  concert: ['btm', 'juke', 'fredonne'], cinema: ['bte', 'images', 'repliques'], theatre: ['mime', 'interdit', 'nioui', 'indices'],
-  cahier: ['voyelles', 'anagrammes', 'phrase', 'traduit', 'bac', 'gribouille', 'commun', 'emoji'], monde: ['drapeaux', 'pays', 'carte'], foire: ['pari', 'quitte', 'cash', 'encheres', 'marathon', 'echelle', 'cadeau', 'expert']
+  concert: ['btm', 'juke', 'fredonne'], cinema: ['bte', 'images', 'flou', 'repliques'], theatre: ['mime', 'interdit', 'nioui', 'indices'],
+  cahier: ['voyelles', 'anagrammes', 'phrase', 'traduit', 'bac', 'gribouille', 'commun', 'emoji'], monde: ['drapeaux', 'pays', 'carte', 'lieu'], foire: ['pari', 'quitte', 'cash', 'encheres', 'marathon', 'echelle', 'cadeau', 'expert']
 };
 export const familleDe = k => Object.keys(FAMILLES).find(f => FAMILLES[f].includes(k)) || 'studio';
 const faisceau = (x, a, i, l = 150) => `<g transform="translate(${x} 34) rotate(${a})"><path d="M-14 0H14L${l} 1150H${-l}z" ${C} opacity=".1"/></g><g transform="translate(${x} 26) rotate(${a})"><rect x="-26" y="-34" width="52" height="66" rx="12" ${N} opacity=".5"/><ellipse cy="33" rx="24" ry="8" ${C} opacity=".75"/></g>`;
