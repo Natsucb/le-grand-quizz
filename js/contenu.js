@@ -79,7 +79,10 @@ export const oublierVues = () => { secours = {}; try { localStorage.removeItem('
 // Une même information posée dans deux épreuves : quand l'une est sortie, l'autre est mise de côté aussi.
 const JUMELLES = {}; jumeaux.trim().split('\n').filter(Boolean).forEach(l => { const g = l.split('|').map(x => x.split('~')); g.forEach(([b, q]) => { (JUMELLES[b + '~' + q] ||= []).push(...g.filter(y => y[0] !== b || y[1] !== q)); }); });
 export const nbVues = () => Object.entries(lireVues()).reduce((n, [b, v]) => n + (b === 'lignes' ? 0 : v.length), 0);
-export function marquerVue(banque, x) { const v = lireVues(), k = cle(x), noter = (b, q) => { v[b] = (v[b] || []).filter(y => y !== q); v[b].push(q); }; noter(banque, k); (JUMELLES[banque + '~' + k] || []).forEach(([b, q]) => noter(b === 'echelle' || b === 'marathon' ? 'lignes' : b, q)); garderVues(v); }
+let temoin = null; /** Prévient à chaque question jouée : la partie garde la liste de la soirée, pour ne rien répéter si elle change d'appareil. */
+export const suivreVues = f => { temoin = f; };
+export function reprendreVues(l) { const v = lireVues(); l.forEach(([b, q]) => { v[b] = (v[b] || []).filter(y => y !== q); v[b].push(q); }); garderVues(v); }
+export function marquerVue(banque, x) { const v = lireVues(), k = cle(x), noter = (b, q) => { v[b] = (v[b] || []).filter(y => y !== q); v[b].push(q); temoin?.(b, q); }; noter(banque, k); (JUMELLES[banque + '~' + k] || []).forEach(([b, q]) => noter(b === 'echelle' || b === 'marathon' ? 'lignes' : b, q)); garderVues(v); }
 /** Une ligne de L'Échelle ou du Grand Huit vient d'être lue : ses jumelles des autres épreuves sont mises de côté. */
 export function marquerLigne(banque, q) { const l = JUMELLES[banque + '~' + q]; if (!l) return; l.forEach(([b, y]) => { if (b !== 'echelle' && b !== 'marathon') marquerVue(b, { q: y }); }); }
 

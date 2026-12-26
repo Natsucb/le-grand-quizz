@@ -78,11 +78,14 @@ export function creerHote(code, { message, etat }) {
   }
   ouvrirPeer();
   return {
-    envoyer(cid, m) {
+    /** direct : gros message, un seul chemin suffit si la liaison directe est ouverte. */
+    envoyer(cid, m, direct) {
       const t = JSON.stringify({ ...m, i: uid() }), c = liens.get(cid);
-      if (c && c.open) { try { c.send(t); } catch {} }
+      if (c && c.open) { try { c.send(t); if (direct) return; } catch {} }
       ponts.forEach(p => p.envoyer(base + '/c/' + cid, t));
     },
+    /** Prévient un autre maître du jeu ouvert sur la même partie. */
+    annoncer(m) { const t = JSON.stringify({ ...m, de: 'mj', i: uid() }); ponts.forEach(p => p.envoyer(base + '/h', t)); },
     reveiller() { ponts.forEach(p => p.reveiller()); if (peer && peer.disconnected && !peer.destroyed) peer.reconnect(); },
     fermer() { fini = true; ponts.forEach(p => p.fermer()); peer && peer.destroy(); }
   };
@@ -91,12 +94,14 @@ export function creerHote(code, { message, etat }) {
 /* ---------- équipes et écran TV ---------- */
 export function creerClient(code, cid, { message, etat }) {
   const neuf = filtreDoublons(); const base = PRE + code;
-  let peer, conn, fini = false, dernier = 0, decalage = 0, meilleur = 1e9, enLigne = false;
+  let peer, conn, fini = false, dernier = 0, decalage = 0, meilleur = 1e9, origine, enLigne = false;
   const recu = brut => {
     let m; try { m = JSON.parse(brut); } catch { return; }
     if (!m || !m.i || !neuf(m.i)) return;
+    if (m.t === 'releve') return message(m); // un appareil qui veut reprendre la partie : ce n'est pas encore le maître du jeu
     dernier = Date.now(); if (!enLigne) { enLigne = true; etat(true); }
     if (m.t === 'pong') { // synchronisation d'horloge : on garde la mesure au plus petit aller-retour
+      if (m.o !== origine) { origine = m.o; meilleur = 1e9; } // autre appareil, autre horloge
       const rtt = Date.now() - m.c; if (rtt <= meilleur + 4) { meilleur = Math.min(meilleur, rtt); decalage = m.h - (m.c + rtt / 2); }
     } else message(m);
   };
@@ -126,7 +131,7 @@ export function creerClient(code, cid, { message, etat }) {
   const reveil = () => { if (document.visibilityState === 'visible') { ponts.forEach(p => p.reveiller()); if (peer && peer.disconnected && !peer.destroyed) peer.reconnect(); relier(); ping(); } };
   document.addEventListener('visibilitychange', reveil); window.addEventListener('online', reveil);
   return {
-    envoyer, heureHote: () => Date.now() + decalage, enLigne: () => enLigne,
+    envoyer, heureHote: () => Date.now() + decalage, enLigne: () => enLigne, silence: () => Date.now() - dernier,
     fermer() { fini = true; [h1, h2, h3].forEach(clearInterval); ponts.forEach(p => p.fermer()); peer && peer.destroy(); document.removeEventListener('visibilitychange', reveil); window.removeEventListener('online', reveil); }
   };
 }

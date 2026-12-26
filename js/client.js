@@ -1,6 +1,6 @@
 // Écrans des équipes (téléphone, tablette) et écran TV.
 import { h, ico, ico3, logo, decor, COULEURS, teinte, scene, resultats, bandeauParole, badgeMode, minuteur, battre, podium, classement, confettis, gerbe, garderEveille, mel, pl, devoilement, victoire, humeur, deEq, icoTheme, leverTitre } from './ui.js';
-import { BUZZERS, buzzerAuHasard, emo, ouvrirSons, prendreSon, sonotheque } from './buzzers.js'; import { mascotte, LISTE_MASCOTTES, preparer, photo } from './mascottes.js'; import { vestiaire, essayer, vitrine, ouvrirVestiaire } from './vestiaire.js'; import { creerPlateau, capable3d, choix3d } from './plateau.js'; import { creerClient } from './net.js'; import * as son from './audio.js'; import qrcode from '../vendor/qrcode.mjs';
+import { BUZZERS, buzzerAuHasard, emo, ouvrirSons, prendreSon, sonotheque } from './buzzers.js'; import { mascotte, LISTE_MASCOTTES, preparer, photo } from './mascottes.js'; import { vestiaire, essayer, vitrine, ouvrirVestiaire } from './vestiaire.js'; import { creerPlateau, capable3d, choix3d } from './plateau.js'; import { creerClient } from './net.js'; import { depot, PATIENCE } from './releve.js'; import * as son from './audio.js'; import qrcode from '../vendor/qrcode.mjs';
 const app = document.getElementById('app');
 const AMPOULES = Array.from({ length: 18 }, (_, i) => { const a = i / 9 * Math.PI; return `<circle class="amp" style="--i:${i}" cx="${(200 + 165 * Math.cos(a)).toFixed(1)}" cy="${(262 + 72 * Math.sin(a)).toFixed(1)}" r="7"/>`; }).join('');
 const image = (n, cl = '') => `<image class="${cl}" href="img/3d/${n}.webp" x="0" y="50" width="400" height="350"/>`;
@@ -15,12 +15,16 @@ function impact(x, y, zone) {
   pose('onde', [{ transform: 'scale(.6)', opacity: 1 }, { transform: 'scale(11)', opacity: 0 }], 550);
   zone.animate([[0, 0], [-3, 5], [3, -2], [-1, 1], [0, 0]].map(([a, b]) => ({ transform: `translate(${a}px,${b}px)` })), 300);
 }
+// Une vue plus ancienne que la dernière affichée, ou envoyée par un appareil qui n'est plus le maître du jeu.
+const perimee = (m, V) => !!V && ((m.mdt || 0) < (V.mdt || 0) || (m.mdt || 0) === (V.mdt || 0) && m.seq < V.seq);
 const vibre = m => { try { navigator.vibrate?.(m); } catch {} };
 const hasard = l => l[Math.floor(Math.random() * l.length)];
 const lireId = () => { let c; try { c = localStorage.getItem('lgq-id'); if (!c) { c = Math.random().toString(36).slice(2, 12); localStorage.setItem('lgq-id', c); } } catch { c = Math.random().toString(36).slice(2, 12); } return c; };
 const lirePrenom = () => { try { return localStorage.getItem('lgq-prenom') || ''; } catch { return ''; } };
 const theme = c => { document.body.dataset.sc = c; document.body.style.cssText = teinte(c).replace('--eq:', '--sc:').replace('--eqt:', '--sct:'); };
 const bandeau = net => `<div class="coupure" ${net.enLigne() ? 'hidden' : ''}>${ico('wifi')}<span>Connexion au maître du jeu…</span></div>`;
+/** Le maître du jeu a disparu pour de bon ? On dit comment continuer sur un autre appareil. */
+const secourir = (net, V) => { const x = V && app.querySelector('.coupure:not([hidden]) span'); if (!x) return; const long = V.phase !== 'salon' && V.phase !== 'final' && net.silence() > PATIENCE, t = long ? `Le maître du jeu ne répond plus. Pour continuer sur un autre appareil\u00a0: ouvrez le site, touchez «\u00a0Changer d’appareil\u00a0» et entrez le code ${V.code}.` : 'Connexion au maître du jeu…'; if (x.textContent !== t) x.textContent = t; };
 
 /* ================= ÉQUIPE ================= */
 export function ouvrirEquipe(code) {
@@ -29,9 +33,10 @@ export function ouvrirEquipe(code) {
   const net = creerClient(code, cid, { message: recu, etat: on => { const c = app.querySelector('.coupure'); if (c) c.hidden = on; if (on) net.envoyer({ t: 'salut', r: 'eq' }); } });
   const jeu = m => net.envoyer({ t: 'jeu', cle: V.cle, ...m });
   let monSon = ''; const moi = () => V && V.eq.find(e => e.id === V.moi);
+  const garder = depot(code, () => net);
   function recu(m) {
-    if (m.t === 'plein') return mel('Cette équipe a déjà dix téléphones');
-    if (m.t !== 'vue' || (V && m.seq < V.seq)) return; const avant = V; V = m;
+    if (garder(m)) return; if (m.t === 'plein') return mel('Cette équipe a déjà dix téléphones');
+    if (m.t !== 'vue' || perimee(m, V)) return; const avant = V; V = m;
     const e = moi(), s = V.sc, a = avant?.eq.find(x => x.id === V.moi);
     if (e && a && V.phase === 'jeu' && avant.phase === 'jeu') { const p = e.s != null && a.s != null ? e.s - a.s : s.res?.length && !avant.sc?.res?.length ? s.res.filter(r => r.id === e.id).reduce((n, r) => n + r.p, 0) : 0; if (p) setTimeout(() => envol(p), 30); }
     if (s?.in?.k === 'buzz' && s.main === V.moi && avant?.sc?.main !== V.moi) vibre([80, 40, 160]);
@@ -136,7 +141,7 @@ export function ouvrirEquipe(code) {
     if (f === 'nombre') { const v = parseFloat(ev.target.v.value.replace(/[\s\u202f]/g, '').replace(',', '.')); if (Number.isFinite(v)) jeu({ k: 'nombre', v }); else mel('Entrez un nombre'); }
     if (f === 'bac') { clearTimeout(attente); copie(true); }
   });
-  setInterval(() => battre(net.heureHote()), 200); rendre();
+  setInterval(() => battre(net.heureHote()), 200); setInterval(() => secourir(net, V), 1000); rendre();
 }
 
 /* ================= TV ================= */
@@ -149,12 +154,13 @@ export function ouvrirTv(code) {
   const en3d = () => { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = feuilleTele; const pret = document.querySelector('link[data-tele]') ? null : new Promise((ok, non) => { l.dataset.tele = ''; l.onload = ok; l.onerror = non; document.head.append(l); }); return Promise.all([import('./studio.js'), pret]).then(([m]) => m.creerStudio({ tropLent: plat })).then(s => { plateau.retirer(); studio = plateau = s; if (V) s.montrer(V, null, visuel()); rendre(); }).catch(e => { console.warn('Décor 3D impossible', e); if (!document.querySelector('.fond-tv')) plat(); }); };
   if (capable3d()) en3d();
   document.addEventListener('click', ev => { if (!ev.target.closest('.decor-tv')) return; if (studio) { choix3d('non'); plat(); } else { choix3d('oui'); en3d(); } });
-  const net = creerClient(code, cid, { etat: on => { const c = app.querySelector('.coupure'); if (c) c.hidden = on; if (on) { net.envoyer({ t: 'salut', r: 'tv' }); entend = null; } }, message(m) {
+  const garder = depot(code, () => net), net = creerClient(code, cid, { etat: on => { const c = app.querySelector('.coupure'); if (c) c.hidden = on; if (on) { net.envoyer({ t: 'salut', r: 'tv' }); entend = null; } }, message(m) {
+    if (garder(m)) return;
     if (m.t === 'oreille') { entend = null; return; } if (m.t === 'vol') return son.reglerVolume(m.v, !m.v); if (m.t === 'tic') return m.v ? son.jouer('tictac', { boucle: true, gain: .8 }) : son.arreter('tictac');
     if (m.t === 'silence') { son.musique(null); son.arreter('tictac'); son.finJingle(); son.extrait('stop'); return; }
     if (m.t === 'coucou') return plateau.coucou(m.id); if (m.t === 'son') return son.pret() ? son.jouer(m.n) : 0; if (m.t === 'fond') return son.musique(m.n);
     if (m.t === 'extrait') { if (m.cmd === 'charger' && !son.pret()) return; url = m.url; const p = son.extrait(m.cmd, m.url); p && p.catch && p.catch(e => { if (e.name === 'NotAllowedError') { url = null; son.bloque(); ecouter(); } else if (e.name !== 'AbortError') net.envoyer({ t: 'panne' }); }); return; }
-    if (m.t !== 'vue' || (V && m.seq < V.seq)) return; const av = V; V = m; if (V.vol !== undefined) son.reglerVolume(V.vol, !V.vol); if (V.phase !== 'intro') { son.finJingle(); leverTitre(null); } son.preparer(V.pre); son.prevoir(V.eq.map(e => e.b)); if (V.phase === 'final' && av && av.phase !== 'final') confettis(); try { plateau.montrer(V, av, visuel()); } catch (e) { if (!studio) throw e; console.warn('Décor 3D arrêté', e); plat(); }
+    if (m.t !== 'vue' || perimee(m, V)) return; const av = V; V = m; if (V.vol !== undefined) son.reglerVolume(V.vol, !V.vol); if (V.phase !== 'intro') { son.finJingle(); leverTitre(null); } son.preparer(V.pre); son.prevoir(V.eq.map(e => e.b)); if (V.phase === 'final' && av && av.phase !== 'final') confettis(); try { plateau.montrer(V, av, visuel()); } catch (e) { if (!studio) throw e; console.warn('Décor 3D arrêté', e); plat(); }
     const n = JSON.stringify({ ...V, seq: 0, chrono: 0, vol: 0, fond: 0, eq: V.eq.map(e => ({ ...e, s: V.phase === 'jeu' ? 0 : e.s })) }); if (n !== sig) { sig = n; rendre(); } else { const t = app.querySelector('.minuteur'); if (!!t !== !!V.chrono) rendre(); else if (t) t.dataset.fin = V.chrono.fin; }
   } });
   // La télé dit au maître du jeu si elle a le droit de jouer du son. Sinon, elle demande qu'on touche l'écran.
@@ -186,5 +192,5 @@ export function ouvrirTv(code) {
   }
   son.lecteur.addEventListener('error', () => { if (url && son.lecteur.src === url) net.envoyer({ t: 'panne' }); });
   son.lecteur.addEventListener('ended', () => { if (url && son.lecteur.src === url) net.envoyer({ t: 'fini', url }); });
-  setInterval(() => { battre(net.heureHote()); derouler(); }, 200); setInterval(ecouter, 1000); rendre();
+  setInterval(() => { battre(net.heureHote()); derouler(); }, 200); setInterval(() => { ecouter(); secourir(net, V); }, 1000); rendre();
 }

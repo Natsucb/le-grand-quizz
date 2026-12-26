@@ -379,3 +379,8 @@ body:is(.mj,.accueil,.profond){--sct:#fff;background:var(--ca)}
 /* ---------- Propositions une par une, et roulement de tambour avant la bonne case ---------- */
 .tuile.attend{visibility:hidden}.tv:not(.d3) .tuile.neuve{animation:jaillit .45s cubic-bezier(.2,1.5,.4,1)}
 .tv-jeu.a-main.att>.parole:not(.carton){display:flex}.tv-jeu.att>.main-a{display:none}
+
+/* ---------- Changer d'appareil ---------- */
+button.lien{background:none;border:0;padding:4px 8px;font:inherit;text-decoration:underline;cursor:pointer}.releve{gap:12px}.releve p{margin:0}.releve input{font-size:44px}.releve label small{font-weight:400}.releve .etat-r{min-height:2.6em;font-weight:700}.coupure span{max-width:52em}
+
+.bilan-t{white-space:pre-wrap;overflow-wrap:anywhere;margin:14px 0 0;padding:14px 16px;border-radius:16px;background:#EFECFF;color:var(--encre);font:500 15px/1.45 var(--texte,inherit);user-select:text;-webkit-user-select:text}.tv .coupure{font-size:max(16px,2.8vmin)}
