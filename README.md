@@ -10,7 +10,7 @@ On joue tous dans la même pièce ; le site sert de support.
 1. **Maître du jeu** : ouvrez le site sur l'iPad (ou un ordinateur) et touchez « Maître du jeu ». Un code et un QR code s'affichent.
 2. **Équipes** : un premier téléphone par équipe scanne le QR code et touche « Créer une équipe » (nom, couleur, son de buzzer). De 2 à 8 équipes. Une équipe sans téléphone peut être ajoutée à la main.
    **Grande équipe ?** Les autres joueurs scannent le même code et touchent « Rejoindre une équipe » : jusqu'à dix téléphones par équipe, chacun avec son buzzer. Le premier qui buzze donne la main à son équipe, et son prénom s'affiche.
-3. **TV (facultatif)** : sur l'ordinateur relié à la télé, ouvrez le site, choisissez « Écran TV », entrez le code et cliquez une fois sur la page pour autoriser le son.
+3. **TV (facultatif)** : sur l'ordinateur relié à la télé, ouvrez le site, choisissez « Écran TV », entrez le code et cliquez une fois sur la page pour autoriser le son. Une tablette peut aussi servir d'écran. Dès qu'une TV est connectée, tout le son sort d'elle ; pour le garder chez le maître du jeu : Réglages, « Sur cet appareil ».
 4. Choisissez une formule (En famille, Express, À vous de choisir, Classique, Grande soirée, Mots et méninges, Musique et écran) ou composez votre programme, puis « Lancer la partie ».
 
 **Les questions ne s'affichent que chez le maître du jeu**, qui les lit à voix haute, avec les propositions s'il y en a. Les téléphones servent de buzzer et disent à qui c'est le tour. La TV n'en dit pas plus qu'eux : à qui le tour, le chrono, les scores. Ni question, ni proposition, ni réponse. Elle montre en revanche tout ce qui se devine avec les yeux : images, drapeaux, silhouettes, emojis et lettres.

@@ -151,16 +151,16 @@ export function ouvrirTv(code) {
   const net = creerClient(code, cid, { etat: on => { const c = app.querySelector('.coupure'); if (c) c.hidden = on; if (on) { net.envoyer({ t: 'salut', r: 'tv' }); entend = null; } }, message(m) {
     if (m.t === 'oreille') { entend = null; return; } if (m.t === 'vol') return son.reglerVolume(m.v, !m.v); if (m.t === 'tic') return m.v ? son.jouer('tictac', { boucle: true, gain: .8 }) : son.arreter('tictac');
     if (m.t === 'silence') { son.musique(null); son.arreter('tictac'); son.finJingle(); son.extrait('stop'); return; }
-    if (m.t === 'coucou') return plateau.coucou(m.id); if (m.t === 'son') return son.jouer(m.n); if (m.t === 'fond') return son.musique(m.n);
-    if (m.t === 'extrait') { url = m.url; const p = son.extrait(m.cmd, m.url); p && p.catch && p.catch(e => { if (e.name === 'NotAllowedError') { url = null; son.bloque(); ecouter(); } else if (e.name !== 'AbortError') net.envoyer({ t: 'panne' }); }); return; }
+    if (m.t === 'coucou') return plateau.coucou(m.id); if (m.t === 'son') return son.pret() ? son.jouer(m.n) : 0; if (m.t === 'fond') return son.musique(m.n);
+    if (m.t === 'extrait') { if (m.cmd === 'charger' && !son.pret()) return; url = m.url; const p = son.extrait(m.cmd, m.url); p && p.catch && p.catch(e => { if (e.name === 'NotAllowedError') { url = null; son.bloque(); ecouter(); } else if (e.name !== 'AbortError') net.envoyer({ t: 'panne' }); }); return; }
     if (m.t !== 'vue' || (V && m.seq < V.seq)) return; const av = V; V = m; if (V.vol !== undefined) son.reglerVolume(V.vol, !V.vol); if (V.phase !== 'intro') { son.finJingle(); leverTitre(null); } son.preparer(V.pre); son.prevoir(V.eq.map(e => e.b)); if (V.phase === 'final' && av && av.phase !== 'final') confettis(); try { plateau.montrer(V, av, visuel()); } catch (e) { if (!studio) throw e; console.warn('Décor 3D arrêté', e); plat(); }
     const n = JSON.stringify({ ...V, seq: 0, chrono: 0, vol: 0, fond: 0, eq: V.eq.map(e => ({ ...e, s: V.phase === 'jeu' ? 0 : e.s })) }); if (n !== sig) { sig = n; rendre(); } else { const t = app.querySelector('.minuteur'); if (!!t !== !!V.chrono) rendre(); else if (t) t.dataset.fin = V.chrono.fin; }
   } });
   // La télé dit au maître du jeu si elle a le droit de jouer du son. Sinon, elle demande qu'on touche l'écran.
-  let entend = null; const demande = document.createElement('p'); demande.className = 'son-tv'; demande.hidden = true; demande.innerHTML = `${ico('son')}<span>Touchez cet écran pour activer le son</span>`; document.body.append(demande);
-  const ecouter = () => { const ok = son.pret(); demande.hidden = ok || !V || !!V.ici || /[?&]demo=/.test(location.search); if (ok !== entend) { entend = ok; net.envoyer({ t: 'oreille', ok }); } };
+  let entend = null, redit = 0; const demande = document.createElement('p'); demande.className = 'son-tv'; demande.hidden = true; demande.innerHTML = `${ico('son')}<span>Touchez cet écran pour activer le son</span>`; document.body.append(demande);
+  const ecouter = () => { const ok = son.pret(); demande.hidden = ok || !V || !!V.ici || /[?&]demo=/.test(location.search); if (ok !== entend || Date.now() - redit > 5000) { entend = ok; redit = Date.now(); net.envoyer({ t: 'oreille', ok }); } };
   ['pointerdown', 'keydown', 'click'].forEach(k => document.addEventListener(k, () => { son.debloquer(); setTimeout(ecouter, 150); }));
-  addEventListener('pagehide', () => net.envoyer({ t: 'oreille', ok: false }));
+  addEventListener('pagehide', () => net.envoyer({ t: 'oreille', ok: false, part: true }));
   const charge = {}; const precharger = u => { if (u && !charge[u]) { const i = charge[u] = new Image(); i.referrerPolicy = 'no-referrer'; i.src = u; } };
   // Quelque chose à regarder à l'écran : le plateau se fait petit et rien ne doit cacher l'image.
   const visuel = () => { const x = V?.phase === 'jeu' && V.sc; return !!x && !!(x.img || x.emo || x.mot || x.gril || x.disque || x.ech || x.res?.length > 2); };

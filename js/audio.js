@@ -15,9 +15,10 @@ const BOUCLES = { 'musique-accueil': 64 * 60 / 122, 'musique-reflexion': 64 * 60
 const FONDS = { 'musique-accueil': .34, 'musique-reflexion': .5, 'musique-rafale': .36, 'musique-suspense': .55, 'musique-finale': .5 };
 let ctx, maitre, table, effets, musiques, oreille, fond, leger = false, volume = 0.9, muet = false; const tampons = {}, enCours = {};
 export const lecteur = new Audio(); lecteur.preload = 'auto';
-const SILENCE = 'data:audio/wav;base64,UklGRigAAABXQVZFZm10IBAAAAABAAEARKwAAIhYAQACABAAZGF0YQQAAAAAAAAA';
+// Une demi-seconde de silence : iPhone et iPad ne savent pas lire un fichier plus court.
+const SILENCE = 'data:audio/wav;base64,' + btoa('RIFF\xC4\x0F\0\0WAVEfmt \x10\0\0\0\x01\0\x01\0\x40\x1F\0\0\x40\x1F\0\0\x01\0\x08\0data\xA0\x0F\0\0' + '\x80'.repeat(4000));
 
-let beni = false; // vrai quand le navigateur accepte aussi les extraits, après un premier geste
+let beni = false, refus = false; // beni : un geste a ouvert le lecteur d'extraits. refus : le navigateur vient de refuser un extrait, il faut un nouveau geste.
 export function debloquer() {
   if (!ctx) {
     try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch {}
@@ -28,7 +29,7 @@ export function debloquer() {
     effets = pas(.74); musiques = pas(1); oreille = ctx.createAnalyser(); oreille.fftSize = 512; oreille.smoothingTimeConstant = .72; effets.connect(table); musiques.connect(table); table.connect(oreille); table.connect(maitre).connect(ctx.destination);
     const suite = async l => { for (const n of l) await charger(n); }; suite(prevus); if (!leger) { suite(ESSENTIELS.slice(0, 11)); suite(ESSENTIELS.slice(11)).then(() => suite(BRUITAGES)); }
   }
-  if (!beni && (!lecteur.src || lecteur.src === SILENCE)) { lecteur.src = SILENCE; lecteur.play().then(() => { beni = true; }, () => {}); }
+  if (!beni && (!lecteur.src || lecteur.src === SILENCE)) { const geste = navigator.userActivation?.isActive; lecteur.src = SILENCE; lecteur.play().then(() => { beni = true; refus = false; }, e => { if (e.name === 'NotAllowedError') beni = false; }); if (geste) { beni = true; refus = false; } }
   if (ctx.state !== 'running') ctx.resume().catch(() => {});
 }
 /** Un téléphone de joueur n'a besoin que de son buzzer. */
@@ -37,8 +38,9 @@ export const alleger = () => { leger = true; };
 let prevus = []; const essayes = [];
 export function prevoir(l) { prevus = [...new Set(l.flatMap(b => b === 'surprise' ? SURPRISES : [b]))].map(b => 'buzz-' + b); if (ctx) prevus.forEach(charger); }
 const retenir = n => { const i = essayes.indexOf(n); if (i >= 0) essayes.splice(i, 1); essayes.push(n); const vieux = essayes.length > 14 && essayes.find(x => !prevus.includes(x) && !BRUITAGES.includes(x) && x !== n); if (vieux) { essayes.splice(essayes.indexOf(vieux), 1); delete tampons[vieux]; } };
-export const pret = () => !!ctx && ctx.state === 'running' && beni;
-export const bloque = () => { beni = false; lecteur.pause(); lecteur.src = SILENCE; };
+/* On n'attend pas que le silence se dise « lu » : certains iPad ne le confirment jamais, et la télé restait muette. */
+export const pret = () => !!ctx && ctx.state === 'running' && !refus;
+export const bloque = () => { beni = false; refus = true; lecteur.pause(); lecteur.src = SILENCE; };
 function charger(n) { return tampons[n] = tampons[n] || fetch(new URL(`../sounds/${n}.mp3`, import.meta.url)).then(r => r.arrayBuffer()).then(b => new Promise((ok, no) => ctx.decodeAudioData(b, ok, no))).catch(() => { delete tampons[n]; return null; }); }
 /** Quand un effet passe, la musique se fait petite, puis revient. */
 let creuxJusqua = 0;

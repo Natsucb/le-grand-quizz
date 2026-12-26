@@ -41,7 +41,7 @@ export function tableau(d) {
   else ligne('ok', 'Buzzers', tels ? (d.salon ? `${pl(tels, 'buzzer entendu', 'buzzers entendus')}.` : `${pl(tels, 'téléphone connecté', 'téléphones connectés')}.`) : 'Pas de téléphone : les équipes lèvent la main.');
   const essayer = '<button class="b petit" data-g="ecoute" data-v="joue">Jouer un son</button>';
   if (d.coupe) ligne('non', 'Son', 'Le son est coupé dans le jeu. Remettez-le avec le bouton « Son » ou dans les réglages.');
-  else if (d.muette) ligne('faire', 'Son', 'Touchez une fois l’écran de la télé pour y activer le son. Sinon, il sortira sur cet appareil.');
+  else if (d.muette) ligne('faire', 'Son', 'Touchez une fois l’écran de la télé pour y activer le son.');
   else if (oreille === 'joue') ligne('faire', 'Son', 'L’avez-vous entendu, assez fort pour toute la pièce ?', '<div class="mj-ligne"><button class="b petit ok" data-g="ecoute" data-v="oui">Oui</button><button class="b petit" data-g="ecoute" data-v="non">Non</button></div>');
   else if (oreille === 'oui') ligne('ok', 'Son', 'Vous l’avez entendu.');
   else if (oreille === 'non') ligne('non', 'Son', d.sonTv ? 'Cliquez une fois sur l’écran de la télé, montez son volume, puis réessayez.' : 'Montez le volume, désactivez le mode silencieux et vérifiez si une enceinte Bluetooth est connectée. Puis réessayez.', essayer);
