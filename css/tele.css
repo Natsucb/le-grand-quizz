@@ -43,3 +43,7 @@
 
 /* L’équipe qui répond s’affiche en haut : la petite question au-dessus de la photo s’efface. */
 .d3 .tv-jeu.a-main.visuelle .mural:has(.photo)>.etiq,.d3 .tv-jeu.a-main.visuelle .mural:has(.photo)>.lab,.d3 .tv-jeu.a-main.visuelle .mural:has(.photo)>.dit{visibility:hidden}
+/* Question et propositions : tout tient sous le bandeau du haut, et l’image se range à côté des propositions. */
+.d3 .mural:has(.tuiles) .question:not(.dit){font-size:8.8cqh}.d3 .mural:has(.tuiles) .question.longue{font-size:7.2cqh}.d3 .mural:has(.tuiles) .etiq{font-size:5cqh}.d3 .mural:not(.rev):has(.tuiles){padding-top:5cqh}.d3 .mural:has(.tuiles)>*+*{margin-top:2.6cqh}.d3 .mural .tuiles.n3{grid-template-columns:repeat(3,1fr);width:92cqw}
+.d3 .mural:has(.visuel):has(.tuiles){column-gap:6cqw}.d3 .mural:has(.visuel)>.tuiles{width:max-content;min-width:36cqw;gap:1.6cqh}.d3 .mural:has(.visuel)>.tuiles .tuile{font-size:5.6cqh;padding:.3em .7em .4em}.d3 .mural:has(.visuel):has(.tuiles) .question:not(.dit){font-size:7.2cqh}.d3 .mural:has(.visuel):has(.tuiles)>*+*{margin-top:2cqh}.d3 .mural:has(.visuel):has(.tuiles)>.res{width:88cqw}.d3 .mural:has(.tuiles) .drapeau img{height:auto!important;max-height:50cqh;width:42cqw}.d3 .mural:has(.tuiles) .pays{height:58cqh;width:58cqh}.d3 .rev:has(.tuiles) .drapeau img{max-height:42cqh;width:38cqw}.d3 .rev:has(.tuiles) .pays{height:48cqh;width:48cqh}
+.d3 .mural.rev:has(.tuiles)>*+*{margin-top:1.8cqh}.d3 .mural.rev .tuiles{gap:2cqh 2cqw}.d3 .mural.rev:not(:has(.visuel)) .tuile{font-size:6cqh}.d3 .mural.rev:has(.tuiles) .res{font-size:4.8cqh}

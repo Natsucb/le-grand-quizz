@@ -165,7 +165,7 @@ export function ouvrirTv(code) {
   addEventListener('pagehide', () => net.envoyer({ t: 'oreille', ok: false, part: true }));
   const charge = {}; const precharger = u => { if (u && !charge[u]) { const i = charge[u] = new Image(); i.referrerPolicy = 'no-referrer'; i.src = u; } };
   // Quelque chose à regarder à l'écran : le plateau se fait petit et rien ne doit cacher l'image.
-  const visuel = () => { const x = V?.phase === 'jeu' && V.sc; return !!x && !!(x.img || x.emo || x.mot || x.gril || x.disque || x.ech || x.res?.length > 2); };
+  const visuel = () => { const x = V?.phase === 'jeu' && V.sc; return !!x && !!(x.ch || x.img || x.emo || x.mot || x.gril || x.disque || x.ech || x.res?.length > 2); };
   const chrono = () => { const c = V?.phase === 'jeu' && V.chrono; if (!c) return null; const r = Math.max(0, c.fin - net.heureHote()); return { r: r / c.dur, s: r / 1000 }; };
   function rendre() {
     document.body.classList.add('tv'); document.body.classList.remove('accueil'); let c = '';

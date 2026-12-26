@@ -191,10 +191,10 @@ const oral = {
     const x = oral.q(R), e = R.items[R.i], n = H.team(e)?.n || '', rev = R.etape === 'reveal', s = { tour: e, lab: `Pour ${n}${x.b ? (R.k === 'serieux' ? '' : ' : Sérieusement ?!') : x.th ? ' : ' + (x.titre && R.etape === 'mise' ? x.titre : THEMES[x.th]) : ''}`, th: x.b || x.th, niv: x.niv, q: x.q, img: x.img };
     if (R.etape === 'mise') { delete s.q; s.dit = `${n}, combien misez-vous ?`; s.info = 'De 1 à 5 points, gagnés ou perdus'; }
     if (R.etape === 'aide') s.info = 'Cash, carré ou duo ?';
-    if (R.k === 'cash') { if (R.aide === 'carre' || rev) s.ch = x.ch; if (R.aide === 'duo' && !rev) s.ch = x.ch.filter((_, i) => i === x.bon || i === (x.bon + 1) % 4); } else if (R.etape !== 'mise') s.ch = x.ch;
+    if (R.k === 'cash') { if (R.aide === 'carre' || (rev && R.aide !== 'duo')) s.ch = x.ch; if (R.aide === 'duo') s.ch = x.ch.filter((_, i) => i === x.bon || i === (x.bon + 1) % 4); } else if (R.etape !== 'mise') s.ch = x.ch;
     if (x.mel) { s.puces = x.mel.map(v => [v, 0]); s.lu = 1; }
     if (R.etape === 'ouvert' || R.etape === 'main') vol.scene(R, t, s);
-    if (rev) { if (x.l) { s.liste = x.l; delete s.puces; } else { s.bon = x.bon; s.rep = x.ch[x.bon]; } s.res = R.res; }
+    if (rev) { if (x.l) { s.liste = x.l; delete s.puces; } else { s.rep = x.ch[x.bon]; s.bon = s.ch.indexOf(s.rep); } s.res = R.res; }
     return s;
   },
   mj(R, H) {
@@ -540,7 +540,7 @@ export const MODES = {
 };
 export const mode = k => { const m = EPREUVES[k].m; return m === themes || m === grille || m === echelle ? 'theme' : m === encheres ? 'offre' : m === buzzer ? 'buzz' : REPRISE.includes(k) ? 'mixte' : EPREUVES[k].tour ? 'tour' : 'ecrit'; };
 
-/** Ce qui part vers les téléphones et la télé : le maître du jeu est seul à voir les questions, les propositions, les images et les réponses. */
+/** Ce qui part vers les téléphones et la télé : le maître du jeu est seul à voir les questions et les réponses. La télé y ajoute ensuite les images et les questions à propositions (tele, dans hote.js). */
 export function publique(s) {
   s = { ...s };
   for (const k of ['q', 'ind', 'ch', 'lu', 'gros', 'puces', 'liste', 'rep', 'note', 'bon', 'emo', 'mot', 'img', 'pre', 'disque', 'niv']) delete s[k];
