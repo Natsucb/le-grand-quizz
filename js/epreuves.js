@@ -383,6 +383,7 @@ const echelle = {
   msg() {}, temps(R, H) { H.sfx('temps'); if (R.etape === 'ouvert') vol.clore(R, H); }
 };
 
+const trouves = (R, n) => R.k === 'fredonne' ? (n > 1 ? 'mélodies trouvées' : 'mélodie trouvée') : n > 1 ? 'mots trouvés' : 'mot trouvé';
 const CARTES = { interdit: ['Devinettes', 'Faites deviner le mot sans prononcer les mots interdits.'], mime: ['Mime', 'Mimez, sans parler ni faire de bruit.'], gribouille: ['Dessin', 'Dessinez, sans lettres ni chiffres.'], fredonne: ['Mélodie', 'Fredonnez, sans dire les paroles.'] };
 const cartes = {
   init(R, H, n) { R.items = tours(H, n); cartes.prep(R, H); },
@@ -390,8 +391,8 @@ const cartes = {
   scene(R, t, H) {
     const e = R.items[R.i], n = H.team(e)?.n || '', moi = t === e, s = { tour: e, lab: `${CARTES[R.k][0]} : ${n}` };
     if (R.etape === 'pret') { s.dit = moi ? 'Donnez ce téléphone à la personne qui fait deviner' : `${n}, à vous !`; s.info = CARTES[R.k][1]; if (moi) s.in = { k: 'pret' }; }
-    if (R.etape === 'jeu') { s.big = String(R.nb); s.info = R.nb > 1 ? 'mots trouvés' : 'mot trouvé'; if (moi) { delete s.big; delete s.info; s.in = { k: R.k === 'gribouille' ? 'dessin' : 'carte', carte: R.cartes[R.c], c: R.c, nb: R.nb }; } }
-    if (R.etape === 'fin') { s.big = String(R.nb); s.info = R.nb > 1 ? 'mots trouvés' : 'mot trouvé'; s.puces = R.faits; }
+    if (R.etape === 'jeu') { s.big = String(R.nb); s.info = trouves(R, R.nb); if (moi) { delete s.big; delete s.info; s.in = { k: R.k === 'gribouille' ? 'dessin' : 'carte', carte: R.cartes[R.c], c: R.c, nb: R.nb }; } }
+    if (R.etape === 'fin') { s.big = String(R.nb); s.info = trouves(R, R.nb); s.puces = R.faits; }
     if (t && !s.in) s.in = { k: 'attente', t: '' };
     return s;
   },
@@ -408,7 +409,7 @@ const cartes = {
     if (a === 'suivant') avancerTour(R, H, cartes.prep);
   },
   msg(R, H, t, m) { if (t !== R.items[R.i]) return; if (m.k === 'partir') cartes.act(R, H, 'partir'); if ((m.k === 'trouve' || m.k === 'passe') && m.c === R.c) cartes.act(R, H, m.k); },
-  temps(R, H) { if (R.etape !== 'jeu') return; marquerVue(R.k, R.cartes[R.c]); H.fond(null); H.sfx('temps'); R.etape = 'fin'; H.gagne(R.items[R.i], R.nb, pl(R.nb, 'mot trouvé', 'mots trouvés')); }
+  temps(R, H) { if (R.etape !== 'jeu') return; marquerVue(R.k, R.cartes[R.c]); H.fond(null); H.sfx('temps'); R.etape = 'fin'; H.gagne(R.items[R.i], R.nb, `${R.nb} ${trouves(R, R.nb)}`); }
 };
 
 const rafale = {
@@ -484,7 +485,7 @@ const bac = {
     const x = R.items[R.i], o = { btns: [], plus: '' };
     if (R.etape === 'lettre') { o.sec = `Lettre ${x.l}`; o.btns = [B('partir', 'Tirer la lettre', 'go', 'timer')]; if (sansTel(H).length) o.plus = '<p class="mj-aide">Les équipes sans téléphone écrivent sur papier.</p>'; }
     if (R.etape === 'jeu') { o.plus = suiviRep(R, H); o.btns = [B('stop', 'Ramasser les copies', 'go', 'ok')]; }
-    if (R.etape === 'corrige') { o.plus = `<div class="copies"><table><tr><th></th>${x.c.map(c => `<th>${h(c)}</th>`).join('')}</tr>${H.eq().map(e => `<tr><th>${h(e.n)}</th>${x.c.map((_, j) => `<td><button data-a="val" data-v="${e.id}:${j}" class="${R.val[e.id]?.[j] ? 'on' : ''}">${h(R.rep[e.id]?.v?.[j] || (e.cid ? '—' : 'papier'))}</button></td>`).join('')}</tr>`).join('')}</table></div><p class="mj-aide">Touchez une réponse pour l’accepter ou la refuser.</p>`; o.btns = [B('reveler', 'Compter les points', 'go', 'ok')]; }
+    if (R.etape === 'corrige') { o.plus = `<div class="copies"><table><tr><th></th>${x.c.map(c => `<th>${h(c)}</th>`).join('')}</tr>${H.eq().map(e => `<tr><th>${h(e.n)}</th>${x.c.map((_, j) => `<td><button data-a="val" data-v="${e.id}:${j}" class="${R.val[e.id]?.[j] ? 'on' : ''}">${h(R.rep[e.id]?.v?.[j] || (e.cid ? '—' : 'papier'))}</button></td>`).join('')}</tr>`).join('')}</table></div>`; o.btns = [B('reveler', 'Compter les points', 'go', 'ok')]; }
     if (R.etape === 'reveal') o.btns = [suite(R)];
     return o;
   },
