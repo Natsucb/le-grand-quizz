@@ -1,6 +1,6 @@
 # Crédits des sons
 
-Les musiques d'ambiance, les jingles et les bruitages sont montés pour ce jeu par `tools/sons.py` et `tools/jingles.py`. Les buzzers des équipes sont fabriqués par `tools/sons_doux.py`.
+Les musiques d'ambiance, les jingles et les bruitages sont montés pour ce jeu par `tools/sons.py` et `tools/jingles.py`. Les buzzers des équipes sont fabriqués par `tools/buzzers.py`.
 
 ## Instruments
 

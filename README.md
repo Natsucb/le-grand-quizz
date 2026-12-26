@@ -96,7 +96,7 @@ Pour essayer seul, `demo.html` réunit le maître du jeu, la TV et deux téléph
 Avant chaque mise en ligne : `python3 tools/version.py`, pour que les navigateurs ne mélangent pas anciens et nouveaux fichiers.
 Pour essayer en local : `python3 -m http.server` dans ce dossier.
 Pour refabriquer les lettres en relief, si les polices changent : `python3 tools/lettres.py` (fonttools et brotli).
-Pour refabriquer les sons : `python3 tools/sons.py` pour les musiques d'ambiance, les réponses et les bruitages, `python3 tools/jingles.py` pour les 40 jingles, `python3 tools/sons_doux.py` pour les buzzers (numpy, mido, fluidsynth et ffmpeg ; les banques et les prises de son à fournir sont citées dans `sounds/CREDITS.md`).
+Pour refabriquer les sons : `python3 tools/sons.py` pour les musiques d'ambiance, les réponses et les bruitages, `python3 tools/jingles.py` pour les 40 jingles, `python3 tools/buzzers.py` pour les 78 buzzers (numpy, mido, fluidsynth et ffmpeg ; les banques et les prises de son à fournir sont citées dans `sounds/CREDITS.md`).
 Pour resculpter une mascotte ou un accessoire : `python3 tools/mascottes.py chat` ou `python3 tools/accessoires.py casquette` (numpy, scipy, scikit-image et fast-simplification), puis `node tools/rendus.mjs ma chat casquette` pour ses photos. Les sculptures sont dans `modeles/`, la liste des mascottes, de leurs couleurs et des accessoires dans `js/mascottes.js`.
 Pour refaire les images en relief des téléphones et de l'iPad (`img/masc` et `img/3d`) : `node tools/rendus.mjs` (Playwright).
 

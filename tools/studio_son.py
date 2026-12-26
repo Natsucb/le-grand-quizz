@@ -35,7 +35,7 @@ def salle(duree=1.4, sombre=5200, avance=.018, graine=3):
     k = (duree, sombre, avance)
     if k in IRS: return IRS[k]
     r = np.random.default_rng(graine); n = int(duree * SR); t = np.arange(n) / SR; q = r.standard_normal((n, 2)) * np.exp(-6.9 * t / duree)[:, None]
-    q = eq(q, ('bas', 220), ('haut', sombre)); q2 = eq(q, ('haut', sombre * .4)); m = np.clip(t / duree * 2, 0, 1)[:, None]; q = q * (1 - m) + q2 * m
+    q = eq(q, ('bas', 220), ('haut', sombre)); q2 = eq(q, ('haut', sombre * .4)); m = np.clip(t / duree * 2, 0, 1)[:, None]; q = q * (1 - m) + q2 * m; e = n // 8; q[-e:] *= np.linspace(1, 0, e)[:, None]
     p = int(avance * SR); ir = np.concatenate([np.zeros((p, 2)), q])
     for _ in range(9): i = int(r.uniform(.006, .07) * SR); ir[i, r.integers(2)] += r.uniform(.5, 1.3) * np.sqrt((q ** 2).mean()) * 30
     IRS[k] = ir / np.sqrt((ir ** 2).sum()) * 1.0; return IRS[k]
