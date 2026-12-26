@@ -108,6 +108,7 @@ export function ouvrirEquipe(code) {
     c.onpointerdown = e => { e.preventDefault(); c.setPointerCapture(e.pointerId); p = pos(e); x.strokeStyle = encre; x.beginPath(); x.moveTo(...p); x.lineTo(p[0] + .1, p[1]); x.stroke(); };
     c.onpointermove = e => { if (!p) return; const q = pos(e); x.strokeStyle = encre; x.beginPath(); x.moveTo(...p); x.lineTo(...q); x.stroke(); p = q; }; c.onpointerup = c.onpointercancel = () => { p = null; };
   }
+  ['pointerup', 'touchend'].forEach(k => document.addEventListener(k, () => son.debloquer()));
   app.addEventListener('pointerdown', ev => { son.debloquer(); const b = ev.target.closest('[data-buzz],[data-essai]'); if (!b || b.disabled) return; ev.preventDefault(); buzzer(b, ev.clientX, ev.clientY); });
   for (const n of ['pointerup', 'pointercancel', 'keyup', 'blur']) addEventListener(n, relever);
   const enfoncer = () => { const t = app.querySelector('.ma-touche .buzzer'); if (!t) return; appui = Date.now(); t.classList.add('enfonce'); relever(); };
@@ -159,7 +160,8 @@ export function ouvrirTv(code) {
   // La télé dit au maître du jeu si elle a le droit de jouer du son. Sinon, elle demande qu'on touche l'écran.
   let entend = null, redit = 0; const demande = document.createElement('p'); demande.className = 'son-tv'; demande.hidden = true; demande.innerHTML = `${ico('son')}<span>Touchez cet écran pour activer le son</span>`; document.body.append(demande);
   const ecouter = () => { const ok = son.pret(); demande.hidden = ok || !V || !!V.ici || /[?&]demo=/.test(location.search); if (ok !== entend || Date.now() - redit > 5000) { entend = ok; redit = Date.now(); net.envoyer({ t: 'oreille', ok }); } };
-  ['pointerdown', 'keydown', 'click'].forEach(k => document.addEventListener(k, () => { son.debloquer(); setTimeout(ecouter, 150); }));
+  // Sur iPad, toucher le fond de l'écran ne produit pas de « click », et seul le doigt qui se lève compte comme un geste.
+  ['pointerdown', 'pointerup', 'touchend', 'keydown', 'click'].forEach(k => document.addEventListener(k, () => { son.debloquer(); setTimeout(ecouter, 150); }));
   addEventListener('pagehide', () => net.envoyer({ t: 'oreille', ok: false, part: true }));
   const charge = {}; const precharger = u => { if (u && !charge[u]) { const i = charge[u] = new Image(); i.referrerPolicy = 'no-referrer'; i.src = u; } };
   // Quelque chose à regarder à l'écran : le plateau se fait petit et rien ne doit cacher l'image.
