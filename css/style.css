@@ -432,3 +432,8 @@ button.lien{background:none;border:0;padding:4px 8px;font:inherit;text-decoratio
 .tv:not(.d3) .tv-scene.rev:has(.photo:not(.mappe)) .reponse strong{font-size:clamp(28px,min(12vmin,36vw/var(--m,8)),190px);overflow-wrap:break-word}.sans-mj.tv:not(.d3) .tv-scene:has(.res) .puces span{font-size:min(3.8vh,2.5vw)}
 .sans-mj .photo .panne::before{content:"Image indisponible"}@media(max-aspect-ratio:3/2){.sans-mj .tv-jeu:has(>.main-a)>header{visibility:hidden}.sans-mj .tv-jeu>.parole{margin-left:15vw}}
 .sans-mj.tv:not(.d3) .puces:has(>:nth-child(9)) span{font-size:min(3.4vh,2.2vw)}.sans-mj.tv:not(.d3) .puces:has(>:nth-child(25)) span{font-size:min(2.4vh,1.6vw)}
+/* Installer comme une appli */
+.installer{display:inline-flex;align-items:center;gap:.5em;padding:12px 22px 12px 18px;border-radius:99px;color:#fff;background:rgb(255 255 255/.14);box-shadow:inset 0 0 0 2px rgb(255 255 255/.6);font-weight:700}.installer:active{background:rgb(255 255 255/.28)}.installer .ico{font-size:24px}
+.pose h2{margin:0}.pose li>span{line-height:1.5}.pose p{margin:0}.touche{display:inline-grid;place-items:center;width:1.9em;height:1.9em;margin:0 .1em;border-radius:.5em;background:#fff;color:#0A6CFF;vertical-align:middle}.touche .ico{font-size:1.25em}
+.liens{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:14px 32px}
+@media(max-height:700px) and (max-width:699px){.pose{gap:12px}.pose li>span{line-height:1.35}.explique.pose ol{gap:10px;font-size:.94em}}

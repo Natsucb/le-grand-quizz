@@ -18,7 +18,11 @@ Les points se corrigent à tout moment avec les boutons − et + sous chaque éq
 
 Sans TV, pour les drapeaux, silhouettes, emojis, lettres et la grille de thèmes, le bouton « Montrer à tous » passe l'image en plein écran, sans la réponse : tournez l'iPad vers les joueurs.
 
-### Jouer sans maître du jeu
+### Installer le jeu comme une appli
+
+L'accueil propose « Installer le jeu comme une appli ». Sur Android et sur ordinateur (Chrome, Edge), le navigateur ouvre sa fenêtre d'installation. Sur iPhone et iPad, Apple ne le permet pas : le bouton montre les gestes (Partager, « Sur l'écran d'accueil »). Il disparaît quand le jeu est ouvert depuis son icône. Tout est dans `js/installer.js`.
+
+## Jouer sans maître du jeu
 
 Il faut un écran que tout le monde voit (ordinateur relié à la télé, ou tablette) et au moins deux téléphones. Tout le monde joue.
 
