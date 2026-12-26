@@ -571,3 +571,274 @@ Jeu vidéo|F-Zero|Mute City|Qumu|Mute City (From "F-Zero") Qumu|1072119682
 Jeu vidéo|Professeur Layton|Thème principal|Tomohito Nishiura|Professor Layton's Theme Tomohito Nishiura|1488131402
 Jeu vidéo|Dofus|Astrub|Guillaume Pladys|Astrub Guillaume Pladys|1704418367
 Jeu vidéo|Clair Obscur : Expedition 33|Lumière|Lorien Testard|Lumière Lorien Testard|3315246271
+Disney|La Reine des neiges|Le renouveau|Emmylou Homs|Le renouveau Emmylou Homs|72427141
+Disney|La Reine des neiges|L'amour est un cadeau|Guillaume Beaujolais et Emmylou Homs|L'amour est un cadeau Guillaume Beaujolais et Emmylou Homs|72427142
+Disney|La Reine des neiges|En été|Emmanuel Curtil|En été Emmanuel Curtil|72427145
+Disney|La Reine des neiges|Vuelie|Christophe Beck|Vuelie Christophe Beck|72427149
+Disney|Le Roi lion|Je voudrais déjà être roi|Dimitri Rougeul|Je voudrais déjà être roi Dimitri Rougeul|3117859
+Disney|Le Roi lion|Soyez prêtes|Jean Piat|Soyez prêtes Jean Piat|3117860
+Disney|Le Roi lion|Le lion s'endort ce soir|Jamel Debbouze|Le lion s'endort ce soir Jamel Debbouze|709964512
+Disney|Mufasa : Le Roi lion|Moi qui rêvais d'avoir un frère|Timeo|Moi qui rêvais d'avoir un frère Timeo|3697444972
+Disney|Aladdin|Prince Ali|Richard Darbois|Prince Ali Richard Darbois|668944972
+Disney|Aladdin|Nuits d'Arabie|Bernard Alane|Nuits d'Arabie Bernard Alane|668944902
+Disney|Aladdin|Je vole|Paolo Domingo|Je vole Paolo Domingo|668944922
+Disney|La Belle et la Bête|Gaston|Jean-Claude Corbel|Gaston Jean-Claude Corbel|84363769
+Disney|La Belle et la Bête|Belle|Bénédicte Lecroart|Belle Bénédicte Lecroart|84363765
+Disney|La Belle et la Bête|Je ne savais pas|Bénédicte Lecroart|Je ne savais pas Bénédicte Lecroart|84363775
+Disney|La Petite Sirène|Embrasse-la|Henri Salvador|Embrasse-la Henri Salvador|84363863
+Disney|La Petite Sirène|Pauvres âmes infortunées|Micheline Dax|Pauvres âmes infortunées Micheline Dax|84363859
+Disney|La Petite Sirène|Les poissons|Gérard Rinaldi|Les poissons Gérard Rinaldi|84363861
+Disney|Mulan|Honneur à tous|Marie-Thérèse Orain|Honneur à tous Marie-Thérèse Orain|85268730
+Disney|Mulan|Une belle fille à aimer|les soldats du film|Une belle fille à aimer les soldats du film|85268736
+Disney|Hercule|Zero to Hero (De zéro en héros)|Les Muses|Zero to Hero (De zéro en héros) Les Muses|531228901
+Disney|Hercule|Go the Distance (Le monde qui est le mien)|Roger Bart|Go the Distance (Le monde qui est le mien) Roger Bart|531228861
+Disney|Tarzan|Je veux savoir|Phil Collins|Je veux savoir Phil Collins|3697445002
+Disney|Tarzan|Two Worlds (Entre deux mondes)|Phil Collins|Two Worlds (Entre deux mondes) Phil Collins|561875002
+Disney|Pocahontas|Au détour de la rivière|Laura Mayne|Au détour de la rivière Laura Mayne|714372152
+Disney|Pocahontas|Au son calme des tam-tams|les chœurs du film|Au son calme des tam-tams les chœurs du film|714372132
+Disney|Raiponce|Je veux y croire|Maéva Méline|Je veux y croire Maéva Méline|595453812
+Disney|Raiponce|J'ai un rêve|Emmanuel Dahl|J'ai un rêve Emmanuel Dahl|595453792
+Disney|Raiponce|N'écoute que moi|Sophie Delmas|N'écoute que moi Sophie Delmas|595453772
+Disney|Vaiana|Bling-bling|Adrien Antoine|Bling-bling Adrien Antoine|136864440
+Disney|Vaiana|Notre terre|Jean-Luc Guizonne|Notre terre Jean-Luc Guizonne|136864430
+Disney|Vaiana|L'explorateur|Jean-Michel Vaubien|L'explorateur Jean-Michel Vaubien|136864434
+Disney|Vaiana 2|Aller plus loin|Cerise Calixte|Aller plus loin Cerise Calixte|3102707951
+Disney|Coco|Un poco loco|Andrea Santamaria|Un poco loco Andrea Santamaria|430264232
+Disney|Coco|Ne m'oublie pas (Ernesto de la Cruz)|Michel Lerousseau|Ne m'oublie pas (Ernesto de la Cruz) Michel Lerousseau|430264202
+Disney|Encanto|La famille Madrigal|Camille Timmerman|La famille Madrigal Camille Timmerman|1550795082
+Disney|Encanto|Dos Oruguitas|Sebastián Yatra|Dos Oruguitas Sebastián Yatra|1550795132
+Disney|Blanche-Neige|Sifflez en travaillant|Rachel Pignot|Sifflez en travaillant Rachel Pignot|578513132
+Disney|Cendrillon|Tendre rêve|les chœurs du film|Tendre rêve les chœurs du film|714305812
+Disney|Cendrillon|Chanson magique (Bibbidi-Bobbidi-Boo)|Claude Chantal|Chanson magique (Bibbidi-Bobbidi-Boo) Claude Chantal|714305862
+Disney|La Belle au bois dormant|J'en ai rêvé|les chœurs du film|J'en ai rêvé les chœurs du film|84615221
+Disney|La Princesse et la Grenouille|Mes amis de l'au-delà|Frantz Confiac|Mes amis de l'au-delà Frantz Confiac|1287103722
+Disney|La Princesse et la Grenouille|Creuse encore et encore|Liane Foly|Creuse encore et encore Liane Foly|1287103762
+Disney|Rebelle|Vers le ciel|Maéva Méline|Vers le ciel Maéva Méline|3864260611
+Disney|Wish : Asha et la bonne étoile|Je fais le vœu|Océane Demontis|Je fais le vœu Océane Demontis|2548151262
+Disney|Frère des ours|On My Way (Je m'en vais)|Phil Collins|On My Way (Je m'en vais) Phil Collins|1762561427
+Disney|Il était une fois|That's How You Know|Amy Adams|That's How You Know Amy Adams|5323413
+Disney|Zootopie 2|Zoo|Shakira|Zoo Shakira|3589406821
+Disney|Les Mondes de Ralph|When Can I See You Again?|Owl City|When Can I See You Again? Owl City|61289638
+Disney|Le Monde de Nemo|Beyond the Sea|Robbie Williams|Beyond the Sea Robbie Williams|3099838
+Disney|High School Musical|We're All in This Together|High School Musical Cast|We're All in This Together High School Musical Cast|4242714
+Disney|High School Musical 2|What Time Is It|Zac Efron et la troupe|What Time Is It Zac Efron et la troupe|3058861
+Disney|High School Musical 2|You Are the Music in Me|Zac Efron et Vanessa Hudgens|You Are the Music in Me Zac Efron et Vanessa Hudgens|3058864
+Disney|Descendants|Rotten to the Core|Dove Cameron|Rotten to the Core Dove Cameron|103804602
+Dessin animé|Code Lyokô|Un monde sans danger|Justine Sainte|Un monde sans danger Justine Sainte|617551662
+Dessin animé|Foot 2 rue|Foot 2 rue|Kool Shen|Foot 2 rue Kool Shen|5652261
+Dessin animé|Phinéas et Ferb|Générique|Marty|Générique Marty|434555252
+Dessin animé|La Bande à Picsou|DuckTales Theme|The Disney Afternoon Studio Chorus|DuckTales Theme The Disney Afternoon Studio Chorus|677778992
+Dessin animé|Le Prince d'Égypte|When You Believe|Whitney Houston et Mariah Carey|When You Believe Whitney Houston et Mariah Carey|14882236
+Dessin animé|Spirit, l'étalon des plaines|Me voilà|Bryan Adams|Me voilà Bryan Adams|729594782
+Dessin animé|Astérix et Cléopâtre|Quand l'appétit va, tout va|Roger Carel|Quand l'appétit va, tout va Roger Carel|5703445
+Dessin animé|Les Triplettes de Belleville|Belleville Rendez-vous|M|Belleville Rendez-vous M|41108411
+Dessin animé|Un monstre à Paris|La Seine|Vanessa Paradis et M|La Seine Vanessa Paradis et M|794969812
+Dessin animé|Ernest et Célestine|La chanson d'Ernest et Célestine|Thomas Fersen|La chanson d'Ernest et Célestine Thomas Fersen|2015706277
+Dessin animé|Oggy et les Cafards|Générique|Hugues Le Bars|Générique Hugues Le Bars|417705542
+Dessin animé|T'choupi|Générique|T'choupi|Générique T'choupi|6358420
+Dessin animé|Peppa Pig|Générique|Peppa Pig|Générique Peppa Pig|2352097945
+Dessin animé|Les Bisounours|Générique|Magali|Générique Magali|96808652
+Dessin animé|Mon petit poney|Générique|Charlotte|Générique Charlotte|95559652
+Dessin animé|Les Maîtres de l'univers|Musclor|Bernard Minet|Musclor Bernard Minet|594252502
+Dessin animé|Les Mondes engloutis|Générique|Vladimir Cosma et Mini-Star|Générique Vladimir Cosma et Mini-Star|93111672
+Dessin animé|Jayce et les Conquérants de la lumière|Générique|Nick Carr|Générique Nick Carr|81670582
+Dessin animé|Les Minipouss|Générique|Les Minipouss|Générique Les Minipouss|81670592
+Dessin animé|Lady Oscar|Générique|Marie Dauphin|Générique Marie Dauphin|37224071
+Dessin animé|Clémentine|Générique|Marie Dauphin|Générique Marie Dauphin|28937861
+Dessin animé|Cobra|Générique|Olivier Constantin|Générique Olivier Constantin|38892121
+Dessin animé|Barbapapa|Voici venir les Barbapapa|Ricet Barrier|Voici venir les Barbapapa Ricet Barrier|108479442
+Dessin animé|Chapi Chapo|Chapi Chapo|François de Roubaix|Chapi Chapo François de Roubaix|2120811807
+Dessin animé|Gravity Falls|Générique|Brad Breeck|Générique Brad Breeck|2608999752
+Dessin animé|Rick et Morty|Générique|Ryan Elder|Générique Ryan Elder|1392861552
+Dessin animé|Ranma ½|Générique|Bernard Minet|Générique Bernard Minet|95460102
+Dessin animé|Le Collège fou, fou, fou|Un collège fou fou fou|Bernard Minet|Un collège fou fou fou Bernard Minet|594252772
+Dessin animé|Dragon Ball Z|Générique français|Ariane|Générique français Ariane|97642096
+Dessin animé|Les Entrechats|Les Entrechats sont là !|Noam|Les Entrechats sont là ! Noam|97879694
+Dessin animé|Les Popples|Générique|Noam|Générique Noam|81670596
+Dessin animé|Diplodo|Générique|Claude Vallois|Générique Claude Vallois|97879736
+Dessin animé|Kim Possible|Call Me, Beep Me!|Christina Milian|Call Me, Beep Me! Christina Milian|855956772
+Dessin animé|Quoi d'neuf Scooby-Doo ?|What's New Scooby-Doo?|Simple Plan|What's New Scooby-Doo? Simple Plan|1427468902
+Dessin animé|Wakfu|Générique|Guillaume Houzé|Générique Guillaume Houzé|1878987867
+Dessin animé|Il était une fois… l'Homme|Toccata et fugue en ré mineur|Hello Maestro|Toccata et fugue en ré mineur Hello Maestro|1186037482
+Dessin animé|Tous en scène|Set It All Free|Scarlett Johansson|Set It All Free Scarlett Johansson|137729347
+Dessin animé|Rio|Hot Wings (I Wanna Party)|will.i.am et Jamie Foxx|Hot Wings (I Wanna Party) will.i.am et Jamie Foxx|10381634
+Dessin animé|L'Âge de glace|Send Me on My Way|Rusted Root|Send Me on My Way Rusted Root|7375715
+Dessin animé|Shrek 2|Holding Out for a Hero|Frou Frou|Holding Out for a Hero Frou Frou|145425728
+Dessin animé|Shrek 2|Accidentally in Love|Counting Crows|Accidentally in Love Counting Crows|145425722
+Dessin animé|Happy Feet|Somebody to Love|Brittany Murphy|Somebody to Love Brittany Murphy|662831
+Film|Star Wars|La Marche impériale|John Williams|La Marche impériale John Williams|493842012
+Film|La Fièvre du samedi soir|Stayin' Alive|Bee Gees|Stayin' Alive Bee Gees|139138743
+Film|Grease|Summer Nights|John Travolta et Olivia Newton-John|Summer Nights John Travolta et Olivia Newton-John|781563042
+Film|Grease|Greased Lightnin'|John Travolta|Greased Lightnin' John Travolta|781563102
+Film|Dirty Dancing|Hungry Eyes|Eric Carmen|Hungry Eyes Eric Carmen|13128242
+Film|Dirty Dancing|She's Like the Wind|Patrick Swayze|She's Like the Wind Patrick Swayze|13128241
+Film|Pulp Fiction|You Never Can Tell|Chuck Berry|You Never Can Tell Chuck Berry|646290952
+Film|Le Fabuleux Destin d'Amélie Poulain|Comptine d'un autre été|Yann Tiersen|Comptine d'un autre été Yann Tiersen|1412033732
+Film|Les Choristes|Caresse sur l'océan|Bruno Coulais|Caresse sur l'océan Bruno Coulais|2170355797
+Film|Mamma Mia !|Dancing Queen|Meryl Streep|Dancing Queen Meryl Streep|1578993
+Film|The Greatest Showman|A Million Dreams|Ziv Zaifman et Hugh Jackman|A Million Dreams Ziv Zaifman et Hugh Jackman|569294552
+Film|The Greatest Showman|Rewrite the Stars|Zac Efron et Zendaya|Rewrite the Stars Zac Efron et Zendaya|435175522
+Film|Retour vers le futur|The Power of Love|Huey Lewis & The News|The Power of Love Huey Lewis & The News|98284268
+Film|Retour vers le futur|Johnny B. Goode|Marty McFly|Johnny B. Goode Marty McFly|98284286
+Film|Les Gardiens de la Galaxie|Come and Get Your Love|Redbone|Come and Get Your Love Redbone|392284592
+Film|The Rocky Horror Picture Show|Time Warp|Richard O'Brien|Time Warp Richard O'Brien|4208543452
+Film|Flashdance|Maniac|Michael Sembello|Maniac Michael Sembello|540168502
+Film|Top Gun|Take My Breath Away|Berlin|Take My Breath Away Berlin|7675055
+Film|Pretty Woman|Oh, Pretty Woman|Roy Orbison|Oh, Pretty Woman Roy Orbison|78033230
+Film|Le Seigneur des anneaux|May It Be|Enya|May It Be Enya|483263182
+Film|Twilight|A Thousand Years|Christina Perri|A Thousand Years Christina Perri|14499484
+Film|Twilight|Decode|Paramore|Decode Paramore|5094556
+Film|Braveheart|For the Love of a Princess|James Horner|For the Love of a Princess James Horner|65442214
+Film|La vie est belle|Buongiorno principessa|Nicola Piovani|Buongiorno principessa Nicola Piovani|2485177881
+Film|Le Dîner de cons|Thème du film|Vladimir Cosma|Thème du film Vladimir Cosma|93114716
+Film|Les Visiteurs 2|Enae Volare Mezzo|Era|Enae Volare Mezzo Era|1095648
+Film|Léon|Shape of My Heart|Sting|Shape of My Heart Sting|530979521
+Film|Brice de Nice|Le casse de Brice|Jean Dujardin|Le casse de Brice Jean Dujardin|3303716671
+Film|OSS 117 : Le Caire, nid d'espions|Bambino|Jean Dujardin|Bambino Jean Dujardin|140718225
+Film|La Soupe aux choux|Générique|Raymond Lefèvre|Générique Raymond Lefèvre|5867641
+Film|Un Indien dans la ville|Chacun sa route|Tonton David et KOD|Chacun sa route Tonton David et KOD|367753611
+Film|La vérité si je mens !|Alabina|Alabina|Alabina Alabina|888369
+Film|Astérix et Obélix : Mission Cléopâtre|Générique de début|Philippe Chany|Générique de début Philippe Chany|1252507632
+Film|Un éléphant ça trompe énormément|Thème du film|Vladimir Cosma|Thème du film Vladimir Cosma|93114970
+Film|La Gloire de mon père|Thème du film|Vladimir Cosma|Thème du film Vladimir Cosma|93114798
+Film|Jean de Florette|Thème du film|Jean-Claude Petit|Thème du film Jean-Claude Petit|3034541941
+Film|37°2 le matin|C'est le vent, Betty|Gabriel Yared|C'est le vent, Betty Gabriel Yared|505069432
+Film|Emmanuelle|Emmanuelle|Pierre Bachelet|Emmanuelle Pierre Bachelet|1060053
+Film|L'Étudiante|You Call It Love|Karoline Krüger|You Call It Love Karoline Krüger|93115212
+Film|La Boum 2|Your Eyes|Cook da Books|Your Eyes Cook da Books|93113972
+Film|La Môme|Non, je ne regrette rien|Édith Piaf|Non, je ne regrette rien Édith Piaf|3156614
+Film|Ascenseur pour l'échafaud|Générique|Miles Davis|Générique Miles Davis|508354682
+Film|Il était une fois en Amérique|Deborah's Theme|Ennio Morricone|Deborah's Theme Ennio Morricone|135875778
+Film|Et pour quelques dollars de plus|Thème du film|Ennio Morricone|Thème du film Ennio Morricone|3221383301
+Film|Diamants sur canapé|Moon River|Audrey Hepburn|Moon River Audrey Hepburn|3416697441
+Film|Le Troisième Homme|The Third Man Theme|Anton Karas|The Third Man Theme Anton Karas|1253310692
+Film|Casablanca|As Time Goes By|Dooley Wilson|As Time Goes By Dooley Wilson|647944932
+Film|Certains l'aiment chaud|I Wanna Be Loved by You|Marilyn Monroe|I Wanna Be Loved by You Marilyn Monroe|1416002
+Film|Les hommes préfèrent les blondes|Diamonds Are a Girl's Best Friend|Marilyn Monroe|Diamonds Are a Girl's Best Friend Marilyn Monroe|5531981
+Film|Butch Cassidy et le Kid|Raindrops Keep Fallin' on My Head|B.J. Thomas|Raindrops Keep Fallin' on My Head B.J. Thomas|108312866
+Film|Easy Rider|Born to Be Wild|Steppenwolf|Born to Be Wild Steppenwolf|540202122
+Film|Apocalypse Now|The End|The Doors|The End The Doors|3614134
+Film|Cabaret|Cabaret|Liza Minnelli|Cabaret Liza Minnelli|729599422
+Film|Love Actually|Christmas Is All Around|Billy Mack|Christmas Is All Around Billy Mack|1540441292
+Film|Esprits rebelles|Gangsta's Paradise|Coolio|Gangsta's Paradise Coolio|1584416372
+Film|Fame|Fame|Irene Cara|Fame Irene Cara|647797132
+Film|Cocktail|Kokomo|The Beach Boys|Kokomo The Beach Boys|3091987
+Film|The Breakfast Club|Don't You (Forget About Me)|Simple Minds|Don't You (Forget About Me) Simple Minds|5079647
+Film|Stand by Me|Stand by Me|Ben E. King|Stand by Me Ben E. King|136710424
+Film|Les Goonies|The Goonies 'R' Good Enough|Cyndi Lauper|The Goonies 'R' Good Enough Cyndi Lauper|7398947
+Film|Scarface|Push It to the Limit|Paul Engemann|Push It to the Limit Paul Engemann|1851865187
+Film|Gremlins|The Gremlin Rag|Jerry Goldsmith|The Gremlin Rag Jerry Goldsmith|647943902
+Film|Beetlejuice|Générique|Danny Elfman|Générique Danny Elfman|84605675
+Film|Blade Runner|End Titles|Vangelis|End Titles Vangelis|691115
+Film|Wild Wild West|Wild Wild West|Will Smith|Wild Wild West Will Smith|13158462
+Film|Bad Boys|Bad Boys|Inner Circle|Bad Boys Inner Circle|2557399732
+Film|Charlie et ses drôles de dames|Independent Women|Destiny's Child|Independent Women Destiny's Child|5817088
+Film|Austin Powers|Soul Bossa Nova|Quincy Jones|Soul Bossa Nova Quincy Jones|119872394
+Film|Space Jam|Space Jam|Quad City DJ's|Space Jam Quad City DJ's|135872772
+Film|Batman Forever|Kiss from a Rose|Seal|Kiss from a Rose Seal|5093796
+Film|Mission impossible 2|Take a Look Around|Limp Bizkit|Take a Look Around Limp Bizkit|104011176
+Film|Roméo + Juliette|Lovefool|The Cardigans|Lovefool The Cardigans|910474
+Film|La Plage|Pure Shores|All Saints|Pure Shores All Saints|475397982
+Film|Madame Doubtfire|Dude (Looks Like a Lady)|Aerosmith|Dude (Looks Like a Lady) Aerosmith|2125097
+Film|Ocean's Eleven|A Little Less Conversation|Elvis Presley|A Little Less Conversation Elvis Presley|404045132
+Film|Arrête-moi si tu peux|Catch Me If You Can|John Williams|Catch Me If You Can John Williams|2228680
+Film|Saw|Hello Zepp|Charlie Clouser|Hello Zepp Charlie Clouser|426966262
+Film|Orgueil et Préjugés|Dawn|Dario Marianelli|Dawn Dario Marianelli|2949927
+Film|Le diable s'habille en Prada|Suddenly I See|KT Tunstall|Suddenly I See KT Tunstall|3120617
+Film|Transformers|Arrival to Earth|Steve Jablonsky|Arrival to Earth Steve Jablonsky|3583337
+Film|Sherlock Holmes|Discombobulate|Hans Zimmer|Discombobulate Hans Zimmer|647838712
+Film|Evita|Don't Cry for Me Argentina|Madonna|Don't Cry for Me Argentina Madonna|2794568
+Film|Le Fantôme de l'Opéra|The Phantom of the Opera|Emmy Rossum et Gerard Butler|The Phantom of the Opera Emmy Rossum et Gerard Butler|3582495171
+Film|Les Misérables|I Dreamed a Dream|Anne Hathaway|I Dreamed a Dream Anne Hathaway|392046092
+Film|Hairspray|You Can't Stop the Beat|la troupe du film|You Can't Stop the Beat la troupe du film|647303022
+Film|Gatsby le Magnifique|Young and Beautiful|Lana Del Rey|Young and Beautiful Lana Del Rey|66660698
+Film|Cinquante nuances de Grey|Love Me Like You Do|Ellie Goulding|Love Me Like You Do Ellie Goulding|111780476
+Film|Suicide Squad|Heathens|Twenty One Pilots|Heathens Twenty One Pilots|129568032
+Film|Joker|Bathroom Dance|Hildur Guðnadóttir|Bathroom Dance Hildur Guðnadóttir|767121772
+Film|Top Gun: Maverick|Hold My Hand|Lady Gaga|Hold My Hand Lady Gaga|1764283717
+Film|Dangereusement vôtre|A View to a Kill|Duran Duran|A View to a Kill Duran Duran|3130429
+Film|Les diamants sont éternels|Diamonds Are Forever|Shirley Bassey|Diamonds Are Forever Shirley Bassey|3124362
+Film|007 Spectre|Writing's on the Wall|Sam Smith|Writing's on the Wall Sam Smith|107900036
+Film|Mourir peut attendre|No Time to Die|Billie Eilish|No Time to Die Billie Eilish|877873612
+Film|Minecraft, le film|Steve's Lava Chicken|Jack Black|Steve's Lava Chicken Jack Black|3272583461
+Film|F1, le film|Lose My Mind|Don Toliver et Doja Cat|Lose My Mind Don Toliver et Doja Cat|3434062521
+Film|Emilia Pérez|El Mal|Zoe Saldaña|El Mal Zoe Saldaña|3180104391
+Film|Sinners|I Lied to You|Miles Caton|I Lied to You Miles Caton|3324918691
+Film|Wicked : Partie II|For Good|Cynthia Erivo et Ariana Grande|For Good Cynthia Erivo et Ariana Grande|3709373092
+Série|La croisière s'amuse|Love Boat Theme|Jack Jones|Love Boat Theme Jack Jones|104279864
+Série|Lost|Life and Death|Michael Giacchino|Life and Death Michael Giacchino|119872742
+Série|Ally McBeal|Searchin' My Soul|Vonda Shepard|Searchin' My Soul Vonda Shepard|15214257
+Série|Les Experts : Manhattan|Baba O'Riley|The Who|Baba O'Riley The Who|2121805
+Série|Monk|It's a Jungle Out There|Randy Newman|It's a Jungle Out There Randy Newman|386708791
+Série|Les Envahisseurs|The Invaders|Dominic Frontiere|The Invaders Dominic Frontiere|115571518
+Série|Clair de lune|Moonlighting|Al Jarreau|Moonlighting Al Jarreau|14637931
+Série|Une nounou d'enfer|The Nanny Named Fran|Ann Hampton Callaway|The Nanny Named Fran Ann Hampton Callaway|3569553111
+Série|Gilmore Girls|Where You Lead|Carole King|Where You Lead Carole King|119819712
+Série|Veronica Mars|We Used to Be Friends|The Dandy Warhols|We Used to Be Friends The Dandy Warhols|2126029457
+Série|True Blood|Bad Things|Jace Everett|Bad Things Jace Everett|71324168
+Série|Weeds|Little Boxes|Malvina Reynolds|Little Boxes Malvina Reynolds|67292542
+Série|Mad Men|A Beautiful Mine|RJD2|A Beautiful Mine RJD2|3507588621
+Série|Glee|Don't Stop Believin'|Glee Cast|Don't Stop Believin' Glee Cast|6580667
+Série|Sherlock|Générique|David Arnold et Michael Price|Générique David Arnold et Michael Price|3507519741
+Série|The Witcher|Toss a Coin to Your Witcher|Joey Batey|Toss a Coin to Your Witcher Joey Batey|857747182
+Série|Dark|Goodbye|Apparat et Soap&Skin|Goodbye Apparat et Soap&Skin|721562812
+Série|Better Call Saul|Générique|Little Barrie|Générique Little Barrie|134797774
+Série|New Girl|Hey Girl|Zooey Deschanel|Hey Girl Zooey Deschanel|958034982
+Série|Seinfeld|Générique|Jonathan Wolff|Générique Jonathan Wolff|1405392672
+Série|Cheers|Where Everybody Knows Your Name|Gary Portnoy|Where Everybody Knows Your Name Gary Portnoy|2083623
+Série|WandaVision|Agatha All Along|Kathryn Hahn|Agatha All Along Kathryn Hahn|1252880262
+Série|Severance|Générique|Theodore Shapiro|Générique Theodore Shapiro|1644141492
+Série|Emily in Paris|Mon Soleil|Ashley Park|Mon Soleil Ashley Park|1591205432
+Série|Pretty Little Liars|Secret|The Pierces|Secret The Pierces|11007001
+Série|Les Revenants|Hungry Face|Mogwai|Hungry Face Mogwai|835949112
+Série|San Ku Kaï|Générique|Éric Charden|Générique Éric Charden|2650515202
+Série|Soy Luna|Alas|Elenco de Soy Luna|Alas Elenco de Soy Luna|119873054
+Série|iCarly|Leave It All to Me|Miranda Cosgrove|Leave It All to Me Miranda Cosgrove|4271447
+Série|Victorious|Make It Shine|Victoria Justice|Make It Shine Victoria Justice|7282591
+Série|Un, dos, tres|Sámbame|UPA Dance|Sámbame UPA Dance|3226528581
+Série|Un, dos, tres|Once Again|UPA Dance|Once Again UPA Dance|3226528601
+Série|Rebelde|Rebelde|RBD|Rebelde RBD|1065541812
+Série|Premiers Baisers|Premier baiser|Emmanuelle|Premier baiser Emmanuelle|99314696
+Série|Les Vacances de l'amour|Les vacances de l'amour|Manuela Lopez|Les vacances de l'amour Manuela Lopez|645005412
+Série|Thierry la Fronde|Générique|Jacques Loussier|Générique Jacques Loussier|70311165
+Série|Belle et Sébastien|L'oiseau|Éric Demarsan|L'oiseau Éric Demarsan|73451928
+Série|Arsène Lupin|Gentleman cambrioleur|Jacques Dutronc|Gentleman cambrioleur Jacques Dutronc|540442
+Série|Fais pas ci, fais pas ça|Fais pas ci, fais pas ça|Jacques Dutronc|Fais pas ci, fais pas ça Jacques Dutronc|539736
+Série|Châteauvallon|Puissance et gloire|Herbert Léonard|Puissance et gloire Herbert Léonard|142785624
+Série|Commissaire Moulin|Générique|François de Roubaix|Générique François de Roubaix|429682982
+Série|Inspecteur Derrick|Générique|Orchester Les Humphries|Générique Orchester Les Humphries|766692
+Série|Le Saint|The Saint|Edwin Astley|The Saint Edwin Astley|106911602
+Série|Capitaine Furillo|Hill Street Blues|Mike Post|Hill Street Blues Mike Post|756636
+Série|Le Rebelle|Renegade|Mike Post|Renegade Mike Post|62253413
+Série|Batman (1966)|Batman Theme|Neal Hefti|Batman Theme Neal Hefti|2661713
+Série|Les Années coup de cœur|With a Little Help from My Friends|Joe Cocker|With a Little Help from My Friends Joe Cocker|548852232
+Série|La Fête à la maison : 20 ans après|Everywhere You Look|Carly Rae Jepsen|Everywhere You Look Carly Rae Jepsen|647274802
+Série|Supernatural|Carry On Wayward Son|Kansas|Carry On Wayward Son Kansas|625851
+Série|Roswell|Here with Me|Dido|Here with Me Dido|962165
+Série|Stranger Things|Running Up That Hill|Kate Bush|Running Up That Hill Kate Bush|2173954687
+Série|Mercredi|Paint It Black|Wednesday Addams|Paint It Black Wednesday Addams|2021576397
+Série|La Casa de Papel|Bella Ciao|Manu Pilas|Bella Ciao Manu Pilas|3220819551
+Série|Peacemaker|Do Ya Wanna Taste It|Wig Wam|Do Ya Wanna Taste It Wig Wam|16171484
+Jeu vidéo|Pokémon Écarlate et Violet|Celestial|Ed Sheeran|Celestial Ed Sheeran|1881236417
+Jeu vidéo|Dark Souls III|Soul of Cinder|Yuka Kitamura|Soul of Cinder Yuka Kitamura|3069125531
+Jeu vidéo|Ghost of Tsushima|The Way of the Ghost|Ilan Eshkeri et Clare Uchima|The Way of the Ghost Ilan Eshkeri et Clare Uchima|1007535352
+Jeu vidéo|Hades|No Escape|Darren Korb|No Escape Darren Korb|1078756182
+Jeu vidéo|Cyberpunk 2077|Never Fade Away|SAMURAI|Never Fade Away SAMURAI|718232982
+Jeu vidéo|Diablo|Tristram|Matt Uelmen|Tristram Matt Uelmen|3345010901
+Jeu vidéo|Hogwarts Legacy|Overture to the Unwritten|Chuck E. Myers|Overture to the Unwritten Chuck E. Myers|2119680937
+Jeu vidéo|Hollow Knight: Silksong|Silksong|Christopher Larkin|Silksong Christopher Larkin|3549763631
+Jeu vidéo|Hotline Miami|Hydrogen|MOON|Hydrogen MOON|3904277521
+Jeu vidéo|Tony Hawk's Pro Skater|Superman|Goldfinger|Superman Goldfinger|13206059
+Jeu vidéo|FIFA 98|Song 2|Blur|Song 2 Blur|3102130
+Jeu vidéo|Assassin's Creed III|Thème principal|Lorne Balfe|Thème principal Lorne Balfe|71249019
+Jeu vidéo|Far Cry 3|Make It Bun Dem|Skrillex et Damian Marley|Make It Bun Dem Skrillex et Damian Marley|25746431
+Anime|Black Butler|Monochrome no Kiss|SID|Monochrome no Kiss SID|1881735187
+Anime|Kuroko's Basket|Can Do|GRANRODEO|Can Do GRANRODEO|4293129282
+Anime|Noragami|Goya no Machiawase|Hello Sleepwalkers|Goya no Machiawase Hello Sleepwalkers|3618414102
+Anime|Toradora!|Pre-Parade|les voix de la série|Pre-Parade les voix de la série|2230716467
+Anime|Parasite|Let Me Hear|Fear, and Loathing in Las Vegas|Let Me Hear Fear, and Loathing in Las Vegas|2665262552
+Anime|Bocchi the Rock!|Seishun Complex|Kessoku Band|Seishun Complex Kessoku Band|2044744267
+Anime|Erased|Re:Re:|Asian Kung-Fu Generation|Re:Re: Asian Kung-Fu Generation|976233542
+Anime|No Game No Life|This Game|Konomi Suzuki|This Game Konomi Suzuki|2809886802
+Anime|Seven Deadly Sins|Netsujou no Spectrum|Ikimonogakari|Netsujou no Spectrum Ikimonogakari|976076782
+Anime|Demon Slayer : La Forteresse infinie|A World Where the Sun Never Rises|Aimer|A World Where the Sun Never Rises Aimer|3467184381
