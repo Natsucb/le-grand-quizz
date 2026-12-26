@@ -106,14 +106,21 @@ const parNiveau = (liste, plan) => { const nb = {}, pris = []; liste = melange(l
   for (const v of plan) { if (!liste.length) break; const p = x => Math.abs(x.niv - v) * 100 + (nb[x.th] || 0); let m = 0; for (let i = 1; i < liste.length; i++) if (p(liste[i]) < p(liste[m])) m = i; const [x] = liste.splice(m, 1); nb[x.th] = (nb[x.th] || 0) + 1; pris.push(x); } return pris; };
 
 /** Tire n éléments : jamais vus d'abord, en variant les thèmes, en écartant les thèmes exclus. plan : le niveau voulu pour chacun. */
+const DECENNIES = new Set(['50', '60', '70', '80', '90', '2000', '2010', '2020']), styles = x => [x.th, ...(x.e || [])];
+const francaise = x => styles(x).some(t => t === 'fr' || t === 'fr1');
+/** Une question dont le thème est retiré ne sort pas. Une chanson de plusieurs styles : si on n'en garde que quelques-uns, un seul suffit ; sinon, aucun ne doit être retiré. */
+const permise = (x, exclus) => !x.th || (!x.e ? !exclus.includes(x.th) : exclus.filter(t => STYLES[t]).length > Object.keys(STYLES).length / 2 ? styles(x).some(t => !exclus.includes(t)) : !styles(x).some(t => exclus.includes(t)));
 export function tirer(banque, n, exclus = [], marquer = true, plan = null) {
-  let base = BANQUES[banque].filter(x => (!x.th || !exclus.includes(x.th)) && bonne(banque)(x)); if (!base.length) base = BANQUES[banque];
+  let base = BANQUES[banque].filter(x => permise(x, exclus) && bonne(banque)(x)); if (!base.length) base = BANQUES[banque];
   const vues = new Set(lireVues()[banque] || []);
   const doser = (liste, k) => { // un style au poids, moins probable s'il vient de sortir, puis un titre au hasard dans ce style
-    const par = {}, nb = {}, pris = []; melange(liste).forEach(x => (par[x.th] ||= []).push(x));
-    while (pris.length < k) { const l = Object.keys(par).filter(t => par[t].length); if (!l.length) break; const t = auPoids(l.map(t => [t, (POIDS[t] ?? 1) / (1 + 2 * (nb[t] || 0))])); nb[t] = (nb[t] || 0) + 1;
-      const fr = Math.random() < .5 && Object.values(par).flat().filter(x => x.e === t), x = fr?.length > 9 ? fr[Math.floor(Math.random() * fr.length)] : par[t][par[t].length - 1]; // une décennie, c'est moitié chansons françaises, moitié tubes étrangers
-      par[x.th].splice(par[x.th].indexOf(x), 1); pris.push(x); }
+    const par = {}, nb = {}, pris = [], sortis = new Set(); melange(liste).forEach(x => styles(x).forEach(t => { if (!exclus.includes(t)) (par[t] ||= []).push(x); }));
+    while (pris.length < k) {
+      const l = Object.keys(par).filter(t => (par[t] = par[t].filter(x => !sortis.has(x))).length); if (!l.length) break;
+      const t = auPoids(l.map(t => [t, (POIDS[t] ?? 1) / (1 + 2 * (nb[t] || 0))])), voulu = Math.random() < .5; nb[t] = (nb[t] || 0) + 1;
+      const x = (DECENNIES.has(t) && par[t].find(x => francaise(x) === voulu)) || par[t][0]; // une décennie, c'est moitié chansons françaises, moitié tubes étrangers
+      sortis.add(x); pris.push(x);
+    }
     return melange(pris); };
   const choisir = (liste, k) => { if (plan) return parNiveau(liste, plan.slice(-k)); if (banque === 'btm' || banque === 'bte') return doser(liste, k); const pris = [], nb = {}, poids = x => nb[x.th] || 0; liste = melange(liste);
     while (pris.length < k && liste.length) { let m = 0; for (let i = 1; i < liste.length; i++) if (poids(liste[i]) < poids(liste[m])) m = i; const [x] = liste.splice(m, 1); nb[x.th] = (nb[x.th] || 0) + 1; pris.push(x); } return pris; };
@@ -151,8 +158,11 @@ export function tirerStyles(n, deja = [], exclus = []) {
   return out;
 }
 export function tirerDuStyle(s, n) {
-  const v = new Set(lireVues().btm || []), neufs = l => { l = melange(l); return [...l.filter(x => !v.has(cle(x))), ...l.filter(x => v.has(cle(x)))]; };
-  const de = c => neufs(BANQUES.btm.filter(x => x[c] === s && bonne('btm')(x))), a = [de('e'), de('s')]; if (Math.random() < .5) a.reverse();
-  const out = []; while (out.length < n && (a[0].length || a[1].length)) { const x = a[0].shift(); if (x) out.push(x); a.reverse(); } // une française, une étrangère, et ainsi de suite
+  const v = new Set(lireVues().btm || []), l = melange(BANQUES.btm.filter(x => styles(x).includes(s) && bonne('btm')(x))), tri = [...l.filter(x => !v.has(cle(x))), ...l.filter(x => v.has(cle(x)))];
+  if (!DECENNIES.has(s)) return tri.slice(0, n);
+  const a = [tri.filter(francaise), tri.filter(x => !francaise(x))], out = []; if (Math.random() < .5) a.reverse();
+  while (out.length < n && (a[0].length || a[1].length)) { const x = a[0].shift(); if (x) out.push(x); a.reverse(); } // une française, une étrangère, et ainsi de suite
   return out;
 }
+/** Ce qu'on annonce avant l'extrait : « Chanson française, années 80 », « Rock », « Années 90 ». */
+export const nomStyle = x => { const l = styles(x), d = l.find(t => DECENNIES.has(t)), g = francaise(x) ? 'Chanson française' : l.find(t => !DECENNIES.has(t)); const n = STYLES[g] || g; return n && d ? `${n}, ${STYLES[d].toLowerCase()}` : n || STYLES[d]; };
