@@ -36,7 +36,7 @@ export function creerPlateau() {
       const hum = joie[e.id] > Date.now() ? 'joie' : humeur(V, e.id), hors = V.phase === 'jeu' && !fini && (V.hors || []).includes(e.id);
       x.li.style.cssText = teinte(e.c); x.li.classList.toggle('main', main === e.id); x.li.classList.toggle('tour', !main && !fini && tour === e.id); x.li.classList.toggle('gagne', fini && hum === 'joie');
       x.li.classList.toggle('eteint', hors || !!(main || !fini && tour) && (main || tour) !== e.id);
-      if (x.vu !== e.m + hum) { x.vu = e.m + hum; x.qui.innerHTML = mascotte(e.m, hum); } if (x.nom.textContent !== e.n) x.nom.textContent = e.n;
+      if (x.vu !== e.m + (e.a || '') + hum) { x.vu = e.m + (e.a || '') + hum; x.qui.innerHTML = mascotte(e, hum); } if (x.nom.textContent !== e.n) x.nom.textContent = e.n;
       if (!attend[e.id]) ecrireScore(x, V.phase === 'salon' ? '' : String(e.s ?? '?'));
     });
   }

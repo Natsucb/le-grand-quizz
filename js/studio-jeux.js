@@ -1,5 +1,5 @@
 // Studio 3D : ce qu'on montre pour chaque jeu. Le contenu garde sa mise en page dans la page (js/ui.js, css/tele.css) ; ici, chaque élément reçoit son volume, posé exactement derrière ou à la place de son double plat.
-import * as T from '../vendor/three.mjs'; import PAYS from '../data/pays.js'; import { creerMascotte, vinyle } from './mascottes3d.js'; import { MUR } from './studio-salle.js';
+import * as T from '../vendor/three.mjs'; import PAYS from '../data/pays.js'; import { creerMascotte, vinyle } from './mascottes3d.js'; import { lireTenue } from './mascottes.js'; import { MUR } from './studio-salle.js';
 import { mot, mat, plaque, ecrivable, serre, rebond, doux, approche, hasard, toile, jeter, icone, retourner } from './studio-relief.js'; import { icoTheme } from './ui.js';
 export const ZP = MUR.z + 1.05; // le plan où se posent les textes et la face avant des plaques
 const BLOCS = '.etiq,.lettres>span,.tuile,.puces span,.indices li,.reponse,.res li,.grille b,.grille div>span,.ordre-l li,.ech li>span,.mode,.regles li,.suivante,.tv-invite,.photo>div,.platine>img,.note,.devoile .sous';
@@ -87,7 +87,7 @@ export function creerScene(monde, salle, calme, refaire) {
     const r = vinyle('#FFC61A', .25, .5); for (const s of [-1, 1]) { const m = new T.Mesh(new T.CylinderGeometry(.11, .11, b.h + .7, 14), r); m.position.set(s * (b.l / 2 + .02), .1, -.15); g.add(m); const q = new T.Mesh(new T.SphereGeometry(.19, 18, 12), r); q.position.set(s * (b.l / 2 + .02), b.h / 2 + .5, -.15); g.add(q); }
     let m = null, qui = '', y = null, niv = -1;
     return (t, x, dt) => {
-      const e = x.eq, s = x.etat; if (!e || !x.marches) return; if (qui !== e.m) { if (m) jeter(m.g); m = creerMascotte(e.m); m.g.scale.setScalar(b.h / 9); g.add(m.g); qui = e.m; y = null; }
+      const e = x.eq, s = x.etat; if (!e || !x.marches) return; if (qui !== e.m + (e.a || '')) { if (m) jeter(m.g); m = creerMascotte(e.m, lireTenue(e.a)); m.g.scale.setScalar(b.h / 9); g.add(m.g); qui = e.m + (e.a || ''); y = null; }
       const n = s.haut === false ? 0 : s.n || 0, but = (n ? x.marches[n - 1] - .33 * b.h / 10 : x.marches[0] - b.h / 10) - x.but.y; if (y === null) y = but; if (niv !== n) niv = n; const d = but - y, v = d < 0 ? 9 : 3.2; y += Math.sign(d) * Math.min(Math.abs(d), v * dt); m.g.position.set(b.l / 2 + b.h / 9 * .9, y + (d > .05 ? Math.abs(Math.sin(t * 8)) * .16 : 0), .1); m.humeur(d > .05 ? 'parle' : s.haut === false ? 'triste' : s.haut ? 'joie' : 'calme'); m.animer(t, dt);
     };
   }

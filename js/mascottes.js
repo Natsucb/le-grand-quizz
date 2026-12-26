@@ -1,60 +1,68 @@
-// Les mascottes des équipes, dessinées en SVG. Chacune a un corps, deux bras et un visage qui change selon l'humeur.
-const K = '#16103A', T = `stroke="${K}" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"`;
-const f = (d, c, p = '') => `<path d="${d}" fill="${c}" ${T} ${p}/>`, o = (x, y, rx, ry, c, p = '') => `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="${c}" ${p}/>`, t = (d, c = K, w = 6) => `<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
-const r = (x, y, w, h, a, c) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${a}" fill="${c}" ${T}/>`;
-// c : couleur des bras et des pieds ; b : épaules [gauche, droite, hauteur] ; v : visage [centre x, centre y, écart des yeux, taille] ; bec : le dessin remplace la bouche
+// Les mascottes des équipes : leurs noms, leurs couleurs, leurs accessoires, et les images qu'on en montre. Les sculptures elles-mêmes sont dans modeles/ (voir tools/mascottes.py).
+/* tons : c peau, d peau foncée, e ventre, a accent, j rose, f creux du ventre, n noir, o lueur. Le premier est la couleur naturelle. */
 export const MASCOTTES = {
-  cornichon: { n: 'Cornichon', c: '#5FB33A', b: [66, 134, 118], v: [100, 82, 19, 1],
-    d: f('M100 34q-4-14 10-20', 'none') + f('M100 26c26 0 38 20 38 46v78c0 26-14 40-38 40s-38-14-38-40V72c0-26 12-46 38-46z', '#6CC644') + o(80, 48, 5, 7, '#4C9A2C') + o(122, 56, 5, 7, '#4C9A2C') + o(78, 132, 5, 7, '#4C9A2C') + o(120, 142, 5, 7, '#4C9A2C') + o(97, 162, 5, 7, '#4C9A2C') + o(102, 40, 4, 5, '#4C9A2C') + t('M74 72c0-14 4-24 11-29', '#A6E583', 6) },
-  poulpe: { n: 'Poulpe', c: '#B07CFF', b: [50, 150, 120], v: [100, 90, 24, 1.15],
-    d: f('M38 104C34 20 166 20 162 104c0 22 4 34 14 48 8 14-10 28-22 14-2 22-24 26-30 8-4 20-28 20-32 0-8 18-28 12-30-8-14 12-30-2-22-14 10-14 14-26 14-48z', '#A66BFF') + o(66, 158, 5, 5, '#D9C2FF') + o(108, 164, 5, 5, '#D9C2FF') + o(140, 154, 5, 5, '#D9C2FF') + t('M60 66c5-13 14-20 24-23', '#D9C2FF', 7) },
-  mamie: { n: 'Mamie', c: '#F4B58C', b: [58, 142, 142], v: [100, 84, 20, .95],
-    d: o(100, 24, 24, 20, '#D9DBE8', T) + f('M56 132h88l12 58H44z', '#E8447F') + o(100, 80, 54, 52, '#D9DBE8', T) + o(100, 88, 41, 40, '#FFD2B0', T) + f('M60 76c2-30 78-30 80 0-16-12-24-14-40-14s-26 4-40 14z', '#EEF0F8') + f('M104 142l-14 20h10l-4 18 18-24h-11l7-14z', '#FFC61A', 'stroke-width="4"'),
-    a: `<g fill="none" stroke="${K}" stroke-width="5"><circle cx="80" cy="84" r="15.5"/><circle cx="120" cy="84" r="15.5"/><path d="M95.500 82q4.500-4 9 0"/></g>` },
-  robot: { n: 'Robot', c: '#8FA3BF', b: [54, 146, 146], v: [100, 82, 22, 1.05],
-    d: t('M100 40V18') + o(100, 15, 9, 9, '#FF4B3E', T) + r(60, 128, 80, 60, 14, '#8FA3BF') + r(30, 70, 16, 30, 6, '#FFC61A') + r(154, 70, 16, 30, 6, '#FFC61A') + r(42, 36, 116, 92, 22, '#B9C9DE') + `<rect x="55" y="50" width="90" height="64" rx="14" fill="#E9F7FF"/>` + o(84, 156, 7, 7, '#FF4B3E') + o(104, 156, 7, 7, '#FFC61A') + t('M120 150v13') },
-  chat: { n: 'Chat', c: '#FF9A3D', b: [60, 140, 146], v: [100, 86, 23, 1.05],
-    d: f('M142 176c34 2 40-28 26-44', 'none', 'stroke-width="18"') + t('M142 176c34 2 40-28 26-44', '#FF9A3D', 9) + f('M66 124h68l10 66H56z', '#FF9A3D') + o(100, 166, 21, 22, '#FFE1BF') + f('M48 74L46 22l36 22c12-4 24-4 36 0l36-22-2 52c8 40-20 60-52 60s-60-20-52-60z', '#FF9A3D') + f('M56 40l4 14 10-8z', '#FFB9C9', 'stroke="none"') + f('M144 40l-4 14-10-8z', '#FFB9C9', 'stroke="none"') + t('M100 44v15M85 47l3 11M115 47l-3 11', '#D9701A') + t('M30 92l22 4M30 110l22-4M170 92l-22 4M170 110l-22-4', K, 4) },
-  canard: { n: 'Canard', c: '#FFD23C', b: [56, 144, 134], v: [100, 70, 21, 1], bec: '#FF8A1F',
-    d: f('M90 28c-8-12 0-22 6-16 2-10 14-8 12 2 8-2 10 8 0 14z', '#FFD23C') + f('M100 24c34 0 48 24 46 48-2 16-6 22-2 32 12 14 18 30 14 48-4 26-30 38-58 38s-54-12-58-38c-4-18 2-34 14-48 4-10 0-16-2-32-2-24 12-48 46-48z', '#FFD23C') + o(100, 158, 32, 25, '#FFEBA0') },
-  ananas: { n: 'Ananas', c: '#FFB31F', b: [58, 142, 126], v: [100, 104, 22, 1.05],
-    d: f('M100 58C84 52 66 40 64 18c12 2 20 8 26 16-2-14 4-24 10-30 6 6 12 16 10 30 6-8 14-14 26-16-2 22-20 34-36 40z', '#2FA45B') + f('M100 54c32 0 50 28 50 66s-20 70-50 70-50-32-50-70 18-66 50-66z', '#FFC233') + t('M62 142l34 42M58 112l12 14M138 142l-34 42M142 112l-12 14M80 60l-16 18M120 60l16 18M100 152l22 24M100 152l-22 24', '#E08A00', 5) },
-  fromage: { n: 'Fromage', c: '#FFC61A', b: [44, 156, 136], v: [96, 112, 24, 1.1],
-    d: f('M34 92L126 30c22 8 38 28 40 62z', '#FFE27A') + f('M34 92h132v86c0 8-4 12-12 12H46c-8 0-12-4-12-12z', '#FFCB2E') + o(54, 168, 11, 10, '#E39B00') + o(142, 152, 13, 12, '#E39B00') + o(102, 178, 9, 7, '#E39B00') + o(120, 62, 12, 8, '#E3AE2A') + o(150, 104, 6, 6, '#E39B00') },
-  fantome: { n: 'Fantôme', c: '#FFFFFF', b: [52, 148, 118], v: [100, 82, 23, 1.15],
-    d: f('M100 20c36 0 54 30 54 66v92c0 14-14 14-20 2-6 14-22 14-26 0-2 14-20 14-24 0-6 14-20 12-24 0-4 10-14 8-14-4V86c0-36 18-66 54-66z', '#FFFFFF') + t('M138 72c4 30 2 60 2 92', '#D5D9F2', 9) },
-  cactus: { n: 'Cactus', c: '#1FA377', b: [66, 134, 106], v: [100, 82, 19, 1],
-    d: f('M100 26c24 0 36 18 36 40v88H64V66c0-22 12-40 36-40z', '#27B586') + t('M80 44v96M120 44v96M100 112v30', '#148060', 5) + f('M58 150h84l-9 40H67z', '#E8743B') + r(52, 142, 96, 16, 6, '#FF8F52') + o(112, 20, 9, 9, '#FF7BB5', T) + o(94, 18, 9, 9, '#FF7BB5', T) + o(103, 26, 7, 7, '#FFE27A', T) },
-  dino: { n: 'Dino', c: '#19B5C9', b: [58, 142, 136], v: [104, 72, 24, 1.05],
-    d: f('M58 26L36 30l12 18-20 8 16 16-20 12 20 12-18 16 24 6-14 20 30-2z', '#FF8A1F') + f('M104 20c36 0 54 20 52 52-1 20-10 32-22 38 14 14 22 30 20 52-2 20-20 28-52 28s-54-6-54-30c0-20 6-36 12-50-10-10-12-24-12-40 0-32 24-50 56-50z', '#22C3DD') + f('M104 126c22 0 32 18 30 38-2 14-14 20-30 20s-30-8-30-22c0-20 10-36 30-36z', '#C9F6FF', 'stroke="none"') + t('M80 150h48M82 166h44', '#8ADDEA', 4) },
-  pingouin: { n: 'Pingouin', c: '#39477F', b: [54, 146, 116], v: [100, 74, 18, 1], bec: '#FF8A1F',
-    d: f('M100 20c36 0 50 28 50 64 6 20 10 38 8 60-2 34-28 46-58 46s-56-12-58-46c-2-22 2-40 8-60 0-36 14-64 50-64z', '#39477F') + f('M100 62c8-22 38-16 36 14 6 22 12 40 10 64-2 28-22 40-46 40s-44-12-46-40c-2-24 4-42 10-64-2-30 28-36 36-14z', '#FFFFFF', 'stroke="none"') + f('M100 126l-22-10v22zM100 126l22-10v22z', '#FF4B3E', 'stroke-width="5"') }
+  chat: { n: 'Chat', tons: [{ c: '#FF9A3D', d: '#D8641B', e: '#FFF3E2', j: '#FF8FA6' }, { c: '#8E93A8', d: '#5E6379', e: '#F5F5FB', j: '#FFA9BC' }, { c: '#3A3450', d: '#231E38', e: '#EDEAF7', j: '#FF8FA6' }, { c: '#F6E7D2', d: '#8A5A44', e: '#FFFFFF', j: '#FF9FB4' }] },
+  renard: { n: 'Renard', tons: [{ c: '#F2702A', d: '#C44E14', e: '#FFF6EA', n: '#3B2233' }, { c: '#DDE4F2', d: '#A9B4CE', e: '#FFFFFF', n: '#4A5478' }, { c: '#5B5F78', d: '#3C4058', e: '#EDEFF8', n: '#23253A' }, { c: '#E05A8A', d: '#B23A66', e: '#FFF0F5', n: '#4B1E3A' }] },
+  panda: { n: 'Panda', tons: [{ c: '#FBFAFF', d: '#C9C6DE', n: '#2A2440', j: '#FF9DB2' }, { c: '#FFF1E0', d: '#E0C4A2', n: '#8A4B2A', j: '#FFB08A' }, { c: '#E3F0FF', d: '#B5CBEA', n: '#2C4A8C', j: '#FF9DB2' }, { c: '#FFE6F0', d: '#EBB9CE', n: '#8E2F63', j: '#FF8FB4' }] },
+  lama: { n: 'Lama', tons: [{ c: '#FFF4E2', d: '#D9B98E', e: '#F3D2A6', j: '#F5A5A0', n: '#5A3A2A', a: '#E8447F' }, { c: '#B9774A', d: '#7E4A2A', e: '#E9BE94', j: '#F5A5A0', n: '#3E2418', a: '#2BB3C9' }, { c: '#CFC9E8', d: '#968DBF', e: '#F2EEFF', j: '#F5A5C0', n: '#3E3666', a: '#FFC21F' }, { c: '#FFC9DC', d: '#E38BAC', e: '#FFEFF5', j: '#FF8FB0', n: '#7A2F55', a: '#7C5CFF' }] },
+  licorne: { n: 'Licorne', tons: [{ c: '#FFFBFF', d: '#C9A9DE', j: '#FFC2DA', a: '#FFC93C', r1: '#FF6FA8', r2: '#FF9F45', r3: '#FFD84A', r4: '#4FD1A5', r5: '#6E8BFF' }, { c: '#DCEBFF', d: '#8FA9DE', j: '#B7D0FF', a: '#E8EEFF', r1: '#3D6BFF', r2: '#5B9BFF', r3: '#7FD0FF', r4: '#A9F0FF', r5: '#C9B8FF' }, { c: '#3A2F5E', d: '#221A40', j: '#7C5CB8', a: '#FFC93C', r1: '#FF4FA0', r2: '#C04FFF', r3: '#7C5CFF', r4: '#3D9BFF', r5: '#35E0D0' }, { c: '#FFE0EC', d: '#E08FB0', j: '#FFB0CC', a: '#FFC93C', r1: '#FF4F8B', r2: '#FF77A8', r3: '#FFA0C4', r4: '#FFC4DB', r5: '#FFFFFF' }] },
+  dino: { n: 'Dino', tons: [{ c: '#2BC4D6', d: '#148FA6', e: '#E6FBE0', a: '#FF8A2B', f: '#A9DDBE' }, { c: '#7ACB45', d: '#4E9A26', e: '#FBF7C8', a: '#E5432F', f: '#D9D08A' }, { c: '#A06BFF', d: '#7440D0', e: '#FFE9FB', a: '#FFC21F', f: '#E6BEEC' }, { c: '#FF6F5E', d: '#D0402F', e: '#FFF0D0', a: '#5B2C8F', f: '#F0CB98' }] },
+  requin: { n: 'Requin', tons: [{ c: '#5E86B8', d: '#36587F', e: '#F6FAFF' }, { c: '#7C6FC4', d: '#4D4292', e: '#F8F5FF' }, { c: '#2FA6A0', d: '#167570', e: '#F0FFFB' }, { c: '#FF8FB0', d: '#D05C80', e: '#FFF6F9' }] },
+  poulpe: { n: 'Poulpe', tons: [{ c: '#A45CFF', d: '#6F2FCC', e: '#E3C9FF' }, { c: '#FF6A5C', d: '#C93A33', e: '#FFD3C2' }, { c: '#2F9BE8', d: '#1767B0', e: '#C4EBFF' }, { c: '#FF7DB4', d: '#CF4585', e: '#FFDDEB' }] },
+  grenouille: { n: 'Grenouille', tons: [{ c: '#6CCB3F', d: '#3F9526', e: '#F4FBC9' }, { c: '#28B8A2', d: '#127F70', e: '#E3FFF0' }, { c: '#FFB02E', d: '#E0631B', e: '#FFF4CF' }, { c: '#4B7BFF', d: '#2747C0', e: '#FFE27A' }] },
+  canard: { n: 'Canard', tons: [{ c: '#FFD02E', d: '#E8A012', e: '#FFF0B0', a: '#FF7F1F', n: '#A8420A' }, { c: '#FFFFFF', d: '#C9CDE4', e: '#F1F3FF', a: '#FF8F2B', n: '#A8420A' }, { c: '#8C6A50', d: '#5E4331', e: '#E2C9AE', a: '#E9A53A', n: '#7A4A10' }, { c: '#7FD3F2', d: '#3F9CC7', e: '#E0F7FF', a: '#FF9A3D', n: '#A8420A' }] },
+  pingouin: { n: 'Pingouin', tons: [{ c: '#35447F', d: '#232E5C', e: '#FFFFFF', a: '#FF9326', n: '#F0372B' }, { c: '#2B2838', d: '#191724', e: '#FFFFFF', a: '#FFB02E', n: '#2F7BFF' }, { c: '#1F8A8C', d: '#105E60', e: '#F4FFFC', a: '#FF9326', n: '#FF5FA2' }, { c: '#8A4FC9', d: '#5E2F94', e: '#FFF7FF', a: '#FFB02E', n: '#FFC21F' }] },
+  hibou: { n: 'Hibou', tons: [{ c: '#9A6238', d: '#6E4022', e: '#FFE9C4', f: '#E0B47C', a: '#FFA41F' }, { c: '#F2F3FB', d: '#BFC4DE', e: '#FFFFFF', f: '#CBD0E8', a: '#FFB02E' }, { c: '#5B6FB8', d: '#394A8C', e: '#E6ECFF', f: '#A9B8EA', a: '#FFA41F' }, { c: '#B8527A', d: '#873557', e: '#FFE3EC', f: '#EBA9C0', a: '#FFB02E' }] },
+  abeille: { n: 'Abeille', tons: [{ c: '#FFC926', d: '#E09A00', n: '#33243F' }, { c: '#FF9FC2', d: '#DC6A95', n: '#5A2350' }, { c: '#8FE0B0', d: '#4FB07C', n: '#1D4A44' }, { c: '#9FC4FF', d: '#5F8BDA', n: '#25306B' }] },
+  yeti: { n: 'Yéti', tons: [{ c: '#F3F8FF', d: '#8FB4E8', e: '#8CC4F5', a: '#6B5478', n: '#2B3A6B' }, { c: '#7FD6E8', d: '#3E93BE', e: '#E3FAFF', a: '#FFC93C', n: '#1D4A6B' }, { c: '#B98A62', d: '#7A5236', e: '#F3D3AC', a: '#FFF0D6', n: '#40261A' }, { c: '#FF9CC0', d: '#D15C8E', e: '#FFE9F1', a: '#FFC93C', n: '#6B1F45' }] },
+  alien: { n: 'Extraterrestre', tons: [{ c: '#8EDB4B', d: '#5CA82B', a: '#B9C2E6', o: '#FF5FA2', n: '#3A3566' }, { c: '#B78CFF', d: '#8455DB', a: '#D9DDF2', o: '#FFC93C', n: '#3A3566' }, { c: '#5FD0E8', d: '#2E9CBB', a: '#F1C75B', o: '#FF6A4D', n: '#5C3A1E' }, { c: '#FF8E7A', d: '#D65A48', a: '#8E98C8', o: '#7CF0C0', n: '#2A2750' }] },
+  robot: { n: 'Robot', tons: [{ c: '#C3D0E6', d: '#7F8FB4', e: '#EEF2FB', a: '#FFC21F', n: '#120E33', o: '#2B2A7A' }, { c: '#FF7A5C', d: '#8B3A2C', e: '#FFF1E6', a: '#FFE27A', n: '#1E0F1C', o: '#5A1E3C' }, { c: '#7FE0C0', d: '#3D8F78', e: '#F0FFF9', a: '#FF7DB4', n: '#0C2A2A', o: '#14504A' }, { c: '#E8C15A', d: '#94702A', e: '#FFF8E0', a: '#7C5CFF', n: '#1F1530', o: '#43287A' }] },
+  fantome: { n: 'Fantôme', tons: [{ c: '#F8F7FF', d: '#A9A4F0' }, { c: '#D8F7E6', d: '#5CCB96' }, { c: '#FFE3F0', d: '#F58ABB' }, { c: '#5A5480', d: '#2B2650' }] },
+  mamie: { n: 'Mamie', tons: [{ c: '#E8447F', d: '#B0235A', e: '#FFE3EE', p: '#FFD2B0', h: '#E4E6F2', i: '#B4B8D2', l: '#2A2450' }, { c: '#3F7BE0', d: '#2450A8', e: '#E3EEFF', p: '#8A5637', h: '#D9DBE6', i: '#A4A8C0', l: '#FFC21F' }, { c: '#2FA876', d: '#18704C', e: '#E5FFF2', p: '#F2BE94', h: '#D9A8F0', i: '#A56FC9', l: '#7A2F55' }, { c: '#8A55D9', d: '#5B2FA3', e: '#F3E8FF', p: '#C98A5E', h: '#8FD0F0', i: '#5B9CC9', l: '#E8447F' }] },
+  cornichon: { n: 'Cornichon', tons: [{ c: '#6DB836', d: '#3B7F1E', e: '#B5E06A' }, { c: '#C9D63A', d: '#8A9A1A', e: '#F0F59A' }, { c: '#2F9C6A', d: '#146644', e: '#7FDCAE' }, { c: '#E8663F', d: '#A83A1D', e: '#FFB38F' }] },
+  avocat: { n: 'Avocat', tons: [{ c: '#3F6B2A', d: '#2A4A1B', s: '#A9CF4F', e: '#F2F3A9', a: '#9A5A2E', n: '#5A2E14' }, { c: '#3A2A3F', d: '#241A28', s: '#8FBF45', e: '#F7F2B4', a: '#B8733A', n: '#6B3A18' }, { c: '#C94F6A', d: '#8E2E46', s: '#FF9FAE', e: '#FFF0E0', a: '#7A3A8E', n: '#4B1E5A' }, { c: '#2C7F8E', d: '#1A5662', s: '#7FD9D0', e: '#EFFFF2', a: '#E08A3C', n: '#9A5518' }] },
+  ananas: { n: 'Ananas', tons: [{ c: '#FFB92B', d: '#D9760A', e: '#FFE08A', s: '#1F8A4C', f: '#4CC46E' }, { c: '#FF8A5C', d: '#C9482A', e: '#FFD0A8', s: '#1F8A4C', f: '#5FD07A' }, { c: '#FF9CC4', d: '#D0578F', e: '#FFE0EE', s: '#2A7F8E', f: '#5FD0C8' }, { c: '#B7D64A', d: '#6F9A1F', e: '#F0FAA8', s: '#2F6B3A', f: '#6FB83F' }] },
+  cactus: { n: 'Cactus', tons: [{ c: '#2FB583', d: '#137A58', e: '#FFE2B8', a: '#EF7A3E', f: '#B84A1C', j: '#FF6FAE' }, { c: '#8FC94A', d: '#5A8F22', e: '#FFFFFF', a: '#4B7BFF', f: '#2A4AB0', j: '#FFC21F' }, { c: '#3F9FB8', d: '#1F6A80', e: '#FFE27A', a: '#F2F0FF', f: '#B4AEDC', j: '#FF5F5F' }, { c: '#E88FC0', d: '#B5528A', e: '#FFF0C0', a: '#35C2A0', f: '#178066', j: '#FFFFFF' }] },
+  fromage: { n: 'Fromage', tons: [{ c: '#FFCB35', d: '#E09410' }, { c: '#FFF0CC', d: '#D9B57C' }, { c: '#FF9A45', d: '#D0621A' }, { c: '#A9C8F2', d: '#5F86C4' }] },
+  burger: { n: 'Burger', tons: [{ c: '#E9A04A', d: '#B9661F', e: '#FFE6B8', g: '#FFF4D6', s: '#6CC63C', t: '#EB3B2E', a: '#FFC72B', v: '#6B3420' }, { c: '#3A3040', d: '#201826', e: '#8A7A8E', g: '#FFF4D6', s: '#8FD63C', t: '#FF5A3C', a: '#FFB31F', v: '#8A4426' }, { c: '#F28FB0', d: '#C9557E', e: '#FFE3EC', g: '#FFFFFF', s: '#5FCFA0', t: '#8A4FD0', a: '#FFE27A', v: '#7A3A4A' }, { c: '#E9A04A', d: '#B9661F', e: '#FFE6B8', g: '#6B4A2A', s: '#2F9C50', t: '#FFB31F', a: '#FFF0D0', v: '#4F8A3A' }] }
 };
-export const LISTE_MASCOTTES = Object.keys(MASCOTTES);
-/* Humeurs : calme, parle (a la main), joie, triste, dodo. */
-function visage([x, y, e, k], bec, hum) {
-  const g = x - e, d = x + e, by = y + 22 * k, oeil = (X, s) => ({
-    calme: `<g class="oeil">${o(X, y, 7.500 * k, 9.500 * k, K)}${o(X + 2.500 * k, y - 3.500 * k, 2.600 * k, 3 * k, '#fff')}</g>`,
-    parle: `<g class="oeil">${o(X, y - 1, 9.500 * k, 11.500 * k, K)}${o(X + 3 * k, y - 5 * k, 3.600 * k, 4 * k, '#fff')}</g>`,
-    joie: t(`M${X - 9 * k} ${y + 4 * k}q${9 * k} ${-14 * k} ${18 * k} 0`), dodo: t(`M${X - 9 * k} ${y}q${9 * k} ${9 * k} ${18 * k} 0`),
-    triste: `${o(X, y + 2, 6.500 * k, 8 * k, K)}${o(X + 2 * k, y - 1, 2.200 * k, 2.600 * k, '#fff')}${t(`M${X - 9 * k * s} ${y - 9 * k}L${X + 8 * k * s} ${y - 16 * k}`, K, 5)}`
-  })[hum];
-  const bouche = bec ? (['joie', 'parle'].includes(hum) ? f(`M${x - 17 * k} ${by - 4}h${34 * k}q${-6 * k} ${27 * k} ${-17 * k} ${27 * k}t${-17 * k} ${-27 * k}z`, '#C22F2F') + f(`M${x - 21 * k} ${by - 1}q${21 * k} ${-23 * k} ${42 * k} 0q${-21 * k} ${8 * k} ${-42 * k} 0z`, bec) : f(`M${x - 19 * k} ${by + (hum === 'triste' ? 7 : 2)}q${19 * k} ${-24 * k} ${38 * k} 0q${-19 * k} ${hum === 'triste' ? -2 : 17 * k} ${-38 * k} 0z`, bec)) : {
-    calme: t(`M${x - 10 * k} ${by - 2}q${10 * k} ${10 * k} ${20 * k} 0`), dodo: o(x, by + 3, 4.500 * k, 5.500 * k, K), triste: t(`M${x - 10 * k} ${by + 7}q${10 * k} ${-12 * k} ${20 * k} 0`),
-    joie: f(`M${x - 15 * k} ${by - 4}h${30 * k}q0 ${22 * k} ${-15 * k} ${22 * k}t${-15 * k} ${-22 * k}z`, '#C22F2F', 'stroke-width="5"') + o(x, by + 11 * k, 7 * k, 4 * k, '#FF9DB0'), parle: f(`M${x - 8 * k} ${by + 2}a${8 * k} ${8 * k} 0 1 1 ${16 * k} 0a${8 * k} ${9 * k} 0 1 1 ${-16 * k} 0z`, '#C22F2F', 'stroke-width="5"')
-  }[hum];
-  const joues = ['joie', 'calme'].includes(hum) ? o(g - 12 * k, y + 14 * k, 6 * k, 4 * k, '#FF6F91', 'opacity=".55"') + o(d + 12 * k, y + 14 * k, 6 * k, 4 * k, '#FF6F91', 'opacity=".55"') : '';
-  return joues + oeil(g, 1) + oeil(d, -1) + `<g class="bouche">${bouche}</g>` + (hum === 'triste' ? `<path class="larme" d="M${d + 9 * k} ${y + 12}q8 11 0 15q-8-4 0-15z" fill="#7FD6FF" stroke="${K}" stroke-width="3"/>` : '');
+/* h tête, l lunettes, c cou, m main, d dos. Les clés sont les noms des fichiers de modeles/. */
+export const ACCESSOIRES = {
+  h: { n: 'Tête', l: { casquette: 'Casquette', beret: 'Béret', bonnet: 'Bonnet', hautforme: 'Haut-de-forme', fete: 'Chapeau de fête', cowboy: 'Cow-boy', sombrero: 'Sombrero', toque: 'Toque de chef', pirate: 'Pirate', viking: 'Viking', sorcier: 'Sorcier', fleurs: 'Couronne de fleurs', casque: 'Casque audio', aureole: 'Auréole' } },
+  l: { n: 'Yeux', l: { rondes: 'Lunettes rondes', soleil: 'Lunettes de soleil', coeurs: 'Lunettes cœurs', etoiles: 'Lunettes étoiles', pixels: 'Lunettes pixels', cinema: 'Lunettes 3D', ski: 'Masque de ski', monocle: 'Monocle' } },
+  c: { n: 'Cou', l: { echarpe: 'Écharpe', noeudpap: 'Nœud papillon', cravate: 'Cravate', medaille: 'Médaille', collier: 'Collier de fleurs', bandana: 'Bandana', grelot: 'Grelot' } },
+  m: { n: 'Main', l: { micro: 'Micro', ballon: 'Ballon', drapeau: 'Drapeau', baguette: 'Baguette', glace: 'Glace', cocktail: 'Cocktail', gant: 'Main de supporter', sabre: 'Épée lumineuse', trophee: 'Trophée' } },
+  d: { n: 'Dos', l: { cape: 'Cape', ange: 'Ailes d’ange', papillon: 'Ailes de papillon', sac: 'Sac à dos', jetpack: 'Jetpack', guitare: 'Guitare', coquille: 'Carapace' } }
+};
+export const tonsDe = k => MASCOTTES[k].tons, LISTE_MASCOTTES = Object.keys(MASCOTTES);
+
+// ---------- la tenue : { t : couleur, h, l, c, m, d : accessoires }, écrite « couleur.tête.yeux.cou.main.dos » pour voyager d'un écran à l'autre
+const RANGS = Object.keys(ACCESSOIRES);
+export function lireTenue(s) { const [t, ...r] = String(s || '').split('.'), o = {}; if (+t > 0 && +t < 4) o.t = +t | 0; RANGS.forEach((c, i) => { if (Object.hasOwn(ACCESSOIRES[c].l, r[i] || '')) o[c] = r[i]; }); return o; }
+export const ecrireTenue = o => { const s = [o.t || 0, ...RANGS.map(c => o[c] || '')].join('.'); return s === '0.....' ? '' : s; };
+// changé tout seul par tools/version.py quand une sculpture ou une image de mascotte change
+export const TIRAGE = '580346e0';
+export const tenueNette = s => ecrireTenue(lireTenue(s));
+export function tenueAuHasard() { const au = l => l[Math.floor(Math.random() * l.length)], o = { t: Math.floor(Math.random() * 4) }; for (const c of RANGS) if (Math.random() < { h: .8, l: .5, c: .5, m: .45, d: .4 }[c]) o[c] = au(Object.keys(ACCESSOIRES[c].l)); return o; }
+
+// ---------- les images
+/* Une mascotte sans tenue a ses photos dans img/masc (tools/rendus.mjs). Avec une tenue, js/portraits.js la photographie sur place ; en attendant, on montre une autre photo d'elle. */
+const HUMEURS = ['calme', 'parle', 'joie', 'triste', 'dodo'], tirages = {}, demandes = new Set();
+const nue = (k, hum, r) => `img/masc/${k}-${r ? 'joie' : hum}${r}.webp?${TIRAGE}`;
+function demander(k, a, hum, r, vite) {
+  const cle = [k, a, hum, r].join('|'); if (tirages[cle] || demandes.has(cle)) return; demandes.add(cle);
+  import('./portraits.js').then(m => m.portrait({ k, hum, roi: !!r, deco: lireTenue(a), l: 480, vite })).then(u => { tirages[cle] = u; document.querySelectorAll('[data-p]').forEach(i => { if (i.dataset.p === cle) { i.setAttribute(i.localName === 'image' ? 'href' : 'src', u); i.removeAttribute('data-p'); } }); }).catch(() => {});
 }
-const COURONNE = `<g class="couronne">${f('M66 30L58-8l24 16L100-16l18 24 24-16-8 38z', '#FFC61A')}${o(100, 16, 5, 5, '#E5342B')}${o(80, 19, 4, 4, '#2447F9')}${o(120, 19, 4, 4, '#2447F9')}</g>`;
-const HAUT = { cornichon: 6, poulpe: 26, mamie: 2, robot: 2, chat: 24, canard: 10, ananas: 6, fromage: 34, fantome: 4, cactus: 6, dino: 6, pingouin: 6 };
-const membre = (d, c) => t(d, K, 21) + t(d, c, 10);
-/** Une mascotte entière. hum : son humeur ; roi : avec la couronne. C'est la même qu'à la télé, photographiée d'avance (tools/rendus.mjs) ; si l'image manque, on la dessine. */
-export const mascotte = (k, hum = 'calme', roi = false) => { if (!MASCOTTES[k]) k = 'cornichon'; const r = roi ? '-roi' : ''; return `<img class="masc r3 h-${hum}${r}" src="img/3d/${k}-${roi ? 'joie' : hum}${r}.webp" width="480" height="${roi ? 640 : 540}" alt="" decoding="sync" draggable="false" data-m="${k},${hum},${r}">`; };
-if (typeof document !== 'undefined') document.addEventListener('error', ev => { const m = ev.target.dataset?.m; if (m) { const [k, hum, r] = m.split(','); ev.target.outerHTML = dessin(k, hum, !!r); } }, true);
+/** L'adresse de la photo d'une équipe, pour qui n'utilise pas une balise img. */
+export function photo(e, hum = 'calme', roi = false) { const k = MASCOTTES[e.m] ? e.m : 'chat', a = tenueNette(e.a), r = roi ? '-roi' : ''; if (roi) hum = 'joie'; if (!a) return { src: nue(k, hum, r) }; const cle = [k, a, hum, r].join('|'); if (tirages[cle]) return { src: tirages[cle] }; demander(k, a, hum, r, true); const autre = HUMEURS.map(x => tirages[[k, a, x, ''].join('|')]).find(Boolean); return { src: !roi && autre || nue(k, hum, r), cle }; }
+/** La mascotte d'une équipe ({ m, a }) ou une mascotte nue (son nom). hum : son humeur ; roi : avec la couronne. */
+export const mascotte = (e, hum = 'calme', roi = false) => { if (typeof e === 'string') e = { m: e }; const r = roi ? '-roi' : '', { src, cle } = photo(e, hum, roi); return `<img class="masc r3 h-${hum}${r}" src="${src}" ${cle ? `data-p="${cle}"` : ''} width="480" height="${roi ? 640 : 540}" alt="" decoding="sync" draggable="false" data-m="${e.m},${hum},${r}">`; };
+/** Prépare d'avance les photos d'une équipe. */
+export function preparer(e) { const a = tenueNette(e.a); for (const x of HUMEURS) if (a) demander(e.m, a, x, '', x === 'calme'); else new Image().src = nue(e.m, x, ''); if (a) demander(e.m, a, 'joie', '-roi'); }
+if (typeof document !== 'undefined') document.addEventListener('error', ev => { const m = ev.target.dataset?.m; if (m && ev.target.classList.contains('masc')) { const [k, hum, r] = m.split(','); ev.target.outerHTML = dessin(k, hum, !!r); } }, true);
+/** Le dessin de secours, si une photo manque : une bouille ronde à la couleur du personnage. */
 export function dessin(k, hum = 'calme', roi = false) {
-  const m = MASCOTTES[k] || MASCOTTES.cornichon, [g, d, y] = m.b, bras = { calme: [[-22, 22], [22, 22]], dodo: [[-14, 30], [14, 30]], triste: [[-12, 34], [12, 34]], joie: [[-26, -44], [26, -44]], parle: [[-22, 20], [26, -40]] }[hum];
-  const bd = (x, [dx, dy], s) => `<g class="bras b${s}" style="transform-origin:${x}px ${y}px">${membre(`M${x} ${y}q${dx * 1.100} ${dy > 0 ? 2 : 6} ${dx} ${dy}`, m.c)}</g>`;
-  const corps = `<g class="pieds">${o(80, 192, 17, 9, m.bec || m.c, T)}${o(120, 192, 17, 9, m.bec || m.c, T)}</g>${bd(g, bras[0], 'g')}${bd(d, bras[1], 'd')}${m.d}`;
-  return `<svg class="masc h-${hum}" viewBox="-14 ${roi ? -34 : -8} 228 ${roi ? 242 : 216}" aria-hidden="true"><g class="tout"><g class="colle">${corps}</g>${corps}${visage(m.v, m.bec, hum)}${m.a || ''}${roi ? `<g transform="translate(0 ${HAUT[k] || 0})">${COURONNE}</g>` : ''}</g>${hum === 'dodo' ? '<g class="zzz"><text x="150" y="40">z</text><text x="170" y="20">Z</text></g>' : ''}</svg>`;
+  const { c, e = '#fff' } = MASCOTTES[MASCOTTES[k] ? k : 'chat'].tons[0], K = '#16103A', T = `stroke="${K}" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"`, arc = (x, y, s) => `<path d="M${x - 10} ${y}q10 ${-13 * s} 20 0" fill="none" ${T}/>`, h = hum === 'joie';
+  const oeil = x => h ? arc(x, 92, 1) : hum === 'dodo' ? arc(x, 88, -1) : `<ellipse cx="${x}" cy="88" rx="9" ry="12" fill="${K}"/><circle cx="${x + 3}" cy="83" r="3.500" fill="#fff"/>`, bouche = h || hum === 'parle' ? `<path d="M84 110h32q0 24-16 24t-16-24z" fill="#C22F2F" ${T}/>` : arc(100, hum === 'triste' ? 124 : 114, hum === 'triste' ? 1 : -1), b = h ? -44 : 26;
+  return `<svg class="masc h-${hum}" viewBox="-14 ${roi ? -34 : -8} 228 ${roi ? 242 : 216}" aria-hidden="true"><path d="M50 128l-24 ${b}M150 128l24 ${b}" fill="none" stroke="${K}" stroke-width="24" stroke-linecap="round"/><path d="M50 128l-24 ${b}M150 128l24 ${b}" fill="none" stroke="${c}" stroke-width="13" stroke-linecap="round"/><ellipse cx="80" cy="190" rx="19" ry="10" fill="${c}" ${T}/><ellipse cx="120" cy="190" rx="19" ry="10" fill="${c}" ${T}/><path d="M100 22c40 0 56 32 56 74s-12 90-56 90-56-48-56-90 16-74 56-74z" fill="${c}" ${T}/><ellipse cx="100" cy="156" rx="28" ry="24" fill="${e}"/>${oeil(78)}${oeil(122)}${bouche}${roi ? `<path d="M66 28l-6-40 22 16 18-24 18 24 22-16-6 40z" fill="#FFC61A" ${T}/>` : ''}</svg>`;
 }
