@@ -50,3 +50,16 @@
 .d3 .mural .tuile.bon{outline:.9cqh solid #fff;outline-offset:-.2cqh;border-radius:3cqh}.d3 .mural .tuile.bon b{background:#fff;color:#0B5B40}
 /* L’Image cachée : une ligne de points sous la photo ; Où est-ce ? : la carte à gauche, les distances à droite */
 .d3 .mural:not(.rev) .photo:has(.flou){--h:55cqh!important}.d3 .mural .enjeu{font-size:6.6cqh;margin-top:2.4cqh}.d3 .mural.rev:has(.mappe){display:grid;grid-template-columns:auto auto;align-content:center;justify-content:center;align-items:center;gap:2.5cqh 3cqw}.d3 .mural.rev:has(.mappe)>*{margin:0}.d3 .mural.rev .mappe{--h:68cqh!important;--l:54cqw!important}.d3 .mural.rev:has(.mappe)>.res{width:auto;max-width:40cqw;display:grid;grid-template-columns:1fr;gap:2cqh;font-size:4.2cqh}.d3 .mural.rev:has(.mappe)>.res span{white-space:nowrap}
+
+/* De près : l'image à deviner prend au moins 70 % de la hauteur de l'écran, sa question passe dessous (js/studio.js, depres) */
+.d3.de-pres .mural.tv-scene:not(:has(.tuiles)):has(.photo,.drapeau,.pays){display:flex;flex-flow:row wrap;align-content:center;align-items:center;justify-content:center;gap:1.4cqh 3cqw;padding:5cqh 0 0}
+.d3.de-pres .mural.tv-scene:not(:has(.tuiles))>.visuel{order:-1;flex:0 0 100%;max-width:none;justify-items:center;justify-content:center;display:grid}.d3.de-pres .mural.tv-scene:not(:has(.tuiles)):has(.photo,.drapeau,.pays)>*{margin:0}
+.d3.de-pres .mural.tv-scene:not(:has(.tuiles)) .photo{--h:77cqh!important;--l:var(--vl)!important;gap:.4cqh}.d3.de-pres .mural:not(:has(.tuiles)) .photo figcaption{font-size:1.9cqh;line-height:1.1;min-height:1.1em}
+.d3.de-pres .mural:not(:has(.tuiles)) .drapeau img{height:auto!important;max-height:76cqh;width:auto;max-width:var(--vl);min-height:0}.d3.de-pres .mural:not(:has(.tuiles)) .pays{height:78cqh;width:78cqh;flex-basis:78cqh}
+.d3.de-pres .mural:has(.photo):not(:has(.tuiles)) .etiq{font-size:5cqh}.d3.de-pres .mural .enjeu{font-size:5.6cqh;margin:0}.d3.de-pres .mural:not(:has(.tuiles)):has(.photo) .dit{font-size:6cqh}
+.d3.de-pres .tv-jeu.a-main.visuelle .mural:has(.photo)>:is(.etiq,.lab,.dit){visibility:visible!important}
+.d3.de-pres .mural.tv-scene:has(.visuel):has(.tuiles){column-gap:4cqw}.d3.de-pres .mural:has(.tuiles) .drapeau img{max-height:64cqh;width:48cqw}.d3.de-pres .mural:has(.tuiles) .pays{height:76cqh;width:76cqh}.d3.de-pres .mural:has(.visuel)>.tuiles{min-width:34cqw}
+/* À la réponse : la photo reste grande, les points se rangent à sa droite */
+.d3 .mural.rev:has(.photo:not(.mappe)){display:grid;grid-template-columns:auto auto;place-content:center;align-items:center;gap:0 3cqw;padding:0}.d3 .mural.rev:has(.photo:not(.mappe))>*{margin:0}.d3 .mural.rev:has(.photo:not(.mappe))>:is(.etiq,.enjeu){display:none}.d3 .mural.rev .photo:not(.mappe){--h:84cqh!important;--l:60cqw!important}.d3 .mural.rev:has(.photo:not(.mappe))>.res{display:grid;grid-template-columns:1fr;max-width:32cqw;gap:2.4cqh;font-size:5.4cqh}
+.d3 .mural.rev:has(.photo:not(.mappe))>.res span{display:none}.d3.de-pres .mural:has(.drapeau):has(.tuiles)>.question{margin-bottom:4cqh}
+.d3 .mural .recap{width:92cqw;gap:1.3cqh}.d3 .mural:has(.recap){padding:2cqh 0 0}.d3 .mural:has(.recap) .etiq{font-size:5cqh}.d3 .mural:has(.recap)>*+*{margin-top:2.2cqh}.d3 .mural .recap li{font-size:5.4cqh;border-radius:2.4cqh;padding:1.2cqh 2cqw 1.7cqh;gap:0 1.6cqw;min-height:11.4cqh;line-height:1.08}

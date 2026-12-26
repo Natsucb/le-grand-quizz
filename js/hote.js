@@ -1,5 +1,5 @@
 // Écran du maître du jeu : il détient l'état de la partie et l'envoie aux autres écrans.
-import { h, ico, ico3, logo, decor, COULEURS, teinte, pl, pts, scene, resultats, badgeMode, minuteur, battre, podium, classement, confettis, garderEveille, mel, liste, typo, devoilement, victoire, aEq, deEq } from './ui.js';
+import { h, ico, ico3, logo, decor, COULEURS, teinte, pl, pts, scene, recap, resultats, badgeMode, minuteur, battre, podium, classement, confettis, garderEveille, mel, liste, typo, devoilement, victoire, aEq, deEq } from './ui.js';
 import { EPREUVES, FORMULES, duree, parole, publique, aFaire, carton, courante, remplacer, MODES, mode } from './epreuves.js';
 import { THEMES, STYLES, FAMILLES, ECRANS, tirer, tirerThemes, tirerDuTheme, tirerStyles, tirerDuStyle, total, nbVues, oublierVues, signalees, signaler, remettre, suivreVues, reprendreVues, DOSES, progression } from './contenu.js';
 import { mascotte, MASCOTTES, LISTE_MASCOTTES, tenueNette } from './mascottes.js'; import { BUZZERS, buzzerAuHasard, ouvrirSons, prendreSon, sonotheque, tirerSurprise } from './buzzers.js'; import { vestiaire, essayer, vitrine, ouvrirVestiaire } from './vestiaire.js'; import { controler, tableau, ecouter, buzzers } from './controle.js'; import { creerHote } from './net.js'; import { compteRendu, journalNeuf, debutEpreuve, finEpreuve, souci, suivreQuestion, suivreReponse } from './bilan.js'; import * as son from './audio.js'; import qrcode from '../vendor/qrcode.mjs';
@@ -112,7 +112,7 @@ function vue(cid) {
 // Un téléphone dit seulement où en est le jeu : la question, les propositions et les images restent chez le maître du jeu.
 function telephone(R, s, e) {
   s = publique(s); const m = !!e && s.tour === e.id;
-  if (s.tour && (m ? !s.dit : !['pret', 'jeu', 'fin'].includes(R.etape)) && !s.big && (!s.in || s.in.k === 'attente')) { s.dit = R.etape === 'reveal' ? 'Écoutez la réponse' : m ? 'À vous !' : `Au tour ${deEq(H.team(s.tour)?.n || '')}`; delete s.lab; delete s.info; }
+  if (s.tour && (m ? !s.dit : !['pret', 'jeu', 'fin'].includes(R.etape)) && !s.big && (!s.in || s.in.k === 'attente')) { s.dit = R.etape === 'reveal' ? 'Écoutez la réponse' : m ? 'À vous !' : `Au tour ${deEq(H.team(s.tour)?.n || '')}`; if (R.k !== 'grille' || R.etape !== 'question') delete s.lab; delete s.info; }
   if (!s.in) s.in = { k: 'attente', t: R.etape === 'reveal' || R.etape === 'fin' ? '' : m && s.gril ? 'Annoncez votre thème et votre niveau au maître du jeu' : m ? 'Écoutez le maître du jeu, concertez-vous et répondez à voix haute' : s.tour ? 'Écoutez bien le maître du jeu' : '' };
   return s;
 }
@@ -127,6 +127,7 @@ function tele(R, s) {
   else if (s.map) { t.map = fini ? s.map : { c: s.map.c, pts: [] }; t.lab = s.lab; }
   else if (s.img || s.emo || s.mot) { Object.assign(t, { img: s.img, emo: s.emo, mot: s.mot, pre: s.pre }); if (!s.tour) t.lab = s.lab; }
   else if (!t.dit && !t.lab && !t.big && !t.gril && !t.info && !t.disque) t.dit = fini ? 'Écoutez la réponse' : 'Écoutez bien le maître du jeu';
+  if (s.recap) t.recap = s.recap;
   if (!t.lab) delete t.th;
   if (t.info && !t.ch && !t.dit && !t.lab && !t.big && !t.gril && !t.disque && !amontrer(t)) { t.dit = t.info; delete t.info; }
   return t;
@@ -143,7 +144,7 @@ function defile(R, s) {
 // Buzzer en plus : il buzze comme les autres, mais ne voit ni les cartes secrètes ni les champs de réponse.
 function sceneBuzzer(R, ep, id) {
   const s = ep.m.scene(R, id, H), k = s.in?.k; if (k === 'buzz' || k === 'bilan') return s;
-  const v = ep.m.scene(R, null, H), t = k === 'pret' || k === 'carte' || k === 'dessin' ? 'À votre équipe de deviner !' : k === 'lieu' ? 'Concertez-vous : le point se place sur le téléphone principal' : k && k !== 'attente' ? 'Concertez-vous : la réponse s’écrit sur le téléphone principal' : s.in?.t || '';
+  const v = ep.m.scene(R, null, H), t = k === 'pret' || k === 'carte' || k === 'dessin' ? 'À votre équipe de deviner !' : k === 'case' ? 'Concertez-vous : la case se choisit sur le téléphone principal' : k === 'lieu' ? 'Concertez-vous : le point se place sur le téléphone principal' : k && k !== 'attente' ? 'Concertez-vous : la réponse s’écrit sur le téléphone principal' : s.in?.t || '';
   return { ...v, in: { k: 'attente', t } };
 }
 const pousser = () => net && Object.keys(roles).forEach(c => { if (Date.now() - (vus[c] || 0) < 20000) net.envoyer(c, vue(c)); });
@@ -274,7 +275,7 @@ function rendre() {
   if (G.phase === 'jeu') {
     const R = G.R, e = EPREUVES[R.k], s = e.m.scene(R, null, H), m = R.att ? { ...e.m.mj(R, H), ...ATTENTE } : e.m.mj(R, H), g = R.etape === 'main' && H.team(R.main);
     c = barre(h(e.nom), G.duel ? `entre ${liste(G.duel.map(i => h(H.team(i)?.n)))}` : `${R.i + 1} sur ${R.items.length}`) + `<main class="mj-jeu"><section class="mj-scene">${g ? `<div class="main-a" style="${teinte(g.c)}">${ico('buzz')}<span>La parole est ${h(aEq(g.n))}${R.qui ? ` <small>(${h(R.qui)})</small>` : ''}</span></div>` : ''}${minuteur(R.chrono)}${m.lire ? `<h2 class="question">${h(m.lire)}</h2>` : scene({ ...s, rep: null, note: null }, 'mj', G.eq)}</section>
-    ${m.sec ? `<div class="secret ${m.petit ? 'petit' : ''}"><small>${ico('eye')} Pour vos yeux seulement</small><strong>${m.sec}</strong>${m.note ? `<p>${h(m.note)}</p>` : ''}${m.anec ? `<p class="anec"><b>À raconter</b>${typo(m.anec)}</p>` : ''}</div>` : ''}<div class="mj-plus">${amontrer(s) ? `<div class="mj-ligne"><button class="b moyen go" data-g="montrer">${ico('montrer')}<span>Montrer à tous</span></button></div>` : ''}${m.plus || ''}${resultats(s.res, G.eq)}</div>${m.anec && (R.etape === 'reveal' || R.etape === 'fin') ? '' : `<p class="a-faire" role="status">${ico('next')}<span>${h(R.att ? 'Roulement de tambour sur la télé… La réponse tombe toute seule.' : aFaire(R, H))}</span></p>`}<div class="mj-btns">${m.btns.map(btn).join('')}</div></main>${rail()}`;
+    ${m.sec ? `<div class="secret ${m.petit ? 'petit' : ''}"><small>${ico('eye')} Pour vos yeux seulement</small><strong>${m.sec}</strong>${m.note ? `<p>${h(m.note)}</p>` : ''}${m.anec ? `<p class="anec"><b>À raconter</b>${typo(m.anec)}</p>` : ''}</div>` : ''}<div class="mj-plus">${amontrer(s) ? `<div class="mj-ligne"><button class="b moyen go" data-g="montrer">${ico('montrer')}<span>Montrer à tous</span></button></div>` : ''}${m.plus || ''}${resultats(s.res, G.eq)}${s.recap ? recap(s.recap.l) : ''}</div>${m.anec && (R.etape === 'reveal' || R.etape === 'fin') ? '' : `<p class="a-faire" role="status">${ico('next')}<span>${h(R.att ? 'Roulement de tambour sur la télé… La réponse tombe toute seule.' : aFaire(R, H))}</span></p>`}<div class="mj-btns">${m.btns.map(btn).join('')}</div></main>${rail()}`;
   }
   if (G.phase === 'scores') { const reste = G.prog.slice(G.ri + 1), n = G.ri + 1; c = barre('Classement', `après ${pl(n, 'épreuve')}`) + `<main class="mj-scores"><div class="colonne">${podium(G.eq, 'mj' + G.ri)}${voile() ? `<p class="a-faire">${ico('eye')}<span>${reste.length ? 'Dernière ligne droite : vous seul voyez les scores. Les joueurs les découvriront à la fin.' : 'Vous seul voyez les scores. Touchez le bouton jaune pour les dévoiler un par un.'}</span></p>` : ''}</div><section class="suite"><h2>${reste.length ? 'La suite' : 'C’était la dernière épreuve'}</h2><ol>${reste.map((p, i) => `<li><button data-g="aller" data-v="${n + i}" style="${teinte(EPREUVES[p.k].coul)}">${ico(p.k)}<span>${h(EPREUVES[p.k].nom)}</span></button></li>`).join('')}</ol><button class="b petit" data-g="catalogue">${ico('plus')}<span>Ajouter une épreuve</span></button></section><div class="mj-btns">${reste.length ? `<button class="b" data-g="finir">${ico('trophy')}<span>Finir la partie</span></button><button class="b go" data-g="aller" data-v="${n}">${ico('next')}<span>Suite : ${h(EPREUVES[reste[0].k].nom)}</span></button>` : `<button class="b go" data-g="finir">${ico('trophy')}<span>${voile() ? 'Dévoiler les scores' : 'Annoncer les vainqueurs'}</span></button>`}</div></main>`; }
   if (G.phase === 'suspense') { const s = devoiles(), b = (g, i, t, k = 'go') => `<button class="b ${k}" data-g="${g}">${ico(i)}<span>${t}</span></button>`;
@@ -287,10 +288,10 @@ function rendre() {
   battre(Date.now());
 }
 // Plein écran sans la réponse : le maître du jeu peut tourner son iPad vers les joueurs.
-const amontrer = s => s.img || s.map || s.emo || s.mot || s.gril;
+const amontrer = s => s.img || s.map || s.emo || s.mot || s.gril || s.recap;
 function grandEcran() {
   const R = G.R; if (!R) return ''; const s = EPREUVES[R.k].m.scene(R, null, H), g = R.etape === 'main' && H.team(R.main); if (!amontrer(s)) { panneau = null; return ''; }
-  return `<div class="montre" data-g="fermer" role="dialog" aria-modal="true" aria-label="Écran à montrer aux équipes"><div>${g ? `<div class="main-a" style="${teinte(g.c)}">${ico('buzz')}<span>${h(g.n)}</span></div>` : ''}${scene({ lab: s.lab, th: s.th, img: s.img, map: s.map, flou: s.flou, emo: s.emo, mot: s.mot, gril: s.gril }, 'montre', G.eq)}${s.map ? resultats(s.res, G.eq) : ''}</div><p>Touchez l’écran pour revenir</p></div>`;
+  return `<div class="montre" data-g="fermer" role="dialog" aria-modal="true" aria-label="Écran à montrer aux équipes"><div>${g ? `<div class="main-a" style="${teinte(g.c)}">${ico('buzz')}<span>${h(g.n)}</span></div>` : ''}${scene({ lab: s.lab, th: s.th, img: s.img, map: s.map, flou: s.flou, emo: s.emo, mot: s.mot, gril: s.gril, recap: s.recap }, 'montre', G.eq)}${s.map ? resultats(s.res, G.eq) : ''}</div><p>Touchez l’écran pour revenir</p></div>`;
 }
 function volet() {
   if (panneau === 'montrer') return grandEcran();

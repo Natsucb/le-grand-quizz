@@ -38,10 +38,15 @@ function echelle(x, role, eq) {
   return `<div class="ech" role="img" aria-label="${x.n ? `Niveau ${x.n} sur 10` : 'Échelle de 1 à 10'}"><ol>${Array.from({ length: 10 }, (_, i) => `<li class="${x.n === 10 - i && x.haut !== false ? 'ici' : ''}"><span>${10 - i}</span></li>`).join('')}</ol><b class="pion ${bouge ? (x.haut === false ? 'chute' : 'grimpe') : ''} ${x.haut ? 'gagne' : ''}" style="${teinte(e?.c)};--de:${de};--a:${a};--t:-${bouge || 0}ms">${h((e?.n || '?').replace(/^(les|la|le|l’|l') ?/i, '').slice(0, 1).toUpperCase())}</b></div>`;
 }
 
+/** Les questions d'un passage de Rafale : [question, réponse, trouvée ?]. La télé les montre par pages. */
+export const PAR_PAGE = 6;
+export const recap = l => `<ul class="recap">${l.map(([q, r, ok]) => `<li class="${ok ? 'su' : 'rate'}">${ico(ok ? 'ok' : 'no')}<span>${typo(q)}</span><b>${typo(r)}</b></li>`).join('')}</ul>`;
 /** La « scène » : même contenu pour la TV, les équipes et le maître du jeu. */
 export function scene(s, role, eq) {
   if (!s) return '';
   if (s.ech) { const { ech, ...r } = s; return `<div class="cote">${echelle(ech, role, eq)}<div>${scene(r, role)}</div></div>`; }
+  if (s.recap && s.page != null) { const n = Math.ceil(s.recap.l.length / PAR_PAGE), l = s.recap.l.slice(s.page * PAR_PAGE, (s.page + 1) * PAR_PAGE); return `<p class="etiq"><span>Les réponses${n > 1 ? ` (${s.page + 1} sur ${n})` : ''}</span></p>${recap(l)}`; }
+  if (s.recap && role === 'montre') return recap(s.recap.l);
   let o = '';
   if (s.lab) o += `<p class="etiq">${pastilleTh(s.th)}<span>${typo(s.lab)}</span>${s.niv ? `<span class="niv" role="img" aria-label="Question ${NIVEAUX[s.niv]}">${[1, 2, 3].map(i => `<i class="${i <= s.niv ? 'on' : ''}"></i>`).join('')}</span>` : ''}</p>`;
   if (s.img?.url) { // cadre : la partie utile de l'image (gauche, haut, largeur, hauteur), puis sa forme (largeur / hauteur)
@@ -57,7 +62,7 @@ export function scene(s, role, eq) {
   if (s.mot) o += `<div class="lettres">${h(s.mot)}</div>`;
   if (s.big) o += `<div class="geant">${h(s.big)}</div>${s.info ? `<p class="info">${h(s.info)}</p>` : ''}`;
   if (s.dit) o += `<h2 class="question dit">${h(s.dit)}</h2>`;
-  if (s.gril) o += `<div class="grille ${role === 'equipe' || role === 'buzzer' ? 'rangs' : ''}">${s.gril.th.map((t, c) => `<div><b><span>${pastilleTh(s.gril.ic?.[c])}${h(t)}</span></b>${[1, 2, 3, 4].map((p, l) => { const pris = s.gril.pris.includes(`${c}-${l}`); return role === 'mj' ? `<button data-a="case" data-v="${c}-${l}" ${pris ? 'disabled' : ''} class="p${p}" aria-label="${h(t)}, ${p}">${pris ? '' : p}</button>` : `<span class="${pris ? 'pris' : 'p' + p}">${pris ? '' : p}</span>`; }).join('')}</div>`).join('')}</div>`;
+  if (s.gril) o += `<div class="grille ${role === 'equipe' || role === 'buzzer' ? 'rangs' : ''}">${s.gril.th.map((t, c) => `<div><b><span>${pastilleTh(s.gril.ic?.[c])}${typo(t)}</span></b>${[1, 2, 3, 4].map((p, l) => { const pris = s.gril.pris.includes(`${c}-${l}`); return role === 'mj' ? `<button data-a="case" data-v="${c}-${l}" ${pris ? 'disabled' : ''} class="p${p}" aria-label="${h(t)}, ${p}">${pris ? '' : p}</button>` : role === 'equipe' && s.in?.k === 'case' ? `<button data-j="case" data-s="${c}-${l}" ${pris ? 'disabled' : ''} class="p${p}" aria-label="${h(t)}, ${p}">${pris ? '' : p}</button>` : `<span class="${pris ? 'pris' : 'p' + p}">${pris ? '' : p}</span>`; }).join('')}</div>`).join('')}</div>`;
   if (s.q) o += `<h2 class="question ${s.q.length > 95 ? 'longue' : ''}">${typo(s.q)}</h2>`;
   if (s.ind) o += `<ol class="indices">${s.ind.map((x, i) => `<li class="${i === s.ind.length - 1 ? 'neuf' : ''}">${h(x)}</li>`).join('')}</ol>`;
   if (s.ch && role !== 'equipe') o += `<div class="tuiles n${s.ch.length}">${s.ch.map((c, i) => `<div class="tuile t${i} ${s.vus <= i ? 'attend' : ''} ${s.bon != null ? (i === s.bon || s.bon === 'tous' ? 'bon' : 'terne') : ''}">${s.rang == null ? `<b>${LET[i]}</b>` : s.rang ? `<b>${i + 1}</b>` : ''}<span>${typo(c)}</span></div>`).join('')}</div>`;

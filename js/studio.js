@@ -47,11 +47,14 @@ export async function creerStudio({ tropLent }) {
       return o;
     }
     if (ph === 'scores' && !V.voile) { const l = classement(V.eq), max = Math.max(1, ...V.eq.map(e => Math.max(e.s, e.av ?? e.s))), w = Math.min(3.4, 18.4 / n), H = v => 1.7 + (n > 5 ? 2.5 : 1.8) * Math.max(0, v) / max; V.eq.forEach((e, i) => { const r = l.find(x => x.id === e.id).rang, premier = r === 1 && e.s > 0; o[e.id] = { x: (i - (n - 1) / 2) * w, z: .6, h: H(e.s), h0: H(e.av ?? e.s), de: e.av ?? e.s, a: e.s, d: 0, k: Math.min(1.2, w / 2.7), rang: r, roi: premier, hum: premier ? 'joie' : n > 2 && r > 2 && e.s === l[l.length - 1].s ? 'dodo' : 'calme', feu: premier ? .45 : 0 }; }); return o; }
-    const w = Math.min(petit ? 3.9 : 4.5, L / n), k = Math.min(petit ? 1.18 : 1.42, w / 2.58), ouvert = ph === 'jeu' && V.par?.k === 'buzz' && !s?.main && !s?.res?.length, main = ph === 'jeu' && s?.main, tour = ph === 'jeu' && !main && s?.tour, fini = !!s?.res?.length, cache = ph === 'intro';
+    const w = Math.min(petit ? 3.9 : 4.5, L / n), k = Math.min(petit ? 1.18 : 1.42, w / 2.58), ouvert = ph === 'jeu' && V.par?.k === 'buzz' && !s?.main && !s?.res?.length, main = ph === 'jeu' && s?.main, tour = ph === 'jeu' && !main && s?.tour, fini = !!s?.res?.length, cache = ph === 'intro' || depres();
     V.eq.forEach((e, i) => { const x = (i - (n - 1) / 2) * w, hum = joieJusque[e.id] > temps ? 'joie' : humeur(V, e.id), hors = ph === 'jeu' && !fini && (V.hors || []).includes(e.id), moi = main === e.id || !fini && tour === e.id, autre = !fini && (main || tour) && !moi; o[e.id] = { x, z: .55 + x * x * .012, ry: -x * .028, h: moi ? .28 : 0, d: 1, k, hum, lum: hors ? .22 : autre ? (main ? .26 : .5) : 1, feu: main === e.id ? .75 : moi ? .42 : fini && hum === 'joie' ? .5 : 0, sous: cache, pret: ouvert && !hors, vise: main || tour || null, vert: main === e.id || fini && hum === 'joie' }; });
     return o;
   }
   let but = {}, petit = false, change = 0;
+  /** Une image à deviner : la caméra vient tout près du mur et les pupitres se baissent, jusqu'à la réponse. */
+  const depres = () => { const s = V?.phase === 'jeu' && V.sc; return !!s && (s.page != null || !!(s.img || s.map || s.emo || s.mot) && !s.res?.length); };
+  const vueMur = () => V.sc.ch || V.sc.emo || V.sc.mot || V.sc.page != null ? Math.max(11.9, 20 / cam.aspect) : 11.3; // hauteur visible, en unités du décor
   function placer() { if (!V) return; but = places(petit); V.eq.forEach(e => { const b = but[e.id], P = postes[e.id]; if (!b || !P) return; if (P.x === null) { P.x = b.x; P.z = b.z; P.k = b.k; P.sous = 1; } }); }
   function animerPostes(dt) {
     const cv = salle.coul.cc.value; c1.color.copy(salle.coul.cb.value).lerp(cv, .4); c2.color.copy(salle.coul.cd.value).lerp(cv, .25); let suivi = null;
@@ -109,14 +112,15 @@ export async function creerStudio({ tropLent }) {
     if (V.phase === 'salon') { bP.set(Math.sin(t * .15) * 1.5 * d, 5.9, 20.4); bL.set(0, 5.6, -9); }
     if (T3) { const u = immobile() ? 1 : doux(serre(T3.t / 3)); bP.set(-15 * (1 - u) * (V.ep.no % 2 ? 1 : -1), 6.6 + 7 * (1 - u) * (1 - u), 18.3 - Math.sin(u * 3.14) * 2.5); bL.set(0, 5.9, -3); vite = 9; } else if (V.phase === 'intro') { bP.set(Math.sin(t * .16) * .8 * d, 8.0, 11.3); bL.set(0, MUR.y - .05, -9); }
     if (V.phase === 'jeu' && petit) { bP.set(Math.sin(t * .12) * .45 * d + (main ? main.x * .1 : 0), 5.5, 19.4); bL.set(main ? main.x * .05 : 0, 5.35, -9); }
+    if (depres()) { const H = vueMur(), y = MUR.y + Math.max(0, H - 10.4) * .38; bP.set(Math.sin(t * .12) * .22 * d, y, MUR.z + H / 2 / Math.tan(cam.fov * Math.PI / 360)); bL.set(0, y, -9); vite = 3; }
     if (main && !petit) { bP.set(main.x * .78 + (main.x > 0 ? -1.6 : 1.6) + Math.sin(t * .4) * .25 * d, 2.1 + main.k * 1.6, main.z + 5 + main.k * 3.8); bL.set(main.x * .95, .9 + main.k * 2.05, main.z - 1); vite = 4.6; }
-    if (V.phase === 'jeu' && !main && elan > 0) { const u = elan * elan * (petit ? .4 : 1); bP.x += cote * 5.4 * u; bP.y += 1.9 * u; bP.z -= 2.4 * u; bL.y -= .5 * u; }
+    if (V.phase === 'jeu' && !main && elan > 0 && !depres()) { const u = elan * elan * (petit ? .4 : 1); bP.x += cote * 5.4 * u; bP.y += 1.9 * u; bP.z -= 2.4 * u; bL.y -= .5 * u; }
     if (V.phase === 'scores') { bP.set(Math.sin(t * .2) * 1.3 * d, 5.1, 19.6); bL.set(0, 5.9, -7); } if (V.phase === 'suspense') { bP.set(Math.sin(t * .24) * 2.4 * d, 4.8, V.sus.roule ? 17 : 19); bL.set(0, 5.8, -6); vite = 1.4; } if (V.phase === 'final') { const u = doux(serre((t - change) / 6.5)); bP.set(Math.sin(t * .2) * 3 * d - (1 - u) * 6 * d, 3.2 + u * 2, 16.4 + u * 4.2); bL.set(0, 5.2 - u * .15, -4); vite = 1.7; }
   }
   /* ---------- La page, collée sur le mur ---------- */
   let page = null, pl = 1, ph = 1; const coin = new T.Vector3(); let larg = 0, hautE = 0;
   const dims = () => { pl = Math.round(innerWidth * .78); ph = Math.round(pl * MUR.h / MUR.l); };
-  function composer() { if (!page) return; dims(); page.style.width = pl + 'px'; page.style.height = ph + 'px'; jeu.composer(document.body.classList.contains('titre-3d') ? null : page, pl, ph, V); coller(); }
+  function composer() { if (!page) return; dims(); page.style.width = pl + 'px'; page.style.height = ph + 'px'; page.style.setProperty('--vl', Math.round(V && depres() ? Math.min(.94, cam.aspect * vueMur() / MUR.l * .95) * pl : .84 * pl) + 'px'); jeu.composer(document.body.classList.contains('titre-3d') ? null : page, pl, ph, V); coller(); }
   function coller() { // la page suit la perspective du mur
     if (!page) return; const q = [[-1, 1], [1, 1], [1, -1], [-1, -1]].map(([x, y]) => { coin.set(x * MUR.l / 2, MUR.y + y * MUR.h / 2, ZP).project(cam); return [(coin.x * .5 + .5) * larg, (-coin.y * .5 + .5) * hautE]; }), [[x0, y0], [x1, y1], [x2, y2], [x3, y3]] = q, dx1 = x1 - x2, dx2 = x3 - x2, dy1 = y1 - y2, dy2 = y3 - y2, sx = x0 - x1 + x2 - x3, sy = y0 - y1 + y2 - y3, D = dx1 * dy2 - dx2 * dy1 || 1, g = (sx * dy2 - dx2 * sy) / D, k = (dx1 * sy - sx * dy1) / D;
     page.style.transform = `matrix3d(${[(x1 - x0 + g * x1) / pl, (y1 - y0 + g * y1) / pl, 0, g / pl, (x3 - x0 + k * x3) / ph, (y3 - y0 + k * y3) / ph, 0, k / ph, 0, 0, 1, 0, x0, y0, 0, 1].map(v => +v.toFixed(7)).join()})`;

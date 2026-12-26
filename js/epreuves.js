@@ -1,7 +1,7 @@
 // Les 42 épreuves. Chaque moteur décrit : init, scène publique, commandes du maître du jeu, actions, messages des équipes.
 import { BANQUES, BAC, THEMES, STYLES, melange, tirer, marquerVue, marquerLigne, estNulle, ligneEchelle, lignesMarathon, categorie, nomStyle } from './contenu.js';
 import ANECDOTES from '../data/anecdotes.js';
-import { h, pl, liste, deEq, ecoule, enJeu } from './ui.js'; import { CARTES as PLANS, versCarte, versGlobe, distance, enKm } from './cartes.js';
+import { h, ico, typo, pl, liste, deEq, ecoule, enJeu } from './ui.js'; import { CARTES as PLANS, versCarte, versGlobe, distance, enKm } from './cartes.js';
 
 const nettoie = s => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
 const B = (a, l, k = '', i = '', v = '') => ({ a, l, k, i, v });
@@ -341,7 +341,7 @@ const grille = {
   q: R => R.lig ||= ligneEchelle(R.th[R.choix[0]], NIV[R.choix[1]]),
   scene(R, t, H) {
     const e = R.items[R.i], n = H.team(e)?.n || '', s = { tour: e, lab: `Au tour ${deEq(n)}` };
-    if (R.etape === 'theme') s.gril = { th: R.th, ic: R.th.map(categorie), pris: R.pris };
+    if (R.etape === 'theme') { s.gril = { th: R.th, ic: R.th.map(categorie), pris: R.pris }; if (t === e) { s.dit = 'À vous !'; delete s.lab; s.in = { k: 'case' }; } }
     else { s.th = categorie(R.th[R.choix[0]]); s.lab = `${R.th[R.choix[0]]}, pour ${pl(R.choix[1] + 1, 'point')}`; s.q = grille.q(R)[0]; }
     if (R.etape === 'ouvert' || R.etape === 'main') vol.scene(R, t, s);
     if (R.etape === 'reveal') { s.rep = grille.q(R)[1]; s.res = R.res; }
@@ -349,20 +349,21 @@ const grille = {
   },
   mj(R, H) {
     const o = { btns: [], plus: '' }; if (R.choix) { o.sec = h(grille.q(R)[1]); o.anec = grille.q(R)[2]; }
-    if (R.etape === 'question') { o.btns = [B('faux', 'Faux', 'no', 'no'), B('juste', `Juste +${R.choix[1] + 1}`, 'ok', 'ok')]; o.plus = R.chrono ? '' : sablier(); }
+    if (R.etape === 'question') { o.btns = [B('faux', 'Faux', 'no', 'no'), B('juste', `Juste +${R.choix[1] + 1}`, 'ok', 'ok')]; o.plus = `<div class="mj-ligne"><span>${typo(R.th[R.choix[0]])}, pour ${R.choix[1] + 1}</span><button data-a="rendre" class="b petit">${ico('undo')}<span>Changer de case</span></button></div>${R.chrono ? '' : sablier()}`; }
     vol.mj(R, H, o); if (R.etape === 'reveal') o.btns = [suiteTour(R, H)];
     return o;
   },
   buzz: vol.buzz,
   act(R, H, a, v) {
     if (vol.act(R, H, a, v)) return; const e = R.items[R.i];
+    if (a === 'rendre' && R.etape === 'question') { H.stop(); R.pris = R.pris.filter(x => x !== R.choix.join('-')); grille.prep(R); H.sfx('tap'); return; } // mauvaise case touchée : elle redevient libre
     if (a === 'case' && R.etape === 'theme' && !R.pris.includes(v)) { R.pris.push(v); R.choix = v.split('-').map(Number); marquerLigne('echelle', grille.q(R)[0]); R.etape = 'question'; H.sfx('revele'); }
     if (a === 'presser') H.chrono(15);
     if (R.etape === 'question' && a === 'juste') { H.stop(); H.gagne(e, R.choix[1] + 1, 'Bonne réponse'); R.etape = 'reveal'; H.sfx('juste'); return; }
     if (R.etape === 'question' && a === 'faux') { H.stop(); H.sfx('faux'); H.gagne(e, 0, 'Raté'); return vol.rater(R, H, e, Math.ceil((R.choix[1] + 1) / 2)); }
     if (a === 'suivant') avancerTour(R, H, grille.prep);
   },
-  msg() {}, temps(R, H) { H.sfx('temps'); if (R.etape === 'ouvert') vol.clore(R, H); }
+  msg(R, H, t, m) { if (m.k === 'case' && R.etape === 'theme' && t === R.items[R.i] && /^[0-4]-[0-3]$/.test(m.v)) grille.act(R, H, 'case', m.v); }, temps(R, H) { H.sfx('temps'); if (R.etape === 'ouvert') vol.clore(R, H); }
 };
 
 /* ---------- Ni oui ni non ---------- */
@@ -458,11 +459,12 @@ const cartes = {
 
 const rafale = {
   init(R, H, n) { R.items = tours(H, n); rafale.prep(R, H); },
-  prep(R, H) { R.res = []; R.etape = 'pret'; R.nb = 0; R.qs = H.tirer('rafale', 24, false); R.c = 0; },
+  prep(R, H) { R.res = []; R.etape = 'pret'; R.nb = 0; R.qs = H.tirer('rafale', 24, false); R.c = 0; R.faits = []; },
   scene(R, t, H) {
     const e = R.items[R.i], n = H.team(e)?.n || '', s = { tour: e, lab: `Rafale : ${n}` };
     if (R.etape === 'pret') { s.dit = `${n}, prêts ?`; s.info = 'Vous avez une minute.'; }
     else { s.big = String(R.nb); s.info = R.nb > 1 ? 'bonnes réponses' : 'bonne réponse'; }
+    if (R.etape === 'fin' && R.faits) { const l = R.qs.slice(0, R.c + 1).map((x, i) => [x.q, x.r, R.faits[i] ? 1 : 0]); s.recap = { l: [...l.filter(x => !x[2]), ...l.filter(x => x[2])], t0: R.t0 }; } // les questions du passage, les ratées d'abord
     if (t) s.in = { k: 'attente', t: '' }; return s;
   },
   mj(R, H) {
@@ -474,10 +476,10 @@ const rafale = {
   },
   act(R, H, a) {
     if (a === 'partir' && R.etape === 'pret') { R.etape = 'jeu'; H.chrono(60); H.fond('musique-rafale'); }
-    if ((a === 'trouve' || a === 'passe') && R.etape === 'jeu') { marquerVue('rafale', R.qs[R.c]); if (a === 'trouve') { R.nb++; H.sfx('points'); } else H.sfx('tap'); if (++R.c >= R.qs.length) R.qs.push(...H.tirer('rafale', 12, false, R.qs.map(x => x.q))); }
+    if ((a === 'trouve' || a === 'passe') && R.etape === 'jeu') { marquerVue('rafale', R.qs[R.c]); (R.faits ||= [])[R.c] = a === 'trouve' ? 1 : 0; if (a === 'trouve') { R.nb++; H.sfx('points'); } else H.sfx('tap'); if (++R.c >= R.qs.length) R.qs.push(...H.tirer('rafale', 12, false, R.qs.map(x => x.q))); }
     if (a === 'suivant') avancerTour(R, H, rafale.prep);
   },
-  msg() {}, temps(R, H) { if (R.etape !== 'jeu') return; marquerVue('rafale', R.qs[R.c]); H.fond(null); H.sfx('temps'); R.etape = 'fin'; H.gagne(R.items[R.i], R.nb, pl(R.nb, 'bonne réponse', 'bonnes réponses')); }
+  msg() {}, temps(R, H) { if (R.etape !== 'jeu') return; marquerVue('rafale', R.qs[R.c]); H.fond(null); H.sfx('temps'); R.etape = 'fin'; R.t0 = Date.now(); H.gagne(R.items[R.i], R.nb, pl(R.nb, 'bonne réponse', 'bonnes réponses')); }
 };
 
 const encheres = {
@@ -588,7 +590,7 @@ export const mode = k => { const m = EPREUVES[k].m; return m === themes || m ===
 /** Ce qui part vers les téléphones et la télé : le maître du jeu est seul à voir les questions et les réponses. La télé y ajoute ensuite les images et les questions à propositions (tele, dans hote.js). */
 export function publique(s) {
   s = { ...s };
-  for (const k of ['q', 'ind', 'ch', 'lu', 'gros', 'puces', 'liste', 'rep', 'note', 'bon', 'emo', 'mot', 'img', 'map', 'pre', 'disque', 'niv']) delete s[k];
+  for (const k of ['q', 'ind', 'ch', 'lu', 'gros', 'puces', 'liste', 'rep', 'note', 'bon', 'emo', 'mot', 'img', 'map', 'pre', 'disque', 'niv', 'recap']) delete s[k];
   if (!s.tour) { delete s.lab; delete s.th; } if (s.in?.k === 'buzz') delete s.ech;
   return s;
 }
@@ -658,12 +660,13 @@ function consigneMj(R, H) {
   if (t === 'main') return `${R.k === 'btm' ? `Écoutez la réponse de ${n}, puis touchez ce qui est juste.` : `Écoutez la réponse de ${n}, puis touchez Juste ou Faux.`}`;
   if (R.k === 'depart' && t === 'reveal') return R.res.length ? `C’est gagné pour ${equipe(H.team(R.res[0].id)?.n)} !` : 'Personne n’a trouvé : on repart avec une autre question.';
   if (R.k === 'depart') return 'Lisez la question. Seules les équipes à égalité peuvent buzzer, et la première bonne réponse gagne la partie.';
+  if (t === 'fin' && m === rafale) return 'Revoyez les réponses ensemble, les ratées d’abord. Passez à la suite quand vous voulez.';
   if (t === 'reveal' || t === 'fin') return 'Les points sont comptés. Passez à la suite quand vous voulez.';
   const montre = H.tele() ? 'L’image est sur la télé.' : 'Touchez « Montrer à tous » et tournez l’écran vers les équipes.';
   if (t === 'ouvert' && m !== buzzer && m.buzz) return 'Raté ! Les autres équipes peuvent buzzer pour reprendre la question.';
   if (m === oral) return { mise: `Annoncez le sujet. ${n} mise de 1 à 5 points.`, aide: `Lisez la question sans les propositions. ${n} choisit cash, carré ou duo.`, question: x && oral.q(R).img ? `${montre} Seule ${n} répond.` : R.k === 'cash' ? (R.aide === 'cash' ? `${n} répond sans aide.` : `Lisez les propositions affichées. ${n} répond.`) : R.k === 'vf' ? `Lisez l’affirmation. ${n} répond « vrai » ou « faux ».` : R.k === 'ordre' ? `Lisez les quatre éléments. ${n} donne son ordre à voix haute.` : `Lisez la question et les propositions. Seule ${n} répond.` }[t];
   if (m === themes) { const c = R.cible && equipe(H.team(R.cible)?.n); return { theme: R.k === 'cadeau' ? `Lisez les trois thèmes. ${n} choisit le pire pour une équipe adverse.` : `Lisez les trois ${R.k === 'juke' ? 'styles' : 'thèmes'}. ${n} en choisit un.`, rival: `${n} désigne l’équipe qui reçoit le cadeau.`, pret: `${n} désigne la personne qui répond. Lisez ensuite les questions à la suite, sans pause.`, jeu: 'Lisez la question, touchez Juste ou Faux, et la suivante arrive aussitôt.', decide: `Demandez à ${n} : vous gardez vos points, ou vous continuez ?`, question: R.k === 'juke' ? `Lancez l’extrait. ${n} donne le titre et l’artiste.` : `Lisez la question. Seule ${c || n} répond.` }[t]; }
-  if (m === grille) return t === 'theme' ? `${n} choisit un thème et un niveau, affichés sur les téléphones. Touchez la case ici.` : `Lisez la question. Seule ${n} répond.`;
+  if (m === grille) return t === 'theme' ? `${n} touche sa case sur son téléphone. Vous pouvez aussi la toucher ici.` : `Lisez la question. Seule ${n} répond.`;
   if (m === nioui) return t === 'pret' ? `${n} choisit une personne. Elle devra tenir 45 secondes.` : 'Posez vite les questions. À la première erreur, touchez « Il l’a dit ! ».';
   if (m === buzzer) return x.ch ? `${x.neuf ? 'Nouvelle série : annoncez d’abord les trois cases. ' : ''}Lisez « ${x.q} » et attendez qu’une équipe buzze.` : x.m ? (R.son ? 'Écoutez : la musique s’arrête dès qu’une équipe buzze.' : 'Montez le son et lancez l’extrait.') : R.flou ? 'L’image devient nette toute seule. La première équipe qui la reconnaît buzze.' : x.ind ? 'Lisez l’indice. Si personne ne buzze, donnez le suivant.' : x.img ? 'Tout le monde regarde la télé. La première équipe qui reconnaît l’image buzze.' : x.emo || x.mot ? (H.tele() ? 'C’est affiché sur la télé. La première équipe qui trouve buzze.' : montre) : x.puces ? 'Lisez les quatre mots et attendez qu’une équipe buzze.' : 'Lisez à voix haute et attendez qu’une équipe buzze.';
   if (m === globe) return 'Lisez la question. Chaque équipe place son point sur son téléphone.';
@@ -703,7 +706,7 @@ export const EPREUVES = {
   fredonne: E('Fredonne', cartes, 'violet', 'Faites deviner une chanson sans chanter les paroles', ['Une personne fredonne ou siffle les airs qui s’affichent sur le téléphone. Seule son équipe cherche.', 'Elle n’a pas le droit de chanter les paroles. Le titre suffit, pas besoin de l’artiste.', 'Vous avez 60 secondes. Chaque air trouvé rapporte 1 point, et vous pouvez passer si vous ne le connaissez pas.'], 1, 'tours', 1.7, true),
   repliques: E('Culte !', buzzer, 'rouge', 'D’où vient cette phrase célèbre ?', ['On lit une phrase célèbre. Elle vient d’un film, d’une série, d’un livre, d’une publicité ou de l’histoire.', 'Buzzez et dites d’où elle vient, ou qui l’a dite si c’est un personnage historique.', 'Une bonne réponse rapporte 2 points. Si vous vous trompez, les autres équipes peuvent buzzer.'], 8, 'répliques', .5),
   pari: E('Le Pari', oral, 'vert', 'Pariez vos points avant d’entendre la question', ['On vous annonce seulement le sujet de la question. Selon ce que vous en savez, pariez entre 1 et 5 points.', 'On lit ensuite la question, avec quatre réponses possibles.', 'Si vous répondez bien, vous gagnez ce que vous avez parié. Sinon, on le retire de votre score.'], 1, 'paris', 1, true),
-  rafale: E('La Rafale', rafale, 'orange', 'Le plus de bonnes réponses possible en une minute', ['Une équipe joue à la fois. Pendant une minute, on lui pose des questions très courtes.', 'Tout le monde dans l’équipe peut répondre. Si vous ne savez pas, dites « je passe » et on enchaîne.', 'Chaque bonne réponse rapporte 1 point. Une erreur ne coûte rien.'], 1, 'tours', 1.6, true),
+  rafale: E('La Rafale', rafale, 'orange', 'Le plus de bonnes réponses possible en une minute', ['Une équipe joue à la fois. Pendant une minute, on lui pose des questions très courtes.', 'Tout le monde dans l’équipe peut répondre. Si vous ne savez pas, dites « je passe » et on enchaîne.', 'Chaque bonne réponse rapporte 1 point. Une erreur ne coûte rien.', 'À la fin du passage, on revoit toutes les questions avec leurs réponses.'], 1, 'tours', 1.6, true),
   drapeaux: E('Drapeaux', oral, 'bleu', 'À quel pays appartient ce drapeau ?', ['On montre un drapeau à votre équipe et on lit quatre noms de pays.', 'Dites à quel pays il appartient. Une bonne réponse rapporte 2 points.', 'Si vous vous trompez, les autres équipes peuvent buzzer pour prendre 1 point.'], 2, 'drapeaux', .6, true),
   pays: E('Silhouettes', oral, 'turquoise', 'Reconnaissez un pays à sa forme', ['On montre la forme d’un pays à votre équipe et on lit quatre noms.', 'Dites quel pays c’est. Une bonne réponse rapporte 2 points.', 'Si vous vous trompez, les autres équipes peuvent buzzer pour prendre 1 point.'], 2, 'silhouettes', .6, true),
   voyelles: E('Voyelles volées', buzzer, 'orange', 'Retrouvez un nom dont on a enlevé les voyelles', ['On vous montre un nom ou un titre dont on a enlevé toutes les voyelles. TTNC, par exemple, c’est Titanic.', 'Buzzez dès que vous l’avez reconnu. Une bonne réponse rapporte 2 points.', 'Si vous vous trompez, les autres équipes peuvent buzzer.'], 8, 'mots', .4),
@@ -719,7 +722,7 @@ export const EPREUVES = {
   cadeau: E('Cadeau empoisonné', themes, 'rouge', 'Donnez à une autre équipe le thème qu’elle va détester', ['On vous propose trois thèmes. Choisissez-en un et donnez-le à l’équipe de votre choix, de préférence celle que ça embête le plus.', 'L’équipe qui le reçoit doit répondre à une question dessus.', 'Si elle trouve, elle gagne 2 points. Si elle se trompe, c’est vous qui les gagnez.'], 1, 'cadeaux', 1, true),
   expert: E('L’Expert', themes, 'jaune', 'Une personne répond seule, sur le thème choisi par son équipe', ['Votre équipe choisit un thème parmi trois, puis la personne qui s’y connaît le mieux.', 'Cette personne répond seule pendant 45 secondes. Les autres n’ont pas le droit de souffler.', 'Chaque bonne réponse rapporte 1 point. Si elle ne sait pas, elle dit « je passe ».'], 1, 'thèmes', 1.8, true),
   juke: E('Le Juke-box', themes, 'violet', 'Vous choisissez un style de musique, on vous passe trois extraits', ['On vous propose trois styles de musique. Choisissez celui que vous connaissez le mieux.', 'On vous passe trois extraits, rien que pour vous. Pas besoin de buzzer.', 'Pour chaque extrait, le titre ou l’artiste rapporte 1 point. Si vous donnez les deux, vous gagnez 3 points.'], 1, 'styles', 2.2, true),
-  grille: E('La Grille', grille, 'bleu', 'Vous choisissez un thème et une difficulté de 1 à 4 dans la grille', ['La grille a cinq thèmes, avec des questions à 1, 2, 3 et 4 points. Plus une question vaut de points, plus elle est difficile.', 'À votre tour, choisissez une case, par exemple « Cinéma pour 3 ». Chaque case ne sert qu’une fois.', 'Si vous vous trompez, vous ne perdez rien, mais les autres équipes peuvent buzzer pour gagner la moitié des points.'], 2, 'cases', 1, true),
+  grille: E('La Grille', grille, 'bleu', 'Vous choisissez un thème et une difficulté de 1 à 4 dans la grille', ['La grille a cinq thèmes, avec des questions à 1, 2, 3 et 4 points. Plus une question vaut de points, plus elle est difficile.', 'À votre tour, touchez une case sur votre téléphone, par exemple « Cinéma pour 3 ». Chaque case ne sert qu’une fois.', 'Si vous vous trompez, vous ne perdez rien, mais les autres équipes peuvent buzzer pour gagner la moitié des points.'], 2, 'cases', 1, true),
   nioui: E('Ni oui ni non', nioui, 'vert', 'Tenez 45 secondes sans dire « oui » ni « non »', ['Une personne de l’équipe répond aux questions du maître du jeu pendant 45 secondes.', 'Elle ne doit dire ni « oui » ni « non ». « Ouais », « si » et les signes de tête sont interdits aussi, et il faut répondre à chaque fois.', 'Si elle tient jusqu’au bout, elle gagne 3 points. Si elle craque après 30 secondes, elle en gagne 2, et 1 seul après 15 secondes.'], 1, 'passages', 1.4, true),
   marathon: E('Le Grand Huit', marathon, 'rouge', 'Huit questions à retenir, puis huit réponses dans l’ordre', ['Une personne par équipe vient jouer, sans aide. On lui lit huit questions à la suite, et elle ne répond pas encore.', 'Elle a ensuite 60 secondes pour donner les huit réponses dans l’ordre. Si elle a un trou, elle dit « je passe ».', 'Chaque bonne réponse rapporte 2 points. Avec huit sur huit, elle gagne 4 points de plus.'], 1, 'passage', 2.2, true)
 };

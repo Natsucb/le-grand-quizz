@@ -20,8 +20,9 @@ Sans TV, pour les drapeaux, silhouettes, emojis, lettres et la grille de thèmes
 
 ### Les familles d'épreuves
 
-- **Thème au choix** : À la carte (un thème parmi trois, trois questions), La Grille, Cadeau empoisonné, Quitte ou double, L'Expert, Le Juke-box et L'Échelle. Pour La Grille, les téléphones affichent les thèmes et les niveaux encore disponibles.
+- **Thème au choix** : À la carte (un thème parmi trois, trois questions), La Grille, Cadeau empoisonné, Quitte ou double, L'Expert, Le Juke-box et L'Échelle. Dans La Grille, l'équipe touche elle-même sa case sur son téléphone principal ; en cas d'erreur, le maître du jeu a un bouton « Changer de case ».
 - **Chacun son tour** : une question par équipe, à voix haute. Dans certaines épreuves, les autres peuvent reprendre au buzzer en cas d'erreur.
+- **La Rafale** : après chaque passage, la TV montre toutes les questions avec leurs réponses, les ratées d'abord, page par page. La même liste s'affiche chez le maître du jeu.
 - **Au buzzer** : blind tests, répliques, emojis, etc.
 - **Un point sur la carte** : dans Où est-ce ?, chaque équipe place un lieu sur la carte de son téléphone. La plus proche gagne.
 - **Réponse écrite** (facultatif) : Au Pif, Petit Bac, et l'offre secrète de Qui dit mieux ? sont les seules épreuves où l'on écrit sur le téléphone.
