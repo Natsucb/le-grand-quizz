@@ -40,6 +40,7 @@ rafale~Planète rouge ?|echelle~Quelle planète est surnommée la planète rouge
 rafale~Planète la plus proche du Soleil ?|buzz~Quelle planète est la plus proche du Soleil ?
 rafale~Satellite de la Terre ?|echelle~Quel est le satellite naturel de la Terre ?
 rafale~Organe qui fabrique l'urine ?|buzz~Quels organes filtrent le sang et fabriquent l'urine ?
+rafale~Année de la Révolution française ?|echelle~En quelle année commence la Révolution française ?
 rafale~Année du début de la Première Guerre mondiale ?|echelle~En quelle année commence la Première Guerre mondiale ?
 rafale~Marque à la pomme ?|qcm~Quelle marque a une pomme croquée pour logo ?
 rafale~Marque aux trois bandes ?|buzz~Quelle marque de baskets a trois bandes ?
@@ -111,7 +112,7 @@ rafale~Maison des Inuits, en neige ?|buzz~Quelle maison de neige construisent le
 rafale~Animal rayé noir et blanc ?|marathon~Quel animal est rayé noir et blanc ?
 rafale~Animal qui porte sa maison sur son dos ?|marathon~Qui porte sa maison sur le dos ?
 rafale~Animal emblème de la France ?|echelle~Quel est l'animal emblème du XV de France ?|marathon~Quel animal est l'emblème de la France ?
-rafale~Animal qui a élevé Romulus et Remus ?|echelle~Quel animal a nourri Romulus et Remus ?
+rafale~Animal qui a élevé Romulus et Rémus ?|echelle~Quel animal a nourri Romulus et Rémus ?
 rafale~Insecte rouge à points noirs ?|echelle~Quel insecte rouge à points noirs porte bonheur ?
 rafale~Insecte qui pique la nuit et transmet le paludisme ?|echelle~Quel insecte transmet le paludisme ?|buzz~Quel petit insecte nous réveille les nuits d'été et nous pique ?
 rafale~Oiseau le plus grand du monde ?|echelle~Quel est le plus grand oiseau du monde ?
@@ -305,7 +306,7 @@ echelle~Quel acteur joue Malotru dans « Le Bureau des légendes » ?|pari~Quel 
 echelle~Comment appelle-t-on le chat sans poils ?|pari~Comment appelle-t-on un chat sans poils originaire du Canada ?
 echelle~Quel Espagnol a gagné quatorze fois Roland-Garros ?|buzz~Quel Espagnol a gagné quatorze fois Roland-Garros ?
 echelle~Quel Français a gagné Roland-Garros en 1983 ?|buzz~Quel Français a gagné Roland-Garros en 1983 ?
-echelle~Sur quelle surface joue-t-on à Wimbledon ?|marathon~Sur quoi joue-t-on à Wimbledon ?
+echelle~Sur quelle surface joue-t-on à Wimbledon ?|marathon~Sur quelle surface joue-t-on à Wimbledon ?
 echelle~Quelle Française a gagné Roland-Garros en 2000 ?|buzz~Quelle Française a gagné Roland-Garros en 2000 ?
 echelle~Que met-on au pied du sapin ?|buzz~Que met-on sous le sapin sans jamais l'arroser ?
 echelle~De quel pays vient le kimchi ?|pari~De quel pays vient le kimchi ?
@@ -406,7 +407,7 @@ echelle~Quelle reine a séduit César et Marc Antoine ?|qcm~Quelle reine d'Égyp
 echelle~Quel dieu à tête de chacal veille sur les momies ?|qcm~Quel dieu égyptien a une tête de chacal ?
 echelle~Quel général a lancé l'appel du 18 juin ?|buzz~Quel général a lancé l'appel du 18 juin 1940 ?
 echelle~Sur quelle ville japonaise est tombée la première bombe atomique ?|buzz~Dans quelle ville du Japon la première bombe atomique est-elle tombée ?
-echelle~Pour combien d'années est-il élu ?|qcm~Pour combien d'années le président de la République est-il élu en France ?
+echelle~Pour combien d'années le président français est-il élu ?|qcm~Pour combien d'années le président de la République est-il élu en France ?
 echelle~Quelle ministre a fait voter la loi sur l'avortement en 1975 ?|buzz~Quelle ministre a porté la loi sur l'IVG en 1975 ?
 echelle~Quel navigateur est arrivé en Amérique en 1492 ?|buzz~Quel navigateur atteint l'Amérique en 1492 ?
 echelle~Quel animal à bosses porte les voyageurs dans le désert ?|marathon~Quel animal du désert n'a qu'une seule bosse ?
@@ -414,7 +415,7 @@ echelle~Que tient la statue de la Liberté dans sa main levée ?|marathon~Que po
 echelle~Dans quelle ville une célèbre tour penche-t-elle ?|marathon~Quelle tour italienne penche ?
 echelle~Quel petit État se trouve en plein Rome ?|qcm~Quel est le plus petit État du monde ?
 echelle~Quelle grande île se trouve au bout de la botte ?|marathon~Quelle île italienne est au bout de la botte ?|buzz~Quelle est la plus grande île de la Méditerranée ?|pari~Sur quelle île se trouve l'Etna ?
-echelle~De quel côté de la route roule-t-on ?|marathon~De quel côté conduit-on en Angleterre ?|buzz~De quel côté roule-t-on en Angleterre ?
+echelle~De quel côté de la route roule-t-on au Royaume-Uni ?|marathon~De quel côté conduit-on en Angleterre ?|buzz~De quel côté roule-t-on en Angleterre ?
 echelle~Comment appelle-t-on l'art de plier le papier ?|buzz~Quel art japonais consiste à plier du papier ?
 echelle~Quel animal est sacré en Inde ?|buzz~Quel animal est sacré en Inde ?
 echelle~Quel monument blanc de l'Inde est un tombeau d'amour ?|qcm~Quel monument indien est un tombeau par amour ?
@@ -465,7 +466,7 @@ marathon~Quel fruit fait-on fermenter pour le cidre ?|qcm~Avec quel fruit fait-o
 marathon~Quel sport se joue avec un volant et une raquette ?|buzz~Dans quel sport utilise-t-on un volant ?
 marathon~Qui était surnommé « le roi de la pop » ?|buzz~Qui est surnommé le roi de la pop ?
 marathon~Quelle ville est la capitale des Gaules ?|buzz~Quelle ville française est la capitale des Gaules ?
-marathon~Dans quoi vit le génie d'Aladdin ?|buzz~Que frotte Aladdin pour faire apparaître un génie bleu ?|qcm~Quel objet magique contient un génie dans « Aladdin » ?
+marathon~Dans quoi vit le génie d'Aladdin ?|buzz~Que frotte Aladdin pour faire apparaître un génie bleu ?
 marathon~Qui a été piqué par une araignée ?|buzz~Quel super-héros a été mordu par une araignée ?
 marathon~Quelle héroïne a un lasso magique ?|buzz~Quelle héroïne amazone utilise un lasso magique ?
 marathon~Qui est l'ennemi au sourire de clown de Batman ?|buzz~Quel ennemi de Batman a un sourire de clown ?

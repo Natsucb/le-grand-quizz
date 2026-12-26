@@ -39,7 +39,7 @@ sport|Du plus léger au plus lourd|Balle de ping-pong|Balle de tennis|Ballon de 
 sport|De la plus courte à la plus longue épreuve|110 m haies|1 500 m|Semi-marathon|Tour de France|Au Tour de France, un coureur peut brûler 7 000 calories dans une étape de montagne : trois fois plus que nous en une journée.
 food|Du moins au plus calorique, à poids égal|Concombre|Banane|Camembert|Beurre|15, 90, 280 et 740 calories pour 100 grammes environ. Le concombre, c'est 95 % d'eau.
 food|Du moins au plus alcoolisé|Cidre|Vin|Porto|Whisky|Environ 4, 12, 20 et 40 degrés. Le porto est un vin où on a ajouté de l'eau-de-vie.
-food|Du moins au plus piquant|Poivron|Piment d'Espelette|Habanero|Carolina Reaper|Le dernier a longtemps eu le record du monde. L'un de ses concurrents a fini à l'hôpital après un concours.
+food|Du moins au plus piquant|Poivron|Piment d'Espelette|Habanero|Carolina Reaper|Le dernier a longtemps eu le record du monde. Un homme qui en avait mangé un dans un concours a fini à l'hôpital.
 jv|Consoles, de la plus ancienne à la plus récente|Game Boy|Nintendo 64|Wii|Switch|1989, 1996, 2006 et 2017. Un Game Boy qui a survécu à une bombe pendant la guerre du Golfe marche encore, à New York.
 jv|Du plus ancien au plus récent|Pong|Tetris|Les Sims|Fortnite|1972, 1984, 2000 et 2017. « Pong » avait l'air si simple qu'une machine est tombée en panne : elle était pleine de pièces.
 tech|Du plus ancien au plus récent|Facebook|iPhone|Instagram|TikTok|2004, 2007, 2010 et 2016. Instagram avait 13 salariés quand il a été vendu un milliard de dollars.
@@ -83,7 +83,7 @@ hist|Présidents américains, du premier au dernier|John F. Kennedy|Richard Nixo
 geo|Du nord au sud|Oslo|Berlin|Rome|Tunis|D'Oslo à Tunis, il y a plus de 2 500 kilomètres, et une mer à traverser à la fin.
 geo|D'ouest en est|Lisbonne|Madrid|Rome|Athènes|Lisbonne est une des villes les plus à l'ouest d'Europe. Et Rome est presque pile sous Copenhague.
 geo|Du plus petit au plus grand|Le Vatican|Monaco|Le Luxembourg|La Suisse|Un demi, 2, 2 586 et 41 285 kilomètres carrés. Au Vatican, il y a plus de deux papes au kilomètre carré, disent les farceurs.
-region|Du nord au sud|Dunkerque|Orléans|Clermont-Ferrand|Perpignan|Mille kilomètres. À Perpignan, on est plus près de Barcelone que de Toulouse.
+region|Du nord au sud|Dunkerque|Orléans|Clermont-Ferrand|Perpignan|Mille kilomètres. De Perpignan, on est à peu près aussi loin de Barcelone que de Toulouse.
 region|De la moins peuplée à la plus peuplée|Brest|Strasbourg|Toulouse|Marseille|Environ 140 000, 290 000, 520 000 et 890 000. Toulouse a gagné plus de 100 000 habitants en trente ans.
 sci|Du plus petit au plus grand|Un atome|Une bactérie|Un grain de sable|Une bille|Il y a plus d'atomes dans un seul grain de sable que de grains de sable sur une plage.
 sci|Du plus lent au plus rapide|Un marcheur|Un TGV|Le son dans l'air|La lumière|5, 320, 1 235 km/h, et un milliard pour la lumière. C'est pour ça qu'on voit l'éclair avant d'entendre le tonnerre.

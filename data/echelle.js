@@ -587,7 +587,7 @@ Comment s'appelle l'épée d'Arya Stark ?|Aiguille|C'est Jon qui la lui offre : 
 # Stranger Things|serie
 Sur quelle plateforme la série est-elle diffusée ?|Netflix|Le projet avait été refusé une quinzaine de fois ailleurs.
 Dans quelle décennie se passe l'histoire ?|Les années 80|Les jumeaux qui ont créé la série adoraient « E.T. », « Les Goonies » et Stephen King.
-Quel chiffre sert de prénom à l'héroïne aux pouvoirs ?|Onze (Eleven)|Elle a dû se raser la tête pour le rôle. On lui a montré Charlize Theron dans « Mad Max » pour la convaincre.
+Quel nombre sert de prénom à l'héroïne aux pouvoirs ?|Onze (Eleven)|Elle a dû se raser la tête pour le rôle. On lui a montré Charlize Theron dans « Mad Max » pour la convaincre.
 Quel est l'aliment préféré d'Onze, qu'elle sort du congélateur ?|Les gaufres|La marque Eggo a vu ses ventes grimper après la série.
 Quel garçon disparaît au tout début de la série ?|Will (Byers)|Il disparaît en rentrant d'une partie de « Donjons et Dragons », à vélo.
 Comment s'appelle la dimension parallèle et sombre ?|Le Monde à l'envers (Upside Down)|Tout y est comme chez nous, mais froid, sombre et plein de racines.
@@ -1027,7 +1027,7 @@ Quel Belge est surnommé « le Cannibale » ?|Eddy Merckx|525 victoires. Le surn
 # Les sports de combat|sport
 Que portent les boxeurs aux mains ?|Des gants|Ils protègent surtout les mains. Avant, on se battait à mains nues pendant des heures.
 De quel pays viennent les sumos ?|Le Japon|Certains avalent jusqu'à 7 000 calories par jour et font une grosse sieste juste après.
-Quelle ceinture de judo est la plus connue des hauts niveaux ?|La noire|Tout le monde commence avec la blanche, et avant elle devenait noire en vieillissant, raconte-t-on.
+Quelle couleur de ceinture porte un champion de judo ?|La noire|Tout le monde commence avec la blanche, et avant elle devenait noire en vieillissant, raconte-t-on.
 Quel géant français du judo a gagné trois titres olympiques individuels ?|Teddy Riner|Et il a allumé la vasque des Jeux de Paris, avec Marie-José Pérec. Il est resté presque dix ans sans perdre.
 Quel boxeur « vole comme le papillon et pique comme l'abeille » ?|Mohamed Ali|Il a refusé d'aller à la guerre au Viêt Nam et on lui a retiré son titre.
 Quel boxeur de cinéma monte les marches de Philadelphie ?|Rocky (Balboa)|72 marches, au musée des beaux-arts. Une statue de Rocky est installée tout près.
@@ -1146,7 +1146,7 @@ Quelle ville a donné son nom à l'édit d'Henri IV qui apaisa les guerres de Re
 Quel roi rendait la justice sous un chêne ?|Saint Louis (Louis IX)|À Vincennes. Mort de maladie devant Tunis, pendant la huitième croisade.
 Quel a été le dernier roi à régner en France ?|Louis-Philippe|Jusqu'en 1848. On le dessinait en poire. Après lui, il y a encore eu un empereur, Napoléon III.
 # La Révolution française|hist
-En quelle année commence-t-elle ?|1789|Le jour de la prise de la Bastille, Louis XVI a écrit « Rien » dans son carnet : il parlait de sa chasse.
+En quelle année commence la Révolution française ?|1789|Le jour de la prise de la Bastille, Louis XVI a écrit « Rien » dans son carnet : il parlait de sa chasse.
 Quelle prison le peuple prend-il le 14 juillet ?|La Bastille|Il n'y restait que sept prisonniers. On est surtout allé y chercher de la poudre.
 Quelle machine coupait les têtes ?|La guillotine|Le docteur Guillotin ne l'a pas inventée, il voulait juste une mort moins cruelle. Elle a servi jusqu'en 1977.
 Quelles sont les trois couleurs de la cocarde ?|Bleu, blanc, rouge|Le blanc du roi entre les deux couleurs de Paris.
@@ -1163,7 +1163,7 @@ Dans quel monument de Rome se battaient les gladiateurs ?|Le Colisée|50 000 pla
 Quelle langue parlaient les Romains ?|Le latin|Une langue morte, mais encore utilisée au Vatican : on y trouve même un distributeur de billets en latin.
 Quelle ville a été ensevelie sous les cendres du Vésuve ?|Pompéi|En l'an 79. On y a retrouvé des graffitis, un four plein de pains et une sorte de fast-food.
 Que cueillaient les druides avec une serpe d'or, dit-on ?|Le gui|Pour eux, la plante venait du ciel, puisqu'elle pousse sans toucher la terre.
-Quel animal a nourri Romulus et Remus ?|Une louve|Rémus a été tué par son frère pour avoir sauté par-dessus le mur. Et la ville a pris le nom de l'autre.
+Quel animal a nourri Romulus et Rémus ?|Une louve|Rémus a été tué par son frère pour avoir sauté par-dessus le mur. Et la ville a pris le nom de l'autre.
 Quel était l'ancien nom de Paris ?|Lutèce|Une tribu gauloise, les Parisii, a donné le nouveau nom.
 Quel fleuve César a-t-il franchi en disant « Alea jacta est » ?|Le Rubicon|« Le sort en est jeté. » Passer la rivière avec une armée, c'était la guerre.
 Dans quelle ville Vercingétorix a-t-il battu César avant Alésia ?|Gergovie|En Auvergne, près de Clermont-Ferrand. La seule grande défaite de César en Gaule.
@@ -1202,7 +1202,7 @@ Quelle ville normande a prêté à Londres, en 2026, sa broderie de 70 mètres s
 Quel ordre de moines chevaliers Philippe le Bel a-t-il fait arrêter en 1307 ?|Les Templiers|Un vendredi 13. On dit parfois que la superstition vient de là, sans aucune preuve.
 # Les présidents et la politique|hist
 Où vit le président de la République ?|À l'Élysée|Le palais a appartenu à la marquise de Pompadour.
-Pour combien d'années est-il élu ?|Cinq ans|Avant 2002, c'était sept ans. On ne peut pas en faire plus de deux de suite.
+Pour combien d'années le président français est-il élu ?|Cinq ans|Avant 2002, c'était sept ans. On ne peut pas en faire plus de deux de suite.
 Qui était président juste avant Emmanuel Macron ?|François Hollande|Sa phrase la plus connue, c'est « Moi, président de la République… », répétée quinze fois.
 Quel président aimait la tête de veau et la Corona ?|Jacques Chirac|Et le Salon de l'agriculture. Il y passait la journée et goûtait à tout.
 Quel président a dit « Casse-toi, pov' con » ?|Nicolas Sarkozy|Au même Salon de l'agriculture, en 2008, à quelqu'un qui n'avait pas voulu lui serrer la main.
@@ -1225,7 +1225,7 @@ Quels deux hommes ont atteint les premiers le sommet de l'Everest en 1953 ? Un s
 # Les États-Unis|geo
 Quelle est la capitale des États-Unis ?|Washington|Elle n'est dans aucun État. Son plan a été dessiné par un Français, Pierre-Charles L'Enfant.
 Que tient la statue de la Liberté dans sa main levée ?|Une torche (un flambeau)|De l'autre côté, elle tient une tablette avec la date de l'indépendance. La torche est recouverte d'or.
-Combien d'étoiles a le drapeau américain ?|50|Une par État. Celle d'avant n'avait que 48 étoiles.
+Combien d'étoiles a le drapeau américain ?|50|Une par État. Le drapeau d'avant en avait 49, et il n'a servi qu'un an.
 Dans quelle ville joue-t-on au casino, au milieu du désert ?|Las Vegas|Il y a plus de 150 000 chambres d'hôtel. Et on peut s'y marier en voiture.
 Dans quel site d'Arizona admire-t-on des falaises creusées par le Colorado ?|Le Grand Canyon|Six millions d'années de travail pour la rivière. Les roches, au fond, ont presque deux milliards d'années.
 Quel est le plus grand État du pays ?|L'Alaska|Acheté à la Russie en 1867, pour 7 millions de dollars. Tout le monde s'est moqué, puis on y a trouvé de l'or.
@@ -1257,7 +1257,7 @@ Dans quelle ville se trouve l'Alhambra ?|Grenade|Les murs sont couverts de poèm
 Quel archipel portugais se trouve au milieu de l'Atlantique et a un anticyclone à son nom ?|Les Açores|Neuf îles. S'il reste au bon endroit l'été, on a du beau temps en France.
 # Le Royaume-Uni et l'Irlande|geo
 Quelle est la capitale de l'Angleterre ?|Londres|Le quartier de la City a son propre maire et sa police.
-De quel côté de la route roule-t-on ?|À gauche|Le Japon, l'Australie et l'Inde aussi. Plus d'un quart des gens dans le monde.
+De quel côté de la route roule-t-on au Royaume-Uni ?|À gauche|Le Japon, l'Australie et l'Inde aussi. Plus d'un quart des gens dans le monde.
 Quel petit lutin roux et vert est le symbole de l'Irlande ?|Le leprechaun|C'est un cordonnier, dans la légende. Il cache son or au pied de l'arc-en-ciel.
 Quelle boisson chaude prend-on l'après-midi ?|Le thé|Une duchesse aurait lancé la mode au 19e siècle, parce qu'elle avait un petit creux vers cinq heures.
 Que portent les Écossais à la place du pantalon ?|Un kilt|Et dessous ? Traditionnellement, rien. Officiellement, on ne répond pas.
@@ -1758,7 +1758,7 @@ Quelle ville est réputée pour ses vins, avec un musée appelé la Cité du vin
 Quel apéritif espagnol mélange vin rouge, fruits et sucre ?|La sangria|Le nom vient de « sangre », le sang, à cause de la couleur.
 Comment appelle-t-on le vin qui a pris un mauvais goût de liège ?|Bouchonné|Une molécule du bouchon en est la cause. Quelques milliardièmes de gramme suffisent.
 Quel cépage rouge est celui des grands bourgognes ?|Le pinot noir|Une bouteille de Romanée-Conti de 1945 s'est vendue plus de 500 000 dollars.
-Quel titre prestigieux des châteaux de Bordeaux ont-ils reçu en 1855 ?|Grand cru classé|Napoléon III voulait une liste pour l'Exposition universelle. Elle n'a presque pas bougé depuis.
+Quel titre prestigieux certains châteaux de Bordeaux ont-ils reçu en 1855 ?|Grand cru classé|Napoléon III voulait une liste pour l'Exposition universelle. Elle n'a presque pas bougé depuis.
 Quel champignon rend le sauternes si sucré ?|Le botrytis (la pourriture noble)|Il dessèche le raisin et concentre le sucre.
 Quel château est passé de deuxième à premier cru classé en 1973 ?|Mouton Rothschild|Le seul grand changement du classement de 1855. Chaque année, un artiste dessine son étiquette.
 # Le bricolage|maison
@@ -1798,7 +1798,7 @@ Quel métier dessine des cartes géographiques ?|Cartographe|Autrefois, il ajout
 Quel meuble trouve-t-on dans le cabinet d'un psychanalyste ?|Un divan|Celui de Freud, couvert d'un tapis persan, était le cadeau d'une patiente.
 Comment s'appelle le professionnel qu'on va voir pour parler de ses problèmes ?|Un psy (psychologue)|Le psychiatre, lui, est médecin : il peut prescrire des médicaments.
 Que fait-on la nuit, que Freud cherchait à interpréter ?|Des rêves|On en fait plusieurs par nuit, même quand on ne s'en souvient pas.
-Comment appelle-t-on la peur de prendre la parole devant du monde ?|Le trac|Brel vomissait avant presque chaque concert.
+Comment appelle-t-on la peur de prendre la parole devant du monde ?|Le trac (ou la glossophobie)|Brel vomissait avant presque chaque concert.
 Dans quel pays ont vécu Socrate et Platon ?|La Grèce|À Athènes, il y a environ 2 400 ans.
 Quel mot désigne une phrase vraie et fausse à la fois, comme « je mens » ?|Un paradoxe|Si la phrase est vraie, elle est fausse. Et si elle est fausse, elle est vraie. Bonne soirée.
 Quel philosophe cherchait un homme en plein jour, avec une lanterne ?|Diogène|On raconte qu'il a aussi présenté un poulet plumé à Platon, en disant : « Voici un homme. »
@@ -1822,9 +1822,9 @@ Quel récipient en métal utilise-t-on pour cuire des pâtes ?|Une casserole (un
 Avec quoi monte-t-on des blancs en neige ?|Un fouet (un batteur)|Une goutte de jaune, et c'est raté.
 Quel appareil cuit les plats sous pression, avec un sifflet ?|La cocotte-minute|« Cocotte-Minute » est une marque de Seb, lancée en 1953.
 Comment appelle-t-on une viande de bœuf servie presque crue, saisie très vite ?|Bleue|Dans l'ordre : bleue, saignante, à point, bien cuite.
-Que met-on dans un pot-au-feu, du thym et du laurier ficelés ensemble ?|Un bouquet garni|On le retire avant de servir. Il y a toujours quelqu'un pour tomber sur le laurier.
+Comment appelle-t-on le thym et le laurier ficelés ensemble, dans un pot-au-feu ?|Un bouquet garni|On le retire avant de servir. Il y a toujours quelqu'un pour tomber sur le laurier.
 Que fait-on quand on « déglace » une poêle ?|On ajoute un liquide pour décoller les sucs|Vin, vinaigre ou eau. Tout le goût est au fond.
 Comment appelle-t-on un mélange de beurre et de farine cuits, base des sauces ?|Un roux|Blanc, blond ou brun : tout dépend du temps de cuisson.
 Quel gélifiant vient d'une algue rouge ?|L'agar-agar|Il remplace la gélatine, qui vient des os et de la peau d'animaux.
-Quel terme désigne le fait de cuire sous une feuille, dans sa propre vapeur, un poisson par exemple ?|En papillote|Le papier gonfle au four. On l'ouvre à table, et tout le parfum sort d'un coup.
+Comment appelle-t-on la cuisson d'un poisson enfermé dans une feuille de papier, au four ?|En papillote|Le papier gonfle au four. On l'ouvre à table, et tout le parfum sort d'un coup.
 `;

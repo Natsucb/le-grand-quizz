@@ -90,7 +90,7 @@ quot|Combien de pas fait un adulte pour parcourir un kilomètre, environ ?|1400|
 quot|Combien d'années passe-t-on à dormir dans une vie de 80 ans, environ ?|27|ans|Un tiers du temps ! Et environ six ans à rêver, dont on oublie presque tout.
 food|Quel pourcentage d'eau contient une pastèque, environ ?|92|%|Pour en choisir une bonne : elle doit être lourde, avec une tache jaune sur un côté.
 food|Combien d'œufs une poule d'élevage pond-elle en un an, environ ?|300|œufs|Presque un par jour. Elle n'a pas besoin de coq pour pondre, seulement pour faire des poussins.
-food|Combien de grammes de sucre y a-t-il dans une canette de cola de 33 cl ?|35|grammes|L'équivalent de six ou sept morceaux. C'est presque ce qu'on conseille pour deux jours.
+food|Combien de grammes de sucre y a-t-il dans une canette de cola de 33 cl ?|35|grammes|L'équivalent de six ou sept morceaux. L'OMS conseille de rester, si possible, sous 25 grammes par jour.
 nat|Combien de litres d'eau un chameau assoiffé peut-il boire d'une traite, environ ?|100|litres|En un quart d'heure. Et dans ses bosses, ce n'est pas de l'eau, c'est du gras.
 nat|Quelle est la longueur de la langue d'une girafe, environ ?|50|centimètres|Elle est violette ou presque noire, ce qui la protégerait du soleil. Elle peut se nettoyer les oreilles avec.
 corps|Combien de cheveux avons-nous sur la tête, en moyenne ?|120000|cheveux|Entre 100 000 et 150 000. Les blonds en ont plus que les roux. On en perd une cinquantaine par jour, c'est normal.

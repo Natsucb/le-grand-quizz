@@ -85,7 +85,7 @@ zik2|Quel artiste porte des lunettes extravagantes et chante « Rocket Man » ?|
 zik1|Comment appelle-t-on la personne qui dirige les musiciens avec une baguette ?|Le chef d'orchestre|Au 17e siècle, le musicien Lully battait la mesure avec un gros bâton. Il s'est tapé le pied avec, et il en est mort.
 zik2|Quelle chanteuse a fait la mi-temps du Super Bowl 2023 en étant enceinte ?|Rihanna|C'est comme ça que le monde entier a appris sa grossesse. Et on n'est pas payé pour ce concert.
 zik1|Quel chanteur belge chante « Ne me quitte pas » ?|Jacques Brel|Il disait que ce n'était pas une chanson d'amour, mais une chanson sur la lâcheté des hommes.
-art2|Dans quelle ville se trouve le musée du Prado ?|Madrid|On y voit « Les Ménines » de Vélasquez, et presque toute l'œuvre de Goya.
+art2|Dans quelle ville se trouve le musée du Prado ?|Madrid|On y voit « Les Ménines » de Vélasquez, et la plus grande collection de Goya au monde.
 art1|Quel peintre est célèbre pour ses nymphéas ?|Claude Monet|Il en a peint environ 250. Il avait fait creuser l'étang lui-même, chez lui, à Giverny.
 art1|Quelle statue sans bras est au Louvre ?|La Vénus de Milo|On l'a trouvée sur une île grecque en 1820. Personne ne sait ce qu'elle faisait de ses bras.
 art2|Quelle ancienne gare parisienne est devenue un musée ?|Orsay|On a failli la raser pour y construire un hôtel. On y tournait des films, et on y a joué du théâtre.
@@ -312,7 +312,7 @@ sci3|Si on plie une feuille en deux dix fois de suite, combien d'épaisseurs obt
 nat2|Comment s'appelle la femelle du sanglier ?|La laie|Leurs petits, ce sont les marcassins. Et le vieux mâle qui vit dans son coin s'appelle, logiquement, un solitaire.
 nat3|Comment s'appelle le petit du lièvre ?|Le levraut|Il naît avec les yeux ouverts et des poils, prêt à courir. Le lapereau, lui, naît tout nu et aveugle.
 nat3|Comment s'appelle le mâle de l'oie ?|Le jars|Il est très bon gardien, plus bruyant qu'un chien. On dit que ce sont les oies du Capitole qui ont sauvé Rome des Gaulois.
-nat3|Quel arbre aux feuilles en éventail a repoussé après la bombe d'Hiroshima ?|Le ginkgo|L'espèce existait avant les dinosaures. Ses feuilles deviennent jaune d'or, mais ses fruits sentent le beurre rance.
+nat3|Quel arbre aux feuilles en éventail a repoussé après la bombe d'Hiroshima ?|Le ginkgo|Sa famille existait déjà avant les dinosaures. Ses feuilles deviennent jaune d'or, mais ses fruits sentent le beurre rance.
 zik2|Combien de lignes compte une portée de musique ?|Cinq|Et quatre interlignes. Au Moyen Âge, il y en avait quatre : le chant grégorien s'écrit encore comme ça.
 zik3|Quel ancêtre du piano pince les cordes au lieu de les frapper ?|Le clavecin|Chaque corde est pincée par un petit bec de plume. Du coup, impossible de jouer plus fort ou plus doucement.
 zik3|Quel chanteur français s'appelle en réalité Claude Moine ?|Eddy Mitchell|Eddy, c'est en hommage à l'acteur Eddie Constantine. Avant de chanter, il était coursier au Crédit lyonnais.
@@ -361,7 +361,7 @@ myth3|Qui a volé le feu aux dieux pour le donner aux hommes ?|Prométhée|Zeus 
 myth3|Comment les Romains appelaient-ils Héra, la reine des dieux ?|Junon|Le mois de juin lui doit sans doute son nom. Elle protégeait le mariage, avec un mari comme Jupiter, c'était du courage.
 myth3|Comment s'appelle le cyclope aveuglé par Ulysse ?|Polyphème|Ulysse lui avait dit qu'il s'appelait Personne. Quand ses copains sont accourus, il a crié : « Personne m'a crevé l'œil ! »
 myth3|Comment s'appelle le cheval à huit jambes d'Odin ?|Sleipnir|C'est le petit de Loki, qui s'était changé en jument. Les familles nordiques sont compliquées.
-region3|Quelle est la préfecture du Jura ?|Lons-le-Saunier|C'est la ville natale de Rouget de Lisle. Dans la rue du Commerce, l'horloge du théâtre joue deux notes de la Marseillaise.
+region3|Quelle est la préfecture du Jura ?|Lons-le-Saunier|C'est la ville natale de Rouget de Lisle. Dans la rue du Commerce, l'horloge du théâtre joue quelques notes de la Marseillaise.
 region3|Comment appelle-t-on les habitants de Besançon ?|Les Bisontins|Dans l'Antiquité, la ville s'appelait Vesontio, puis Bisontio. Victor Hugo y est né.
 region3|Quelle ville du Puy-de-Dôme est la capitale du couteau ?|Thiers|On y fait des couteaux depuis le Moyen Âge. Les émouleurs travaillaient à plat ventre, avec leur chien couché sur les jambes pour leur tenir chaud.
 region3|Quel est le plus haut sommet des Pyrénées côté français ?|Le Vignemale|3 298 mètres. Au 19e siècle, le comte Russell y a fait creuser des grottes pour y vivre et recevoir ses amis.
@@ -962,7 +962,7 @@ myth3|Quel musicien descend aux Enfers chercher Eurydice ?|Orphée|Il ne devait 
 tech1|Quel réseau social de photos a pour logo un appareil rose et violet ?|Instagram|Créé en 2010 par deux copains, revendu un milliard de dollars deux ans plus tard. Ils étaient treize dans la boîte.
 tech1|Quel appareil de bureau manque toujours d'encre ?|L'imprimante|Au litre, l'encre d'imprimante coûte plus cher que le champagne. Bien plus cher.
 tech1|Quelle application chinoise de vidéos courtes fait danser les ados ?|TikTok|L'entreprise s'appelle ByteDance. Au début, ça servait surtout à faire du playback.
-tech2|Quelle marque a créé l'assistant vocal Siri ?|Apple|C'était d'abord une application indépendante. Apple l'a rachetée deux semaines ou presque après sa sortie, en 2010.
+tech2|Quelle marque a créé l'assistant vocal Siri ?|Apple|C'était d'abord une application indépendante. Apple l'a rachetée moins de trois mois après sa sortie, en 2010.
 tech2|Qui a présenté le premier iPhone sur scène ?|Steve Jobs|Pour la démonstration, il avait plusieurs téléphones cachés, parce que le prototype plantait tout le temps.
 tech2|Quel nom porte aujourd'hui le réseau Twitter ?|X|Le site x.com, Musk l'avait déjà dans les années 90 : c'était sa banque en ligne, devenue PayPal.
 tech2|Quelle entreprise possède Instagram et WhatsApp ?|Meta (Facebook)|WhatsApp a coûté 19 milliards, pour une cinquantaine d'employés.
@@ -1082,7 +1082,7 @@ auto2|Que doit-on enfiler et poser quand on tombe en panne sur la route ?|Le gil
 auto2|De quel côté roule-t-on en Angleterre ?|À gauche|On raconte que les chevaliers gardaient la main droite libre pour l'épée. La Suède a changé de côté en une nuit, en 1967.
 auto2|Quel fabricant américain a sorti la Model 3 ?|Tesla|Les noms des modèles devaient donner S, E, X, Y. Mais Ford avait déjà déposé Model E, d'où le 3.
 jeux2|Quelle pièce avance en L aux échecs ?|Le cavalier|C'est la seule pièce qui peut sauter par-dessus les autres.
-jeux2|Quelle est la rue la plus chère du Monopoly français ?|La rue de la Paix|400 dans le jeu en francs, et 2 000 pour qui tombe dessus avec un hôtel. Après, plus personne ne se parle.
+jeux2|Quelle est la rue la plus chère du Monopoly français ?|La rue de la Paix|400 à l'achat, et 2 000 pour qui tombe dessus avec un hôtel. Après, plus personne ne se parle.
 jeux2|Quel jeu consiste à retirer des blocs de bois d'une tour ?|Le Jenga|Ça veut dire « construire » en swahili. La créatrice y jouait enfant, avec des bouts de bois d'une scierie du Ghana.
 jeux2|Quel jeu consiste à couler les bateaux de l'autre ?|La bataille navale|On y jouait sur du papier pendant la Première Guerre mondiale. Le meilleur départ, c'est de viser le centre.
 jeux2|Quelle couleur commence aux échecs ?|Les blancs|Ça donne un vrai avantage : à haut niveau, les blancs gagnent un peu plus souvent.
@@ -1130,7 +1130,7 @@ tele2|Dans quel concours de cuisine des brigades s'affrontent-elles, avec Philip
 tele2|Quel jeu d'aventure a lieu en mer, près de l'île d'Oléron ?|Fort Boyard|On voit aussi l'île d'Aix. Le fort ne se visite pas, on en fait seulement le tour en bateau.
 tele3|Quel animateur recevait ses invités sur un canapé rouge dans « Vivement dimanche » ?|Michel Drucker|Il est à la télé depuis 1964 : un record. Et son père, médecin, pensait qu'il finirait mal.
 tele2|Quelle émission expliquait les sciences avec Fred, Jamy et un camion ?|C'est pas sorcier|Plus de 550 émissions en vingt ans. Des profs les passent encore en classe.
-rire2|Citez un membre des Inconnus.|Didier Bourdon, Bernard Campan ou Pascal Légitimus|« Stéphanie de Monaco », « Les Télétubbies »… et « Auteuil, Neuilly, Passy », numéro un du Top 50.
+rire2|Citez un membre des Inconnus.|Didier Bourdon, Bernard Campan ou Pascal Légitimus|« Stéphanie de Monaco », « Biouman »… et « Auteuil, Neuilly, Passy », numéro un du Top 50.
 rire2|Quel est le prénom du complice de Kad, à ses débuts ?|Olivier|Ils se sont rencontrés à la radio, sur Ouï FM. Olivier Baroux a ensuite réalisé « Les Tuche ».
 rire2|Dans quelle série d'hôpital jouaient Éric, Ramzy et Jamel ?|H|71 épisodes, de 1998 à 2002. Sophie Mounicot y jouait l'infirmière Clara, la plus sadique du service.
 rire2|Quel acteur anglais joue Mr Bean ?|Rowan Atkinson|Il a un diplôme d'ingénieur en électricité. Et il bégayait, sauf quand il jouait un personnage.
@@ -1189,7 +1189,7 @@ art2|Quel peintre avait un jardin à Giverny ?|Monet|Il y a peint pendant plus d
 art3|Quel peintre a écrit « Ceci n'est pas une pipe » ?|Magritte|Parce que c'est l'image d'une pipe. « Vous pouvez la bourrer, vous ? », répondait-il.
 art2|Quelles couleurs mélange-t-on pour avoir du vert ?|Bleu et jaune|L'œil humain distingue plus de verts que d'autres couleurs. Souvenir de la vie en forêt.
 art2|Quelles couleurs mélange-t-on pour avoir du violet ?|Bleu et rouge|Dans l'Antiquité, on le tirait de coquillages. Il en fallait des milliers pour une seule robe : c'était la couleur des empereurs.
-art3|Quel peintre hollandais a fait « La Jeune Fille à la perle » ?|Vermeer|On ne sait pas qui elle est. Il n'existe qu'une petite trentaine de tableaux de lui dans le monde.
+art3|Quel peintre hollandais a fait « La Jeune Fille à la perle » ?|Vermeer|On ne sait pas qui elle est. Il n'existe qu'environ trente-cinq tableaux de lui dans le monde.
 art2|Quelle œuvre de Picasso montre un bombardement ?|Guernica|Un officier allemand aurait demandé : « C'est vous qui avez fait ça ? » Et Picasso : « Non, c'est vous. »
 art3|Quel peintre a fait « La Liberté guidant le peuple » ?|Delacroix|Elle parle de la révolution de 1830, pas celle de 1789. Elle a été sur le billet de 100 francs.
 art2|Que met un peintre sur son chevalet ?|Une toile|Un petit cheval : chevalet, ça vient de là. Il porte la toile.
@@ -1238,7 +1238,7 @@ argent2|Dans quel fort américain dort une énorme réserve d'or ?|Fort Knox|Il 
 argent3|Quelle banque américaine a fait faillite en septembre 2008, en pleine crise ?|Lehman Brothers|Elle avait plus de 150 ans. Tout était parti de prêts immobiliers accordés à des gens qui ne pouvaient pas rembourser.
 argent3|Quel pays d'Afrique a imprimé un billet de cent mille milliards de dollars ?|Le Zimbabwe|En 2009. Il ne valait presque rien. Aujourd'hui, les collectionneurs l'achètent plus cher.
 argent3|Dans quelle ville de Gironde fabrique-t-on les pièces de monnaie françaises ?|Pessac|L'usine de la Monnaie de Paris y est installée depuis 1973. Elle frappe aussi des pièces pour d'autres pays.
-argent3|Quel investisseur américain était surnommé « l'oracle d'Omaha » ?|Warren Buffett|Milliardaire, il a gardé toute sa vie la maison qu'il avait achetée en 1958.
+argent3|Quel investisseur américain surnomme-t-on « l'oracle d'Omaha » ?|Warren Buffett|Milliardaire, il a gardé toute sa vie la maison qu'il avait achetée en 1958.
 argent3|Quel ministre de Louis XIV a remis de l'ordre dans les caisses du royaume ?|Colbert|Il a pris la place de Fouquet, arrêté pour avoir vécu un peu trop richement au goût du roi.
 argent3|Quel Bangladais a eu le prix Nobel de la paix en 2006 pour ses tout petits prêts aux pauvres ?|Muhammad Yunus|C'est le microcrédit. Ses premiers prêts : 27 dollars, sortis de sa poche, pour 42 personnes.
 maths1|Combien font 9 fois 9 ?|81|Dans la table de 9, les chiffres du résultat font toujours 9 quand on les additionne : 8 + 1.
@@ -1311,12 +1311,12 @@ moto3|Quel Français a gagné six fois le Dakar à moto, avant de gagner en voit
 moto3|Quel cascadeur américain sautait par-dessus des rangées d'autobus à moto ?|Evel Knievel|Il s'est cassé tellement d'os qu'il est entré dans le Guinness.
 moto3|Quelle marque indienne, née en Angleterre, fabrique la Bullet ?|Royal Enfield|La Bullet existe depuis les années 30. C'est l'une des motos les plus anciennes encore en vente.
 moto3|Quelle BD raconte les défis de quatre motards qui se retrouvent au comptoir ?|Joe Bar Team|Son créateur signe Bar2. Ils passent leur temps à se défier, et à tomber.
-rap1|Quel rappeur a donné son nom à un signe fait avec trois doigts et un pouce ?|Jul|Tout le monde l'a fait, même des footballeurs après un but.
+rap1|Quel rappeur marseillais a donné son nom à un signe fait avec les doigts ?|Jul|Tout le monde l'a fait, même des footballeurs après un but.
 rap1|Quel rappeur à lunettes noires a chanté « Bella » ?|Gims (Maître Gims)|Il vient de Sexion d'Assaut. Son nom complet est Gandhi Djuna.
 rap1|Quelle rappeuse a chanté « Jeune demoiselle » ?|Diam's|Elle a arrêté le rap après l'album « S.O.S. », en 2009.
 rap1|Quel groupe a chanté « La Fièvre » et « Ma Benz » ?|NTM (Suprême NTM)|Le NTM veut dire quelque chose de très poli sur votre mère. Certaines télés n'osaient pas le traduire.
 rap1|Quel rappeur a chanté « Bande organisée » avec tout Marseille ?|Jul|C'est le plus gros tube de 2020. La phrase « Oh la zone » a fait le tour des mariages.
-rap2|Quel rappeur a chanté « Bouge de là » en 1990 ?|MC Solaar|C'est l'un des premiers grands tubes du rap français.
+rap2|Quel rappeur a chanté « Bouge de là », au tout début des années 90 ?|MC Solaar|C'est l'un des premiers grands tubes du rap français.
 rap2|Quel rappeur, ancien de Lunatic, est surnommé « le Duc de Boulogne » ?|Booba|Il a pris son nom d'artiste à un cousin sénégalais, Boubacar.
 rap2|Quel rappeur a fini en prison avec Booba après une bagarre dans un aéroport en 2018 ?|Kaaris|C'était dans une boutique d'Orly, au milieu des parfums. Des avions ont eu du retard.
 rap2|Quel membre de NTM joue un policier dans « Polisse » ?|JoeyStarr|Il a été nommé deux fois aux César.
@@ -1338,7 +1338,7 @@ rap3|Quel film de 1995 de Mathieu Kassovitz a eu un album de rap inspiré de son
 rap3|Quel rappeur du Ministère A.M.E.R. a chanté « Mon papa à moi est un gangster » ?|Stomy Bugsy|Il est devenu acteur ensuite. Passi et Doc Gynéco viennent du même coin, Sarcelles.
 relig1|Comment appelle-t-on le lieu de culte des musulmans ?|La mosquée|On enlève ses chaussures à l'entrée.
 relig1|Quel jour de la semaine les catholiques vont-ils surtout à la messe ?|Le dimanche|Le jour de la Résurrection. Pour les juifs, le jour saint est le samedi ; pour les musulmans, la grande prière est le vendredi.
-relig1|Comment s'appelle le mois où les musulmans jeûnent du lever au coucher du soleil ?|Le ramadan|Il avance d'une dizaine de jours chaque année, parce que le calendrier suit la lune.
+relig1|Comment s'appelle le mois où les musulmans jeûnent de l'aube au coucher du soleil ?|Le ramadan|Il avance d'une dizaine de jours chaque année, parce que le calendrier suit la lune.
 relig1|Qui a construit une arche pour sauver les animaux du Déluge ?|Noé|Deux de chaque espèce. La Mésopotamie racontait déjà une histoire très proche.
 relig1|Dans la Bible, qui sont le premier homme et la première femme ?|Adam et Ève|Le texte ne parle pas d'une pomme, juste d'un « fruit ».
 relig1|Comment s'appelle la mère de Jésus ?|Marie|Le Coran parle d'elle aussi : un chapitre entier porte son nom.
@@ -1429,7 +1429,7 @@ boire3|Quel savant français a étudié la fermentation de la bière et du vin ?
 boire3|Quelle boisson verte surnommait-on « la fée verte » ?|L'absinthe|Interdite en France en 1915. Elle est revenue depuis, en plus sage.
 boire3|Quel cépage blanc donne les grands bourgognes et beaucoup de champagnes ?|Le chardonnay|C'est aussi le nom d'un village du Mâconnais.
 boire3|Quel insecte a détruit presque tout le vignoble français au 19e siècle ?|Le phylloxéra|Le remède : greffer nos vignes sur des racines américaines. On le fait toujours.
-boire3|Quelle partie du champagne trouve-t-on sous le bouchon, en fil de fer ?|Le muselet|La petite plaque dessus se collectionne. On appelle ces fans des placomusophiles.
+boire3|Comment s'appelle le fil de fer qui retient le bouchon du champagne ?|Le muselet|La petite plaque dessus se collectionne. On appelle ces fans des placomusophiles.
 maison1|Quel outil a des dents et coupe le bois ?|La scie|Et si vous dormez en faisant le même bruit, on vous le fera savoir.
 maison1|Avec quoi serre-t-on une vis ?|Un tournevis|Plat ou cruciforme : le bon est toujours resté dans la boîte.
 maison1|Quel appareil nettoie les assiettes et les verres à notre place ?|Le lave-vaisselle|Il utilise moins d'eau qu'une vaisselle à la main sous le robinet. L'inventrice, Josephine Cochrane, était américaine.
@@ -1476,7 +1476,7 @@ etr3|Quelle langue de l'Inde a donné « pyjama » et « shampooing » ?|Le hind
 etr3|Quelle langue parle-t-on aux Pays-Bas et en Flandre ?|Le néerlandais|L'afrikaans, en Afrique du Sud, en est un descendant.
 boulot2|Quel métier double les acteurs dans les scènes dangereuses ?|Cascadeur|Belmondo, lui, tenait à faire ses cascades lui-même.
 boulot2|Quel métier découvre des villes enfouies avec une truelle et un pinceau ?|Archéologue|Indiana Jones a surtout le fouet. Les vrais ont surtout mal au dos.
-boulot2|Qui met les bébés au monde, à la maternité ?|La sage-femme (le maïeuticien)|« Sage-femme » veut dire « qui a la connaissance de la femme ». Un homme peut donc l'être aussi.
+boulot2|Quel métier aide les bébés à naître, à la maternité ?|La sage-femme (le maïeuticien, l'obstétricien)|« Sage-femme » veut dire « qui a la connaissance de la femme ». Un homme peut donc l'être aussi.
 boulot3|Quel métier garde et prête les livres au public ?|Bibliothécaire|Casanova l'a été à la fin de sa vie, dans un château de Bohême.
 boulot1|Quel métier fait le pain ?|Boulanger|Il commence souvent vers deux ou trois heures du matin.
 boulot1|Qui éteint les incendies ?|Le pompier|En France, environ quatre pompiers sur cinq sont volontaires.
@@ -1531,7 +1531,7 @@ mer1|Quel vêtement gonflable ou orange doit-on porter sur un petit bateau ?|Le 
 mer1|Quel engin de la marine peut rester des semaines sous l'eau ?|Un sous-marin|Les plus gros, nucléaires, partent pour plus de deux mois. Personne ne sait où.
 mer2|Que crie-t-on quand quelqu'un tombe à l'eau depuis un bateau ?|Un homme à la mer !|Quelqu'un doit garder le bras tendu vers la personne, sans jamais la quitter des yeux.
 mer2|Comment appelle-t-on l'avant d'un bateau ?|La proue|L'arrière, c'est la poupe.
-mer2|Comment s'appelle la cuisine sur un bateau ?|La cambuse (la coquerie)|La cambuse, c'est plutôt la réserve de nourriture. La coquerie, c'est la cuisine.
+mer2|Comment s'appelle la cuisine sur un bateau ?|La coquerie (ou la cambuse)|La cambuse, c'est plutôt la réserve de nourriture. La coquerie, c'est la cuisine.
 mer2|Quelle maladie frappait les marins privés de fruits et de légumes frais ?|Le scorbut|Les Anglais ont fini par embarquer du citron. D'où leur surnom : les « Limeys », à cause du citron vert.
 mer2|Quel cap, tout au sud de l'Amérique, est redouté des marins ?|Le cap Horn|Les marins qui l'avaient passé pouvaient porter un anneau à l'oreille, dit-on.
 mer2|Quel est le plus grand port français de la Méditerranée ?|Marseille (Marseille-Fos)|En France, il se dispute la première place avec Le Havre, qui additionne ses chiffres avec ceux de Rouen et de Paris.

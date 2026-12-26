@@ -116,7 +116,7 @@ Combien de parts dans deux pizzas coupées en huit ?|Seize
 Quelle boisson se fait avec du houblon ?|La bière
 Quel fromage est bleu et vient de l'Aveyron ?|Le roquefort
 Quelle épice est rouge et chère ?|Le safran
-Quel poisson garnit un pan-bagnat ?|Le thon
+Quel poisson garnit un pan-bagnat ?|Le thon (ou l'anchois)
 # Le wagon star
 Qui chante « Umbrella » ?|Rihanna
 Quel est le prénom de Depardieu ?|Gérard
@@ -160,7 +160,7 @@ Prénom du chanteur Trenet ?|Charles
 Quel plombier est la star de Nintendo ?|Mario
 Quelle monnaie a remplacé le franc ?|L'euro
 Que veut dire un pouce levé ?|D'accord, c'est bon
-Quel jeu de boules joue-t-on à l'ombre des platanes ?|La pétanque
+À quel jeu de boules joue-t-on à l'ombre des platanes ?|La pétanque
 Quel appareil sert à téléphoner et à faire des photos ?|Le smartphone
 # Le wagon des étoiles
 Quelle planète est surnommée la planète rouge ?|Mars
@@ -203,7 +203,7 @@ Combien de joueurs dans une équipe de foot sur le terrain ?|Onze
 De quelle couleur est le maillot du leader du Tour ?|Jaune
 Quel sport pratique Teddy Riner ?|Le judo
 Que lance-t-on à la pétanque, avant les boules ?|Le cochonnet
-Sur quoi joue-t-on à Wimbledon ?|Du gazon
+Sur quelle surface joue-t-on à Wimbledon ?|Sur gazon
 Tous les combien d'années ont lieu les Jeux d'été ?|Quatre ans
 Quel sport se joue avec un volant et une raquette ?|Le badminton
 De quel pays vient Lionel Messi ?|L'Argentine
@@ -303,7 +303,7 @@ Quel casse-tête a six faces de couleurs différentes ?|Le Rubik's Cube
 Qui animait un club pour enfants sur TF1 ?|Dorothée
 Avec quoi rembobinait-on une cassette ?|Un stylo
 Quel boys band chantait « Partir un jour » ?|Les 2Be3
-Quel appareil tapait le 3615 ?|Le Minitel
+Sur quel appareil tapait-on le 3615 ?|Le Minitel
 Quelle équipe a gagné la Coupe du monde 1998 ?|La France
 Quelle monnaie avions-nous avant l'euro ?|Le franc
 # Le wagon des métiers

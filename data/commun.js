@@ -95,7 +95,7 @@ cine|Brad Pitt;George Clooney;Tom Cruise;Will Smith|Des acteurs américains|des 
 cine|Woody;Dory;Rémy;Wall-E|Des héros de Pixar|des personnages de dessins animés|Rémy, c'est le rat de « Ratatouille ».
 cine|Le Parrain;Scarface;Les Affranchis;Casino|Des films de gangsters|la mafia;des films|Marlon Brando aurait mis du coton dans ses joues pour l'audition du Parrain.
 cine|César;Palme;Ours;Oscar|Des récompenses de cinéma|des prix;des trophées|Le César est un tas de ferraille compressée, et porte le nom du sculpteur. Il pèse près de quatre kilos.
-serie|Homer;Marge;Bart;Lisa|Les Simpson||Ce sont les prénoms des parents et des sœurs du créateur.
+serie|Homer;Marge;Bart;Lisa|Les Simpson||Le créateur a pris les prénoms de ses parents et de ses sœurs. Sauf pour Bart, qu'il a inventé.
 serie|Rachel;Monica;Ross;Joey|Les amis de « Friends »||Il manque Phoebe et Chandler.
 serie|Dr House;Urgences;Scrubs;Grey's Anatomy|Des séries médicales|des séries;l'hôpital|
 serie|Columbo;Sherlock;Maigret;Navarro|Des enquêteurs|des séries policières;des policiers|Maigret a été joué par des dizaines d'acteurs, dont Jean Gabin et Rowan Atkinson, oui, Mr Bean.

@@ -670,7 +670,7 @@ Animal emblème de la France ?|Le coq
 Animal emblème du WWF ?|Le panda
 Animal emblème du Canada ?|Le castor
 Animal sur le logo de Firefox ?|Un renard (ou un panda roux)
-Animal qui a élevé Romulus et Remus ?|Une louve
+Animal qui a élevé Romulus et Rémus ?|Une louve
 Animal qui rit, dit-on ?|La hyène
 Animal têtu par excellence ?|L'âne (ou la mule)
 Animal rusé des fables ?|Le renard
@@ -1068,7 +1068,7 @@ Nom du sous-marin du capitaine Nemo ?|Le Nautilus
 Nom de la voiture volante de « Retour vers le futur » ?|La DeLorean
 Nom du train de Harry Potter ?|Le Poudlard Express
 Nom de la planète de Superman ?|Krypton
-Nom du bar d'Homer Simpson ?|Le bar de Moe (Chez Moe)
+Nom du bar d'Homer Simpson ?|Chez Moe (le bar ou la taverne de Moe)
 Nom du majordome de Batman ?|Alfred
 Nom de l'épée du roi Arthur ?|Excalibur
 Nom de l'enchanteur du roi Arthur ?|Merlin
@@ -1579,7 +1579,7 @@ Marque de jeans 501 ?|Levi's
 Marque au petit joueur de polo ?|Ralph Lauren
 Marque du parfum « N° 5 » ?|Chanel
 Marque du parfum « J'adore » ?|Dior
-Marque de bijoux de la place Vendôme, à la panthère ?|Cartier
+Marque de bijoux à la panthère ?|Cartier
 Marque des semelles rouges ?|Louboutin
 Marque du carré de soie ?|Hermès
 Marque des sacs au monogramme LV ?|Louis Vuitton
@@ -1768,7 +1768,7 @@ Pays de Triumph ?|Le Royaume-Uni (l'Angleterre)
 Ville du groupe NTM ?|Saint-Denis
 Ville de Soprano ?|Marseille
 Livre sacré des chrétiens ?|La Bible
-Jour sacré des juifs ?|Le samedi
+Jour sacré des juifs ?|Le samedi (le shabbat)
 Où vit le pape ?|Au Vatican
 Religion du dalaï-lama ?|Le bouddhisme
 Pays de Gucci ?|L'Italie

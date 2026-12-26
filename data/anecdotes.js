@@ -561,7 +561,7 @@ Italie|Une botte, qui tape dans la Sicile.
 Espagne|Deux de ses villes, Ceuta et Melilla, sont en Afrique.
 Portugal|C'est le pays le plus à l'ouest du continent européen.
 Royaume-Uni|Où que vous soyez là-bas, la mer est à moins de 120 kilomètres environ.
-Allemagne|Elle touche neuf pays, un record dans l'Union européenne.
+Allemagne|Elle touche neuf pays. En Europe, seule la Russie fait mieux.
 Norvège|Avec tous ses fjords, sa côte ferait plus de deux fois le tour de la Terre.
 Suède|Elle détient le record du nombre d'îles : plus de 260 000. Presque toutes désertes.
 Finlande|Plus de 180 000 lacs, et environ trois millions de saunas pour cinq millions et demi d'habitants.
@@ -636,7 +636,7 @@ Sri Lanka|L'ancien nom était Ceylan, comme le thé.
 Côte d'Ivoire|Le premier producteur de cacao du monde.
 Mali|Au 14e siècle, son empereur, Moussa, était peut-être l'homme le plus riche de l'histoire.
 Soudan|Il y a plus de pyramides qu'en Égypte.
-Albanie|Des centaines de milliers de bunkers y ont été construits, un peu partout, même sur les plages.
+Albanie|Plus de 170 000 bunkers y ont été construits, un peu partout, même sur les plages.
 Tunisie|C'est là que se dressait Carthage. Et qu'on a tourné Tatooine, dans « Star Wars ».
 `)
 };
