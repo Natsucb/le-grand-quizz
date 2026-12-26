@@ -49,7 +49,11 @@ const detacher = c => G.eq.forEach(e => { if (e.tels) e.tels = e.tels.filter(t =
 const oreilles = {}, tvs = () => net ? clients('tv') : [], sourde = () => surTv() && tvs().every(c => oreilles[c] === false), surTv = () => !G.sonIci && tvs().length > 0;
 const auxTvs = m => tvs().forEach(c => net.envoyer(c, m));
 let versTv = false; // où le son sortait jusqu'ici
+// Au réveil d'un appareil mis en veille, l'heure a sauté d'un coup : on ne croit pas tout le monde parti, on laisse 15 s à chacun pour se manifester.
+let coup = Date.now();
+function reveil() { const n = Date.now(), trou = n - coup; coup = n; if (trou > 3000) for (const c in vus) vus[c] = Math.min(n, vus[c] + trou); }
 function aiguiller(neuve) {
+  reveil();
   const v = surTv(); if (v === versTv && !(v && neuve)) return; const change = v !== versTv; versTv = v;
   if (change) { ecouter(null); if (v) { son.musique(null); son.arreter('tictac'); son.finJingle(); son.chut(); son.extrait('stop'); } else { auxTvs({ t: 'silence' }); if (!G.sonIci && G.phase !== 'salon') mel('La télé ne répond plus : le son passe sur cet appareil.'); } }
   H.fond(G.fond || null); if (ticOn) battreTic(true); if (extraitUrl && G.R && morceau(G.R)) diffuser(G.R.son ? 'jouer' : 'charger');
@@ -190,6 +194,7 @@ function demarrer() { const p = G.prog[G.ri]; if (sansTv(p.k)) { mel('Connectez 
 let ticOn = false; function tic(v) { if (v === ticOn) return; ticOn = v; battreTic(v); }
 const battreTic = v => surTv() ? auxTvs({ t: 'tic', v }) : v ? son.jouer('tictac', { boucle: true, gain: .8 }) : son.arreter('tictac');
 function battement() {
+  reveil();
   battre(Date.now()); const R = G.R;
   if (G.phase === 'jeu' && R && R.chrono) { const r = R.chrono.fin - Date.now(); tic(r > 0 && r <= 5000); if (r <= 0) { R.chrono = null; tic(false); moteur().temps(R, H); maj(); } }
   const s = G.eq.map(e => +!!enLigne(e) + ':' + (e.tels || []).filter(t => present(t.c)).length).join() + clients('tv').length; if (s !== signature) { signature = s; rendre(); pousser(); }
