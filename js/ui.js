@@ -1,4 +1,4 @@
-import { ico } from './icones.js'; import PAYS from '../data/pays.js'; import { mascotte } from './mascottes.js';
+import { CARTES, forme } from './cartes.js'; import { ico } from './icones.js'; import PAYS from '../data/pays.js'; import { mascotte } from './mascottes.js';
 export { ico };
 export const h = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 /** Texte affiché : apostrophe courbe, et jamais de guillemet ou de point d'interrogation seul en début de ligne. */
@@ -46,9 +46,11 @@ export function scene(s, role, eq) {
   if (s.lab) o += `<p class="etiq">${pastilleTh(s.th)}<span>${typo(s.lab)}</span>${s.niv ? `<span class="niv" role="img" aria-label="Question ${NIVEAUX[s.niv]}">${[1, 2, 3].map(i => `<i class="${i <= s.niv ? 'on' : ''}"></i>`).join('')}</span>` : ''}</p>`;
   if (s.img?.url) { // cadre : la partie utile de l'image (gauche, haut, largeur, hauteur), puis sa forme (largeur / hauteur)
     const [x, y, l, t, r] = s.img.cadre, p = (a, b) => (100 * a / b).toFixed(2) + '%';
-    o += `<figure class="visuel photo" style="--r:${r}"><div><img src="${h(s.img.url)}" alt="Image à deviner" referrerpolicy="no-referrer" decoding="sync" style="width:${p(1, l)};height:${p(1, t)};left:-${p(x, l)};top:-${p(y, t)}" onerror="if(this.src.includes('upload.wiki')&&this.src.includes('/thumb/'))this.src=this.src.replace('upload.wiki','thumb.wiki');else this.parentNode.classList.add('panne')"></div><figcaption>${h(s.img.cr || '')}</figcaption></figure>`;
+    o += `<figure class="visuel photo" style="--r:${r}"><div ${s.flou ? `class="flou" ${dataFlou(s.flou)}` : ''}><img src="${h(s.img.url)}" alt="Image à deviner" referrerpolicy="no-referrer" decoding="sync" style="width:${p(1, l)};height:${p(1, t)};left:-${p(x, l)};top:-${p(y, t)}" onerror="if(this.src.includes('upload.wiki')&&this.src.includes('/thumb/'))this.src=this.src.replace('upload.wiki','thumb.wiki');else this.parentNode.classList.add('panne')"></div><figcaption>${h(s.img.cr || '')}</figcaption></figure>`;
   }
   else if (s.img) o += s.img.dr ? `<div class="visuel drapeau"><img src="img/drapeaux/${h(s.img.dr)}.svg" alt="Drapeau à deviner"></div>` : `<div class="visuel pays"><svg viewBox="0 0 300 300" role="img" aria-label="Silhouette de pays à deviner"><path d="${PAYS[s.img.pays]?.[1] || ''}"/></svg></div>`;
+  if (s.map) o += mappe(s.map, eq, role);
+  if (s.flou) o += `<p class="info enjeu" ${dataFlou(s.flou)}></p>`;
   if (s.disque && role === 'tv') o += `<div class="platine ${s.disque.on ? 'joue' : ''} ${s.disque.cov ? 'devoilee' : ''}"><div class="barres">${Array.from({ length: 40 }, (_, i) => `<i style="--a:${i * 9}deg;--t:${(.38 + (i * 7 % 11) / 22).toFixed(2)}s;--h:${(.45 + (i * 5 % 9) / 14).toFixed(2)}"></i>`).join('')}</div><div class="disque ${s.disque.on ? 'tourne' : ''}"><i></i></div>${s.disque.cov ? `<img src="${h(s.disque.cov)}" alt="" onerror="this.parentNode.classList.remove('devoilee');this.remove()">` : ''}</div>`;
   else if (s.disque) o += `<div class="disque ${s.disque.on ? 'tourne' : ''} ${s.disque.cov ? 'pochette' : ''}">${s.disque.cov ? `<img src="${h(s.disque.cov)}" alt="" onerror="this.remove()">` : ''}<i></i></div>`;
   if (s.emo) o += `<div class="emo">${h(s.emo)}</div>`;
@@ -66,8 +68,23 @@ export function scene(s, role, eq) {
   if (s.info && !s.big) o += `<p class="info">${h(s.info)}</p>`;
   return o;
 }
+/* ---------- L'image cachée ---------- */
+/** Où en est l'image : le temps écoulé depuis le début, sans compter les pauses. */
+export const ecoule = (f, t) => f.a + (f.t ? Math.max(0, t - f.t) : 0);
+export const enJeu = (f, t) => Math.max(1, 5 - Math.floor(5 * ecoule(f, t) / f.d));
+/** Le flou, en part de la hauteur de l'image. Il baisse vite au début puis lentement : c'est ainsi que l'œil voit une progression régulière. */
+const flouA = (f, t) => { const p = Math.min(1, ecoule(f, t) / f.d); return .075 * (Math.exp(-2.9 * p) - Math.exp(-2.9)) / (1 - Math.exp(-2.9)); };
+const dataFlou = f => `data-flou="${f.a},${f.t || 0},${f.d}"`;
+const defloute = t => document.querySelectorAll('[data-flou]').forEach(e => { const [a, d0, d] = e.dataset.flou.split(',').map(Number), f = { a, t: d0, d }; if (e.tagName === 'P') { const x = `${pl(enJeu(f, t), 'point')} en jeu`; if (e.textContent !== x) e.textContent = x; } else e.style.setProperty('--n', flouA(f, t).toFixed(4)); });
+/* ---------- La carte d'« Où est-ce ? » ---------- */
+/** m : { c : la carte, pts : les points des équipes, but : le bon endroit, nom }. Quand la réponse tombe, on se rapproche pour bien voir les écarts. */
+function mappe(m, eq = [], role) {
+  const r = forme(m.c), l = [...m.pts.map(p => [p.x, p.y]), ...(m.but ? [m.but] : [])], mi = i => Math.min(...l.map(p => p[i])), ma = i => Math.max(...l.map(p => p[i])), entre = (v, a, b) => Math.min(b, Math.max(a, v));
+  const z = m.but ? entre(1 / (Math.max(ma(0) - mi(0), ma(1) - mi(1)) + .24), 1, 3.2) : 1, [x0, y0] = m.but ? [0, 1].map(i => entre((mi(i) + ma(i)) / 2 - .5 / z, 0, 1 - 1 / z)) : [0, 0], pose = (x, y) => `left:${(100 * (x - x0) * z).toFixed(2)}%;top:${(100 * (y - y0) * z).toFixed(2)}%`, t = m.but ? encours('mappe' + role, m.nom, 2500) : 0;
+  return `<figure class="visuel photo mappe" style="--r:${r.toFixed(3)}"><div ${role === 'mj' && !m.but ? 'data-poser' : ''}><img src="img/cartes/${m.c}.svg" alt="${CARTES[m.c].nom}" style="width:${100 * z}%;height:${100 * z}%;left:${-100 * x0 * z}%;top:${-100 * y0 * z}%">${m.pts.map((p, i) => { const e = eq.find(q => q.id === p.id); return e ? `<i class="pin ${t ? 'tombe' : ''}" style="${teinte(e.c)};${pose(p.x, p.y)};--t:${(m.pts.length - i) * 160 - t}ms"></i>` : ''; }).join('')}${m.but ? `<i class="but ${t ? 'tombe' : ''}" style="${pose(...m.but)};--t:${m.pts.length * 160 + 500 - t}ms"></i>` : ''}</div></figure>`;
+}
 export const badgeMode = m => `<span class="mode">${ico(m[0])}${m[1]}</span>`;
-const PAROLE = { ecrit: ['tel', 'En silence, on écrit'], buzz: ['buzz', 'On buzze avant de parler'], mj: ['mj', 'La parole est au maître du jeu'], att: ['eye', 'Et la bonne réponse est…'] };
+const PAROLE = { ecrit: ['tel', 'En silence, on écrit'], point: ['lieu', 'Placez votre point, en silence'], buzz: ['buzz', 'On buzze avant de parler'], mj: ['mj', 'La parole est au maître du jeu'], att: ['eye', 'Et la bonne réponse est…'] };
 /** Bandeau « qui a la parole ? » ; moi : l'équipe qui regarde (rien pour la TV). */
 export function bandeauParole(p, eq, moi) {
   if (!p) return ''; const e = p.id && eq.find(x => x.id === p.id); if (p.id && !e) return '';
@@ -78,6 +95,7 @@ export function bandeauParole(p, eq, moi) {
 export const resultats = (res, eq) => !res || !res.length ? '' : `<ul class="res">${res.map(r => { const e = eq.find(x => x.id === r.id); return e ? `<li style="${teinte(e.c)}"><b>${h(e.n)}</b><span>${h(r.txt)}</span><em class="${r.p > 0 ? 'plus' : r.p < 0 ? 'moins' : ''}">${pts(r.p)}</em></li>` : ''; }).join('')}</ul>`;
 export const minuteur = t => t ? `<div class="minuteur" data-fin="${t.fin}" data-dur="${t.dur}"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44"/><circle class="arc" cx="50" cy="50" r="44" pathLength="100"/></svg><b></b></div>` : '';
 export function battre(maintenant) {
+  defloute(maintenant);
   document.querySelectorAll('[data-fin]').forEach(e => { const r = Math.max(0, +e.dataset.fin - maintenant), s = Math.ceil(r / 1000); const b = e.querySelector('b'); if (b.textContent !== '' + s) b.textContent = s; e.querySelector('.arc').style.strokeDashoffset = 100 - 100 * r / +e.dataset.dur; e.classList.toggle('urgent', s <= 5); });
 }
 export const classement = (eq) => [...eq].sort((a, b) => b.s - a.s).map((e, i, l) => ({ ...e, rang: l.findIndex(x => x.s === e.s) + 1 }));
@@ -85,7 +103,7 @@ export const classement = (eq) => [...eq].sort((a, b) => b.s - a.s).map((e, i, l
 const joues = {}; const encours = (lieu, cle, max = 3000) => { if (joues[lieu]?.cle !== cle) joues[lieu] = { cle, t: Date.now() }; const t = Date.now() - joues[lieu].t; return t < max ? t + 1 : 0; };
 /* ---------- Le titre de l'épreuve sur la télé ---------- */
 // Chaque épreuve a son entrée en scène ; les autres prennent « tombe ». Les mouvements sont dans css/style.css, sous « lever de rideau ».
-const ENTREES = { buzz: 'eclair', rafale: 'eclair', echelle: 'monte', marathon: 'monte', vf: 'bascule', duel: 'bascule', plusmoins: 'bascule', nioui: 'bascule', quitte: 'bascule', btm: 'vague', fredonne: 'vague', juke: 'vague', bte: 'cinema', repliques: 'cinema', expert: 'cinema', images: 'photo', anagrammes: 'melange', ordre: 'melange', commun: 'melange', emoji: 'melange', grille: 'melange', voyelles: 'voyelles', phrase: 'frappe', traduit: 'frappe', indices: 'frappe', bac: 'frappe', gribouille: 'trace', mime: 'trace', cadeau: 'boite', serieux: 'boite', interdit: 'tampon', cash: 'tampon', pari: 'tampon', drapeaux: 'cotes', pays: 'cotes', carte: 'cotes', intrus: 'intrus', nombre: 'intrus' };
+const ENTREES = { buzz: 'eclair', rafale: 'eclair', echelle: 'monte', marathon: 'monte', vf: 'bascule', duel: 'bascule', plusmoins: 'bascule', nioui: 'bascule', quitte: 'bascule', btm: 'vague', fredonne: 'vague', juke: 'vague', bte: 'cinema', repliques: 'cinema', expert: 'cinema', images: 'photo', flou: 'photo', lieu: 'cotes', anagrammes: 'melange', ordre: 'melange', commun: 'melange', emoji: 'melange', grille: 'melange', voyelles: 'voyelles', phrase: 'frappe', traduit: 'frappe', indices: 'frappe', bac: 'frappe', gribouille: 'trace', mime: 'trace', cadeau: 'boite', serieux: 'boite', interdit: 'tampon', cash: 'tampon', pari: 'tampon', drapeaux: 'cotes', pays: 'cotes', carte: 'cotes', intrus: 'intrus', nombre: 'intrus' };
 export function leverTitre(ep) {
   if (!ep) { delete joues.titre; return ''; }
   const t = encours('titre', ep.no + ep.k, 4300); if (!t) return ''; const l = [...ep.nom.replace(/ ([?!:;»])/g, '\u00a0$1')], n = l.length, voy = /[aeiouyéèêëàâîïôûùœ]/i; let i = -1;

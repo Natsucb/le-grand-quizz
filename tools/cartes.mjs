@@ -1,0 +1,19 @@
+// Redessine les cartes d'« Où est-ce ? » (img/cartes) : node tools/cartes.mjs <dossier où sont installés world-atlas, topojson-client et d3-geo>
+// Contours : Natural Earth, domaine public.
+import { createRequire } from 'module'; import fs from 'fs'; import path from 'path'; import { CARTES, forme } from '../js/cartes.js';
+const N = path.join(process.argv[2], 'node_modules'), charge = createRequire(N + '/'), { feature } = charge('topojson-client'), { geoPath, geoStream, geoProjectionMutator, geoGraticule } = charge('d3-geo'), R = Math.PI / 180;
+const ATLAS = { monde: '50m', europe: '50m', france: '10m' }, FIN = { monde: .55, europe: .45, france: .5 }, L = 1600;
+const VOISINS = ['France', 'Spain', 'Andorra', 'Italy', 'Switzerland', 'Germany', 'Luxembourg', 'Belgium', 'Netherlands', 'United Kingdom', 'Jersey', 'Guernsey', 'Monaco', 'Austria', 'Liechtenstein']; // les autres, découpés trop loin du cadre, le recouvrent en entier
+fs.mkdirSync('img/cartes', { recursive: true });
+for (const [c, k] of Object.entries(CARTES)) {
+  const topo = JSON.parse(fs.readFileSync(`${N}/world-atlas/countries-${ATLAS[c]}.json`)), pays = feature(topo, topo.objects.countries).features, H = L / forme(c), e = L / k.l;
+  // d3 découpe à l'antiméridien et au bord du dessin ; la formule, elle, est celle du jeu.
+  const l0 = c === 'monde' ? 4 : 0, brut = (x, y) => { const [a, b] = k.p.v(x / R + l0, Math.max(-85, Math.min(85, y / R))); return [a, b]; }, [cx, cy] = brut(0, 0), p = geoProjectionMutator(() => brut)().rotate([-l0, 0]).scale(e).translate([(cx - k.x) * e, (k.y - cy) * e]).precision(.4).clipExtent([[-12, -12], [L + 12, H + 12]]);
+  const tracer = f => { const d = []; let pts = [], ferme = 0; const fin = FIN[c], sortir = () => { if (pts.length > 2) { const g = [pts[0]]; for (const q of pts.slice(1)) if (Math.hypot(q[0] - g.at(-1)[0], q[1] - g.at(-1)[1]) > fin * 1.6) g.push(q); let [x, y] = g[0].map(v => Math.round(v * 2)); let aire = 0; g.forEach((q, i) => { const r = g[(i + 1) % g.length]; aire += q[0] * r[1] - r[0] * q[1]; }); if (g.length > 2 && Math.abs(aire) > (c === 'monde' ? 5 : 6)) { let s = `M${x / 2} ${y / 2}l`; const m = []; for (const q of g.slice(1)) { const [a, b] = q.map(v => Math.round(v * 2)); if (a === x && b === y) continue; m.push(`${(a - x) / 2} ${(b - y) / 2}`); x = a; y = b; } d.push(s + m.join(' ').replace(/ -/g, '-').replace(/\b0\./g, '.') + 'z'); } } pts = []; };
+    geoStream(f, p.stream({ point: (x, y) => pts.push([x, y]), lineStart: () => { pts = []; }, lineEnd: () => sortir(), polygonStart() {}, polygonEnd() {}, sphere() {} })); return d.join(''); };
+  const clairs = ['#F7EFD9', '#F1E4C3', '#FBF5E6', '#EADBB6'], formes = pays.filter(f => c === 'france' ? VOISINS.includes(f.properties.name) : f.properties.name !== 'Antarctica').map((f, i) => [f, tracer(f), i]).filter(x => x[1]);
+  const fr = f => c === 'france' && f.properties.name === 'France', gr = c === 'monde' ? 20 : c === 'europe' ? 10 : 2, quad = geoPath(p)(geoGraticule().step([gr, gr])()) || '';
+  const teinte = (f, i) => c === 'france' ? (fr(f) ? '#FFF6DC' : '#B9C6D8') : clairs[(+f.id || i) * 7 % 4];
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${L} ${Math.round(H)}" width="${L}" height="${Math.round(H)}"><rect width="100%" height="100%" fill="#3E9BD4"/><path d="${quad.replace(/(\.\d)\d+/g, '$1')}" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="1.2"/><g stroke="${c === 'france' ? '#6E7FA0' : '#B39B66'}" stroke-width="${c === 'monde' ? .9 : 1.4}" stroke-linejoin="round">${formes.sort((a, b) => fr(a[0]) - fr(b[0])).map(([f, d, i]) => `<path fill="${teinte(f, i)}" ${fr(f) ? 'stroke="#C9A24B" stroke-width="2.4" ' : ''}d="${d}"/>`).join('')}</g></svg>`;
+  fs.writeFileSync(`img/cartes/${c}.svg`, svg); console.log(c, L, Math.round(H), Math.round(svg.length / 1024) + ' Ko', formes.length + ' pays');
+}

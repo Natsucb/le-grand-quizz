@@ -1,6 +1,6 @@
 # Le grand Quizz
 
-Un jeu télé à la maison : un maître du jeu, des équipes, 40 épreuves, un buzzer sur chaque téléphone, un jingle par épreuve.
+Un jeu télé à la maison : un maître du jeu, des équipes, 42 épreuves, un buzzer sur chaque téléphone, un jingle par épreuve.
 On joue tous dans la même pièce ; le site sert de support.
 
 **Jouer : https://natsucb.github.io/le-grand-quizz/**
@@ -11,7 +11,7 @@ On joue tous dans la même pièce ; le site sert de support.
 2. **Équipes** : un premier téléphone par équipe scanne le QR code et touche « Créer une équipe » (nom, couleur, son de buzzer). De 2 à 8 équipes. Une équipe sans téléphone peut être ajoutée à la main.
    **Grande équipe ?** Les autres joueurs scannent le même code et touchent « Rejoindre une équipe » : jusqu'à dix téléphones par équipe, chacun avec son buzzer. Le premier qui buzze donne la main à son équipe, et son prénom s'affiche.
 3. **TV (facultatif)** : sur l'ordinateur relié à la télé, ouvrez le site, choisissez « Écran TV », entrez le code et cliquez une fois sur la page pour autoriser le son. Une tablette peut aussi servir d'écran. Dès qu'une TV est connectée, tout le son sort d'elle ; pour le garder chez le maître du jeu : Réglages, « Sur cet appareil ».
-4. Choisissez une formule (En famille, Express, À vous de choisir, Classique, Grande soirée, Mots et méninges, Musique et écran) ou composez votre programme, puis « Lancer la partie ».
+4. Choisissez une formule (En famille, Express, À vous de choisir, Classique, Grande soirée, Mots et méninges, Musique et écran, Plein les yeux) ou composez votre programme, puis « Lancer la partie ».
 
 **Le maître du jeu lit les questions à voix haute**, avec les propositions s'il y en a. Elles ne s'affichent jamais sur les téléphones. Les téléphones servent de buzzer et disent à qui c'est le tour. La TV donne le tour, le chrono, les scores et tout ce qui se devine avec les yeux : images, drapeaux, silhouettes, emojis et lettres. Elle affiche aussi la question et ses propositions dans les épreuves à choix (Le Grand Départ, Sérieusement ?!, Vrai ou Faux, L'Intrus, Le Match, Le Pari, Drapeaux, Silhouettes, Dans quelle case ?, Remets de l'ordre, et Cash, carré ou duo une fois le carré ou le duo demandé). Partout ailleurs, elle ne montre pas la question. Les propositions apparaissent une par une, au rythme de la lecture, sans rien toucher. Quand le maître du jeu valide, un roulement de tambour de deux secondes précède la réponse (« Je me suis trompé » l'annule, « Montrer tout de suite » l'écourte), puis la bonne case s'allume en vert. Sans TV, il n'y a pas de roulement.
 Les points se corrigent à tout moment avec les boutons − et + sous chaque équipe.
@@ -23,6 +23,7 @@ Sans TV, pour les drapeaux, silhouettes, emojis, lettres et la grille de thèmes
 - **Thème au choix** : À la carte (un thème parmi trois, trois questions), La Grille, Cadeau empoisonné, Quitte ou double, L'Expert, Le Juke-box et L'Échelle. Pour La Grille, les téléphones affichent les thèmes et les niveaux encore disponibles.
 - **Chacun son tour** : une question par équipe, à voix haute. Dans certaines épreuves, les autres peuvent reprendre au buzzer en cas d'erreur.
 - **Au buzzer** : blind tests, répliques, emojis, etc.
+- **Un point sur la carte** : dans Où est-ce ?, chaque équipe place un lieu sur la carte de son téléphone. La plus proche gagne.
 - **Réponse écrite** (facultatif) : Au Pif, Petit Bac, et l'offre secrète de Qui dit mieux ? sont les seules épreuves où l'on écrit sur le téléphone.
 
 Une ligne « À faire » indique au maître du jeu quoi lire et quoi attendre à chaque étape. Le bouton « Comment jouer » résume tout.
@@ -93,13 +94,15 @@ Le studio en relief (`js/studio*.js`, `js/mascottes3d.js`, `css/tele.css`) se ch
 
 Site statique sans compilation. L'appareil du maître du jeu tient la partie et la partage avec les autres par deux chemins à la fois, pour qu'une panne de l'un ne bloque pas le jeu : WebRTC (serveur public PeerJS) et MQTT (serveurs publics EMQX et HiveMQ). Ces messages (noms d'équipes, questions, buzz) ne sont pas confidentiels : évitez les informations privées dans les noms.
 
-`photos.html` affiche toutes les photos d'« Arrêt sur image », avec leur réponse, et signale celles qui ne se chargent pas (réservé au maître du jeu).
+`photos.html` affiche toutes les photos d'« Arrêt sur image » et de « L'Image cachée », avec leur réponse, et signale celles qui ne se chargent pas (réservé au maître du jeu).
 Pour essayer seul, `demo.html` réunit le maître du jeu, la TV et deux téléphones sur un écran, sans toucher à une partie en cours.
 Avant chaque mise en ligne : `python3 tools/version.py`, pour que les navigateurs ne mélangent pas anciens et nouveaux fichiers.
 Pour essayer en local : `python3 -m http.server` dans ce dossier.
 Pour refabriquer les lettres en relief, si les polices changent : `python3 tools/lettres.py` (fonttools et brotli).
-Pour refabriquer les sons : `python3 tools/sons.py` pour les musiques d'ambiance, les réponses et les bruitages, `python3 tools/jingles.py` pour les 40 jingles, `python3 tools/buzzers.py` pour les 78 buzzers (numpy, mido, fluidsynth et ffmpeg ; les banques et les prises de son à fournir sont citées dans `sounds/CREDITS.md`).
+Pour refabriquer les sons : `python3 tools/sons.py` pour les musiques d'ambiance, les réponses et les bruitages, `python3 tools/jingles.py` pour les 42 jingles, `python3 tools/buzzers.py` pour les 78 buzzers (numpy, mido, fluidsynth et ffmpeg ; les banques et les prises de son à fournir sont citées dans `sounds/CREDITS.md`).
 Pour resculpter une mascotte ou un accessoire : `python3 tools/mascottes.py chat` ou `python3 tools/accessoires.py casquette` (numpy, scipy, scikit-image et fast-simplification), puis `node tools/rendus.mjs ma chat casquette` pour ses photos. Les sculptures sont dans `modeles/`, la liste des mascottes, de leurs couleurs et des accessoires dans `js/mascottes.js`.
+Pour redessiner les cartes d'« Où est-ce ? » (`img/cartes`) : `node tools/cartes.mjs <dossier>` (contours Natural Earth, domaine public ; les lieux et leurs coordonnées sont dans `data/lieux.js`).
+
 Pour refaire les images en relief des téléphones et de l'iPad (`img/masc` et `img/3d`) : `node tools/rendus.mjs` (Playwright).
 
 ## Crédits

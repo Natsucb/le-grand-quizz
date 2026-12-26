@@ -48,9 +48,9 @@ export function tableau(d) {
   else ligne('faire', 'Son', d.sonTv ? 'Il sortira sur la télé.' : 'Il sortira sur cet appareil.', essayer);
   const paquet = (k, t, bon, mal) => ligne(e[k] === undefined ? 'attente' : e[k] > 2 ? 'ok' : e[k] ? 'faire' : 'non', t, e[k] === undefined ? 'Essai en cours…' : e[k] === 4 ? bon : e[k] === 3 ? 'Presque tout se charge. Si un raté tombe pendant la partie, passez au suivant.' : e[k] ? `${e[k]} sur 4 seulement. Internet est peut-être lent : attendez une minute, puis relancez les essais.` : mal);
   paquet('extraits', 'Extraits musicaux', 'Les musiques des blind tests se chargent.', 'Aucune musique ne se charge. Vérifiez internet, puis relancez. Si rien ne change, retirez les blind tests et Le Juke-box du programme.');
-  paquet('images', 'Photos', 'Les photos se chargent.', 'Aucune photo ne se charge. Vérifiez internet, puis relancez. Si rien ne change, retirez Arrêt sur image du programme.');
+  paquet('images', 'Photos', 'Les photos se chargent.', 'Aucune photo ne se charge. Vérifiez internet, puis relancez. Si rien ne change, retirez du programme Arrêt sur image et L’Image cachée.');
   if (d.tv) ligne('ok', 'Télé', 'Elle est connectée.');
-  else if (d.ecran) ligne('non', 'Télé', 'Arrêt sur image est au programme et se joue sur une télé. Connectez-en une, ou retirez cette épreuve.');
+  else if (d.ecran) ligne('non', 'Télé', 'Une épreuve avec des photos est au programme et se joue sur une télé. Connectez-en une, ou retirez cette épreuve.');
   else ligne('libre', 'Télé', 'Aucune télé connectée. Vous pouvez jouer sans.');
   const nb = k => l.filter(x => x.e === k).length, etat = nb('non') ? 'non' : nb('faire') ? 'faire' : nb('attente') ? 'attente' : 'ok';
   const titre = { non: `${pl(nb('non'), 'problème')} à régler`, faire: nb('faire') > 1 ? `Encore ${nb('faire')} choses à faire` : 'Encore une chose à faire', attente: 'Vérification en cours…', ok: 'Tout est prêt, bonne partie !' }[etat];

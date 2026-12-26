@@ -65,7 +65,7 @@ const H = {
   chrono(s) { if (s !== 60 && s !== 45) s = Math.round(s * (G.rythme || 1)); G.R.chrono = { fin: Date.now() + s * 1000, dur: s * 1000 }; }, reste: () => G.R.chrono ? G.R.chrono.fin - Date.now() : 0,
   stop() { G.R.chrono = null; tic(false); },
   themes: (n, deja, min) => tirerThemes(n, deja, G.exclus, min), duTheme: tirerDuTheme, styles: (n, deja) => tirerStyles(n, deja, G.exclus), duStyle: tirerDuStyle,
-  niveaux: n => progression(n, G.dose),
+  niveaux: n => progression(n, G.dose), rythme: () => G.rythme || 1,
   ouvrir() { G.R.qui = ''; G.R.ouvertA = Date.now(); buzzEnCours = null; },
   gagne(i, p, txt) { const e = H.team(i); if (!e) return; e.s += p; G.R.res.push({ id: i, p, txt }); G.R.gains[i] = (G.R.gains[i] || 0) + p; if (p) G.hist.push([i, p]); },
   tirer(b, n, marquer = true, deja = [], plan = null) { const ex = b === 'btm' || b === 'bte' ? G.exclus.filter(x => STYLES[x] || ECRANS[x]) : G.exclus; let l = tirer(b, n + deja.length, ex, marquer && b !== 'echelle', plan && deja.length ? Array(n + deja.length).fill(plan[0]) : plan); if (deja.length) l = l.filter(x => !deja.includes(x.q || x.mot)).slice(0, n); return l; },
@@ -124,6 +124,7 @@ function tele(R, s) {
   if (aChoix(R, s)) { // le bandeau du haut dit déjà à qui c'est le tour : l'étiquette ne garde que le thème
     const pour = `Pour ${H.team(R.items[R.i])?.n || ''}`, lab = s.lab.startsWith(pour) ? s.lab.slice(pour.length).replace(/^ : /, '') : s.lab;
     Object.assign(t, { lab, th: s.th, q: s.q, ch: s.ch, rang: s.rang, img: s.img, bon: R.etape === 'reveal' ? s.bon : null, dev: defile(R, s) }); delete t.dit; }
+  else if (s.map) { t.map = fini ? s.map : { c: s.map.c, pts: [] }; t.lab = s.lab; }
   else if (s.img || s.emo || s.mot) { Object.assign(t, { img: s.img, emo: s.emo, mot: s.mot, pre: s.pre }); if (!s.tour) t.lab = s.lab; }
   else if (!t.dit && !t.lab && !t.big && !t.gril && !t.info && !t.disque) t.dit = fini ? 'Écoutez la réponse' : 'Écoutez bien le maître du jeu';
   if (!t.lab) delete t.th;
@@ -142,7 +143,7 @@ function defile(R, s) {
 // Buzzer en plus : il buzze comme les autres, mais ne voit ni les cartes secrètes ni les champs de réponse.
 function sceneBuzzer(R, ep, id) {
   const s = ep.m.scene(R, id, H), k = s.in?.k; if (k === 'buzz' || k === 'bilan') return s;
-  const v = ep.m.scene(R, null, H), t = k === 'pret' || k === 'carte' || k === 'dessin' ? 'À votre équipe de deviner !' : k && k !== 'attente' ? 'Concertez-vous : la réponse s’écrit sur le téléphone principal' : s.in?.t || '';
+  const v = ep.m.scene(R, null, H), t = k === 'pret' || k === 'carte' || k === 'dessin' ? 'À votre équipe de deviner !' : k === 'lieu' ? 'Concertez-vous : le point se place sur le téléphone principal' : k && k !== 'attente' ? 'Concertez-vous : la réponse s’écrit sur le téléphone principal' : s.in?.t || '';
   return { ...v, in: { k: 'attente', t } };
 }
 const pousser = () => net && Object.keys(roles).forEach(c => { if (Date.now() - (vus[c] || 0) < 20000) net.envoyer(c, vue(c)); });
@@ -286,10 +287,10 @@ function rendre() {
   battre(Date.now());
 }
 // Plein écran sans la réponse : le maître du jeu peut tourner son iPad vers les joueurs.
-const amontrer = s => s.img || s.emo || s.mot || s.gril;
+const amontrer = s => s.img || s.map || s.emo || s.mot || s.gril;
 function grandEcran() {
   const R = G.R; if (!R) return ''; const s = EPREUVES[R.k].m.scene(R, null, H), g = R.etape === 'main' && H.team(R.main); if (!amontrer(s)) { panneau = null; return ''; }
-  return `<div class="montre" data-g="fermer" role="dialog" aria-modal="true" aria-label="Écran à montrer aux équipes"><div>${g ? `<div class="main-a" style="${teinte(g.c)}">${ico('buzz')}<span>${h(g.n)}</span></div>` : ''}${scene({ lab: s.lab, th: s.th, img: s.img, emo: s.emo, mot: s.mot, gril: s.gril }, 'montre')}</div><p>Touchez l’écran pour revenir</p></div>`;
+  return `<div class="montre" data-g="fermer" role="dialog" aria-modal="true" aria-label="Écran à montrer aux équipes"><div>${g ? `<div class="main-a" style="${teinte(g.c)}">${ico('buzz')}<span>${h(g.n)}</span></div>` : ''}${scene({ lab: s.lab, th: s.th, img: s.img, map: s.map, flou: s.flou, emo: s.emo, mot: s.mot, gril: s.gril }, 'montre', G.eq)}${s.map ? resultats(s.res, G.eq) : ''}</div><p>Touchez l’écran pour revenir</p></div>`;
 }
 function volet() {
   if (panneau === 'montrer') return grandEcran();
@@ -376,6 +377,7 @@ export function ouvrirHote(reprendre, copie) {
   net = creerHote(G.code, { message: recevoir, etat: s => { etatNet = s; if (s.mqtt && !annonce) { annonce = true; setTimeout(() => { annoncer(); if (ecoute) ecoute = Math.min(ecoute, Date.now() + (copie ? 0 : 800)); }, 0); } if (!s.mqtt) annonce = false; document.documentElement.dataset.net = s.peer || s.mqtt ? 'ok' : 'non'; } });
   setInterval(battement, 200); setInterval(() => aiguiller(), 1000); document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') { net.reveiller(); annoncer(); } });
   app.addEventListener('click', ev => {
+    const carte = ev.target.closest('[data-poser]'); if (carte && G.phase === 'jeu') { const r = carte.getBoundingClientRect(); agir('poser', `${((ev.clientX - r.x) / r.width).toFixed(4)}:${((ev.clientY - r.y) / r.height).toFixed(4)}`); return maj(); }
     const b = ev.target.closest('[data-a],[data-g]'); if (!b || b.disabled) return; son.debloquer();
     if (b.classList.contains('voile') && ev.target !== b) return;
     if (b.dataset.g) { gestes[b.dataset.g]?.(b.dataset.v, b); if (b.dataset.g !== 'bruit' && b.dataset.g !== 'chut') maj(); return; }
