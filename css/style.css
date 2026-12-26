@@ -285,3 +285,4 @@ body.eq .question{font-family:var(--texte);line-height:1.22}
 .eteint .masc{animation:none}
 .tv-scene.rev .platine.devoilee{--p:min(41vh,42vw);margin:1.5vh auto}
 .son-tv{position:fixed;left:50%;top:3vh;translate:-50% 0;z-index:40;background:#fff;color:var(--encre);font-weight:800;font-size:3.2vh;padding:.7em 1.2em;border-radius:99px;box-shadow:0 0 0 .6vh var(--encre);display:flex;gap:.6em;align-items:center;cursor:pointer}.son-tv[hidden]{display:none}.son-tv svg{width:1.4em;height:1.4em}
+.decor-tv{position:fixed;right:1.4vw;top:2vh;z-index:7;font:700 max(13px,2vh)/1 var(--texte);color:#fff;background:rgb(13 8 48/.55);border:0;border-radius:99px;padding:.7em 1.1em .8em;cursor:pointer;opacity:.75}

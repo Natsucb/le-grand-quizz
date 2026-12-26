@@ -85,7 +85,7 @@ Aucune musique n'est stockée ici : le site lit les extraits de 30 secondes prop
 
 ### La télé en 3D
 
-Le studio en relief (`js/studio*.js`, `js/mascottes3d.js`, `css/tele.css`) se charge seulement sur l'écran TV. La qualité s'adapte toute seule à la puissance de l'appareil, et si l'écran ne suit pas, la télé reprend son décor dessiné. Dans la salle d'attente, le bouton en bas à droite permet de choisir. On peut aussi forcer le choix dans l'adresse de la télé : `&3d=1` ou `&3d=0`.
+Le studio en relief (`js/studio*.js`, `js/mascottes3d.js`, `css/tele.css`) se charge seulement sur l'écran TV. La qualité s'adapte toute seule à la puissance de l'appareil, et si l'écran ne suit pas, la télé reprend son décor dessiné. Dans la salle d'attente, le bouton en haut à droite permet de choisir. On peut aussi forcer le choix dans l'adresse de la télé : `&3d=1` ou `&3d=0`.
 
 ## Fonctionnement
 
