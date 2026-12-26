@@ -91,15 +91,17 @@ export function creerMascotte(k) {
   const larme = new T.Mesh(PET, vinyle('#7FD6FF', .1)); larme.scale.set(.03, .045, .03); coller(corps, face, larme, vx + e + 8, vy + 14, 3); const ly = larme.position.y;
   const roi = new T.Group(), or = vinyle('#FFC61A', .22, .75); { const b = new T.Mesh(new T.CylinderGeometry(.25, .22, .13, 32, 1, true), or); or.side = T.DoubleSide; roi.add(b); for (let i = 0; i < 7; i++) { const a = i * .8976, p = new T.Mesh(new T.ConeGeometry(.075, .2, 4), or), q = new T.Mesh(PET, vinyle(i % 2 ? '#E5342B' : '#2447F9', .15)); p.position.set(Math.sin(a) * .245, .14, Math.cos(a) * .245); p.rotation.y = a; q.position.set(Math.sin(a) * .255, .25, Math.cos(a) * .255); q.scale.setScalar(.032); roi.add(p, q); } roi.position.set(X(vx), Y(m.h) + .02, 0); roi.rotation.z = -.1; roi.visible = false; roi.traverse(x => { x.castShadow = true; }); corps.add(roi); }
   const VUS = { calme: ['ouvert', 'sourire', 'joues'], parle: ['ouvert', 'parle'], joie: ['rieur', 'rire', 'joues'], triste: ['ouvert', 'sourcil', 'moue'], dodo: ['ferme', 'petit'] };
-  let hum = '', cible = BRAS.calme, saut = 0; const dec = Math.random() * 9, a = [.5, .5];
+  let hum = '', cible = BRAS.calme, saut = 0, reg = 0, dan = 0, ner = 0; const dec = Math.random() * 9, a = [.5, .5];
   const M3 = { g, corps,
     humeur(h) { if (h === hum) return; hum = h; Object.entries(traits).forEach(([n, l]) => l.forEach(o => { o.visible = VUS[h].includes(n); })); larme.visible = h === 'triste'; cible = BRAS[h]; },
-    couronner(oui) { roi.visible = oui; }, sauter() { saut = 1; },
-    animer(t, dt) {
+    couronner(oui) { roi.visible = oui; }, yeux: () => yeux.map(y => y.scale.y), sauter() { saut = 1; },
+    /** o : { regard : tourner la tête vers quelqu'un, danse : ce qu'on entend (0 à 1), stress : le temps presse } */
+    animer(t, dt, o = {}) {
+      reg += ((o.regard || 0) - reg) * Math.min(1, dt * 4); dan += ((hum === 'calme' || hum === 'joie' ? o.danse || 0 : 0) - dan) * Math.min(1, dt * 3); ner += ((hum === 'calme' ? o.stress || 0 : 0) - ner) * Math.min(1, dt * 3);
       const u = t + dec, k = 1 - Math.exp(-dt * 9), joie = hum === 'joie', ph = u * (joie ? 7.5 : 1), bond = joie ? Math.abs(Math.sin(ph)) : 0; saut = Math.max(0, saut - dt * 1.5); const s2 = Math.sin(saut * Math.PI);
-      a.forEach((v, i) => { a[i] += (cible[i] - v) * k; bras[i].rotation.z = (i ? 1 : -1) * (a[i] + s2 * 1.6 + (joie ? Math.sin(ph * 2) * .22 : hum === 'parle' && i ? Math.sin(u * 5) * .3 : Math.sin(u * 1.7 + i) * .06)); });
-      const souffle = Math.sin(u * (hum === 'dodo' ? 1.3 : 2.1)) * .014; corps.position.y += (bond * .26 + s2 * .4 - corps.position.y) * Math.min(1, dt * 22); corps.scale.set(1 - souffle - bond * .03, 1 + souffle + bond * .05, 1 - souffle);
-      corps.rotation.z = joie ? Math.sin(ph) * .07 : hum === 'dodo' ? .13 + Math.sin(u * 1.3) * .04 : Math.sin(u * .8) * .025; corps.rotation.y = hum === 'triste' ? 0 : Math.sin(u * .55) * .16; corps.rotation.x = hum === 'triste' ? .16 : hum === 'dodo' ? .1 : 0;
+      a.forEach((v, i) => { a[i] += (cible[i] - v) * k; bras[i].rotation.z = (i ? 1 : -1) * (a[i] + s2 * 1.6 + (joie ? Math.sin(ph * 2) * .22 : hum === 'parle' && i ? Math.sin(u * 5) * .3 : Math.sin(u * 1.7 + i) * .06) + dan * (.5 + .45 * Math.sin(t * 4.2 + i * 3.14)) + ner * (.55 + .12 * Math.sin(u * 13 + i))); });
+      const souffle = Math.sin(u * (hum === 'dodo' ? 1.3 : 2.1)) * .014; corps.position.y += (bond * .26 + s2 * .4 + dan * .12 * Math.abs(Math.sin(t * 4.2 + dec)) - corps.position.y) * Math.min(1, dt * 22); corps.scale.set(1 - souffle - bond * .03, 1 + souffle + bond * .05, 1 - souffle);
+      corps.rotation.z = joie ? Math.sin(ph) * .07 : hum === 'dodo' ? .13 + Math.sin(u * 1.3) * .04 : Math.sin(u * .8) * .025 + dan * .13 * Math.sin(t * 2.1 + dec) + ner * .018 * Math.sin(u * 17); corps.rotation.y = hum === 'triste' ? 0 : Math.sin(u * .55) * .16 * (1 - Math.min(1, Math.abs(reg) * 2)) + reg; corps.rotation.x = hum === 'triste' ? .16 : hum === 'dodo' ? .1 : 0;
       const cl = (u % 3.7) < .13 ? .1 : 1; yeux.forEach(y => { y.scale.y += (cl - y.scale.y) * Math.min(1, dt * 40); }); if (parole && hum === 'parle') { const o = .55 + .45 * Math.sin(u * 13) * Math.sin(u * 5.3); if (m.bec) parole.position.y = -.05 - o * .06; else parole.scale.y = (.04 + .075 * o) * s; }
       if (larme.visible) { const q = (u * .6) % 1; larme.position.y = ly - q * .3; larme.scale.setScalar(.034 * (1 - q)); } if (roi.visible) roi.rotation.y = u * .6;
     } };

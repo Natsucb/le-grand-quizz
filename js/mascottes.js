@@ -49,8 +49,10 @@ function visage([x, y, e, k], bec, hum) {
 const COURONNE = `<g class="couronne">${f('M66 30L58-8l24 16L100-16l18 24 24-16-8 38z', '#FFC61A')}${o(100, 16, 5, 5, '#E5342B')}${o(80, 19, 4, 4, '#2447F9')}${o(120, 19, 4, 4, '#2447F9')}</g>`;
 const HAUT = { cornichon: 6, poulpe: 26, mamie: 2, robot: 2, chat: 24, canard: 10, ananas: 6, fromage: 34, fantome: 4, cactus: 6, dino: 6, pingouin: 6 };
 const membre = (d, c) => t(d, K, 21) + t(d, c, 10);
-/** Une mascotte entière. hum : son humeur ; roi : avec la couronne. */
-export function mascotte(k, hum = 'calme', roi = false) {
+/** Une mascotte entière. hum : son humeur ; roi : avec la couronne. C'est la même qu'à la télé, photographiée d'avance (tools/rendus.mjs) ; si l'image manque, on la dessine. */
+export const mascotte = (k, hum = 'calme', roi = false) => { if (!MASCOTTES[k]) k = 'cornichon'; const r = roi ? '-roi' : ''; return `<img class="masc r3 h-${hum}${r}" src="img/3d/${k}-${roi ? 'joie' : hum}${r}.webp" width="480" height="${roi ? 640 : 540}" alt="" decoding="sync" draggable="false" data-m="${k},${hum},${r}">`; };
+if (typeof document !== 'undefined') document.addEventListener('error', ev => { const m = ev.target.dataset?.m; if (m) { const [k, hum, r] = m.split(','); ev.target.outerHTML = dessin(k, hum, !!r); } }, true);
+export function dessin(k, hum = 'calme', roi = false) {
   const m = MASCOTTES[k] || MASCOTTES.cornichon, [g, d, y] = m.b, bras = { calme: [[-22, 22], [22, 22]], dodo: [[-14, 30], [14, 30]], triste: [[-12, 34], [12, 34]], joie: [[-26, -44], [26, -44]], parle: [[-22, 20], [26, -40]] }[hum];
   const bd = (x, [dx, dy], s) => `<g class="bras b${s}" style="transform-origin:${x}px ${y}px">${membre(`M${x} ${y}q${dx * 1.100} ${dy > 0 ? 2 : 6} ${dx} ${dy}`, m.c)}</g>`;
   const corps = `<g class="pieds">${o(80, 192, 17, 9, m.bec || m.c, T)}${o(120, 192, 17, 9, m.bec || m.c, T)}</g>${bd(g, bras[0], 'g')}${bd(d, bras[1], 'd')}${m.d}`;

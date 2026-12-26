@@ -1,10 +1,9 @@
 """Les jingles du Grand Quizz : un par épreuve, compositions originales.
-python3 tools/jingles.py [épreuve…]   (il faut mido, fluidsynth, ffmpeg et la banque FluidR3 GM, licence MIT)
+python3 tools/jingles.py [épreuve…]   (mêmes besoins que tools/sons.py)
 Notation : « C4:2 » = do4 pendant 2 croches ; « C4+E4+G4:4 » = accord ; « r:1 » = silence. Batterie : un signe par double croche (X fort, x normal, o doux)."""
-import mido, subprocess, sys, os, re
-from concurrent.futures import ThreadPoolExecutor
+import mido, sys, os, re
+from concurrent.futures import ProcessPoolExecutor
 ICI = os.path.dirname(os.path.abspath(__file__)); SORTIE = os.environ.get('SORTIE') or os.path.join(ICI, '..', 'sounds', 'jingles')
-SF = '/usr/share/sounds/sf2/FluidR3_GM.sf2'
 N = {'C': 0, 'D': 2, 'E': 4, 'F': 5, 'G': 7, 'A': 9, 'B': 11}
 PIANO, EPIANO, CLAVECIN, CELESTA, GLOCK, BOITE, VIBRA, MARIMBA, XYLO, CLOCHE, ORGUE, ACCORDEON, HARMONICA = 0, 4, 6, 8, 9, 10, 11, 12, 13, 14, 16, 21, 22
 NYLON, FOLK, JAZZ, CLAIRE, ETOUFFEE, SATUREE, CONTREB, BASSE, SLAP, SYNTHB, VIOLON, PIZZ, HARPE, TIMBALE = 24, 25, 26, 27, 28, 29, 32, 33, 36, 38, 40, 45, 46, 47
@@ -120,13 +119,13 @@ def compose(k):
     for t, _, m in sorted(ev, key=lambda e: e[:2]): tr.append(m.copy(time=t - a)); a = t
     tr.append(mido.MetaMessage('end_of_track', time=T * 2)); return mid, fin * 30 / bpm
 def rendre(k):
-    mid, dur = compose(k); b = f'/tmp/_jin_{k}'; mid.save(b + '.mid')
-    subprocess.run(['fluidsynth', '-ni', '-q', '-g', '.5', '-r', '44100', '-R', '1', '-C', '0', '-F', b + '.wav', SF, b + '.mid'], check=True, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-    f = dur + .25; subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', b + '.wav', '-af', f'lowpass=f=11000,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120,loudnorm=I=-17:TP=-2:LRA=9,afade=t=out:st={f - .75:.2f}:d=0.9,atrim=0:{f + .15:.2f}', '-ar', '44100', '-b:a', '112k', f'{SORTIE}/{k}.mp3'], check=True)
-    for x in ('.mid', '.wav'): os.remove(b + x)
-    return k, round(f + .15, 2)
+    """Même studio que les autres sons : deux orchestres superposés, un souffle d'entrée, un impact sur la note finale, la salle qui applaudit."""
+    import numpy as np, sons as O, studio_son as S
+    mid, dur = compose(k); y = O.norm(S.jouer(mid, dur)); bpm = J[k][0]; fin = max(sum(float(x.split(':')[1]) for x in p[2].split()[:-1]) for p in J[k][3]) * 30 / bpm; vif = bpm > 112
+    s = O.norm(O.prise('reverse-whoosh-short-soft')); a = min(.45, len(s) / S.SR - .04); out = S.pose(s[-int((a + .04) * S.SR):] * S.db(-13), y, a); out = S.pose(out, O.norm(O.prise('boom-hit-soft')), a + fin, -11 if vif else -14); out = S.pose(out, O.norm(O.prise('shimmer-short-soft' if vif else 'shimmer-medium-soft')), a + fin, -19)
+    c = O.claps(2.4); out = S.pose(out, c * np.interp(np.arange(len(c)) / S.SR, [0, .3, .9, 2.4], [0, 1, .8, 0])[:, None], a + fin + .05, -17); t = a + dur + 1.1; x = S.master(S.reverbe(out, .2, 1.3)[:int(t * S.SR)], -16); return k, round(S.ecrire(S.fondu(x, .01, 1.1), f'{SORTIE}/{k}.mp3', '112k'), 2)
 if __name__ == '__main__':
     os.makedirs(SORTIE, exist_ok=True)
-    with ThreadPoolExecutor(4) as p:
+    with ProcessPoolExecutor(8) as p:
         for r in p.map(rendre, sys.argv[1:] or J): print(*r, end='  ')
     print()

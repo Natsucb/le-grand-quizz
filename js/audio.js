@@ -1,9 +1,19 @@
-// Pack de sons (Web Audio) + lecteur d'extraits pour les blind tests.
-const NOMS = ['musique-accueil', 'musique-reflexion', 'musique-rafale', 'jingle', 'juste', 'faux', 'temps', 'tictac', 'roulement', 'revele', 'points', 'tap', 'connexion', 'fanfare', 'applaudissements', 'oooh', 'huees', 'hourra', 'trombone', 'badoumtss', 'criquets',
-  'buzz-marimba', 'buzz-clochette', 'buzz-harpe', 'buzz-flute', 'buzz-goutte', 'buzz-coucou', 'buzz-bol', 'buzz-hibou', 'buzz-vache'];
+// Le son du plateau (Web Audio) + le lecteur d'extraits pour les blind tests. Les fichiers viennent de tools/sons.py et tools/jingles.py.
+const ESSENTIELS = ['tap', 'connexion', 'juste', 'faux', 'points', 'revele', 'temps', 'tictac', 'roulement', 'fanfare', 'bravo', 'applaudissements', 'oooh', 'hourra', 'trombone', 'jingle', 'souffle', 'musique-accueil', 'musique-reflexion', 'musique-rafale', 'musique-suspense', 'musique-finale'];
 export const BUZZERS = { marimba: 'Marimba', clochette: 'Clochettes', harpe: 'Harpe', flute: 'Flûte', goutte: 'Gouttes d’eau', coucou: 'Coucou', bol: 'Bol tibétain', hibou: 'Hibou' };
-export const BOITE = { applaudissements: 'Applaudir', hourra: 'Hourra', oooh: 'Oooh', huees: 'Huées', trombone: 'Raté', badoumtss: 'Ba dum tss', criquets: 'Criquets', roulement: 'Roulement', fanfare: 'Fanfare', 'buzz-vache': 'Meuh' };
-let ctx, maitre, fond, volume = 0.9, muet = false; const tampons = {}, enCours = {};
+/* La boîte à bruitages du maître du jeu : nom, pictogramme, durée en secondes. */
+export const BOITE = {
+  'Le public': { applaudissements: ['Applaudir', '👏', 5.9], hourra: ['Hourra', '🙌', 4.9], rires: ['Rires', '😂', 4.9], oooh: ['Oooh', '😮', 3.6], choc: ['Le choc', '😱', 2.4], huees: ['Huées', '👎', 4.0], rythme: ['En rythme', '🤝', 6.7], confetti: ['Confettis', '🎉', 2.1] },
+  'Pour rire': { trombone: ['Raté', '📉', 4.4], badoumtss: ['Ba dum tss', '🥁', 3.0], criquets: ['Criquets', '🦗', 4.7], scratch: ['Arrêt net', '💿', 1.2], boing: ['Boing', '🤸', 0.9], pouet: ['Pouet', '📯', 1.1], ronfle: ['Ronflement', '😴', 4.5], bebe: ['Ouin', '👶', 3.7] },
+  'Suspense': { roulement: ['Roulement', '🪘', 3.2], coeur: ['Battements', '💓', 5.5], tadam: ['Tadaaam', '🎭', 4.7], compte: ['Décompte', '⏱️', 5.3], gong: ['Gong', '🔔', 4.3], marteau: ['Adjugé', '🔨', 2.1], sifflet: ['Arbitre', '🟨', 1.8], caisse: ['Jackpot', '💰', 1.8], magie: ['Magie', '✨', 2.5] },
+  'En musique': { fanfare: ['Fanfare', '🎺', 6.4], bravo: ['Bravo', '🏅', 3.1], violon: ['Violon triste', '🎻', 6.3], slow: ['Slow', '🎷', 5.3], western: ['Western', '🤠', 4.9], corrida: ['Olé', '💃', 3.7], cirque: ['Cirque', '🎪', 4.4], jingle: ['Générique', '📺', 9.1] },
+  'Les animaux': { 'buzz-vache': ['Meuh', '🐮', 2.2], coq: ['Cocorico', '🐓', 2.3], mouton: ['Bêêê', '🐑', 2.2], chat: ['Miaou', '🐱', 1.0], canard: ['Coin coin', '🦆', 2.6], loup: ['Au loup', '🐺', 4.9] }
+};
+const BUZZ = Object.keys(BUZZERS).map(k => 'buzz-' + k), NOMS = [...new Set([...ESSENTIELS, ...BUZZ, ...Object.values(BOITE).flatMap(Object.keys)])];
+// Les musiques tournent en rond : la reprise se fait à l'intérieur du fichier (durée exacte du motif), donc sans trou.
+const BOUCLES = { 'musique-accueil': 64 * 60 / 122, 'musique-reflexion': 64 * 60 / 104, 'musique-rafale': 64 * 60 / 142, 'musique-suspense': 32 * 60 / 92, 'musique-finale': 15, tictac: 2 }, GARDE = .06;
+const FONDS = { 'musique-accueil': .34, 'musique-reflexion': .5, 'musique-rafale': .36, 'musique-suspense': .55, 'musique-finale': .5 };
+let ctx, maitre, table, effets, musiques, oreille, fond, leger = false, volume = 0.9, muet = false; const tampons = {}, enCours = {};
 export const lecteur = new Audio(); lecteur.preload = 'auto';
 const SILENCE = 'data:audio/wav;base64,UklGRigAAABXQVZFZm10IBAAAAABAAEARKwAAIhYAQACABAAZGF0YQQAAAAAAAAA';
 
@@ -11,38 +21,61 @@ let beni = false; // vrai quand le navigateur accepte aussi les extraits, après
 export function debloquer() {
   if (!ctx) {
     try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; } catch {}
-    ctx = new (window.AudioContext || window.webkitAudioContext)(); maitre = ctx.createGain(); maitre.gain.value = muet ? 0 : volume; maitre.connect(ctx.destination);
-    NOMS.forEach(charger);
+    ctx = new (window.AudioContext || window.webkitAudioContext)();
+    // La table de mixage : les effets et la musique ont chacun leur piste, puis un compresseur évite que tout s'additionne trop fort.
+    const pas = v => { const g = ctx.createGain(); g.gain.value = v; return g; };
+    maitre = pas(muet ? 0 : volume); table = ctx.createDynamicsCompressor(); table.threshold.value = -14; table.knee.value = 12; table.ratio.value = 3; table.attack.value = .006; table.release.value = .22;
+    effets = pas(.74); musiques = pas(1); oreille = ctx.createAnalyser(); oreille.fftSize = 512; oreille.smoothingTimeConstant = .72; effets.connect(table); musiques.connect(table); table.connect(oreille); table.connect(maitre).connect(ctx.destination);
+    const suite = async l => { for (const n of l) await charger(n); }; if (leger) suite(BUZZ); else { suite([...ESSENTIELS.slice(0, 11), ...BUZZ]); suite(ESSENTIELS.slice(11)).then(() => suite(NOMS)); }
   }
   if (!beni && (!lecteur.src || lecteur.src === SILENCE)) { lecteur.src = SILENCE; lecteur.play().then(() => { beni = true; }, () => {}); }
   if (ctx.state !== 'running') ctx.resume().catch(() => {});
 }
+/** Un téléphone de joueur n'a besoin que des buzzers. */
+export const alleger = () => { leger = true; };
 export const pret = () => !!ctx && ctx.state === 'running' && beni;
 export const bloque = () => { beni = false; lecteur.pause(); lecteur.src = SILENCE; };
 function charger(n) { return tampons[n] = tampons[n] || fetch(new URL(`../sounds/${n}.mp3`, import.meta.url)).then(r => r.arrayBuffer()).then(b => new Promise((ok, no) => ctx.decodeAudioData(b, ok, no))).catch(() => { delete tampons[n]; return null; }); }
+/** Quand un effet passe, la musique se fait petite, puis revient. */
+let creuxJusqua = 0;
+function creuser(d, fond = .32) { const t = ctx.currentTime, g = musiques.gain; if (t + d < creuxJusqua) return; creuxJusqua = t + d; g.cancelScheduledValues(t); g.setTargetAtTime(fond, t, .05); g.setTargetAtTime(1, t + Math.max(.3, d * .7), .35); }
+/* Les bonnes réponses qui s'enchaînent montent la gamme ; une erreur ou une pause remet à zéro. */
+const GAMME = [0, 2, 4, 5, 7, 9, 12]; let serie = 0, dernier = 0;
+const hauteur = nom => { if (nom === 'faux') serie = 0; if (nom === 'tap' || nom === 'points') return 1 + (Math.random() - .5) * .05; if (nom !== 'juste') return 1; const t = ctx.currentTime; serie = t - dernier < 12 ? serie + 1 : 0; dernier = t; return 2 ** (GAMME[Math.min(serie, 6)] / 12); };
+const bruits = new Set();
 export async function jouer(nom, { boucle = false, gain = 1 } = {}) {
-  if (nom.startsWith('jingles/')) return jingle(nom);
+  if (nom.startsWith('jingles/')) return jingle(nom); if (nom === 'chut') return chut();
   if (!ctx || !NOMS.includes(nom)) return; const jeton = {}; if (boucle) { arreter(nom); enCours[nom] = jeton; }
   const b = await charger(nom); if (!b || (boucle && enCours[nom] !== jeton)) return;
-  const s = ctx.createBufferSource(), g = ctx.createGain(); s.buffer = b; s.loop = boucle; g.gain.value = gain; s.connect(g).connect(maitre); s.start(); if (boucle) enCours[nom] = { s, g };
+  const s = ctx.createBufferSource(), g = ctx.createGain(); s.buffer = b; g.gain.value = gain; s.connect(g).connect(boucle && nom !== 'tictac' ? musiques : effets);
+  if (boucle) { s.loop = true; s.loopStart = GARDE; s.loopEnd = GARDE + BOUCLES[nom]; g.gain.value = 0; g.gain.setTargetAtTime(gain, ctx.currentTime, nom === 'tictac' ? .02 : .5); s.start(0, GARDE); enCours[nom] = { s, g }; return; }
+  s.playbackRate.value = hauteur(nom); s.start(); if (nom !== 'tap') creuser(b.duration); const x = { s, g }; bruits.add(x); s.onended = () => bruits.delete(x);
+}
+/** Coupe tous les bruitages en cours, en douceur. */
+export function chut() { bruits.forEach(({ s, g }) => { g.gain.setTargetAtTime(0, ctx.currentTime, .08); s.stop(ctx.currentTime + .5); }); }
+/** Ce que l'on entend en ce moment, de 0 à 1 : { n : tout, b : les basses }. Le plateau de la télé bouge avec. */
+let spectre; const entendu = { n: 0, b: 0, extrait: false };
+export function energie() {
+  entendu.extrait = !lecteur.paused && lecteur.src !== SILENCE; if (!ctx || ctx.state !== 'running' || muet) { entendu.n = entendu.b = 0; return entendu; }
+  spectre ||= new Uint8Array(oreille.frequencyBinCount); oreille.getByteFrequencyData(spectre); let b = 0, n = 0; for (let i = 1; i < 90; i++) { n += spectre[i]; if (i < 4) b += spectre[i]; } entendu.n = Math.min(1, n / 89 / 165); entendu.b = Math.max(0, Math.min(1, (b / 3 - 110) / 125)); return entendu;
 }
 /* Chaque épreuve a son jingle (sounds/jingles). Un seul à la fois : il s'efface dès que l'épreuve commence. */
 let enJingle = null;
 async function jingle(nom) {
   if (!ctx) return; finJingle(); const j = enJingle = {}, b = await charger(nom); if (!b || enJingle !== j) return;
-  const s = j.s = ctx.createBufferSource(), g = j.g = ctx.createGain(); s.buffer = b; g.gain.value = .9; s.connect(g).connect(maitre); s.start();
+  const s = j.s = ctx.createBufferSource(), g = j.g = ctx.createGain(); s.buffer = b; g.gain.value = .8; s.connect(g).connect(effets); s.start();
 }
 export function finJingle() { const j = enJingle; enJingle = null; if (j?.s) { j.g.gain.setTargetAtTime(0, ctx.currentTime, .15); j.s.stop(ctx.currentTime + .9); } }
 export const preparer = k => { if (ctx && k) charger('jingles/' + k); };
 /* Le choc du buzzer, fabriqué sur place pour partir sans délai : un coup grave et un petit claquement. */
 export function choc() {
   if (!ctx) return; const t = ctx.currentTime, o = ctx.createOscillator(), g = ctx.createGain(), n = Math.floor(ctx.sampleRate * .05), b = ctx.createBuffer(1, n, ctx.sampleRate), x = b.getChannelData(0), s = ctx.createBufferSource(), f = ctx.createBiquadFilter(), v = ctx.createGain();
-  o.frequency.setValueAtTime(190, t); o.frequency.exponentialRampToValueAtTime(48, t + .22); g.gain.setValueAtTime(.42, t); g.gain.exponentialRampToValueAtTime(.001, t + .22); o.connect(g).connect(maitre); o.start(t); o.stop(t + .24);
-  for (let i = 0; i < n; i++) x[i] = (Math.random() * 2 - 1) * (1 - i / n) ** 3; s.buffer = b; f.frequency.value = 1100; v.gain.value = .22; s.connect(f).connect(v).connect(maitre); s.start(t);
+  o.frequency.setValueAtTime(190, t); o.frequency.exponentialRampToValueAtTime(48, t + .22); g.gain.setValueAtTime(.42, t); g.gain.exponentialRampToValueAtTime(.001, t + .22); o.connect(g).connect(effets); o.start(t); o.stop(t + .24);
+  for (let i = 0; i < n; i++) x[i] = (Math.random() * 2 - 1) * (1 - i / n) ** 3; s.buffer = b; f.frequency.value = 1100; v.gain.value = .22; s.connect(f).connect(v).connect(effets); s.start(t);
 }
-export function arreter(nom) { const x = enCours[nom]; delete enCours[nom]; if (x && x.s) { x.g.gain.setTargetAtTime(0, ctx.currentTime, .12); x.s.stop(ctx.currentTime + .6); } }
-export function musique(nom, gain = .5) { if (fond === nom) return; if (fond) arreter(fond); fond = nom; if (nom) jouer(nom, { boucle: true, gain }); }
-export function reglerVolume(v, m) { volume = v; muet = m; if (maitre) maitre.gain.value = m ? 0 : v; lecteur.volume = m ? 0 : v; lecteur.muted = m; }
+export function arreter(nom) { const x = enCours[nom]; delete enCours[nom]; if (x && x.s) { const d = nom === 'tictac' ? .05 : .28; x.g.gain.cancelScheduledValues(ctx.currentTime); x.g.gain.setTargetAtTime(0, ctx.currentTime, d); x.s.stop(ctx.currentTime + d * 6); } }
+export function musique(nom, gain = FONDS[nom]) { if (fond === nom) return; if (fond) arreter(fond); fond = nom; if (nom) jouer(nom, { boucle: true, gain }); }
+export function reglerVolume(v, m) { volume = v; muet = m; if (maitre) maitre.gain.setTargetAtTime(m ? 0 : v, ctx.currentTime, .03); lecteur.volume = m ? 0 : v; lecteur.muted = m; }
 export function extrait(cmd, url) {
   if (cmd === 'charger') { lecteur.pause(); if (url && lecteur.src !== url) { lecteur.src = url; lecteur.load(); } return Promise.resolve(); }
   if (cmd === 'jouer') { if (url && lecteur.src !== url) lecteur.src = url; return lecteur.play(); }

@@ -1,4 +1,4 @@
-"""Sons doux du Grand Quizz : bonnes et mauvaises réponses, fin du temps, buzzers des équipes. python3 tools/sons_doux.py"""
+"""Buzzers des équipes du Grand Quizz : huit timbres doux. Les autres sons sont faits par tools/sons.py. python3 tools/sons_doux.py"""
 import numpy as np, subprocess, os, wave, tempfile
 SR = 44100; rng = np.random.default_rng(11)
 OUT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'sounds')
@@ -30,12 +30,6 @@ def save(nom, x, rms=.15, crete=.8):   # même volume ressenti pour tous
     with wave.open(w, 'wb') as f: f.setnchannels(1); f.setsampwidth(2); f.setframerate(SR); f.writeframes((x * 32767).astype('<i2').tobytes())
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', w, '-b:a', '128k', f'{OUT}/{nom}.mp3'], check=True); os.remove(w)
 def suite(l, d): b = np.zeros(int(SR * d)); [add(b, x, at, g) for x, at, g in l]; return b
-
-# Réponses
-save('juste', salle(suite([(marimba(n, 1.4) + .55 * celesta(n), i * .095, .8 + .07 * i) for i, n in enumerate((67, 72, 76, 79))] + [(celesta(84), .38, .35)], 1.5)), .2)
-save('faux', salle(suite([(feutre(65) + .3 * feutre(53), 0, 1), (feutre(60) + .35 * feutre(48), .21, 1)], 1.0), .12), .2)
-save('points', salle(suite([(marimba(76, .5), 0, .8), (marimba(83, .6), .075, 1)], .65), .1, .3), .17)
-save('temps', salle(suite([(celesta(n) + .5 * marimba(n - 12, 1.4), i * .24, 1 - .08 * i) for i, n in enumerate((72, 69, 65))], 1.6)), .2)
 
 # Buzzers des équipes : huit timbres faciles à distinguer
 save('buzz-marimba', salle(suite([(marimba(n), i * .1, 1) for i, n in enumerate((60, 67, 72))], .95)), .26)
