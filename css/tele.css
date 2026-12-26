@@ -41,3 +41,5 @@
 .d3 .mural.tv-podium{justify-content:flex-start;padding-top:3cqh}.d3 .mural.tv-podium h1{font:400 17cqh/1.04 var(--titre);max-width:96cqw}.d3 .tv-podium .classement,.d3 .tv-podium .victoire,.d3 .en-course,.d3 .tombes{display:none!important}.d3 .tv-podium .suivante{--b:#1A1150;--rb:.5;font-size:5cqh;background:none;color:#fff;padding:.4em 1em .5em;margin-top:2.4cqh;max-width:90cqw}.d3 .devoile{display:flex;flex-direction:column;align-items:center;width:96cqw}
 .d3 .mural.tv-centre{gap:4cqh}.d3 .tv-centre .logo{font-size:30cqh}.d3 .tv-centre p{font-size:6cqh}.d3 .tv-centre .lien{font-size:4.4cqh;color:#fff}
 .decor-tv{position:fixed;right:1.4vw;bottom:2vh;z-index:7;font:700 max(13px,2vh)/1 var(--texte);color:#fff;background:rgb(13 8 48/.55);border:0;border-radius:99px;padding:.7em 1.1em .8em;cursor:pointer;opacity:.75}
+/* L’équipe qui répond s’affiche en haut : la petite question au-dessus de la photo s’efface. */
+.d3 .tv-jeu.a-main.visuelle .mural:has(.photo)>.etiq,.d3 .tv-jeu.a-main.visuelle .mural:has(.photo)>.lab,.d3 .tv-jeu.a-main.visuelle .mural:has(.photo)>.dit{visibility:hidden}
