@@ -83,6 +83,10 @@ Un identifiant de morceau Deezer en fin de ligne impose la bonne version (4e cha
 
 Aucune musique n'est stockée ici : le site lit les extraits de 30 secondes proposés par Deezer, et à défaut par iTunes.
 
+### La télé en 3D
+
+Le studio en relief (`js/studio*.js`, `js/mascottes3d.js`, `css/tele.css`) se charge seulement sur l'écran TV. La qualité s'adapte toute seule à la puissance de l'appareil, et si l'écran ne suit pas, la télé reprend son décor dessiné. Dans la salle d'attente, le bouton en bas à droite permet de choisir. On peut aussi forcer le choix dans l'adresse de la télé : `&3d=1` ou `&3d=0`.
+
 ## Fonctionnement
 
 Site statique sans compilation. L'appareil du maître du jeu tient la partie et la partage avec les autres par deux chemins à la fois, pour qu'une panne de l'un ne bloque pas le jeu : WebRTC (serveur public PeerJS) et MQTT (serveurs publics EMQX et HiveMQ). Ces messages (noms d'équipes, questions, buzz) ne sont pas confidentiels : évitez les informations privées dans les noms.
@@ -91,12 +95,14 @@ Site statique sans compilation. L'appareil du maître du jeu tient la partie et 
 Pour essayer seul, `demo.html` réunit le maître du jeu, la TV et deux téléphones sur un écran, sans toucher à une partie en cours.
 Avant chaque mise en ligne : `python3 tools/version.py`, pour que les navigateurs ne mélangent pas anciens et nouveaux fichiers.
 Pour essayer en local : `python3 -m http.server` dans ce dossier.
+Pour refabriquer les lettres en relief, si les polices changent : `python3 tools/lettres.py` (fonttools et brotli).
 Pour refabriquer les sons : `python3 tools/sons_doux.py` pour les réponses et les buzzers, `python3 tools/jingles.py` pour les 40 jingles (mido, fluidsynth et la banque FluidR3 GM), `python3 tools/make_sounds.py` pour le reste (numpy et ffmpeg).
 
 ## Crédits
 
 - Sons et jingles : créés pour ce jeu. Les instruments des jingles viennent de la banque Fluid (R3) de Frank Wen, licence MIT.
 - [PeerJS](https://peerjs.com), [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator), [Phosphor Icons](https://phosphoricons.com), [flag-icons](https://flagicons.lipis.dev) : licence MIT.
+- [three.js](https://threejs.org), allégé dans `vendor/three.mjs` : licence MIT.
 - Cartes : Natural Earth, domaine public.
 - Polices Bagel Fat One et Bricolage Grotesque : SIL Open Font License.
 - Extraits musicaux : Deezer et iTunes, © leurs ayants droit.

@@ -10,7 +10,7 @@ function accueil() {
   if (choix) app.querySelector('input').focus();
 }
 function clic(ev) { const b = ev.target.closest('[data-r]'); if (!b) return; son.debloquer(); const r = b.dataset.r; if (r === 'mj' || r === 'reprendre') { memo('lgq-role', 'mj'); fin(); ouvrirHote(r === 'reprendre'); } else { choix = r || null; accueil(); } }
-function envoi(ev) { ev.preventDefault(); code = propre(ev.target.c.value); if (code.length < 4) return; son.debloquer(); const r = choix; memo('lgq-role', r); history.replaceState(null, '', `${location.pathname}?c=${code}${r === 'tv' ? '&tv' : ''}`); fin(); r === 'tv' ? ouvrirTv(code) : ouvrirEquipe(code); }
+function envoi(ev) { ev.preventDefault(); code = propre(ev.target.c.value); if (code.length < 4) return; son.debloquer(); const r = choix; memo('lgq-role', r); history.replaceState(null, '', `${location.pathname}?c=${code}${r === 'tv' ? '&tv' + ['3d', 'qualite', 'pas'].filter(k => par.has(k)).map(k => `&${k}=${encodeURIComponent(par.get(k))}`).join('') : ''}`); fin(); r === 'tv' ? ouvrirTv(code) : ouvrirEquipe(code); }
 function fin() { app.removeEventListener('click', clic); app.removeEventListener('submit', envoi); }
 app.addEventListener('click', clic); app.addEventListener('submit', envoi);
 const demo = par.get('demo');

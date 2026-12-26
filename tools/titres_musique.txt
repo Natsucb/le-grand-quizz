@@ -645,7 +645,6 @@ noel|It's Beginning to Look a Lot Like Christmas|Michael Bublé
 2010|Thinking Out Loud|Ed Sheeran|79875064
 2010|Photograph|Ed Sheeran|79875054
 2010|Hello|Adele|1174604652
-2010|Set Fire to the Rain|Adele|1174603032
 2010|Moves Like Jagger|Maroon 5 et Christina Aguilera|83389202
 2010|Sugar|Maroon 5|100052800
 2010|Sorry|Justin Bieber|112662366

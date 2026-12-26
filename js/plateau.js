@@ -1,5 +1,11 @@
 // Le plateau de la télé : un pupitre par équipe, sa mascotte derrière. Il vit hors de l'écran de jeu, pour que les animations ne repartent pas à zéro à chaque mise à jour.
 import { h, teinte, humeur } from './ui.js'; import { mascotte } from './mascottes.js'; import { decorDe, familleDe } from './decors.js';
+/** Cet écran sait-il afficher le plateau en 3D (js/studio.js) ? « ?3d=0 » dans l'adresse, le bouton de la salle d'attente ou une machine trop lente l'empêchent. */
+export const choix3d = v => { try { if (v === undefined) return localStorage.getItem('lgq-3d'); localStorage.setItem('lgq-3d', v); } catch {} };
+export function capable3d() {
+  const p = new URLSearchParams(location.search).get('3d'); if (p === '0') return false; if (p) return true; if (choix3d() === 'non') return false;
+  try { const g = document.createElement('canvas').getContext('webgl2', { failIfMajorPerformanceCaveat: true }); if (!g) return false; const x = g.getExtension('WEBGL_debug_renderer_info'), n = x ? g.getParameter(x.UNMASKED_RENDERER_WEBGL) : ''; g.getExtension('WEBGL_lose_context')?.loseContext(); return !/swiftshader|llvmpipe|software/i.test(n); } catch { return false; }
+}
 const calme = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
 export function creerPlateau() {
   const fond = document.createElement('div'), noir = document.createElement('div'), pl = document.createElement('ul'), postes = {}, joie = {}, attend = {}; let decor = null;
@@ -36,6 +42,7 @@ export function creerPlateau() {
   }
   let der = null;
   return {
+    retirer() { fond.remove(); noir.remove(); pl.remove(); document.querySelectorAll('.vol').forEach(x => x.remove()); document.body.classList.remove('avec-plateau', 'petit-plateau', 'sombre', 'demi'); },
     /** V : la vue reçue ; av : la précédente ; petit : l'écran a une image à montrer, le plateau se fait discret. */
     montrer(V, av, petit) {
       if (!av || av.phase !== V.phase || av.ep?.no !== V.ep?.no) { vague++; Object.keys(attend).forEach(i => delete attend[i]); document.querySelectorAll('.vol').forEach(x => x.remove()); } // rien ne traîne d'un écran à l'autre

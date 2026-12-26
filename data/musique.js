@@ -647,7 +647,6 @@ export default [
 {"s":"2010","w":"Thinking Out Loud","a":"Ed Sheeran","t":"Thinking Out Loud Ed Sheeran","d":79875064,"c":"https://cdn-images.dzcdn.net/images/cover/b1d763da698c38bde6a526c8220ca0ea/500x500-000000-80-0-0.jpg"},
 {"s":"2010","w":"Photograph","a":"Ed Sheeran","t":"Photograph Ed Sheeran","d":79875054,"c":"https://cdn-images.dzcdn.net/images/cover/b1d763da698c38bde6a526c8220ca0ea/500x500-000000-80-0-0.jpg"},
 {"s":"2010","w":"Hello","a":"Adele","t":"Hello Adele","d":1174604652,"c":"https://cdn-images.dzcdn.net/images/cover/55a45989edf6f4ed46793986d5a0b190/500x500-000000-80-0-0.jpg"},
-{"s":"2010","w":"Set Fire to the Rain","a":"Adele","t":"Set Fire to the Rain Adele","d":1174603032,"c":"https://cdn-images.dzcdn.net/images/cover/dc1ce848d830ecc93521be5a78350364/500x500-000000-80-0-0.jpg"},
 {"s":"2010","w":"Moves Like Jagger","a":"Maroon 5 et Christina Aguilera","t":"Moves Like Jagger Maroon 5","d":83389202,"c":"https://cdn-images.dzcdn.net/images/cover/86fb42ca017f0266d0885c1bede988bf/500x500-000000-80-0-0.jpg"},
 {"s":"2010","w":"Sugar","a":"Maroon 5","t":"Sugar Maroon 5","d":100052800,"c":"https://cdn-images.dzcdn.net/images/cover/f0a1d4442389bcd7919a7054f8c0b785/500x500-000000-80-0-0.jpg"},
 {"s":"2010","w":"Sorry","a":"Justin Bieber","t":"Sorry Justin Bieber","d":112662366,"c":"https://cdn-images.dzcdn.net/images/cover/340283aafac320864b207c420124ee46/500x500-000000-80-0-0.jpg"},
