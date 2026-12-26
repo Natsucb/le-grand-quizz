@@ -166,6 +166,9 @@ export function ouvrirTv(code) {
   const charge = {}; const precharger = u => { if (u && !charge[u]) { const i = charge[u] = new Image(); i.referrerPolicy = 'no-referrer'; i.src = u; } };
   // Quelque chose à regarder à l'écran : le plateau se fait petit et rien ne doit cacher l'image.
   const visuel = () => { const x = V?.phase === 'jeu' && V.sc; return !!x && !!(x.ch || x.img || x.emo || x.mot || x.gril || x.disque || x.ech || x.res?.length > 2); };
+  // Les propositions arrivent une par une : chacune a son heure, donnée par le maître du jeu.
+  const arrivees = () => V?.phase === 'jeu' && V.sc.dev ? V.sc.dev.filter(t => t <= net.heureHote()).length : undefined;
+  function derouler() { const n = arrivees(); if (n === undefined || n === V.sc.vus) return; V.sc.vus = n; let neuf = false; app.querySelectorAll('.tuile.attend').forEach((x, i, l) => { if (V.sc.ch.length - l.length + i < n) { x.classList.remove('attend'); x.classList.add('neuve'); neuf = true; } }); if (neuf) coller(); }
   const chrono = () => { const c = V?.phase === 'jeu' && V.chrono; if (!c) return null; const r = Math.max(0, c.fin - net.heureHote()); return { r: r / c.dur, s: r / 1000 }; };
   function rendre() {
     document.body.classList.add('tv'); document.body.classList.remove('accueil'); let c = '';
@@ -173,7 +176,7 @@ export function ouvrirTv(code) {
     theme(V.ep ? V.ep.coul : V.phase === 'salon' ? 'bleu' : 'nuit');
     if (V.phase === 'salon') { const q = qrcode(0, 'M'); q.addData(`${location.origin}${location.pathname}?c=${V.code}`); q.make(); c = `<main class="tv-salon"><div>${logo()}<p class="tv-attente">${V.eq.length ? (V.eq.length > 1 ? `${V.eq.length} équipes sont prêtes. Essayez vos buzzers !` : 'Une équipe est là. Qui ose la défier ?') : 'On attend les équipes…'}</p></div><div class="tv-invite"><div class="qr">${q.createSvgTag({ cellSize: 4, margin: 0, scalable: true })}</div><p>Scannez pour jouer, ou ouvrez<br>${h((location.host + location.pathname).replace(/\/$/, ''))}</p><p class="code">${V.code}</p></div></main>`; }
     if (V.phase === 'intro') c = `<main class="intro"><p class="etiq">Épreuve ${V.ep.no} sur ${V.ep.sur}</p><span class="grosse-ico">${ico(V.ep.k)}</span><h1>${h(V.ep.nom)}</h1>${badgeMode(V.ep.mode)}<ul class="regles">${V.ep.regle.map(r => `<li>${r}</li>`).join('')}</ul></main>${leverTitre(V.ep)}`;
-    if (V.phase === 'jeu') { precharger(V.sc.pre); const g = V.sc.main && V.eq.find(e => e.id === V.sc.main); c = `<main class="tv-jeu ${g ? 'a-main' : ''} ${visuel() ? 'visuelle' : ''}"><header><span>${ico(V.ep.k)}${h(V.ep.nom)}</span></header>${bandeauParole(V.par, V.eq)}<section class="tv-scene ${V.sc.res?.length ? 'rev' : ''}">${V.sc.th ? `<span class="fond-th">${ico(icoTheme(V.sc.th))}</span>` : ''}${scene(V.sc, 'tv', V.eq)}${resultats(V.sc.res, V.eq)}</section>${minuteur(V.chrono)}${g ? `<div class="main-a" style="${teinte(g.c)}">${ico('buzz')}<span>${h(g.n)}${V.qui ? ` <small>${h(V.qui)}</small>` : ''}</span></div>` : ''}</main>`; }
+    if (V.phase === 'jeu') { V.sc.vus = arrivees(); precharger(V.sc.pre); const g = V.sc.main && V.eq.find(e => e.id === V.sc.main); c = `<main class="tv-jeu ${g ? 'a-main' : ''} ${visuel() ? 'visuelle' : ''} ${V.att ? 'att' : ''}"><header><span>${ico(V.ep.k)}${h(V.ep.nom)}</span></header>${bandeauParole(V.par, V.eq)}<section class="tv-scene ${V.sc.res?.length ? 'rev' : ''}">${V.sc.th ? `<span class="fond-th">${ico(icoTheme(V.sc.th))}</span>` : ''}${scene(V.sc, 'tv', V.eq)}${resultats(V.sc.res, V.eq)}</section>${minuteur(V.chrono)}${g ? `<div class="main-a" style="${teinte(g.c)}">${ico('buzz')}<span>${h(g.n)}${V.qui ? ` <small>${h(V.qui)}</small>` : ''}</span></div>` : ''}</main>`; }
     if (V.phase === 'suspense') c = `<main class="tv-podium">${devoilement(V.sus, 'tv')}</main>`;
     if (V.phase === 'scores' && V.voile) c = `<main class="tv-podium"><h1>Scores cachés !</h1><p class="suivante">${V.suiv ? 'Tout peut encore changer. On les dévoile après la dernière épreuve.' : 'La partie est finie. Le maître du jeu va les dévoiler.'}</p>${V.suiv ? `<p class="suivante">Dernière épreuve : <b>${h(V.suiv)}</b></p>` : ''}</main>`;
     else if (V.phase === 'scores') c = `<main class="tv-podium"><h1>Classement</h1>${podium(V.eq, 'tv' + V.suiv)}${V.suiv ? `<p class="suivante">Prochaine épreuve : <b>${h(V.suiv)}</b></p>` : ''}</main>`;
@@ -183,5 +186,5 @@ export function ouvrirTv(code) {
   }
   son.lecteur.addEventListener('error', () => { if (url && son.lecteur.src === url) net.envoyer({ t: 'panne' }); });
   son.lecteur.addEventListener('ended', () => { if (url && son.lecteur.src === url) net.envoyer({ t: 'fini', url }); });
-  setInterval(() => battre(net.heureHote()), 200); setInterval(ecouter, 1000); rendre();
+  setInterval(() => { battre(net.heureHote()); derouler(); }, 200); setInterval(ecouter, 1000); rendre();
 }

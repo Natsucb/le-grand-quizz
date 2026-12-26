@@ -143,7 +143,7 @@ export async function creerStudio({ tropLent }) {
   /** La conduite lumière du moment : [effet, détails]. */
   const ici = { x: 0, z: 0, c: new T.Color(), r: 1, s: 99, roule: false };
   function conduite(c) {
-    if (T3) return 'titre'; if (!V) return 'salon'; const ph = V.phase; if (ph === 'salon') return 'salon'; if (ph === 'intro') return 'regles'; if (ph === 'scores') return V.voile ? 'jeu' : 'scores'; if (ph === 'suspense') { ici.roule = !!V.sus.roule; return 'suspense'; }
+    if (T3) return 'titre'; if (!V) return 'salon'; const ph = V.phase; if (ph === 'salon') return 'salon'; if (ph === 'intro') return 'regles'; if (ph === 'scores') return V.voile ? 'jeu' : 'scores'; if (ph === 'suspense' || V.att) { ici.roule = !!V.att || !!V.sus.roule; return 'suspense'; }
     if (ph === 'final') { const w = V.eq.find(e => but[e.id]?.roi), P = w && postes[w.id]; ici.x = P?.x || 0; ici.z = P?.z || 0; return 'final'; }
     const m = V.sc?.main && postes[V.sc.main]; if (m) { ici.x = m.x; ici.z = m.z; ici.c.copy(m.c); return 'main'; } if (c) { ici.r = c.r; ici.s = c.s; return 'chrono'; } return 'jeu';
   }

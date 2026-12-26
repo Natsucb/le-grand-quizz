@@ -58,7 +58,7 @@ export function scene(s, role, eq) {
   if (s.gril) o += `<div class="grille ${role === 'equipe' || role === 'buzzer' ? 'rangs' : ''}">${s.gril.th.map((t, c) => `<div><b><span>${pastilleTh(s.gril.ic?.[c])}${h(t)}</span></b>${[1, 2, 3, 4].map((p, l) => { const pris = s.gril.pris.includes(`${c}-${l}`); return role === 'mj' ? `<button data-a="case" data-v="${c}-${l}" ${pris ? 'disabled' : ''} class="p${p}" aria-label="${h(t)}, ${p}">${pris ? '' : p}</button>` : `<span class="${pris ? 'pris' : 'p' + p}">${pris ? '' : p}</span>`; }).join('')}</div>`).join('')}</div>`;
   if (s.q) o += `<h2 class="question ${s.q.length > 95 ? 'longue' : ''}">${typo(s.q)}</h2>`;
   if (s.ind) o += `<ol class="indices">${s.ind.map((x, i) => `<li class="${i === s.ind.length - 1 ? 'neuf' : ''}">${h(x)}</li>`).join('')}</ol>`;
-  if (s.ch && role !== 'equipe') o += `<div class="tuiles n${s.ch.length}">${s.ch.map((c, i) => `<div class="tuile t${i} ${s.bon != null ? (i === s.bon || s.bon === 'tous' ? 'bon' : 'terne') : ''}">${s.rang == null ? `<b>${LET[i]}</b>` : s.rang ? `<b>${i + 1}</b>` : ''}<span>${typo(c)}</span></div>`).join('')}</div>`;
+  if (s.ch && role !== 'equipe') o += `<div class="tuiles n${s.ch.length}">${s.ch.map((c, i) => `<div class="tuile t${i} ${s.vus <= i ? 'attend' : ''} ${s.bon != null ? (i === s.bon || s.bon === 'tous' ? 'bon' : 'terne') : ''}">${s.rang == null ? `<b>${LET[i]}</b>` : s.rang ? `<b>${i + 1}</b>` : ''}<span>${typo(c)}</span></div>`).join('')}</div>`;
   if (s.liste) o += `<ol class="ordre-l">${s.liste.map(x => `<li>${h(x)}</li>`).join('')}</ol>`;
   if (s.puces) o += `<div class="puces ${s.gros ? 'gros' : ''}">${s.puces.map(x => `<span class="${x[1] ? 'on' : ''}">${h(x[0])}</span>`).join('')}</div>`;
   if (s.rep && !(s.ch && role !== 'equipe')) o += `<div class="reponse"><small>Réponse</small><strong>${typo(s.rep)}</strong></div>`;
@@ -67,7 +67,7 @@ export function scene(s, role, eq) {
   return o;
 }
 export const badgeMode = m => `<span class="mode">${ico(m[0])}${m[1]}</span>`;
-const PAROLE = { ecrit: ['tel', 'En silence, on écrit'], buzz: ['buzz', 'On buzze avant de parler'], mj: ['mj', 'La parole est au maître du jeu'] };
+const PAROLE = { ecrit: ['tel', 'En silence, on écrit'], buzz: ['buzz', 'On buzze avant de parler'], mj: ['mj', 'La parole est au maître du jeu'], att: ['eye', 'Et la bonne réponse est…'] };
 /** Bandeau « qui a la parole ? » ; moi : l'équipe qui regarde (rien pour la TV). */
 export function bandeauParole(p, eq, moi) {
   if (!p) return ''; const e = p.id && eq.find(x => x.id === p.id); if (p.id && !e) return '';

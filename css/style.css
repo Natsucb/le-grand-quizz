@@ -376,3 +376,6 @@ body:is(.mj,.accueil,.profond){--sct:#fff;background:var(--ca)}
 .tv .tv-scene .tuile.bon{outline:.5vh solid #fff;outline-offset:-.1vh}.tv .tv-scene .tuile.bon b{background:#fff;color:#04261A}.tv .tv-scene .tuile:not(:has(b)){justify-content:center;text-align:center;min-height:2.3em}
 /* une longue liste de mots trouvés (Fredonne, Mime Time…) se resserre pour rester au-dessus du bouton */
 @media(min-width:901px){.mj-jeu .mj-scene:has(.puces>:nth-child(11)) .geant{font-size:clamp(38px,8vmin,90px);line-height:1}.mj-jeu .puces:has(>:nth-child(11)){gap:6px}.mj-jeu .puces:has(>:nth-child(11)) span{font-size:16px;padding:.25em .75em;border-radius:11px}.mj-jeu .puces:has(>:nth-child(19)){gap:5px}.mj-jeu .puces:has(>:nth-child(19)) span{font-size:14px}}
+/* ---------- Propositions une par une, et roulement de tambour avant la bonne case ---------- */
+.tuile.attend{visibility:hidden}.tv:not(.d3) .tuile.neuve{animation:jaillit .45s cubic-bezier(.2,1.5,.4,1)}
+.tv-jeu.a-main.att>.parole:not(.carton){display:flex}.tv-jeu.att>.main-a{display:none}
