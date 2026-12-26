@@ -1,0 +1,243 @@
+// Jouer sans maître du jeu : la télé garde la partie et fait elle-même tous ses gestes.
+// À chaque situation, le pilote sait qui doit faire quoi sur son téléphone (demandes) et ce qui se passe si personne ne bouge (plan).
+// Trois façons de répondre : toucher une proposition, écrire (avec des suggestions), ou parler. Quand on parle, une autre équipe voit la réponse et juge.
+import { EPREUVES, figer, repartir } from './epreuves.js';
+import { egal, memeMusique } from './accepter.js';
+import { PAR_PAGE, pl, deEq, liste } from './ui.js';
+
+const M = { oral: EPREUVES.qcm.m, buzzer: EPREUVES.buzz.m, saisie: EPREUVES.nombre.m, globe: EPREUVES.lieu.m, themes: EPREUVES.carte.m, grille: EPREUVES.grille.m, echelle: EPREUVES.echelle.m, nioui: EPREUVES.nioui.m, cartes: EPREUVES.mime.m, rafale: EPREUVES.rafale.m, encheres: EPREUVES.encheres.m, marathon: EPREUVES.marathon.m };
+/** Le Petit Bac demande quelqu'un pour vérifier les copies : il reste réservé aux parties avec un maître du jeu. */
+export const jouable = k => k !== 'bac';
+const VIVE_VOIX = ['buzz', 'commun', 'phrase', 'depart']; // au buzzer, mais à voix haute : un seul essai, puisque le jury voit la réponse
+const LIBRES = ['voyelles', 'anagrammes']; // sans suggestions : elles donneraient la réponse
+const AIDES = [['cash', 'Cash : 4 points'], ['carre', 'Carré : 2 points'], ['duo', 'Duo : 1 point']];
+const verbe = (n, un, des) => `${n} ${/^les /i.test(n) ? des : un}`;
+const texte = s => String(s || '').replace(/<br>/g, '\n').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, '’').replace(/&amp;/g, '&');
+
+/** c : ce que la page du jeu prête au pilote { G(), H, agir, gestes, enLigne, devoiles, suite, maj } */
+export function creerPilote(c) {
+  const { H, agir, gestes } = c; let P = { cle: '' }, joue = '';
+  const nom = i => H.team(i)?.n || '', moteur = R => EPREUVES[R.k].m, mj = R => moteur(R).mj(R, H);
+  const chef = () => c.G().eq.find(e => c.enLigne(e));
+  /** Le numéro de la situation : une réponse envoyée pour une autre situation ne compte pas. */
+  const no = R => [R.k, R.i, R.etape, R.rem || 0, R.nb, R.c, R.v?.length, R.hors?.length, R.main || '', R.aide || '', R.faits?.length].join('.');
+  /** L'équipe qui juge : la suivante dans l'ordre, si son téléphone répond. */
+  function jury(eq) {
+    const l = H.eq(), i = l.findIndex(e => e.id === eq), tour = [...l.slice(i + 1), ...l.slice(0, i)], R = c.G().R;
+    const libres = R.duel ? [...tour.filter(e => !R.duel.includes(e.id)), ...tour] : tour;
+    return (libres.find(e => c.enLigne(e)) || l[i])?.id;
+  }
+
+  /* ---------- Bonne ou mauvaise réponse ---------- */
+  const valeur = (R, a) => mj(R).btns.filter(b => b.a === a).pop()?.v ?? '';
+  function verdict(R, ok) {
+    const m = moteur(R); if (m === M.themes || m === M.marathon) return agir('note', ok ? '1' : '0'); if (m === M.rafale) return agir(ok ? 'trouve' : 'passe', '');
+    if (ok) return agir('juste', String(valeur(R, 'juste')));
+    const qui = R.main, aVoix = VIVE_VOIX.includes(R.k), seul = aVoix || m === M.grille || m === M.echelle || R.k === 'cash' && R.aide === 'cash';
+    agir('faux', ''); if (!seul) return;
+    if (aVoix && !R.duel) H.eq().filter(e => e.id !== qui).forEach(e => H.gagne(e.id, 1, 'Profite de l’erreur'));
+    if (R.etape === 'ouvert') agir('reveler', ''); // le jury connaît la réponse : personne ne peut reprendre la question
+  }
+  /** La réponse écrite est-elle la bonne ? */
+  function ecrit(R, v) {
+    const x = moteur(R) === M.themes ? R.qs[R.c] : R.items[R.i], m = R.k === 'juke' ? x : x.m; v = String(v || '').slice(0, 90); R.dit = { n: no(R), v };
+    if (R.k === 'juke') return agir('note', String(memeMusique(v, m)));
+    if (R.k === 'btm') { const p = memeMusique(v, m); return p ? agir('juste', p === 3 ? '3:Titre et artiste' : '1:Artiste') : verdict(R, false); }
+    verdict(R, egal(v, [x.rep, ...autres(x)]));
+  }
+  // « On accepte aussi : … » et, pour les titres traduits, le nom français donné dans l'anecdote.
+  const autres = x => [...((x.note || '').match(/On accepte aussi : (.*?)\.?$/)?.[1].split(', ') || []), ...[...(x.anec || '').matchAll(/« ([^»]+) »,? (?:en France|en français|au cinéma)/g)].map(y => y[1])];
+
+  /* ---------- Qui doit faire quoi sur son téléphone ---------- */
+  function demandes(R) {
+    if (R.att) return []; const m = moteur(R), t = R.etape, tour = R.items[R.i], sc = () => m.scene(R, null, H);
+    const choix = (eq, l, fait, dit, plus) => ({ eq, tape: 1, in: { k: 'choix', l, ...plus }, dit, fait: v => { const i = +v; if (Number.isInteger(i) && l[i] !== undefined) fait(i); } });
+    const go = l => [{ eq: tour, in: { k: 'go', l }, fait: () => agir('partir', '') }];
+    const cherche = eq => ({ eq, tape: 1, in: { k: 'cherche', b: LIBRES.includes(R.k) ? '' : R.k }, dit: 'Votre réponse', fait: v => ecrit(R, v) });
+    const juger = (eq, plus = {}) => { const o = mj(R); return { eq: jury(eq), juge: eq, in: { k: 'juge', pour: nom(eq), lire: o.lire || '', rep: texte(o.sec), note: o.note || '', btns: [['0', 'Faux', 'no'], ['1', 'Juste', 'ok']], ...plus }, fait: v => verdict(R, v === '1') }; };
+    const proposer = eq => { const l = sc().ch, deja = R.rates?.i === R.i ? R.rates.l : [], l2 = l.map((x, i) => [x, i]).filter(([x]) => !deja.includes(x)); return choix(eq, l2.map(x => x[0]), i => { const x = l2[i][0]; R.pris = { i: R.i, l: x }; const bon = x === (m === M.oral ? M.oral.q(R).ch[M.oral.q(R).bon] : R.items[R.i].rep); if (!bon) R.rates = { i: R.i, l: [...deja, x] }; verdict(R, bon); }, 'Votre réponse', { rangs: l2.map(x => x[1]), dev: t === 'question' ? R.dev?.l : null }); };
+    if (m === M.oral) {
+      if (t === 'mise') return [choix(tour, [1, 2, 3, 4, 5].map(n => pl(n, 'point')), i => agir('mise', String(i + 1)), 'Combien misez-vous ?')];
+      if (t === 'aide') return [choix(tour, AIDES.map(a => a[1]), i => agir('aide', AIDES[i][0]), 'Cash, carré ou duo ?')];
+      const x = M.oral.q(R); if (t === 'question' && x.l) return [{ eq: tour, tape: 1, in: { k: 'range', l: x.mel }, dit: 'Touchez-les dans l’ordre', fait: v => { if (!Array.isArray(v) || v.length !== 4) return; const n = v.filter((j, i) => x.mel[j] === x.l[i]).length; n === 4 ? agir('juste', '') : n >= 2 ? agir('juste', '1') : agir('faux', ''); } }];
+      if (t === 'question' && R.k === 'cash' && R.aide === 'cash') return [juger(tour)]; if (t === 'question') return [proposer(tour)]; if (t === 'main') return [proposer(R.main)];
+    }
+    if (m === M.buzzer && t === 'main') return [VIVE_VOIX.includes(R.k) ? juger(R.main) : R.k === 'duel' ? proposer(R.main) : cherche(R.main)];
+    if (m === M.themes) {
+      const j = M.themes.joue(R);
+      if (t === 'theme') return [choix(tour, sc().puces.map(x => x[0]), i => agir('theme', R.l[i]), sc().dit)];
+      if (t === 'rival') { const l = H.eq().filter(e => e.id !== tour); return [choix(tour, l.map(e => e.n), i => agir('rival', l[i].id), 'À qui l’offrez-vous ?')]; }
+      if (t === 'pret') return go('Lancer les 45 secondes');
+      if (t === 'question') return [R.k === 'juke' ? cherche(j) : juger(j)];
+      if (t === 'jeu') return [juger(j), { eq: j, in: { k: 'go', l: 'Je passe', doux: 1 }, fait: () => agir('note', '0') }];
+      if (t === 'decide') return [choix(tour, [`On garde ${pl(R.pot, 'point')}`, `On tente ${2 ** R.c}`], i => agir(i ? 'encore' : 'stop', ''), 'Quitte ou double ?')];
+    }
+    if (m === M.grille && t === 'question') return [juger(tour)];
+    if (m === M.echelle) {
+      if (t === 'theme') return [choix(tour, R.th, i => agir('theme', R.th[i]), 'Choisissez un thème')];
+      if (t === 'niveau') return [choix(tour, Array.from({ length: 10 }, (_, i) => String(i + 1)), i => agir('niveau', String(i + 1)), 'Quel niveau ?', { mini: 1 })]; if (t === 'question') return [juger(tour)];
+    }
+    if (m === M.rafale) { if (t === 'pret') return go('Lancer la minute'); if (t === 'jeu') return [juger(tour), { eq: tour, in: { k: 'go', l: 'Je passe', doux: 1 }, fait: () => agir('passe', '') }]; }
+    if (m === M.marathon) { if (t === 'pret') return go('On est prêts'); if (t === 'reponse') return [juger(tour)]; }
+    if (m === M.nioui) { if (t === 'pret') return go('Lancer les 45 secondes'); if (t === 'jeu') return [{ ...juger(tour, { lire: R.qs[R.c], aide: 'Posez ces questions sans pause, ou inventez-en. « Ouais », « si », un signe de tête ou un long silence, c’est perdu aussi.', btns: [['perdu', 'C’est dit !', 'no'], ['autre', 'Suivante', 'go']] }), fait: v => agir(v === 'perdu' ? 'perdu' : 'autre', '') }]; }
+    if (R.k === 'interdit' && t === 'jeu') { const x = R.cartes[R.c]; return [{ eq: jury(tour), in: { k: 'juge', pour: nom(tour), rep: x.mot, interdits: x.non, btns: [['1', 'Mot interdit !', 'no']] }, fait: () => { H.sfx('faux'); agir('passe', ''); } }]; }
+    if (m === M.encheres && t === 'jeu') { const x = R.items[R.i]; return [{ eq: jury(R.eq), juge: R.eq, in: { k: 'juge', pour: nom(R.eq), liste: x.l, ok: R.ok, btns: x.plus ? [['autre', 'Une autre réponse valable', 'ok']] : [] }, fait: v => v === 'autre' ? agir('autre', '') : agir('coche', String(+v)) }]; }
+    return [];
+  }
+
+  /* ---------- Ce qui se passe si personne ne bouge : [secondes, chrono visible, geste, on peut abréger] ---------- */
+  const lent = () => ({ 1.5: 1.25, .7: .8 })[H.rythme()] || 1, lu = t => String(t || '').length / 16;
+  function plan(G) {
+    const R = G.R;
+    if (G.phase === 'intro') return [Math.min(30, 6 + lu(REGLES[G.prog[G.ri].k].join(''))), false, () => gestes.demarrer(), 1];
+    if (G.phase === 'scores') return [10, false, c.suite, 1];
+    if (G.phase === 'suspense') { if (G.roule) return null; const d = c.devoiles(); return !d.fini ? [d.l.length ? 5 : 4, false, gestes.devoiler] : d.egal ? [7, false, gestes.departager] : [5, false, gestes.couronner]; }
+    if (G.phase !== 'jeu' || !R || R.att) return null;
+    const m = moteur(R), t = R.etape, x = R.items[R.i], tard = R.tard === no(R), hasard = l => l[Math.floor(Math.random() * l.length)];
+    if (t === 'reveal' || t === 'fin') { const o = mj(R), n = m === M.rafale ? 4.5 + 9.5 * Math.min(4, Math.ceil((R.c + 1) / PAR_PAGE)) : Math.min(18, (m === M.themes || m === M.marathon || m === M.globe ? 9 : 5.5) + lu(texte(o.sec) + (o.anec || ''))); return [n, false, () => agir('suivant', ''), 1]; }
+    const juge = (s) => tard ? [10, true, () => verdict(R, false)] : [s, true, () => { R.tard = no(R); H.sfx('temps'); }]; // le temps est fini : le jury a encore dix secondes pour trancher
+    const musique = (fort, apres, f) => { const n = no(R); if (!R.son && joue !== n) return [1.2, false, () => { joue = n; agir('jouer', ''); }]; return [R.son ? fort : apres, true, f]; };
+    if (m === M.oral) {
+      if (t === 'mise') return [20, true, () => agir('mise', '1')]; if (t === 'aide') return [30, true, () => agir('aide', 'carre')]; if (t === 'ouvert') return null;
+      if (t === 'question' && R.k === 'cash' && R.aide === 'cash') return juge(25);
+      const q = M.oral.q(R); return [t === 'main' ? 12 : (q.l ? 45 : 22) + 1.6 * lu(q.q + (q.ch || q.l).join('')), true, () => verdict(R, false)];
+    }
+    if (m === M.buzzer) {
+      if (t === 'main') return VIVE_VOIX.includes(R.k) ? juge(12) : [R.k === 'duel' ? 9 : 25, true, () => verdict(R, false)];
+      const f = () => agir('reveler', ''), repris = R.hors.length > (R.duel ? H.eq().length - R.duel.length : 0);
+      if (x.m) return musique(34, repris ? 12 : 8, f); if (x.ind) return R.nb < 5 ? [11, true, () => agir('indice', '')] : [15, true, f];
+      if (R.flou) return [Math.max(6, (R.flou.d - R.flou.a - (R.flou.t ? Date.now() - R.flou.t : 0)) / 1000 / lent() + 9), false, f];
+      return [repris ? 13 : R.k === 'duel' ? (x.neuf ? 16 : 11) : 22 + lu(x.q), true, f];
+    }
+    if (m === M.themes) {
+      if (t === 'theme') return [30, true, () => agir('theme', hasard(R.l))]; if (t === 'rival') return [25, true, () => agir('rival', hasard(H.eq().filter(e => e.id !== x)).id)]; if (t === 'pret') return [30, false, () => agir('partir', '')];
+      if (t === 'question') return R.k === 'juke' ? musique(40, 14, () => agir('note', '0')) : juge(25 + lu(R.qs[R.c].q)); if (t === 'decide') return [25, true, () => agir('stop', '')];
+    }
+    if (m === M.grille) { if (t === 'theme') return [30, true, () => { const l = [0, 1, 2, 3, 4].flatMap(a => [0, 1, 2, 3].map(b => `${a}-${b}`)).filter(k => !R.pris.includes(k)); agir('case', hasard(l)); }]; if (t === 'question') return juge(25 + lu(m.q(R)[0])); }
+    if (m === M.echelle) { if (t === 'theme') return [30, true, () => agir('theme', hasard(R.th))]; if (t === 'niveau') return [25, true, () => agir('niveau', '3')]; if (t === 'question') return juge(25 + lu(m.q(R)[0])); }
+    if (t === 'pret') return [m === M.cartes ? 45 : 30, false, () => agir('partir', '')];
+    if (m === M.marathon && t === 'lecture') return [3 + 1.4 * lu(R.l[R.c][0]), false, () => agir('lue', '')];
+    if (m === M.encheres) { if (t === 'annonce') return [45, true, () => agir('devoiler', '')]; if (t === 'offres') return [7, false, () => agir(R.eq ? 'partir' : 'suivant', '')]; }
+    if (m === M.saisie && t === 'lire') return [.6, false, () => agir('ouvrir', '')];
+    return null; // l'épreuve a son propre chrono
+  }
+
+  /* ---------- Le déroulé ---------- */
+  const cle = G => [G.phase, G.ri, G.dev || 0, G.duel ? 1 : 0, G.roule ? 1 : 0, G.R ? [no(G.R), G.R.son ? 1 : 0, G.R.att ? 1 : 0, G.R.tard === no(G.R) ? 1 : 0].join('.') : ''].join('/');
+  /** À chaque changement : si la situation est nouvelle, on prévoit la suite. */
+  function suivre() {
+    const G = c.G(); if (G.pause) return; const k = cle(G); if (k === P.cle) return; const p = plan(G); P = { cle: k, prets: new Set() }; const R = G.R;
+    if (!p) { if (G.phase === 'jeu' && R && !R.att && !R.chrono) R.chrono = { fin: Date.now() + 30000, dur: 30000 }; return; }
+    const d = Math.round(1000 * p[0] * (p[0] > 2 ? lent() : 1)); Object.assign(P, { fin: Date.now() + d, dur: d, f: p[2], vite: !!p[3], cache: !p[1] });
+    if (R && G.phase === 'jeu') R.chrono = p[1] ? { fin: P.fin, dur: d } : null;
+  }
+  /** Cinq fois par seconde. Vrai si le pilote vient d'agir. */
+  function battre() { const G = c.G(); if (G.pause || !P.f || Date.now() < P.fin) return false; const f = P.f; P.f = null; f(); P.cle = P.cle === cle(G) ? '' : P.cle; return true; }
+  const abreger = () => { if (P.f) P.fin = 0; };
+  function pause(v) {
+    const G = c.G(), R = G.R; if (!!G.pause === v || !['intro', 'jeu', 'scores', 'suspense'].includes(G.phase) || R?.att || G.roule) return;
+    if (v) { G.pause = { t: Date.now(), fond: G.fond, son: !!R?.son, ch: R?.chrono || null }; if (R) { R.chrono = null; if (R.son) H.extrait('stop'); figer(R, 1); } H.stopTic(); H.fond(null); H.sfx('tap'); return; }
+    const p = G.pause, d = Date.now() - p.t; G.pause = null; if (P.fin) P.fin += d;
+    if (R) { if (p.ch) R.chrono = { fin: p.ch.fin + d, dur: p.ch.dur }; if (R.dev) R.dev.l = R.dev.l.map(t => t > p.t ? t + d : t); if (R.t0) R.t0 += d; if (R.etape === 'ouvert') { repartir(R); R.ouvertA = Date.now(); } if (p.son) H.extrait('jouer'); }
+    if (p.fond) H.fond(p.fond); H.sfx('tap');
+  }
+  /** Un message d'un téléphone. Vrai si le pilote s'en est occupé. */
+  function recu(e, m, prin) {
+    const G = c.G(), R = G.R;
+    if (m.t === 'auto') {
+      const patron = !e || prin && chef() === e; // e absent : c'est la télé elle-même, avec sa souris ou au doigt
+      if (m.k === 'suite') { if (!e) { if (P.vite && !G.pause) abreger(); } else if (P.vite && !G.pause && m.n === P.cle) { P.prets.add(e.id); if (H.eq().filter(x => c.enLigne(x)).every(x => P.prets.has(x.id))) abreger(); } }
+      else if (m.k === 'pause') pause(true); else if (m.k === 'reprise') pause(false); else if (!patron) return true;
+      else if (['formule', 'dose', 'rythme'].includes(m.k) && G.phase === 'salon') { if (m.k !== 'formule' || H.formules[m.v]) gestes[m.k](m.v); }
+      else if (m.k === 'partir' && G.phase === 'salon' && G.eq.length > 1) gestes.partir();
+      else if (m.k === 'passer' && G.pause) { const d = !!G.duel; pause(false); if (!d && ['jeu', 'intro'].includes(G.phase)) gestes.passer(); } else if (m.k === 'finir' && G.pause) { pause(false); gestes.finir(); }
+      else if (m.k === 'suppr' && G.pause && H.team(m.v) && !c.enLigne(H.team(m.v)) && G.eq.length > 2) { gestes.suppr(m.v, null, true); }
+      else if (m.k === 'rejouer' && G.phase === 'final') gestes.rejouer();
+      return true;
+    }
+    if (m.t !== 'jeu' || G.phase !== 'jeu') return false; if (G.pause || R.att) return true;
+    if (m.n === undefined) return false; if (m.n !== no(R)) return true;
+    demandes(R).find(d => d.eq === e.id)?.fait(m.v); return true;
+  }
+
+  /* ---------- Ce que voient les écrans ---------- */
+  /** Complète la vue d'un téléphone ou de la télé. */
+  function vue(v, e, prin, tv) {
+    const G = c.G(), R = G.R, a = v.auto = { chef: chef()?.n || '' }; if (e && prin && chef() === e) a.moi = 1;
+    if (G.pause) a.pause = 1; if (G.pause && a.moi) a.partis = G.eq.length > 2 ? G.eq.filter(x => !c.enLigne(x)).map(x => ({ id: x.id, n: x.n })) : [];
+    if (G.phase === 'salon') { a.f = G.formule; a.dose = G.dose || 'moyen'; a.rythme = G.rythme || 1; a.dur = H.duree(); }
+    if (v.ep && REGLES[v.ep.k]) v.ep.regle = REGLES[v.ep.k];
+    if (P.f && P.cache && P.dur > 3000 && !G.pause) a.fil = { fin: P.fin, dur: P.dur }; if (P.vite && P.f && !G.pause) { a.n = P.cle; a.prets = [...P.prets]; }
+    if (!R || G.phase !== 'jeu') return; const l = demandes(R), d = e && l.find(x => x.eq === e.id), oral = l.find(x => x.juge), doigt = l.find(x => x.tape);
+    if (v.par?.k === 'mj') v.par = { k: 'lire' }; if (v.par?.k === 'eq' && (doigt || moteur(R) === M.grille && R.etape === 'theme') && !R.att) v.par = { k: 'tape', id: doigt?.eq || R.items[R.i] };
+    if (tv) { if (v.par?.k === 'eq' && v.sc.jury) v.par = { ...v.par, j: v.sc.jury + '.' }; return; } const s = v.sc;
+    if (d) { s.in = { ...d.in, n: no(R) }; if (d.dit) s.dit = d.dit; else if (d.in.k === 'juge') { delete s.dit; delete s.lab; delete s.big; delete s.info; } }
+    else if (s.in?.k === 'attente') { const fini = ['reveal', 'fin'].includes(R.etape); s.in = { k: 'attente', t: fini || !prin && s.in.t ? s.in.t : e && oral?.juge === e.id ? `Répondez à voix haute, ${verbe(nom(oral.eq), 'juge', 'jugent')}` : e && s.tour === e.id ? '' : 'Tout se passe sur la télé' }; if (fini && !['gribouille'].includes(R.k)) { if (/^Écoutez/.test(s.dit || '') || R.etape === 'fin') s.dit = s.res?.length ? '' : 'La réponse est sur la télé'; if (!s.dit && !s.res?.length) s.dit = 'La réponse est sur la télé'; } }
+  }
+  const doigtTele = l => l.some(x => x.tape); // « Au tour de… » est déjà écrit en haut
+  /** La télé montre tout : la question, les propositions, puis la réponse et l'anecdote. */
+  function tele(R, s, aChoix, defile) {
+    const m = moteur(R), t = { ...s }, fini = R.etape === 'reveal' || R.etape === 'fin', l = demandes(R), oral = l.find(x => x.juge), o = fini ? mj(R) : null; delete t.in;
+    if (s.disque) t.disque = { on: s.disque.on, cov: fini ? s.disque.cov : null };
+    if (R.k === 'ordre') { const z = s.liste; s = { ...s, ch: z || s.puces.map(x => x[0]), rang: !!z, bon: z ? 'tous' : null }; Object.assign(t, { ch: s.ch, rang: s.rang, bon: s.bon }); delete t.puces; delete t.liste; }
+    if (aChoix(R, s)) { const pour = `Pour ${nom(R.items[R.i])}`; if (t.lab?.startsWith(pour)) t.lab = t.lab.slice(pour.length).replace(/^ : /, ''); t.dev = defile(R, s); if (!fini) t.bon = null; if (R.pris?.i === R.i && (R.att || fini)) t.pris = s.ch.indexOf(R.pris.l); }
+    if (s.map && !fini) t.map = { c: s.map.c, pts: [] };
+    if (m === M.rafale && R.etape === 'jeu' || m === M.themes && R.etape === 'jeu') { t.q = R.qs[R.c].q; delete t.big; t.info = pl(R.nb ?? R.pot, 'bonne réponse', 'bonnes réponses'); }
+    if (m === M.marathon && R.etape === 'lecture') { delete t.big; t.q = `${R.c + 1}. ${R.l[R.c][0]}`; }
+    if (R.etape === 'niveau' || R.etape === 'pret') { if (R.k === 'gribouille' || m === M.cartes) t.dit = `${verbe(nom(R.items[R.i]), 'se prépare', 'se préparent')}`; }
+    // La réponse à la question d'avant, quand on enchaîne sans s'arrêter.
+    if (m === M.themes && ['question', 'jeu', 'decide'].includes(R.etape) && R.v.length) { const y = R.qs[R.v.length - 1]; t.prec = [R.k === 'juke' ? `${y.w} — ${y.a}` : y.r, R.v[R.v.length - 1]]; }
+    if (m === M.rafale && R.etape === 'jeu' && R.c) t.prec = [R.qs[R.c - 1].r, R.faits?.[R.c - 1]];
+    if (oral) { t.jury = `${R.tard === no(R) ? 'Temps écoulé : ' : ''}${verbe(nom(oral.eq), oral.in.btns[0]?.[0] === 'perdu' ? 'pose les questions' : 'juge', oral.in.btns[0]?.[0] === 'perdu' ? 'posent les questions' : 'jugent')}`; }
+    if (R.etape === 'main' && l[0]?.in.k === 'cherche') t.jury = 'sur le téléphone';
+    if (fini) { if (o.anec && !s.recap && m !== M.rafale) t.anec = o.anec; if (R.dit?.v && !R.res.some(r => r.p > 0) && m === M.buzzer) t.note = `Leur réponse : ${R.dit.v}`; }
+    if (/^Au tour /.test(t.lab || '') && doigtTele(l)) delete t.lab; if (!t.lab) delete t.th; return t;
+  }
+  return { suivre, battre, tient: () => !!P.f, recu, vue, tele, pause, abreger };
+}
+
+/* ---------- Les règles, quand personne ne les lit ---------- */
+const V = 'Répondez à voix haute : une autre équipe voit la réponse sur son téléphone et vous juge.', T = 'Si vous vous trompez, les autres équipes peuvent buzzer pour prendre 1 point.', BUZ = 'Buzzez dès que vous savez, puis écrivez votre réponse : des suggestions vous aident à aller vite.', AUTRES = 'Si vous vous trompez, les autres équipes peuvent buzzer à leur tour.', UN = 'Il n’y a qu’un seul essai : une bonne réponse rapporte 2 points, une erreur en donne 1 à chaque autre équipe.';
+export const REGLES = Object.fromEntries(Object.entries({
+  qcm: ['Chaque équipe a ses propres questions, avec quatre réponses possibles.', 'Décidez ensemble, puis touchez votre réponse sur le téléphone. Elle rapporte 2 points.', T],
+  buzz: ['Une question s’affiche pour tout le monde. Buzzez dès que vous savez.', V, UN],
+  echelle: ['Choisissez un thème sur votre téléphone, puis un niveau de 1 à 10. Le niveau rapporte autant de points.', V, 'Si vous vous trompez, vous ne perdez rien.'],
+  duel: ['Trois cases, et des noms qui défilent. Buzzez dès que vous savez dans quelle case va le nom.', 'Touchez ensuite la bonne case sur votre téléphone. Chaque bonne réponse rapporte 1 point.', 'Après deux erreurs, la réponse s’affiche.'],
+  vf: ['Une affirmation étonnante s’affiche pour votre équipe.', 'Touchez Vrai ou Faux sur votre téléphone. Une bonne réponse rapporte 2 points, une erreur ne coûte rien.'],
+  btm: ['Un extrait passe sur la télé. Buzzez dès que vous le reconnaissez.', 'Écrivez le titre ou l’artiste, et touchez la bonne suggestion. La chanson exacte rapporte 3 points, l’artiste seul 1 point.', 'Si vous vous trompez, la musique reprend pour les autres.'],
+  bte: ['Un extrait passe : film, série, Disney, anime ou jeu vidéo.', 'Buzzez, puis écrivez de quelle œuvre il vient et touchez la bonne suggestion. Elle rapporte 2 points.', 'Si vous vous trompez, la musique reprend pour les autres.'],
+  images: ['Une image s’affiche : un film, une série, un jeu vidéo, un lieu, un tableau ou une célébrité.', BUZ, 'Une bonne réponse rapporte 2 points. ' + AUTRES],
+  flou: ['Une image très floue devient nette petit à petit. Au début elle vaut 5 points, et elle en perd un toutes les six secondes.', BUZ, 'Quand une équipe buzze, l’image se fige. ' + AUTRES],
+  lieu: ['Un lieu s’affiche. Placez-le sur la carte de votre téléphone, toutes les équipes en même temps.', 'La carte grossit quand vous la touchez, et vous pouvez corriger votre point avant de valider.', 'La plus proche gagne 3 points, la deuxième 1 point. Pile dessus, c’est 5 points.'],
+  serieux: ['Une histoire vraie, mais difficile à croire, avec quatre réponses possibles.', 'Discutez, puis touchez votre réponse sur le téléphone. Elle rapporte 2 points.', T],
+  nombre: ['La réponse est un nombre. Tapez votre estimation sur le téléphone, sans la dire tout haut.', 'La plus proche gagne 3 points, la deuxième 1 point. Le nombre exact rapporte 5 points.'],
+  indices: ['Cinq indices arrivent l’un après l’autre. Avec un seul indice, la réponse vaut 5 points, puis elle perd 1 point à chaque nouvel indice.', BUZ, 'Vous n’avez qu’un essai par énigme.'],
+  emoji: ['Des emojis représentent un film, une série, une chanson, un livre ou une expression.', BUZ, 'Une bonne réponse rapporte 2 points. ' + AUTRES],
+  ordre: ['Quatre éléments à remettre dans l’ordre, du plus ancien au plus récent par exemple.', 'Touchez-les dans l’ordre sur votre téléphone, puis validez.', 'Tout juste, c’est 3 points. Avec deux éléments bien placés, c’est 1 point.'],
+  intrus: ['Quatre propositions, une seule est l’intrus. C’est la question qui décide.', 'Touchez l’intrus sur votre téléphone. Il rapporte 2 points.', T],
+  encheres: ['Un sujet s’affiche. Tapez en secret combien de réponses vous pouvez citer en 45 secondes.', 'L’équipe qui annonce le plus joue à voix haute. Une autre équipe coche les bonnes réponses sur son téléphone.', 'Pari tenu : autant de points que le nombre annoncé, 10 au maximum. Pari raté : 2 points pour chaque autre équipe.'],
+  interdit: ['Une personne prend le téléphone et fait deviner des mots à son équipe, en parlant.', 'Sous chaque mot, il y a des mots qu’elle n’a pas le droit de dire. Une autre équipe surveille et passe la carte si elle en dit un.', 'Vous avez 60 secondes, et chaque mot trouvé rapporte 1 point.'],
+  mime: ['Une personne prend le téléphone et mime les mots qui s’affichent, sans parler. Seule son équipe cherche.', 'Elle touche « Trouvé » à chaque bonne réponse, ou « Passer ».', 'Vous avez 60 secondes, et chaque mot trouvé rapporte 1 point.'],
+  gribouille: ['Une personne dessine le mot affiché, sur le téléphone ou sur une feuille. Seule son équipe cherche.', 'Pas de lettres ni de chiffres, et elle ne parle pas. Elle touche « Trouvé » à chaque bonne réponse.', 'Vous avez 60 secondes, et chaque mot trouvé rapporte 1 point.'],
+  fredonne: ['Une personne fredonne ou siffle les airs qui s’affichent sur le téléphone. Seule son équipe cherche.', 'Pas le droit aux paroles. Le titre suffit, et elle touche « Trouvé » à chaque bonne réponse.', 'Vous avez 60 secondes, et chaque air trouvé rapporte 1 point.'],
+  repliques: ['Une phrase célèbre s’affiche. Elle vient d’un film, d’une série, d’un livre, d’une publicité ou de l’histoire.', BUZ, 'Une bonne réponse rapporte 2 points. ' + AUTRES],
+  pari: ['Vous ne voyez que le sujet. Pariez entre 1 et 5 points sur votre téléphone.', 'La question s’affiche ensuite, avec quatre réponses possibles. Touchez la vôtre.', 'Bonne réponse, vous gagnez votre pari. Mauvaise réponse, vous le perdez.'],
+  rafale: ['Une équipe joue à la fois. Pendant une minute, les questions défilent sur la télé.', V, 'Chaque bonne réponse rapporte 1 point. Dites « je passe » si vous ne savez pas.'],
+  drapeaux: ['Un drapeau s’affiche pour votre équipe, avec quatre noms de pays.', 'Touchez le bon sur votre téléphone. Il rapporte 2 points.', T],
+  pays: ['La forme d’un pays s’affiche pour votre équipe, avec quatre noms.', 'Touchez le bon sur votre téléphone. Il rapporte 2 points.', T],
+  voyelles: ['Un nom s’affiche sans ses voyelles. TTNC, par exemple, c’est Titanic.', 'Buzzez dès que vous l’avez reconnu, puis écrivez-le. Une petite faute ne compte pas.', 'Une bonne réponse rapporte 2 points. ' + AUTRES],
+  anagrammes: ['Les lettres d’un mot sont mélangées, et on vous dit de quoi il s’agit.', 'Buzzez dès que vous l’avez retrouvé, puis écrivez-le.', 'Une bonne réponse rapporte 2 points. ' + AUTRES],
+  commun: ['Quatre mots ont quelque chose en commun. Buzzez dès que vous avez trouvé quoi.', V + ' Une réponse vraie pour les quatre mots compte aussi.', UN],
+  phrase: ['Le début d’un proverbe, d’un slogan ou d’une phrase connue s’affiche. Buzzez pour donner la suite.', V, UN],
+  traduit: ['Un titre anglais traduit mot à mot en français. « Cercle de feu », par exemple, c’est « Ring of Fire ».', BUZ, 'Une bonne réponse rapporte 2 points. ' + AUTRES],
+  plusmoins: ['Deux candidats s’affichent : lequel est le plus grand, le plus ancien, le plus rapide ?', 'Touchez le bon sur votre téléphone. Il rapporte 2 points, et une erreur ne coûte rien.'],
+  cash: ['La question s’affiche sans les réponses. Choisissez cash, carré ou duo sur votre téléphone.', 'En cash, vous répondez à voix haute pour 4 points et une autre équipe juge. En carré, vous choisissez parmi quatre réponses pour 2 points. En duo, parmi deux pour 1 point.', 'Après une erreur en carré, les autres équipes peuvent buzzer pour 1 point.'],
+  carte: ['Choisissez un thème parmi trois sur votre téléphone. Trois questions suivent, pour 1, 2 puis 3 points.', V, 'Une erreur ne coûte rien, on passe à la question suivante.'],
+  quitte: ['Choisissez un thème sur votre téléphone. La première question vaut 1 point.', V, 'Après chaque bonne réponse, gardez vos points ou tentez de doubler : 2, 4, puis 8. Si vous vous trompez, vous repartez avec zéro pour cette épreuve.'],
+  cadeau: ['Choisissez un thème sur votre téléphone et offrez-le à l’équipe que ça embête le plus.', 'Elle répond à voix haute à une question dessus, et une autre équipe juge.', 'Si elle trouve, elle gagne 2 points. Sinon, c’est vous qui les gagnez.'],
+  expert: ['Choisissez un thème sur votre téléphone, puis la personne qui s’y connaît le mieux.', 'Elle répond seule pendant 45 secondes, à voix haute. Une autre équipe juge.', 'Chaque bonne réponse rapporte 1 point. Dites « je passe » si vous ne savez pas.'],
+  juke: ['Choisissez un style de musique sur votre téléphone. Trois extraits suivent, rien que pour vous.', 'Écrivez le titre ou l’artiste, et touchez la bonne suggestion.', 'La chanson exacte rapporte 3 points, l’artiste seul 1 point.'],
+  grille: ['Touchez une case de la grille sur votre téléphone : un thème, et 1 à 4 points selon la difficulté.', V, 'Si vous vous trompez, vous ne perdez rien.'],
+  nioui: ['Une personne répond pendant 45 secondes sans dire « oui » ni « non ».', 'Une autre équipe lui pose les questions affichées sur son téléphone, et l’arrête à la première erreur.', 'Tenir jusqu’au bout rapporte 3 points. Craquer après 30 secondes, 2 points, et après 15 secondes, 1 point.'],
+  marathon: ['Une personne par équipe vient jouer, sans aide. Huit questions défilent sur la télé, et elle ne répond pas encore.', 'Elle a ensuite 60 secondes pour donner les huit réponses dans l’ordre. Une autre équipe juge.', 'Chaque bonne réponse rapporte 2 points, avec 4 points de plus pour un sans-faute.']
+}).map(([k, l]) => [k, l.map(t => t.replace(/« /g, '«\u00a0').replace(/ ([»?!:;])/g, '\u00a0$1'))]));

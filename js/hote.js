@@ -2,7 +2,7 @@
 import { h, ico, ico3, logo, decor, COULEURS, teinte, pl, pts, scene, recap, resultats, badgeMode, minuteur, battre, podium, classement, confettis, garderEveille, mel, liste, typo, devoilement, victoire, aEq, deEq } from './ui.js';
 import { EPREUVES, FORMULES, duree, parole, publique, aFaire, carton, courante, remplacer, MODES, mode } from './epreuves.js';
 import { THEMES, STYLES, FAMILLES, ECRANS, tirer, tirerThemes, tirerDuTheme, tirerStyles, tirerDuStyle, total, nbVues, oublierVues, signalees, signaler, remettre, suivreVues, reprendreVues, DOSES, progression } from './contenu.js';
-import { mascotte, MASCOTTES, LISTE_MASCOTTES, tenueNette } from './mascottes.js'; import { BUZZERS, buzzerAuHasard, ouvrirSons, prendreSon, sonotheque, tirerSurprise } from './buzzers.js'; import { vestiaire, essayer, vitrine, ouvrirVestiaire } from './vestiaire.js'; import { controler, tableau, ecouter, buzzers } from './controle.js'; import { creerHote } from './net.js'; import { compteRendu, journalNeuf, debutEpreuve, finEpreuve, souci, suivreQuestion, suivreReponse } from './bilan.js'; import * as son from './audio.js'; import qrcode from '../vendor/qrcode.mjs';
+import { mascotte, MASCOTTES, LISTE_MASCOTTES, tenueNette } from './mascottes.js'; import { BUZZERS, buzzerAuHasard, ouvrirSons, prendreSon, sonotheque, tirerSurprise } from './buzzers.js'; import { vestiaire, essayer, vitrine, ouvrirVestiaire } from './vestiaire.js'; import { controler, tableau, ecouter, buzzers } from './controle.js'; import { creerHote } from './net.js'; import { creerPilote, jouable } from './pilote.js'; import { ouvrirTv } from './client.js'; import { compteRendu, journalNeuf, debutEpreuve, finEpreuve, souci, suivreQuestion, suivreReponse } from './bilan.js'; import * as son from './audio.js'; import qrcode from '../vendor/qrcode.mjs';
 
 const CLE = 'lgq-partie', app = document.getElementById('app');
 let G, net, vus = {}, panneau = null, visee = null, minuterie, buzzEnCours = null, essai = null, etatNet = {}, signature = '';
@@ -48,6 +48,7 @@ const detacher = c => G.eq.forEach(e => { if (e.tels) e.tels = e.tels.filter(t =
 // Le son sort sur la télé dès qu'elle est là, sauf si le maître du jeu a choisi son propre appareil. Si la télé attend encore qu'on la touche (oreilles), le jeu le dit : il ne change jamais d'appareil en silence.
 const oreilles = {}, tvs = () => net ? clients('tv') : [], sourde = () => surTv() && tvs().every(c => oreilles[c] === false), surTv = () => !G.sonIci && tvs().length > 0;
 const auxTvs = m => tvs().forEach(c => net.envoyer(c, m));
+let pilote = null; const TELE = 'tv' + id() + id(); // sans maître du jeu : le pilote mène la partie, et la télé est cette page même
 let versTv = false, cedee = false; // où le son sortait jusqu'ici
 // Au réveil d'un appareil mis en veille, l'heure a sauté d'un coup : on ne croit pas tout le monde parti, on laisse 15 s à chacun pour se manifester.
 let coup = Date.now();
@@ -72,6 +73,7 @@ const H = {
   extrait: (cmd, m) => jouerExtrait(cmd, m),
   apres: (ms, f) => setTimeout(() => { f(); maj(); }, ms),
   puceEq: (e, a, v, txt) => `<${a ? `button data-a="${a}" data-v="${v}"` : 'span'} class="puce-eq" style="${teinte(e.c)}">${h(e.n)}${txt !== '' ? ` <b>${txt}</b>` : ''}</${a ? 'button' : 'span'}>`,
+  stopTic() { tic(false); }, formules: FORMULES, duree: () => duréeTxt(minutes()),
   fin() { if (G.duel) { H.stop(); if (egalite()) { G.duel = G.R = null; G.phase = 'suspense'; } else couronner(); return; } H.fond(null); tic(false); finEpreuve(G); G.phase = 'scores'; G.R = null; sonner('bravo'); patience = Date.now() + 2600; }
 };
 let extraitUrl = null, source = null, chargement = null;
@@ -91,8 +93,12 @@ function diffuser(cmd) { if (surTv()) { auxTvs({ t: 'extrait', cmd, url: extrait
 let enSecours = false;
 async function secours() { if (enSecours || !source) return; enSecours = true; const u = await source.suivant(essai); enSecours = false; if (u) { extraitUrl = u; if (G.R?.son) diffuser('jouer'); else diffuser('charger'); } else panneExtrait(); }
 const morceau = R => R && (R.items[R.i]?.m || EPREUVES[R.k].m.extrait?.(R));
-function panneExtrait() { if (!morceau(G.R)) return; G.R.son = false; { const m = morceau(G.R); souci(G, `Extrait introuvable : ${m.w} — ${m.a}`); } mel('Extrait introuvable : vérifiez la connexion, ou passez au suivant.'); maj(); }
-son.lecteur.addEventListener('error', () => { if (extraitUrl && son.lecteur.src === extraitUrl) secours(); });
+let pannes = 0, sansPhoto = '', panneRi = -1;
+const essaiPanne = () => { if (panneRi !== G.ri) { panneRi = G.ri; pannes = 0; } return ++pannes < 6; };
+/** Sans maître du jeu, une photo qui ne se charge pas est remplacée d'elle-même. */
+function pannePhoto() { const R = G?.R, n = R && [G.ri, R.i, R.rem || 0].join('.'); if (!pilote || G.phase !== 'jeu' || !R.items?.[R.i]?.img || R.etape !== 'ouvert' || n === sansPhoto) return; sansPhoto = n; souci(G, `Photo introuvable : ${R.items[R.i].rep}`); if (essaiPanne() && remplacer(R, H)) { R.rem = (R.rem || 0) + 1; maj(); } }
+function panneExtrait() { if (!morceau(G.R)) return; G.R.son = false; { const m = morceau(G.R); souci(G, `Extrait introuvable : ${m.w} — ${m.a}`); } if (pilote) { if (['ouvert', 'question'].includes(G.R.etape) && essaiPanne() && remplacer(G.R, H)) G.R.rem = (G.R.rem || 0) + 1; else pilote.abreger(); return maj(); } mel('Extrait introuvable : vérifiez la connexion, ou passez au suivant.'); maj(); }
+son.lecteur.addEventListener('error', () => { if (!pilote && extraitUrl && son.lecteur.src === extraitUrl) secours(); });
 son.lecteur.addEventListener('ended', () => { if (G?.R?.son && son.lecteur.src === extraitUrl) { G.R.son = false; maj(); } });
 
 /* ---------- réseau ---------- */
@@ -106,7 +112,7 @@ function vue(cid) {
   if (G.phase === 'intro' || G.phase === 'jeu') { const p = encours(), x = EPREUVES[p.k]; v.ep = { k: G.duel ? 'buzz' : p.k, nom: x.nom, coul: x.coul, regle: x.regle, mode: MODES[mode(p.k)], no: G.ri + 1, sur: G.prog.length }; }
   if (R && ep) { v.ep.i = R.i + 1; v.ep.n = R.items.length; v.cle = cleJeu(); v.sc = roles[cid] === 'tv' ? tele(R, ep.m.scene(R, null, H)) : telephone(R, e && e.cid !== cid ? sceneBuzzer(R, ep, e.id) : ep.m.scene(R, e ? e.id : null, H), e); if (R.etape === 'main') v.qui = R.qui || ''; if (R.hors?.length && (R.etape === 'main' || R.etape === 'ouvert')) v.hors = R.hors; v.par = parole(R); if (R.att) { v.att = 1; v.par = { k: 'att' }; } v.chrono = R.chrono; }
   if (G.phase === 'scores') { v.suiv = G.prog[G.ri + 1] ? EPREUVES[G.prog[G.ri + 1].k].nom : null; }
-  if (roles[cid] === 'tv') v.pre = suivante();
+  if (roles[cid] === 'tv') v.pre = suivante(); if (pilote) pilote.vue(v, e, v.prin, roles[cid] === 'tv');
   return v;
 }
 // Un téléphone dit seulement où en est le jeu : la question, les propositions et les images restent chez le maître du jeu.
@@ -118,6 +124,7 @@ function telephone(R, s, e) {
 }
 // La télé montre en plus ce qui se devine avec les yeux (images, drapeaux, silhouettes, emojis, lettres) et, dans les épreuves à propositions, la question avec ses choix. La bonne case ne s'allume qu'une fois la réponse validée par le maître du jeu.
 function tele(R, s) {
+  if (pilote) return pilote.tele(R, s, aChoix, defile);
   const t = telephone(R, s, null), fini = R.etape === 'reveal' || R.etape === 'fin'; delete t.in;
   if (s.disque) t.disque = { on: s.disque.on, cov: fini ? s.disque.cov : null };
   if (R.k === 'ordre') { const l = s.liste; s = { ...s, ch: l || s.puces.map(x => x[0]), rang: !!l, bon: l ? 'tous' : null }; } // mélangés, puis dans le bon ordre et numérotés
@@ -190,7 +197,9 @@ function recevoir(cid, m) {
   if (m.t === 'oreille') { const avant = oreilles[cid], neuve = m.ok && !oreilles[cid]; oreilles[cid] = !!m.ok; if (roles[cid] === 'tv') { if (!m.ok && avant !== false && surTv()) souci(G, 'La télé attendait qu’on touche son écran pour jouer le son'); aiguiller(neuve); if (avant !== oreilles[cid]) rendre(); } return; }
   if (m.t === 'fini') { if (surTv() && G.R?.son && m.url === extraitUrl) { G.R.son = false; maj(); } return; }
   if (m.t === 'panne') { if (surTv()) secours(); return; }
+  if (pilote && cid === TELE && m.t === 'auto') { pilote.recu(null, m, true); return maj(); }
   if (!e) return;
+  if (pilote) { if (G.pause && m.t === 'buzz') return; if (pilote.recu(e, m, e.cid === cid)) return maj(); }
   if (m.t === 'buzz' && G.phase === 'salon' && !buzzers.has(cid)) { buzzers.add(cid); if (panneau === 'pret') rendre(); }
   if (m.t === 'buzz') return buzzer(e, m, prenomDe(e, cid));
   if (e.cid !== cid) return;
@@ -217,7 +226,7 @@ function ambiance() {
   if (!AMBIANCES[G.phase]) return; const n = G.amb === false || G.roule ? null : AMBIANCES[G.phase], d = patience - Date.now(); clearTimeout(rappel);
   if (n && d > 0) { if (G.fond && G.fond !== n) H.fond(null); rappel = setTimeout(ambiance, d + 20); } else if ((G.fond || null) !== n) H.fond(n);
 }
-function maj() { if (cedee) return; suivreQuestion(G); son.prevoir(G.eq.map(e => e.b)); if (G.phase !== 'intro') son.finJingle(); ambiance(); aiguiller(); if (!versTv) son.preparer(suivante()); sauver(); rendre(); pousser(); copier(); }
+function maj() { if (cedee) return; if (pilote) pilote.suivre(); suivreQuestion(G); son.prevoir(G.eq.map(e => e.b)); if (G.phase !== 'intro') son.finJingle(); ambiance(); aiguiller(); if (!versTv) son.preparer(suivante()); sauver(); rendre(); pousser(); copier(); }
 function lancer(i) { G.ri = i; G.eq.forEach(e => e.av = e.s); G.phase = 'intro'; G.R = null; H.fond(null); sonner('jingles/' + G.prog[i].k); }
 const sansTv = k => !!EPREUVES[k].ecran && !clients('tv').length;
 function demarrer() { const p = G.prog[G.ri]; if (sansTv(p.k)) { mel('Connectez d’abord une télé : cette épreuve se joue dessus.'); return; } G.R = { k: p.k, i: 0, res: [], gains: {}, chrono: null }; G.phase = 'jeu'; debutEpreuve(G, p.k, p.n); EPREUVES[p.k].m.init(G.R, H, p.n); }
@@ -235,8 +244,8 @@ let ticOn = false; function tic(v) { if (v === ticOn) return; ticOn = v; battreT
 const battreTic = v => surTv() ? auxTvs({ t: 'tic', v }) : v ? son.jouer('tictac', { boucle: true, gain: .8 }) : son.arreter('tictac');
 function battement() {
   if (cedee) return; reveil();
-  battre(Date.now()); const R = G.R;
-  if (G.phase === 'jeu' && R && R.chrono) { const r = R.chrono.fin - Date.now(); tic(r > 0 && r <= 5000); if (r <= 0) { R.chrono = null; tic(false); moteur().temps(R, H); maj(); } }
+  if (pilote) { vus[TELE] = Date.now(); if (pilote.battre()) maj(); } else battre(Date.now()); const R = G.R;
+  if (G.phase === 'jeu' && R && R.chrono) { const r = R.chrono.fin - Date.now(); tic(r > 0 && r <= 5000); if (r <= 0 && !pilote?.tient()) { R.chrono = null; tic(false); moteur().temps(R, H); maj(); } }
   const s = G.eq.map(e => +!!enLigne(e) + ':' + (e.tels || []).filter(t => present(t.c)).length).join() + clients('tv').length; if (s !== signature) { const abs = x => (x.match(/0:/g) || []).length; if (signature && abs(s) > abs(signature)) souci(G, 'Un téléphone d’équipe s’est déconnecté'); signature = s; rendre(); pousser(); }
 }
 
@@ -268,6 +277,7 @@ const sceneTour = () => { const R = G.R; return R && EPREUVES[R.k].tour ? (R.eta
 const barre = (t, s) => `<header class="mj-barre"><div class="mj-titre">${t}<small>${s}</small></div><div class="outils">${G.phase === 'jeu' ? outil('carton', 'chut', 'Carton : une équipe parle sans la main', 'Carton') : ''}${G.phase === 'jeu' && courante(G.R) ? outil('nulle', 'nulle', 'Question nulle : la retirer du jeu', 'Nulle') : ''}${outil('boite', 'mega', 'Boîte à sons', 'Bruitages')}${outil('annuler', 'undo', 'Annuler les derniers points', 'Annuler')}${outil('son', G.muet ? 'muet' : 'son', 'Son')}${outil('inviter', 'qr', 'Code de la partie', 'Code')}${outil('menu', 'list', 'Menu de la partie', 'Menu')}</div></header>`;
 
 function rendre() {
+  if (pilote) return;
   const col = G.phase === 'intro' || G.phase === 'jeu' ? EPREUVES[encours().k].coul : G.phase === 'salon' ? 'bleu' : 'nuit'; let c = '';
   document.body.className = 'mj ph-' + G.phase; document.body.dataset.sc = col; document.body.style.cssText = teinte(col).replace('--eq:', '--sc:').replace(/--eqt:.*/, '--sct:#fff');
   if (G.phase === 'salon') c = salon();
@@ -298,7 +308,7 @@ function volet() {
   let t = '', c = '';
   if (panneau === 'catalogue') { t = 'Ajouter une épreuve'; c = Object.entries(MODES).map(([m, x]) => `<h3 class="mode-t">${ico(x[0])}${x[1]}</h3><p class="mode-d">${x[2]}</p><div class="catalogue">${Object.entries(EPREUVES).filter(([k]) => mode(k) === m).map(([k, e]) => `<button data-g="ajouter" data-v="${k}" style="${teinte(e.coul)}">${ico(k)}<b>${h(e.nom)}</b><small>${e.court}${e.ecran ? ` <span class="avec-tv">${ico('tv')}Avec une télé</span>` : ''}</small></button>`).join('')}</div>`).join(''); }
   if (panneau === 'vest') { const e = H.team(habille); if (e) { t = `${rayonSon ? 'Le buzzer' : 'La mascotte'} ${deEq(e.n)}`; c = `<div class="cabine" style="${teinte(e.c)}"><div class="ma-masc essai">${mascotte(e, 'joie')}</div><div><div class="bascule">${[['', 'Mascotte'], ['1', 'Son du buzzer']].map(([v, n]) => `<button data-g="cote" data-v="${v}" class="${rayonSon === !!v ? 'on' : ''}" aria-pressed="${rayonSon === !!v}">${n}</button>`).join('')}</div>${rayonSon ? sonotheque(e, sonsPris(e)) : vestiaire(e, G.eq.filter(q => q !== e).map(q => q.m))}</div></div>`; } }
-  if (panneau === 'aide') { t = 'Comment jouer'; c = `<ol class="guide"><li><b>Vérifiez le matériel.</b> « Tout est prêt ? » essaie la connexion, le son, les musiques, les photos et les buzzers, et vous dit quoi faire si quelque chose coince.</li><li><b>Inscrivez les équipes.</b> Chaque équipe scanne le code avec un téléphone. Dans une grande équipe, les autres joueurs scannent aussi et touchent « Rejoindre une équipe » pour avoir leur propre buzzer.</li><li><b>Choisissez une formule.</b> « En famille » convient de 15 à 80 ans. « Tranquille » laisse plus de temps pour répondre.</li><li><b>Suivez la ligne « À faire ».</b> Elle vous dit à chaque étape quoi lire et quoi attendre. Le gros bouton jaune fait avancer le jeu.</li><li><b>Vous seul voyez les questions.</b> Lisez-les à voix haute, avec les propositions. Les points jaunes à côté du thème indiquent la difficulté, de un à trois. Les questions ne s’affichent pas sur les téléphones. La TV les montre seulement quand il y a des propositions : quatre réponses, duo, vrai ou faux… Elles y arrivent une par une. Quand vous validez, un roulement de tambour, puis la bonne case s’allume en vert. La réponse est dans le cadre foncé « Pour vos yeux seulement ».</li><li><b>Un drapeau, des emojis, une grille ?</b> Avec une télé, l’image s’y affiche toute seule. Sans télé, touchez « Montrer à tous » : l’image passe en plein écran, sans la réponse, et vous tournez l’iPad vers les joueurs.</li><li><b>Une erreur ?</b> Les boutons − et + corrigent les points de chaque équipe, « Annuler » retire les derniers.</li><li><b>Une question ratée ?</b> « Nulle » la retire pour de bon et en pose une autre. En fin de partie, vous pouvez partager la liste.</li><li><b>Ça crie trop ?</b> Le « Carton » enlève 1 point à l’équipe qui parle sans la main.</li><li><b>Et à la fin ?</b> Les joueurs ne voient plus les scores pendant la dernière épreuve. Vous les dévoilez ensuite un par un. En cas d’égalité, une question au buzzer désigne le vainqueur. Sur le podium, « Compte rendu de soirée » prépare un texte à envoyer pour améliorer le jeu.</li><li><b>Plus de batterie ?</b> Menu, « Changer d’appareil » : la partie continue ailleurs, là où elle en était. Même si cet appareil s’éteint, rien n’est perdu.</li></ol>`; }
+  if (panneau === 'aide') { t = 'Comment jouer'; c = `<ol class="guide"><li><b>Vérifiez le matériel.</b> « Tout est prêt ? » essaie la connexion, le son, les musiques, les photos et les buzzers, et vous dit quoi faire si quelque chose coince.</li><li><b>Inscrivez les équipes.</b> Chaque équipe scanne le code avec un téléphone. Dans une grande équipe, les autres joueurs scannent aussi et touchent « Rejoindre une équipe » pour avoir leur propre buzzer.</li><li><b>Choisissez une formule.</b> « En famille » convient de 15 à 80 ans. « Tranquille » laisse plus de temps pour répondre.</li><li><b>Suivez la ligne « À faire ».</b> Elle vous dit à chaque étape quoi lire et quoi attendre. Le gros bouton jaune fait avancer le jeu.</li><li><b>Vous seul voyez les questions.</b> Lisez-les à voix haute, avec les propositions. Les points jaunes à côté du thème indiquent la difficulté, de un à trois. Les questions ne s’affichent pas sur les téléphones. La TV les montre seulement quand il y a des propositions : quatre réponses, duo, vrai ou faux… Elles y arrivent une par une. Quand vous validez, un roulement de tambour, puis la bonne case s’allume en vert. La réponse est dans le cadre foncé « Pour vos yeux seulement ».</li><li><b>Un drapeau, des emojis, une grille ?</b> Avec une télé, l’image s’y affiche toute seule. Sans télé, touchez « Montrer à tous » : l’image passe en plein écran, sans la réponse, et vous tournez l’iPad vers les joueurs.</li><li><b>Une erreur ?</b> Les boutons − et + corrigent les points de chaque équipe, « Annuler » retire les derniers.</li><li><b>Une question ratée ?</b> « Nulle » la retire pour de bon et en pose une autre. En fin de partie, vous pouvez partager la liste.</li><li><b>Personne ne veut animer ?</b> À l’accueil de la télé, « Jouer sans maître du jeu » : la télé pose les questions et tout le monde joue avec son téléphone.</li><li><b>Ça crie trop ?</b> Le « Carton » enlève 1 point à l’équipe qui parle sans la main.</li><li><b>Et à la fin ?</b> Les joueurs ne voient plus les scores pendant la dernière épreuve. Vous les dévoilez ensuite un par un. En cas d’égalité, une question au buzzer désigne le vainqueur. Sur le podium, « Compte rendu de soirée » prépare un texte à envoyer pour améliorer le jeu.</li><li><b>Plus de batterie ?</b> Menu, « Changer d’appareil » : la partie continue ailleurs, là où elle en était. Même si cet appareil s’éteint, rien n’est perdu.</li></ol>`; }
   if (panneau === 'pret') { t = 'Tout est prêt ?'; c = tableau({ salon: G.phase === 'salon', tv: clients('tv').length > 0, ecran: G.prog.slice(Math.max(0, G.ri)).some(p => EPREUVES[p.k].ecran), sonTv: surTv(), muette: sourde(), coupe: G.muet || !G.vol, eq: G.eq.map(e => ({ n: e.n, c: e.c, cid: e.cid, on: !!enLigne(e), tels: [e.cid, ...(e.tels || []).filter(x => present(x.c)).map(x => x.c)].filter(Boolean) })) }); }
   if (panneau === 'boite') { t = 'Boîte à sons'; c = Object.entries(son.BOITE).map(([cat, l], i) => `<h3>${cat}</h3><div class="boite b${i}">${Object.entries(l).map(([k, [n, e, d]]) => `<button data-g="bruit" data-v="${k}" style="--d:${d}s"><i>${e}</i><span>${n}</span></button>`).join('')}</div>`).join('') + `<button class="b chut" data-g="chut">${ico('chut')}<span>Couper le bruitage</span></button>`; }
   if (panneau === 'carton') { t = 'Carton silence'; c = `<p>Quelle équipe a parlé sans avoir la main ? Elle perd 1 point et, si on joue au buzzer, ne peut plus répondre à cette question.</p><div class="cartons">${G.eq.map(e => `<button class="b" data-g="punir" data-v="${e.id}" style="--f:${COULEURS[e.c][1]};--t:${COULEURS[e.c][2]}"><span>${h(e.n)}</span></button>`).join('')}</div>`; }
@@ -327,7 +337,7 @@ async function partager(quoi) {
 }
 let habille = null, rayonSon = false; const sonsPris = e => G.eq.filter(q => q !== e).map(q => q.b).filter(b => b !== 'surprise'); const confirmer = {}; const sur = (k, t) => { if (Date.now() - (confirmer[k] || 0) < 3500) { confirmer[k] = 0; return true; } confirmer[k] = Date.now(); mel(t); return false; };
 const gestes = {
-  suppr(v) { if (G.phase === 'salon' || sur('s' + v, 'Touchez encore pour retirer l’équipe')) G.eq = G.eq.filter(e => e.id !== v); },
+  suppr(v, _, net) { if (net || G.phase === 'salon' || sur('s' + v, 'Touchez encore pour retirer l’équipe')) G.eq = G.eq.filter(e => e.id !== v); },
   verifier() { panneau = 'pret'; controler(G.code, () => panneau === 'pret' && rendre()); }, ecoute(v) { ecouter(v); if (v === 'joue') sonner('fanfare'); },
   suspense(v) { G.suspense = v === '1'; }, devoiler() { G.dev = (G.dev || 0) + 1; sonner(devoiles().egal ? 'oooh' : 'revele'); },
   couronner() { if (G.roule || G.phase !== 'suspense') return; const j = G.roule = Date.now(); sonner('roulement'); setTimeout(() => { if (G.roule === j) { couronner(); maj(); } }, 2300); },
@@ -359,9 +369,9 @@ const gestes = {
 };
 
 /** copie : la partie rapportée d'un autre appareil. */
-export function ouvrirHote(reprendre, copie) {
+export function ouvrirHote(reprendre, copie, auto) {
   const vieux = (() => { try { return JSON.parse(localStorage.getItem(CLE)); } catch { return null; } })();
-  G = copie || (reprendre && vieux ? vieux : neuve()); G.gid ||= id() + id(); G.secret ||= String(1000 + Math.floor(Math.random() * 9000));
+  G = copie || (reprendre && vieux ? vieux : neuve()); if (auto) G.auto = 1; G.gid ||= id() + id(); G.secret ||= String(1000 + Math.floor(Math.random() * 9000));
   if (copie) { G.mdt = (G.mdt || 0) + 1; reprendreVues(G.soir || []); (G.nulles || []).forEach(x => { if (!signalees().some(y => y.q === x.q && y.b === x.b)) signaler(x); }); if (G.R?.dev) G.R.dev.l = G.R.dev.l.map(() => 0); }
   delete G.cede; suivreVues((b, q) => { (G.soir ||= []).push([b, q]); if (G.soir.length > 600) G.soir.shift(); });
   // Partie commencée avec une ancienne version, ou contenant une épreuve retirée depuis
@@ -375,8 +385,14 @@ export function ouvrirHote(reprendre, copie) {
   if (G.R) { G.R.chrono = null; G.R.son = false; G.R.att = null; const m = morceau(G.R); if (m) jouerExtrait('charger', m); }
   // Reprise d'une partie : on écoute un instant avant de parler, au cas où elle continuerait déjà sur un autre appareil.
   ecoute = reprendre || copie ? Date.now() + 2500 : 0; let annonce = false; setInterval(annoncer, 5000);
+  if (G.auto) pilote = creerPilote({ G: () => G, H, agir, gestes, enLigne, devoiles, suite: () => G.prog[G.ri + 1] ? lancer(G.ri + 1) : terminer() });
   net = creerHote(G.code, { message: recevoir, etat: s => { etatNet = s; if (s.mqtt && !annonce) { annonce = true; setTimeout(() => { annoncer(); if (ecoute) ecoute = Math.min(ecoute, Date.now() + (copie ? 0 : 800)); }, 0); } if (!s.mqtt) annonce = false; document.documentElement.dataset.net = s.peer || s.mqtt ? 'ok' : 'non'; } });
+  if (pilote) ouvrirIci();
   setInterval(battement, 200); setInterval(() => aiguiller(), 1000); document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') { net.reveiller(); annoncer(); } });
+  if (!pilote) ecouterMj();
+  if (G.phase === 'salon') { son.jouer('jingle', { gain: .8 }); patience = Date.now() + 8200; } G.fond = G.phase === 'jeu' ? G.fond : null; maj();
+}
+function ecouterMj() {
   app.addEventListener('click', ev => {
     const carte = ev.target.closest('[data-poser]'); if (carte && G.phase === 'jeu') { const r = carte.getBoundingClientRect(); agir('poser', `${((ev.clientX - r.x) / r.width).toFixed(4)}:${((ev.clientY - r.y) / r.height).toFixed(4)}`); return maj(); }
     const b = ev.target.closest('[data-a],[data-g]'); if (!b || b.disabled) return; son.debloquer();
@@ -387,5 +403,12 @@ export function ouvrirHote(reprendre, copie) {
   app.addEventListener('submit', ev => { ev.preventDefault(); const f = ev.target; if (f.dataset.f === 'eq') { const n = f.n.value.trim(); if (!n) return; f.n.value = ''; const c = Object.keys(COULEURS).find(c => !G.eq.some(e => e.c === c)); const b = buzzerAuHasard(G.eq.map(e => e.b)); G.eq.push({ id: id(), n, c, b, m: mascotteLibre(), s: 0, cid: null }); sonner('buzz-' + b); maj(); } });
   app.addEventListener('input', ev => { if (ev.target.dataset.vol !== undefined) { G.vol = +ev.target.value; son.reglerVolume(G.vol, G.muet); auxTvs({ t: 'vol', v: G.muet ? 0 : G.vol }); sauver(); } if (ev.target.dataset.num) { moteur().act(G.R, H, 'num', `${ev.target.dataset.num}:${ev.target.value}`); sauver(); } });
   addEventListener('keydown', ev => { if (ev.key === 'Escape' && panneau) { panneau = null; maj(); } });
-  if (G.phase === 'salon') { son.jouer('jingle', { gain: .8 }); patience = Date.now() + 8200; } G.fond = G.phase === 'jeu' ? G.fond : null; maj();
+}
+/** Sans maître du jeu : la télé est sur cette page, reliée directement à la partie. */
+function ouvrirIci() {
+  document.addEventListener('sans-photo', pannePhoto);
+  const reseau = net, versIci = m => setTimeout(() => local?.message(m)); let local = null;
+  net = { ...reseau, envoyer(c, m, direct) { if (c === TELE) versIci(JSON.parse(JSON.stringify(m))); else reseau.envoyer(c, m, direct); } };
+  vus[TELE] = Date.now(); roles[TELE] = 'tv'; versTv = true;
+  ouvrirTv(G.code, { cid: TELE, creer: o => { local = o; setTimeout(() => o.etat(true)); return { envoyer: m => setTimeout(() => recevoir(TELE, { ...m })), heureHote: () => Date.now(), enLigne: () => true, silence: () => 0, fermer() {} }; } });
 }

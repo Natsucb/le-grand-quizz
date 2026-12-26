@@ -21,8 +21,8 @@ const sansVoyelles = s => majus(s).replace(/[’'-]/g, ' ').replace(/[AEIOUY]/g,
 const secouer = s => { const a = [...majus(s)]; let m; do m = melange(a); while (m.join('') === a.join('')); return m.join(' '); };
 /** L'image cachée : elle devient nette en 30 secondes. a : le temps déjà écoulé, t : l'heure du départ (rien quand une équipe a la parole), d : la durée. */
 const DEBUT = { flou: 1500 };
-const figer = R => { if (R.flou?.t) R.flou = { a: Math.max(0, ecoule(R.flou, Date.now()) - 400), t: 0, d: R.flou.d }; }; // l'image a bougé un peu pendant que le buzz voyageait : on revient à ce que l'équipe a vu
-const repartir = R => { if (R.flou && !R.flou.t) R.flou.t = Date.now(); };
+export const figer = (R, pile) => { if (R.flou?.t) R.flou = { a: Math.max(0, ecoule(R.flou, Date.now()) - (pile ? 0 : 400)), t: 0, d: R.flou.d }; }; // l'image a bougé un peu pendant que le buzz voyageait : on revient à ce que l'équipe a vu
+export const repartir = R => { if (R.flou && !R.flou.t) R.flou.t = Date.now(); };
 const buzzer = {
   init(R, H, n) {
     const k = R.k;
@@ -385,7 +385,7 @@ const nioui = {
   act(R, H, a) {
     if (a === 'partir' && R.etape === 'pret') { R.etape = 'jeu'; marquerVue('nioui', { q: R.qs[0] }); H.chrono(45); H.fond('musique-reflexion'); }
     if (a === 'autre' && R.etape === 'jeu') { R.c = (R.c + 1) % R.qs.length; marquerVue('nioui', { q: R.qs[R.c] }); }
-    if (a === 'perdu' && R.etape === 'jeu') { const t = 45 - Math.ceil(H.reste() / 1000), p = Math.min(2, Math.floor(t / 15)); H.stop(); H.fond(null); H.sfx('trombone'); R.etape = 'fin'; H.gagne(R.items[R.i], p, `A tenu ${t} secondes`); }
+    if (a === 'perdu' && R.etape === 'jeu') { const t = 45 - Math.ceil(H.reste() / 1000), p = Math.min(2, Math.floor(t / 15)); H.stop(); H.fond(null); H.sfx('trombone'); R.etape = 'fin'; H.gagne(R.items[R.i], p, `A tenu ${t} seconde${t > 1 ? 's' : ''}`); }
     if (a === 'suivant') avancerTour(R, H, nioui.prep);
   },
   msg() {}, temps(R, H) { if (R.etape !== 'jeu') return; H.fond(null); H.sfx('hourra'); R.etape = 'fin'; H.gagne(R.items[R.i], 3, '45 secondes sans faute'); }
@@ -490,7 +490,7 @@ const encheres = {
   scene(R, t, H) {
     const x = R.items[R.i], s = { lab: THEMES[x.th], q: x.q[0].toUpperCase() + x.q.slice(1) };
     if (R.etape === 'annonce') { s.info = 'Combien pouvez-vous en citer en 45 secondes ? Offre secrète !'; if (t) s.in = { k: 'nombre', unite: 'réponses', fait: R.rep[t]?.v }; return s; }
-    if (R.etape === 'offres') { s.puces = H.eq().filter(e => R.rep[e.id]).sort((a, b) => R.rep[b.id].v - R.rep[a.id].v).map(e => [`${e.n} : ${R.rep[e.id].v}`, e.id === R.eq]); s.info = R.eq ? `${H.team(R.eq)?.n} remporte l’enchère` : 'Aucune offre'; }
+    if (R.etape === 'offres') { s.puces = H.eq().filter(e => R.rep[e.id]).sort((a, b) => R.rep[b.id].v - R.rep[a.id].v).map(e => [`${e.n} : ${R.rep[e.id].v}`, e.id === R.eq]); s.info = R.eq ? `L’enchère est pour ${H.team(R.eq)?.n}` : 'Aucune offre'; }
     else { s.tour = R.eq; s.lab = `${H.team(R.eq)?.n}, pari sur ${R.nb}`; s.big = `${encheres.fait(R)} / ${R.nb}`; s.puces = R.ok.map(i => [x.l[i], 1]); }
     if (R.etape === 'fin') s.res = R.res; if (t) s.in = { k: 'attente', t: '' }; return s;
   },

@@ -51,7 +51,7 @@ export function scene(s, role, eq) {
   if (s.lab) o += `<p class="etiq">${pastilleTh(s.th)}<span>${typo(s.lab)}</span>${s.niv ? `<span class="niv" role="img" aria-label="Question ${NIVEAUX[s.niv]}">${[1, 2, 3].map(i => `<i class="${i <= s.niv ? 'on' : ''}"></i>`).join('')}</span>` : ''}</p>`;
   if (s.img?.url) { // cadre : la partie utile de l'image (gauche, haut, largeur, hauteur), puis sa forme (largeur / hauteur)
     const [x, y, l, t, r] = s.img.cadre, p = (a, b) => (100 * a / b).toFixed(2) + '%';
-    o += `<figure class="visuel photo" style="--r:${r}"><div ${s.flou ? `class="flou" ${dataFlou(s.flou)}` : ''}><img src="${h(s.img.url)}" alt="Image à deviner" referrerpolicy="no-referrer" decoding="sync" style="width:${p(1, l)};height:${p(1, t)};left:-${p(x, l)};top:-${p(y, t)}" onerror="if(this.src.includes('upload.wiki')&&this.src.includes('/thumb/'))this.src=this.src.replace('upload.wiki','thumb.wiki');else this.parentNode.classList.add('panne')"></div><figcaption>${h(s.img.cr || '')}</figcaption></figure>`;
+    o += `<figure class="visuel photo" style="--r:${r}"><div ${s.flou ? `class="flou" ${dataFlou(s.flou)}` : ''}><img src="${h(s.img.url)}" alt="Image à deviner" referrerpolicy="no-referrer" decoding="sync" style="width:${p(1, l)};height:${p(1, t)};left:-${p(x, l)};top:-${p(y, t)}" onerror="if(this.src.includes('upload.wiki')&&this.src.includes('/thumb/'))this.src=this.src.replace('upload.wiki','thumb.wiki');else{this.parentNode.classList.add('panne');this.dispatchEvent(new Event('sans-photo',{bubbles:true}))}"></div><figcaption>${h(s.img.cr || '')}</figcaption></figure>`;
   }
   else if (s.img) o += s.img.dr ? `<div class="visuel drapeau"><img src="img/drapeaux/${h(s.img.dr)}.svg" alt="Drapeau à deviner"></div>` : `<div class="visuel pays"><svg viewBox="0 0 300 300" role="img" aria-label="Silhouette de pays à deviner"><path d="${PAYS[s.img.pays]?.[1] || ''}"/></svg></div>`;
   if (s.map) o += mappe(s.map, eq, role);
@@ -65,10 +65,10 @@ export function scene(s, role, eq) {
   if (s.gril) o += `<div class="grille ${role === 'equipe' || role === 'buzzer' ? 'rangs' : ''}">${s.gril.th.map((t, c) => `<div><b><span>${pastilleTh(s.gril.ic?.[c])}${typo(t)}</span></b>${[1, 2, 3, 4].map((p, l) => { const pris = s.gril.pris.includes(`${c}-${l}`); return role === 'mj' ? `<button data-a="case" data-v="${c}-${l}" ${pris ? 'disabled' : ''} class="p${p}" aria-label="${h(t)}, ${p}">${pris ? '' : p}</button>` : role === 'equipe' && s.in?.k === 'case' ? `<button data-j="case" data-s="${c}-${l}" ${pris ? 'disabled' : ''} class="p${p}" aria-label="${h(t)}, ${p}">${pris ? '' : p}</button>` : `<span class="${pris ? 'pris' : 'p' + p}">${pris ? '' : p}</span>`; }).join('')}</div>`).join('')}</div>`;
   if (s.q) o += `<h2 class="question ${s.q.length > 95 ? 'longue' : ''}">${typo(s.q)}</h2>`;
   if (s.ind) o += `<ol class="indices">${s.ind.map((x, i) => `<li class="${i === s.ind.length - 1 ? 'neuf' : ''}">${h(x)}</li>`).join('')}</ol>`;
-  if (s.ch && role !== 'equipe') o += `<div class="tuiles n${s.ch.length}">${s.ch.map((c, i) => `<div class="tuile t${i} ${s.vus <= i ? 'attend' : ''} ${s.bon != null ? (i === s.bon || s.bon === 'tous' ? 'bon' : 'terne') : ''}">${s.rang == null ? `<b>${LET[i]}</b>` : s.rang ? `<b>${i + 1}</b>` : ''}<span>${typo(c)}</span></div>`).join('')}</div>`;
+  if (s.ch && role !== 'equipe') o += `<div class="tuiles n${s.ch.length}">${s.ch.map((c, i) => `<div class="tuile t${i} ${s.vus <= i ? 'attend' : ''} ${s.pris === i ? 'pris' : ''} ${s.bon != null ? (i === s.bon || s.bon === 'tous' ? 'bon' : 'terne') : ''}">${s.rang == null ? `<b>${LET[i]}</b>` : s.rang ? `<b>${i + 1}</b>` : ''}<span>${typo(c)}</span></div>`).join('')}</div>`;
   if (s.liste) o += `<ol class="ordre-l">${s.liste.map(x => `<li>${h(x)}</li>`).join('')}</ol>`;
   if (s.puces) o += `<div class="puces ${s.gros ? 'gros' : ''}">${s.puces.map(x => `<span class="${x[1] ? 'on' : ''}">${h(x[0])}</span>`).join('')}</div>`;
-  if (s.rep && !(s.ch && role !== 'equipe')) o += `<div class="reponse"><small>Réponse</small><strong>${typo(s.rep)}</strong></div>`;
+  if (s.rep && !(s.ch && role !== 'equipe')) o += `<div class="reponse"><small>Réponse</small><strong style="--m:${Math.max(...String(s.rep).split(/[\s-]+/).map(x => x.length), 5)}">${typo(s.rep)}</strong></div>`;
   if (s.note) o += `<p class="note">${typo(s.note)}</p>`;
   if (s.info && !s.big) o += `<p class="info">${h(s.info)}</p>`;
   return o;
@@ -89,12 +89,13 @@ function mappe(m, eq = [], role) {
   return `<figure class="visuel photo mappe" style="--r:${r.toFixed(3)}"><div ${role === 'mj' && !m.but ? 'data-poser' : ''}><img src="img/cartes/${m.c}.svg" alt="${CARTES[m.c].nom}" style="width:${100 * z}%;height:${100 * z}%;left:${-100 * x0 * z}%;top:${-100 * y0 * z}%">${m.pts.map((p, i) => { const e = eq.find(q => q.id === p.id); return e ? `<i class="pin ${t ? 'tombe' : ''}" style="${teinte(e.c)};${pose(p.x, p.y)};--t:${(m.pts.length - i) * 160 - t}ms"></i>` : ''; }).join('')}${m.but ? `<i class="but ${t ? 'tombe' : ''}" style="${pose(...m.but)};--t:${m.pts.length * 160 + 500 - t}ms"></i>` : ''}</div></figure>`;
 }
 export const badgeMode = m => `<span class="mode">${ico(m[0])}${m[1]}</span>`;
-const PAROLE = { ecrit: ['tel', 'En silence, on écrit'], point: ['lieu', 'Placez votre point, en silence'], buzz: ['buzz', 'On buzze avant de parler'], mj: ['mj', 'La parole est au maître du jeu'], att: ['eye', 'Et la bonne réponse est…'] };
+const PAROLE = { ecrit: ['tel', 'En silence, on écrit'], point: ['lieu', 'Placez votre point, en silence'], buzz: ['buzz', 'On buzze avant de parler'], mj: ['mj', 'La parole est au maître du jeu'], att: ['eye', 'Et la bonne réponse est…'], lire: ['eye', 'Lisez bien, on ne répond pas encore'] };
 /** Bandeau « qui a la parole ? » ; moi : l'équipe qui regarde (rien pour la TV). */
 export function bandeauParole(p, eq, moi) {
   if (!p) return ''; const e = p.id && eq.find(x => x.id === p.id); if (p.id && !e) return '';
   if (p.k === 'carton') return `<p class="parole carton" role="status">${ico('chut')}<span>Carton pour ${e.id === moi ? 'vous' : h(e.n)} : −1 point</span></p>`;
-  if (p.k === 'eq') return e.id === moi ? `<p class="parole toi">${ico('mega')}<span>Vous avez la parole</span></p>` : `<p class="parole">${ico('chut')}<span>Silence, la parole est ${h(aEq(e.n))}</span></p>`;
+  if (p.k === 'tape') return e.id === moi ? `<p class="parole toi">${ico('tel')}<span>À vous, sur votre téléphone</span></p>` : `<p class="parole">${ico('tel')}<span>Au tour ${h(deEq(e.n))}, sur le téléphone</span></p>`;
+  if (p.k === 'eq') return e.id === moi ? `<p class="parole toi">${ico('mega')}<span>Vous avez la parole</span></p>` : `<p class="parole">${ico('chut')}<span>${p.j ? `La parole est ${h(aEq(e.n))}. ${h(p.j)}` : `Silence, la parole est ${h(aEq(e.n))}`}</span></p>`;
   return `<p class="parole">${ico(PAROLE[p.k][0])}<span>${PAROLE[p.k][1]}</span></p>`;
 }
 export const resultats = (res, eq) => !res || !res.length ? '' : `<ul class="res">${res.map(r => { const e = eq.find(x => x.id === r.id); return e ? `<li style="${teinte(e.c)}"><b>${h(e.n)}</b><span>${h(r.txt)}</span><em class="${r.p > 0 ? 'plus' : r.p < 0 ? 'moins' : ''}">${pts(r.p)}</em></li>` : ''; }).join('')}</ul>`;

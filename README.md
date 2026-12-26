@@ -1,6 +1,6 @@
 # Le grand Quizz
 
-Un jeu télé à la maison : un maître du jeu, des équipes, 42 épreuves, un buzzer sur chaque téléphone, un jingle par épreuve.
+Un jeu télé à la maison : avec ou sans maître du jeu, des équipes, 42 épreuves, un buzzer sur chaque téléphone, un jingle par épreuve.
 On joue tous dans la même pièce ; le site sert de support.
 
 **Jouer : https://natsucb.github.io/le-grand-quizz/**
@@ -17,6 +17,22 @@ On joue tous dans la même pièce ; le site sert de support.
 Les points se corrigent à tout moment avec les boutons − et + sous chaque équipe.
 
 Sans TV, pour les drapeaux, silhouettes, emojis, lettres et la grille de thèmes, le bouton « Montrer à tous » passe l'image en plein écran, sans la réponse : tournez l'iPad vers les joueurs.
+
+### Jouer sans maître du jeu
+
+Il faut un écran que tout le monde voit (ordinateur relié à la télé, ou tablette) et au moins deux téléphones. Tout le monde joue.
+
+1. Sur la télé, ouvrez le site, touchez « Jouer sans maître du jeu », puis « Cet écran est la télé ».
+2. Chaque équipe scanne le QR code. Le premier téléphone inscrit choisit la formule, le niveau et le rythme, puis lance la partie.
+3. La télé affiche les règles, les questions, les réponses et les anecdotes, et passe à la suite toute seule. On va plus vite en touchant « On passe à la suite » sur tous les téléphones.
+
+Il y a trois façons de répondre, rappelées au début de chaque épreuve :
+
+- **toucher sa réponse** sur le téléphone, quand il y a des propositions ;
+- **buzzer puis écrire** quelques lettres et choisir dans les suggestions (blind tests, photos, emojis, répliques). Les petites fautes de frappe sont acceptées ;
+- **répondre à voix haute** : le téléphone d'une autre équipe affiche la bonne réponse et deux boutons, « Juste » et « Faux ».
+
+Les équipes choisissent elles-mêmes leurs thèmes. « Pause » est sur chaque téléphone et sur la télé. Si la page de la télé se recharge, touchez « Reprendre la partie ». Le Petit Bac reste réservé aux parties avec un maître du jeu, car quelqu'un doit vérifier les copies.
 
 ### Les familles d'épreuves
 
