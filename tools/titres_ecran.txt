@@ -913,3 +913,122 @@ Disney|Les Cheetah Girls|Strut|The Cheetah Girls|Strut The Cheetah Girls|1762534
 Disney|Zombies|Someday|Milo Manheim et Meg Donnelly|Someday Milo Manheim et Meg Donnelly|460292052
 Disney|Zombies|BAMM|Milo Manheim|BAMM Milo Manheim|460292062
 Disney|Starstruck|Starstruck|Christopher Wilde|Starstruck Christopher Wilde|6575923
+Série|La Chronique des Bridgerton|Main Title|Kris Bowers|Bridgerton Main Title Kris Bowers|2834510072
+Série|Le Jeu de la dame|Main Title|Carlos Rafael Rivera|Main Title Carlos Rafael Rivera|1110338182
+Série|Loki|TVA|Natalie Holt|TVA Natalie Holt|1418010032
+Série|Andor|Main Title|Nicholas Britell|Andor (Main Title Theme) - Episode 1 Nicholas Britell|1972520247
+Série|Ted Lasso|Ted Lasso Theme|Marcus Mumford|Ted Lasso Theme Marcus Mumford|1124438322
+Série|Only Murders in the Building|Main Title|Siddhartha Khosla|Main Title Siddhartha Khosla|1470227982
+Série|Yellowstone|Yellowstone Theme|Brian Tyler|Yellowstone Theme Brian Tyler|537878752
+Série|Daredevil|Main Title|John Paesano|Main Title John Paesano|105863724
+Série|Moon Knight|Moon Knight|Hesham Nazih|Moon Knight Hesham Nazih|1728976967
+Série|Stargate SG-1|Main Title|David Arnold et Joel Goldsmith|Stargate SG-1: Main Title David Arnold, arr. Joel Goldsmith|7696696
+Série|Le Seigneur des anneaux : Les Anneaux de pouvoir|Main Title|Howard Shore|The Lord of the Rings: The Rings of Power Main Title Howard Shore|1937372717
+Série|NCIS : Enquêtes spéciales|NCIS Theme|Numeriklab|Ncis Theme Numeriklab|96012252
+Série|Shōgun|Main Title|Atticus Ross, Leopold Ross et Nick Chuba|Main Title (Shōgun) Atticus Ross|2664910302
+Série|Alerte Cobra|Alarm für Cobra 11|Reinhard Scheuregger|Alarm Für Cobra 11 Reinhard Scheuregger|62259365
+Série|Skins|Skins Theme|Segal|Skins Theme (Series 1) Segal|3855485701
+Série|Obi-Wan Kenobi|Obi-Wan|John Williams|Obi-Wan John Williams|1800674907
+Série|Xena, la guerrière|Main Title|Joseph LoDuca|Main Title Joseph LoDuca|118995676
+Série|Buffy contre les vampires|Main Theme|Nerf Herder|Buffy The Vampire Slayer - Main Theme Geek Music|509476412
+Série|The Office|Main Theme|The Office Band|The Office (Main Theme) The Office Band|11967189
+Série|Heartstopper|Why Am I Like This?|Orla Gartland|Why Am I Like This? Orla Gartland|661361312
+Série|Teen Wolf|Main Title|Dino Meneghin|Teen Wolf Main Title Dino Meneghin|405753232
+Série|Silo|Main Title|Atli Örvarsson|SILO Main Title Atli Örvarsson|2244054137
+Série|Foundation|Main Title|Bear McCreary|Foundation Main Title Bear McCreary|1490893482
+Série|Outer Banks|Left Hand Free|alt-J|Left Hand Free alt-J|84908463
+Série|Black Sails|Main Title|Bear McCreary|Black Sails Main Title Bear McCreary|1869679287
+Série|Le Livre de Boba Fett|The Book of Boba Fett|Ludwig Göransson|The Book of Boba Fett Ludwig Göransson|1627218842
+Film|Highlander|Princes of the Universe|Queen|Princes Of The Universe Queen|4091934451
+Film|The Social Network|Hand Covers Bruise|Trent Reznor et Atticus Ross|Hand Covers Bruise Trent Reznor and Atticus Ross|57428311
+Film|John Wick 2|John Wick Mode|Le Castle Vania|John Wick Mode Le Castle Vania|141822813
+Film|Whiplash|Caravan|John Wasson|Caravan John Wasson|1398706592
+Film|Django Unchained|Django|Luis Bacalov et Rocky Roberts|Django Luis Bacalov|62953943
+Film|The Grand Budapest Hotel|Mr. Moustafa|Alexandre Desplat|Mr. Moustafa Alexandre Desplat|74929085
+Film|Call Me by Your Name|Mystery of Love|Sufjan Stevens|Mystery of Love (From the Original Motion Picture “Call Me by Your Name”) Sufjan Stevens|436679922
+Film|Challengers|Challengers: Match Point|Trent Reznor et Atticus Ross|Challengers: Match Point Trent Reznor and Atticus Ross|2747554981
+Film|Le Comte de Monte-Cristo (2024)|Le trésor|Jérôme Rebotier|Le trésor Jérôme Rebotier|2840514432
+Film|Wonka|A Hatful of Dreams|Timothée Chalamet|A Hatful of Dreams Timothée Chalamet|2563710302
+Film|Le Monde de Narnia|The Wardrobe|Harry Gregson-Williams|The Wardrobe Harry Gregson-Williams|11233262
+Film|Mad Max: Fury Road|Brothers in Arms|Junkie XL|Brothers In Arms Junkie XL|647841602
+Film|Avengers: Endgame|Portals|Alan Silvestri|Portals Alan Silvestri|669424052
+Film|Man of Steel|Flight|Hans Zimmer|Flight Hans Zimmer|647343082
+Film|Batman v Superman : L'Aube de la justice|Is She with You? (thème de Wonder Woman)|Hans Zimmer et Junkie XL|Is She With You? Hans Zimmer|647300792
+Film|Rocketman|Your Song|Taron Egerton|Your Song Taron Egerton|682049682
+Film|Once|Falling Slowly|Glen Hansard et Markéta Irglová|Falling Slowly Glen Hansard|15439785
+Film|Mamma Mia ! Here We Go Again|When I Kissed the Teacher|Lily James|When I Kissed The Teacher Lily James|526033142
+Film|Jumanji|Jumanji|James Horner|"Jumanji" James Horner|13236982
+Film|Le Labyrinthe de Pan|Pan's Labyrinth Lullaby|Javier Navarrete|Pan's Labyrinth Lullaby Javier Navarrete|1103774762
+Film|L'Amour ouf|L'Amour ouf (ouverture)|Jon Brion|L'Amour Ouf - Opening Jon Brion|3199460851
+Film|Nos étoiles contraires|Boom Clap|Charli xcx|Boom Clap Charli xcx|79590714
+Film|Nos étoiles contraires|All of the Stars|Ed Sheeran|All of the Stars Ed Sheeran|2833935152
+Film|Divergente|Beating Heart|Ellie Goulding|Beating Heart Ellie Goulding|75655545
+Film|Cruella|Call Me Cruella|Florence + The Machine|Call me Cruella Florence + The Machine|1377693882
+Film|Creed|If I Fight, You Fight|Ludwig Göransson|If I Fight, You Fight Ludwig Göransson|647292552
+Film|Elvis|Vegas|Doja Cat|Vegas (From the Original Motion Picture Soundtrack ELVIS) Doja Cat|1738347617
+Film|Twisters|Ain't No Love in Oklahoma|Luke Combs|Ain't No Love In Oklahoma (From Twisters: The Album) Luke Combs|2786135332
+Film|Deadpool|Deadpool Rap|Teamheadkick|Deadpool Rap TEAMHEADKICK|926317852
+Film|Sonic, le film|Speed Me Up|Wiz Khalifa, Ty Dolla $ign, Lil Yachty et Sueco|Speed Me Up (From "Sonic the Hedgehog") Wiz Khalifa|857805622
+Film|Ant-Man|Theme from Ant-Man|Christophe Beck|Theme from Ant-Man Christophe Beck|103481660
+Film|Venom|Venom|Eminem|Venom Eminem|548348732
+Film|Black Panther: Wakanda Forever|Lift Me Up|Rihanna|Lift Me Up Rihanna|1988270837
+Film|Dune : Deuxième partie|A Time of Quiet Between the Storms|Hans Zimmer|A Time of Quiet Between the Storms Hans Zimmer|2670920782
+Film|Thor : Ragnarok|Thor: Ragnarok|Mark Mothersbaugh|Thor: Ragnarok Mark Mothersbaugh|417366692
+Film|Gravity|Gravity|Steven Price|Gravity Steven Price|647272712
+Film|Godzilla|Main Title|Akira Ifukube|Main Title Akira Ifukube|1277912602
+Film|Anatomie d'une chute|P.I.M.P.|Bacao Rhythm & Steel Band|PIMP Bacao Rhythm & Steel Band|710629652
+Film|Dunkerque|Supermarine|Hans Zimmer|Supermarine Hans Zimmer|647839362
+Film|Aladdin (2019)|Speechless|Naomi Scott|Speechless (Full) Naomi Scott|682608642
+Dessin animé|Miraculous, les aventures de Ladybug et Chat Noir|Miraculous|Lou|Miraculous Lou|769254312
+Dessin animé|Pat' Patrouille|Générique|Pups Superstars|Pat' Patrouille Générique (From "Paw Patrol") [French Version] Pups Superstars|727411222
+Dessin animé|Bluey|Bluey Theme Tune|Bluey|Bluey Theme Tune (Instrument Parade) Bluey|1136190992
+Dessin animé|Steven Universe|We Are the Crystal Gems|Steven Universe|We Are The Crystal Gems (feat. Zach Callison, Estelle, Deedee Magno Hall, Michaela Dietz & Tom Scharpling) Steven Universe|951106322
+Dessin animé|Le Chat potté 2 : La Dernière Quête|Fearless Hero|Antonio Banderas|Fearless Hero Antonio Banderas|2044483077
+Dessin animé|Spider-Man: Across the Spider-Verse|Spider-Man 2099 (Miguel O'Hara)|Daniel Pemberton|Spider-Man 2099 (Miguel O'Hara) Daniel Pemberton|2306335005
+Dessin animé|Spider-Man: Across the Spider-Verse|Annihilate|Metro Boomin, Swae Lee, Lil Wayne et Offset|Annihilate Metro Boomin|2309928745
+Dessin animé|Tous en scène 2|Your Song Saved My Life|U2|Your Song Saved My Life U2|1584913362
+Dessin animé|Les Bad Guys|Good Tonight|Anthony Ramos|Good Tonight Daniel Pemberton|1682859147
+Dessin animé|KPop Demon Hunters|Soda Pop|Saja Boys|Soda Pop Saja Boys|3412534561
+Dessin animé|KPop Demon Hunters|Your Idol|Saja Boys|Your Idol Saja Boys|3412534611
+Dessin animé|KPop Demon Hunters|How It's Done|HUNTR/X|How It’s Done HUNTR/X|3412534551
+Dessin animé|Hazbin Hotel|Hell's Greatest Dad|Hazbin Hotel|Hell’s Greatest Dad Sarah Stiles|4144402162
+Dessin animé|Trolls 3|Better Place|*NSYNC|Better Place (From TROLLS Band Together) *NSYNC|2470902971
+Disney|Encanto|We Don't Talk About Bruno|Carolina Gaitán, Mauro Castillo et Adassa|We Don't Talk About Bruno Carolina Gaitán - La Gaita|1550821762
+Disney|Cars 2|You Might Think|Weezer|You Might Think Weezer|12206983
+Disney|Soul|It's All Right|Jon Batiste|It's All Right Jon Batiste|1173679732
+Disney|Vice-versa|Bundle of Joy|Michael Giacchino|Bundle of Joy Michael Giacchino|101112858
+Disney|Vice-versa 2|Outside Intro|Andrea Datzman|Outside Intro Andrea Datzman|2841116822
+Disney|Alerte rouge|Nobody Like U|4*TOWN|Nobody Like U 4*TOWN (From Disney and Pixar’s Turning Red)|1675161847
+Disney|Les Nouveaux Héros|Immortals|Fall Out Boy|Immortals Fall Out Boy|87964283
+Disney|Planes|Nothing Can Stop Me Now|Mark Holman|Nothing Can Stop Me Now Mark Holman|69243227
+Disney|Descendants : L'Ascension de Red|Life Is Sweeter|Descendants 4|Life Is Sweeter Descendants – Cast|2878183842
+Jeu vidéo|Astro Bot|I Am Astro Bot|Kenneth C M Young|I Am Astro Bot Kenneth C M Young|3014355731
+Jeu vidéo|The Last of Us Part II|The Last of Us Part II|Gustavo Santaolalla|The Last of Us Part II Gustavo Santaolalla|988981112
+Jeu vidéo|It Takes Two|Dance Maker|Gustaf Grefberg|Dance Maker Gustaf Grefberg|2217441567
+Jeu vidéo|Celeste|Resurrections|Lena Raine|Resurrections Lena Raine|1177977552
+Jeu vidéo|Apex Legends|Main Theme|Stephen Barton|Apex Legends: Main Theme Stephen Barton|633998652
+Jeu vidéo|NieR: Automata|Weight of the World|Keiichi Okabe et J'Nique Nicole|Weight of the World English Version - J’Nique Nicole Keiichi Okabe|2192597917
+Jeu vidéo|Death Stranding|Don't Be So Serious|Low Roar|Don't Be So Serious Low Roar|862981962
+Jeu vidéo|Payday 2|Razormind|Simon Viklund|Razormind Simon Viklund|651621142
+Jeu vidéo|Hollow Knight|Hornet|Christopher Larkin|Hornet Christopher Larkin|3495446601
+Jeu vidéo|Assassin's Creed Valhalla|Main Theme|Sarah Schachner, Jesper Kyd et Einar Selvik|Assassin's Creed Valhalla Main Theme (feat. Einar Selvik) Sarah Schachner|1111648072
+Jeu vidéo|Call of Duty: Black Ops II|Adrenaline|Jack Wall|Adrenaline Jack Wall|1159443672
+Jeu vidéo|The Legend of Zelda: Tears of the Kingdom|Main Theme|VGR|Tears of the Kingdom Main Theme Vgr|4172420542
+Anime|Chainsaw Man : l'arc de Reze|JANE DOE|Kenshi Yonezu et Hikaru Utada|JANE DOE Kenshi Yonezu|3557642081
+Anime|Jujutsu Kaisen|VIVID VICE|Who-ya Extended|VIVID VICE Who-ya Extended|1186939392
+Anime|Spy × Family|Kura Kura|Ado|Kura Kura Ado|2474193531
+Anime|Bleach: Thousand-Year Blood War|Scar|Tatsuya Kitani|Scar Tatsuya Kitani|1946620477
+Anime|Frieren|Anytime Anywhere|milet|Anytime Anywhere milet|2464165695
+Anime|Tokyo Revengers|White Noise|Official HIGE DANdism|White Noise OFFICIAL HIGE DANDISM|2073424367
+Anime|My Hero Academia|The Day|Porno Graffitti|The Day Porno Graffitti|543429922
+Anime|Kaiju N° 8|Nobody|OneRepublic|Nobody OneRepublic|2738170781
+Anime|Gachiakuta|HUGs|Paledusk|HUGs Paledusk|3434329711
+Anime|Beastars|Wild Side|ALI|Wild Side ALI|1024948992
+Anime|Beastars|Kaibutsu (Monster)|YOASOBI|怪物 YOASOBI|1171495792
+Anime|Haikyū !!|PHOENIX|BURNOUT SYNDROMES|PHOENIX BURNOUT SYNDROMES|1400300352
+Anime|Dragon Ball Daima|Jaka Jaan|Zedd et C&K|Jaka Jaan Zedd|3115664661
+Anime|Blue Lock|Judgement|ASH DA HERO|Judgement ASH DA HERO|3039780301
+Anime|Fate/stay night|Brave Shine|Aimer|Brave Shine Aimer|976211572
+Anime|Death Parade|Flyers|BRADIO|Flyers BRADIO|3440788731
+Anime|Overlord|Clattanoia|OxT|Clattanoia OxT|2403083575
+Anime|Re:Zero|Redo|Konomi Suzuki|redo Konomi Suzuki|2358580505
