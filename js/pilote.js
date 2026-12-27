@@ -229,6 +229,7 @@ export const REGLES = Object.fromEntries(Object.entries({
   flou: ['Une image très floue devient nette petit à petit. Au début elle vaut 5 points, et elle en perd un toutes les trois ou quatre secondes.', BUZ, 'Quand une équipe buzze, l’image se fige. ' + AUTRES],
   lieu: ['Un lieu s’affiche. Placez-le sur la carte de votre téléphone, toutes les équipes en même temps.', 'La carte grossit quand vous la touchez, et vous pouvez corriger votre point avant de valider.', 'La plus proche gagne 3 points, la deuxième 1 point. Pile dessus, c’est 5 points.'],
   serieux: ['Une histoire vraie, mais difficile à croire, avec quatre réponses possibles.', 'Discutez, puis touchez votre réponse sur le téléphone. Elle rapporte 2 points.', T],
+  prix: ['Un objet s’affiche. À vous de deviner son prix en euros.', 'Tapez votre prix sur votre téléphone sans le dire tout haut. Vous avez 40 secondes.', 'L’équipe la plus proche gagne la manche et 3 points. À 1 % près, c’est 5 points.'],
   nombre: ['La réponse est un nombre. Tapez votre estimation sur le téléphone, sans la dire tout haut.', 'La plus proche gagne 3 points, la deuxième 1 point. Le nombre exact rapporte 5 points.'],
   indices: ['Cinq indices arrivent l’un après l’autre. Avec un seul indice, la réponse vaut 5 points, puis elle perd 1 point à chaque nouvel indice.', BUZ, 'Vous n’avez qu’un essai par énigme.'],
   emoji: ['Des emojis représentent un film, une série, une chanson, un livre ou une expression.', BUZ, 'Une bonne réponse rapporte 2 points. ' + AUTRES],

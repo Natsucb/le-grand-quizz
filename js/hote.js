@@ -138,6 +138,7 @@ function tele(R, s) {
   else if (s.map) { t.map = fini ? s.map : { c: s.map.c, pts: [] }; t.lab = s.lab; }
   else if (s.img || s.emo || s.mot) { Object.assign(t, { img: s.img, emo: s.emo, mot: s.mot, pre: s.pre }); if (!s.tour) t.lab = s.lab; }
   else if (!t.dit && !t.lab && !t.big && !t.gril && !t.info && !t.disque) t.dit = fini ? 'Écoutez la réponse' : 'Écoutez bien le maître du jeu';
+  if (R.k === 'prix' && fini) Object.assign(t, { rep: s.rep, vrai: 1 }); // le vrai prix tombe sur la télé, à côté de ce que chaque équipe a tapé
   if (s.recap) t.recap = s.recap;
   if (s.fatal) return { fatal: s.fatal, dit: s.dit, res: s.res, tour: s.tour, recap: s.recap };
   if (R.face && s.face.grand) return { face: s.face, dit: s.dit, res: s.res };

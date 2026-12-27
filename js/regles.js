@@ -25,6 +25,7 @@ const R = {
   flou: { r: [['flou', 'Une image floue devient nette'], BUZZ, ['timer', 'Plus vous êtes rapides, plus ça rapporte']], p: [['+5', 'tout de suite'], ['+1', 'à la fin']] },
   lieu: { r: [['lieu', 'Un lieu s’affiche'], ['tel', 'Placez-le sur la carte de votre téléphone'], ['trophy', 'La plus proche gagne']], p: [['+5', 'pile dessus'], ['+3', 'la plus proche'], ['+1', 'la deuxième']] },
   serieux: { r: [['serieux', 'Une histoire vraie, quatre réponses'], DITES, RATE], s: { 1: TOUCHEZ }, p: REPRIS },
+  prix: { r: [['prix', 'Un objet s’affiche'], ['tel', 'Tapez son prix en euros, en secret'], ['trophy', 'La plus proche gagne la manche']], p: [['+3', 'la plus proche'], ['+5', 'à 1 % près']] },
   nombre: { r: [['nombre', 'La réponse est un nombre'], ['tel', 'Tapez votre estimation, en secret'], ['trophy', 'La plus proche gagne']], p: [['+5', 'le nombre exact'], ['+3', 'la plus proche'], ['+1', 'la deuxième']] },
   indices: { r: [['indices', 'Cinq indices, du plus dur au plus facile'], BUZZ, ['no', 'Un seul essai par énigme']], p: [['+5', 'au premier indice'], ['−1', 'à chaque nouvel indice']] },
   emoji: { r: [['emoji', 'Des emojis cachent un titre'], BUZZ, PAROLE], s: { 2: ECRIT }, p: BON },

@@ -1,6 +1,6 @@
 # Le grand Quizz
 
-Un jeu télé à la maison : avec ou sans maître du jeu, des équipes, 50 épreuves, un buzzer sur chaque téléphone, un jingle par épreuve.
+Un jeu télé à la maison : avec ou sans maître du jeu, des équipes, 51 épreuves, un buzzer sur chaque téléphone, un jingle par épreuve.
 On joue tous dans la même pièce ; le site sert de support.
 
 **Jouer : https://natsucb.github.io/le-grand-quizz/**
@@ -52,9 +52,10 @@ Les équipes choisissent elles-mêmes leurs thèmes. « Pause » est sur chaque 
 - **Le Duel** : deux équipes envoient chacune un joueur, et une roulette tire l'épreuve au sort (blind test, emojis, image floue, anagramme…). Trois manches au maximum : le premier qui en gagne deux rapporte 4 points, une égalité 2 points chacun. Toutes les équipes passent autant de fois. Avec un nombre impair d'équipes, chacune joue deux duels.
 - **Un duel quand vous voulez** : entre deux épreuves, chaque équipe a un bouton « Duel » sur son téléphone principal. Elle choisit une équipe (et la personne, si plusieurs prénoms sont inscrits), un jeu, et une seule question décide. Si elle gagne, elle vole 3 points à l'autre ; sinon rien ne bouge. Un duel par équipe toutes les 30 minutes. Le maître du jeu peut l'annuler, ou couper les duels dans Réglages.
 - **Quelle marque ?** : un logo vu de tout près, qui recule petit à petit. 5 points au début, 1 à la fin. Quand le logo contient le nom de la marque, il est effacé jusqu'à la réponse. Il faut une TV.
+- **C'est combien ?** : un objet s'affiche sur la TV, chaque équipe tape son prix en euros sur son téléphone, en secret. Le vrai prix tombe, et la plus proche gagne la manche (3 points, ou 5 à 1 % près). Il faut une TV.
 - **Au buzzer** : blind tests, répliques, emojis, etc.
 - **Un point sur la carte** : dans Où est-ce ?, chaque équipe place un lieu sur la carte de son téléphone. La plus proche gagne.
-- **Réponse écrite** (facultatif) : Au Pif, Petit Bac, et l'offre secrète de Qui dit mieux ? sont les seules épreuves où l'on écrit sur le téléphone.
+- **Réponse écrite** (facultatif) : Au Pif, C'est combien ?, Petit Bac, et l'offre secrète de Qui dit mieux ? sont les seules épreuves où l'on écrit sur le téléphone.
 
 Une ligne « À faire » indique au maître du jeu quoi lire et quoi attendre à chaque étape. Le bouton « Comment jouer » résume tout.
 

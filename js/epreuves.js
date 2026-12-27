@@ -265,6 +265,38 @@ const saisie = {
   temps(R, H) { saisie.act(R, H, 'reveler'); }
 };
 
+/* ---------- C'est combien ? ---------- */
+/** Un prix comme on le dit : 2,55 €, 1 599 €, 8,6 millions d'euros. */
+export const euros = n => n >= 1e6 ? `${(n / 1e6).toLocaleString('fr-FR', { maximumFractionDigits: n < 1e7 ? 2 : 1 })} million${n >= 2e6 ? 's' : ''} d’euros` : `${n.toLocaleString('fr-FR', { minimumFractionDigits: Number.isInteger(n) ? 0 : 2, maximumFractionDigits: 2 })} €`;
+const PRES = .01; // à 1 % du vrai prix, c'est pile
+const prix = { ...saisie,
+  init(R, H, n) { R.items = H.tirer(R.k, n).map(prix.fiche); prix.prep(R, H); },
+  fiche: x => ({ src: x.q, q: x.q, rep: x.q, n: x.n, anec: x.anec, img: { url: x.img, cadre: x.cadre, cr: x.cr } }),
+  prep(R, H) { R.rep = {}; R.res = []; R.etape = 'ouvert'; H.chrono(40); H.fond('musique-reflexion'); },
+  scene(R, t) {
+    const x = R.items[R.i], rev = R.etape === 'reveal', s = { th: 'argent', lab: x.q, img: { ...x.img, cr: rev ? x.img.cr : '' }, pre: R.items[R.i + 1]?.img.url };
+    if (rev) { s.rep = euros(x.n); s.vrai = 1; s.res = R.res; }
+    if (t) s.in = rev ? { k: 'attente', t: '' } : { k: 'nombre', prix: 1, unite: '€', fait: R.rep[t]?.v };
+    return s;
+  },
+  mj: (R, H) => ({ ...saisie.mj(R, H), sec: h(euros(R.items[R.i].n)) }),
+  act(R, H, a, v) {
+    const x = R.items[R.i];
+    if (a === 'num') { const [id, n] = v.split(':'); if (n !== '' && +n >= 0) R.rep[id] = { v: +n }; else delete R.rep[id]; }
+    if (a === 'reveler' && R.etape === 'ouvert') {
+      H.stop(); H.fond(null); R.etape = 'reveal'; H.sfx('revele');
+      const l = Object.entries(R.rep).map(([id, r]) => ({ id, v: r.v, e: Math.abs(r.v - x.n) })).sort((p, q) => p.e - q.e);
+      l.forEach(p => { const pile = p.e <= x.n * PRES; H.gagne(p.id, p.e > l[0].e ? 0 : pile ? 5 : 3, `${euros(p.v)}${pile ? ', pile !' : ''}`); });
+    }
+    if (a === 'suivant') avancer(R, H, prix.prep);
+  },
+  msg(R, H, t, m) {
+    if (R.etape !== 'ouvert' || R.rep[t] || m.k !== 'nombre' || !Number.isFinite(m.v) || m.v < 0 || m.v > 1e12) return;
+    R.rep[t] = { v: Math.round(m.v * 100) / 100 }; H.sfx('tap'); if (toutes(R, H)) prix.act(R, H, 'reveler');
+  },
+  temps(R, H) { prix.act(R, H, 'reveler'); }
+};
+
 /* ---------- Un point sur la carte ---------- */
 const COIN = { monde: 'Quelque part dans le monde', europe: 'Quelque part en Europe', france: 'Quelque part en France' };
 const globe = {
@@ -796,6 +828,7 @@ export function courante(R) {
   const m = EPREUVES[R.k].m, t = R.etape, b = m === oral && oral.q(R).b || banqueDe(R), x = R.items[R.i], o = (id, q, r, ba = b) => id ? { b: ba, id, q, r: r && r !== q ? r : '' } : null, deux = l => l ? o(l[0], l[0], l[1]) : null;
   if (m === buzzer) return o(x.src, x.m ? x.m.o ? `${x.m.o} : ${x.m.w} — ${x.m.a}` : x.rep : x.src.replace(/;/g, ', '), x.m ? '' : x.rep);
   if (m === globe) return o(x.src, x.q);
+  if (m === prix) return o(x.src, x.src, euros(x.n));
   if (m === saisie) return o(x.q, x.q, `${x.n} ${x.unite || ''}`.trim());
   if (m === oral) { const y = oral.q(R); return t === 'mise' ? null : o(y.src, y.img || y.l ? `${y.q} (${y.img ? y.src : y.l.join(', ')})` : y.q, y.img || y.l ? '' : y.ch[y.bon]); }
   if (m === themes) { const y = themes.q(R); return y && (t === 'question' || t === 'jeu') ? R.k === 'juke' ? o(y.q, `${y.w} — ${y.a}`) : o(y.q, y.q, y.r, y.b) : null; }
@@ -823,14 +856,14 @@ export function remplacer(R, H) {
     if (t === 'question') H.stop(); if (R.k === 'juke') { H.extrait('stop'); R.son = false; }
     R.qs[R.c] = y; themes.noter(R); if (R.k === 'juke') H.extrait('charger', y); return true;
   }
-  H.stop(); if (m === saisie || m === globe) H.fond(null);
+  H.stop(); if (m === saisie || m === globe || m === prix) H.fond(null);
   if (m === grille) { grille.prep(R); return true; } // la case est brûlée, l'équipe en choisit une autre
   if (m === echelle) { echelle.prep(R, H); return true; }
   if (R.k === 'duel') { const [x] = R.items.splice(R.i, 1); if (!R.items[R.i]) H.fin(); else { if (x.neuf) R.items[R.i].neuf = true; buzzer.prep(R, H); } return true; }
   const y = autre(); if (!y) return false;
   if (m === buzzer) { if (R.items[R.i].m) H.extrait('stop'); R.items[R.i] = buzzer.fiche(R.k, y); }
   else if (m === oral) R.qs[R.i % R.qs.length] = oral.fiche(R.k, y);
-  else R.items[R.i] = m === saisie || m === globe ? m.fiche(y) : y;
+  else R.items[R.i] = m === saisie || m === globe || m === prix ? m.fiche(y) : y;
   m.prep(R, H); return true;
 }
 /* ---------- Une seule voix à la fois ---------- */
@@ -873,6 +906,7 @@ function consigneMj(R, H) {
   if (m === nioui) return t === 'pret' ? `${n} choisit une personne. Elle devra tenir 45 secondes.` : 'Posez vite les questions. À la première erreur, touchez « Il l’a dit ! ».';
   if (m === buzzer) return x.ch ? `${x.neuf ? 'Nouvelle série : annoncez d’abord les trois cases. ' : ''}Lisez « ${x.q} » et attendez qu’une équipe buzze.` : x.m ? (R.son ? 'Écoutez : la musique s’arrête dès qu’une équipe buzze.' : 'Montez le son et lancez l’extrait.') : R.flou && x.img.logo ? 'Le zoom recule tout seul. La première équipe qui reconnaît la marque buzze.' : R.flou ? 'L’image devient nette toute seule. La première équipe qui la reconnaît buzze.' : x.ind ? 'Lisez l’indice. Si personne ne buzze, donnez le suivant.' : x.img ? 'Tout le monde regarde la télé. La première équipe qui reconnaît l’image buzze.' : x.emo || x.mot ? (H.tele() ? 'C’est affiché sur la télé. La première équipe qui trouve buzze.' : montre) : x.puces ? 'Lisez les quatre mots et attendez qu’une équipe buzze.' : 'Lisez à voix haute et attendez qu’une équipe buzze.';
   if (m === globe) return 'Lisez la question. Chaque équipe place son point sur son téléphone.';
+  if (m === prix) return `${montre} Annoncez l’objet : « ${x.q} ». Chaque équipe tape son prix en secret sur son téléphone.`;
   if (m === saisie) return t === 'lire' ? 'Lisez la question à voix haute, puis lancez les réponses.' : 'Attendez les réponses sur les téléphones. Tout s’arrête à la fin du temps.';
   if (m === echelle) return { theme: `Lisez les trois thèmes. ${n} en choisit un.`, niveau: `${n} choisit un niveau de 1 à 10.`, question: `Lisez la question. Seule ${n} répond.` }[t];
   if (m === cartes) return t === 'pret' ? `Une personne de ${n} fait deviner. Lancez quand elle est prête.` : 'Touchez « Trouvé » à chaque bonne réponse, ici ou sur le téléphone de l’équipe.';
@@ -904,6 +938,7 @@ export const EPREUVES = {
   flou: { ...E('L’Image cachée', buzzer, 'violet', 'Une photo toute floue devient nette petit à petit, plus vous buzzez tôt, plus vous gagnez', ['Une image très floue s’affiche sur la télé et devient nette petit à petit. C’est un film, une série, un jeu vidéo, un lieu, un tableau ou une célébrité.', 'Buzzez dès que vous la reconnaissez. Au début, elle vaut 5 points, et elle en perd un toutes les trois ou quatre secondes.', 'Quand une équipe buzze, l’image se fige. Si elle se trompe, elle ne joue plus sur cette image, et ça repart pour les autres.'], 6, 'images', .8), ecran: true },
   lieu: E('Où est-ce ?', globe, 'vert', 'Un lieu à placer sur la carte, l’équipe la plus proche gagne', ['On vous donne le nom d’un lieu. À vous de le placer sur une carte du monde, d’Europe ou de France.', 'Touchez la carte sur votre téléphone : elle grossit, et vous pouvez corriger votre point. Validez quand vous êtes d’accord.', 'L’équipe la plus proche gagne 3 points, la deuxième 1 point. Si vous tombez pile dessus, vous gagnez 5 points.'], 5, 'lieux', 1.2),
   serieux: E('Sérieusement ?!', oral, 'rose', 'Des histoires incroyables, et pourtant vraies', ['On pose à chaque équipe une question sur une histoire vraie, mais difficile à croire. Il y a quatre réponses possibles.', 'Personne n’est censé savoir : discutez, éliminez, tentez. Une bonne réponse rapporte 2 points.', 'Si vous vous trompez, les autres équipes peuvent buzzer pour prendre 1 point. On vous raconte ensuite toute l’histoire.'], 2, 'histoires', .9, true),
+  prix: { ...E('C’est combien ?', prix, 'jaune', 'Un objet s’affiche, l’équipe la plus proche du vrai prix gagne la manche', ['La télé montre un objet : une console, une voiture, un sac de luxe, une folie vendue aux enchères… Il faut deviner son prix en euros.', 'Mettez-vous d’accord à voix basse et tapez votre prix sur le téléphone. Vous avez 40 secondes, et personne ne voit ce que vous écrivez.', 'Le vrai prix s’affiche ensuite. L’équipe la plus proche gagne la manche et 3 points, ou 5 points si elle tombe pile dessus, à 1 % près.'], 6, 'objets', 1.05), ecran: true },
   nombre: E('Au Pif', saisie, 'turquoise', 'La réponse est un nombre, approchez-vous le plus possible', ['La réponse à chaque question est un nombre. Mettez-vous d’accord et tapez votre estimation sur le téléphone, sans la dire tout haut.', 'L’équipe la plus proche gagne 3 points, la deuxième 1 point.', 'Si vous tombez exactement sur le bon nombre, vous gagnez 5 points.'], 6, 'questions', .9),
   indices: E('Qui suis-je ?', buzzer, 'bleu', 'Cinq indices pour trouver un personnage, un lieu ou un objet', ['Il faut trouver qui ou quoi se cache derrière cinq indices. Le premier est difficile, le dernier est facile.', 'Avec un seul indice, la bonne réponse vaut 5 points. Elle perd 1 point à chaque indice de plus.', 'Buzzez quand vous voulez, mais vous n’avez qu’un essai par énigme : si vous vous trompez, les autres continuent sans vous.'], 5, 'énigmes', 1.3),
   emoji: E('Emojis en vrac', buzzer, 'jaune', 'Un film, une chanson ou une expression écrits en emojis', ['On vous montre une suite d’emojis. Ils représentent un film, une série, une chanson, un livre ou une expression.', 'Buzzez dès que vous avez trouvé. Une bonne réponse rapporte 2 points.', 'Si vous vous trompez, les autres équipes peuvent buzzer.'], 8, 'rébus', .5),
@@ -945,8 +980,8 @@ export const FORMULES = {
   express: { nom: 'Express', pour: 'Une petite demi-heure pour découvrir le jeu.', liste: [['qcm', 1], ['carte', 1], ['btm', 6], ['cadeau', 1], ['marathon', 1]] },
   themes: { nom: 'À vous de choisir', pour: 'Rien que des épreuves où l’équipe choisit son thème.', liste: [['carte', 1], ['cadeau', 2], ['juke', 1], ['grille', 2], ['quitte', 1], ['expert', 1], ['echelle', 1]] },
   classique: { nom: 'Classique', pour: 'Culture, musique et mime : la soirée type.', liste: [['qcm', 2], ['echelle', 1], ['btm', 8], ['serieux', 1], ['cash', 1], ['face', 1], ['mime', 1], ['cadeau', 1], ['bte', 8], ['quitte', 1], ['fatal', 1], ['marathon', 1]] },
-  ecran: { nom: 'Plein les yeux', pour: 'Des photos, des drapeaux et des cartes. Il faut une télé.', liste: [['images', 6], ['lieu', 4], ['drapeaux', 1], ['emoji', 6], ['flou', 6], ['logos', 8], ['bte', 6], ['pays', 1], ['face', 1], ['lieu', 4], ['marathon', 1]] },
-  marathon: { nom: 'Grande soirée', pour: 'Le grand jeu, avec un peu de tout.', liste: [['qcm', 2], ['carte', 1], ['btm', 10], ['cash', 2], ['interdit', 1], ['grille', 3], ['bte', 10], ['serieux', 2], ['nioui', 1], ['cadeau', 1], ['face', 1], ['nombre', 4], ['juke', 1], ['expert', 1], ['indices', 4], ['encheres', 2], ['fatal', 1], ['quitte', 1], ['marathon', 1]] },
+  ecran: { nom: 'Plein les yeux', pour: 'Des photos, des drapeaux et des cartes. Il faut une télé.', liste: [['images', 6], ['lieu', 4], ['drapeaux', 1], ['emoji', 6], ['flou', 6], ['logos', 8], ['prix', 6], ['bte', 6], ['pays', 1], ['face', 1], ['lieu', 4], ['marathon', 1]] },
+  marathon: { nom: 'Grande soirée', pour: 'Le grand jeu, avec un peu de tout.', liste: [['qcm', 2], ['carte', 1], ['btm', 10], ['cash', 2], ['interdit', 1], ['grille', 3], ['bte', 10], ['serieux', 2], ['nioui', 1], ['cadeau', 1], ['face', 1], ['prix', 4], ['nombre', 4], ['juke', 1], ['expert', 1], ['indices', 4], ['encheres', 2], ['fatal', 1], ['quitte', 1], ['marathon', 1]] },
   blind: { nom: 'Spécial blind test', pour: 'Rien que de la musique : chansons, films, séries, animes et Disney.', liste: [['btm', 8], ['btfilm', 6], ['btdisney', 6], ['paroles', 1], ['juke', 1], ['btserie', 6], ['btanime', 6], ['btm', 8]] },
   lettres: { nom: 'Mots et méninges', pour: 'Proverbes, lettres et logique.', liste: [['phrase', 8], ['voyelles', 6], ['plusmoins', 2], ['commun', 6], ['interdit', 1], ['ordre', 1], ['nioui', 1], ['traduit', 8], ['cash', 1], ['marathon', 1]] },
   musique: { nom: 'Musique et écran', pour: 'Blind tests, répliques et emojis.', liste: [['btm', 10], ['paroles', 1], ['fredonne', 1], ['bte', 10], ['repliques', 8], ['face', 1], ['juke', 1], ['emoji', 6]] }
