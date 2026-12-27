@@ -21,6 +21,7 @@ const R = {
   paroles: { r: [['list', 'Choisissez une chanson parmi cinq'], ['t_zik', 'On chante, puis la musique se coupe'], ['paroles', 'Chantez la suite : un tiret par lettre']], s: { 2: ['paroles', 'Chantez la suite, une autre équipe juge'] }, p: [['+3', 'tous les mots'], ['0', 'si vous vous trompez']] },
   juke: { r: [['juke', 'Choisissez un style de musique'], ['t_zik', 'Trois extraits, rien que pour vous'], ['mega', 'Dites le titre et l’artiste']], s: { 2: ['edit', 'Écrivez le titre ou l’artiste'] }, p: [['+3', 'titre et artiste'], ['+1', 'un seul des deux']], ps: [['+3', 'la bonne chanson'], ['+1', 'l’artiste seulement']] },
   images: { r: [['images', 'Une photo s’affiche'], BUZZ, ['eye', 'L’image se cache : répondez']], s: { 2: ['edit', 'L’image se cache : écrivez la réponse'] }, p: BON },
+  logos: { r: [['logos', 'Un logo en très gros plan qui recule'], BUZZ, ['timer', 'Plus vous êtes rapides, plus ça rapporte']], p: [['+5', 'tout de suite'], ['+1', 'à la fin']] },
   flou: { r: [['flou', 'Une image floue devient nette'], BUZZ, ['timer', 'Plus vous êtes rapides, plus ça rapporte']], p: [['+5', 'tout de suite'], ['+1', 'à la fin']] },
   lieu: { r: [['lieu', 'Un lieu s’affiche'], ['tel', 'Placez-le sur la carte de votre téléphone'], ['trophy', 'La plus proche gagne']], p: [['+5', 'pile dessus'], ['+3', 'la plus proche'], ['+1', 'la deuxième']] },
   serieux: { r: [['serieux', 'Une histoire vraie, quatre réponses'], DITES, RATE], s: { 1: TOUCHEZ }, p: REPRIS },

@@ -1,205 +1,204 @@
-// nom | source | couleur | fond | zones du nom à effacer | zones d'une autre couleur | contour (voir tools/logos.mjs)
-nike|s:nike|#111||||
-adidas|s:adidas|#111||||
-puma|s:puma|#111||||
-jordan|s:jordan|#111|#E3262E|||
-newbalance|s:newbalance|#CF0A2C||||
-underarmour|s:underarmour|#111||||
-reebok|s:reebok|#E41D1B||||
-audi|s:audi|#111||||
-bmw|s:bmw|||1,0,23,10||
-mercedes|s:mercedes|#222||||
-volkswagen|s:volkswagen|||||
-peugeot|s:peugeot|#fff|#111|2,1,22,4.6||
-renault|s:renault|#111|#EFDF00|||
-citroen|s:citroen|||||
-ds|s:dsautomobiles|#111||||
-dacia|s:dacia|||||
-opel|s:opel|#111|#F7FF14|||
-ferrari|s:ferrari|#111|#FFE600|||
-lamborghini|s:lamborghini|#DDB320|#111|||
-maserati|s:maserati|||||
-porsche|s:porsche|||2,0,22,4.9||
-bugatti|s:bugatti|#E4002B||||
-bentley|s:bentley|#222||||
-rollsroyce|s:rollsroyce|||||
-toyota|s:toyota|||||
-honda|s:honda|||||
-nissan|s:nissan|||0,9,24,15||
-mazda|s:mazda|||||
-mitsubishi|s:mitsubishi|||||
-suzuki|s:suzuki|||||
-subaru|s:subaru|||||
-hyundai|s:hyundai|||||
-kia|s:kia|||||
-seat|s:seat|||||
-skoda|s:skoda|||||
-volvo|s:volvo|||2,8.5,22,15.5||
-tesla|s:tesla|||||
-chevrolet|s:chevrolet|||||
-smart|s:smart|#D7E600|#222|||
-mini|s:mini|#111||7,9,17,15||
-astonmartin|s:astonmartin|||4,8,20,16||
-alfaromeo|s:alfaromeo|||0,0,24,9;0,0,7,14;17,0,24,14||
-ducati|s:ducati|||1,2,23,9||
-yamaha|s:yamahamotorcorporation|||||
-apple|s:apple|#111||||
-android|i:android-icon|||||
-huawei|s:huawei|||||
-xiaomi|s:xiaomi|||||
-oneplus|s:oneplus|||||
-motorola|s:motorola|||||
-lg|s:lg|||10.5,0,24,24||
-razer|s:razer|#44D62C|#111|||
-msi|s:msi|||||
-nvidia|s:nvidia|||||
-playstation|s:playstation|||||
-xbox|s:xbox|||||
-switch|s:nintendoswitch|||||
-gamecube|s:nintendogamecube|||||
-sega|s:sega|||||
-atari|s:atari|||||
-steam|i:steam|||||
-ubisoft|s:ubisoft|#111||||
-rockstar|s:rockstargames|#111|#FCAF17|||
-riot|s:riotgames|||||
-twitch|s:twitch|||||
-discord|i:discord-icon|||||
-roblox|s:roblox|#111||||
-fortnite|s:fortnite|#111||||
-facebook|i:facebook|||||
-instagram|s:instagram|||||
-twitter|s:twitter|||||
-x|s:x|#111||||
-tiktok|i:tiktok-icon|||||
-snapchat|s:snapchat|#fff|#FFFC00|||#111,.9
-youtube|i:youtube-icon|||||
-whatsapp|s:whatsapp|||||
-messenger|i:messenger|||||
-telegram|i:telegram|||||
-signal|i:signal|||||
-pinterest|i:pinterest|||||
-reddit|i:reddit-icon|||||
-linkedin|i:linkedin-icon|||||
-tumblr|s:tumblr|||||
-threads|s:threads|#111||||
-bluesky|i:bluesky|||||
-viber|s:viber|||||
-skype|i:skype|||||
-wechat|s:wechat|||||
-tinder|s:tinder|||||
-vimeo|s:vimeo|||||
-dailymotion|s:dailymotion|||||
-spotify|i:spotify-icon|||||
-deezer|s:deezer|||||
-soundcloud|s:soundcloud|||||
-shazam|s:shazam|||||
-applemusic|s:applemusic|||||
-napster|s:napster|||||
-netflix|s:netflix||#111|||
-paramount|s:paramountplus|||||
-crunchyroll|s:crunchyroll|||||
-vlc|s:vlcmediaplayer|||||
-google|i:google-icon|||||
-chrome|i:chrome|||||
-firefox|i:firefox|||||
-safari|i:safari|||||
-opera|i:opera|||||
-edge|i:microsoft-edge|||||
-explorer|i:internetexplorer|||||
-duckduckgo|i:duckduckgo|||||
-ecosia|s:ecosia|||||
-gmail|i:google-gmail|||||
-maps|i:google-maps|||||
-drive|i:google-drive|||||
-googleplay|i:google-play-icon|||||
-photos|i:google-photos|||||
-traduction|s:googletranslate|||||
-waze|s:waze|#111|#33CCFF|||
-wikipedia|s:wikipedia|#111||||
-microsoft|i:microsoft-icon|||||
-windows|s:windowsxp||||0,0,12.2,12.5=#F1511B;11,0,24,13=#80CC28;0,10,12,24=#00ADEF;10,11,24,24=#FBBC09|
-word|s:microsoftword|||||
-excel|s:microsoftexcel|||||
-powerpoint|s:microsoftpowerpoint|||||
-outlook|s:microsoftoutlook|||||
-teams|i:microsoft-teams|||||
-adobe|s:adobe|||||
-photoshop|i:adobe-photoshop|||||
-acrobat|s:adobeacrobatreader|||||
-linux|s:linux|#111||||
-ubuntu|s:ubuntu|||||
-dropbox|i:dropbox|||||
-slack|i:slack-icon|||||
-trello|i:trello|||||
-evernote|s:evernote|||||
-duolingo|s:duolingo|||||
-chatgpt|s:openai|#111||||
-github|s:github|||||
-wordpress|s:wordpress|||||
-bluetooth|i:bluetooth|||||
-amazon|s:amazon|#FF9900|#131A22|||
-vinted|s:vinted|||||
-etsy|s:etsy|||||
-zalando|s:zalando|||||
-airbnb|i:airbnb-icon|||||
-booking|s:bookingdotcom|||||
-tripadvisor|s:tripadvisor|#111|#34E0A1|||
-trivago|s:trivago|||||
-deliveroo|s:deliveroo|||||
-justeat|s:justeat|||||
-paypal|i:paypal|||||
-mastercard|c:<circle cx="8" cy="12" r="7.5" fill="#EB001B"/><circle cx="17" cy="12" r="7.5" fill="#F79E1B"/><path d="M12.5 6a7.5 7.5 0 0 1 0 12a7.5 7.5 0 0 1 0-12z" fill="#FF5F00"/>|||||
-bitcoin|i:bitcoin|||||
-ethereum|i:ethereum|||||
-dogecoin|s:dogecoin|||||
-mcdonalds|s:mcdonalds|#FFC72C|#DA291C|||
-burgerking|s:burgerking|#D62300|#F5EBDC|0,5.5,24,18.6|0,0,24,6.5=#FF8732;0,17,24,24=#FF8732|
-starbucks|s:starbucks|||||
-tacobell|s:tacobell|||||
-pepsi|s:pepsi|||||
-redbull|s:redbull|#DB0A40|#FFC906|||
-chupachups|s:chupachups|||2.5,4,22,20.5||
-carrefour|s:carrefour||||0,0,12.5,24=#E3262E|
-leclerc|s:edotleclerc|||||
-lidl|s:lidl||#FFF000|3.5,6.5,20.5,17.5||
-aldi|s:aldinord|||3,16,21,23||
-auchan|s:auchan|||||
-monoprix|s:monoprix|||||
-franprix|s:franprix|||||
-picard|s:picardsurgeles|||||
-boulanger|s:boulanger|||||
-leroymerlin|s:leroymerlin|||0,3,24,17.9;0,3,9,20;15,3,24,20||
-ikea|s:ikea||#FFDB00|2,8,22,16||
-fnac|s:fnac|||0,1,24,13||
-superu|s:magasinsu|||||
-target|s:target|||||
-airfrance|s:airfrance|||||
-lufthansa|s:lufthansa|||||
-ryanair|s:ryanair||#F1C933|||
-qatar|s:qatarairways|||||
-turkish|s:turkishairlines|||||
-british|s:britishairways|||||
-boeing|s:boeing|||||
-sncf|s:sncf|||2,8,22,16||
-metro|s:metrodeparis|||||
-dpd|s:dpd|||||
-shell|s:shell|#FFD500|#DD1D21|||
-orange|s:orange|||||
-vodafone|s:vodafone|||||
-beats|s:beatsbydre|||||
-bosch|s:bosch|||||
-spacex|s:spacex|||||
-onu|s:unitednations|#fff|#4B92DB|||
-europe|s:europeanunion|#FFCC00|#003399|||
-oms|s:worldhealthorganization|||||
-nba|s:nba|||||
-wwe|s:wwe|#111||||
-f1|s:f1|||||
-premierleague|s:premierleague|||||
-warner|s:warnerbros|||||
-kodak|s:kodak|||14,2,23,22||
-strava|s:strava|||||
-johndeere|s:johndeere|||||
-husqvarna|s:husqvarna|||||
-allocine|s:allocine|#111|#FECC00|||
+// nom | source | couleur | fond | zones du nom à effacer | zones d'une autre couleur | contour | réponse | autres réponses acceptées (;) | anecdote (voir tools/logos.mjs)
+nike|s:nike|#111|||||Nike||La virgule s’appelle le « swoosh ». Une étudiante l’a dessinée en 1971 pour 35 dollars.
+adidas|s:adidas|#111|||||Adidas||La marque porte le nom de son fondateur, Adi Dassler. Son frère Rudolf a créé Puma, dans la même ville.
+puma|s:puma|#111|||||Puma||Son fondateur, Rudolf Dassler, était le frère du créateur d’Adidas.
+jordan|s:jordan|#111|#E3262E||||Jordan|Air Jordan;Jumpman;Michael Jordan;Nike Jordan|
+newbalance|s:newbalance|#CF0A2C|||||New Balance|NB|
+underarmour|s:underarmour|#111|||||Under Armour||
+reebok|s:reebok|#E41D1B|||||Reebok||
+audi|s:audi|#111|||||Audi||Les quatre anneaux représentent les quatre constructeurs réunis en 1932 : Audi, DKW, Horch et Wanderer.
+bmw|s:bmw|||1,0,23,10|||BMW||
+mercedes|s:mercedes|#222|||||Mercedes|Mercedes-Benz;Daimler|Mercedes était le prénom de la fille d’Emil Jellinek, un homme d’affaires qui vendait ces voitures.
+volkswagen|s:volkswagen||||||Volkswagen|VW|En allemand, Volkswagen veut dire « voiture du peuple ».
+peugeot|s:peugeot|#fff|#111|2,1,22,4.6|||Peugeot||Avant les voitures, la famille Peugeot fabriquait des lames de scie et des moulins à café.
+renault|s:renault|#111|#EFDF00||||Renault||
+citroen|s:citroen||||||Citroën||Les deux chevrons rappellent un engrenage en forme de V, la première spécialité d’André Citroën.
+ds|s:dsautomobiles|#111|||||DS|DS Automobiles;Citroën DS|
+dacia|s:dacia||||||Dacia||
+opel|s:opel|#111|#F7FF14||||Opel||
+ferrari|s:ferrari|#111|#FFE600||||Ferrari||Le cheval cabré était l’emblème d’un aviateur italien de la Première Guerre mondiale, Francesco Baracca.
+lamborghini|s:lamborghini|#DDB320|#111||||Lamborghini|Lambo|Avant les voitures de sport, Ferruccio Lamborghini fabriquait des tracteurs.
+maserati|s:maserati||||||Maserati||Le trident vient de la statue de Neptune, à Bologne.
+porsche|s:porsche|||2,0,22,4.9|||Porsche||
+bugatti|s:bugatti|#E4002B|||||Bugatti||
+bentley|s:bentley|#222|||||Bentley||
+rollsroyce|s:rollsroyce||||||Rolls-Royce|Rolls|
+toyota|s:toyota||||||Toyota||
+honda|s:honda||||||Honda||
+nissan|s:nissan|||0,9,24,15|||Nissan||
+mazda|s:mazda||||||Mazda||
+mitsubishi|s:mitsubishi||||||Mitsubishi||En japonais, Mitsubishi évoque trois losanges.
+suzuki|s:suzuki||||||Suzuki||
+subaru|s:subaru||||||Subaru||Subaru est le nom japonais des Pléiades, l’amas d’étoiles qu’on voit sur le logo.
+hyundai|s:hyundai||||||Hyundai||
+kia|s:kia||||||Kia||
+seat|s:seat||||||Seat||
+skoda|s:skoda||||||Škoda|Skoda|
+volvo|s:volvo|||2,8.5,22,15.5|||Volvo||En latin, « volvo » veut dire « je roule ».
+tesla|s:tesla||||||Tesla||
+chevrolet|s:chevrolet||||||Chevrolet|Chevy|Son fondateur, Louis Chevrolet, était né en Suisse.
+smart|s:smart|#D7E600|#222||||Smart||
+mini|s:mini|#111||7,9,17,15|||Mini|Mini Cooper;Austin Mini|
+astonmartin|s:astonmartin|||4,8,20,16|||Aston Martin||
+alfaromeo|s:alfaromeo|||0,0,24,9;0,0,7,14;17,0,24,14|||Alfa Romeo|Alfa|Le serpent vient du blason des Visconti, les anciens seigneurs de Milan.
+ducati|s:ducati|||1,2,23,9|||Ducati||
+yamaha|s:yamahamotorcorporation||||||Yamaha||Les trois diapasons rappellent que Yamaha a commencé par les instruments de musique.
+apple|s:apple|#111|||||Apple|Mac;iPhone|
+android|i:android-icon||||||Android||
+huawei|s:huawei||||||Huawei||
+xiaomi|s:xiaomi||||||Xiaomi|Mi|
+oneplus|s:oneplus||||||OnePlus|One Plus;1+|
+motorola|s:motorola||||||Motorola||
+lg|s:lg|||10.5,0,24,24|||LG||
+razer|s:razer|#44D62C|#111||||Razer||
+msi|s:msi||||||MSI||
+nvidia|s:nvidia||||||Nvidia||
+playstation|s:playstation||||||PlayStation|Play;Sony PlayStation;PS5;PS4|
+xbox|s:xbox||||||Xbox|Microsoft Xbox|
+switch|s:nintendoswitch||||||Nintendo Switch|Switch;Nintendo|
+gamecube|s:nintendogamecube||||||GameCube|Nintendo GameCube;Nintendo|
+sega|s:sega||||||Sega||
+atari|s:atari||||||Atari||
+steam|i:steam||||||Steam|Valve|
+ubisoft|s:ubisoft|#111|||||Ubisoft||Ubisoft a été fondé par cinq frères bretons, les Guillemot.
+rockstar|s:rockstargames|#111|#FCAF17||||Rockstar Games|Rockstar|
+riot|s:riotgames||||||Riot Games|Riot|
+twitch|s:twitch||||||Twitch||
+discord|i:discord-icon||||||Discord||
+roblox|s:roblox|#111|||||Roblox||
+fortnite|s:fortnite|#111|||||Fortnite||
+facebook|i:facebook||||||Facebook|Meta|
+instagram|s:instagram||||||Instagram|Insta|
+twitter|s:twitter||||||Twitter|X|L’oiseau s’appelait Larry, comme le basketteur Larry Bird.
+x|s:x|#111|||||X (ex-Twitter)|X;Twitter|
+tiktok|i:tiktok-icon||||||TikTok||
+snapchat|s:snapchat|#fff|#FFFC00|||#111,.9|Snapchat|Snap|
+youtube|i:youtube-icon||||||YouTube||
+whatsapp|s:whatsapp||||||WhatsApp||
+messenger|i:messenger||||||Messenger|Facebook Messenger;Facebook|
+telegram|i:telegram||||||Telegram||
+signal|i:signal||||||Signal||
+pinterest|i:pinterest||||||Pinterest||
+reddit|i:reddit-icon||||||Reddit||
+linkedin|i:linkedin-icon||||||LinkedIn||
+tumblr|s:tumblr||||||Tumblr||
+threads|s:threads|#111|||||Threads||
+bluesky|i:bluesky||||||Bluesky||
+viber|s:viber||||||Viber||
+skype|i:skype||||||Skype||
+wechat|s:wechat||||||WeChat||
+tinder|s:tinder||||||Tinder||
+vimeo|s:vimeo||||||Vimeo||
+dailymotion|s:dailymotion||||||Dailymotion||
+spotify|i:spotify-icon||||||Spotify||
+deezer|s:deezer||||||Deezer||
+soundcloud|s:soundcloud||||||SoundCloud||
+shazam|s:shazam||||||Shazam||
+applemusic|s:applemusic||||||Apple Music|iTunes|
+napster|s:napster||||||Napster||
+netflix|s:netflix||#111||||Netflix||
+paramount|s:paramountplus||||||Paramount|Paramount+;Paramount Plus;Paramount Pictures|
+crunchyroll|s:crunchyroll||||||Crunchyroll||
+vlc|s:vlcmediaplayer||||||VLC|VLC Media Player;VideoLAN|VLC est né à l’École centrale de Paris. Le cône de chantier vient des étudiants, qui en faisaient collection.
+google|i:google-icon||||||Google||
+chrome|i:chrome||||||Google Chrome|Chrome;Google|
+firefox|i:firefox||||||Firefox|Mozilla Firefox;Mozilla|
+safari|i:safari||||||Safari|Apple Safari|
+opera|i:opera||||||Opera||
+edge|i:microsoft-edge||||||Microsoft Edge|Edge|
+explorer|i:internetexplorer||||||Internet Explorer|Explorer;IE|
+duckduckgo|i:duckduckgo||||||DuckDuckGo||
+ecosia|s:ecosia||||||Ecosia||
+gmail|i:google-gmail||||||Gmail|Google Mail|
+maps|i:google-maps||||||Google Maps|Maps;Google|
+drive|i:google-drive||||||Google Drive|Drive|
+googleplay|i:google-play-icon||||||Google Play|Play Store;Google Play Store|
+photos|i:google-photos||||||Google Photos||
+traduction|s:googletranslate||||||Google Traduction|Google Translate;Google Trad|
+waze|s:waze|#111|#33CCFF||||Waze||
+wikipedia|s:wikipedia|#111|||||Wikipédia|Wikipedia|
+microsoft|i:microsoft-icon||||||Microsoft|Windows|
+windows|s:windowsxp||||0,0,12.2,12.5=#F1511B;11,0,24,13=#80CC28;0,10,12,24=#00ADEF;10,11,24,24=#FBBC09||Windows|Microsoft Windows;Windows XP;Microsoft|
+word|s:microsoftword||||||Word|Microsoft Word|
+excel|s:microsoftexcel||||||Excel|Microsoft Excel|
+powerpoint|s:microsoftpowerpoint||||||PowerPoint|Microsoft PowerPoint|
+outlook|s:microsoftoutlook||||||Outlook|Microsoft Outlook|
+teams|i:microsoft-teams||||||Teams|Microsoft Teams|
+adobe|s:adobe||||||Adobe||
+photoshop|i:adobe-photoshop||||||Photoshop|Adobe Photoshop|
+acrobat|s:adobeacrobatreader||||||Adobe Acrobat|Acrobat;Acrobat Reader;Adobe Reader;PDF;Adobe|
+linux|s:linux|#111|||||Linux|Tux|Le manchot s’appelle Tux.
+ubuntu|s:ubuntu||||||Ubuntu||
+dropbox|i:dropbox||||||Dropbox||
+slack|i:slack-icon||||||Slack||
+trello|i:trello||||||Trello||
+evernote|s:evernote||||||Evernote||
+duolingo|s:duolingo||||||Duolingo||La chouette s’appelle Duo.
+chatgpt|s:openai|#111|||||ChatGPT|OpenAI;Chat GPT|
+github|s:github||||||GitHub||
+wordpress|s:wordpress||||||WordPress||
+bluetooth|i:bluetooth||||||Bluetooth||Le nom vient d’un roi viking, Harald à la dent bleue. Le logo réunit ses deux initiales en runes.
+amazon|s:amazon|#FF9900|#131A22||||Amazon||
+vinted|s:vinted||||||Vinted||
+etsy|s:etsy||||||Etsy||
+zalando|s:zalando||||||Zalando||
+airbnb|i:airbnb-icon||||||Airbnb||
+booking|s:bookingdotcom||||||Booking|Booking.com|
+tripadvisor|s:tripadvisor|#111|#34E0A1||||Tripadvisor|Trip Advisor|
+trivago|s:trivago||||||Trivago||
+deliveroo|s:deliveroo||||||Deliveroo||
+justeat|s:justeat||||||Just Eat||
+paypal|i:paypal||||||PayPal||
+mastercard|c:<circle cx="8" cy="12" r="7.5" fill="#EB001B"/><circle cx="17" cy="12" r="7.5" fill="#F79E1B"/><path d="M12.5 6a7.5 7.5 0 0 1 0 12a7.5 7.5 0 0 1 0-12z" fill="#FF5F00"/>||||||Mastercard||
+bitcoin|i:bitcoin||||||Bitcoin|BTC|
+ethereum|i:ethereum||||||Ethereum|Ether|
+dogecoin|s:dogecoin||||||Dogecoin|Doge|Cette cryptomonnaie est née d’une blague, inspirée d’un chien devenu célèbre sur Internet.
+mcdonalds|s:mcdonalds|#FFC72C|#DA291C||||McDonald’s|McDo;MacDo;McDonald|
+burgerking|s:burgerking|#D62300|#F5EBDC|0,7,24,19.6|0,0,24,6.5=#FF8732;0,17,24,24=#FF8732||Burger King|BK|
+starbucks|s:starbucks||||||Starbucks|Starbucks Coffee|La femme du logo est une sirène à deux queues.
+tacobell|s:tacobell||||||Taco Bell||
+pepsi|s:pepsi||||||Pepsi|Pepsi-Cola;Pepsi Max|
+redbull|s:redbull|#DB0A40|#FFC906||||Red Bull||
+chupachups|s:chupachups|||2.5,4,22,20.5|||Chupa Chups||Le logo a été dessiné par Salvador Dalí en 1969.
+carrefour|s:carrefour||||0,0,12.5,24=#E3262E||Carrefour||Entre la flèche rouge et la flèche bleue, l’espace blanc forme un C.
+leclerc|s:edotleclerc||||||E.Leclerc|Leclerc|
+lidl|s:lidl||#FFF000|2,7,22,15.5|||Lidl||
+aldi|s:aldinord|||3,16,21,23|||Aldi||Aldi est la contraction d’Albrecht Discount, du nom de la famille fondatrice.
+auchan|s:auchan||||||Auchan||
+monoprix|s:monoprix||||||Monoprix||
+franprix|s:franprix||||||Franprix||
+picard|s:picardsurgeles||||||Picard|Picard Surgelés|
+boulanger|s:boulanger||||||Boulanger||
+leroymerlin|s:leroymerlin|||0,3,24,17.9;-1,10,8,19;17,11,24.5,19.2|||Leroy Merlin||
+ikea|s:ikea||#FFDB00|2,8,22,16|||Ikea||Les deux premières lettres sont les initiales de son fondateur, Ingvar Kamprad.
+superu|s:magasinsu||||||Magasins U|Super U;Hyper U;Système U;Coopérative U;U|
+target|s:target||||||Target||
+airfrance|s:airfrance||||||Air France||
+lufthansa|s:lufthansa||||||Lufthansa||
+ryanair|s:ryanair||#F1C933||||Ryanair||
+qatar|s:qatarairways||||||Qatar Airways|Qatar|
+turkish|s:turkishairlines||||||Turkish Airlines||
+british|s:britishairways||||||British Airways||
+boeing|s:boeing||||||Boeing||
+sncf|s:sncf|||0,10.5,24,17|||SNCF||
+metro|s:metrodeparis||||||Métro de Paris|Métro;Métro parisien;RATP|
+dpd|s:dpd||||||DPD||
+shell|s:shell|#FFD500|#DD1D21||||Shell||
+orange|s:orange||||||Orange||
+vodafone|s:vodafone||||||Vodafone||
+beats|s:beatsbydre||||||Beats|Beats by Dre;Beats by Dr. Dre|
+bosch|s:bosch||||||Bosch||
+spacex|s:spacex||||||SpaceX||
+onu|s:unitednations|#fff|#4B92DB||||ONU|Nations unies;Organisation des Nations unies|
+europe|s:europeanunion|#FFCC00|#003399||||Union européenne|Europe;UE;Conseil de l’Europe|Les douze étoiles n’ont rien à voir avec le nombre de pays : le chiffre symbolise la perfection.
+oms|s:worldhealthorganization||||||OMS|Organisation mondiale de la santé;WHO|
+nba|s:nba||||||NBA||
+wwe|s:wwe|#111|||||WWE|Catch|
+f1|s:f1||||||Formule 1|F1;Formula 1|
+premierleague|s:premierleague||||||Premier League||
+warner|s:warnerbros||||||Warner Bros.|Warner;Warner Bros|
+kodak|s:kodak|||14,2,23,22|||Kodak||
+strava|s:strava||||||Strava||
+johndeere|s:johndeere||||||John Deere||
+husqvarna|s:husqvarna||||||Husqvarna||
+allocine|s:allocine|#111|#FECC00||||AlloCiné|Allo Ciné|

@@ -1,6 +1,6 @@
 # Le grand Quizz
 
-Un jeu télé à la maison : avec ou sans maître du jeu, des équipes, 49 épreuves, un buzzer sur chaque téléphone, un jingle par épreuve.
+Un jeu télé à la maison : avec ou sans maître du jeu, des équipes, 50 épreuves, un buzzer sur chaque téléphone, un jingle par épreuve.
 On joue tous dans la même pièce ; le site sert de support.
 
 **Jouer : https://natsucb.github.io/le-grand-quizz/**
@@ -50,6 +50,8 @@ Les équipes choisissent elles-mêmes leurs thèmes. « Pause » est sur chaque 
 - **La Rafale** : après chaque passage, la TV montre toutes les questions avec leurs réponses, les ratées d'abord, page par page. La même liste s'affiche chez le maître du jeu.
 - **Dernier Chrono** : chaque équipe a son chrono de 60 secondes, qui ne tourne que pendant son tour. Une bonne réponse l'arrête et passe la main à l'équipe suivante ; une erreur le laisse tourner. À zéro, l'équipe est éliminée. La dernière encore en jeu gagne 6 points, l'avant-dernière 3 (à partir de trois équipes). Le maître du jeu peut mettre en pause, annuler sa dernière réponse, ou rendre trois secondes quand la réponse est tombée sur le gong. Les questions sont celles de La Rafale.
 - **Le Duel** : deux équipes envoient chacune un joueur, et une roulette tire l'épreuve au sort (blind test, emojis, image floue, anagramme…). Trois manches au maximum : le premier qui en gagne deux rapporte 4 points, une égalité 2 points chacun. Toutes les équipes passent autant de fois. Avec un nombre impair d'équipes, chacune joue deux duels.
+- **Un duel quand vous voulez** : entre deux épreuves, chaque équipe a un bouton « Duel » sur son téléphone principal. Elle choisit une équipe (et la personne, si plusieurs prénoms sont inscrits), un jeu, et une seule question décide. Si elle gagne, elle vole 3 points à l'autre ; sinon rien ne bouge. Un duel par équipe toutes les 30 minutes. Le maître du jeu peut l'annuler, ou couper les duels dans Réglages.
+- **Quelle marque ?** : un logo vu de tout près, qui recule petit à petit. 5 points au début, 1 à la fin. Quand le logo contient le nom de la marque, il est effacé jusqu'à la réponse. Il faut une TV.
 - **Au buzzer** : blind tests, répliques, emojis, etc.
 - **Un point sur la carte** : dans Où est-ce ?, chaque équipe place un lieu sur la carte de son téléphone. La plus proche gagne.
 - **Réponse écrite** (facultatif) : Au Pif, Petit Bac, et l'offre secrète de Qui dit mieux ? sont les seules épreuves où l'on écrit sur le téléphone.
@@ -149,6 +151,8 @@ Pour refabriquer les sons : `python3 tools/sons.py` pour les musiques d'ambiance
 Pour resculpter une mascotte ou un accessoire : `python3 tools/mascottes.py chat` ou `python3 tools/accessoires.py casquette` (numpy, scipy, scikit-image et fast-simplification), puis `node tools/rendus.mjs ma chat casquette` pour ses photos. Les sculptures sont dans `modeles/`, la liste des mascottes, de leurs couleurs et des accessoires dans `js/mascottes.js`.
 Pour redessiner les cartes d'« Où est-ce ? » (`img/cartes`) : `node tools/cartes.mjs <dossier>` (contours Natural Earth, domaine public ; les lieux et leurs coordonnées sont dans `data/lieux.js`).
 
+Pour refaire les logos (`img/logos`, `data/logos.js`) : `node tools/logos.mjs <dossier>` ; la liste, les couleurs et les réponses sont dans `tools/logos.txt`.
+
 Pour refaire les images en relief des téléphones et de l'iPad (`img/masc` et `img/3d`) : `node tools/rendus.mjs` (Playwright).
 
 ## Crédits
@@ -158,6 +162,7 @@ Pour refaire les images en relief des téléphones et de l'iPad (`img/masc` et `
 - [jsQR](https://github.com/cozmo/jsQR) : licence Apache 2.0.
 - [three.js](https://threejs.org), allégé dans `vendor/three.mjs` : licence MIT.
 - Cartes : Natural Earth, domaine public.
+- Logos : [Simple Icons](https://simpleicons.org) et [SVG Logos](https://github.com/gilbarbara/logos), dessins en CC0. Les marques et leurs logos appartiennent à leurs propriétaires.
 - Polices Bagel Fat One et Bricolage Grotesque : SIL Open Font License.
 - Extraits musicaux : Deezer et iTunes, © leurs ayants droit.
 - Paroles de Chantez la suite : LRCLIB, lues au moment de jouer, © leurs ayants droit.

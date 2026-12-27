@@ -96,7 +96,7 @@ export function creerPilote(c) {
   function plan(G) {
     const R = G.R;
     if (G.phase === 'intro') return [Math.min(30, 6 + lu(REGLES[G.prog[G.ri].k].join(''))), false, () => gestes.demarrer(), 1];
-    if (G.phase === 'scores') return [10, false, c.suite, 1];
+    if (G.phase === 'scores') return [G.defis !== false && G.eq.length > 1 && G.prog[G.ri + 1] ? 15 : 10, false, c.suite, 1]; // le temps de penser à lancer un duel
     if (G.phase === 'suspense') { if (G.roule) return null; const d = c.devoiles(); return !d.fini ? [d.l.length ? 5 : 4, false, gestes.devoiler] : d.egal ? [7, false, gestes.departager] : [5, false, gestes.couronner]; }
     if (G.phase !== 'jeu' || !R || R.att) return null;
     const m = moteur(R), t = R.etape, x = R.items[R.i], tard = R.tard === no(R), hasard = l => l[Math.floor(Math.random() * l.length)];
@@ -142,6 +142,8 @@ export function creerPilote(c) {
   }
   /** Cinq fois par seconde. Vrai si le pilote vient d'agir. */
   function battre() { const G = c.G(); if (G.pause || !P.f || Date.now() < P.fin) return false; const f = P.f; P.f = null; f(); P.cle = P.cle === cle(G) ? '' : P.cle; return true; }
+  /** Une équipe choisit son duel : on ne passe pas à l'épreuve suivante sous son nez. */
+  const attendre = ms => { if (P.f) { P.fin = Math.max(P.fin, Date.now() + ms); P.dur = Math.max(P.dur, ms); } };
   const abreger = () => { if (P.f) P.fin = 0; };
   function pause(v) {
     const G = c.G(), R = G.R; if (!!G.pause === v || !['intro', 'jeu', 'scores', 'suspense'].includes(G.phase) || R?.att || G.roule) return;
@@ -181,7 +183,7 @@ export function creerPilote(c) {
     if (v.par?.k === 'mj') v.par = { k: 'lire' }; if (v.par?.k === 'eq' && (doigt || moteur(R) === M.grille && R.etape === 'theme') && !R.att) v.par = { k: 'tape', id: doigt?.eq || R.items[R.i] };
     if (tv) { if (v.par?.k === 'eq' && v.sc.jury) v.par = { ...v.par, j: v.sc.jury + '.' }; return; } const s = v.sc;
     if (d) { s.in = { ...d.in, n: no(R) }; if (d.dit) s.dit = d.dit; else if (d.in.k === 'juge') { delete s.dit; delete s.lab; delete s.big; delete s.info; } }
-    else if (s.in?.k === 'attente') { const fini = ['reveal', 'fin'].includes(R.etape); s.in = { k: 'attente', t: fini || !prin && s.in.t ? s.in.t : e && oral?.juge === e.id ? `Répondez à voix haute, ${verbe(nom(oral.eq), 'juge', 'jugent')}` : e && s.tour === e.id ? '' : 'Tout se passe sur la télé' }; if (fini && !['gribouille'].includes(R.k)) { if (/^Écoutez/.test(s.dit || '') || R.etape === 'fin' && !R.face) s.dit = s.res?.length ? '' : 'La réponse est sur la télé'; if (!s.dit && !s.res?.length) s.dit = R.face?.qui ? R.face.qui === e?.id ? 'Manche gagnée !' : `Manche pour ${nom(R.face.qui)}` : 'La réponse est sur la télé'; } }
+    else if (s.in?.k === 'attente') { const fini = ['reveal', 'fin'].includes(R.etape); s.in = { k: 'attente', t: fini || !prin && s.in.t ? s.in.t : e && oral?.juge === e.id ? `Répondez à voix haute, ${verbe(nom(oral.eq), 'juge', 'jugent')}` : e && s.tour === e.id ? '' : 'Tout se passe sur la télé' }; if (fini && !['gribouille'].includes(R.k)) { if (/^Écoutez/.test(s.dit || '') || R.etape === 'fin' && !R.face) s.dit = s.res?.length ? '' : 'La réponse est sur la télé'; if (!s.dit && !s.res?.length) s.dit = R.face?.qui ? R.face.qui === e?.id ? R.defi ? 'Duel gagné !' : 'Manche gagnée !' : `${R.defi ? 'Duel' : 'Manche'} pour ${nom(R.face.qui)}` : 'La réponse est sur la télé'; } }
   }
   const doigtTele = l => l.some(x => x.tape); // « Au tour de… » est déjà écrit en haut
   /** La télé montre tout : la question, les propositions, puis la réponse et l'anecdote. */
@@ -203,7 +205,7 @@ export function creerPilote(c) {
     if (fini) { if (o.anec && !s.recap && m !== M.rafale) t.anec = o.anec; if (R.dit?.v && !R.face?.qui && !R.res.some(r => r.p > 0) && m === M.buzzer) t.note = `Leur réponse : ${R.dit.v}`; }
     if (/^Au tour /.test(t.lab || '') && doigtTele(l)) delete t.lab; if (!t.lab) delete t.th; return t;
   }
-  return { suivre, battre, tient: () => !!P.f, recu, vue, tele, pause, abreger };
+  return { suivre, battre, tient: () => !!P.f, recu, vue, tele, pause, abreger, attendre };
 }
 
 /* ---------- Les règles, quand personne ne les lit ---------- */
@@ -223,6 +225,7 @@ export const REGLES = Object.fromEntries(Object.entries({
   btanime: ['On passe une musique d’anime, en japonais ou en français.', 'Buzzez, puis écrivez le nom de l’anime et touchez la bonne suggestion. La bonne réponse rapporte 2 points.', 'Si vous vous trompez, la musique reprend pour les autres.'],
   btdisney: ['On passe une chanson de Disney, de Pixar ou de Disney Channel.', 'Buzzez, puis écrivez le film ou la série et touchez la bonne suggestion. La bonne réponse rapporte 2 points.', 'Si vous vous trompez, la musique reprend pour les autres.'],
   images: ['Une image s’affiche : un film, une série, un jeu vidéo, un lieu, un tableau ou une célébrité.', BUZ + ' L’image disparaît tant que vous avez la parole.', 'Une bonne réponse rapporte 2 points. ' + AUTRES],
+  logos: ['On voit d’abord un petit bout de logo, en très gros. Puis l’image recule. Au début la marque vaut 5 points, et elle en perd un toutes les trois ou quatre secondes.', BUZ, 'Quand une équipe buzze, l’image se fige. ' + AUTRES],
   flou: ['Une image très floue devient nette petit à petit. Au début elle vaut 5 points, et elle en perd un toutes les trois ou quatre secondes.', BUZ, 'Quand une équipe buzze, l’image se fige. ' + AUTRES],
   lieu: ['Un lieu s’affiche. Placez-le sur la carte de votre téléphone, toutes les équipes en même temps.', 'La carte grossit quand vous la touchez, et vous pouvez corriger votre point avant de valider.', 'La plus proche gagne 3 points, la deuxième 1 point. Pile dessus, c’est 5 points.'],
   serieux: ['Une histoire vraie, mais difficile à croire, avec quatre réponses possibles.', 'Discutez, puis touchez votre réponse sur le téléphone. Elle rapporte 2 points.', T],

@@ -49,7 +49,7 @@
 .d3 .mural.rev:has(.tuiles)>*+*{margin-top:1.8cqh}.d3 .mural.rev .tuiles{gap:2cqh 2cqw}.d3 .mural.rev:not(:has(.visuel)) .tuile{font-size:6cqh}.d3 .mural.rev:has(.tuiles) .res{font-size:4.8cqh}
 .d3 .mural .tuile.bon{outline:.9cqh solid #fff;outline-offset:-.2cqh;border-radius:3cqh}.d3 .mural .tuile.bon b{background:#fff;color:#0B5B40}
 /* L’Image cachée : une ligne de points sous la photo ; Où est-ce ? : la carte à gauche, les distances à droite */
-.d3 .mural:not(.rev) .photo:has(.flou){--h:55cqh!important}.d3 .mural .enjeu{font-size:6.6cqh;margin-top:2.4cqh}.d3 .mural.rev:has(.mappe){display:grid;grid-template-columns:auto auto;align-content:center;justify-content:center;align-items:center;gap:2.5cqh 3cqw}.d3 .mural.rev:has(.mappe)>*{margin:0}.d3 .mural.rev .mappe{--h:68cqh!important;--l:54cqw!important}.d3 .mural.rev:has(.mappe)>.res{width:auto;max-width:40cqw;display:grid;grid-template-columns:1fr;gap:2cqh;font-size:4.2cqh}.d3 .mural.rev:has(.mappe)>.res span{white-space:nowrap}
+.d3 .mural:not(.rev) .photo:has(>[class=flou],.recul[data-flou]){--h:55cqh!important}.d3 .mural .enjeu{font-size:6.6cqh;margin-top:2.4cqh}.d3 .mural.rev:has(.mappe){display:grid;grid-template-columns:auto auto;align-content:center;justify-content:center;align-items:center;gap:2.5cqh 3cqw}.d3 .mural.rev:has(.mappe)>*{margin:0}.d3 .mural.rev .mappe{--h:68cqh!important;--l:54cqw!important}.d3 .mural.rev:has(.mappe)>.res{width:auto;max-width:40cqw;display:grid;grid-template-columns:1fr;gap:2cqh;font-size:4.2cqh}.d3 .mural.rev:has(.mappe)>.res span{white-space:nowrap}
 
 /* De près : l'image à deviner prend au moins 70 % de la hauteur de l'écran, sa question (le thème) passe au-dessus, en grand et en jaune, avec les points en jeu (js/studio.js, depres) */
 .d3.de-pres .mural.tv-scene:not(:has(.tuiles)):has(.photo,.drapeau,.pays){display:flex;flex-flow:row wrap;align-content:center;align-items:center;justify-content:center;gap:1.4cqh 3cqw;padding:5cqh 0 0}
@@ -82,3 +82,4 @@
 .d3 .mural.rev .t-duel{font-size:5cqh;min-width:32cqw}
 /* Dernier Chrono : les chronos sur l'écran du plateau */
 .d3 .mural .chronos.grand{width:92cqw;gap:2cqw;font-size:6cqh}.d3 .mural .chronos.grand strong{font-size:40cqh}.d3 .mural:has(.dit) .chronos.grand strong,.d3 .mural.rev .chronos.grand strong{font-size:27cqh}.d3 .mural .chronos.grand:has(li:nth-child(5)) strong{font-size:17cqh}.d3 .mural:has(.dit,.question) .chronos.grand:has(li:nth-child(5)) strong{font-size:11cqh}.d3 .mural:has(.question) .chronos.grand{font-size:4.6cqh}.d3 .mural:has(.question) .chronos.grand strong{font-size:13cqh}
+.d3 .mural .champion em{font-size:5cqh}

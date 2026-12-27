@@ -23,11 +23,13 @@ export function memeMusique(dite, m) {
   const [t, a] = String(dite || '').split(' — '), titre = x => egal(x, [m.w, m.w.replace(/\s*[([].*$/, '')]), art = x => egal(x, [m.a, ...m.a.split(/ (?:&|feat\.?|et|x) |, /)]);
   if (a) return titre(t) && art(a) ? 3 : art(a) ? 1 : 0; if (titre(t)) return 3; return art(t) ? 1 : 0;
 }
+// Des marques qui ne sont pas dans le jeu : les suggestions ne disent pas lesquelles y sont.
+const LEURRES = 'Lacoste;Fila;Asics;Converse;Vans;Decathlon;Fiat;Jeep;Lexus;Jaguar;Cupra;Alpine;Lancia;Harley-Davidson;Kawasaki;Samsung;Sony;Nokia;Philips;Asus;Lenovo;Acer;Dell;Logitech;Capcom;Konami;Disney+;Prime Video;Canal+;Molotov;Uber;Uber Eats;Bolt;BlaBlaCar;Leboncoin;Cdiscount;Fnac;Darty;Castorama;Conforama;Intermarché;Casino;Cora;Coca-Cola;Fanta;Orangina;Nespresso;Nutella;KFC;Quick;Subway;Domino’s Pizza;Haribo;Milka;Lego;Playmobil;Michelin;TotalEnergies;BP;Esso;EDF;Engie;SFR;Free;Bouygues Telecom;La Poste;FedEx;UPS;DHL;Visa;American Express;BNP Paribas;Crédit Agricole;La Banque postale;EasyJet;KLM;Airbus;Nasa;Unesco;Croix-Rouge;WWF;UEFA;Fifa;Chanel;Dior;Louis Vuitton;Gucci;Zara;H&M;Uniqlo;Sephora'.split(';');
 const listes = {};
 const uniques = l => { const vus = new Set(); return l.filter(x => { const k = net(x); return k && !vus.has(k) && vus.add(k); }); };
 function reponses(k) {
-  if (k === 'juke') k = 'btm'; if (k !== 'btm') k = 'tout';
-  return listes[k] ||= (k === 'btm' ? uniques([...BANQUES.btm.map(x => x.a), ...BANQUES.btm.map(x => `${x.w} — ${x.a}`)]) : uniques([...BANQUES.bte.map(x => x.o), ...['images', 'emoji', 'repliques', 'indices', 'traduit'].flatMap(b => BANQUES[b].map(x => x.r))])).map(x => [x, net(x).split(' ')]);
+  if (k === 'juke') k = 'btm'; if (k !== 'btm' && k !== 'logos') k = 'tout';
+  return listes[k] ||= (k === 'btm' ? uniques([...BANQUES.btm.map(x => x.a), ...BANQUES.btm.map(x => `${x.w} — ${x.a}`)]) : k === 'logos' ? uniques([...BANQUES.logos.map(x => x.r), ...LEURRES]) : uniques([...BANQUES.bte.map(x => x.o), ...['images', 'emoji', 'repliques', 'indices', 'traduit'].flatMap(b => BANQUES[b].map(x => x.r))])).map(x => [x, net(x).split(' ')]);
 }
 /** Cinq réponses possibles pour ce qui est déjà écrit. */
 export function suggerer(k, ecrit) {
