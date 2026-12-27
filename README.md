@@ -18,6 +18,10 @@ Les points se corrigent à tout moment avec les boutons − et + sous chaque éq
 
 Sans TV, pour les drapeaux, silhouettes, emojis, lettres et la grille de thèmes, le bouton « Montrer à tous » passe l'image en plein écran, sans la réponse : tournez l'iPad vers les joueurs.
 
+### Rejoindre une partie depuis l'appli
+
+Quand le jeu est installé, l'appareil photo du téléphone ouvre le QR code dans le navigateur, pas dans l'appli. Touchez plutôt « Équipe », puis « Scanner le QR code » : le jeu le lit lui-même. Le même bouton existe pour l'écran TV et pour « Changer d'appareil ». Sans autorisation de l'appareil photo, on peut prendre le code en photo ou le taper.
+
 ### Installer le jeu comme une appli
 
 L'accueil propose « Installer le jeu comme une appli ». Sur Android et sur ordinateur (Chrome, Edge), le navigateur ouvre sa fenêtre d'installation. Sur iPhone et iPad, Apple ne le permet pas : le bouton montre les gestes (Partager, « Sur l'écran d'accueil »). Il disparaît quand le jeu est ouvert depuis son icône. Tout est dans `js/installer.js`.
@@ -147,6 +151,7 @@ Pour refaire les images en relief des téléphones et de l'iPad (`img/masc` et `
 
 - Sons, musiques d'ambiance et jingles : montés pour ce jeu à partir de prises de son du domaine public et de deux banques d'instruments libres. Le détail est dans [sounds/CREDITS.md](sounds/CREDITS.md).
 - [PeerJS](https://peerjs.com), [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator), [Phosphor Icons](https://phosphoricons.com), [flag-icons](https://flagicons.lipis.dev) : licence MIT.
+- [jsQR](https://github.com/cozmo/jsQR) : licence Apache 2.0.
 - [three.js](https://threejs.org), allégé dans `vendor/three.mjs` : licence MIT.
 - Cartes : Natural Earth, domaine public.
 - Polices Bagel Fat One et Bricolage Grotesque : SIL Open Font License.
