@@ -70,7 +70,7 @@ const H = {
   ouvrir() { G.R.qui = ''; G.R.ouvertA = Date.now(); buzzEnCours = null; },
   gagne(i, p, txt) { const e = H.team(i); if (!e) return; e.s += p; G.R.res.push({ id: i, p, txt }); G.R.gains[i] = (G.R.gains[i] || 0) + p; if (p) G.hist.push([i, p]); },
   tirer(b, n, marquer = true, deja = [], plan = null) { const ex = GENRES[b] ? [] : b === 'btm' || b === 'bte' || b === 'paroles' ? G.exclus.filter(x => STYLES[x] || ECRANS[x]) : G.exclus; let l = tirer(b, n + deja.length, ex, marquer && b !== 'echelle', plan && deja.length ? Array(n + deja.length).fill(plan[0]) : plan); if (deja.length) l = l.filter(x => !deja.includes(x.q || x.mot)).slice(0, n); return l; },
-  extrait: (cmd, m, o) => jouerExtrait(cmd, m, o), chansons: deja => tirerChansons(G.exclus.filter(x => STYLES[x]), deja), paroles, maj: () => maj(), vivant: R => !cedee && G.R === R, auto: () => !!pilote,
+  extrait: (cmd, m, o) => jouerExtrait(cmd, m, o), chansons: deja => tirerChansons(G.exclus.filter(x => STYLES[x] || x === 'Disney'), deja), paroles, maj: () => maj(), vivant: R => !cedee && G.R === R, auto: () => !!pilote,
   apres: (ms, f) => setTimeout(() => { f(); maj(); }, ms),
   puceEq: (e, a, v, txt) => `<${a ? `button data-a="${a}" data-v="${v}"` : 'span'} class="puce-eq" style="${teinte(e.c)}">${h(e.n)}${txt !== '' ? ` <b>${txt}</b>` : ''}</${a ? 'button' : 'span'}>`,
   stopTic() { tic(false); }, formules: FORMULES, duree: () => duréeTxt(minutes()),

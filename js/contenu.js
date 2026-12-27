@@ -162,18 +162,20 @@ export function tirer(banque, n, exclus = [], marquer = true, plan = null) {
 
 /* ---------- Chantez la suite ----------  z : décennie, g : langue (fr ou en) */
 const RECENTES = ['2020', '2010'], TUBES = ['2000', '90', '80'];
-const PLACES = [x => x.g === 'fr' && RECENTES.includes(x.z), x => x.g === 'en' && RECENTES.includes(x.z), x => RECENTES.includes(x.z), x => TUBES.includes(x.z), () => true];
-/** Cinq chansons qui ne se ressemblent pas : une française récente, une anglaise récente, une autre récente, un tube des années 80 à 2000, une au hasard. Pour chaque place, trois titres : si les paroles du premier n'arrivent pas, on essaie le suivant. */
+const PLACES = [x => x.g === 'fr' && RECENTES.includes(x.z), x => x.g === 'en' && RECENTES.includes(x.z), x => RECENTES.includes(x.z), x => TUBES.includes(x.z), () => true], DISNEY = () => true;
+/** Cinq chansons qui ne se ressemblent pas : une française récente, une anglaise récente, une autre récente, un tube des années 80 à 2000, une au hasard. Une fois sur deux, la dernière est une chanson de Disney (a : le film). Pour chaque place, trois titres : si les paroles du premier n'arrivent pas, on essaie le suivant. */
 export function tirerChansons(exclus = [], deja = []) {
-  const base = BANQUES.paroles.filter(x => permise(x, exclus) && bonne('paroles')(x) && !deja.includes(x.q)), vues = new Set(lireVues().paroles || []), libres = melange(base.length > 7 ? base : BANQUES.paroles), pris = new Set(), artistes = new Set();
+  const base = BANQUES.paroles.filter(x => permise(x, exclus) && bonne('paroles')(x) && !deja.includes(x.q)), vues = new Set(lireVues().paroles || []), libres = melange((base.length > 7 ? base : BANQUES.paroles).filter(x => x.s !== 'Disney')), disney = melange(base.filter(x => x.s === 'Disney')), pris = new Set(), artistes = new Set();
   const nom = x => x.a.split(/ et |, | & /)[0], prendre = ok => {
+    const canal = Math.random() < PART_CHANNEL, d = ok === DISNEY && disney.filter(x => !pris.has(x) && !artistes.has(nom(x))), dd = d && [d.filter(x => CHANNEL.has(x.a) === canal && !vues.has(cle(x))), d.filter(x => CHANNEL.has(x.a) === canal), d].find(l => l.length);
+    if (dd) { pris.add(dd[0]); artistes.add(nom(dd[0])); return dd[0]; }
     for (const l of [libres.filter(x => ok(x) && !vues.has(cle(x))), libres.filter(ok), libres]) { // jamais jouée d'abord
       const l2 = l.filter(x => !pris.has(x) && !artistes.has(nom(x))); if (!l2.length) continue;
       const z = melange([...new Set(l2.map(x => x.z))])[0], x = l2.find(y => y.z === z); pris.add(x); artistes.add(nom(x)); return x; // la décennie d'abord, pour que les plus fournies ne prennent pas toute la place
     }
     return null;
   };
-  const places = PLACES.map(ok => ({ ok, l: [prendre(ok)] })); for (let i = 0; i < 2; i++) places.forEach(p => p.l.push(prendre(p.ok)));
+  const places = [...PLACES.slice(0, -1), Math.random() < .5 ? DISNEY : PLACES.at(-1)].map(ok => ({ ok, l: [prendre(ok)] })); for (let i = 0; i < 2; i++) places.forEach(p => p.l.push(prendre(p.ok)));
   return melange(places.map(p => p.l.filter(Boolean)));
 }
 
