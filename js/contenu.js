@@ -121,6 +121,8 @@ const parNiveau = (liste, plan) => { const nb = {}, pris = []; liste = melange(l
 
 /** Tire n éléments : jamais vus d'abord, en variant les thèmes, en écartant les thèmes exclus. plan : le niveau voulu pour chacun. */
 const DECENNIES = new Set(['50', '60', '70', '80', '90', '2000', '2010', '2020']), styles = x => [x.th, ...(x.e || [])];
+/** Blind test musique : la part des titres sortis depuis 2000. z : l'époque d'un titre rangé dans un genre (rock, rap, zouk…). */
+const PART_RECENTE = .65, NEUVES = ['2000', '2010', '2020'], recente = x => NEUVES.includes(x.z) || styles(x).some(t => NEUVES.includes(t));
 const francaise = x => styles(x).some(t => t === 'fr' || t === 'fr1');
 /** Une question dont le thème est retiré ne sort pas. Une chanson de plusieurs styles : si on n'en garde que quelques-uns, un seul suffit ; sinon, aucun ne doit être retiré. */
 const permise = (x, exclus) => !x.th || (!x.e ? !exclus.includes(x.th) : exclus.filter(t => STYLES[t]).length > Object.keys(STYLES).length / 2 ? styles(x).some(t => !exclus.includes(t)) : !styles(x).some(t => exclus.includes(t)));
@@ -139,11 +141,18 @@ export function tirer(banque, n, exclus = [], marquer = true, plan = null) {
     return melange(pris); };
   const choisir = (liste, k) => { if (plan) return parNiveau(liste, plan.slice(-k)); if (genre) { const o = new Set(), l = melange(liste), neufs = l.filter(x => !o.has(x.o) && o.add(x.o)); return [...neufs, ...l.filter(x => !neufs.includes(x))].slice(0, k); } if (banque === 'btm' || banque === 'bte') return doser(liste, k); const pris = [], nb = {}, poids = x => nb[x.th] || 0; liste = melange(liste);
     while (pris.length < k && liste.length) { let m = 0; for (let i = 1; i < liste.length; i++) if (poids(liste[i]) < poids(liste[m])) m = i; const [x] = liste.splice(m, 1); nb[x.th] = (nb[x.th] || 0) + 1; pris.push(x); } return pris; };
+  const piocher = (base, n) => {
   let out = choisir(base.filter(x => !vues.has(cle(x))), n);
   if (out.length < n) { // tout est déjà passé : on reprend les plus anciennes, jamais celles des dernières parties
     const rang = new Map((lireVues()[banque] || []).map((k, i) => [k, i])), reste = base.filter(x => !out.includes(x)).sort((a, b) => (rang.get(cle(a)) ?? -1) - (rang.get(cle(b)) ?? -1)), m = n - out.length;
     out = out.concat(choisir(reste.slice(0, Math.max(m * 2, Math.ceil(reste.length / 3))), m));
   }
+  return out; };
+  let out;
+  if (banque === 'btm') { // les deux parts sont tirées à part : 65 % de titres sortis depuis 2000, le reste de toutes les époques d'avant
+    const q = n * PART_RECENTE, a = piocher(base.filter(recente), Math.floor(q) + (Math.random() < q % 1 ? 1 : 0)), b = piocher(base.filter(x => !recente(x)), n - a.length);
+    out = melange([...a, ...b, ...(a.length + b.length < n ? piocher(base.filter(x => recente(x) && !a.includes(x)), n - a.length - b.length) : [])]);
+  } else out = piocher(base, n);
   if (marquer) out.forEach(x => marquerVue(banque, x));
   return out;
 }

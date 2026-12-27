@@ -57,7 +57,7 @@ Le premier téléphone est le **téléphone principal** : lui seul envoie les ra
 ### Pour toutes les générations
 
 - La formule **« En famille »** est réglée par défaut, avec un temps de réponse « Tranquille » (une fois et demie plus long). « Normal » et « Rapide » se choisissent au salon ou dans les réglages.
-- Les blind tests dosent les styles selon leur popularité : tubes et chanson française souvent, jazz, K-pop ou pop japonaise plus rarement (réglage `POIDS` dans `js/contenu.js`). Chaque style peut être retiré dans les réglages.
+- Le Blind Test Musique passe 65 % de titres sortis depuis 2000, et les blind tests dosent les styles selon leur popularité : tubes et chanson française souvent, jazz, K-pop ou pop japonaise plus rarement (réglage `POIDS` dans `js/contenu.js`). Chaque style peut être retiré dans les réglages.
 - Les chants de Noël sont activés du 25 novembre au 6 janvier ; le reste de l'année, on peut les remettre dans les réglages.
 
 ### La difficulté
@@ -104,7 +104,9 @@ node tools/blindtest.mjs --sans-itunes  # Deezer seulement
 node tools/blindtest.mjs --nouveaux     # garde les titres déjà trouvés, cherche les autres
 ```
 
-Un identifiant de morceau Deezer en fin de ligne impose la bonne version (4e champ pour la musique, 6e pour l'écran).
+Un identifiant de morceau Deezer en fin de ligne impose la bonne version (4e champ pour la musique, 6e pour l'écran). Pour la musique, le 5e champ donne les autres catégories, et le 6e l'époque d'un titre récent rangé dans un genre (rock, rap, zouk…).
+
+Dans le Blind Test Musique, 65 % des titres sont sortis depuis 2000 (réglage `PART_RECENTE` dans `js/contenu.js`), le reste vient de toutes les époques d'avant.
 
 Aucune musique n'est stockée ici : le site lit les extraits de 30 secondes proposés par Deezer, et à défaut par iTunes.
 
