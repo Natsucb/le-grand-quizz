@@ -86,8 +86,8 @@ Fleuve de Londres ?|La Tamise
 Fleuve de Lyon, avec la Saône ?|Le Rhône
 Fleuve de l'Égypte ?|Le Nil
 Fleuve de Bordeaux ?|La Garonne
-Joueurs dans une équipe de handball ?|Sept
-Joueurs dans une équipe de volley ?|Six
+Nombre de joueurs dans une équipe de handball, sur le terrain ?|Sept
+Nombre de joueurs dans une équipe de volley, sur le terrain ?|Six
 Durée d'un match de foot ?|90 minutes
 Nombre de jours en juin ?|30
 Nombre de jours en août ?|31
@@ -208,10 +208,10 @@ La moitié de 250 ?|125
 17 + 19 ?|36
 10 % de 350 ?|35
 1 000 moins 250 ?|750
-Habitants de Lille ?|Les Lillois
-Habitants de Bordeaux ?|Les Bordelais
-Habitants de Monaco ?|Les Monégasques
-Habitants de Madrid ?|Les Madrilènes
+Nom des habitants de Lille ?|Les Lillois
+Nom des habitants de Bordeaux ?|Les Bordelais
+Nom des habitants de Monaco ?|Les Monégasques
+Nom des habitants de Madrid ?|Les Madrilènes
 Département numéro 75 ?|Paris
 Département numéro 06 ?|Les Alpes-Maritimes
 Ville de la quenelle ?|Lyon
@@ -270,8 +270,8 @@ Pluriel de « bijou » ?|Bijoux
 Pluriel de « festival » ?|Festivals
 Féminin de « neveu » ?|Nièce
 Féminin de « jars » ?|Oie
-Un siècle dure ?|100 ans
-Un quinquennat dure ?|Cinq ans
+Durée d'un siècle ?|100 ans
+Durée d'un quinquennat ?|Cinq ans
 Lettre après M ?|N
 Troisième mois de l'année ?|Mars
 Fête du 1er novembre ?|La Toussaint
@@ -492,24 +492,24 @@ Ville de la porcelaine française ?|Limoges
 Ville des 24 Heures ?|Le Mans
 Ville des remparts et des corsaires, en Bretagne ?|Saint-Malo
 Ville des arènes et des jeans ?|Nîmes
-Habitants de Paris ?|Les Parisiens
-Habitants de Marseille ?|Les Marseillais
-Habitants de Lyon ?|Les Lyonnais
-Habitants de Toulouse ?|Les Toulousains
-Habitants de Strasbourg ?|Les Strasbourgeois
-Habitants de Rennes ?|Les Rennais
-Habitants de Nice ?|Les Niçois
-Habitants de Grenoble ?|Les Grenoblois
-Habitants de Reims ?|Les Rémois
-Habitants de Londres ?|Les Londoniens
-Habitants de Rome ?|Les Romains
-Habitants de New York ?|Les New-Yorkais
-Habitants de Moscou ?|Les Moscovites
-Habitants de Bruxelles ?|Les Bruxellois
-Habitants du Danemark ?|Les Danois
-Habitants du pays de Galles ?|Les Gallois
-Habitants de Barcelone ?|Les Barcelonais
-Habitants de Berlin ?|Les Berlinois
+Nom des habitants de Paris ?|Les Parisiens
+Nom des habitants de Marseille ?|Les Marseillais
+Nom des habitants de Lyon ?|Les Lyonnais
+Nom des habitants de Toulouse ?|Les Toulousains
+Nom des habitants de Strasbourg ?|Les Strasbourgeois
+Nom des habitants de Rennes ?|Les Rennais
+Nom des habitants de Nice ?|Les Niçois
+Nom des habitants de Grenoble ?|Les Grenoblois
+Nom des habitants de Reims ?|Les Rémois
+Nom des habitants de Londres ?|Les Londoniens
+Nom des habitants de Rome ?|Les Romains
+Nom des habitants de New York ?|Les New-Yorkais
+Nom des habitants de Moscou ?|Les Moscovites
+Nom des habitants de Bruxelles ?|Les Bruxellois
+Nom des habitants du Danemark ?|Les Danois
+Nom des habitants du pays de Galles ?|Les Gallois
+Nom des habitants de Barcelone ?|Les Barcelonais
+Nom des habitants de Berlin ?|Les Berlinois
 Département numéro 59 ?|Le Nord
 Département numéro 31 ?|La Haute-Garonne
 Département numéro 44 ?|La Loire-Atlantique
@@ -1224,7 +1224,7 @@ Sport qui mêle ski de fond et tir ?|Le biathlon
 Sport qui mêle natation, vélo et course ?|Le triathlon
 Durée d'un match de rugby ?|80 minutes
 Durée d'une mi-temps au foot ?|45 minutes
-Joueurs dans une équipe de foot en salle, gardien compris ?|Cinq
+Nombre de joueurs dans une équipe de foot en salle, gardien compris ?|Cinq
 Fréquence des Jeux olympiques d'été ?|Tous les quatre ans
 Fréquence de la Coupe du monde de foot ?|Tous les quatre ans
 Ville des Jeux olympiques d'été 2024 ?|Paris
@@ -1723,7 +1723,7 @@ Chiffre romain V ?|Cinq
 Chiffre romain C ?|100
 Chiffre romain M ?|1 000
 Chiffre romain D ?|500
-Nombre porte-malheur ?|13
+Nombre qui porte malheur ?|13
 Numéro du SAMU ?|Le 15
 Numéro des pompiers ?|Le 18
 Numéro de la police ?|Le 17

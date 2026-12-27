@@ -156,13 +156,16 @@ Pour refaire les logos (`img/logos`, `data/logos.js`) : `node tools/logos.mjs <d
 
 Pour refaire les images en relief des téléphones et de l'iPad (`img/masc` et `img/3d`) : `node tools/rendus.mjs` (Playwright).
 
+Pour remonter les musiques d'attente : `python3 tools/fonds.py <dossier des morceaux>`. Pour remettre les régions sur la carte de France : `node tools/regions.mjs`.
+
 ## Crédits
 
 - Sons, musiques d'ambiance et jingles : montés pour ce jeu à partir de prises de son du domaine public et de deux banques d'instruments libres. Le détail est dans [sounds/CREDITS.md](sounds/CREDITS.md).
+- Musiques d'attente : [Kevin MacLeod](https://incompetech.com), licence CC BY 4.0, montées en boucle.
 - [PeerJS](https://peerjs.com), [qrcode-generator](https://github.com/kazuhikoarase/qrcode-generator), [Phosphor Icons](https://phosphoricons.com), [flag-icons](https://flagicons.lipis.dev) : licence MIT.
 - [jsQR](https://github.com/cozmo/jsQR) : licence Apache 2.0.
 - [three.js](https://threejs.org), allégé dans `vendor/three.mjs` : licence MIT.
-- Cartes : Natural Earth, domaine public.
+- Cartes : Natural Earth, domaine public. Régions de France : IGN et Insee, contours simplifiés par [Grégoire David](https://github.com/gregoiredavid/france-geojson), Licence Ouverte.
 - Logos : [Simple Icons](https://simpleicons.org) et [SVG Logos](https://github.com/gilbarbara/logos), dessins en CC0. Les marques et leurs logos appartiennent à leurs propriétaires.
 - Photos des célébrités, des monuments et des objets : Wikimedia Commons, avec l'auteur et la licence affichés sous chaque photo à la révélation.
 - Polices Bagel Fat One et Bricolage Grotesque : SIL Open Font License.

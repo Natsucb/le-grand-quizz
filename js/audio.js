@@ -1,6 +1,6 @@
 // Le son du plateau (Web Audio) + le lecteur d'extraits pour les blind tests. Les fichiers viennent de tools/sons.py, tools/jingles.py et tools/buzzers.py.
 import { BUZZERS, SURPRISES, tirerSurprise } from './buzzers.js';
-const ESSENTIELS = ['tap', 'connexion', 'juste', 'faux', 'points', 'revele', 'temps', 'tictac', 'roulement', 'fanfare', 'bravo', 'applaudissements', 'oooh', 'hourra', 'trombone', 'jingle', 'souffle', 'musique-accueil', 'musique-reflexion', 'musique-rafale', 'musique-suspense', 'musique-finale'];
+const ESSENTIELS = ['tap', 'connexion', 'juste', 'faux', 'points', 'revele', 'temps', 'tictac', 'roulement', 'fanfare', 'bravo', 'applaudissements', 'oooh', 'hourra', 'trombone', 'jingle', 'souffle', 'western', 'musique-reflexion', 'musique-rafale', 'musique-suspense', 'musique-finale'];
 /* La boîte à bruitages du maître du jeu : nom, pictogramme, durée en secondes. */
 export const BOITE = {
   'Le public': { applaudissements: ['Applaudir', '👏', 5.9], hourra: ['Hourra', '🙌', 4.9], rires: ['Rires', '😂', 4.9], oooh: ['Oooh', '😮', 3.6], choc: ['Le choc', '😱', 2.4], huees: ['Huées', '👎', 4.0], rythme: ['En rythme', '🤝', 6.7], confetti: ['Confettis', '🎉', 2.1] },
@@ -9,10 +9,15 @@ export const BOITE = {
   'En musique': { fanfare: ['Fanfare', '🎺', 6.4], bravo: ['Bravo', '🏅', 3.1], violon: ['Violon triste', '🎻', 6.3], slow: ['Slow', '🎷', 5.3], western: ['Western', '🤠', 4.9], corrida: ['Olé', '💃', 3.7], cirque: ['Cirque', '🎪', 4.4], jingle: ['Générique', '📺', 9.1] },
   'Les animaux': { 'buzz-vache': ['Meuh', '🐮', 1.7], coq: ['Cocorico', '🐓', 2.3], mouton: ['Bêêê', '🐑', 2.2], chat: ['Miaou', '🐱', 1.0], canard: ['Coin coin', '🦆', 2.6], loup: ['Au loup', '🐺', 4.9] }
 };
-const BUZZ = Object.keys(BUZZERS).map(k => 'buzz-' + k), BRUITAGES = Object.values(BOITE).flatMap(Object.keys), NOMS = new Set([...ESSENTIELS, ...BUZZ, ...BRUITAGES]);
+/** Les musiques d'attente au choix, à l'accueil et aux classements : de vrais morceaux de Kevin MacLeod, préparés par tools/fonds.py, plus l'air du jeu. */
+export const ATTENTES = { 'fond-bossa': 'Bossa nova', 'fond-piano': 'Piano-bar', 'fond-lounge': 'Lounge', 'fond-swing': 'Jazz swing', 'fond-hall': 'Hall d’hôtel', 'fond-ascenseur': 'Ascenseur', 'fond-guitare': 'Guitare au soleil', 'fond-veranda': 'Sous la véranda', 'fond-reve': 'Rêverie', 'fond-noel': 'Noël jazz', 'musique-accueil': 'L’air du jeu' };
+const DOUCES = ['doux-pensif', 'doux-enquete']; // sous les logos et les photos qui se dévoilent
+const BUZZ = Object.keys(BUZZERS).map(k => 'buzz-' + k), BRUITAGES = Object.values(BOITE).flatMap(Object.keys), NOMS = new Set([...ESSENTIELS, ...Object.keys(ATTENTES), ...DOUCES, ...BUZZ, ...BRUITAGES]);
 // Les musiques tournent en rond : la reprise se fait à l'intérieur du fichier (durée exacte du motif), donc sans trou.
-const BOUCLES = { 'musique-accueil': 64 * 60 / 122, 'musique-reflexion': 64 * 60 / 104, 'musique-rafale': 64 * 60 / 142, 'musique-suspense': 32 * 60 / 92, 'musique-finale': 15, tictac: 2 }, GARDE = .06;
-const FONDS = { 'musique-accueil': .34, 'musique-reflexion': .5, 'musique-rafale': .36, 'musique-suspense': .55, 'musique-finale': .5 };
+const BOUCLES = { 'musique-accueil': 64 * 60 / 122, 'musique-reflexion': 64 * 60 / 104, 'musique-rafale': 64 * 60 / 142, 'musique-suspense': 32 * 60 / 92, 'musique-finale': 15, tictac: 2,
+  // les vrais morceaux partent de leur début, puis tournent sur un passage : [où il commence, combien il dure]
+  'fond-hall': [21.6874, 104.9925], 'fond-bossa': [13.2354, 109.7220], 'fond-piano': [21.9196, 64.0093], 'fond-swing': [22.7556, 100.3894], 'fond-ascenseur': [25.4491, 93.6586], 'fond-guitare': [8.4521, 105.3836], 'fond-veranda': [25.2169, 103.7838], 'fond-lounge': [8.7307, 88.6154], 'fond-reve': [9.1951, 104.7288], 'fond-noel': [12.7245, 99.5556], 'doux-pensif': [19.9692, 69.6193], 'doux-enquete': [21.7339, 63.6320] }, GARDE = .06;
+const FONDS = { 'musique-accueil': .34, 'musique-reflexion': .5, 'musique-rafale': .36, 'musique-suspense': .55, 'musique-finale': .5 }; for (const n in ATTENTES) FONDS[n] ||= .32; for (const n of DOUCES) FONDS[n] = .36;
 let ctx, maitre, table, effets, musiques, oreille, fond, leger = false, volume = 0.9, muet = false; const tampons = {}, enCours = {};
 export const lecteur = new Audio(); lecteur.preload = 'auto';
 // Une demi-seconde de silence : iPhone et iPad ne savent pas lire un fichier plus court.
@@ -49,12 +54,13 @@ function creuser(d, fond = .32) { const t = ctx.currentTime, g = musiques.gain; 
 const GAMME = [0, 2, 4, 5, 7, 9, 12]; let serie = 0, dernier = 0;
 const hauteur = nom => { if (nom === 'faux') serie = 0; if (nom === 'tap' || nom === 'points') return 1 + (Math.random() - .5) * .05; if (nom !== 'juste') return 1; const t = ctx.currentTime; serie = t - dernier < 12 ? serie + 1 : 0; dernier = t; return 2 ** (GAMME[Math.min(serie, 6)] / 12); };
 const bruits = new Set();
+// Un morceau entier pèse lourd : on n'en garde qu'un seul en mémoire.
 export async function jouer(nom, { boucle = false, gain = 1 } = {}) {
   if (nom.startsWith('jingles/')) return jingle(nom); if (nom === 'chut') return chut(); if (nom === 'buzz-surprise') nom = 'buzz-' + tirerSurprise();
-  if (!ctx || !NOMS.has(nom)) return; if (nom.startsWith('buzz-')) retenir(nom); const jeton = {}; if (boucle) { arreter(nom); enCours[nom] = jeton; }
+  if (!ctx || !NOMS.has(nom)) return; if (nom.startsWith('buzz-')) retenir(nom); if (ATTENTES[nom]) for (const n in ATTENTES) if (n !== nom) delete tampons[n]; const jeton = {}; if (boucle) { arreter(nom); enCours[nom] = jeton; }
   const b = await charger(nom); if (!b || (boucle && enCours[nom] !== jeton)) return;
   const s = ctx.createBufferSource(), g = ctx.createGain(); s.buffer = b; g.gain.value = gain; s.connect(g).connect(boucle && nom !== 'tictac' ? musiques : effets);
-  if (boucle) { s.loop = true; s.loopStart = GARDE; s.loopEnd = GARDE + BOUCLES[nom]; g.gain.value = 0; g.gain.setTargetAtTime(gain, ctx.currentTime, nom === 'tictac' ? .02 : .5); s.start(0, GARDE); enCours[nom] = { s, g }; return; }
+  if (boucle) { s.loop = true; const [a, d] = [BOUCLES[nom]].flat().length > 1 ? BOUCLES[nom] : [0, BOUCLES[nom]]; s.loopStart = GARDE + a; s.loopEnd = GARDE + a + d; g.gain.value = 0; g.gain.setTargetAtTime(gain, ctx.currentTime, nom === 'tictac' ? .02 : .5); s.start(0, GARDE); enCours[nom] = { s, g }; return; }
   s.playbackRate.value = hauteur(nom); s.start(); if (nom !== 'tap') creuser(b.duration); const x = { s, g }; bruits.add(x); s.onended = () => bruits.delete(x);
 }
 /** Coupe tous les bruitages en cours, en douceur. */
@@ -66,13 +72,13 @@ export function energie() {
   spectre ||= new Uint8Array(oreille.frequencyBinCount); oreille.getByteFrequencyData(spectre); let b = 0, n = 0; for (let i = 1; i < 90; i++) { n += spectre[i]; if (i < 4) b += spectre[i]; } entendu.n = Math.min(1, n / 89 / 165); entendu.b = Math.max(0, Math.min(1, (b / 3 - 110) / 125)); return entendu;
 }
 /* Chaque épreuve a son jingle (sounds/jingles). Un seul à la fois : il s'efface dès que l'épreuve commence. */
-let enJingle = null;
+let enJingle = null; const nomJingle = k => k === 'face' ? 'western' : 'jingles/' + k; // Le Duel s'ouvre sur l'air de western de la boîte à sons
 async function jingle(nom) {
-  if (!ctx) return; finJingle(); const j = enJingle = {}, b = await charger(nom); if (!b || enJingle !== j) return;
+  if (!ctx) return; finJingle(); const j = enJingle = {}, b = await charger(nomJingle(nom.slice(8))); if (!b || enJingle !== j) return;
   const s = j.s = ctx.createBufferSource(), g = j.g = ctx.createGain(); s.buffer = b; g.gain.value = .8; s.connect(g).connect(effets); s.start();
 }
 export function finJingle() { const j = enJingle; enJingle = null; if (j?.s) { j.g.gain.setTargetAtTime(0, ctx.currentTime, .15); j.s.stop(ctx.currentTime + .9); } }
-export const preparer = k => { if (ctx && k) charger('jingles/' + k); };
+export const preparer = k => { if (!ctx || !k) return; charger(nomJingle(k)); if (['logos', 'flou', 'images'].includes(k)) DOUCES.forEach(charger); };
 /* Le choc du buzzer, fabriqué sur place pour partir sans délai : un coup grave et un petit claquement. */
 export function choc() {
   if (!ctx) return; const t = ctx.currentTime, o = ctx.createOscillator(), g = ctx.createGain(), n = Math.floor(ctx.sampleRate * .05), b = ctx.createBuffer(1, n, ctx.sampleRate), x = b.getChannelData(0), s = ctx.createBufferSource(), f = ctx.createBiquadFilter(), v = ctx.createGain();

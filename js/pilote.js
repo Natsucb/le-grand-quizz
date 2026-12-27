@@ -3,7 +3,7 @@
 // Trois façons de répondre : toucher une proposition, écrire (avec des suggestions), ou parler. Quand on parle, une autre équipe voit la réponse et juge.
 import { EPREUVES, figer, repartir } from './epreuves.js';
 import { egal, memeMusique } from './accepter.js';
-import { PAR_PAGE, pl, deEq, liste } from './ui.js';
+import { pl, deEq, liste } from './ui.js';
 
 const M = { oral: EPREUVES.qcm.m, buzzer: EPREUVES.buzz.m, saisie: EPREUVES.nombre.m, globe: EPREUVES.lieu.m, themes: EPREUVES.carte.m, grille: EPREUVES.grille.m, echelle: EPREUVES.echelle.m, nioui: EPREUVES.nioui.m, cartes: EPREUVES.mime.m, rafale: EPREUVES.rafale.m, encheres: EPREUVES.encheres.m, marathon: EPREUVES.marathon.m, chant: EPREUVES.paroles.m, face: EPREUVES.face.m, fatal: EPREUVES.fatal.m };
 /** Le Petit Bac demande quelqu'un pour vérifier les copies : il reste réservé aux parties avec un maître du jeu. */
@@ -12,6 +12,7 @@ const VIVE_VOIX = ['buzz', 'commun', 'phrase', 'depart']; // au buzzer, mais à 
 const LIBRES = ['voyelles', 'anagrammes']; // sans suggestions : elles donneraient la réponse
 const AIDES = [['cash', 'Cash : 4 points'], ['carre', 'Carré : 2 points'], ['duo', 'Duo : 1 point']];
 const verbe = (n, un, des) => `${n} ${/^les /i.test(n) ? des : un}`;
+const relire = n => Math.min(26, 7 + 1.7 * n); // le temps de lire les réponses ratées
 const texte = s => String(s || '').replace(/<br>/g, '\n').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, '’').replace(/&amp;/g, '&');
 
 /** c : ce que la page du jeu prête au pilote { G(), H, agir, gestes, enLigne, devoiles, suite, maj } */
@@ -77,7 +78,7 @@ export function creerPilote(c) {
       if (t === 'jeu') return [juger(j), { eq: j, in: { k: 'go', l: 'Je passe', doux: 1 }, fait: () => agir('note', '0') }];
       if (t === 'decide') return [choix(tour, [`On garde ${pl(R.pot, 'point')}`, `On tente ${2 ** R.c}`], i => agir(i ? 'encore' : 'stop', ''), 'Quitte ou double ?')];
     }
-    if (m === M.chant) { if (t === 'theme') return [choix(tour, R.l.map(x => `${x.w} — ${x.a}`), i => agir('chanson', String(i)), 'Quelle chanson choisissez-vous ?', { dev: R.dev?.l })]; if (t === 'trou') return [juger(tour)]; }
+    if (m === M.chant) { if (t === 'theme') { const neuves = R.refait !== R.i, l = R.l.map(x => `${x.w} — ${x.a}`); return [choix(tour, neuves ? [...l, 'Changer les chansons (une seule fois)'] : l, i => { if (i < l.length) return agir('chanson', String(i)); R.refait = R.i; agir('autres', ''); }, 'Quelle chanson choisissez-vous ?', { dev: R.dev?.l && neuves ? [...R.dev.l, R.dev.l.at(-1) + 600] : R.dev?.l })]; } if (t === 'trou') return [juger(tour)]; }
     if (m === M.grille && t === 'question') return [juger(tour)];
     if (m === M.echelle) {
       if (t === 'theme') return [choix(tour, R.th, i => agir('theme', R.th[i]), 'Choisissez un thème')];
@@ -100,7 +101,7 @@ export function creerPilote(c) {
     if (G.phase === 'suspense') { if (G.roule) return null; const d = c.devoiles(); return !d.fini ? [d.l.length ? 5 : 4, false, gestes.devoiler] : d.egal ? [7, false, gestes.departager] : [5, false, gestes.couronner]; }
     if (G.phase !== 'jeu' || !R || R.att) return null;
     const m = moteur(R), t = R.etape, x = R.items[R.i], tard = R.tard === no(R), hasard = l => l[Math.floor(Math.random() * l.length)];
-    if (t === 'reveal' || t === 'fin') { const o = mj(R), n = m === M.fatal ? 6 + 9.5 * Math.min(4, Math.ceil(R.faits.filter(x => !x).length / PAR_PAGE)) : m === M.chant ? R.x.ly.fin - R.x.ly.cut + 5 : m === M.rafale ? 4.5 + 9.5 * Math.min(4, Math.ceil((R.c + 1) / PAR_PAGE)) : Math.min(18, (m === M.themes || m === M.marathon || m === M.globe ? 9 : 5.5) + lu(texte(o.sec) + (o.anec || ''))); return [n, false, () => agir('suivant', ''), 1]; }
+    if (t === 'reveal' || t === 'fin') { const o = mj(R), n = m === M.fatal ? 6 + relire(R.faits.slice(0, R.c).filter(x => !x).length) : m === M.chant ? R.x.ly.fin - R.x.ly.cut + 5 : m === M.rafale ? 4.5 + relire(R.c + 1 - R.nb) : Math.min(18, (m === M.themes || m === M.marathon || m === M.globe ? 9 : 5.5) + lu(texte(o.sec) + (o.anec || ''))); return [n, false, () => agir('suivant', ''), 1]; }
     const juge = (s) => tard ? [10, true, () => verdict(R, false)] : [s, true, () => { R.tard = no(R); H.sfx('temps'); }]; // le temps est fini : le jury a encore dix secondes pour trancher
     const musique = (fort, apres, f) => { const n = no(R); if (!R.son && joue !== n) return [1.2, false, () => { joue = n; agir('jouer', ''); }]; return [R.son ? fort : apres, true, f]; };
     if (m === M.face) return t === 'duo' ? [25, true, () => agir('tirer', '')] : [7.5, false, () => agir('lancer', ''), 1];
@@ -159,7 +160,7 @@ export function creerPilote(c) {
       const patron = !e || prin && chef() === e; // e absent : c'est la télé elle-même, avec sa souris ou au doigt
       if (m.k === 'suite') { if (!e) { if (P.vite && !G.pause) abreger(); } else if (P.vite && !G.pause && m.n === P.cle) { P.prets.add(e.id); if (H.eq().filter(x => c.enLigne(x)).every(x => P.prets.has(x.id))) abreger(); } }
       else if (m.k === 'pause') pause(true); else if (m.k === 'reprise') pause(false); else if (!patron) return true;
-      else if (['formule', 'dose', 'rythme'].includes(m.k) && G.phase === 'salon') { if (m.k !== 'formule' || H.formules[m.v]) gestes[m.k](m.v); }
+      else if (['formule', 'dose', 'rythme', 'mus'].includes(m.k) && G.phase === 'salon') { if (m.k !== 'formule' || H.formules[m.v]) gestes[m.k](m.v); }
       else if (m.k === 'partir' && G.phase === 'salon' && G.eq.length > 1) gestes.partir();
       else if (m.k === 'passer' && G.pause) { const d = !!G.duel; pause(false); if (!d && ['jeu', 'intro'].includes(G.phase)) gestes.passer(); } else if (m.k === 'finir' && G.pause) { pause(false); gestes.finir(); }
       else if (m.k === 'suppr' && G.pause && H.team(m.v) && !c.enLigne(H.team(m.v)) && G.eq.length > 2) { gestes.suppr(m.v, null, true); }
@@ -176,7 +177,7 @@ export function creerPilote(c) {
   function vue(v, e, prin, tv) {
     const G = c.G(), R = G.R, a = v.auto = { chef: chef()?.n || '' }; if (e && prin && chef() === e) a.moi = 1;
     if (G.pause) a.pause = 1; if (G.pause && a.moi) a.partis = G.eq.length > 2 ? G.eq.filter(x => !c.enLigne(x)).map(x => ({ id: x.id, n: x.n })) : [];
-    if (G.phase === 'salon') { a.f = G.formule; a.dose = G.dose || 'moyen'; a.rythme = G.rythme || 1; a.dur = H.duree(); }
+    if (G.phase === 'salon') { a.f = G.formule; a.dose = G.dose || 'moyen'; a.rythme = G.rythme || 1; a.mus = c.musique(); a.dur = H.duree(); }
     if (v.ep && REGLES[v.ep.k]) v.ep.regle = REGLES[v.ep.k];
     if (P.f && P.cache && P.dur > 3000 && !G.pause) a.fil = { fin: P.fin, dur: P.dur }; if (P.vite && P.f && !G.pause) { a.n = P.cle; a.prets = [...P.prets]; }
     if (!R || G.phase !== 'jeu') return; const l = demandes(R), d = e && l.find(x => x.eq === e.id), oral = l.find(x => x.juge), doigt = l.find(x => x.tape);

@@ -38,15 +38,19 @@ function echelle(x, role, eq) {
   return `<div class="ech" role="img" aria-label="${x.n ? `Niveau ${x.n} sur 10` : 'Échelle de 1 à 10'}"><ol>${Array.from({ length: 10 }, (_, i) => `<li class="${x.n === 10 - i && x.haut !== false ? 'ici' : ''}"><span>${10 - i}</span></li>`).join('')}</ol><b class="pion ${bouge ? (x.haut === false ? 'chute' : 'grimpe') : ''} ${x.haut ? 'gagne' : ''}" style="${teinte(e?.c)};--de:${de};--a:${a};--t:-${bouge || 0}ms">${h((e?.n || '?').replace(/^(les|la|le|l’|l') ?/i, '').slice(0, 1).toUpperCase())}</b></div>`;
 }
 
-/** Les questions d'un passage de Rafale : [question, réponse, trouvée ?]. La télé les montre par pages. */
-export const PAR_PAGE = 6;
+/** Les questions d'un passage de Rafale : [question, réponse, trouvée ?]. Le maître du jeu en a la liste complète. */
 export const recap = l => `<ul class="recap">${l.map(([q, r, ok]) => `<li class="${ok ? 'su' : 'rate'}">${ico(ok ? 'ok' : 'no')}<span>${typo(q)}</span><b>${typo(r)}</b></li>`).join('')}</ul>`;
+/** Le même passage, vu de la télé, en un seul panneau : les questions ratées avec leur réponse, puis les réponses trouvées en étiquettes. */
+const RATES = 12;
+const retour = l => {
+  const non = l.filter(x => !x[2]), oui = l.filter(x => x[2]), n = Math.min(non.length, RATES), reste = non.length - n;
+  return `<div class="retour ${n > 5 ? 'deux' : ''} ${n > 8 ? 'serre' : ''}">${n ? `<h2>${ico('eye')}<span>${n > 1 ? 'Il fallait répondre' : 'La réponse ratée'}</span></h2><ul class="non">${non.slice(0, n).map(([q, r]) => `<li><span>${typo(q)}</span><b>${typo(r)}</b></li>`).join('')}</ul>${reste ? `<p>et ${pl(reste, 'autre question', 'autres questions')}</p>` : ''}` : ''}${oui.length ? `<h2 class="su">${ico('ok')}<span>${n ? 'Bien trouvé' : 'Sans faute !'}</span></h2><ul class="oui">${oui.map(x => `<li>${typo(x[1])}</li>`).join('')}</ul>` : ''}</div>`;
+};
 /** La « scène » : même contenu pour la TV, les équipes et le maître du jeu. */
 export function scene(s, role, eq) {
   if (!s) return '';
   if (s.ech) { const { ech, ...r } = s; return `<div class="cote">${echelle(ech, role, eq)}<div>${scene(r, role)}</div></div>`; }
-  if (s.recap && s.page != null) { const n = Math.ceil(s.recap.l.length / PAR_PAGE), l = s.recap.l.slice(s.page * PAR_PAGE, (s.page + 1) * PAR_PAGE); return `<p class="etiq"><span>Les réponses${n > 1 ? ` (${s.page + 1} sur ${n})` : ''}</span></p>${recap(l)}`; }
-  if (s.recap && role === 'montre') return recap(s.recap.l);
+  if (s.recap && (s.page != null || role === 'montre')) return retour(s.recap.l);
   let o = s.fatal && !s.q ? chronos(s.fatal, role) : s.face && (s.face.grand || role !== 'tv' && role !== 'montre') ? s.face.grand ? affiche(s.face, role) : tableauDuel(s.face, 1) : '';
   if (s.lab) o += `<p class="etiq" style="--n:${s.lab.length}">${pastilleTh(s.th)}<span>${typo(s.lab)}</span>${s.niv ? `<span class="niv" role="img" aria-label="Question ${NIVEAUX[s.niv]}">${[1, 2, 3].map(i => `<i class="${i <= s.niv ? 'on' : ''}"></i>`).join('')}</span>` : ''}</p>`;
   if (s.img?.cache) o += `<figure class="visuel photo cachee" style="--r:${s.img.r}"><div><span>${ico('chut')}<b>Image cachée</b><small>Elle revient après la réponse</small></span></div><figcaption></figcaption></figure>`;

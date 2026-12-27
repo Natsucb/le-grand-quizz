@@ -21,6 +21,8 @@ const sansVoyelles = s => majus(s).replace(/[’'-]/g, ' ').replace(/[AEIOUY]/g,
 const secouer = s => { const a = [...majus(s)]; let m; do m = melange(a); while (m.join('') === a.join('')); return m.join(' '); };
 /** L'image cachée et les logos : l'image devient nette, ou le zoom recule, en 15 secondes, un peu plus quand le temps de réponse est long. a : le temps déjà écoulé, t : l'heure du départ (rien quand une équipe a la parole), d : la durée. */
 const DEBUT = { flou: 900, logos: 900 };
+/** Une petite musique douce pendant que l'image se dévoile. Elle se tait dès qu'une équipe a la parole. */
+const bercer = (R, H) => { if (DEBUT[R.k] || R.k === 'images') H.fond(R.etape === 'ouvert' ? R.i % 2 ? 'doux-enquete' : 'doux-pensif' : null); };
 export const figer = (R, pile) => { if (R.flou?.t) R.flou = { a: Math.max(0, ecoule(R.flou, Date.now()) - (pile ? 0 : 400)), t: 0, d: R.flou.d }; }; // l'image a bougé un peu pendant que le buzz voyageait : on revient à ce que l'équipe a vu
 export const repartir = R => { if (R.flou && !R.flou.t) R.flou.t = Date.now(); };
 const buzzer = {
@@ -50,7 +52,7 @@ const buzzer = {
     f.src = x.q; return f;
   },
   renfort: H => buzzer.fiche('buzz', H.tirer('buzz', 1, true, [], [2])[0]), // départage : une question à la fois, jusqu'à ce qu'une équipe trouve
-  prep(R, H) { R.res = []; if (R.face) R.face.qui = null; R.hors = R.duel ? H.eq().map(e => e.id).filter(i => !R.duel.includes(i)) : []; R.main = null; R.nb = 1; R.etape = 'ouvert'; R.son = false; const x = R.items[R.i]; if (DEBUT[R.k]) R.flou = { a: 0, t: Date.now() + DEBUT[R.k] + (R.i ? 0 : 1300), d: Math.round(7500 * (1 + H.rythme())) }; if (x.m) H.extrait('charger', x.m); H.ouvrir(); },
+  prep(R, H) { R.res = []; if (R.face) R.face.qui = null; R.hors = R.duel ? H.eq().map(e => e.id).filter(i => !R.duel.includes(i)) : []; R.main = null; R.nb = 1; R.etape = 'ouvert'; R.son = false; const x = R.items[R.i]; if (DEBUT[R.k]) R.flou = { a: 0, t: Date.now() + DEBUT[R.k] + (R.i ? 0 : 1300), d: Math.round(7500 * (1 + H.rythme())) }; if (x.m) H.extrait('charger', x.m); bercer(R, H); H.ouvrir(); },
   scene(R, t, H) {
     const x = R.items[R.i], rev = R.etape === 'reveal', s = { lab: x.lab, th: x.th, niv: x.niv, q: x.q, emo: x.emo, ch: x.ch, mot: x.mot, puces: x.puces, gros: !!x.puces };
     if (x.img) { s.img = { ...x.img, cr: rev ? x.img.cr : '' }; s.pre = R.items[R.i + 1]?.img.url; }
@@ -85,8 +87,9 @@ const buzzer = {
     if (R.etape === 'reveal') o.btns = [R.face ? B('suivant', face.fini(R) ? 'Résultat du duel' : 'Manche suivante', 'go', face.fini(R) ? 'trophy' : 'next') : R.k !== 'depart' ? suite(R) : R.res.length ? B('suivant', 'Annoncer la victoire', 'go', 'trophy') : B('suivant', 'Question suivante', 'go', 'next')];
     return o;
   },
-  buzz(R, H, t) { if (R.etape !== 'ouvert' || R.hors.includes(t)) return; R.etape = 'main'; R.main = t; figer(R); if (R.son) { H.extrait('stop'); R.son = false; } H.sfx('buzz-' + (H.team(t)?.b || 'marimba')); H.chrono(R.items[R.i].m ? 10 : 8); },
-  act(R, H, a, v) {
+  buzz(R, H, t) { if (R.etape !== 'ouvert' || R.hors.includes(t)) return; R.etape = 'main'; R.main = t; figer(R); bercer(R, H); if (R.son) { H.extrait('stop'); R.son = false; } H.sfx('buzz-' + (H.team(t)?.b || 'marimba')); H.chrono(R.items[R.i].m ? 10 : 8); },
+  act(R, H, a, v) { buzzer.agir(R, H, a, v); if (a !== 'suivant' && EPREUVES[R.k].m === buzzer) bercer(R, H); },
+  agir(R, H, a, v) {
     const x = R.items[R.i];
     if (a === 'jouer' || a === 'debut') { R.son = true; H.extrait(a); if (R.etape === 'ouvert') H.ouvrir(); }
     if (a === 'pause') { R.son = false; H.extrait('stop'); }
@@ -123,7 +126,7 @@ const face = {
   init(R, H, n) { R.paires = face.affiches(H.eq().map(e => e.id), n); R.face = { n: 0, deja: [] }; face.prep(R, H); },
   prep(R, H) {
     while (R.paires[R.face.n] && !R.paires[R.face.n].every(i => H.team(i))) R.face.n++; if (!R.paires[R.face.n]) return H.fin(); // une équipe est partie
-    R.duel = R.paires[R.face.n]; Object.assign(R.face, { jeu: null, l: null, mg: Object.fromEntries(R.duel.map(i => [i, 0])), prets: [], qui: null }); face.vide(R, 'duo');
+    if (R.face.n) H.sfx('western'); R.duel = R.paires[R.face.n]; Object.assign(R.face, { jeu: null, l: null, mg: Object.fromEntries(R.duel.map(i => [i, 0])), prets: [], qui: null }); face.vide(R, 'duo');
   },
   vide(R, etape) { Object.assign(R, { k: 'face', etape, items: [{}, {}, {}], i: 0, res: [], hors: [], main: null, son: false }); delete R.flou; },
   fini: R => !!R.defi || R.i >= 2 || Object.values(R.face.mg).some(v => v > 1),
@@ -376,7 +379,7 @@ const oral = {
     R.items = tours(H, n); const b = banqueDe(R), dose = b === 'qcm', eq = H.eq().length;
     if (!dose) R.qs = H.tirer(b, R.items.length).map(x => oral.fiche(R.k, x));
     else { // à chaque tour, toutes les équipes ont le même niveau ; de temps en temps, une histoire improbable s'invite
-      const plan = H.niveaux(n).flatMap(v => Array(eq).fill(v)), sur = plan.map(v => R.k === 'qcm' && v > 1 && Math.random() < .2), q = H.tirer(b, plan.filter((_, i) => !sur[i]).length, true, [], plan.filter((_, i) => !sur[i])), s = sur.some(Boolean) ? H.tirer('serieux', sur.filter(Boolean).length, true, [], plan.filter((_, i) => sur[i])) : [];
+      const plan = (R.k === 'cash' ? Array(n).fill(3) : H.niveaux(n)).flatMap(v => Array(eq).fill(v)), sur = plan.map(v => R.k === 'qcm' && v > 1 && Math.random() < .2), q = H.tirer(b, plan.filter((_, i) => !sur[i]).length, true, [], plan.filter((_, i) => !sur[i])), s = sur.some(Boolean) ? H.tirer('serieux', sur.filter(Boolean).length, true, [], plan.filter((_, i) => sur[i])) : [];
       R.qs = plan.map((_, i) => sur[i] ? oral.fiche('serieux', s.shift()) : oral.fiche(R.k, q.shift()));
     }
     oral.prep(R, H);
@@ -774,7 +777,7 @@ const chant = {
     const o = { btns: [], plus: '' }, x = R.x, L = (a, b) => `<div class="mj-ligne"><button data-a="${a}" class="b petit">${b}</button></div>`;
     if (R.etape === 'charge') o.plus = L('autres', 'Réessayer');
     if (R.etape === 'panne') o.btns = [B('finir', 'Passer cette épreuve', '', 'skip'), B('autres', 'Réessayer', 'go', 'undo')];
-    if (R.etape === 'theme') { o.lire = `${H.team(R.items[R.i])?.n || ''}, quelle chanson choisissez-vous ?`; o.btns = R.l.map((y, i) => B('chanson', `${y.w}, ${y.a}`, 'go', '', String(i))); }
+    if (R.etape === 'theme') { o.lire = `${H.team(R.items[R.i])?.n || ''}, quelle chanson choisissez-vous ?`; o.btns = R.l.map((y, i) => B('chanson', `${y.w}, ${y.a}`, 'go', '', String(i))); o.plus = `<div class="mj-ligne"><button data-a="autres" class="b">${ico('undo')}<span>Aucune ne leur va : 5 autres chansons</span></button></div>`; }
     if (['annonce', 'chante'].includes(R.etape)) { o.sec = h(x.ly.mots.join(' ')); o.petit = true; o.plus = L('recommencer', 'Reprendre au début'); }
     if (R.etape === 'trou') { o.sec = h(x.ly.mots.join(' ')); o.note = 'Il faut tous les mots, dans l’ordre. Une petite différence qui s’entend à peine, ça passe.'; o.btns = [B('faux', 'Raté', 'no', 'no'), B('juste', `Juste +${PRIX}`, 'ok', 'ok')]; o.plus = L('reecouter', 'Repasser les dernières secondes'); }
     if (R.etape === 'reveal') { o.sec = h(x.ly.mots.join(' ')); o.btns = [suiteTour(R, H)]; }
@@ -782,7 +785,7 @@ const chant = {
   },
   act(R, H, a, v) {
     if (a === 'finir' && R.etape === 'panne') return H.fin();
-    if (a === 'autres' && ['charge', 'panne'].includes(R.etape)) return chant.prep(R, H);
+    if (a === 'autres' && ['charge', 'panne', 'theme'].includes(R.etape)) { H.stop(); return chant.prep(R, H); }
     if (a === 'chanson' && R.etape === 'theme' && R.l[+v]) {
       R.x = R.l[+v]; marquerVue('paroles', R.x); if (STYLES[R.x.s]) marquerVue('btm', { q: R.x.q }); // la même chanson ne revient pas dans un blind test
       R.etape = 'annonce'; R.son = false; const j = R.jeton = Math.random(); H.stop(); H.extrait('charger', R.x); H.sfx('revele');
@@ -961,7 +964,7 @@ export const EPREUVES = {
   traduit: E('Traduit de travers', buzzer, 'rose', 'Des titres anglais traduits mot à mot en français', ['On a traduit mot à mot un titre anglais de chanson, de film, de série ou de jeu vidéo. « Cercle de feu », par exemple, c’est « Ring of Fire ».', 'Buzzez et donnez le vrai titre. Son nom français compte aussi, s’il en a un.', 'Une bonne réponse rapporte 2 points. Si vous vous trompez, les autres équipes peuvent buzzer.'], 8, 'titres', .4),
   plusmoins: E('Le Match', oral, 'bleu', 'Deux candidats : lequel est le plus grand, le plus vieux… ?', ['On compare deux choses et on demande à votre équipe laquelle est la plus grande, la plus ancienne ou la plus rapide.', 'Parlez-en entre vous, puis répondez à voix haute.', 'Si vous avez raison, vous gagnez 2 points. Si vous avez tort, vous ne perdez rien.'], 2, 'matchs', .5, true),
   bac: E('Petit Bac Express', bac, 'rose', 'Une lettre, cinq catégories, comme à l’école', ['On tire une lettre. Trouvez un mot qui commence par cette lettre dans chacune des cinq catégories, et tapez-les sur le téléphone.', 'Ne traînez pas : dès qu’une équipe a terminé, il ne reste que quelques secondes aux autres.', 'Chaque mot accepté par le maître du jeu rapporte 1 point, même si une autre équipe a trouvé le même.'], 2, 'lettres', 2.5),
-  cash: E('Cash, carré ou duo', oral, 'turquoise', 'Moins vous demandez d’aide, plus vous gagnez de points', ['On vous lit une question sans les réponses. Dites ensuite si vous la prenez en cash, en carré ou en duo.', 'En cash, vous répondez sans aide pour 4 points. En carré, on vous lit quatre réponses et ça vaut 2 points. En duo, il n’en reste que deux et ça vaut 1 point.', 'Si vous vous trompez en cash ou en carré, les autres équipes peuvent buzzer pour prendre 1 point.'], 2, 'questions', 1, true),
+  cash: E('Cash, carré ou duo', oral, 'turquoise', 'Moins vous demandez d’aide, plus vous gagnez de points', ['On vous lit une question sans les réponses. Elle est difficile, alors dites ensuite si vous la prenez en cash, en carré ou en duo.', 'En cash, vous répondez sans aide pour 4 points. En carré, on vous lit quatre réponses et ça vaut 2 points. En duo, il n’en reste que deux et ça vaut 1 point.', 'Si vous vous trompez en cash ou en carré, les autres équipes peuvent buzzer pour prendre 1 point.'], 2, 'questions', 1, true),
   carte: E('À la carte', themes, 'rose', 'Vous choisissez un thème, on vous pose trois questions dessus', ['On vous propose trois thèmes. Choisissez celui que vous préférez.', 'On vous pose trois questions sur ce thème, de plus en plus dures. La première vaut 1 point, la deuxième 2 et la troisième 3.', 'Vous pouvez en discuter entre vous. Une erreur ne coûte rien, on passe à la question suivante.'], 1, 'thèmes', 1.8, true),
   quitte: E('Quitte ou double', themes, 'violet', 'À chaque bonne réponse, vous pouvez doubler ou vous arrêter', ['Choisissez un thème parmi trois. La première question vaut 1 point.', 'Après chaque bonne réponse, vous avez le choix : prendre vos points et vous arrêter, ou tenter une question plus difficile pour doubler. Vous pouvez monter à 2, 4, puis 8 points.', 'Si vous vous trompez, vous repartez avec zéro pour cette épreuve. Les points des autres épreuves ne bougent pas.'], 1, 'thèmes', 2, true),
   cadeau: E('Cadeau empoisonné', themes, 'rouge', 'Donnez à une autre équipe le thème qu’elle va détester', ['On vous propose trois thèmes. Choisissez-en un et donnez-le à l’équipe de votre choix, de préférence celle que ça embête le plus.', 'L’équipe qui le reçoit doit répondre à une question dessus.', 'Si elle trouve, elle gagne 2 points. Si elle se trompe, c’est vous qui les gagnez.'], 1, 'cadeaux', 1, true),

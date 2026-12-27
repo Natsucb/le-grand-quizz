@@ -53,8 +53,8 @@ export async function creerStudio({ tropLent }) {
   }
   let but = {}, petit = false, change = 0;
   /** Une image à deviner : la caméra vient tout près du mur et les pupitres se baissent, jusqu'à la réponse. */
-  const depres = () => { const s = V?.phase === 'jeu' && V.sc; return !!s && (s.page != null || !!(s.img || s.map || s.emo || s.mot) && !s.res?.length && !s.face?.fin); };
-  const vueMur = () => V.sc.ch || V.sc.emo || V.sc.mot || V.sc.page != null ? Math.max(11.9, 20 / cam.aspect) : 11.3; // hauteur visible, en unités du décor
+  const depres = () => { const s = V?.phase === 'jeu' && V.sc; return !!s && !!(s.img || s.map || s.emo || s.mot) && !s.res?.length && !s.face?.fin; };
+  const vueMur = () => V.sc.ch || V.sc.emo || V.sc.mot ? Math.max(11.9, 20 / cam.aspect) : 11.3; // hauteur visible, en unités du décor
   function placer() { if (!V) return; but = places(petit); V.eq.forEach(e => { const b = but[e.id], P = postes[e.id]; if (!b || !P) return; if (P.x === null) { P.x = b.x; P.z = b.z; P.k = b.k; P.sous = 1; } }); }
   function animerPostes(dt) {
     const cv = salle.coul.cc.value; c1.color.copy(salle.coul.cb.value).lerp(cv, .4); c2.color.copy(salle.coul.cd.value).lerp(cv, .25); let suivi = null;

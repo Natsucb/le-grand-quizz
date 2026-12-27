@@ -2,6 +2,25 @@
 
 Les musiques d'ambiance, les jingles et les bruitages sont montés pour ce jeu par `tools/sons.py` et `tools/jingles.py`. Les buzzers des équipes sont fabriqués par `tools/buzzers.py`.
 
+## Musiques d'attente
+
+Morceaux de [Kevin MacLeod](https://incompetech.com), licence [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/). `tools/fonds.py` en tire un passage qui tourne en boucle et règle le volume.
+
+| Fichier | Morceau |
+|---|---|
+| fond-hall | Lobby Time |
+| fond-bossa | Bossa Antigua |
+| fond-piano | Backbay Lounge |
+| fond-swing | George Street Shuffle |
+| fond-ascenseur | Local Forecast - Elevator |
+| fond-guitare | Easy Lemon |
+| fond-veranda | Porch Swing Days |
+| fond-lounge | Airport Lounge |
+| fond-reve | Dreamy Flashback |
+| fond-noel | Nouvelle Noel |
+| doux-pensif | Deliberate Thought |
+| doux-enquete | Cool Vibes |
+
 ## Instruments
 
 - Banque GeneralUser GS 2.0.3, de S. Christian Collins : utilisation libre.

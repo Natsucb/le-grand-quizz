@@ -23,7 +23,7 @@ rafale~Pays des poupées gigognes ?|buzz~Quel pays est célèbre pour ses poupé
 rafale~Pays du flamenco ?|buzz~Dans quel pays danse-t-on le flamenco ?
 rafale~Pays du sauna ?|buzz~De quel pays vient le sauna ?
 rafale~Fleuve de l'Égypte ?|echelle~Quel grand fleuve traverse Le Caire ?|echelle~Quel fleuve traverse l'Égypte ?
-rafale~Joueurs dans une équipe de handball ?|buzz~Combien de joueurs compte une équipe de handball sur le terrain ?|qcm~Combien de joueurs a une équipe de water-polo dans l'eau ?
+rafale~Nombre de joueurs dans une équipe de handball, sur le terrain ?|buzz~Combien de joueurs compte une équipe de handball sur le terrain ?
 rafale~Nombre de cordes d'une guitare classique ?|marathon~Combien de cordes a une guitare classique ?
 rafale~Nombre de mousquetaires, avec d'Artagnan ?|marathon~Combien de mousquetaires avec d'Artagnan ?
 rafale~Nombre de cases d'un échiquier ?|echelle~Combien de cases a un échiquier ?|marathon~Combien de cases compte un échiquier ?|qcm~Combien de cases a un échiquier ?
@@ -53,7 +53,7 @@ rafale~« Rouge » en anglais ?|buzz~Comment dit-on « rouge » en anglais ?
 rafale~« Merci » en espagnol ?|qcm~Comment dit-on « merci » en espagnol ?
 rafale~Capitale de la Chine ?|marathon~Quelle est la capitale de la Chine ?
 rafale~11 × 11 ?|marathon~Combien font 11 × 11 ?
-rafale~Habitants de Monaco ?|buzz~Comment appelle-t-on les habitants de Monaco ?
+rafale~Nom des habitants de Monaco ?|buzz~Comment appelle-t-on les habitants de Monaco ?
 rafale~Ville du nougat ?|pari~Quelle ville de la Drôme est célèbre pour son nougat ?
 rafale~Ville des bêtises ?|echelle~Quelle ville du Nord est célèbre pour ses « bêtises » ?
 rafale~Plus grande planète ?|qcm~Quelle planète est la plus grande du système solaire ?|qcm~Quelle planète a une grande tache rouge ?
@@ -230,7 +230,7 @@ rafale~Plante sous laquelle on s'embrasse au Nouvel An ?|buzz~Sous quelle plante
 rafale~Plante à quatre feuilles qui porte bonheur ?|qcm~Que porte-t-on sur soi à quatre feuilles pour avoir de la chance ?
 rafale~Premier jour de la semaine en France ?|buzz~Quel jour de la semaine a le plus mauvaise réputation ?
 rafale~Chiffre romain X ?|rafale~Quel nombre s'écrit X en chiffres romains ?
-rafale~Nombre porte-malheur ?|serieux~Quel jour porte malheur en Grèce et en Espagne ?
+rafale~Nombre qui porte malheur ?|serieux~Quel jour porte malheur en Grèce et en Espagne ?
 rafale~Numéro de la police ?|echelle~Quel numéro appelle-t-on pour la police ?
 rafale~Noces de 25 ans de mariage ?|buzz~Que fête-t-on après 25 ans de mariage ?
 rafale~Noces de 60 ans de mariage ?|qcm~Quelles noces fête-t-on après 60 ans ?
