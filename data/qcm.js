@@ -93,7 +93,6 @@ lit3|Quel est le numéro de l'astéroïde du Petit Prince ?|B 612|A 113|C 3|B 52
 lit3|De quelle race est Milou, le chien de Tintin ?|Un fox-terrier|Un caniche|Un westie|Un bichon|Fox-terrier à poil dur. Hergé lui a donné le surnom d'une petite amie de jeunesse, Malou.
 lit3|Dans « Le Seigneur des anneaux », où faut-il détruire l'Anneau ?|La Montagne du Destin|Le gouffre de Helm|La Moria|Minas Tirith|« Le Seigneur des anneaux » devait tenir en un livre. L'éditeur l'a coupé en trois, parce que le papier coûtait cher après la guerre.
 lit1|Qui a écrit « Le Malade imaginaire » ?|Molière|Racine|Corneille|Marivaux|Il jouait le malade quand il a fait un malaise sur scène. Il est mort chez lui quelques heures après.
-lit2|Quel roman de George Orwell invente Big Brother ?|1984|Le Meilleur des mondes|Fahrenheit 451|La Ferme des animaux|Le roman est sorti en 1949. Pour le titre, on raconte qu'Orwell a simplement inversé les chiffres de 1948.
 lit2|Qui a créé Sherlock Holmes ?|Arthur Conan Doyle|Agatha Christie|Edgar Allan Poe|Maurice Leblanc|Il en a eu assez de son détective et l'a fait mourir. Les lecteurs étaient si furieux qu'il a dû le ressusciter.
 lit3|Quelle maison de Poudlard a pour emblème un blaireau ?|Poufsouffle|Serdaigle|Gryffondor|Serpentard|La maison des travailleurs et des loyaux. Leur salle commune est juste à côté des cuisines : ce sont les plus malins.
 sport2|Combien de points vaut un essai au rugby à XV, sans la transformation ?|5|3|4|7|Ça n'a pas toujours été le cas : l'essai valait trois points jusqu'en 1971, puis quatre, et cinq depuis 1992.
@@ -817,4 +816,150 @@ auto3|Quel constructeur a produit la voiture la plus vendue de l'histoire, la Co
 auto3|Dans quel pays est née la marque Skoda ?|La Tchéquie (République tchèque)|La Pologne|La Roumanie|La Slovénie|Le groupe Volkswagen l'a rachetée dans les années 90. Avant, on s'en moquait. Plus maintenant.
 auto2|Dans lequel de ces pays conduit-on à gauche ?|Le Japon|La Corée du Sud|Le Mexique|La Chine|Comme l'Australie, l'Inde et une cinquantaine d'autres pays et territoires.
 auto3|Quel moteur porte le nom de son inventeur allemand, né à Paris ?|Le diesel|Le moteur Wankel|Le moteur Otto|Le moteur Stirling|Rudolf Diesel a disparu d'un bateau en 1913, en traversant la Manche. Mystère complet.
+web1|Que fait-on quand on « ghoste » quelqu'un ?|On ne lui répond plus du tout|On l'insulte|On copie ses photos|On l'espionne|« Ghost », c'est un fantôme en anglais : on disparaît.
+web1|Que faites-vous quand vous « scrollez » ?|Vous faites défiler l'écran|Vous zoomez|Vous effacez un message|Vous baissez le son|Le défilement sans fin a été inventé en 2006. Son créateur a dit qu'il le regrettait.
+web2|Quelle entreprise possède YouTube ?|Google|Meta|Microsoft|Amazon|Achat fait en 2006, pour 1,65 milliard de dollars. À l'époque, tout le monde avait trouvé ça cher.
+web2|Combien de signes maximum comptait un tweet au début ?|140|100|200|280|Pour tenir dans un SMS. On est passé à 280 en 2017.
+web2|Que signale une « erreur 404 » ?|La page est introuvable|Le mot de passe est faux|Il y a un virus|Internet est coupé
+web2|À quoi sert un « captcha » ?|À vérifier qu'on est un humain|À cacher son adresse|À payer en ligne|À couper les pubs|En cochant les feux et les passages piétons, on a aussi entraîné des ordinateurs à les reconnaître.
+web2|Combien d'amis peut-on avoir au maximum sur Facebook ?|5 000|500|1 000|50 000
+web3|Où le Web a-t-il été inventé ?|Au CERN, près de Genève|À Harvard|Dans la Silicon Valley|À la Nasa|En 1989, pour que les physiciens partagent leurs documents. Le CERN l'a offert à tout le monde.
+web3|Combien de temps dure la toute première vidéo de YouTube ?|19 secondes|1 minute|3 minutes|7 minutes
+web3|Sous quel nom TikTok existe-t-il en Chine ?|Douyin|WeChat|Weibo|Baidu|Ce sont deux applications séparées, avec des vidéos différentes.
+treal1|Que sert-on aux candidats pendant l'épreuve de dégustation de « Koh-Lanta » ?|Des vers et des insectes|Des pizzas|Des piments|Du fromage
+treal1|Que risque un candidat « nominé » ?|L'élimination|Une amende|De gagner un voyage|De chanter seul|Le bon verbe français, c'est « nommer ». « Nominer » vient de l'anglais.
+treal2|Dans quel département se trouve le château de la « Star Academy » ?|La Seine-et-Marne|L'Yonne|L'Oise|Le Loiret|À Dammarie-les-Lys, le château des Vives-Eaux.
+treal2|En quelle année a commencé « Loft Story » en France ?|2001|1998|2004|2007|Des gens ont jeté des poubelles devant M6 pour protester.
+treal2|Que doit ranger un candidat éliminé de « Top Chef » ?|Ses couteaux|Sa toque|Son tablier|Ses casseroles
+treal2|Dans quelle ville était la villa de la première saison des « Anges » ?|Los Angeles|Miami|Ibiza|Marrakech|Le titre faisait un jeu de mots avec « la cité des Anges ».
+treal2|Quelle chaîne a diffusé « Les Marseillais » ?|W9|NRJ 12|TFX|C8
+treal3|Dans quel pays la première saison de « Koh-Lanta » a-t-elle été tournée ?|La Thaïlande|Les Philippines|Le Cambodge|Panama
+treal3|Qui a été battu en finale par Jenifer, dans la première « Star Academy » ?|Mario|Jean-Pascal|Houcine|Patrice|Jean-Pascal, le chouchou du public, était parti juste avant.
+treal3|Quel roman a donné l'idée du nom « Big Brother » ?|« 1984 »|« Le Meilleur des mondes »|« Fahrenheit 451 »|« Le Procès »|Chez George Orwell, Big Brother est le chef qui surveille tout le monde.
+snack1|Que met-on dans un croque-monsieur ?|Du jambon et du fromage|De la saucisse|Du poulet|Du thon|Avec un œuf dessus, il devient « madame ».
+snack1|Avec quoi fait-on le pop-corn ?|Du maïs|Du riz|Du blé|De l'avoine|Une goutte d'eau est coincée dans le grain. Quand elle bout, il explose.
+snack1|Quel burger s'appelle « Quarter Pounder » aux États-Unis ?|Le Royal Cheese|Le Big Mac|Le McChicken|Le Filet-O-Fish|À cause du système métrique, comme l'explique John Travolta dans « Pulp Fiction ».
+snack2|Quelle marque dit qu'il faut la secouer pour réveiller sa pulpe ?|Orangina|Fanta|Oasis|Schweppes
+snack2|De quel pays vient Red Bull ?|L'Autriche|Les États-Unis|L'Allemagne|La Suisse|La recette est inspirée d'une boisson thaïlandaise.
+snack2|Quel métier faisait l'inventeur du Coca-Cola ?|Pharmacien|Cuisinier|Barman|Épicier|John Pemberton, à Atlanta, en 1886.
+snack2|Que contient un McFlurry ?|De la glace|Du poulet|Des frites|Du poisson
+snack3|Quelle montagne est dessinée sur les premiers paquets de Toblerone ?|Le Cervin|Le mont Blanc|L'Eiger|Le Mont-Rose|On peut aussi y voir un ours, l'emblème de la ville de Berne.
+snack3|Dans quelle ville a ouvert le premier McDonald's officiel de France, en 1979 ?|Strasbourg|Paris|Lyon|Lille|Il y en avait déjà en région parisienne, mais la marque les a reniés : ils étaient trop sales.
+toutou2|À quoi servent surtout les moustaches du chat ?|À se repérer|À entendre|À respirer|À transpirer|Elles lui disent s'il peut passer dans un trou.
+toutou2|De quelle couleur est la langue du chow-chow ?|Bleue|Rose vif|Blanche|Orange|Elle est rose à la naissance, puis elle fonce en quelques semaines.
+toutou2|Combien de vies un chat a-t-il, selon les Anglais ?|Neuf|Sept|Cinq|Treize|En France, on ne lui en donne que sept.
+toutou2|À quelle race appartenait Rintintin ?|Berger allemand|Husky|Labrador|Colley|Trouvé bébé en Lorraine par un soldat américain, à la fin de la guerre de 14.
+toutou2|Lequel de ces aliments est dangereux pour un chien ?|Le chocolat|La carotte|Le riz|La courgette|Il élimine très mal la théobromine, une substance du cacao.
+toutou2|Par où un chien transpire-t-il ?|Les coussinets|Les oreilles|Le ventre|Le dos|Pour vraiment se rafraîchir, il halète.
+toutou3|Un chat à trois couleurs est presque toujours…|une femelle|un mâle|sourd|très jeune|Les gènes de l'orange et du noir sont sur le chromosome X. Il en faut deux pour avoir les deux couleurs.
+toutou3|Dans quel pays la race du berger australien a-t-elle été créée ?|Les États-Unis|L'Australie|L'Écosse|La Nouvelle-Zélande
+toutou3|Combien de dents a un chien adulte ?|42|32|28|36|Le chat n'en a que 30.
+dino2|Que veut dire « dinosaure », en grec ?|Lézard terrible|Grand dragon|Vieux monstre|Roi des bêtes
+dino2|Que mangeait le tricératops ?|Des plantes|Des œufs|Du poisson|D'autres dinosaures
+dino2|Quelle taille avait un vrai vélociraptor ?|Celle d'une dinde|Celle d'un homme|Celle d'un cheval|Celle d'une souris|Ceux du film sont inspirés d'un cousin plus grand, le deinonychus.
+dino2|De quoi le vélociraptor était-il couvert ?|De plumes|De poils|De piquants|D'une carapace|On voit encore les points d'attache sur les os de ses bras.
+dino2|Quel personnage joue Sam Neill dans « Jurassic Park » ?|Alan Grant|Ian Malcolm|John Hammond|Dennis Nedry
+dino2|Où le voleur du premier « Jurassic Park » cache-t-il les embryons ?|Dans une bombe de mousse à raser|Dans une chaussure|Dans un thermos|Dans un ours en peluche
+dino2|Pourquoi l'oviraptor a-t-il un nom qui veut dire « voleur d'œufs » ?|On s'est trompé sur son compte|Il en mangeait dix par jour|Il volait sans ailes|Il pondait chez les autres|On l'avait trouvé près d'un nid. C'était le sien, et il couvait.
+dino3|À quelle période vivait le tyrannosaure ?|Le Crétacé|Le Jurassique|Le Trias|Le Permien|Au tout début, c'est donc le titre du film qui est faux.
+dino3|Quel nom porte le tyrannosaure vedette du musée de Chicago ?|Sue|Lucy|Rexy|Stan|Du nom de celle qui l'a trouvé, Sue Hendrickson.
+dino3|Qui a inventé le mot « dinosaure », au XIXe siècle ?|Richard Owen|Charles Darwin|Georges Cuvier|Jules Verne
+record1|Quel mammifère est le plus lent ?|Le paresseux|La tortue|L'éléphant|Le koala|Il descend de son arbre une fois par semaine, pour faire ses besoins. La tortue, elle, est un reptile.
+record2|Combien mesure Burj Khalifa, la plus haute tour du monde ?|828 mètres|508 mètres|634 mètres|1 002 mètres
+record2|Quel est le plus petit os du corps humain ?|L'étrier, dans l'oreille|Le petit orteil|Le coccyx|La rotule|Trois millimètres.
+record2|Combien de hot-dogs Joey Chestnut a-t-il avalés en dix minutes, en 2021 ?|76|36|52|104|Pains compris. Ils les trempent dans l'eau pour que ça glisse.
+record2|Quel pays a la plus longue côte ?|Le Canada|L'Indonésie|L'Australie|La Norvège
+record2|Quel pays boit le plus de café par habitant ?|La Finlande|L'Italie|La France|Le Brésil|Presque quatre tasses par jour. La loi y prévoit des pauses café.
+record2|Combien de temps a duré le plus long match de tennis, à Wimbledon en 2010 ?|11 heures et 5 minutes|6 heures et 33 minutes|8 heures et 11 minutes|14 heures|Isner contre Mahut, sur trois jours. Le tableau des scores est tombé en panne à 47 partout.
+record3|Quelle température record a été relevée dans la Vallée de la Mort, en 1913 ?|56,7 degrés|48,5 degrés|52,1 degrés|63,2 degrés
+record3|Quel pays a le plus grand nombre d'îles ?|La Suède|La Grèce|L'Indonésie|Les Philippines|Plus de 260 000. Presque toutes sont désertes.
+record3|Quel animal à colonne vertébrale vit le plus longtemps ?|Le requin du Groenland|La tortue géante|La baleine bleue|Le perroquet|Au moins 270 ans. Il se reproduit vers 150 ans.
+noelt1|Que dit le Père Noël en riant ?|Ho ho ho|Hi hi hi|Ha ha ha|Hé hé hé
+noelt1|Combien y a-t-il de Rois mages ?|Trois|Deux|Quatre|Sept|La Bible ne donne pas leur nombre. On l'a déduit des trois cadeaux.
+noelt2|Qu'accrochait-on au sapin avant les boules ?|Des pommes|Des œufs|Des oranges|Des pommes de pin
+noelt2|Quel sapin perd le moins ses aiguilles ?|Le Nordmann|L'épicéa|Le mélèze|Le pin maritime
+noelt2|Quel jour fête-t-on Noël en Russie ?|Le 7 janvier|Le 24 décembre|Le 31 décembre|Le 15 janvier|L'Église russe suit un vieux calendrier, qui a treize jours de retard.
+noelt2|Quel jour les enfants espagnols reçoivent-ils surtout leurs cadeaux ?|Le 6 janvier|Le 24 décembre|Le 28 décembre|Le 1er janvier|Ce sont les Rois mages qui les apportent.
+noelt2|Quel code postal faut-il écrire pour le Père Noël canadien ?|H0H 0H0|N0E 1L0|P3R 3N0|S4P 1N0|Des milliers de bénévoles répondent aux lettres, dans une trentaine de langues.
+noelt3|Sans compter Rudolphe, combien de rennes tirent le traîneau ?|Huit|Six|Dix|Douze|Ils viennent d'un poème américain de 1823.
+noelt3|Quelle reine de France a fait installer un sapin à Versailles en 1738 ?|Marie Leszczynska|Marie-Antoinette|Anne d'Autriche|Catherine de Médicis
+noelt3|Dans quel pays la chèvre de paille géante de Gävle est-elle souvent brûlée par des farceurs ?|La Suède|La Finlande|L'Autriche|L'Islande|Depuis 1966, elle est partie en fumée une fois sur deux ou presque.
+college1|Quel mot est bien écrit ?|Parmi|Parmis|Parmit|Parmie
+college1|« J'ai couru » est à quel temps ?|Au passé composé|À l'imparfait|Au plus-que-parfait|Au passé simple
+college2|Quel est le carré de 12 ?|144|124|132|156
+college2|Quelle est la nature du mot « rapidement » ?|Un adverbe|Un adjectif|Un nom|Une préposition
+college2|Dans « Léa mange une pomme », quelle est la fonction d'« une pomme » ?|Complément d'objet direct|Sujet|Attribut|Complément d'objet indirect
+college2|Par quel tube la nourriture descend-elle dans l'estomac ?|L'œsophage|La trachée|L'aorte|L'intestin
+college2|Quel siècle appelle-t-on « siècle des Lumières » ?|Le XVIIIe|Le XVIe|Le XVIIe|Le XIXe
+college2|Comment dit-on « fromage » en espagnol ?|Queso|Jamón|Leche|Pan
+college3|Quelle est l'aire d'un triangle de base 10 et de hauteur 6 ?|30|60|16|36|Base fois hauteur, divisé par deux. C'est le « divisé par deux » qu'on oublie.
+college3|Combien de chromosomes a une cellule humaine ?|46|23|32|52|La pomme de terre en a 48.
+college3|Quel est le pH d'une solution neutre, comme l'eau pure ?|7|0|1|14
+jo2|Que représentent les cinq anneaux ?|Les continents|Les saisons|Les premiers pays|Les sports antiques
+jo2|Quel morceau de fer se trouve dans les médailles de Paris 2024 ?|Un bout de la tour Eiffel|Un bout de rail|Une pièce de la flamme|Un bout de la Bastille|Il pèse 18 grammes. Il vient de poutrelles changées pendant des travaux.
+jo2|Où se sont tenues les épreuves d'équitation des Jeux de Paris ?|À Versailles|À Chantilly|À Vincennes|À Deauville
+jo2|Que recevait le vainqueur aux Jeux d'Olympie, dans l'Antiquité ?|Une couronne d'olivier|Une médaille d'or|Un cheval|Une amphore de vin|Rentré chez lui, il pouvait aussi être nourri gratuitement toute sa vie.
+jo2|Que fait-on glisser au curling ?|Une pierre|Un palet en bois|Une boule|Un traîneau|Presque vingt kilos de granit, qui vient d'une petite île d'Écosse.
+jo2|Combien de médailles la France a-t-elle gagnées à Paris en 2024 ?|64|33|45|82
+jo3|Où ont eu lieu les épreuves de surf des Jeux de 2024 ?|À Tahiti|À Biarritz|À Hossegor|À La Réunion|Teahupo'o, à 15 700 kilomètres de Paris.
+jo3|Dans quelle langue annonce-t-on d'abord les médaillés, partout dans le monde ?|En français|En anglais|En grec|En latin|C'est la langue de Coubertin. L'anglais vient juste après.
+jo3|Quel mot a été ajouté à « Plus vite, plus haut, plus fort » en 2021 ?|Ensemble|Toujours|Demain|Unis
+basket1|À quelle hauteur est accroché le panier ?|3,05 mètres|2,50 mètres|2,75 mètres|3,50 mètres|C'était la hauteur du balcon du premier gymnase.
+basket2|Combien de secondes une équipe a-t-elle pour tirer ?|24|30|15|45
+basket2|Avec quoi a-t-on fait les premiers paniers ?|Des cageots à pêches|Des seaux|Des filets de pêche|Des chapeaux|Ils avaient un fond : il fallait un escabeau pour reprendre le ballon.
+basket2|Combien d'équipes jouent en NBA ?|30|20|24|36
+basket2|Dans quelle ville jouent les Rockets ?|Houston|Miami|Denver|Phoenix|La ville de la Nasa, évidemment.
+basket2|Combien de titres NBA Michael Jordan a-t-il gagnés ?|Six|Quatre|Sept|Trois|Il n'a jamais perdu une finale.
+basket2|Au bout de combien de fautes est-on exclu d'un match de NBA ?|Six|Trois|Quatre|Dix|En Europe, c'est cinq.
+basket3|Quel professeur de sport a inventé le basket, en 1891 ?|James Naismith|John Spalding|Red Auerbach|William Morgan|Un Canadien. Il devait occuper ses élèves pendant l'hiver.
+basket3|Quel joueur a servi de modèle au logo de la NBA ?|Jerry West|Michael Jordan|Magic Johnson|Larry Bird|La ligue ne l'a jamais dit officiellement.
+basket3|Quel Français a été choisi en premier de la draft 2024 ?|Zaccharie Risacher|Alexandre Sarr|Bilal Coulibaly|Tidjane Salaün|Un an après Wembanyama. Sarr a été choisi juste derrière, en deuxième.
+rugby1|Que porte un joueur dans la bouche pendant un match ?|Un protège-dents|Un chewing-gum|Un sifflet|Un micro
+rugby2|Combien de points vaut un drop ?|Trois|Un|Deux|Cinq
+rugby2|Quel pays a rejoint le Tournoi en 2000 ?|L'Italie|L'Espagne|Le Portugal|La Géorgie|Elle a battu l'Écosse dès son premier match.
+rugby2|Quel surnom porte l'équipe d'Argentine ?|Les Pumas|Les Condors|Les Gauchos|Les Taureaux|L'animal du maillot est un jaguar. Un journaliste s'était trompé, et c'est resté.
+rugby2|Combien de joueurs de chaque équipe forment la mêlée ?|Huit|Cinq|Six|Dix
+rugby2|Combien de finales de Coupe du monde la France a-t-elle perdues ?|Trois|Une|Deux|Aucune|En 1987, 1999 et 2011. La dernière par un seul point.
+rugby3|Quel numéro porte le demi de mêlée ?|Le 9|Le 7|Le 10|Le 15
+rugby3|Combien de minutes dure l'exclusion après un carton jaune ?|10|5|15|20
+rugby3|Combien de Coupes du monde l'Afrique du Sud a-t-elle gagnées ?|Quatre|Une|Deux|Trois|1995, 2007, 2019 et 2023. Une de plus que les All Blacks.
+rugby3|Quelle équipe danse le « Sipi Tau » avant ses matchs ?|Les Tonga|Les Fidji|Les Samoa|Le Japon|Chaque île a le sien : « Cibi » aux Fidji, « Siva Tau » aux Samoa.
+bolide2|Combien de points gagne le vainqueur d'un Grand Prix ?|25|10|15|50
+bolide2|Quelle vitesse une Formule 1 atteint-elle en pleine ligne droite ?|Environ 350 km/h|Environ 220 km/h|Environ 280 km/h|Environ 450 km/h
+bolide2|Quelle écurie Lewis Hamilton a-t-il rejointe en 2025 ?|Ferrari|McLaren|Aston Martin|Alpine
+bolide2|De quelle couleur est la bande du pneu tendre, le plus rapide ?|Rouge|Jaune|Blanche|Bleue|Jaune pour le médium, blanche pour le dur.
+bolide2|Sur quel circuit se courait le Grand Prix de France en 2022 ?|Le Castellet|Magny-Cours|Le Mans|Dijon
+bolide2|Dans quelle ville de casinos court-on la nuit depuis 2023 ?|Las Vegas|Macao|Atlantic City|Singapour
+bolide3|Combien de temps dure un très bon changement de pneus ?|Environ 2 secondes|Environ 5 secondes|Environ 8 secondes|Environ 12 secondes|Pour les quatre roues, avec une vingtaine de mécaniciens. Le record est de 1,80 seconde.
+bolide3|Que veut dire un drapeau bleu agité devant un pilote ?|Laisser passer un plus rapide|S'arrêter|Attention, huile sur la piste|Dernier tour
+bolide3|Quel Argentin a gagné cinq titres dans les années 50 ?|Juan Manuel Fangio|Carlos Reutemann|Nino Farina|Alberto Ascari|En 1958, il a été enlevé à Cuba, puis relâché le lendemain, bien traité.
+poke1|Que dit Pikachu quand il parle ?|« Pika pika »|« Pok pok »|« Chu chu »|« Zap zap »
+poke2|Quelle pierre fait évoluer Pikachu ?|La Pierre Foudre|La Pierre Feu|La Pierre Lune|La Pierre Soleil
+poke2|Sur quelle console sont sortis les premiers jeux Pokémon ?|La Game Boy|La Super Nintendo|La Nintendo 64|La Game Boy Advance
+poke2|Combien de badges faut-il pour entrer à la Ligue Pokémon ?|Huit|Quatre|Six|Dix
+poke2|Quel type est très efficace contre l'Eau ?|Plante|Feu|Roche|Sol|L'Électrik marche aussi.
+poke2|Combien de Pokémon compte la toute première génération ?|151|100|250|99|On en dépasse maintenant le millier.
+poke3|Quel type est arrivé avec les jeux X et Y, en 2013 ?|Fée|Acier|Ténèbres|Dragon|Pour calmer un peu les dragons, devenus trop forts.
+poke3|Dans quelle région se passent les jeux Or et Argent ?|Johto|Kanto|Hoenn|Sinnoh
+poke3|À quel niveau évolue Salamèche ?|16|10|20|36
+poke3|Quel Pokémon est sur la carte achetée plus de cinq millions de dollars par Logan Paul ?|Pikachu|Dracaufeu|Mewtwo|Tortank|C'était un prix de concours de dessin, au Japon, en 1998. On n'en connaît qu'une quarantaine.
+trone2|Combien d'anneaux ont été donnés aux hommes ?|Neuf|Trois|Sept|Douze|Trois pour les elfes, sept pour les nains, neuf pour les hommes.
+trone2|Combien de compagnons forment la Communauté de l'Anneau ?|Neuf|Sept|Huit|Douze
+trone2|Qui coupe l'Anneau de la main de Sauron ?|Isildur|Elrond|Aragorn|Gandalf
+trone2|Que perd Jaime Lannister ?|Une main|Un œil|Une oreille|Une jambe
+trone2|Quel animal est l'emblème des Lannister ?|Le lion|Le loup|Le cerf|L'ours
+trone2|Quelle chaîne américaine a produit « Game of Thrones » ?|HBO|Netflix|ABC|Fox
+trone3|Combien d'Oscars a reçus « Le Retour du roi » ?|11|7|9|14|Autant que « Titanic » et « Ben-Hur ». Il a gagné partout où il était nommé.
+trone3|Comment s'appelait Gollum avant de trouver l'Anneau ?|Sméagol|Déagol|Samsagace|Bolbo
+trone3|Quelle ville de Croatie sert de décor à Port-Réal ?|Dubrovnik|Split|Zadar|Zagreb|La ville a dû limiter le nombre de touristes.
+trone3|Comment s'appelle la grande épée de Ned Stark ?|Glace|Aiguille|Grand-Griffe|Feu-du-Ciel
+mechant1|Quel prénom avait Voldemort avant de changer de nom ?|Tom|Severus|Gilbert|Peter|Tom Elvis Jedusor, en français : il fallait que l'anagramme donne « Je suis Voldemort ».
+mechant2|Quel ennemi Sangoku affronte-t-il sur la planète Namek ?|Freezer|Cell|Buu|Broly|Leurs « cinq minutes » avant l'explosion durent une dizaine d'épisodes.
+mechant2|Comment s'appelle le grand vizir d'« Aladdin » ?|Jafar|Iago|Hadès|Frollo
+mechant2|Quel acteur joue Hannibal dans « Le Silence des agneaux » ?|Anthony Hopkins|Jack Nicholson|Christopher Lee|Robert De Niro|Il n'est à l'écran qu'un quart d'heure environ. Ça a suffi pour l'Oscar.
+mechant2|Quelle professeure habillée en rose torture Harry Potter ?|Dolores Ombrage|Bellatrix Lestrange|Minerva McGonagall|Sibylle Trelawney
+mechant2|Comment s'appelle l'homme en costume qui se multiplie dans « Matrix » ?|L'agent Smith|L'agent Jones|Morpheus|Cypher
+mechant2|Que tient Norman Bates, dans « Psychose » ?|Un motel|Une pharmacie|Une station-service|Une épicerie|Le sang de la scène de la douche était du sirop de chocolat.
+mechant3|Quel ordinateur se retourne contre l'équipage dans « 2001, l'Odyssée de l'espace » ?|HAL 9000 (CARL)|Skynet|Mother|R2-D2
+mechant3|Dans quel film trouve-t-on l'insaisissable Keyser Söze ?|« Usual Suspects »|« Seven »|« Snatch »|« Heat »
 `;

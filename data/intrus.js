@@ -195,4 +195,19 @@ etr|Quelle langue ne vient pas du latin ?|Le grec|Le roumain|Le portugais|Le cat
 boulot|Lequel ne travaille pas le bois ?|Le forgeron|L'ébéniste|Le menuisier|Le charpentier|Lui, c'est le fer. D'ailleurs, c'est en forgeant qu'on le devient.
 philo|Qui n'est pas un philosophe ?|Phidias|Platon|Épicure|Diogène|C'était un sculpteur. On lui doit le décor du Parthénon.
 mer|Lequel n'est pas une partie d'un bateau ?|Le fuselage|La quille|Le mât|La coque|C'est le corps d'un avion.
+web|Lequel n'appartient pas à Meta ?|Snapchat|Instagram|WhatsApp|Facebook|Son patron a refusé une offre de 3 milliards de dollars en 2013.
+treal|Qui n'est pas passé par la « Star Academy » ?|Amel Bent|Élodie Frégé|Grégory Lemarchal|Nolwenn Leroy|Elle vient de « Nouvelle Star », en 2004.
+snack|Laquelle n'est pas une barre chocolatée ?|Dragibus|Lion|Snickers|Nuts|Snickers porte le nom d'un cheval de la famille Mars.
+toutou|Laquelle n'est pas une race de chat ?|Le carlin|Le persan|Le birman|Le bengal|C'est un petit chien au nez tout écrasé.
+dino|Lequel n'est pas un dinosaure ?|Le mammouth|Le diplodocus|L'iguanodon|L'allosaure|C'est un mammifère, il est venu bien plus tard.
+record|Laquelle n'a jamais été la plus haute tour du monde ?|La tour Montparnasse|La tour Eiffel|L'Empire State Building|Les Petronas, en Malaisie|
+noelt|Lequel n'est pas un renne du Père Noël ?|Flocon|Danseur|Tornade|Cupidon|Les autres : Furie, Fringant, Comète, Tonnerre et Éclair.
+college|Lequel n'est pas un verbe du troisième groupe ?|Finir|Prendre|Voir|Courir|Il fait « nous finissons », il est donc du deuxième.
+jo|Laquelle n'a jamais accueilli les Jeux d'été ?|Madrid|Barcelone|Rome|Munich|Elle a été candidate plusieurs fois, sans succès.
+basket|Laquelle n'est pas une équipe de NBA ?|Les Cowboys|Les Nets|Les Suns|Les Jazz|Ils jouent au football américain, à Dallas.
+rugby|Lequel n'est pas un poste de rugby ?|Libéro|Pilier|Talonneur|Ailier|C'est un poste de volley, et de football autrefois.
+bolide|Lequel n'a jamais été champion du monde ?|Stirling Moss|Jenson Button|Nico Rosberg|Damon Hill|Quatre fois deuxième. Un jour, il a défendu son rival devant les commissaires, et il a perdu le titre d'un point.
+poke|Lequel n'est pas un Pokémon ?|Agumon|Racaillou|Rattata|Nosferapti|C'est un Digimon, la série rivale.
+trone|Lequel ne fait pas partie de la Communauté de l'Anneau ?|Faramir|Boromir|Legolas|Pippin|C'est le petit frère de Boromir.
+mechant|Lequel n'est pas un ennemi de Batman ?|Loki|Le Pingouin|Double-Face|L'Épouvantail|C'est le frère de Thor.
 `;

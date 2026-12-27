@@ -271,7 +271,7 @@ export const euros = n => n >= 1e6 ? `${(n / 1e6).toLocaleString('fr-FR', { maxi
 const PRES = .01; // à 1 % du vrai prix, c'est pile
 const prix = { ...saisie,
   init(R, H, n) { R.items = H.tirer(R.k, n).map(prix.fiche); prix.prep(R, H); },
-  fiche: x => ({ src: x.q, q: x.q, rep: x.q, n: x.n, anec: x.anec, img: { url: x.img, cadre: x.cadre, cr: x.cr } }),
+  fiche: x => ({ src: x.q, q: x.q, rep: x.q, n: x.n, anec: x.anec, img: { url: x.img, cadre: x.cadre, clair: 1, cr: x.cr } }),
   prep(R, H) { R.rep = {}; R.res = []; R.etape = 'ouvert'; H.chrono(40); H.fond('musique-reflexion'); },
   scene(R, t) {
     const x = R.items[R.i], rev = R.etape === 'reveal', s = { th: 'argent', lab: x.q, img: { ...x.img, cr: rev ? x.img.cr : '' }, pre: R.items[R.i + 1]?.img.url };

@@ -1827,4 +1827,169 @@ Que fait-on quand on « déglace » une poêle ?|On ajoute un liquide pour déco
 Comment appelle-t-on un mélange de beurre et de farine cuits, base des sauces ?|Un roux|Blanc, blond ou brun : tout dépend du temps de cuisson.
 Quel gélifiant vient d'une algue rouge ?|L'agar-agar|Il remplace la gélatine, qui vient des os et de la peau d'animaux.
 Comment appelle-t-on la cuisson d'un poisson enfermé dans une feuille de papier, au four ?|En papillote|Le papier gonfle au four. On l'ouvre à table, et tout le parfum sort d'un coup.
+# Internet et les réseaux|web
+Quel signe trouve-t-on dans toutes les adresses e-mail ?|L'arobase (@)|En Italie, on l'appelle « l'escargot ». Aux Pays-Bas, « la queue de singe ».
+Quel moteur de recherche change souvent son logo pour les grandes dates ?|Google|Le premier dessin, en 1998, disait que les fondateurs étaient partis à un festival.
+Que tape-t-on en plus de son identifiant pour entrer sur un compte ?|Un mot de passe|Tous les ans, « 123456 » reste parmi les plus utilisés.
+Comment appelle-t-on une image drôle que tout le monde reprend et détourne ?|Un mème|Le mot vient d'un livre du biologiste Richard Dawkins, en 1976.
+Comment appelle-t-on ceux que les marques paient pour parler d'elles à leurs abonnés ?|Des influenceurs|Depuis 2023, une loi française les oblige à écrire que c'est de la publicité.
+Quelle messagerie, prisée des joueurs, range les discussions dans des « serveurs » ?|Discord
+Quel réseau Meta a-t-il lancé en 2023 pour concurrencer Twitter ?|Threads|Cent millions d'inscrits en cinq jours.
+Quel hébergeur de blogs, lié à une radio, a marqué les ados français des années 2000 ?|Skyblog (Skyrock)|Il a fermé en août 2023. Les blogs ont été gardés aux archives.
+Quel Britannique a inventé le Web ?|Tim Berners-Lee|Il a été anobli par la reine. Il n'a jamais déposé de brevet.
+Quel Américain a envoyé le premier e-mail d'une machine à une autre, en 1971 ?|Ray Tomlinson|C'est lui qui a choisi l'arobase. Il ne se souvenait plus de ce qu'il avait écrit.
+# La téléréalité|treal
+Sur quel genre de terre isolée abandonne-t-on les candidats de « Koh-Lanta » ?|Une île
+Quel métier font les célibataires de « L'amour est dans le pré » ?|Agriculteurs (éleveurs)|Plusieurs centaines de bébés sont nés grâce à l'émission, en comptant tous les pays.
+Avec quoi un chanteur de « The Voice » doit-il convaincre le jury, dos tourné ?|Sa voix
+Quelle réunion du soir décide qui quitte « Koh-Lanta » ?|Le conseil
+Combien d'épreuves y a-t-il dans un épisode du « Meilleur Pâtissier » ?|Trois|Le classique revisité, l'épreuve technique et l'épreuve créative.
+Quel animateur présente la « Star Academy » depuis ses débuts ?|Nikos Aliagas
+Quel animateur a longtemps envoyé des duos sur les routes dans « Pékin Express » ?|Stéphane Rotenberg|Il présente aussi « Top Chef ».
+Quelle Bretonne, gagnante de la « Star Academy » en 2002, chante « Cassé » ?|Nolwenn Leroy
+Quelle société néerlandaise a créé « Big Brother » ?|Endemol|Du nom de ses fondateurs : Joop van den Ende et John de Mol.
+Qui a gagné la toute première saison de « Koh-Lanta », en 2001 ?|Gilles (Nicolet)
+# L'heure du goûter|snack
+Quel dessert rond et plat fait-on sauter dans une poêle ?|La crêpe
+Quelle viennoiserie cache deux barres de chocolat ?|Le pain au chocolat (ou chocolatine)|Ne lancez pas le débat, vous ne finirez jamais la partie.
+Quel dessert glacé mange-t-on en boule, dans un cornet ?|La glace
+Quel dessert au caramel se renverse quand on casse la languette ?|Le Flanby
+Quel biscuit plat de Nantes a quatre « oreilles » ?|Le petit-beurre|52 dents, 24 trous et 4 coins. L'inventeur y aurait vu les semaines, les heures et les saisons.
+Quel biscuit rond cache de la gelée d'orange sous son chocolat ?|Le Pim's
+Quel petit gâteau en coquille Proust trempait-il dans son thé ?|La madeleine|Dans les brouillons, c'était du pain grillé.
+Quel bonbon blanc à huit côtés vient d'une ville d'eaux de l'Allier ?|La pastille Vichy
+Quelle ville de Lorraine est célèbre pour ses madeleines ?|Commercy
+Quel pâtissier d'Alba, en Italie, a créé la pâte qui deviendra le Nutella ?|Pietro Ferrero|C'est son fils Michele qui a lancé le pot, en 1964.
+# Les chiens et les chats|toutou
+Avec quoi tient-on son chien en promenade ?|Une laisse
+Dans quoi un chat d'appartement fait-il ses besoins ?|Sa litière|Elle a été inventée en 1947. Avant, on mettait de la cendre ou du sable.
+De quel animal sauvage descend le chien ?|Le loup|Il vit avec nous depuis au moins quinze mille ans.
+Quel chien frisé tond-on parfois en laissant des pompons ?|Le caniche|C'était un chien d'eau : les pompons gardaient ses articulations au chaud.
+Quel chien guide le plus souvent les personnes aveugles ?|Le labrador (ou le golden retriever)
+Quel chien de berger, souvent noir et blanc, passe pour le plus intelligent ?|Le border collie|Une chienne, Chaser, connaissait le nom de plus de mille jouets.
+Quelle race de chat aux yeux bleus vient de l'ancienne Thaïlande ?|Le siamois|Ses poils foncent là où la peau est la plus froide : le nez, les oreilles, les pattes.
+Quelle race de chien joue Belle, dans « Belle et Sébastien » ?|Le chien de montagne des Pyrénées (patou)
+Quelle race chinoise toute plissée a un nom qui veut dire « peau de sable » ?|Le shar-peï|Dans les années 70, il n'en restait presque plus. C'était le chien le plus rare du monde.
+Quel nom a reçu le premier chat cloné, en 2001 ?|CC (Copy Cat, CopyCat)|Elle n'avait même pas la même couleur que l'original. Elle a vécu 18 ans.
+# Au temps des dinosaures|dino
+Que pondaient les dinosaures pour faire des petits ?|Des œufs
+Quelle partie du corps le diplodocus avait-il très longue, avec sa queue ?|Le cou
+Combien de pattes le tyrannosaure posait-il au sol pour marcher ?|Deux|Ses bras étaient petits, mais ils pouvaient soulever plus de 100 kilos.
+Comment appelle-t-on un animal qui ne mange que des plantes ?|Un herbivore
+Dans quel dessin animé un mammouth, un paresseux et un tigre voyagent-ils ensemble ?|« L'Âge de glace »
+Dans quelle résine fossile trouve-t-on des insectes entiers ?|L'ambre
+Comment s'appelle le continent unique qui réunissait toutes les terres ?|La Pangée|Il s'est ouvert il y a environ 200 millions d'années.
+Quel oiseau à dents, trouvé en Bavière, relie les dinosaures aux oiseaux ?|L'archéoptéryx
+Quel écrivain a inventé « Jurassic Park » ?|Michael Crichton|Il a aussi créé la série « Urgences ».
+Dans quel village du Mexique se trouve le cratère de la météorite des dinosaures ?|Chicxulub|Il mesure presque 200 kilomètres de large, et il est caché sous la terre et la mer.
+# Les records du monde|record
+Quel est le plus grand animal, du sol jusqu'à la tête ?|La girafe
+Quel est le plus grand pays du monde ?|La Russie
+Quel est le plus grand des océans ?|Le Pacifique|Il est plus vaste que toutes les terres réunies.
+Quelle est la plus grande forêt tropicale du monde ?|L'Amazonie
+Quel est le plus petit oiseau du monde ?|Le colibri|Le colibri d'Elena pèse moins de deux grammes.
+Quelle est la plus grande île du monde ?|Le Groenland|L'Australie est plus grande, mais on la compte comme un continent.
+Dans quel désert du Chili ne pleut-il presque jamais ?|L'Atacama|La Nasa y essaie ses robots destinés à Mars.
+Quel pays a construit la plus haute statue du monde, 182 mètres ?|L'Inde|La « statue de l'Unité ». C'est presque deux fois la statue de la Liberté avec son socle.
+Quelle est la plus haute chute d'eau du monde, au Venezuela ?|Le Salto Ángel|Presque un kilomètre. Elle porte le nom d'un aviateur, Jimmie Angel.
+Quel volcan d'Hawaï dépasse l'Everest si on le mesure depuis le fond de la mer ?|Le Mauna Kea|Plus de 10 000 mètres en tout.
+# Le grand réveillon|noelt
+Dans quoi le Père Noël transporte-t-il les cadeaux sur son dos ?|Sa hotte
+Complétez : « Vive le vent, vive le vent, vive le vent… »|d'hiver
+Quelle guirlande branche-t-on pour éclairer le sapin ?|Une guirlande électrique|La première date de 1882 : 80 ampoules, posées par un associé d'Edison.
+Avec quel pain sucré sert-on souvent le foie gras ?|Le pain d'épices
+Quel fruit d'automne confit-on dans le sucre pour les fêtes ?|La châtaigne (le marron glacé)
+Quel film suit plusieurs histoires d'amour à Londres avant Noël, avec Hugh Grant ?|« Love Actually »
+Quel roi des Francs a été sacré empereur le jour de Noël de l'an 800 ?|Charlemagne
+Quel pays fête la Sainte-Lucie le 13 décembre, avec des bougies sur la tête ?|La Suède
+Quel ancien nom de la fête d'hiver des Vikings les Scandinaves utilisent-ils encore ?|Jul (Yule)|« God jul » veut dire « Joyeux Noël ».
+Quels animaux rouges envahissent les routes de l'île Christmas, en Australie ?|Des crabes|Plus de cent millions, qui descendent pondre à la mer. On leur a construit des ponts.
+# Retour au collège|college
+Dans quelle classe entre-t-on en arrivant au collège ?|La sixième
+Combien de degrés mesure un angle droit ?|90
+Quel outil sert à tracer un cercle ?|Le compas
+En quelle année a commencé la Seconde Guerre mondiale ?|1939
+Comment s'appelle le plus long côté d'un triangle rectangle ?|L'hypoténuse
+Quelle jeune fille a écrit son journal, cachée à Amsterdam pendant la guerre ?|Anne Frank
+Quel théorème utilise des droites parallèles pour trouver une longueur ?|Le théorème de Thalès|On raconte qu'il a mesuré la grande pyramide grâce à son ombre.
+Que donne (a + b)² une fois développé ?|a² + 2ab + b²|Celui qui a oublié le 2ab n'est pas seul.
+Quelle formule relie la tension, la résistance et l'intensité ?|U = R × I (la loi d'Ohm)
+Imparfait du subjonctif du verbe « avoir » : il fallait qu'il… ?|eût|Avec un accent circonflexe.
+# Les Jeux olympiques|jo
+Combien de marches compte un podium ?|Trois
+Sur quoi se déroulent les épreuves de patinage ?|La glace
+Quelle capitale européenne a accueilli les Jeux d'été 2024 ?|Paris
+Quelle course olympique fait un peu plus de 42 kilomètres ?|Le marathon
+Combien d'épreuves y a-t-il dans un décathlon ?|Dix
+Quel frère de Laure Manaudou a gagné le 50 mètres nage libre en 2012 ?|Florent
+Quel skieur français a gagné trois médailles d'or à Grenoble, en 1968 ?|Jean-Claude Killy
+Quel boxeur, atteint de la maladie de Parkinson, a allumé la vasque à Atlanta en 1996 ?|Mohamed Ali
+Quel Éthiopien a gagné le marathon de Rome pieds nus, en 1960 ?|Abebe Bikila|Ses chaussures neuves lui faisaient mal.
+Quelle ville des États-Unis a accueilli les Jeux de 1904 ?|Saint-Louis|Le premier arrivé du marathon avait fait une partie du chemin en voiture.
+# Les stars de la NBA|basket
+Avec quelle partie du corps dribble-t-on au basket ?|La main
+Dans quoi faut-il faire entrer le ballon ?|Le panier (l'arceau)
+Combien de points vaut un panier marqué de près ?|Deux
+De quel pays viennent LeBron James et Stephen Curry ?|Les États-Unis|Ils sont nés dans le même hôpital, à Akron.
+Comment appelle-t-on la passe qui offre directement un panier ?|Une passe décisive (assist)
+Quelle équipe joue à Miami ?|Le Heat
+Avec quelle équipe LeBron James a-t-il gagné le titre 2016 ?|Cleveland (les Cavaliers)|L'équipe était menée trois matchs à un.
+Quel joueur de Boston était le grand rival de Magic Johnson ?|Larry Bird|Le premier logo de Twitter, un oiseau, s'appelait Larry en son honneur.
+Quel spécialiste du « tir crochet » était le meilleur marqueur avant LeBron James ?|Kareem Abdul-Jabbar|Il joue aussi le copilote dans « Y a-t-il un pilote dans l'avion ? ».
+Quel Français a gagné le titre 2014 avec Tony Parker, à San Antonio ?|Boris Diaw|Il avait une machine à café dans son casier.
+# Le monde de l'ovalie|rugby
+Quelle lettre dessinent les poteaux de rugby ?|Le H
+Quelle « ville rose » a le club le plus titré de France ?|Toulouse
+Comment appelle-t-on l'action de faire tomber le porteur du ballon avec les bras ?|Un plaquage (placage)
+Dans quel grand stade de Saint-Denis jouent les Bleus ?|Le Stade de France
+Quel pays a un dragon rouge sur son drapeau et un poireau pour emblème ?|Le pays de Galles
+De quel sport le rugby est-il né, selon la légende de William Webb Ellis ?|Le football|En 1823, il aurait pris le ballon dans les mains. Personne n'en a la preuve.
+Quel arrière français né au Venezuela était surnommé « le Pelé du rugby » ?|Serge Blanco
+Avec quel pays les Sud-Africains, les Australiens et les Néo-Zélandais jouent-ils le « Rugby Championship » ?|L'Argentine
+Quel pays a gagné le tournoi de rugby des Jeux de 1924, à Paris ?|Les États-Unis|Contre la France. Le public n'a pas aimé du tout.
+Dans quelle ville de la Côte d'Azur est enterré William Webb Ellis ?|Menton|Sa tombe est couverte de maillots et de fanions.
+# Sur la grille de départ|bolide
+Que porte un pilote sur la tête ?|Un casque
+Combien de personnes tiennent dans une Formule 1 ?|Une
+Combien de feux rouges s'allument avant le départ ?|Cinq|Le départ, c'est quand ils s'éteignent.
+Quelle grande pièce, à l'arrière, colle la voiture au sol grâce à l'air ?|L'aileron
+Dans quel pays se trouve le circuit de Silverstone ?|L'Angleterre (le Royaume-Uni)|C'était un aérodrome de la guerre.
+Quelle marque française court en bleu et rose, à la suite de Renault ?|Alpine
+Quel pays reçoit la Formule 1 à Suzuka ?|Le Japon|La piste se croise elle-même, avec un pont.
+Quel champion anglais des années 90 avait un père lui aussi champion du monde ?|Damon Hill|Fils de Graham Hill. L'autre duo père-fils, ce sont les Finlandais Keke et Nico Rosberg.
+Quel Finlandais, champion en 2007, était surnommé « Iceman » ?|Kimi Räikkönen|« Laissez-moi tranquille, je sais ce que je fais », a-t-il dit un jour à son équipe.
+Quel Français a gagné par surprise à Monaco en 1996 ?|Olivier Panis|Parti quatorzième. Seules trois voitures ont franchi la ligne.
+# Les premiers Pokémon|poke
+De quelle couleur sont les joues de Pikachu ?|Rouges|C'est là qu'il garde son électricité.
+Quel élément crache Salamèche ?|Le feu
+Où soigne-t-on ses Pokémon après un combat ?|Au Centre Pokémon
+Que porte Bulbizarre sur le dos ?|Un bulbe (une plante, un oignon)
+Quel serpent géant fait de rochers est le Pokémon de Pierre, à Argenta ?|Onix
+Quel Pokémon explosif ressemble à une Poké Ball ?|Voltorbe (ou Électrode)
+Quel dragon orangé aux petites ailes est l'évolution finale de Minidraco ?|Dracolosse
+Quel reptile volant fait-on revivre avec le Vieil Ambre ?|Ptéra
+Dans quelle ville se trouve la tour hantée des premiers jeux ?|Lavanville|Des rumeurs effrayantes ont couru sur sa musique. Elles sont inventées.
+Quel faux Pokémon, né d'un bug, est devenu une légende des premiers jeux ?|MissingNo.|Il abîmait l'écran, mais multipliait un objet du sac.
+# Les terres de fantasy|trone
+Que crache un dragon ?|Du feu
+Quelle forme ont les oreilles des elfes ?|Pointues
+Combien de films compte la trilogie du « Seigneur des anneaux » ?|Trois
+Quelle partie du corps de Sauron, entourée de flammes, surveille tout ?|Son œil
+Quel hobbit fait toujours des bêtises avec Merry ?|Pippin
+Quelle ville est la capitale où se trouve le Trône de fer ?|Port-Réal
+Quelle dame elfe joue Cate Blanchett ?|Galadriel|Elle a accepté, dit-elle, pour les oreilles.
+Quel frère de Daenerys reçoit une « couronne » d'or fondu ?|Viserys
+Dans quelle forteresse les hommes du Rohan résistent-ils à l'armée de Saroumane ?|Le Gouffre de Helm|Trois à quatre mois de tournage, presque toujours de nuit et sous la pluie.
+Quel nom reçoit l'épée d'Aragorn une fois reforgée ?|Andúril
+# Les méchants|mechant
+Quel animal souffle sur les maisons des trois petits cochons ?|Le loup
+Qu'est-ce qu'un crocodile a mangé au capitaine Crochet ?|Une main|Il a aussi avalé un réveil. C'est pour ça qu'on l'entend arriver.
+Qui oblige Cendrillon à faire le ménage ?|Sa belle-mère (la marâtre)
+Quel comte de Transylvanie boit du sang ?|Dracula
+Quel chauve très riche est l'ennemi de Superman ?|Lex Luthor
+Comment s'appelle la poupée tueuse en salopette ?|Chucky
+Dans quel film le tueur porte-t-il un masque de fantôme qui hurle ?|« Scream »|Le personnage s'appelle Ghostface. Le masque a été trouvé par hasard dans une maison, pendant les repérages.
+Quel méchant à mèche joue Gary Oldman dans « Le Cinquième Élément » ?|Zorg|Lui et Bruce Willis ne se croisent jamais dans le film.
+Quelle infirmière glaciale dirige le service dans « Vol au-dessus d'un nid de coucou » ?|Ratched
+Quel tueur à la coupe au bol joue sa victime à pile ou face, chez les frères Coen ?|Anton Chigurh|Javier Bardem, dans « No Country for Old Men ». Il disait que sa coiffure le déprimait.
 `;

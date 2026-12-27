@@ -197,4 +197,19 @@ etr|L'espagnol|Je mets des points d'interrogation à l'envers|J'ai une lettre av
 boulot|Un facteur|L'un de nous a construit un palais avec des cailloux|Je connais bien les chiens|Je me lève tôt|Je passe devant chaque maison|J'apporte le courrier
 philo|Sigmund Freud|Je fumais une vingtaine de cigares par jour|J'ai dû fuir Vienne en 1938|J'ai écrit sur les rêves|On s'allongeait sur mon divan|J'ai inventé la psychanalyse
 mer|Le Nautilus|Mon nom vient d'un mollusque|Je marche à l'électricité|Un orgue résonne dans mon salon|Mon capitaine s'appelle Nemo|Je suis un sous-marin de Jules Verne
+web|YouTube|Trois anciens de PayPal m'ont créé|Je suis né en 2005|Google m'a racheté|On me laisse des pouces|Mon logo est un bouton rouge
+treal|« Koh-Lanta »|Je suis né en Suède, sous un autre nom|Je porte le nom d'une île thaïlandaise|On maigrit beaucoup chez moi|On y vote au conseil|Denis Brogniart me présente
+snack|La fraise Tagada|Je suis née en 1969|Je n'existe pas dans tous les pays|Je suis couverte de sucre|Je suis rose et légère|Haribo me fabrique
+toutou|Le dalmatien|Je porte le nom d'une région de Croatie|Je courais devant les voitures des pompiers|Je nais tout blanc|On m'a compté par 101|J'ai des taches noires
+dino|Le tricératops|J'ai des centaines de dents|J'ai connu la fin des dinosaures|Je mange des plantes|J'ai une grande collerette|J'ai trois cornes
+record|Le guépard|Je miaule, je ne rugis pas|Je m'essouffle en quelques secondes|J'ai deux traits noirs sous les yeux|J'ai des taches|Je suis le plus rapide sur terre
+noelt|Le bonhomme de neige|Le plus célèbre s'appelle Olaf|Je ne vis pas longtemps|On me fait à mains nues, ou avec des moufles|Mon nez est une carotte|Je fonds au soleil
+college|Le compas|En mer, je montre le nord|On m'emploie en géométrie|J'ai deux jambes|J'ai une pointe et une mine|Je trace des cercles
+jo|Teddy Riner|Je suis né en Guadeloupe|Je fais plus de deux mètres|J'ai allumé la vasque à Paris|Je porte un kimono|Je suis le judoka le plus célèbre de France
+basket|LeBron James|Je suis né à Akron, dans l'Ohio|J'ai joué avec mon propre fils|J'ai tourné dans la suite de « Space Jam »|J'ai gagné avec Miami, Cleveland et les Lakers|On m'appelle « le King »
+rugby|Antoine Dupont|Je viens de Castelnau-Magnoac|J'ai été élu meilleur joueur du monde en 2021|Je porte le numéro 9|J'ai une médaille d'or aux Jeux de Paris|Je joue à Toulouse
+bolide|Ayrton Senna|J'adorais les courses sous la pluie|Mon casque était jaune|J'ai gagné six fois à Monaco|Alain Prost était mon grand rival|Je suis le champion brésilien mort à Imola
+poke|Ronflex|Je pèse 460 kilos|Je ne me lève que pour manger|Une flûte me réveille|Je bloque la route|Je dors tout le temps
+trone|Gollum|J'ai été un petit homme de la rivière|Je déteste les patates cuites|Je pose des devinettes dans le noir|Je mange du poisson cru|Je veux mon « précieux »
+mechant|Cruella d'Enfer|Je conduis très mal|Je fume avec un long porte-cigarette|Mes cheveux sont noirs et blancs|J'adore la fourrure|Je veux un manteau de dalmatiens
 `;

@@ -145,4 +145,19 @@ etr|« Un, deux, trois, quatre » en allemand|Eins|Zwei|Drei|Vier|Les fans de Ra
 boulot|Semaines de congés payés en France, dans l'ordre des lois|Deux semaines|Trois semaines|Quatre semaines|Cinq semaines|1936, 1956, 1969 et 1982.
 philo|Philosophes, du plus ancien au plus récent|Socrate|Montaigne|Voltaire|Sartre|Le 5e siècle avant notre ère, puis le 16e, le 18e et le 20e siècle.
 mer|Du plus petit au plus grand|Barque|Chalutier|Ferry|Porte-conteneurs|Les plus grands porte-conteneurs font 400 mètres : plus que la tour Eiffel couchée.
+web|Réseaux sociaux, du plus ancien au plus récent|Facebook|Twitter|Instagram|TikTok|2004, 2006, 2010 et 2016.
+treal|Émissions, dans l'ordre de leur arrivée en France|« Loft Story »|« Secret Story »|« The Voice »|« Mariés au premier regard »|2001, 2007, 2012 et 2016.
+snack|Barres chocolatées, de la plus ancienne à la plus récente|Mars|KitKat|Bounty|Twix|1932, 1935, 1951 et 1967.
+toutou|Chiens, du plus petit au plus grand|Chihuahua|Beagle|Labrador|Dogue allemand|Zeus, un dogue allemand, mesurait 1,12 mètre à l'épaule.
+dino|Du plus ancien au plus récent|Les trilobites|Le stégosaure|Le tyrannosaure|Le mammouth|Plus de 500 millions d'années, 150 millions, 67 millions, puis moins d'un million d'années.
+record|Du plus lent au plus rapide|Usain Bolt|Le guépard|Le faucon pèlerin|Le Concorde|Environ 45, 100, 300 et 2 200 km/h.
+noelt|Dans l'ordre, pendant les fêtes|La Saint-Nicolas|Le réveillon de Noël|La Saint-Sylvestre|L'Épiphanie|Le 6 décembre, le 24, le 31 et le 6 janvier.
+college|Dans l'ordre du programme d'histoire|L'Antiquité|Le Moyen Âge|La Renaissance|La Révolution française|
+jo|Villes des Jeux d'été, de la plus ancienne à la plus récente|Sydney|Pékin|Londres|Rio de Janeiro|2000, 2008, 2012 et 2016.
+basket|Joueurs, du plus petit au plus grand|Tony Parker|Michael Jordan|Shaquille O'Neal|Victor Wembanyama|1,88 mètre, 1,98 mètre, 2,16 mètres et 2,24 mètres.
+rugby|Postes, du plus petit au plus grand numéro|Le talonneur|Le demi de mêlée|Le demi d'ouverture|L'arrière|2, 9, 10 et 15.
+bolide|Champions, du plus ancien au plus récent|Juan Manuel Fangio|Alain Prost|Michael Schumacher|Max Verstappen|
+poke|Évolutions, de la première à la dernière|Salamèche|Reptincel|Dracaufeu|Méga-Dracaufeu|
+trone|Ceux qui ont eu l'Anneau, dans l'ordre|Sauron|Isildur|Gollum|Bilbon|
+mechant|Films, du plus ancien au plus récent|« Psychose »|« Les Dents de la mer »|« Scream »|« Joker »|1960, 1975, 1996 et 2019.
 `;

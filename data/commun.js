@@ -172,4 +172,19 @@ maison|Requin;Clou;Faucille;Thor|Ils vont avec un marteau|le marteau|Le requin-m
 etr|Hola;Ciao;Hello;Guten Tag|Des façons de dire bonjour|bonjour;des salutations;des langues étrangères|« Ciao » sert aussi à dire au revoir.
 philo|Claustrophobie;Arachnophobie;Agoraphobie;Coulrophobie|Des peurs|des phobies|Être enfermé, les araignées, les lieux publics et les clowns.
 mer|Horn;Bonne-Espérance;Fréhel;Corse|On les trouve après le mot « cap »|des caps;des lieux au bord de la mer|Le cap Corse est la grande pointe au nord de l'île.
+web|Oiseau;Fantôme;Appareil photo;Note de musique|Des logos de réseaux sociaux|des applis;des réseaux sociaux;des logos|Twitter, Snapchat, Instagram et TikTok.
+treal|Loana;Steevy;Jean-Édouard;Laure|Des candidats de « Loft Story »|le Loft;la première saison du Loft;de la téléréalité|C'était en 2001. Certains soirs, plus de sept millions de personnes regardaient.
+snack|Mars;Lion;Bounty;Twix|Des barres chocolatées|du chocolat;des friandises|
+toutou|Félix;Garfield;Azraël;Duchesse|Des chats|des chats de dessins animés;des chats célèbres|Azraël est le chat de Gargamel, et Duchesse vient des « Aristochats ».
+dino|Rex;Casimir;Denver;Yoshi|Des dinosaures|des dinosaures de fiction;des dinosaures gentils|
+record|Everest;Girafe;Séquoia;Burj Khalifa|Les plus hauts du monde|des records de hauteur;des choses très hautes;les plus grands|
+noelt|Nordmann;Épicéa;Nobilis;Douglas|Des sapins|des arbres de Noël;des conifères;des arbres|
+college|Mais;Ou;Et;Donc|Des conjonctions de coordination|des petits mots de liaison;Mais où est donc Ornicar|Il manque « or », « ni » et « car » : « Mais où est donc Ornicar ? »
+jo|Chamonix;Grenoble;Albertville;Paris|Des villes françaises qui ont accueilli les Jeux|les Jeux olympiques;des villes olympiques|
+basket|Bulls;Hornets;Grizzlies;Raptors|Des équipes de NBA|du basket;des équipes de basket;des animaux|Des taureaux, des frelons, des ours et des dinosaures.
+rugby|Pilier;Talonneur;Ailier;Arrière|Des postes au rugby|le rugby;des joueurs de rugby|
+bolide|Monza;Suzuka;Silverstone;Spa|Des circuits de Formule 1|des circuits automobiles;la Formule 1|
+poke|Feu;Eau;Plante;Dragon|Des types de Pokémon|Pokémon;des éléments|
+trone|Stark;Lannister;Targaryen;Baratheon|Des familles de « Game of Thrones »|des maisons de Westeros;« Game of Thrones »;des familles nobles|
+mechant|Loki;Thanos;Ultron;Bouffon vert|Des méchants de chez Marvel|des méchants;des ennemis des Avengers;des super-vilains|
 `;

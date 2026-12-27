@@ -54,6 +54,7 @@ rafale~« Merci » en espagnol ?|qcm~Comment dit-on « merci » en espagnol ?
 rafale~Capitale de la Chine ?|marathon~Quelle est la capitale de la Chine ?
 rafale~11 × 11 ?|marathon~Combien font 11 × 11 ?
 rafale~Habitants de Monaco ?|buzz~Comment appelle-t-on les habitants de Monaco ?
+rafale~Ville du nougat ?|pari~Quelle ville de la Drôme est célèbre pour son nougat ?
 rafale~Ville des bêtises ?|echelle~Quelle ville du Nord est célèbre pour ses « bêtises » ?
 rafale~Plus grande planète ?|qcm~Quelle planète est la plus grande du système solaire ?|qcm~Quelle planète a une grande tache rouge ?
 rafale~Marque de voiture au trident ?|buzz~Quelle marque de voitures a pour emblème un trident ?
@@ -61,7 +62,8 @@ rafale~Marque au crocodile ?|qcm~Quelle marque a pour logo un crocodile ?
 rafale~Marque aux chevrons ?|buzz~Quelle marque française a deux chevrons ?
 rafale~Marque de la pâte à tartiner la plus célèbre ?|echelle~Quelle pâte à tartiner contient du cacao et des noisettes ?|marathon~Quelle pâte à tartiner est aux noisettes ?
 rafale~Marque de soda célèbre pour ses pubs avec le Père Noël ?|buzz~Quelle boisson a rendu célèbre un Père Noël en rouge et blanc dans ses pubs ?
-rafale~Ennemi juré de Sherlock Holmes ?|qcm~Comment s'appelle le grand ennemi de Sherlock Holmes ?
+rafale~Ennemi juré de Sherlock Holmes ?|buzz~Quel génie du crime est le grand ennemi de Sherlock Holmes ?|qcm~Comment s'appelle le grand ennemi de Sherlock Holmes ?
+rafale~Chat orange qui aime les lasagnes ?|buzz~Quel gros chat orange adore les lasagnes ?
 rafale~Fromage du croque-monsieur ?|marathon~Quel fromage met-on dans un croque-monsieur ?
 rafale~Fruit du guacamole ?|echelle~Quel fruit écrasé est la base du guacamole ?
 rafale~Pays de la feta ?|qcm~De quel pays vient la feta ?
@@ -88,6 +90,7 @@ rafale~Lac écossais au célèbre monstre ?|echelle~Dans quel lac d'Écosse un m
 rafale~Ville de la Statue de la Liberté ?|marathon~Dans quelle ville est la statue de la Liberté ?
 rafale~Ville de la Tour Eiffel ?|marathon~Dans quelle ville est la tour Eiffel ?
 rafale~Ville de la Sagrada Família ?|echelle~Dans quelle ville se trouve la Sagrada Família ?|buzz~Dans quelle ville se trouve la Sagrada Família ?
+rafale~Ville de la tour Burj Khalifa ?|buzz~Dans quelle ville se trouve la tour Burj Khalifa ?
 rafale~Ville des Beatles ?|echelle~De quelle ville viennent les Beatles ?
 rafale~Ville des 24 Heures ?|echelle~Dans quelle ville se courent les 24 Heures en juin ?
 rafale~Région des crêpes ?|marathon~De quelle région vient le kouign-amann ?|buzz~Dans quelle région mange-t-on des crêpes et du kouign-amann ?|pari~De quelle région vient le far ?
@@ -101,7 +104,7 @@ rafale~Combien de côtés a un hexagone ?|marathon~Combien de côtés a un hexag
 rafale~Combien de côtés a un pentagone ?|buzz~Combien de côtés a un pentagone ?
 rafale~Combien de pattes a une araignée ?|echelle~Combien de pattes a une araignée ?
 rafale~Combien de bras a une pieuvre ?|echelle~Combien de tentacules, ou bras, a une pieuvre ?
-rafale~Combien de vies a un chat, selon le dicton français ?|echelle~Combien de vies prête-t-on au chat en France ?|echelle~Combien de vies aurait un chat ?
+rafale~Combien de vies a un chat, selon le dicton français ?|echelle~Combien de vies prête-t-on au chat en France ?|echelle~Combien de vies aurait un chat ?|qcm~Combien de vies un chat a-t-il, selon les Anglais ?
 rafale~Combien d'étoiles sur le drapeau américain ?|echelle~Combien d'étoiles a le drapeau américain ?
 rafale~Combien de joueurs dans une équipe de rugby à XV ?|echelle~Combien de joueurs compte une équipe à XV ?
 rafale~Combien de points vaut un essai au rugby ?|echelle~Combien de points vaut un essai, sans la transformation ?
@@ -115,12 +118,13 @@ rafale~Animal emblème de la France ?|echelle~Quel est l'animal emblème du XV d
 rafale~Animal qui a élevé Romulus et Rémus ?|echelle~Quel animal a nourri Romulus et Rémus ?
 rafale~Insecte rouge à points noirs ?|echelle~Quel insecte rouge à points noirs porte bonheur ?
 rafale~Insecte qui pique la nuit et transmet le paludisme ?|echelle~Quel insecte transmet le paludisme ?|buzz~Quel petit insecte nous réveille les nuits d'été et nous pique ?
-rafale~Oiseau le plus grand du monde ?|echelle~Quel est le plus grand oiseau du monde ?
+rafale~Oiseau le plus grand du monde ?|echelle~Quel est le plus grand oiseau du monde ?|buzz~Quel est le plus gros oiseau du monde ?
 rafale~Poisson de la brandade ?|buzz~Avec quel poisson fait-on traditionnellement la brandade ?
 rafale~Fruit de Blanche-Neige ?|marathon~Quel fruit empoisonne Blanche-Neige ?
 rafale~Légume qui fait pleurer ?|echelle~Quel légume fait pleurer quand on le coupe ?|buzz~Quel légume fait pleurer quand on le coupe ?
 rafale~Légume de la moussaka ?|echelle~Quel légume violet est la base de la moussaka ?
 rafale~Base du pain ?|echelle~Quelle poudre blanche est la base du pain ?
+rafale~Sauce rouge des frites ?|buzz~Quelle sauce rouge accompagne souvent les frites ?
 rafale~Contraire de « chaud » ?|marathon~Quel est le contraire de « chaud » ?
 rafale~Contraire de « rapide » ?|marathon~Quel est le contraire de « rapide » ?
 rafale~Contraire de « riche » ?|marathon~Quel est le contraire de « riche » ?
@@ -149,6 +153,7 @@ rafale~Nom de la femme du roi Arthur ?|echelle~Qui est la femme d'Arthur ?
 rafale~Nom de la créature mi-homme mi-cheval ?|buzz~Quelle créature a une moitié d'homme et une moitié de cheval ?
 rafale~Nom du géant à un seul œil ?|buzz~Quel géant n'a qu'un œil chez Homère ?
 rafale~Nom du cheval à corne ?|buzz~Quelle espèce de cheval porte une corne sur le front ?
+rafale~Nom du lézard géant qui détruit Tokyo ?|buzz~Quel monstre japonais géant sort de la mer et détruit Tokyo ?
 rafale~Roi des dieux grecs ?|echelle~Qui est le roi des dieux ?
 rafale~Dieu grec des Enfers ?|buzz~Quel dieu règne sur les Enfers ?
 rafale~Héros grec aux douze travaux ?|buzz~Quel héros a accompli douze travaux ?
@@ -163,7 +168,9 @@ rafale~Métier de celui qui fabrique des violons ?|echelle~Qui fabrique et répa
 rafale~Métier de celui qui fait des chapeaux pour femmes ?|buzz~Quel métier fabrique des chapeaux pour femmes ?
 rafale~Couleur du soleil sur le drapeau japonais ?|echelle~De quelle couleur est le rond du drapeau japonais ?
 rafale~Sport de Teddy Riner ?|marathon~Quel sport pratique Teddy Riner ?|buzz~Quel sport pratique-t-on sur un tatami en kimono blanc, avec Teddy Riner ?
-rafale~Sport qui mêle ski de fond et tir ?|buzz~Quel sport d'hiver mêle ski de fond et carabine ?
+rafale~Sport de Félix Lebrun ?|buzz~Dans quel sport brillent les frères Félix et Alexis Lebrun ?
+rafale~Sport qui mêle ski de fond et tir ?|buzz~Quel sport associe ski de fond et tir à la carabine ?
+rafale~Ville des Jeux olympiques d'été 2024 ?|echelle~Quelle capitale européenne a accueilli les Jeux d'été 2024 ?
 rafale~Pays vainqueur de la Coupe du monde de foot 2018 ?|echelle~Quel pays gagne la Coupe du monde de football 1998 ?|marathon~Quelle équipe a gagné la Coupe du monde 1998 ?|buzz~Quel pays a gagné la Coupe du monde 2018 ?|qcm~Où s'est jouée la finale de la Coupe du monde 1998 ?
 rafale~Pays organisateur de la Coupe du monde de foot 2022 ?|qcm~Quel pays a accueilli la Coupe du monde 2022 ?
 rafale~Pays le plus titré en Coupe du monde de foot ?|echelle~Quel pays a gagné le plus de Coupes du monde masculines ?|buzz~Quel pays a gagné le plus de Coupes du monde ?
@@ -185,12 +192,14 @@ rafale~Premier Français dans l'espace ?|pari~Quel Français a été le premier 
 rafale~Formule de l'eau ?|echelle~Quelle est la formule de l'eau ?
 rafale~Température où l'eau gèle ?|echelle~À quelle température l'eau gèle-t-elle ?
 rafale~Unité de la vitesse en mer ?|qcm~Quelle unité mesure la vitesse d'un bateau ?
+rafale~Unité de l'intensité du courant ?|buzz~Quelle est l'unité de l'intensité électrique ?
 rafale~Instrument pour mesurer les angles ?|buzz~Quel instrument en demi-cercle mesure les angles ?
-rafale~Instrument pour tracer un cercle ?|buzz~Quel instrument sert à tracer des cercles ?
+rafale~Instrument pour tracer un cercle ?|echelle~Quel outil sert à tracer un cercle ?|buzz~Quel instrument sert à tracer des cercles ?
+rafale~Plus petit os du corps, dans l'oreille ?|echelle~Où se trouve le plus petit os du corps, l'étrier ?|qcm~Quel est le plus petit os du corps humain ?|serieux~Où se trouve le plus petit os du corps ?
 rafale~Doigt de l'alliance ?|qcm~À quel doigt porte-t-on l'alliance en France ?
 rafale~Maladie des marins privés de fruits ?|buzz~Quelle maladie frappait les marins privés de fruits et de légumes frais ?
 rafale~Peur des araignées ?|buzz~Comment appelle-t-on la peur des araignées ?
-rafale~Savant du triangle rectangle ?|echelle~Quel Grec a donné son nom au théorème du triangle rectangle ?
+rafale~Savant du triangle rectangle ?|echelle~Quel Grec a donné son nom au théorème du triangle rectangle ?|buzz~Quel théorème relie les trois côtés d'un triangle rectangle ?
 rafale~Marque de voiture à l'étoile à trois branches ?|buzz~Quelle marque allemande a une étoile à trois branches ?
 rafale~Marque de la 911 ?|qcm~Quelle marque fabrique la 911 ?
 rafale~Marque de la 2 CV ?|echelle~Quelle marque a fabriqué la DS et la 2 CV ?
@@ -200,9 +209,11 @@ rafale~Marque de la Duster ?|buzz~Quelle marque roumaine a sorti la Logan et le 
 rafale~Marque de motos américaines des bikers ?|qcm~Quelle marque de motos américaine est née à Milwaukee ?
 rafale~Marque de la Vespa ?|qcm~Quelle marque italienne fabrique la Vespa ?
 rafale~Marque de l'iPhone ?|echelle~Quelle marque fabrique l'iPhone ?
+rafale~Marque des sucettes au logo de Dalí ?|buzz~Quelle marque de sucettes a un logo dessiné par Salvador Dalí ?
 rafale~Marque du parfum « N° 5 » ?|echelle~Quelle grande marque a créé le parfum N° 5 ?
 rafale~Marque des semelles rouges ?|qcm~Quelle marque de chaussures a une semelle rouge ?
 rafale~Marque du moteur de recherche le plus utilisé ?|echelle~Quel moteur de recherche est le plus utilisé ?
+rafale~Année du début de la Seconde Guerre mondiale ?|echelle~En quelle année a commencé la Seconde Guerre mondiale ?
 rafale~Roi de Marignan ?|echelle~Quel roi a gagné à Marignan ?
 rafale~Empereur « qui a eu cette idée folle » d'inventer l'école, selon France Gall ?|echelle~Quel empereur « a eu cette idée folle, un jour, d'inventer l'école » ?
 rafale~Roi mis à l'envers dans la chanson de la culotte ?|echelle~Quel roi a mis sa culotte à l'envers, selon la chanson ?
@@ -215,6 +226,7 @@ rafale~Ministre de l'école gratuite et obligatoire ?|echelle~Quel ministre a re
 rafale~Pharaon au masque d'or, trouvé en 1922 ?|echelle~Quel jeune pharaon est célèbre pour son masque d'or ?
 rafale~Fête juive aux neuf branches du chandelier ?|qcm~Quelle est la fête juive des Lumières, avec un chandelier à neuf branches ?
 rafale~Fête indienne des couleurs ?|buzz~Quelle fête indienne se fait avec des poudres de couleur ?
+rafale~Plante sous laquelle on s'embrasse au Nouvel An ?|buzz~Sous quelle plante s'embrasse-t-on pendant les fêtes ?
 rafale~Plante à quatre feuilles qui porte bonheur ?|qcm~Que porte-t-on sur soi à quatre feuilles pour avoir de la chance ?
 rafale~Premier jour de la semaine en France ?|buzz~Quel jour de la semaine a le plus mauvaise réputation ?
 rafale~Chiffre romain X ?|rafale~Quel nombre s'écrit X en chiffres romains ?
@@ -240,7 +252,6 @@ echelle~Quelle matière affaiblit Superman ?|buzz~Quelle pierre verte affaiblit 
 echelle~Quel est le vrai nom d'Iron Man ?|buzz~Quel est le vrai nom d'Iron Man ?
 echelle~Comment s'appelle le marteau de Thor ?|qcm~Quel est le nom du marteau de Thor ?
 echelle~Quel métal recouvre les griffes de Wolverine ?|buzz~Quel métal recouvre les os de Wolverine ?
-echelle~Où se trouve le plus petit os du corps, l'étrier ?|serieux~Où se trouve le plus petit os du corps ?
 echelle~Comment s'appelle la protéine qui transporte l'oxygène dans le sang ?|buzz~Quelle protéine rouge transporte l'oxygène ?
 echelle~Quelle est la capitale de l'Espagne ?|marathon~Quelle est la capitale de l'Espagne ?
 echelle~Quelle est la capitale du Japon ?|marathon~Quelle est la capitale du Japon ?
@@ -252,6 +263,12 @@ echelle~Quel est le métier de Ross ?|pari~Quel est le métier de Ross ?
 echelle~Sur quelle île Napoléon est-il né ?|marathon~De quelle île vient Napoléon ?
 echelle~Quelle défaite de 1815 met fin à son règne ?|buzz~Quelle défaite de 1815 met fin au règne de Napoléon ?
 echelle~Tous les combien d'années ont lieu les Jeux d'été ?|marathon~Tous les combien d'années ont lieu les Jeux d'été ?
+echelle~Quel baron français a relancé les Jeux à l'époque moderne ?|buzz~Quel baron français a fait renaître les Jeux ?
+echelle~Quel nageur américain a gagné 23 médailles d'or ?|buzz~Quel nageur américain a gagné 23 médailles d'or ?
+echelle~Quelle ville a accueilli les Jeux d'hiver 1992, en Savoie ?|buzz~Quelle ville de Savoie a accueilli les Jeux d'hiver 1992 ?
+echelle~Quelle gymnaste a obtenu le premier 10 parfait, en 1976 ?|buzz~Quelle gymnaste roumaine de 14 ans a eu la première note de 10, en 1976 ?
+echelle~Quel mot a été ajouté à la devise « Plus vite, plus haut, plus fort » en 2021 ?|qcm~Quel mot a été ajouté à « Plus vite, plus haut, plus fort » en 2021 ?
+echelle~Quelle ville américaine a accueilli les Jeux d'été 1904 ?|echelle~Quelle ville des États-Unis a accueilli les Jeux de 1904 ?
 echelle~Quel petit maître vert parle à l'envers ?|buzz~Quel petit maître Jedi vert parle à l'envers ?
 echelle~De quelle couleur est le sabre de Dark Vador ?|buzz~Quelle est la couleur du sabre de Dark Vador ?
 echelle~Quel acteur incarne Han Solo dans la trilogie d'origine ?|buzz~Quel acteur joue Han Solo ?
@@ -301,9 +318,12 @@ echelle~Quel outil enfonce un clou ?|qcm~Quel outil sert à enfoncer un clou ?
 echelle~Qui a découvert la pénicilline en 1928 ?|pari~Qui a découvert la pénicilline en 1928 ?
 echelle~Quel milliardaire a fondé SpaceX ?|buzz~Quel milliardaire dirige Tesla et SpaceX ?
 echelle~Quel est le nom du premier satellite artificiel ?|buzz~Quel est le nom du premier satellite artificiel ?
+echelle~Quel méchant caresse un chat blanc ?|buzz~Quel chef du SPECTRE caresse un chat blanc face à James Bond ?
 echelle~Quel acteur ne l'a joué qu'une seule fois, en 1969 ?|pari~Quel acteur a joué James Bond une seule fois au cinéma officiel ?
 echelle~Quel acteur joue Malotru dans « Le Bureau des légendes » ?|pari~Quel acteur joue Malotru dans « Le Bureau des légendes » ?
-echelle~Comment appelle-t-on le chat sans poils ?|pari~Comment appelle-t-on un chat sans poils originaire du Canada ?
+echelle~Quel minuscule chien vient du Mexique ?|buzz~Quelle race de chien minuscule porte le nom d'une région du Mexique ?
+echelle~Comment appelle-t-on le chat sans poils ?|buzz~Quelle race de chat n'a presque pas de poils ?|pari~Comment appelle-t-on un chat sans poils originaire du Canada ?
+echelle~Quel chat géant à longs poils vient des États-Unis ?|buzz~Quel chat géant à longs poils porte le nom d'un État américain ?
 echelle~Quel Espagnol a gagné quatorze fois Roland-Garros ?|buzz~Quel Espagnol a gagné quatorze fois Roland-Garros ?
 echelle~Quel Français a gagné Roland-Garros en 1983 ?|buzz~Quel Français a gagné Roland-Garros en 1983 ?
 echelle~Sur quelle surface joue-t-on à Wimbledon ?|marathon~Sur quelle surface joue-t-on à Wimbledon ?
@@ -317,7 +337,7 @@ echelle~Dans quel pays se trouvent les pyramides de Gizeh ?|marathon~Dans quel p
 echelle~Quelle grande île se trouve face au Mozambique ?|echelle~Entre l'Afrique et quelle grande île se trouve Mayotte ?
 echelle~Quel petit royaume est entièrement entouré par l'Afrique du Sud ?|pari~Quel pays africain est entièrement enclavé dans l'Afrique du Sud ?
 echelle~Quel milliardaire a racheté Twitter en 2022 ?|buzz~Quel milliardaire a acheté Twitter ?
-echelle~Quel Britannique a inventé le Web ?|buzz~Quel Britannique a inventé le Web ?
+echelle~Quel Britannique a inventé le Web ?|echelle~Quel Britannique a inventé le Web ?|buzz~Quel Britannique a inventé le Web ?
 echelle~Quel était le premier nom du moteur de recherche Google ?|qcm~Quel était le premier nom du moteur Google ?
 echelle~Quel acteur joue le gendarme de Saint-Tropez ?|marathon~Qui joue le gendarme de Saint-Tropez ?
 echelle~Quel humoriste joue l'architecte Numérobis dans « Astérix et Obélix : Mission Cléopâtre » ?|buzz~Quel humoriste a joué Numérobis dans « Mission Cléopâtre » ?
@@ -335,6 +355,7 @@ echelle~Quel acteur joue Iron Man ?|marathon~Qui joue Iron Man ?
 echelle~Quel est le frère adoptif de Thor ?|buzz~Quel est le frère adoptif de Thor ?
 echelle~Quel est le nom du pays imaginaire de Black Panther ?|buzz~De quel pays Black Panther est-il le roi ?
 echelle~En quel métal est fait le bouclier de Captain America ?|buzz~De quel métal est fait le bouclier de Captain America ?
+echelle~Quel seul mot prononce le géant qui porte Bran ?|buzz~Quel est le seul mot que dit le géant qui porte Bran ?
 echelle~Comment s'appelle la dimension parallèle et sombre ?|qcm~Dans « Stranger Things », quel nom donne-t-on à la dimension parallèle ?
 echelle~Quel métier exerce Walter White au début de « Breaking Bad » ?|qcm~Dans « Breaking Bad », quelle matière enseigne Walter White ?
 echelle~Quel est le masque des braqueurs de « La Casa de papel » ?|qcm~Dans « La Casa de Papel », quel artiste inspire les masques ?
@@ -346,6 +367,7 @@ echelle~Près de quelle ville se trouve le Futuroscope ?|qcm~Près de quelle vil
 echelle~Quelle pédale actionne-t-on avec le pied gauche dans une voiture à boîte manuelle ?|buzz~Quelle pédale est tout à gauche dans une voiture manuelle ?
 echelle~Quelle marque suédoise a la première équipé ses voitures de la ceinture à trois points ?|buzz~Quelle marque suédoise de voitures est réputée pour la sécurité ?|buzz~Quelle marque suédoise a inventé la ceinture à trois points ?
 echelle~Avec quel instrument trouve-t-on le nord ?|echelle~Quel instrument indique toujours le nord ?
+echelle~Quel skieur français a gagné trois médailles d'or aux Jeux de Grenoble en 1968 ?|echelle~Quel skieur français a gagné trois médailles d'or à Grenoble, en 1968 ?
 echelle~Quel fruit jaune et courbé faut-il éplucher ?|marathon~Quel fruit est jaune et courbé ?
 echelle~Avec quelle fève fait-on le chocolat ?|buzz~Avec quoi fait-on le chocolat ?
 echelle~Quel pays est le premier producteur de cacao au monde ?|pari~Quel pays est le premier producteur mondial de cacao ?
@@ -353,9 +375,16 @@ echelle~Que souffle-t-on sur un gâteau d'anniversaire ?|marathon~Que souffle-t-
 echelle~Que lance la mariée aux célibataires ?|buzz~Que lance la mariée à ses amies ?
 echelle~Comment appelle-t-on la fête entre filles avant un mariage ?|buzz~Comment appelle-t-on la fête avant le mariage, entre amis ?
 echelle~Quel légume creuse-t-on pour y mettre une bougie ?|marathon~Quel légume creuse-t-on ce jour-là ?
+echelle~Quel psychopathe au masque de hockey tue le vendredi 13 ?|buzz~Quel tueur du « Vendredi 13 » porte un masque de hockey ?
+echelle~Quel clown tueur a imaginé Stephen King ?|buzz~Quel clown vit dans les égouts, dans un roman de Stephen King ?
+echelle~Dans quel film le tueur porte-t-il un masque blanc inspiré d'un tableau de Munch ?|echelle~Dans quel film le tueur porte-t-il un masque de fantôme qui hurle ?
+echelle~Quelle petite poupée rousse et tueuse porte une salopette ?|echelle~Comment s'appelle la poupée tueuse en salopette ?
+echelle~Quel examen passe-t-on en fin de troisième ?|buzz~Quel examen passe-t-on à la fin de la troisième ?
 echelle~Combien de lettres compte l'alphabet français ?|marathon~Combien de lettres dans l'alphabet ?
 echelle~Comment appelle-t-on un mot qui se lit dans les deux sens, comme « kayak » ?|qcm~Comment appelle-t-on un mot qui se lit dans les deux sens ?
+echelle~Quel est le participe passé de « peindre » ?|buzz~Quel est le participe passé du verbe « peindre » ?
 echelle~Comment appelle-t-on le petit signe sous le « ç » ?|buzz~Comment s'appelle le petit crochet sous le « ç » ?
+echelle~Que veut dire « lol » en anglais, à peu près ?|buzz~Que veut dire « LOL », en bon français ?
 echelle~Combien de boules de cristal faut-il réunir ?|buzz~Combien de boules de cristal faut-il réunir dans « Dragon Ball » ?
 echelle~Quel prince est le grand rival de Goku ?|buzz~Quel est le rival de Goku, prince des Saiyans ?
 echelle~Quel dragon exauce les vœux ?|buzz~Quel dragon exauce les vœux de Goku ?
@@ -379,8 +408,10 @@ echelle~Quel compositeur italien a écrit « Les Quatre Saisons » ?|qcm~Qui a c
 echelle~Comment appelle-t-on la voix masculine la plus grave ?|buzz~Quelle voix d'homme d'opéra est la plus grave ?
 echelle~Dans quelle émission les coachs se retournent-ils dans un fauteuil rouge ?|buzz~Dans quelle émission des fauteuils se retournent-ils ?
 echelle~Quel groupe suédois a gagné l'Eurovision en 1974 ?|qcm~Quel groupe suédois a gagné l'Eurovision avec « Waterloo » ?
+echelle~Quel gagnant de « Nouvelle Star » 2007 portait une barrette dans les cheveux ?|pari~Qui a gagné en 2007, avec une barrette dans les cheveux ?
 echelle~Quelle Québécoise a gagné l'Eurovision pour la Suisse en 1988 ?|qcm~Quelle chanteuse a remporté l'Eurovision pour la Suisse en 1988 ?
 echelle~Combien de joueurs par équipe sont sur le terrain ?|marathon~Combien de joueurs dans une équipe de basket sur le terrain ?
+echelle~À quelle hauteur se trouve le panier, en mètres ?|qcm~À quelle hauteur est accroché le panier ?
 echelle~Quel motif décore le maillot du meilleur grimpeur ?|qcm~De quelle couleur est le maillot du meilleur grimpeur du Tour de France ?
 echelle~Quel Belge est surnommé « le Cannibale » ?|buzz~Quel cycliste belge était surnommé « le Cannibale » ?
 echelle~Quel géant français du judo a gagné trois titres olympiques individuels ?|buzz~Quel judoka français a gagné trois titres olympiques individuels ?
@@ -399,6 +430,7 @@ echelle~Quel acteur fait ses cascades lui-même dans « Mission impossible » ?|
 echelle~Quel acteur joue Forrest Gump ?|buzz~Quel acteur joue Forrest Gump ?
 echelle~Quel acteur musclé a été gouverneur de Californie ?|qcm~Quel acteur a été gouverneur de Californie ?
 echelle~Quelle actrice joue la « Pretty Woman » ?|qcm~Quelle actrice a joué dans « Pretty Woman » ?
+echelle~Quel acteur joue Hannibal Lecter dans « Le Silence des agneaux » ?|qcm~Quel acteur joue Hannibal dans « Le Silence des agneaux » ?
 echelle~Quel animal au nez rouge guide le traîneau du père Noël ?|buzz~Quel animal tire le traîneau du Père Noël ?
 echelle~Quelle prison le peuple prend-il le 14 juillet ?|buzz~Quelle prison est prise le 14 juillet 1789 ?
 echelle~Quel chef gaulois s'est rendu à Alésia ?|buzz~Quel chef gaulois a perdu à Alésia ?
@@ -413,7 +445,7 @@ echelle~Quel navigateur est arrivé en Amérique en 1492 ?|buzz~Quel navigateur 
 echelle~Quel animal à bosses porte les voyageurs dans le désert ?|marathon~Quel animal du désert n'a qu'une seule bosse ?
 echelle~Que tient la statue de la Liberté dans sa main levée ?|marathon~Que porte la statue de la Liberté dans sa main droite ?
 echelle~Dans quelle ville une célèbre tour penche-t-elle ?|marathon~Quelle tour italienne penche ?
-echelle~Quel petit État se trouve en plein Rome ?|qcm~Quel est le plus petit État du monde ?
+echelle~Quel petit État se trouve en plein Rome ?|buzz~Quel est le plus petit pays du monde ?|qcm~Quel est le plus petit État du monde ?
 echelle~Quelle grande île se trouve au bout de la botte ?|marathon~Quelle île italienne est au bout de la botte ?|buzz~Quelle est la plus grande île de la Méditerranée ?|pari~Sur quelle île se trouve l'Etna ?
 echelle~De quel côté de la route roule-t-on au Royaume-Uni ?|marathon~De quel côté conduit-on en Angleterre ?|buzz~De quel côté roule-t-on en Angleterre ?
 echelle~Comment appelle-t-on l'art de plier le papier ?|buzz~Quel art japonais consiste à plier du papier ?
@@ -431,7 +463,10 @@ echelle~Quel oiseau pond ses œufs dans le nid des autres ?|buzz~Quel oiseau pon
 echelle~Quel savant a reçu une pomme sur la tête, dit-on ?|buzz~Quel savant aurait reçu une pomme sur la tête ?
 echelle~Quel élément a pour symbole K ?|pari~Quel élément a pour symbole K ?
 echelle~Combien de côtés a un triangle ?|marathon~Combien de côtés a un triangle ?
+echelle~Combien de degrés mesure un angle droit ?|echelle~Combien de degrés mesure un angle droit ?
 echelle~Quel est le plus petit nombre premier ?|qcm~Quel est le plus petit nombre premier ?
+echelle~Quel signe trouve-t-on dans toutes les adresses mail ?|echelle~Quel signe trouve-t-on dans toutes les adresses e-mail ?
+echelle~Quelle encyclopédie en ligne est écrite par tout le monde ?|buzz~Quelle encyclopédie en ligne est écrite par des bénévoles ?
 echelle~Quel robot conversationnel d'OpenAI est arrivé fin 2022 ?|buzz~Quel robot conversationnel d'OpenAI s'est fait connaître fin 2022 ?
 echelle~Quel super-héros vient de Krypton ?|marathon~Quel héros porte une cape et vient de Krypton ?
 echelle~Qui a écrit « Les Misérables » ?|qcm~Qui a écrit « Les Misérables » ?
@@ -442,6 +477,9 @@ echelle~Quel commissaire fume la pipe dans les romans de Simenon ?|buzz~Quel com
 echelle~Quel détective vit au 221B Baker Street ?|buzz~Quel détective habite au 221B Baker Street ?
 echelle~Quel sport se joue sur des balais ?|marathon~Quel sport se joue sur un balai ?
 echelle~Dans quelle maison de Poudlard est Drago Malefoy ?|buzz~Quelle est la maison de Drago Malefoy ?
+echelle~Quel chien allongé est surnommé « chien saucisse » ?|buzz~Quel chien allongé surnomme-t-on « chien saucisse » ?
+echelle~Comment s'appelle le chien japonais qui a attendu son maître dix ans à la gare ?|buzz~Quel chien japonais a attendu son maître à la gare pendant plus de neuf ans ?
+echelle~Quelle déesse égyptienne a une tête de chat ?|buzz~Quelle déesse égyptienne avait une tête de chat ?
 echelle~Quel ingrédient fait gonfler le pain ?|marathon~Quel ingrédient fait lever le pain ?|buzz~Quel ingrédient fait lever le pain ?
 echelle~Quel gâteau très beurré et caramélisé vient de Douarnenez ?|buzz~Quel gâteau breton est très, très riche en beurre ?
 echelle~Quel gangster de Chicago est tombé pour fraude fiscale ?|buzz~Quel gangster régnait sur Chicago ?
@@ -449,10 +487,17 @@ echelle~Quel train français roule à 320 km/h ?|buzz~Comment appelle-t-on le tr
 echelle~Quelle marque dit « Parce que vous le valez bien » ?|qcm~Quelle marque a pour slogan « Parce que je le vaux bien » ?
 echelle~Que veut dire « Hello » ?|buzz~Que veut dire « buongiorno » ?
 echelle~Que veut dire « Ti amo » ?|buzz~Que veut dire « Ich liebe dich » ?
+echelle~Quel est le plus grand pays du monde ?|buzz~Quel est le plus grand pays du monde ?
+echelle~Quel est le plus grand des océans ?|buzz~Quel est le plus grand océan du monde ?
+echelle~Quel est le plus petit oiseau du monde ?|qcm~Quel est le plus petit oiseau du monde ?
+echelle~Quelle est la plus grande île du monde ?|pari~Quelle est la plus grande île du monde, hors continents ?
+echelle~Comment s'appelle le plus long côté d'un triangle rectangle ?|qcm~Comment appelle-t-on le grand côté d'un triangle rectangle ?
+echelle~Quel animal souffle sur les maisons des trois petits cochons ?|marathon~Qui souffle sur la maison de paille ?
 marathon~Quelle est la capitale de l'Italie ?|buzz~Quelle ville est la capitale de l'Italie ?
 marathon~Que boit-on avec des bulles au Nouvel An ?|buzz~Quelle boisson à bulles ouvre-t-on au Nouvel An ?
 marathon~Combien de jours en février, hors année bissextile ?|marathon~Combien de jours en février, une année normale ?
 marathon~Combien font 9 × 9 ?|buzz~Combien font 9 fois 9 ?
+marathon~Qui est l'ennemi de Harry Potter ?|buzz~Quel sorcier a tué les parents de Harry Potter ?
 marathon~Quelle est la capitale du Portugal ?|buzz~Quelle est la capitale du Portugal ?
 marathon~Quel poisson à chair rose remonte les rivières pour pondre ?|buzz~Quel poisson remonte les rivières pour pondre ?
 marathon~Quelle est la capitale de l'Irlande ?|marathon~Quelle est la capitale de l'Irlande ?
@@ -469,7 +514,7 @@ marathon~Quelle ville est la capitale des Gaules ?|buzz~Quelle ville française 
 marathon~Dans quoi vit le génie d'Aladdin ?|buzz~Que frotte Aladdin pour faire apparaître un génie bleu ?
 marathon~Qui a été piqué par une araignée ?|buzz~Quel super-héros a été mordu par une araignée ?
 marathon~Quelle héroïne a un lasso magique ?|buzz~Quelle héroïne amazone utilise un lasso magique ?
-marathon~Qui est l'ennemi au sourire de clown de Batman ?|buzz~Quel ennemi de Batman a un sourire de clown ?
+marathon~Qui est l'ennemi au sourire de clown de Batman ?|buzz~Quel clown au sourire rouge est le grand ennemi de Batman ?
 marathon~Quel héros a des griffes aux mains ?|buzz~Quel héros de Marvel a des griffes qui sortent des mains ?
 marathon~Quelle arme portent les Jedi ?|buzz~Quelle arme lumineuse utilisent les Jedi ?
 marathon~Quelle grosse station détruit des planètes ?|buzz~Comment surnomme-t-on l'énorme station spatiale qui détruit des planètes ?
@@ -485,6 +530,7 @@ marathon~Quel musée a une pyramide de verre ?|buzz~Quel musée a une pyramide d
 marathon~De quelle couleur est le feu pour s'arrêter ?|buzz~Quel feu nous oblige à nous arrêter ?
 marathon~Quel organe bat ?|buzz~Quel organe bat dans la poitrine ?
 buzz~De quel pays vient H&M ?|qcm~De quel pays vient le groupe ABBA ?
+buzz~De quel pays vient la boisson Red Bull ?|qcm~De quel pays vient Red Bull ?
 buzz~De quel pays vient la marque de voitures Škoda ?|qcm~Dans quel pays est née la marque Skoda ?
 buzz~Quelle princesse de Galles est morte à Paris, sous le pont de l'Alma ?|buzz~Quelle princesse est morte à Paris en 1997 ?
 buzz~Quelle émission de vulgarisation présentaient Fred et Jamy ?|buzz~Quelle émission expliquait les sciences avec Fred, Jamy et un camion ?
@@ -499,5 +545,13 @@ buzz~Comment appelle-t-on le tissu à carreaux des kilts ?|buzz~Quel motif écos
 buzz~Quel président a construit la pyramide du Louvre et aboli la peine de mort ?|qcm~Quel président français a fait construire la pyramide du Louvre ?
 buzz~Quel cépage blanc donne les grands bourgognes et beaucoup de champagnes ?|pari~Quel cépage blanc est le plus cultivé en Bourgogne ?
 buzz~Quelle sauce froide fait-on avec du jaune d'œuf, de la moutarde et de l'huile ?|qcm~Quelle sauce est faite d'œuf et d'huile ?
+buzz~Quel est l'animal terrestre le plus rapide ?|qcm~Quel est l'animal terrestre le plus rapide ?
+buzz~Quelle est la planète la plus chaude du Système solaire ?|qcm~Quelle planète est la plus chaude du système solaire ?
+buzz~Quelle espèce d'arbre donne les plus hauts du monde ?|pari~Quel arbre est le plus haut du monde ?
+buzz~Quel oiseau fait la plus longue migration, d'un pôle à l'autre ?|pari~Quel oiseau effectue la plus longue migration annuelle ?
+buzz~Comment s'appellent les petits personnages d'argile des crèches de Provence ?|qcm~Comment s'appellent les petits personnages de la crèche provençale ?
+buzz~Quel est le pluriel de « œil » ?|qcm~Quel est le pluriel de « un œil » ?
 qcm~Quel outil vérifie qu'une étagère est bien droite, avec une bulle ?|pari~Quel outil sert à vérifier qu'une étagère est droite ?
+qcm~Quelle entreprise possède YouTube ?|pari~Quelle entreprise possède YouTube ?
+qcm~Que recevait le vainqueur aux Jeux d'Olympie, dans l'Antiquité ?|serieux~Que gagnait un vainqueur aux Jeux olympiques antiques, à Olympie ?
 `;

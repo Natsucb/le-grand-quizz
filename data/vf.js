@@ -281,4 +281,49 @@ philo|Socrate n'a jamais écrit de livre.|V|On le connaît surtout grâce à son
 philo|Freud avait souvent un chien avec lui pendant ses séances.|V|Un chow-chow nommé Jofi. Quand elle se levait, la séance était finie.
 mer|Le porte-avions Charles-de-Gaulle est propulsé à l'énergie nucléaire.|V|C'est le seul au monde, en dehors de ceux des États-Unis.
 mer|Le rhum était distribué chaque jour aux marins britanniques jusqu'en 1970.|V|Le dernier jour s'appelle le « Black Tot Day ». Certains portaient un brassard noir.
+web|On peut encore visiter le tout premier site web.|V|Il est à l'adresse info.cern.ch. Il est très sobre.
+web|Le nom de Google est un mot anglais qui veut dire « chercher ».|F|Il vient de « googol », le nombre 1 suivi de cent zéros.
+web|Le premier message envoyé sur l'ancêtre d'Internet s'est arrêté au bout de deux lettres.|V|En 1969, on voulait écrire « LOGIN ». La machine a planté après « LO ».
+treal|Koh Lanta est une vraie île.|V|En Thaïlande. On peut y aller en vacances, avec un hôtel et trois repas par jour.
+treal|« Koh-Lanta » est une idée française.|F|L'original vient de Suède, en 1997. Il s'appelait « Expédition Robinson ».
+treal|Dans « Loft Story », les candidats dormaient dans une vraie maison de banlieue.|F|C'était un décor construit à La Plaine Saint-Denis, avec 26 caméras.
+snack|La barbe à papa a été inventée avec l'aide d'un dentiste.|V|William Morrison, en 1897. Il s'assurait peut-être des clients.
+snack|On ne peut pas acheter de Kinder Surprise classique aux États-Unis.|V|La loi interdit de cacher un objet dans un aliment. On y vend une version en deux moitiés séparées.
+snack|Le chocolat blanc contient de la poudre de cacao.|F|Seulement du beurre de cacao, du lait et du sucre.
+toutou|Les chats ne sentent pas le goût du sucre.|V|Il leur manque un gène. Lions et tigres sont dans le même cas.
+toutou|Les chiens voient en noir et blanc.|F|Ils voient le bleu et le jaune. C'est le rouge qu'ils distinguent mal.
+toutou|Un chat a été maire d'un village d'Alaska.|V|Stubbs, à Talkeetna, pendant vingt ans. C'était un titre pour rire.
+dino|Le T. rex a vécu plus près de nous que du stégosaure.|V|Le stégosaure avait disparu depuis environ 80 millions d'années.
+dino|Les hommes préhistoriques chassaient les dinosaures.|F|Il y a plus de 60 millions d'années entre les deux.
+dino|Si on ne bouge pas, le T. rex ne nous voit pas.|F|C'est inventé pour le film. Il avait une vue excellente, et un très bon nez.
+record|La tour Eiffel a été la plus haute construction du monde.|V|De 1889 à 1930, jusqu'au Chrysler Building de New York.
+record|Le plus grand désert du monde est le Sahara.|F|C'est l'Antarctique : il n'y tombe presque rien. Le Sahara est le plus grand désert chaud.
+record|L'Everest grandit encore un peu chaque année.|V|De quelques millimètres.
+noelt|En 1914, des soldats ennemis ont fêté Noël ensemble dans les tranchées.|V|Ils ont chanté, échangé du tabac, et parfois joué au ballon.
+noelt|« Jingle Bells » parle du Père Noël.|F|Pas une seule fois. C'est l'histoire d'une course de traîneaux.
+noelt|Noël a été interdit en Angleterre.|V|Au XVIIe siècle, par des protestants très stricts. Il y a eu des émeutes.
+college|1 est un nombre premier.|F|Il faut exactement deux diviseurs. Lui n'en a qu'un.
+college|On écrit « des chacals ».|V|Comme les bals, les carnavals, les festivals et les régals.
+college|Le sang est bleu tant qu'il est dans les veines.|F|Il est toujours rouge. C'est la peau qui trompe l'œil.
+jo|Il y a eu une épreuve olympique de tir sur des pigeons vivants.|V|À Paris, en 1900. Environ 300 oiseaux y sont passés.
+jo|Les médailles d'or sont en or massif.|F|C'est de l'argent recouvert de six grammes d'or.
+jo|Le drapeau de chaque pays contient au moins une des couleurs des anneaux, blanc du fond compris.|V|C'était l'idée de Coubertin, avec les drapeaux de l'époque.
+basket|Michael Jordan a arrêté le basket pour jouer au baseball.|V|En 1994, dans une petite équipe. Il est revenu avec un message de deux mots : « Je reviens. »
+basket|Un joueur de 1,60 mètre a fait carrière en NBA.|V|Muggsy Bogues, pendant quatorze saisons. Il a même contré un joueur de 2,13 mètres.
+basket|Un match de NBA peut se finir sur une égalité.|F|On joue des prolongations jusqu'à avoir un vainqueur. Le record est de six.
+rugby|Le rugby porte le nom d'une ville anglaise.|V|Avec un collège très chic, où le jeu a été inventé.
+rugby|La France a déjà gagné la Coupe du monde masculine de rugby à XV.|F|Trois finales, trois défaites.
+rugby|Sur 80 minutes de match, le ballon est en jeu moins de 45 minutes.|V|Environ 35 minutes. Le reste, ce sont les arrêts, les mêlées et les pénalités.
+bolide|Un pilote peut perdre trois kilos pendant une course.|V|Rien que de la sueur. Il fait parfois plus de 50 degrés dans la voiture.
+bolide|Une Formule 1 a une marche arrière.|V|C'est obligatoire. Mais les pilotes s'en servent très mal, faute d'habitude.
+bolide|Aucune femme n'a jamais couru en Formule 1.|F|Lella Lombardi a même marqué un demi-point, en 1975.
+poke|Le nom du serpent Arbok est un mot à l'envers.|V|« Kobra ». Et son petit, Abo, c'est « boa ».
+poke|Dans « Pokémon Rouge » et « Bleu », on commence l'aventure avec Pikachu.|F|C'est dans la version Jaune.
+poke|En anglais, Kicklee et Tygnon doivent leurs noms à Bruce Lee et Jackie Chan.|V|Hitmonlee et Hitmonchan : le premier donne des coups de pied, le second boxe.
+trone|Viggo Mortensen s'est vraiment cassé des orteils en tapant dans un casque.|V|Son cri de douleur est resté dans « Les Deux Tours ».
+trone|George R. R. Martin a terminé tous les livres avant la fin de la série.|F|Le cinquième est sorti en 2011. Les lecteurs attendent toujours le sixième.
+trone|Un acteur du « Seigneur des anneaux » avait rencontré Tolkien.|V|Christopher Lee, qui joue Saroumane. Il relisait les livres tous les ans.
+mechant|Le masque du tueur d'« Halloween » était un masque de « Star Trek ».|V|Celui du capitaine Kirk, acheté moins de deux dollars et repeint en blanc.
+mechant|Le même acteur portait le costume de Dark Vador et faisait sa voix.|F|David Prowse était dessous, et James Earl Jones parlait.
+mechant|Dans « Les Dents de la mer », on voit le requin dès les premières minutes.|F|Il faut attendre plus d'une heure. Le requin mécanique tombait tout le temps en panne.
 `;

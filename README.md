@@ -164,6 +164,7 @@ Pour refaire les images en relief des téléphones et de l'iPad (`img/masc` et `
 - [three.js](https://threejs.org), allégé dans `vendor/three.mjs` : licence MIT.
 - Cartes : Natural Earth, domaine public.
 - Logos : [Simple Icons](https://simpleicons.org) et [SVG Logos](https://github.com/gilbarbara/logos), dessins en CC0. Les marques et leurs logos appartiennent à leurs propriétaires.
+- Photos des célébrités, des monuments et des objets : Wikimedia Commons, avec l'auteur et la licence affichés sous chaque photo à la révélation.
 - Polices Bagel Fat One et Bricolage Grotesque : SIL Open Font License.
 - Extraits musicaux : Deezer et iTunes, © leurs ayants droit.
 - Paroles de Chantez la suite : LRCLIB, lues au moment de jouer, © leurs ayants droit.

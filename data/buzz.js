@@ -32,7 +32,6 @@ sci1|Quelle force nous retient au sol ?|La gravité|Sur la Lune, elle est six fo
 sci1|Qui a énoncé la théorie de la relativité ?|Albert Einstein|Et son prix Nobel, il ne l'a pas eu pour ça, mais pour ses travaux sur la lumière.
 sci2|Quel appareil mesure la pression atmosphérique ?|Le baromètre|Quand l'aiguille descend, prenez un parapluie. On l'a inventé en Italie en 1643, avec du mercure.
 sci2|Quelle planète est la plus proche du Soleil ?|Mercure|Son année dure 88 jours. Le nom vient du messager des dieux, le plus rapide de tous.
-sci1|Comment appelle-t-on un triangle dont les trois côtés sont égaux ?|Équilatéral|Les trois angles font 60 degrés. Avec deux côtés égaux seulement, c'est isocèle.
 sci1|Quel savant aurait reçu une pomme sur la tête ?|Isaac Newton|Il l'a racontée lui-même, mais elle serait tombée à côté, pas sur sa tête. Le pommier, ou son descendant, est toujours dans le jardin.
 sci2|Quel médicament a été découvert par Alexander Fleming ?|La pénicilline|Par hasard, en 1928 : il était rentré de vacances, et une moisissure avait tué les bactéries dans une boîte oubliée.
 sci1|Quel scientifique a mis au point le vaccin contre la rage ?|Louis Pasteur|Le premier sauvé, en 1885, s'appelait Joseph Meister. Il avait neuf ans, et il est devenu plus tard gardien de l'Institut Pasteur.
@@ -61,7 +60,6 @@ cine1|Quelle saga raconte l'amour de Bella et Edward ?|Twilight|L'autrice, Steph
 cine1|Quel acteur incarne Terminator ?|Arnold Schwarzenegger|Dans le premier film, il ne prononce que dix-sept phrases. Dont « I'll be back », qu'il ne voulait pas dire.
 cine1|Dans quelle famille une main coupée nommée « La Chose » fait-elle le service ?|Les Addams|Elle était jouée par un vrai comédien, caché derrière les décors. Dans les films, c'est la main d'un magicien.
 cine2|Quel réalisateur a signé « Le Grand Bleu » et « Léon » ?|Luc Besson|Il a écrit la première version du « Cinquième Élément » au lycée.
-cine2|Quel clown tueur vit dans les égouts de Derry ?|Pennywise (Grippe-Sou)|Stephen King l'a imaginé en traversant un petit pont, en pensant aux trolls qui se cachent dessous.
 cine1|Quel jeu de société libère Robin Williams et des animaux sauvages ?|Jumanji|Robin Williams, lui, est resté coincé vingt-six ans dans le jeu. Ça fait relativiser les parties de Monopoly.
 serie1|Quel médecin de série marche avec une canne ?|Dr House|Il est inspiré de Sherlock Holmes : House et Holmes, son ami Wilson pour Watson, et il habite au 221B.
 serie2|Quelle série raconte l'évasion de Michael Scofield ?|Prison Break|Il a le plan de la prison tatoué sur le corps. Il fallait plus de quatre heures pour poser le faux tatouage.
@@ -289,7 +287,6 @@ serie1|Quel justicier masqué signe d'un Z à la pointe de l'épée ?|Zorro|« Z
 serie2|Quelle famille de pionniers comprend Charles, Caroline, Marie et Laura ?|Les Ingalls|L'histoire est vraie : c'est Laura Ingalls qui a écrit ses souvenirs, à plus de 60 ans.
 serie1|Quel commissaire à la pipe est né sous la plume de Simenon ?|Maigret|75 romans et 28 nouvelles. À la télé, Jean Richard l'a joué pendant plus de vingt ans, et Bruno Cremer pendant quatorze.
 sport1|Quel roi du football brésilien a gagné trois Coupes du monde ?|Pelé|1958, 1962 et 1970. Il avait 17 ans pour la première. Personne d'autre n'en a gagné trois.
-sport1|Comment s'appellent les Jeux réservés aux athlètes en situation de handicap ?|Les Jeux paralympiques|Nés en 1948 dans un hôpital anglais, avec des soldats blessés. « Para » veut dire à côté, en parallèle.
 sport2|Quel basketteur français de plus de 2,20 m joue à San Antonio ?|Victor Wembanyama|2,24 mètres, né au Chesnay, près de Versailles. Il a été choisi en premier de sa génération en 2023.
 sport2|Dans quel sport s'illustre la Française Clarisse Agbégnénou ?|Le judo|Double championne olympique à Tokyo, six fois championne du monde. Sa famille vient du Togo.
 hist1|Quel leader indien prônait la non-violence ?|Gandhi|« Mahatma » n'est pas son prénom, ça veut dire « grande âme ». Il n'a jamais eu le Nobel de la paix, malgré cinq nominations.
@@ -322,7 +319,6 @@ art3|Quel peintre flamand a représenté la tour de Babel et des fêtes de villa
 art3|Quel peintre français est célèbre pour ses tableaux presque entièrement noirs ?|Pierre Soulages|Ce n'est pas le noir qui l'intéressait, mais la lumière dessus. Il est mort à 102 ans, et son musée est à Rodez.
 sport2|À la pétanque, à combien de points gagne-t-on la partie ?|13|Le jeu est né à La Ciotat vers 1907, pour un joueur trop perclus de rhumatismes pour prendre son élan. « Pieds tanqués » : pieds plantés.
 sport2|Combien de joueurs compte une équipe de handball sur le terrain ?|Sept|Avec le gardien. Et on remplace qui on veut, quand on veut, sans demander à l'arbitre.
-sport2|Quelle Française a gagné le 200 et le 400 mètres aux Jeux d'Atlanta en 1996 ?|Marie-José Pérec|Quatre ans plus tôt, elle avait déjà gagné le 400 à Barcelone. Et c'est elle qui a allumé la vasque à Paris, avec Teddy Riner.
 sport2|Quel cycliste belge était surnommé « le Cannibale » ?|Eddy Merckx|Cinq Tours de France, cinq Tours d'Italie, et 525 victoires. C'est la fille d'un coéquipier qui a trouvé le surnom.
 sport3|Combien de minutes dure un round de boxe professionnelle chez les hommes ?|Trois minutes|Avec une minute de repos entre deux. Chez les femmes, c'est le plus souvent deux minutes.
 sport3|Au tennis de table, en combien de points se joue une manche ?|11|Et on change de serveur tous les deux points. La balle peut dépasser les 100 km/h.
@@ -440,7 +436,6 @@ heros1|Quel super-héros a été mordu par une araignée ?|Spider-Man|Il est né
 heros1|Quel héros masqué protège Gotham ?|Batman|Gotham est un vieux surnom de New York. Batman n'a aucun superpouvoir, à part son compte en banque.
 heros1|Quel héros porte un grand S sur la poitrine ?|Superman|Sur Krypton, ce n'est pas un S : c'est le blason de sa famille, qui veut dire espoir. Enfin, dans les films.
 heros1|Comment s'appelle le jeune équipier de Batman ?|Robin|Il y en a eu plusieurs. Les lecteurs ont même voté par téléphone pour la mort de l'un d'eux, en 1988.
-heros1|Quel ennemi de Batman a un sourire de clown ?|Le Joker|Son visage vient d'un film muet de 1928, « L'Homme qui rit », d'après Victor Hugo.
 heros1|Quelle héroïne amazone utilise un lasso magique ?|Wonder Woman|Son lasso oblige à dire la vérité. Son créateur était psychologue, et il avait participé à l'invention du détecteur de mensonges.
 heros1|Que devient Bruce Banner quand il est en colère ?|Hulk|Avec toujours un pantalon violet qui résiste à tout. Le plus grand mystère de Marvel.
 heros1|Quel super-héros court plus vite que tout le monde, en rouge avec un éclair ?|Flash|Barry Allen, dans la vie, est policier scientifique, et il est toujours en retard.
@@ -723,12 +718,10 @@ geo2|Quel pays a pour capitale Nairobi ?|Le Kenya|C'est la seule capitale du mon
 geo2|Quelle est la plus grande île de la Méditerranée ?|La Sicile|Avec l'Etna dessus, le plus haut volcan actif d'Europe. La Sardaigne la suit de près.
 geo2|Quel pays d'Afrique a la forme d'une longue bande autour d'un fleuve et est entouré par le Sénégal ?|La Gambie|Une cinquantaine de kilomètres de large au maximum. Le plus petit pays du continent africain, îles mises à part.
 geo3|Quel est le plus long fleuve d'Europe ?|La Volga|3 500 kilomètres, tous en Russie. Elle finit dans la mer Caspienne.
-geo3|Quel est le lac le plus profond du monde ?|Le lac Baïkal|1 642 mètres. Il contient à lui seul un cinquième de l'eau douce liquide de la planète, et il a ses propres phoques.
 geo3|Quel pays a Sucre pour capitale, mais son gouvernement à La Paz ?|La Bolivie|La Paz est à plus de 3 600 mètres. Les joueurs de foot étrangers y demandent de l'oxygène à la mi-temps.
 geo3|Quelle est la capitale du Kazakhstan ?|Astana|Elle a déjà changé plusieurs fois de nom : de 2019 à 2022, elle s'appelait Nour-Soultan, comme le prénom du président.
 geo3|Entre quels deux continents se trouve le détroit de Béring ?|L'Asie et l'Amérique|85 kilomètres. Au milieu, deux petites îles : une russe, une américaine, à 4 kilomètres l'une de l'autre, avec presque un jour de décalage.
 geo3|Quel est le plus grand pays d'Afrique ?|L'Algérie|Plus de quatre fois la France, et plus de 80 % de désert. Avant 2011, c'était le Soudan, mais il s'est coupé en deux.
-geo3|Quel est le point le plus profond des océans ?|La fosse des Mariannes|Presque 11 000 mètres. Le réalisateur de « Titanic », James Cameron, y est descendu tout seul en 2012.
 hist1|Quel mur a coupé une capitale allemande en deux jusqu'en 1989 ?|Le mur de Berlin|Les habitants de Berlin-Ouest étaient encerclés. Certains ont fui de l'autre côté en montgolfière ou par des tunnels.
 hist1|Quel roi a perdu la tête en janvier 1793 ?|Louis XVI|Sur la place de la Concorde, le 21 janvier. Il s'intéressait beaucoup à la serrurerie, moins à la politique.
 hist2|Quel peuple du Nord naviguait en drakkar ?|Les Vikings|Ils n'ont jamais porté de casque à cornes : c'est un costumier d'opéra du 19e siècle qui l'a inventé.
@@ -844,7 +837,6 @@ sport1|Quel tournoi de tennis se joue sur terre battue à Paris ?|Roland-Garros|
 sport2|Quelle course à la voile fait le tour du monde en solitaire et sans escale ?|Le Vendée Globe|Le record est de 64 jours, par Charlie Dalin, en 2025. On surnomme la course « l'Everest des mers ».
 sport2|Quel Suisse a gagné huit fois Wimbledon ?|Roger Federer|Enfant, il jetait ses raquettes de rage. On ne dirait pas.
 sport2|Quel Espagnol a gagné quatorze fois Roland-Garros ?|Rafael Nadal|Il n'y a perdu que quatre matchs en près de vingt ans. Il a sa statue à l'entrée.
-sport2|Quel sport d'hiver mêle ski de fond et carabine ?|Le biathlon|Le cœur bat à toute vitesse, et il faut viser une cible grande comme une balle de golf quand on tire couché. Un raté, et c'est souvent un tour de plus à skier.
 sport2|Quel Français a gagné Roland-Garros en 1983 ?|Yannick Noah|C'est le dernier Français à l'avoir fait. Son père a sauté sur le court pour le prendre dans ses bras.
 sport3|Quelle Française a gagné Roland-Garros en 2000 ?|Mary Pierce|Une Française née au Canada et élevée en Floride. C'est toujours la dernière Française à avoir gagné là.
 sport3|Quelle Française a gagné Wimbledon en 2006 ?|Amélie Mauresmo|La même année, elle a aussi gagné l'Open d'Australie et elle était numéro un mondiale. Elle dirige aujourd'hui Roland-Garros.
@@ -944,7 +936,6 @@ marque2|Quelle marque dit « Think different » ?|Apple|En 1997, avec Einstein, 
 marque2|Quelle enseigne d'électroménager promet « le contrat de confiance » ?|Darty|Depuis 1973. La famille Darty avait commencé par vendre du tissu à Paris.
 marque2|Quelle marque de piles a un lapin rose qui tape sur un tambour ?|Duracell|La marque américaine Energizer a aussi un lapin rose. Du coup, elles se sont partagé le monde.
 marque2|Quelle marque de produit ménager a pour mascotte un chauve musclé ?|Monsieur Propre|En Amérique, c'est Mr. Clean, en Espagne, Don Limpio. Il a eu pour modèle un marin.
-marque2|Quelle barre chocolatée fait « que ça repart » ?|Mars|Le vrai Mars, c'est Frank Mars, le fondateur. Ses héritiers fabriquent aussi les M&M's et les Snickers.
 marque3|Quelle marque dit « Vorsprung durch Technik » ?|Audi|« L'avance par la technique. » Une des rares pubs qu'on n'a jamais traduites.
 marque3|Quelle marque japonaise vendait des pianos avant des motos ?|Yamaha|Son logo, ce sont toujours trois diapasons. On trouve donc la même marque sur un piano à queue et une moto de course.
 marque2|Quelle marque de sport l'Allemand Adi Dassler a-t-il fondée ?|Adidas|En 1936, il a glissé une paire de chaussures à Jesse Owens, qui a gagné quatre médailles d'or avec.
@@ -1008,14 +999,12 @@ fete1|Quelle boisson pétillante ouvre-t-on à minuit le 31 décembre ?|Le champ
 fete1|Qui descend par la cheminée la nuit du 24 décembre ?|Le père Noël|Au Danemark, on lui laisse du riz au lait. En Irlande, une Guinness.
 fete1|Quel oiseau farci mange-t-on souvent à Noël ?|La dinde (ou le chapon)|Elle est arrivée du Mexique au 16e siècle. On croyait que c'étaient les Indes : la « poule d'Inde », la dinde.
 fete3|Quel jour précède le mercredi des Cendres ?|Mardi gras|On mangeait gras une dernière fois avant quarante jours de carême. Les beignets servaient à finir le beurre et les œufs.
-fete3|Quel personnage effrayant accompagne saint Nicolas ?|Le père Fouettard|Le 6 décembre, surtout dans l'Est. Dans la légende, c'est le boucher qui avait mis les enfants au saloir.
 impro2|Quel animal a des crottes en forme de cubes ?|Le wombat|Des chercheurs ont reçu un prix Ig Nobel pour avoir compris comment : c'est l'intestin qui les façonne.
 impro2|Quel objet de poche lance-t-on lors d'un championnat du monde en Finlande ?|Un téléphone portable|Le record dépasse les 100 mètres. Le pays de Nokia avait beaucoup de téléphones à lancer.
 impro3|Quel aliment, retrouvé dans des tombes égyptiennes, serait encore mangeable ?|Le miel|Il contient trop peu d'eau pour que les microbes y vivent. Fermé, il se garde des siècles.
 impro3|Que porte-t-on sur le dos dans une course d'hommes en Finlande ?|Sa femme|Sur 253 mètres, avec des obstacles. Le gagnant repart avec le poids de sa femme en bière.
 swars1|Quel est le métier de Han Solo au début de la saga ?|Contrebandier|Et il doit beaucoup d'argent à Jabba. C'est pour ça qu'il accepte de prendre un vieil homme et un garçon à bord.
 swars1|Quelle est la couleur du sabre de Dark Vador ?|Rouge|Avant d'aller du mauvais côté, il l'avait bleu.
-swars2|Quel est le prénom du fils de Han Solo et de Leia ?|Ben, alias Kylo Ren|Il tue son propre père, et beaucoup de fans ne s'en sont jamais remis. Harrison Ford, lui, réclamait la mort de Han depuis 1983.
 swars3|Quel monde la première Étoile de la mort détruit-elle ?|Alderaan|La planète de Leia. L'actrice trouvait que l'acteur en face sentait la lavande et était bien trop gentil pour qu'elle le déteste.
 swars2|Quelle jeune ferrailleuse vit sur Jakku ?|Rey|Daisy Ridley travaillait dans un pub et n'avait presque rien tourné.
 swars2|Quel est le prénom de la mère de Luke et Leia ?|Padmé|Elle a été élue reine à 14 ans. C'est une drôle de monarchie, avec des élections.
@@ -1025,7 +1014,6 @@ heros1|Quel héros s'appelle Peter Parker ?|Spider-Man|Peter Parker, Bruce Banne
 heros1|De quelle ville Batman est-il le protecteur ?|Gotham City|Le nom vient d'un village anglais où, dit-on, les habitants faisaient semblant d'être fous.
 heros2|De quel métal est fait le bouclier de Captain America ?|Le vibranium|Dans les films, il vient du Wakanda. Et il rebondit sans aucun respect pour la physique.
 heros2|Quel est le vrai nom d'Iron Man ?|Tony Stark|Stan Lee s'est inspiré du milliardaire Howard Hughes. Robert Downey Jr., lui, est allé voir Elon Musk.
-heros2|Quel méchant veut réunir les six pierres d'infinité ?|Thanos|D'un claquement de doigts, il efface la moitié des êtres vivants de l'univers.
 heros2|Quel est le frère adoptif de Thor ?|Loki|Tom Hiddleston avait passé l'audition pour Thor, il avait même pris dix kilos.
 heros2|De quel pays Black Panther est-il le roi ?|Le Wakanda|En 2019, le Wakanda s'est retrouvé par erreur sur un site officiel américain, dans la liste des pays avec qui on fait du commerce.
 heros2|Quel est le métier de Clark Kent ?|Journaliste|Pratique : c'est lui qui interviewe Superman. Ça ne pose de problème à personne.
@@ -1578,4 +1566,325 @@ auto3|Quel Américain a fabriqué ses voitures à la chaîne, avec la Modèle T 
 auto3|Quelle est la première femme à avoir terminé un tour du monde en voiture, une Allemande, en 1929 ?|Clärenore Stinnes|Un peu plus de deux ans de voyage. Elle a épousé le cameraman qui l'accompagnait.
 auto3|Quelle marque suédoise fabriquait aussi des avions de chasse ?|Saab|Le nom voulait dire « Société anonyme suédoise d'avions ». Les voitures ont disparu en 2014.
 auto3|Quel carrossier italien a dessiné la Ferrari Testarossa ?|Pininfarina|« Testarossa » veut dire « tête rouge ».
+web1|Que veut dire « LOL », en bon français ?|Mort de rire (rire aux éclats)|En anglais, « laughing out loud ». Le mot est entré dans le dictionnaire d'Oxford en 2011.
+web1|Comment appelle-t-on une photo de soi prise à bout de bras ?|Un selfie|Le plus ancien connu date de 1839 : Robert Cornelius a dû rester immobile une bonne dizaine de minutes.
+web1|Quelle messagerie a un téléphone blanc sur fond vert pour logo ?|WhatsApp|Facebook l'a rachetée en 2014 pour 19 milliards de dollars.
+web1|Comment appelle-t-on quelqu'un qui provoque exprès dans les commentaires ?|Un troll|La meilleure réponse reste de ne pas répondre.
+web1|Quelle encyclopédie en ligne est écrite par des bénévoles ?|Wikipédia|N'importe qui peut corriger une page, et les erreurs grossières partent souvent en quelques minutes.
+web1|Sur quelle application balaie-t-on à droite quand quelqu'un nous plaît ?|Tinder
+web2|Quel youtubeur français a organisé une course de Formule 4 au Mans, le « GP Explorer » ?|Squeezie|De son vrai nom Lucas Hauchard. Il a ouvert sa chaîne à 15 ans.
+web2|Quel youtubeur américain a le plus d'abonnés au monde ?|MrBeast|Il a commencé à 13 ans. Une de ses vidéos les plus connues : compter jusqu'à 100 000.
+web2|Quel marathon de jeux vidéo en direct a récolté des millions d'euros pour des associations ?|Le ZEvent|Lancé par ZeratoR et Dach. La dernière édition, en 2026, a rapporté presque 33 millions d'euros.
+web2|Sur quelle plateforme violette regarde-t-on des gens jouer en direct ?|Twitch
+web2|Quelle race de chien japonais est sur le mème « Doge » ?|Le shiba inu|La chienne s'appelait Kabosu. Le mème a donné son nom à une vraie cryptomonnaie.
+web2|Quel chat à l'air ronchon est devenu une star d'Internet ?|Grumpy Cat|C'était une femelle, elle s'appelait Tardar Sauce. Elle n'était pas fâchée du tout.
+web2|Quelle chanson pour enfants, avec une famille de requins, est la vidéo la plus vue de YouTube ?|« Baby Shark »|Elle a plus de vues qu'il n'y a d'êtres humains sur Terre.
+web2|Quelle chanson de Rick Astley sort quand on clique sur un lien piégé ?|« Never Gonna Give You Up »|Ça s'appelle le « rickroll ». Le chanteur a fini par le faire lui-même en public.
+web2|Quel réseau sert surtout à chercher du travail et à raconter ses réussites ?|LinkedIn
+web2|Quel Montpelliérain déguisé en kangourou ou en escargot faisait des blagues dans la rue ?|Rémi Gaillard|Sa devise : « C'est en faisant n'importe quoi qu'on devient n'importe qui. »
+web2|Sous quel pseudo Marie Lopez a-t-elle lancé sa chaîne de conseils beauté ?|EnjoyPhoenix
+web2|Quelle application compte vos kilomètres à pied ou à vélo et les montre à vos amis ?|Strava|En 2018, elle a révélé des bases militaires secrètes : les soldats y faisaient leur footing.
+web3|Devant quels animaux a été tournée la toute première vidéo de YouTube ?|Des éléphants|« Me at the zoo », en avril 2005. L'un des fondateurs trouve que leur trompe est vraiment très longue.
+web3|Quel moteur de recherche français promet de ne pas suivre ses utilisateurs ?|Qwant
+treal1|Dans quelle émission chaque candidat doit-il cacher quelque chose aux autres habitants de la maison ?|« Secret Story »|Le buzzer sert à annoncer qu'on a deviné. Si on se trompe, on perd de l'argent.
+treal1|Dans quelle émission un célibataire distribue-t-il des roses ?|« Le Bachelor »
+treal1|Dans quelle émission des inconnus se découvrent-ils le jour de leur propre mariage ?|« Mariés au premier regard »|Des experts font passer des tests et annoncent un pourcentage de compatibilité.
+treal1|Dans quelle émission des amateurs font-ils des gâteaux sous une grande tente ?|« Le Meilleur Pâtissier »|Elle est adaptée d'une émission anglaise, « The Great British Bake Off ».
+treal1|Dans quelle émission le jury écoute-t-il les chanteurs en leur tournant le dos ?|« The Voice »
+treal1|Que doit éteindre un aventurier éliminé de « Koh-Lanta » ?|Son flambeau (sa torche)|« Et sa sentence est irrévocable. »
+treal1|Dans quelle émission des célébrités apprennent-elles la valse et le tango ?|« Danse avec les stars »
+treal2|Qui parle aux habitants de « Secret Story » sans jamais se montrer ?|La Voix|Celui qui la jouait, Dominique Duforest, a longtemps gardé le secret.
+treal2|Quel animateur a présenté « Loft Story » puis « Secret Story » ?|Benjamin Castaldi|C'est le petit-fils de Simone Signoret.
+treal2|Quelle chaîne a diffusé « Loft Story » ?|M6
+treal2|Quel mot très court de Denis Brogniart est devenu un mème ?|« Ah ! »|C'est le remix d'un internaute qui l'a rendu célèbre. Il avoue en rajouter un peu, maintenant.
+treal2|Que cherche-t-on dans la forêt de « Koh-Lanta » pour se protéger d'un vote ?|Un collier d'immunité
+treal2|Quelle famille de Californie s'est fait filmer pendant vingt saisons ?|Les Kardashian|Kourtney, Kim, Khloé, Kendall et Kylie : tous les prénoms des sœurs commencent par un K.
+treal2|Quelle émission de 2004 envoyait des vedettes s'occuper de vaches et de cochons ?|« La Ferme Célébrités »
+treal2|Quelle émission faisait échanger les mères de deux familles ?|« On a échangé nos mamans »
+treal2|Quelle nounou à lunettes et chignon remettait de l'ordre chez les parents débordés ?|Super Nanny|Cathy Sarraï. « Ce n'est pas possible ! »
+treal2|Qui dirigeait le château au lancement de la « Star Academy » ?|Alexia Laroche-Joubert|Avant ça, elle avait travaillé sur « Loft Story ». Elle a ensuite dirigé la société de « Koh-Lanta ».
+treal2|Qui présente « L'amour est dans le pré » ?|Karine Le Marchand
+treal2|Dans quelle émission de 2003 un homme sans fortune se faisait-il passer pour très riche ?|« Greg le millionnaire »|Il n'avouait la vérité qu'à la fin, à celle qu'il avait choisie.
+treal2|Dans quelle émission des couples passaient-ils des vacances séparés, entourés de célibataires ?|« L'Île de la tentation »
+treal3|Quel pays a inventé « Big Brother », en 1999 ?|Les Pays-Bas
+treal3|Dans quelle ville de Floride a commencé la série « Les Marseillais » ?|Miami
+snack1|Quelle sauce rouge accompagne souvent les frites ?|Le ketchup|Vers 1830, on le vendait aux États-Unis comme un médicament.
+snack1|Quelle friandise de fête foraine est faite de fils de sucre ?|La barbe à papa|En anglais, « coton doux ». En Inde, on dit « cheveux de vieille dame ».
+snack1|Quel œuf en chocolat cache un jouet ?|Le Kinder Surprise
+snack1|Quelle barre chocolatée porte le nom d'une planète ?|Mars|En fait, c'est le nom de famille du fondateur.
+snack1|Quelle barre se casse en doigts pour faire une pause ?|Le KitKat|Au Japon, on en trouve au wasabi, au saké ou à la patate douce.
+snack1|Quelles chips sont empilées dans un tube, avec un moustachu dessus ?|Les Pringles|L'homme qui a inventé le tube y repose : ses enfants y ont mis une partie de ses cendres.
+snack1|Quelle marque de chocolat en poudre a un lapin pour mascotte ?|Nesquik|Il s'appelle Quicky.
+snack1|Comment s'appelle le menu pour enfants de McDonald's ?|Le Happy Meal
+snack1|Comment commande-t-on son burger sans sortir de sa voiture ?|Au drive
+snack2|Quelle barre se vend par deux, avec un biscuit et du caramel ?|Le Twix|En France, jusqu'en 1991, elle s'appelait Raider.
+snack2|Quelle barre à la noix de coco porte le nom d'un célèbre bateau de mutins ?|Le Bounty
+snack2|Quel petit bonbon fait jaillir le Coca quand on le plonge dedans ?|Le Mentos|Sa surface pleine de petits trous libère le gaz d'un coup.
+snack2|Quels goûters ronds fourrés au chocolat ont un chevalier sur le paquet ?|Les Prince
+snack2|Quelle marque de sucettes a un logo dessiné par Salvador Dalí ?|Chupa Chups|Il l'aurait fait en une heure, sur un journal, à la terrasse d'un café.
+snack2|Quel plat né en région lyonnaise réunit viande, frites et sauce fromagère dans une galette ?|Le tacos (français)|Il n'a presque rien à voir avec celui des Mexicains.
+snack2|Quelle chaîne prépare votre sandwich devant vous, pain et garniture au choix ?|Subway
+snack2|Quelle ville du Nord vend des bonbons à la menthe appelés « bêtises » ?|Cambrai|La légende raconte qu'un apprenti s'était trompé dans la recette.
+snack2|De quelle ville de Provence vient le calisson ?|Aix-en-Provence|De l'amande et du melon confit, sous une fine couche de glaçage.
+snack2|Quel gâteau américain, rond et troué, est couvert de glaçage ?|Le donut
+snack2|Que veut dire le « K » de « KFC » ?|Kentucky
+snack3|Quel bonbon jaune et transparent est la spécialité de Nancy ?|La bergamote
+toutou1|Comment appelle-t-on le bruit d'un chat content ?|Le ronronnement|Il le fait aussi quand il est malade ou qu'il a peur, pour se calmer.
+toutou1|Quelle race de chiens Cruella veut-elle transformer en manteau ?|Les dalmatiens|Leurs taches n'apparaissent que deux semaines après la naissance.
+toutou1|Quel gros chat orange adore les lasagnes ?|Garfield|Il déteste les lundis, et il porte le nom du grand-père de son dessinateur.
+toutou1|Quel petit chien blanc suit Tintin partout ?|Milou|C'était le surnom de la première amoureuse d'Hergé.
+toutou1|Quel chat rêve de croquer Titi ?|Grosminet (Sylvestre)
+toutou2|Quel petit chien d'Obélix pleure quand on arrache un arbre ?|Idéfix
+toutou2|Quel chien de prison, très bête, suit Lucky Luke ?|Rantanplan|C'est une parodie de Rintintin.
+toutou2|Quelle race de chat n'a presque pas de poils ?|Le sphynx|Il vient du Canada, pas d'Égypte.
+toutou2|Quelle race de chien minuscule porte le nom d'une région du Mexique ?|Le chihuahua
+toutou2|Quel chien de Sibérie, souvent aux yeux bleus, tire des traîneaux ?|Le husky
+toutou2|Quel chien des Alpes dessine-t-on avec un tonnelet autour du cou ?|Le saint-bernard|Le tonnelet est une invention de peintre. Barry, le plus célèbre, aurait sauvé 40 personnes.
+toutou2|Quel chien japonais a attendu son maître à la gare pendant plus de neuf ans ?|Hachiko|Il a sa statue à la gare de Shibuya, à Tokyo. C'est le point de rendez-vous de tout le monde.
+toutou2|Quelle race aux pattes courtes entourait toujours la reine Elizabeth II ?|Le corgi|Elle en a eu plus de trente.
+toutou2|Quel chien allongé surnomme-t-on « chien saucisse » ?|Le teckel|Il était fait pour entrer dans les terriers de blaireaux.
+toutou2|Quelle déesse égyptienne avait une tête de chat ?|Bastet
+toutou2|Quelle plante rend beaucoup de chats complètement fous ?|L'herbe à chat (la cataire)|Environ un chat sur trois n'y est pas sensible du tout.
+toutou2|Quelle race de chat gris-bleu porte le nom de moines ?|Le chartreux|C'était le chat du général de Gaulle.
+toutou2|Quel chiot policier de la « Pat' Patrouille » conduit une voiture bleue ?|Chase
+toutou2|À quelle race appartient Lassie ?|Le colley|Son rôle a presque toujours été joué par des mâles.
+toutou3|Quel chat géant à longs poils porte le nom d'un État américain ?|Le maine coon
+toutou3|Quelle race africaine n'aboie presque jamais, mais pousse des sortes de tyroliennes ?|Le basenji
+dino1|Qui a réalisé le premier « Jurassic Park » ?|Steven Spielberg|Il est sorti la même année que « La Liste de Schindler », du même réalisateur.
+dino1|Comment appelle-t-on les traces d'êtres vivants conservées dans la pierre ?|Des fossiles
+dino1|Quel cousin poilu de l'éléphant vivait pendant l'âge de glace ?|Le mammouth|Les derniers vivaient encore quand on construisait les pyramides d'Égypte.
+dino1|Dans « Jurassic Park », quel insecte garde du sang de dinosaure ?|Le moustique
+dino2|Quel dinosaure avait de grandes plaques sur le dos ?|Le stégosaure|Dix mètres de long, et un cerveau gros comme une prune.
+dino2|Quel dinosaure cuirassé avait une massue au bout de la queue ?|L'ankylosaure
+dino2|Quels animaux d'aujourd'hui descendent des dinosaures ?|Les oiseaux|Votre poulet du dimanche est un cousin du T. rex.
+dino2|Quel reptile volant est souvent pris pour un dinosaure ?|Le ptérodactyle (ptéranodon, ptérosaure)
+dino2|Quelle période vient entre le Trias et le Crétacé ?|Le Jurassique|Elle tire son nom du massif du Jura.
+dino2|Quel félin préhistorique avait des canines immenses ?|Le tigre à dents de sabre (smilodon)|Il n'était pas vraiment de la famille du tigre.
+dino2|Comment s'appelle le petit long-cou du « Petit Dinosaure » ?|Petit-Pied
+dino2|Quel jouet dinosaure a peur de tout, dans « Toy Story » ?|Rex
+dino2|Quel requin géant disparu avait des dents grandes comme la main ?|Le mégalodon
+dino2|Quel monstre japonais géant sort de la mer et détruit Tokyo ?|Godzilla|Son cri a été fait avec un gant de cuir frotté sur les cordes d'une contrebasse.
+dino2|Quel dinosaure vert à lunettes de soleil faisait du skate dans un dessin animé de 1988 ?|Denver
+dino2|Dans « Jurassic World », comment s'appelle la raptor préférée d'Owen ?|Blue
+dino2|Quel prédateur portait une grande voile sur le dos et mangeait surtout du poisson ?|Le spinosaure
+dino3|Quel dinosaure violet chantait pour les petits Américains ?|Barney
+dino3|Quelle Anglaise ramassait des fossiles sur les plages au début du XIXe siècle ?|Mary Anning|Elle a trouvé son premier grand squelette à 12 ans. Les savants oubliaient souvent de la citer.
+dino3|Près de quelle ville de Provence a-t-on trouvé des centaines d'œufs de dinosaures ?|Aix-en-Provence
+record1|Quel gros livre dit qui est le plus grand, le plus rapide ou le plus tatoué du monde ?|Le Guinness (Livre des records)|L'idée est née d'une dispute de chasseurs : quel est l'oiseau le plus rapide d'Europe ?
+record1|Quel est le plus gros animal du monde ?|La baleine bleue|Son cœur pèse autant qu'une petite moto, et sa langue autant qu'un éléphant.
+record1|Quel est le plus petit pays du monde ?|Le Vatican|Moins d'un demi-kilomètre carré. On en fait le tour à pied en trois quarts d'heure.
+record1|Quel est l'animal terrestre le plus rapide ?|Le guépard|Il s'essouffle vite : au-delà de 300 mètres environ, il abandonne.
+record1|Quel est le plus gros oiseau du monde ?|L'autruche|Elle ne vole pas, mais elle court à 70 km/h.
+record2|Quel oiseau dépasse 300 km/h quand il plonge sur sa proie ?|Le faucon pèlerin
+record2|Dans quelle ville se trouve la tour Burj Khalifa ?|Dubaï|Du sommet, on peut voir le soleil se coucher une deuxième fois après être monté.
+record2|Quel pays a le plus d'habitants ?|L'Inde|Elle a dépassé la Chine en 2023.
+record2|Quel perchiste suédois bat son propre record un centimètre après l'autre ?|Armand Duplantis|Chaque record rapporte une prime. Il sautait déjà dans le jardin de ses parents, à 4 ans.
+record2|À quel âge est morte Jeanne Calment, la doyenne de l'humanité ?|122 ans|Elle racontait avoir vendu des crayons à Van Gogh, à Arles. Elle a arrêté de fumer vers 117 ans.
+record2|Quel est l'endroit le plus profond des océans ?|La fosse des Mariannes|Presque 11 kilomètres. On pourrait y poser l'Everest et il resterait deux kilomètres d'eau au-dessus.
+record2|Quel pays a le plus de fuseaux horaires, grâce à ses îles ?|La France|Douze, et même treize avec un bout d'Antarctique. La Russie en a onze.
+record2|Quel est le film qui a rapporté le plus d'argent de l'histoire ?|« Avatar »
+record2|Quel est l'album le plus vendu de tous les temps ?|« Thriller » (Michael Jackson)
+record2|Quelle est la planète la plus chaude du Système solaire ?|Vénus|460 degrés, de quoi faire fondre du plomb. Mercure est plus près du Soleil, mais n'a pas d'atmosphère.
+record2|Quel est le lac le plus profond du monde ?|Le lac Baïkal|1 642 mètres. Il contient un cinquième de l'eau douce liquide de la planète.
+record2|Quel Autrichien a sauté en parachute depuis 39 kilomètres d'altitude ?|Felix Baumgartner|En 2012, il a dépassé le mur du son avec son seul corps.
+record2|Quelle espèce d'arbre donne les plus hauts du monde ?|Le séquoia|Le plus grand s'appelle Hyperion : 116 mètres. Son emplacement est gardé secret.
+record3|Combien mesurait Robert Wadlow, l'homme le plus grand de l'histoire ?|2,72 mètres|À 8 ans, il portait déjà son père dans les escaliers.
+record3|Quel oiseau fait la plus longue migration, d'un pôle à l'autre ?|La sterne arctique|Dans sa vie, elle fait l'équivalent de trois allers-retours vers la Lune.
+record3|Quelle ville est la capitale la plus haute du monde ?|La Paz|3 600 mètres d'altitude. Sucre, la capitale officielle de la Bolivie, est plus basse.
+noelt1|Qui aide le Père Noël à fabriquer les jouets ?|Les lutins (elfes)
+noelt1|Sous quelle plante s'embrasse-t-on pendant les fêtes ?|Le gui|Ses baies sont toxiques. Embrassez-vous, mais ne le mangez pas.
+noelt1|Que pose-t-on tout en haut du sapin ?|Une étoile (ou un ange)|C'est celle qui a guidé les Rois mages.
+noelt1|Qui fabrique-t-on avec deux boules de neige et une carotte ?|Un bonhomme de neige
+noelt1|Que laisse-t-on au pied de la cheminée pour recevoir ses cadeaux ?|Ses chaussures (ses chaussons)
+noelt1|Comment appelle-t-on le grand repas du soir du 24 décembre ?|Le réveillon
+noelt1|Quel petit décor réunit Marie, Joseph, un âne et un bœuf ?|La crèche|La première crèche vivante serait celle de François d'Assise, en 1223.
+noelt1|Qui chante « All I Want for Christmas Is You » ?|Mariah Carey|Elle raconte l'avoir commencée sur un petit clavier. Le titre lui rapporte des millions chaque hiver.
+noelt2|Quel groupe chante « Last Christmas » ?|Wham!|Un jeu consiste à tenir tout décembre sans l'entendre.
+noelt2|Comment s'appellent les petits personnages d'argile des crèches de Provence ?|Les santons|Le mot veut dire « petits saints ».
+noelt2|Citez un des trois cadeaux des Rois mages.|L'or, l'encens ou la myrrhe
+noelt2|Quel acteur jouait le petit Kevin dans « Maman, j'ai raté l'avion » ?|Macaulay Culkin
+noelt2|Quel écrivain anglais a créé l'avare Scrooge ?|Charles Dickens|« Un chant de Noël », écrit en six semaines parce qu'il avait besoin d'argent.
+noelt2|Quel personnage à fouet accompagne saint Nicolas ?|Le Père Fouettard|Le 6 décembre, surtout dans l'Est. Dans la légende, c'est le boucher qui avait mis les enfants au saloir.
+noelt2|Quel chocolat emballé dans du papier brillant cache un petit message ?|La papillote|Une spécialité de Lyon. Un apprenti y glissait des mots doux pour sa belle.
+noelt2|Quelle brioche haute de Milan mange-t-on pendant les fêtes ?|Le panettone
+noelt2|Comment souhaite-t-on un joyeux Noël en espagnol ?|Feliz Navidad
+noelt2|Quels coquillages ouvre-t-on à la douzaine pour les fêtes ?|Les huîtres|La moitié de la production française se vend en quelques jours de décembre.
+noelt2|Comment appelle-t-on les quatre semaines qui précèdent Noël ?|L'Avent
+noelt2|Quelle boisson aux œufs, au lait et au sucre boit-on en hiver ?|Le lait de poule
+noelt3|Quel conte d'Andersen se termine tristement un soir de fête, dans la neige ?|« La Petite Fille aux allumettes »
+noelt3|Dans quelle région sont nées les boules de sapin en verre, selon la légende de Meisenthal ?|La Lorraine (la Moselle)|En 1858, il avait fait trop sec : pas de pommes à accrocher. Un souffleur de verre en a fait en verre.
+college1|Quel théorème relie les trois côtés d'un triangle rectangle ?|Le théorème de Pythagore
+college1|Quel examen passe-t-on à la fin de la troisième ?|Le brevet
+college1|Comment appelle-t-on un triangle dont les trois côtés sont égaux ?|Équilatéral|Les trois angles font 60 degrés. Avec deux côtés égaux seulement, c'est isocèle.
+college1|Quelle bataille François Ier gagne-t-il en 1515 ?|Marignan
+college1|Quel petit instrument à vent a cassé les oreilles des parents de collégiens ?|La flûte à bec
+college1|Quel est le pluriel de « œil » ?|Yeux|On écrit quand même « des œils-de-bœuf » pour les petites fenêtres rondes.
+college2|Comment appelle-t-on un vers de douze syllabes ?|Un alexandrin|Du nom d'un vieux poème sur Alexandre le Grand.
+college2|Combien de vers compte un sonnet ?|14
+college2|Quel est le prétérit du verbe anglais « to go » ?|Went
+college2|Quels sont les deux verbes espagnols qui veulent dire « être » ?|Ser et estar
+college2|Quel gaz les plantes rejettent-elles grâce à la photosynthèse ?|L'oxygène (dioxygène)
+college2|Quelle est l'unité de l'intensité électrique ?|L'ampère|Du nom d'André-Marie Ampère, un savant lyonnais très distrait.
+college2|Quel écrivain a réécrit « Robinson Crusoé » pour les collégiens, avec « Vendredi » en vedette ?|Michel Tournier
+college2|Sur quelle île Ulysse est-il roi ?|Ithaque|Il met vingt ans à rentrer : dix de guerre et dix de voyage.
+college2|Comment appelle-t-on un nombre qui n'est divisible que par 1 et par lui-même ?|Un nombre premier
+college2|Quelles grandes plaques, en bougeant, provoquent les tremblements de terre ?|Les plaques tectoniques|Elles avancent à peu près à la vitesse où poussent les ongles.
+college2|Quel est le participe passé du verbe « peindre » ?|Peint
+college2|Quelle est la formule de l'aire d'un disque ?|Pi × r² (pi fois le rayon au carré)
+college2|Quelle pièce de Molière fait dire « Que diable allait-il faire dans cette galère ? »|« Les Fourberies de Scapin »
+college2|Quelle figure de style exagère : « je meurs de faim » ?|L'hyperbole
+college2|Quel appareil des labos de SVT grossit une cellule d'oignon ?|Le microscope
+college3|Quel roi de Babylone a fait graver un célèbre code de lois ?|Hammurabi|La pierre est au Louvre.
+college3|Quelle roche se forme quand le magma refroidit en profondeur : granite ou basalte ?|Le granite
+jo1|Quel fleuve les bateaux des athlètes ont-ils descendu à l'ouverture des Jeux de Paris ?|La Seine|Il a plu des cordes pendant quatre heures.
+jo1|Que transporte-t-on en relais jusqu'au stade avant les Jeux ?|La flamme (la torche)
+jo1|Comment s'appellent les Jeux pour les athlètes en situation de handicap ?|Les Jeux paralympiques|Nés en 1948 dans un hôpital anglais, avec des soldats blessés. « Para » veut dire à côté, en parallèle.
+jo1|Quelle chanteuse a repris « L'Hymne à l'amour » sur la tour Eiffel en 2024 ?|Céline Dion|Elle n'avait pas chanté en public depuis quatre ans.
+jo2|Quel bonnet rouge a servi de mascotte aux Jeux de Paris ?|Le bonnet phrygien (la Phryge)
+jo2|Quelle ville accueillera les Jeux d'été 2028 ?|Los Angeles|Ce sera sa troisième fois, après 1932 et 1984.
+jo2|Quel baron français a fait renaître les Jeux ?|Pierre de Coubertin|Son cœur est enterré à Olympie.
+jo2|Quel nageur américain a gagné 23 médailles d'or ?|Michael Phelps|À lui seul, plus que beaucoup de pays dans toute leur histoire.
+jo2|Quelle gymnaste américaine a plusieurs figures à son nom ?|Simone Biles
+jo2|Quelle athlète française a gagné le 200 et le 400 mètres à Atlanta ?|Marie-José Pérec|Quatre ans plus tôt, elle avait déjà gagné le 400 à Barcelone. Et c'est elle qui a allumé la vasque à Paris, avec Teddy Riner.
+jo2|Quel engin pilotent les Jamaïcains de « Rasta Rockett » ?|Un bobsleigh|Les vrais ont participé en 1988, à Calgary. Ils avaient appris sur un chariot à roulettes.
+jo2|Quel sprinteur américain a gagné quatre titres à Berlin, en 1936 ?|Jesse Owens
+jo2|Quelle danse née dans la rue est devenue une épreuve à Paris en 2024 ?|Le breakdance (breaking)|Elle ne sera pas au programme suivant, à Los Angeles.
+jo2|Quel sport associe ski de fond et tir à la carabine ?|Le biathlon|Le cœur bat à toute vitesse, et il faut viser une cible grande comme une balle de golf quand on tire couché. Un raté, et c'est souvent un tour de plus à skier.
+jo2|Quel biathlète français a gagné cinq titres olympiques ?|Martin Fourcade|Un sixième lui est revenu après coup, quand un Russe a été puni pour dopage.
+jo2|Dans quel sport brillent les frères Félix et Alexis Lebrun ?|Le tennis de table
+jo2|Dans quelle ville grecque allume-t-on la flamme, avec un miroir et le soleil ?|Olympie
+jo3|Quelle gymnaste roumaine de 14 ans a eu la première note de 10, en 1976 ?|Nadia Comaneci|Le tableau n'était pas prévu pour : il a affiché 1,00.
+jo3|Quelle ville de Savoie a accueilli les Jeux d'hiver 1992 ?|Albertville
+jo3|Quelle ville italienne a partagé les Jeux d'hiver 2026 avec Cortina d'Ampezzo ?|Milan
+jo3|Quelle ville d'Australie accueillera les Jeux d'été 2032 ?|Brisbane
+basket1|Avec quelle équipe Michael Jordan a-t-il gagné tous ses titres ?|Les Chicago Bulls
+basket1|Comment appelle-t-on l'action d'écraser le ballon dans le panier avec la main ?|Un dunk (un smash)|Il a été interdit dans les universités américaines pendant neuf ans.
+basket1|Quel surnom donne-t-on à Victor Wembanyama ?|Wemby|LeBron James a trouvé mieux : « l'extraterrestre ».
+basket1|Quel joueur a marqué le plus de points dans l'histoire de la NBA ?|LeBron James
+basket1|Combien de points vaut un lancer franc ?|Un
+basket2|Quel joueur des Lakers se surnommait « Black Mamba » ?|Kobe Bryant|Son prénom vient d'un bœuf japonais, vu par ses parents sur un menu.
+basket2|Quel joueur de Golden State a rendu fous les tirs à trois points ?|Stephen Curry
+basket2|Quelle équipe de Los Angeles joue en jaune et violet ?|Les Lakers|Le nom veut dire « ceux des lacs » : l'équipe vient de Minneapolis.
+basket2|Quelle équipe de Boston joue en vert, avec un trèfle ?|Les Celtics
+basket2|Comment surnommait-on l'équipe américaine des Jeux de Barcelone ?|La Dream Team|Jordan, Magic Johnson, Larry Bird... Ses adversaires lui demandaient des autographes.
+basket2|Quelle faute commet-on en avançant ballon en main, sans dribbler ?|Un marcher
+basket2|Quel pivot français a été élu quatre fois meilleur défenseur de la NBA ?|Rudy Gobert
+basket2|Quel pivot géant des Lakers est surnommé « Shaq » ?|Shaquille O'Neal|Il chausse du 57.
+basket2|Quel joueur grec surnomme-t-on le « Greek Freak » ?|Giannis Antetokounmpo|Enfant, il vendait des lunettes et des montres dans les rues d'Athènes.
+basket2|Quel pivot serbe de Denver adore les chevaux de course ?|Nikola Jokić|Le soir de son titre, il a demandé quand il pourrait rentrer à la maison.
+basket2|Quelle équipe de New York joue au Madison Square Garden ?|Les Knicks
+basket2|Quelle équipe de NBA vient du Canada ?|Les Raptors (Toronto)|Le nom a été choisi en 1994, en pleine folie « Jurassic Park ».
+basket2|Quelle ligue de basket réunit les meilleures joueuses américaines ?|La WNBA
+basket3|Quel géant chinois de 2,29 mètres jouait à Houston ?|Yao Ming
+basket3|Quel Américain a sauté par-dessus le Français Frédéric Weis, aux Jeux de 2000 ?|Vince Carter|Weis mesurait 2,18 mètres. On parle encore du « dunk de la mort ».
+basket3|Quel joueur a marqué 100 points dans un seul match, en 1962 ?|Wilt Chamberlain|Le match n'a pas été filmé. Il reste une photo, avec « 100 » écrit sur une feuille.
+basket3|Quel entraîneur à fort caractère a gagné cinq titres avec San Antonio ?|Gregg Popovich
+rugby1|Que tape-t-on juste après un essai pour gagner deux points de plus ?|La transformation
+rugby1|Quel nom porte l'équipe de France de rugby ?|Le XV de France (les Bleus)
+rugby1|Dans quel sens est-il interdit de passer le ballon à la main ?|Vers l'avant
+rugby2|Comment appelle-t-on le face-à-face où huit joueurs poussent contre huit autres ?|La mêlée|Près de deux tonnes de chaque côté.
+rugby2|Comment appelle-t-on la remise en jeu où l'on soulève un joueur ?|La touche
+rugby2|Quel bouclier en bois soulève le champion de France ?|Le bouclier de Brennus|Il a été gravé par Charles Brennus. Les joueurs l'ont tellement fait tomber qu'on utilise une copie.
+rugby2|Comment s'appelle le championnat des meilleurs clubs français ?|Le Top 14
+rugby2|Quel club joue en rouge et noir au stade Ernest-Wallon ?|Le Stade toulousain
+rugby2|Dans quelle ville se trouve le stade de Twickenham ?|Londres|Le terrain était un champ de choux.
+rugby2|Quel rugbyman barbu était surnommé « l'homme des cavernes » ?|Sébastien Chabal
+rugby2|Quelle fleur est l'emblème de l'équipe d'Angleterre ?|La rose
+rugby2|Quelle plante est l'emblème de l'équipe d'Irlande ?|Le trèfle
+rugby2|Que réussit-on quand on gagne tous ses matchs du Tournoi ?|Le Grand Chelem
+rugby2|En quoi est la cuillère que « gagne » le dernier du Tournoi ?|En bois
+rugby2|Quel film raconte la Coupe du monde 1995, avec Morgan Freeman en Mandela ?|« Invictus »
+rugby2|Quel ancien demi de mêlée à lunettes est devenu entraîneur des Bleus en 2019 ?|Fabien Galthié
+rugby2|Quel buteur anglais a donné la Coupe du monde 2003 à son pays ?|Jonny Wilkinson|D'un drop du pied droit, le mauvais, à 26 secondes de la fin.
+rugby2|Quel calendrier montrait les joueurs du Stade français très peu habillés ?|« Les Dieux du Stade »
+rugby3|Quel club chante le « Pilou-Pilou » avant ses matchs ?|Toulon|L'appel commence par « Ah ! Nous les terribles guerriers… ».
+rugby3|Quelle fleur piquante est l'emblème de l'Écosse ?|Le chardon|Un Viking aurait marché dessus pieds nus, et son cri aurait réveillé tout le monde.
+rugby3|Quel nom porte la Coupe du monde de rugby ?|Le trophée Webb-Ellis
+bolide1|Quel drapeau agite-t-on à l'arrivée d'une course ?|Le drapeau à damier
+bolide1|Que verse-t-on sur ses voisins de podium ?|Du champagne|L'idée vient d'un pilote américain, Dan Gurney, après sa victoire au Mans en 1967.
+bolide1|Quelle principauté organise un Grand Prix dans ses rues ?|Monaco|Presque impossible d'y doubler. Nelson Piquet disait : « C'est comme faire du vélo dans son salon. »
+bolide1|Quelle écurie porte le nom d'une boisson énergisante ?|Red Bull
+bolide2|Quel quadruple champion français surnommait-on « le Professeur » ?|Alain Prost|Il s'est cassé le nez plusieurs fois en jouant au foot.
+bolide2|Quel pilote monégasque conduit une Ferrari ?|Charles Leclerc
+bolide2|Quel pilote français né à Rouen a gagné à Monza en 2020 ?|Pierre Gasly
+bolide2|Quel pilote de McLaren a été champion du monde en 2025 ?|Lando Norris
+bolide3|Quel Italien est devenu le plus jeune champion du monde de l'histoire, en 2026 ?|Kimi Antonelli|Il avait 20 ans, au volant d'une Mercedes.
+bolide2|Comment appelle-t-on la première place sur la grille de départ ?|La pole position|L'expression vient des courses de chevaux.
+bolide2|Quelle voiture entre en piste pour ralentir tout le monde après un accident ?|La voiture de sécurité (safety car)
+bolide2|Comment s'appelle l'arceau qui protège la tête du pilote ?|Le halo|Il peut supporter le poids d'un bus à impériale. Il a déjà sauvé Romain Grosjean.
+bolide2|Quel champion autrichien, gravement brûlé en 1976, est revenu six semaines plus tard ?|Niki Lauda|Sa casquette rouge cachait ses cicatrices. Il en louait l'espace à des marques.
+bolide2|Quel acteur joue un vieux pilote dans le film « F1 », en 2025 ?|Brad Pitt
+bolide2|Quel Allemand a gagné quatre titres de suite avec Red Bull ?|Sebastian Vettel|Il donnait un prénom de fille à chacune de ses voitures.
+bolide2|Quel Espagnol a été deux fois champion avec Renault ?|Fernando Alonso
+bolide2|Quel est le prénom du fils de Michael Schumacher, lui aussi pilote ?|Mick
+bolide2|Que signale un drapeau rouge ?|L'arrêt de la course
+bolide2|Comment s'appelle la série documentaire de Netflix sur la Formule 1 ?|« Drive to Survive » (Pilotes de leur destin)
+bolide3|Sur quel circuit belge se trouve le Raidillon de l'Eau Rouge ?|Spa-Francorchamps|Il peut y pleuvoir d'un côté du circuit et faire beau de l'autre.
+bolide3|Quel circuit italien est surnommé « le temple de la vitesse » ?|Monza
+bolide3|Quel Britannique, rival de Lauda, a été champion en 1976 ?|James Hunt
+poke1|Quelle bande de méchants essaie toujours de voler Pikachu ?|La Team Rocket|Jessie, James et Miaouss. Leurs prénoms viennent du bandit Jesse James.
+poke1|Quel Pokémon chat de la Team Rocket sait parler ?|Miaouss|Il a appris pour séduire une Miaouss, qui l'a trouvé bizarre.
+poke1|Quel Pokémon orange, avec des ailes et une flamme au bout de la queue, est l'évolution finale de Salamèche ?|Dracaufeu
+poke1|Quel appareil décrit tous les Pokémon rencontrés ?|Le Pokédex
+poke1|Quel est le slogan le plus célèbre de Pokémon ?|« Attrapez-les tous ! »
+poke2|Quel Pokémon tortue peut-on choisir au début de la première aventure ?|Carapuce
+poke2|Quel énorme Pokémon endormi bloque la route ?|Ronflex|Il faut une flûte pour le réveiller. Il se lève seulement pour manger.
+poke2|Quel poisson inutile finit par devenir le terrible Léviator ?|Magicarpe
+poke2|Quel petit Pokémon à fourrure brune peut évoluer en huit formes différentes ?|Évoli
+poke2|Quel prénom portent toutes les infirmières des Centres Pokémon ?|Joëlle
+poke2|Quel ami de Sacha tombe amoureux de toutes les filles ?|Pierre
+poke2|Quelle amie rousse de Sacha préfère les Pokémon Eau ?|Ondine
+poke2|Comment s'appelle le village de Sacha ?|Bourg Palette
+poke2|Quelle balle capture un Pokémon à tous les coups ?|La Master Ball
+poke2|Quel Pokémon rose et mou peut copier tous les autres ?|Métamorph
+poke2|Quel Pokémon violet au grand sourire est l'évolution finale de Fantominus ?|Ectoplasma
+poke2|Quel canard a toujours mal à la tête ?|Psykokwak
+poke2|Quel Pokémon porte sur la tête le crâne de sa mère ?|Osselait
+poke3|Quel Japonais a inventé Pokémon ?|Satoshi Tajiri|Enfant, il collectionnait les insectes. Au Japon, Sacha s'appelle Satoshi.
+poke3|Quel oiseau légendaire est de type Électrik ?|Électhor|Avec Artikodin et Sulfura. En anglais, leurs noms finissent par uno, dos et tres.
+trone1|Comment s'appelle le pays noir de Sauron ?|Le Mordor|« On n'entre pas si facilement en Mordor », dit Boromir.
+trone1|Quel elfe blond tire à l'arc aux côtés d'Aragorn ?|Legolas
+trone1|Quel nain à la hache compte ses ennemis avec Legolas ?|Gimli|L'acteur, John Rhys-Davies, était le plus grand de toute la bande : 1,85 mètre.
+trone1|Quelle jeune femme aux cheveux argentés commande des dragons ?|Daenerys Targaryen
+trone1|De quelles armes fondues est fait le Trône de fer ?|Des épées
+trone2|Quel acteur joue Frodon ?|Elijah Wood
+trone2|Quel acteur joue Aragorn ?|Viggo Mortensen|Il gardait son épée avec lui, même au restaurant. La police l'a arrêté une fois.
+trone2|Quel magicien blanc trahit Gandalf ?|Saroumane
+trone2|Quel démon de feu Gandalf affronte-t-il sur un pont ?|Le Balrog
+trone2|Comment s'appellent les arbres qui marchent et parlent ?|Les Ents
+trone2|Quel est le titre du deuxième film du « Seigneur des anneaux » ?|« Les Deux Tours »
+trone2|Quelle elfe Aragorn épouse-t-il ?|Arwen
+trone2|Qui a écrit les livres de « Game of Thrones » ?|George R. R. Martin|Il écrit sur un vieil ordinateur sans Internet, avec un logiciel des années 80.
+trone2|Combien de dragons Daenerys fait-elle naître ?|Trois
+trone2|Quel Lannister dit : « Je bois et je sais des choses » ?|Tyrion|Sur le tournage, le vin était du jus de raisin.
+trone2|Quel acteur joue Jon Snow ?|Kit Harington|Il a épousé Rose Leslie, qui joue Ygrid, son amoureuse dans la série.
+trone2|Quel est le seul mot que dit le géant qui porte Bran ?|« Hodor »
+trone2|Quelle confrérie habillée de noir surveille le Mur ?|La Garde de Nuit
+trone2|Quelle série raconte la guerre entre Targaryen, bien avant Daenerys ?|« House of the Dragon »
+trone3|Quel jeune roi cruel meurt empoisonné à son propre mariage ?|Joffrey|Les fans ont organisé des fêtes ce soir-là.
+trone3|Comment s'appelle le plus grand dragon de Daenerys, le noir ?|Drogon|Du nom de Khal Drogo, son mari.
+trone3|Quel cheval blanc Gandalf appelle-t-il en sifflant ?|Gripoil
+mechant1|Quel vilain sorcier veut attraper les Schtroumpfs ?|Gargamel|Au départ, c'était pour fabriquer de l'or : il lui fallait six Schtroumpfs.
+mechant1|Quel pirate poursuit Peter Pan ?|Le capitaine Crochet
+mechant1|Quel lion fait tuer son frère Mufasa ?|Scar
+mechant1|Quel clown au sourire rouge est le grand ennemi de Batman ?|Le Joker|Son visage vient d'un film muet de 1928, « L'Homme qui rit », d'après Victor Hugo.
+mechant1|Quel sorcier a tué les parents de Harry Potter ?|Voldemort
+mechant1|Quel géant violet veut réunir les Pierres d'infinité ?|Thanos|D'un claquement de doigts, il efface la moitié des êtres vivants de l'univers.
+mechant1|Dans quelle série coréenne des gardes en rose abattent-ils les perdants ?|« Squid Game »
+mechant2|Quel clown vit dans les égouts, dans un roman de Stephen King ?|Grippe-Sou (Pennywise, « Ça »)|Stephen King l'a imaginé en traversant un petit pont, en pensant aux trolls qui se cachent dessous.
+mechant2|Quel tueur griffu attaque les ados dans leurs rêves ?|Freddy Krueger
+mechant2|Quel tueur du « Vendredi 13 » porte un masque de hockey ?|Jason
+mechant2|Quel psychiatre du cinéma mange ses victimes ?|Hannibal Lecter
+mechant2|Quelle pieuvre vole la voix d'Ariel ?|Ursula|Son allure est inspirée d'une drag-queen américaine, Divine.
+mechant2|Quelle sorcière à cornes endort la princesse Aurore ?|Maléfique
+mechant2|Quel gérant de restaurants de poulet est un chef de la drogue dans « Breaking Bad » ?|Gus Fring
+mechant2|Quel monstre à la peau de lianes poursuit Max dans « Stranger Things » ?|Vecna|Il fallait environ sept heures pour maquiller l'acteur.
+mechant2|Quel génie du crime est le grand ennemi de Sherlock Holmes ?|Moriarty
+mechant2|Quel chef du SPECTRE caresse un chat blanc face à James Bond ?|Blofeld
+mechant2|Quel fils de Han Solo passe du côté obscur ?|Kylo Ren (Ben Solo)|Il tue son propre père, et beaucoup de fans ne s'en sont jamais remis. Harrison Ford, lui, réclamait la mort de Han depuis 1983.
+mechant2|Quel acteur devient fou dans l'hôtel de « Shining » ?|Jack Nicholson
+mechant2|Quel acteur a reçu un Oscar après sa mort pour le rôle du Joker ?|Heath Ledger
+mechant3|Quel acteur joue Voldemort ?|Ralph Fiennes
+mechant3|Quel acteur autrichien joue le nazi poli d'« Inglourious Basterds » ?|Christoph Waltz
+mechant3|Comment s'appelle le chef des voleurs dans « Piège de cristal » ?|Hans Gruber|Premier grand rôle d'Alan Rickman au cinéma, le futur Rogue de « Harry Potter ».
 `;

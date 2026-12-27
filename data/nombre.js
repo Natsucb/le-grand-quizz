@@ -229,4 +229,19 @@ boulot|En quelle année les Français ont-ils eu leurs premiers congés payés ?
 boulot|Quelle est la durée légale du travail par semaine en France ?|35|heures|C'était 39 heures avant 2000, et 40 en 1936.
 philo|Quel âge avait Pascal quand il a commencé à inventer sa machine à calculer ?|19|ans|C'était pour aider son père, qui comptait les impôts à Rouen.
 mer|Combien de jours a duré la victoire de Charlie Dalin au Vendée Globe 2024-2025, sans compter les heures ?|64|jours|64 jours et 19 heures. Le record d'avant était de 74 jours.
+web|En quelle année Facebook a-t-il été créé ?|2004||Au début, il fallait être étudiant à Harvard pour s'inscrire.
+treal|En quelle année « Secret Story » a-t-elle commencé en France ?|2007||
+snack|Combien de grammes de sucre y a-t-il dans une canette de Coca-Cola ?|35|grammes|Presque six morceaux.
+toutou|Quel âge avait le chat le plus vieux du monde à sa mort ?|38|ans|Creme Puff, au Texas. Son maître lui donnait du bacon, des œufs et un peu de vin rouge.
+dino|Combien de mètres mesurait un grand T. rex, du nez à la queue ?|12|mètres|Pour huit ou neuf tonnes.
+record|Combien de mètres mesure la baguette record, cuite à Suresnes en 2024 ?|140|mètres|Elle a repris le record aux Italiens. Les morceaux ont été distribués avec du Nutella.
+noelt|En quelle année Mariah Carey a-t-elle sorti « All I Want for Christmas Is You » ?|1994||Le titre a mis 25 ans à devenir numéro un aux États-Unis.
+college|Combien font les trois angles d'un triangle, additionnés ?|180|degrés|
+jo|Combien de médailles d'or la France a-t-elle gagnées à Paris en 2024 ?|16|médailles d'or|
+basket|Quel numéro portait Kobe Bryant à la fin de sa carrière ?|24||Avant, il portait le 8. Les Lakers ont retiré les deux.
+rugby|En quelle année a eu lieu la première Coupe du monde de rugby ?|1987||En Nouvelle-Zélande et en Australie. Les All Blacks ont battu la France en finale.
+bolide|En quelle année a eu lieu le premier championnat du monde de Formule 1 ?|1950||
+poke|En quelle année sont sortis les premiers jeux Pokémon au Japon ?|1996||En France, il a fallu attendre 1999.
+trone|En quelle année est sorti au cinéma le premier « Seigneur des anneaux » ?|2001||
+mechant|En quelle année est sorti « Le Silence des agneaux » ?|1991||
 `;
