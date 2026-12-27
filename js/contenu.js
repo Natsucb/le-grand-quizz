@@ -76,7 +76,7 @@ export const BANQUES = {
 const DOUBLES = new Set(['Olive et Tom', 'Nicky Larson', 'Les Chevaliers du Zodiaque', 'Capitaine Flam', 'Goldorak', 'Les Mystérieuses Cités d\'or', 'Albator', 'Candy', 'Cat\'s Eyes', 'Princesse Sarah', 'Jeanne et Serge', 'Tom Sawyer', 'Juliette, je t\'aime', 'Dragon Ball', 'Dragon Ball Z', 'Sailor Moon', 'Ken le survivant', 'Lady Oscar', 'Cobra', 'Ranma ½', 'Le Collège fou, fou, fou', 'Heidi', 'Pokémon']);
 export const GENRES = { btfilm: x => x.s === 'Film', btserie: x => x.s === 'Série', btanime: x => x.s === 'Anime' || x.s === 'Dessin animé' && DOUBLES.has(x.o), btdisney: x => x.s === 'Disney' };
 /** Les films et les séries de Disney Channel, rangés avec Disney et Pixar. */
-export const CHANNEL = new Set(['High School Musical', 'High School Musical 2', 'High School Musical 3', 'Camp Rock', 'Camp Rock 2', 'Hannah Montana', 'Hannah Montana, le film', 'Descendants', 'Descendants 2', 'Descendants 3', 'Violetta', 'Soy Luna', 'Phinéas et Ferb', 'Kim Possible', 'La Bande à Picsou', 'Gravity Falls', 'Phénomène Raven', 'Les Sorciers de Waverly Place', 'Shake It Up', 'Austin et Ally', 'Liv et Maddie', 'Bonne chance Charlie', 'Sonny', 'Jonas', 'Jessie', 'Lizzie McGuire, le film', 'Teen Beach Movie', 'Lemonade Mouth', 'Les Cheetah Girls', 'Zombies', 'Starstruck']);
+export const CHANNEL = new Set(['High School Musical', 'High School Musical 2', 'High School Musical 3', 'Camp Rock', 'Camp Rock 2', 'Hannah Montana', 'Hannah Montana, le film', 'Descendants', 'Descendants 2', 'Descendants 3', 'Descendants : L\'Ascension de Red', 'Violetta', 'Soy Luna', 'Phinéas et Ferb', 'Kim Possible', 'La Bande à Picsou', 'Gravity Falls', 'Phénomène Raven', 'Les Sorciers de Waverly Place', 'Shake It Up', 'Austin et Ally', 'Liv et Maddie', 'Bonne chance Charlie', 'Sonny', 'Jonas', 'Jessie', 'Lizzie McGuire, le film', 'Teen Beach Movie', 'Lemonade Mouth', 'Les Cheetah Girls', 'Zombies', 'Starstruck']);
 export const BAC = bac;
 export const total = Object.values(BANQUES).reduce((n, b) => n + b.reduce((k, x) => k + (Array.isArray(x.items) ? x.items.length : Array.isArray(x.l) && Array.isArray(x.l[0]) ? x.l.length : 1), 0), 0);
 
@@ -122,6 +122,8 @@ const parNiveau = (liste, plan) => { const nb = {}, pris = []; liste = melange(l
 /** Tire n éléments : jamais vus d'abord, en variant les thèmes, en écartant les thèmes exclus. plan : le niveau voulu pour chacun. */
 const DECENNIES = new Set(['50', '60', '70', '80', '90', '2000', '2010', '2020']), styles = x => [x.th, ...(x.e || [])];
 /** Blind test musique : la part des titres sortis depuis 2000. z : l'époque d'un titre rangé dans un genre (rock, rap, zouk…). */
+/** Dans les Disney, un titre sur cinq vient de Disney Channel, le reste des films Disney et Pixar. */
+const PART_CHANNEL = .2, channel = x => CHANNEL.has(x.o);
 const PART_RECENTE = .65, NEUVES = ['2000', '2010', '2020'], recente = x => NEUVES.includes(x.z) || styles(x).some(t => NEUVES.includes(t));
 const francaise = x => styles(x).some(t => t === 'fr' || t === 'fr1');
 /** Une question dont le thème est retiré ne sort pas. Une chanson de plusieurs styles : si on n'en garde que quelques-uns, un seul suffit ; sinon, aucun ne doit être retiré. */
@@ -131,10 +133,10 @@ export function tirer(banque, n, exclus = [], marquer = true, plan = null) {
   let base = BANQUES[banque].filter(x => (genre ? genre(x) : permise(x, exclus)) && bonne(banque)(x)); if (!base.length) base = BANQUES[banque];
   const vues = new Set(lireVues()[banque] || []);
   const doser = (liste, k) => { // un style au poids, moins probable s'il vient de sortir, puis un titre au hasard dans ce style
-    const par = {}, nb = {}, pris = [], sortis = new Set(); melange(liste).forEach(x => styles(x).forEach(t => { if (!exclus.includes(t)) (par[t] ||= []).push(x); }));
+    const par = {}, nb = {}, pris = [], sortis = new Set(), rayon = t => t === 'Channel' ? 'Disney' : t; melange(liste).forEach(x => (channel(x) ? ['Channel'] : styles(x)).forEach(t => { if (!exclus.includes(t)) (par[t] ||= []).push(x); }));
     while (pris.length < k) {
       const l = Object.keys(par).filter(t => (par[t] = par[t].filter(x => !sortis.has(x))).length); if (!l.length) break;
-      const t = auPoids(l.map(t => [t, (POIDS[t] ?? 1) / (1 + 2 * (nb[t] || 0))])), voulu = Math.random() < .5; nb[t] = (nb[t] || 0) + 1;
+      const t = auPoids(l.map(t => [t, (t === 'Channel' ? POIDS.Disney * PART_CHANNEL : t === 'Disney' ? POIDS.Disney * (1 - PART_CHANNEL) : POIDS[t] ?? 1) / (1 + 2 * (nb[rayon(t)] || 0))])), voulu = Math.random() < .5; nb[rayon(t)] = (nb[rayon(t)] || 0) + 1;
       const x = (DECENNIES.has(t) && par[t].find(x => francaise(x) === voulu)) || par[t][0]; // une décennie, c'est moitié chansons françaises, moitié tubes étrangers
       sortis.add(x); pris.push(x);
     }
@@ -148,9 +150,10 @@ export function tirer(banque, n, exclus = [], marquer = true, plan = null) {
     out = out.concat(choisir(reste.slice(0, Math.max(m * 2, Math.ceil(reste.length / 3))), m));
   }
   return out; };
-  let out;
-  if (banque === 'btm') { // les deux parts sont tirées à part : 65 % de titres sortis depuis 2000, le reste de toutes les époques d'avant
-    const q = n * PART_RECENTE, a = piocher(base.filter(recente), Math.floor(q) + (Math.random() < q % 1 ? 1 : 0)), b = piocher(base.filter(x => !recente(x)), n - a.length);
+  const quota = q => Math.floor(q) + (Math.random() < q % 1 ? 1 : 0); let out;
+  if (genre === GENRES.btdisney) { const a = piocher(base.filter(channel), quota(n * PART_CHANNEL)); out = melange([...a, ...piocher(base.filter(x => !channel(x)), n - a.length)]); }
+  else if (banque === 'btm') { // les deux parts sont tirées à part : 65 % de titres sortis depuis 2000, le reste de toutes les époques d'avant
+    const a = piocher(base.filter(recente), quota(n * PART_RECENTE)), b = piocher(base.filter(x => !recente(x)), n - a.length);
     out = melange([...a, ...b, ...(a.length + b.length < n ? piocher(base.filter(x => recente(x) && !a.includes(x)), n - a.length - b.length) : [])]);
   } else out = piocher(base, n);
   if (marquer) out.forEach(x => marquerVue(banque, x));
