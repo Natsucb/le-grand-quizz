@@ -1,5 +1,5 @@
 // Écrans des équipes (téléphone, tablette) et écran TV.
-import { h, typo, ico, ico3, logo, decor, COULEURS, teinte, scene, resultats, bandeauParole, badgeMode, minuteur, battre, podium, classement, confettis, gerbe, garderEveille, mel, pl, devoilement, victoire, humeur, deEq, icoTheme, leverTitre, ralentir, karaoke, reglesTv, PAR_PAGE, tableauDuel } from './ui.js'; import { court } from './regles.js';
+import { habiller, enSaison } from './saison.js'; import { h, typo, ico, ico3, logo, decor, COULEURS, teinte, scene, resultats, bandeauParole, badgeMode, minuteur, battre, podium, classement, confettis, gerbe, garderEveille, mel, pl, devoilement, victoire, humeur, deEq, icoTheme, leverTitre, ralentir, karaoke, reglesTv, PAR_PAGE, tableauDuel } from './ui.js'; import { court } from './regles.js';
 import { BUZZERS, buzzerAuHasard, emo, ouvrirSons, prendreSon, sonotheque } from './buzzers.js'; import { mascotte, LISTE_MASCOTTES, preparer, photo } from './mascottes.js'; import { vestiaire, essayer, vitrine, ouvrirVestiaire } from './vestiaire.js'; import { creerPlateau, capable3d, choix3d } from './plateau.js'; import { creerClient } from './net.js'; import { suggerer } from './accepter.js'; import { FORMULES } from './epreuves.js'; import { DOSES } from './contenu.js'; import { depot, PATIENCE } from './releve.js'; import * as son from './audio.js'; import { carteTactile, brancherCarte } from './pointeur.js'; import { EMOTES, agiter, auCoin, ouvrir as ouvrirEmotes, fermer as fermerEmotes } from './emotes.js'; import qrcode from '../vendor/qrcode.mjs';
 const app = document.getElementById('app');
 const AMPOULES = Array.from({ length: 18 }, (_, i) => { const a = i / 9 * Math.PI; return `<circle class="amp" style="--i:${i}" cx="${(200 + 165 * Math.cos(a)).toFixed(1)}" cy="${(262 + 72 * Math.sin(a)).toFixed(1)}" r="7"/>`; }).join('');
@@ -36,7 +36,7 @@ export function ouvrirEquipe(code) {
   const garder = depot(code, () => net);
   function recu(m) {
     if (garder(m)) return; if (m.t === 'plein') return mel('Cette équipe a déjà dix téléphones');
-    if (m.t !== 'vue' || perimee(m, V)) return; const avant = V; V = m; if (avant && (avant.phase !== V.phase || avant.cle !== V.cle)) fermerEmotes();
+    if (m.t !== 'vue' || perimee(m, V)) return; const avant = V; V = m; habiller(enSaison() && !m.sn); if (avant && (avant.phase !== V.phase || avant.cle !== V.cle)) fermerEmotes();
     const e = moi(), s = V.sc, a = avant?.eq.find(x => x.id === V.moi);
     if (e && a && V.phase === 'jeu' && avant.phase === 'jeu') { const p = e.s != null && a.s != null ? e.s - a.s : s.res?.length && !avant.sc?.res?.length ? s.res.filter(r => r.id === e.id).reduce((n, r) => n + r.p, 0) : 0; if (p) setTimeout(() => envol(p), 30); }
     if (s?.in?.k === 'buzz' && s.main === V.moi && avant?.sc?.main !== V.moi) vibre([80, 40, 160]);
@@ -107,7 +107,7 @@ export function ouvrirEquipe(code) {
   }
   let loge = '', charge = ''; const precharger = e => { const m = e.m + (e.a || ''); if (m === charge) return; charge = m; preparer(e); };
   function rendre() {
-    document.body.className = 'eq'; { const x = V && moi(), y = etat(x); if (y) document.body.classList.add(y); if (x) { precharger(x); if (x.b !== monSon) { monSon = x.b; son.prevoir(monSon === 'surprise' ? [] : [monSon]); } } } const e = moi(); let c = '';
+    document.body.className = 'eq'; { const x = V && moi(), y = etat(x); if (y) document.body.classList.add(y); document.body.classList.toggle('attente', !!x && V.phase === 'salon'); if (x) { precharger(x); if (x.b !== monSon) { monSon = x.b; son.prevoir(monSon === 'surprise' ? [] : [monSon]); } } } const e = moi(); let c = '';
     if (!V) { theme('bleu'); c = `<main class="tel centre">${logo()}<p class="patience">Connexion à la partie ${h(code)}…</p><a class="lien" href="${location.pathname}">Changer de code</a></main>`; app.innerHTML = c; return; }
     if (!e || edition) { const y = scrollY, r = app.querySelector('.etagere'), o = r?.dataset.o, yr = r?.scrollTop; app.innerHTML = bandeau(net) + formulaire(); scrollTo(0, loge ? 0 : y); const r2 = app.querySelector('.etagere'); if (r2 && r2.dataset.o === o) r2.scrollTop = yr; if (loge) vitrine(app.querySelector('.essai'), forme); return; }
     theme(e.c); const tete = `<header class="eq-tete">${V.emo === 0 ? '<span class="tete">' + mascotte(e) + '</span>' : `<button type="button" class="tete" data-emote aria-label="Faire bouger votre mascotte">${mascotte(e)}<i>😜</i></button>`}<b>${h(e.n)}</b><strong class="eq-score">${e.s ?? '?'}</strong></header>${principalAbsent() ? `<button class="relais" data-r="${e.id}">${ico('tel')}<span>Téléphone principal absent. Répondre depuis celui-ci ?</span></button>` : ''}`;
@@ -180,9 +180,10 @@ export function ouvrirTv(code, ici) {
   // Le plateau en 3D se charge pendant que le décor dessiné est déjà là, puis prend sa place. Au moindre souci, on garde ou on retrouve le décor dessiné.
   const plat = () => { const s = studio; studio = null; s?.detruire(); plateau = creerPlateau(); if (V) plateau.montrer(V, null, visuel()); rendre(); };
   const coller = () => { try { studio?.poser(app, chrono); } catch (e) { console.warn('Décor 3D arrêté', e); plat(); } };
-  const en3d = () => { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = feuilleTele; const pret = document.querySelector('link[data-tele]') ? null : new Promise((ok, non) => { l.dataset.tele = ''; l.onload = ok; l.onerror = non; document.head.append(l); }); return Promise.all([import('./studio.js'), pret]).then(([m]) => m.creerStudio({ tropLent: plat })).then(s => { plateau.retirer(); studio = plateau = s; if (V) s.montrer(V, null, visuel()); rendre(); }).catch(e => { console.warn('Décor 3D impossible', e); if (!document.querySelector('.fond-tv')) plat(); }); };
+  const en3d = () => { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = feuilleTele; const pret = document.querySelector('link[data-tele]') ? null : new Promise((ok, non) => { l.dataset.tele = ''; l.onload = ok; l.onerror = non; document.head.append(l); }); return Promise.all([import('./studio.js'), pret]).then(([m]) => m.creerStudio({ tropLent: plat })).then(s => { plateau.retirer(); studio = plateau = s; fetes(); if (V) s.montrer(V, null, visuel()); rendre(); }).catch(e => { console.warn('Décor 3D impossible', e); if (!document.querySelector('.fond-tv')) plat(); }); };
   if (capable3d()) en3d();
-  document.addEventListener('click', ev => { if (!ev.target.closest('.decor-tv')) return; if (studio) { choix3d('non'); plat(); } else { choix3d('oui'); en3d(); } });
+  document.addEventListener('click', ev => { const d = ev.target.closest('.decor-tv'); if (!d) return; if (d.classList.contains('fetes')) return commande('deco'); if (studio) { choix3d('non'); plat(); } else { choix3d('oui'); en3d(); } });
+  const fetes = () => { const oui = enSaison() && !V?.sn; habiller(oui); studio?.fetes(oui); };
   const garder = depot(code, () => net), net = (ici ? ici.creer : o => creerClient(code, cid, o))({ etat: on => { const c = app.querySelector('.coupure'); if (c) c.hidden = on; if (on) { net.envoyer({ t: 'salut', r: 'tv' }); entend = null; } }, message(m) {
     if (garder(m)) return;
     if (m.t === 'oreille') { entend = null; return; } if (m.t === 'vol') return son.reglerVolume(m.v, !m.v); if (m.t === 'tic') return m.v ? son.jouer('tictac', { boucle: true, gain: .8 }) : son.arreter('tictac');
@@ -190,7 +191,7 @@ export function ouvrirTv(code, ici) {
     if (m.t === 'emote') { const e = V?.eq.find(x => x.id === m.id); if (e && EMOTES[m.k] && !V.auto?.pause && !plateau.emote(m.id, m.k)) auCoin(e, m.k); return; }
     if (m.t === 'coucou') return plateau.coucou(m.id); if (m.t === 'son') return son.pret() ? son.jouer(m.n) : 0; if (m.t === 'fond') return son.musique(m.n);
     if (m.t === 'extrait') { if (m.cmd === 'charger' && !son.pret()) return; url = m.url; const p = son.extrait(m.cmd, m.url, m.o); p && p.catch && p.catch(e => { if (e.name === 'NotAllowedError') { url = null; son.bloque(); ecouter(); } else if (e.name !== 'AbortError') net.envoyer({ t: 'panne' }); }); return; }
-    if (m.t !== 'vue' || perimee(m, V)) return; const av = V; V = m; if (V.sc?.recap) V.sc.page = feuille(); if (V.vol !== undefined) son.reglerVolume(V.vol, !V.vol); if (V.phase !== 'intro') { son.finJingle(); leverTitre(null); } son.preparer(V.pre); son.prevoir(V.eq.map(e => e.b)); if (V.phase === 'final' && av && av.phase !== 'final') confettis(); try { plateau.montrer(V, av, visuel()); } catch (e) { if (!studio) throw e; console.warn('Décor 3D arrêté', e); plat(); }
+    if (m.t !== 'vue' || perimee(m, V)) return; const av = V; V = m; fetes(); if (V.sc?.recap) V.sc.page = feuille(); if (V.vol !== undefined) son.reglerVolume(V.vol, !V.vol); if (V.phase !== 'intro') { son.finJingle(); leverTitre(null); } son.preparer(V.pre); son.prevoir(V.eq.map(e => e.b)); if (V.phase === 'final' && av && av.phase !== 'final') confettis(); try { plateau.montrer(V, av, visuel()); } catch (e) { if (!studio) throw e; console.warn('Décor 3D arrêté', e); plat(); }
     const n = JSON.stringify({ ...V, seq: 0, chrono: 0, vol: 0, fond: 0, eq: V.eq.map(e => ({ ...e, s: V.phase === 'jeu' ? 0 : e.s })) }); if (n !== sig) { sig = n; rendre(); } else { const t = app.querySelector('.minuteur'); if (!!t !== !!V.chrono) rendre(); else if (t) t.dataset.fin = V.chrono.fin; } regie();
   } });
   // La télé dit au maître du jeu si elle a le droit de jouer du son. Sinon, elle demande qu'on touche l'écran.
@@ -234,7 +235,7 @@ export function ouvrirTv(code, ici) {
     if (V.phase === 'scores' && V.voile) c = `<main class="tv-podium"><h1>Scores cachés !</h1><p class="suivante">${V.suiv ? 'Tout peut encore changer. On les dévoile après la dernière épreuve.' : 'La partie est finie. ' + (V.auto ? 'On les dévoile maintenant…' : 'Le maître du jeu va les dévoiler.')}</p>${V.suiv ? `<p class="suivante">Dernière épreuve : <b>${h(V.suiv)}</b></p>` : ''}</main>`;
     else if (V.phase === 'scores') c = `<main class="tv-podium"><h1>Classement</h1>${podium(V.eq, 'tv' + V.suiv)}${V.suiv ? `<p class="suivante">Prochaine épreuve : <b>${h(V.suiv)}</b></p>` : ''}</main>`;
     if (V.phase === 'final') { const w = classement(V.eq).filter(e => e.rang === 1); c = `<main class="tv-podium final"><h1>${w.length > 1 ? 'Égalité au sommet !' : `Victoire ${h(deEq(w[0].n))} !`}</h1>${victoire(V.eq)}</main>`; }
-    if (V.phase === 'salon' && window.WebGL2RenderingContext) c += `<button class="decor-tv">${studio ? 'Passer au décor simple' : 'Passer au décor en 3D'}</button>`;
+    if (V.phase === 'salon' && window.WebGL2RenderingContext) c += `<button class="decor-tv">${studio ? 'Passer au décor simple' : 'Passer au décor en 3D'}</button>`; if (V.phase === 'salon' && ici && enSaison()) c += `<button class="decor-tv fetes">${V.sn ? 'Remettre les décorations de Noël' : 'Enlever les décorations de Noël'}</button>`;
     app.innerHTML = bandeau(net) + c; ralentir(); battre(net.heureHote()); coller();
   }
   son.lecteur.addEventListener('error', () => { if (url && son.lecteur.src === url) net.envoyer({ t: 'panne' }); });

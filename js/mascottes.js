@@ -28,7 +28,7 @@ export const MASCOTTES = {
 };
 /* h tête, l lunettes, c cou, m main, d dos. Les clés sont les noms des fichiers de modeles/. */
 export const ACCESSOIRES = {
-  h: { n: 'Tête', l: { casquette: 'Casquette', beret: 'Béret', bonnet: 'Bonnet', hautforme: 'Haut-de-forme', fete: 'Chapeau de fête', cowboy: 'Cow-boy', sombrero: 'Sombrero', toque: 'Toque de chef', pirate: 'Pirate', viking: 'Viking', sorcier: 'Sorcier', fleurs: 'Couronne de fleurs', casque: 'Casque audio', aureole: 'Auréole' } },
+  h: { n: 'Tête', l: { perenoel: 'Bonnet de Noël', rennes: 'Bois de renne', casquette: 'Casquette', beret: 'Béret', bonnet: 'Bonnet', hautforme: 'Haut-de-forme', fete: 'Chapeau de fête', cowboy: 'Cow-boy', sombrero: 'Sombrero', toque: 'Toque de chef', pirate: 'Pirate', viking: 'Viking', sorcier: 'Sorcier', fleurs: 'Couronne de fleurs', casque: 'Casque audio', aureole: 'Auréole' } },
   l: { n: 'Yeux', l: { rondes: 'Lunettes rondes', soleil: 'Lunettes de soleil', coeurs: 'Lunettes cœurs', etoiles: 'Lunettes étoiles', pixels: 'Lunettes pixels', cinema: 'Lunettes 3D', ski: 'Masque de ski', monocle: 'Monocle' } },
   c: { n: 'Cou', l: { echarpe: 'Écharpe', noeudpap: 'Nœud papillon', cravate: 'Cravate', medaille: 'Médaille', collier: 'Collier de fleurs', bandana: 'Bandana', grelot: 'Grelot' } },
   m: { n: 'Main', l: { micro: 'Micro', ballon: 'Ballon', drapeau: 'Drapeau', baguette: 'Baguette', glace: 'Glace', cocktail: 'Cocktail', gant: 'Main de supporter', sabre: 'Épée lumineuse', trophee: 'Trophée' } },
@@ -41,7 +41,7 @@ const RANGS = Object.keys(ACCESSOIRES);
 export function lireTenue(s) { const [t, ...r] = String(s || '').split('.'), o = {}; if (+t > 0 && +t < 4) o.t = +t | 0; RANGS.forEach((c, i) => { if (Object.hasOwn(ACCESSOIRES[c].l, r[i] || '')) o[c] = r[i]; }); return o; }
 export const ecrireTenue = o => { const s = [o.t || 0, ...RANGS.map(c => o[c] || '')].join('.'); return s === '0.....' ? '' : s; };
 // changé tout seul par tools/version.py quand une sculpture ou une image de mascotte change
-export const TIRAGE = '580346e0';
+export const TIRAGE = 'c5574c12';
 export const tenueNette = s => ecrireTenue(lireTenue(s));
 export function tenueAuHasard() { const au = l => l[Math.floor(Math.random() * l.length)], o = { t: Math.floor(Math.random() * 4) }; for (const c of RANGS) if (Math.random() < { h: .8, l: .5, c: .5, m: .45, d: .4 }[c]) o[c] = au(Object.keys(ACCESSOIRES[c].l)); return o; }
 

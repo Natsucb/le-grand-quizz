@@ -1,5 +1,5 @@
 // Écran du maître du jeu : il détient l'état de la partie et l'envoie aux autres écrans.
-import { h, ico, ico3, logo, decor, COULEURS, teinte, pl, pts, scene, recap, chronos, resultats, badgeMode, minuteur, battre, podium, classement, confettis, garderEveille, mel, liste, typo, devoilement, victoire, aEq, deEq } from './ui.js';
+import { noel, enSaison, choisirNoel } from './saison.js'; import { h, ico, ico3, logo, decor, COULEURS, teinte, pl, pts, scene, recap, chronos, resultats, badgeMode, minuteur, battre, podium, classement, confettis, garderEveille, mel, liste, typo, devoilement, victoire, aEq, deEq } from './ui.js';
 import { EPREUVES, BLINDS, FORMULES, duree, parole, publique, aFaire, carton, courante, remplacer, MODES, mode } from './epreuves.js';
 import { preparer as paroles } from './paroles.js'; import { GENRES, THEMES, STYLES, FAMILLES, ECRANS, tirer, tirerChansons, tirerThemes, tirerDuTheme, tirerStyles, tirerDuStyle, total, nbVues, oublierVues, signalees, signaler, remettre, suivreVues, reprendreVues, DOSES, progression } from './contenu.js';
 import { mascotte, MASCOTTES, LISTE_MASCOTTES, tenueNette } from './mascottes.js'; import { EMOTES, REPOS, agiter, bulle } from './emotes.js'; import { BUZZERS, buzzerAuHasard, ouvrirSons, prendreSon, sonotheque, tirerSurprise } from './buzzers.js'; import { vestiaire, essayer, vitrine, ouvrirVestiaire } from './vestiaire.js'; import { controler, tableau, ecouter, buzzers } from './controle.js'; import { creerHote } from './net.js'; import { creerPilote, jouable } from './pilote.js'; import { ouvrirTv } from './client.js'; import { compteRendu, journalNeuf, debutEpreuve, finEpreuve, souci, suivreQuestion, suivreReponse } from './bilan.js'; import * as son from './audio.js'; import qrcode from '../vendor/qrcode.mjs';
@@ -109,7 +109,7 @@ const roles = {}; const clients = r => Object.keys(roles).filter(c => roles[c] =
 function vue(cid) {
   const e = equipeDe(cid), R = G.R, ep = R && EPREUVES[R.k], cache = voile();
   const v = { t: 'vue', mdt: G.mdt || 0, seq: G.seq = Math.max((G.seq || 0) + 1, Date.now()), phase: G.phase, code: G.code, moi: e ? e.id : null, prin: !!e && e.cid === cid, eq: G.eq.map(x => ({ id: x.id, n: x.n, c: x.c, m: x.m, a: x.a, s: cache ? null : x.s, b: x.b, on: !!enLigne(x), t: nbTels(x), ...(G.phase === 'scores' && !cache && { av: x.av ?? x.s }) })), fond: surTv() ? G.fond : null };
-  if (G.emotes === false) v.emo = 0;
+  if (G.emotes === false) v.emo = 0; if (!noel()) v.sn = 1;
   if (roles[cid] === 'tv') { v.vol = G.muet ? 0 : G.vol; v.ici = !!G.sonIci; }
   if (cache) v.voile = 1; if (G.phase === 'suspense') v.sus = devoiles();
   if (G.phase === 'intro' || G.phase === 'jeu') { const p = encours(), x = EPREUVES[p.k]; v.ep = { k: G.duel ? 'buzz' : p.k, nom: x.nom, coul: x.coul, regle: x.regle, mode: MODES[mode(p.k)], no: G.ri + 1, sur: G.prog.length }; }
@@ -204,6 +204,7 @@ function recevoir(cid, m) {
   if (m.t === 'fini') { if (surTv() && G.R?.son && m.url === extraitUrl) { G.R.son = false; maj(); } return; }
   if (m.t === 'butee') { if (surTv()) auBout(m.url); return; }
   if (m.t === 'panne') { if (surTv()) secours(); return; }
+  if (pilote && cid === TELE && m.t === 'auto' && m.k === 'deco') { choisirNoel(!noel()); return maj(); }
   if (pilote && cid === TELE && m.t === 'auto') { pilote.recu(null, m, true); return maj(); }
   if (!e) return;
   if (m.t === 'emote') return emote(e, m.k);
@@ -337,6 +338,7 @@ function volet() {
     c = `<div class="reglages"><h3>Son</h3><label>Volume <input type="range" min="0" max="1" step=".05" value="${G.vol}" data-vol></label><div class="formules"><button data-g="sortie" data-v="tv" class="${G.sonIci ? '' : 'on'}">Sur la télé</button><button data-g="sortie" data-v="ici" class="${G.sonIci ? 'on' : ''}">Sur cet appareil</button></div><p class="mj-aide">${G.sonIci ? 'Musiques et bruitages sortent d’ici, même quand une télé est connectée.' : `${sourde() ? 'La télé n’a pas encore le son : touchez une fois son écran.' : surTv() ? 'Musiques et bruitages sortent sur la télé.' : 'Aucune télé n’est connectée : en attendant, le son sort d’ici.'}`}</p><p class="mj-aide">Sur iPad ou iPhone, désactivez le mode silencieux.</p>
     <h3>Musique d’ambiance</h3><div class="formules"><button data-g="amb" data-v="1" class="${G.amb !== false ? 'on' : ''}" aria-pressed="${G.amb !== false}">À l’accueil et aux classements</button><button data-g="amb" data-v="0" class="${G.amb === false ? 'on' : ''}" aria-pressed="${G.amb === false}">Jamais</button></div>
     <h3>Emotes</h3><div class="formules"><button data-g="emotes" data-v="1" class="${G.emotes !== false ? 'on' : ''}" aria-pressed="${G.emotes !== false}">Les équipes font bouger leur mascotte</button><button data-g="emotes" data-v="0" class="${G.emotes === false ? 'on' : ''}" aria-pressed="${G.emotes === false}">Jamais</button></div><p class="mj-aide">Sur son téléphone, une équipe touche sa mascotte, en haut, pour la faire danser, rire ou bouder sur la télé.</p>
+    ${enSaison() ? `<h3>Décorations de Noël</h3><div class="formules"><button data-g="deco" data-v="1" class="${noel() ? 'on' : ''}" aria-pressed="${noel()}">Sapins, guirlandes et neige</button><button data-g="deco" data-v="0" class="${noel() ? '' : 'on'}" aria-pressed="${!noel()}">Sans décorations</button></div><p class="mj-aide">Elles s’installent toutes seules le 1er décembre et repartent après le 6 janvier.</p>` : ''}
     <h3>Confort</h3>${choixDose()}<p class="mj-aide">S’applique aux prochaines épreuves. « À la carte », « Quitte ou double », La Grille et L’Échelle gardent leurs niveaux : plus ça rapporte, plus c’est dur.</p>${choixRythme()}
     <h3>Fin de partie</h3><div class="formules"><button data-g="suspense" data-v="1" class="${G.suspense !== false ? 'on' : ''}" aria-pressed="${G.suspense !== false}">Scores cachés avant la dernière épreuve</button><button data-g="suspense" data-v="0" class="${G.suspense === false ? 'on' : ''}" aria-pressed="${G.suspense === false}">Scores toujours visibles</button></div><p class="mj-aide">Cachés, ils se dévoilent un par un à la fin. Il faut au moins trois épreuves au programme.</p>
     <h3>Thèmes des questions</h3><div class="choixps">${puces(THEMES)}</div><h3>Blind Test Musique</h3><p class="mj-aide">Les styles les plus écoutés reviennent souvent, les autres sont des surprises. Touchez un style pour le retirer.</p>${Object.entries(FAMILLES).map(([f, o]) => `<h4>${f}</h4><div class="choixps">${puces(o)}</div>`).join('')}<h3>Blind Test Écran</h3><div class="choixps">${puces(ECRANS)}</div>
@@ -378,6 +380,7 @@ const gestes = {
   pt(v) { const [i, d] = v.split(':'); H.team(i).s += +d; if (G.jo) G.jo.main++; G.hist.push([i, +d]); if (G.hist.length > 60) G.hist.shift(); sonner('tap'); },
   annuler() { const x = G.hist.pop(), e = x && H.team(x[0]); if (!e) return mel('Aucun point à annuler'); e.s -= x[1]; mel(`${pts(-x[1])} pour ${e.n}`); },
   amb(v) { G.amb = v === '1'; }, emotes(v) { G.emotes = v === '1'; }, chut() { sonner('chut'); document.querySelectorAll('.boite .joue').forEach(b => b.classList.remove('joue')); },
+  deco(v) { choisirNoel(v === '1'); },
   son() { G.muet = !G.muet; son.reglerVolume(G.vol, G.muet); }, sortie(v) { if (v === 'ici') auxTvs({ t: 'silence' }); G.sonIci = v === 'ici'; },
   theme(v) { G.exclus = G.exclus.includes(v) ? G.exclus.filter(x => x !== v) : [...G.exclus, v]; for (const o of [THEMES, STYLES, ECRANS]) if (Object.keys(o).every(k => G.exclus.includes(k))) { G.exclus = G.exclus.filter(x => x !== v); mel('Gardez au moins un choix'); } },
   oublier() { oublierVues(); mel('Toutes les questions sont de nouveau en jeu'); }, plein() { document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen?.().catch(() => {}); }

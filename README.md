@@ -134,6 +134,8 @@ Pour ajouter des chansons : `python3 tools/paroles.py` (sherpa-onnx et un modèl
 
 Le studio en relief (`js/studio*.js`, `js/mascottes3d.js`, `css/tele.css`) se charge seulement sur l'écran TV. La qualité s'adapte toute seule à la puissance de l'appareil, et si l'écran ne suit pas, la télé reprend son décor dessiné. Dans la salle d'attente, le bouton en haut à droite permet de choisir. On peut aussi forcer le choix dans l'adresse de la télé : `&3d=1` ou `&3d=0`.
 
+Du 1er décembre au 6 janvier, le jeu se décore pour Noël tout seul : sapins, guirlandes, neige légère, public en bonnets (`js/saison.js`, `js/studio-noel.js`). Le maître du jeu peut l'enlever dans ses réglages, et la télé le propose à l'accueil quand on joue sans maître du jeu. Pour voir le décor hors saison, ou sans : `?noel=1` ou `?noel=0` dans l'adresse.
+
 ## Fonctionnement
 
 Site statique sans compilation. L'appareil du maître du jeu tient la partie et la partage avec les autres par deux chemins à la fois, pour qu'une panne de l'un ne bloque pas le jeu : WebRTC (serveur public PeerJS) et MQTT (serveurs publics EMQX et HiveMQ). Ces messages (noms d'équipes, questions, buzz) ne sont pas confidentiels : évitez les informations privées dans les noms.
