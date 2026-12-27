@@ -51,7 +51,7 @@
 /* L’Image cachée : une ligne de points sous la photo ; Où est-ce ? : la carte à gauche, les distances à droite */
 .d3 .mural:not(.rev) .photo:has(.flou){--h:55cqh!important}.d3 .mural .enjeu{font-size:6.6cqh;margin-top:2.4cqh}.d3 .mural.rev:has(.mappe){display:grid;grid-template-columns:auto auto;align-content:center;justify-content:center;align-items:center;gap:2.5cqh 3cqw}.d3 .mural.rev:has(.mappe)>*{margin:0}.d3 .mural.rev .mappe{--h:68cqh!important;--l:54cqw!important}.d3 .mural.rev:has(.mappe)>.res{width:auto;max-width:40cqw;display:grid;grid-template-columns:1fr;gap:2cqh;font-size:4.2cqh}.d3 .mural.rev:has(.mappe)>.res span{white-space:nowrap}
 
-/* De près : l'image à deviner prend au moins 70 % de la hauteur de l'écran, sa question passe dessous (js/studio.js, depres) */
+/* De près : l'image à deviner prend au moins 70 % de la hauteur de l'écran, sa question (le thème) passe au-dessus, en grand et en jaune, avec les points en jeu (js/studio.js, depres) */
 .d3.de-pres .mural.tv-scene:not(:has(.tuiles)):has(.photo,.drapeau,.pays){display:flex;flex-flow:row wrap;align-content:center;align-items:center;justify-content:center;gap:1.4cqh 3cqw;padding:5cqh 0 0}
 .d3.de-pres .mural.tv-scene:not(:has(.tuiles))>.visuel{order:-1;flex:0 0 100%;max-width:none;justify-items:center;justify-content:center;display:grid}.d3.de-pres .mural.tv-scene:not(:has(.tuiles)):has(.photo,.drapeau,.pays)>*{margin:0}
 .d3.de-pres .mural.tv-scene:not(:has(.tuiles)) .photo{--h:77cqh!important;--l:var(--vl)!important;gap:.4cqh}.d3.de-pres .mural:not(:has(.tuiles)) .photo figcaption{font-size:1.9cqh;line-height:1.1;min-height:1.1em}
@@ -63,3 +63,12 @@
 .d3 .mural.rev:has(.photo:not(.mappe)){display:grid;grid-template-columns:auto auto;place-content:center;align-items:center;gap:0 3cqw;padding:0}.d3 .mural.rev:has(.photo:not(.mappe))>*{margin:0}.d3 .mural.rev:has(.photo:not(.mappe))>:is(.etiq,.enjeu){display:none}.d3 .mural.rev .photo:not(.mappe){--h:84cqh!important;--l:60cqw!important}.d3 .mural.rev:has(.photo:not(.mappe))>.res{display:grid;grid-template-columns:1fr;max-width:32cqw;gap:2.4cqh;font-size:5.4cqh}
 .d3 .mural.rev:has(.photo:not(.mappe))>.res span{display:none}.d3.de-pres .mural:has(.drapeau):has(.tuiles)>.question{margin-bottom:4cqh}
 .d3 .mural .recap{width:92cqw;gap:1.3cqh}.d3 .mural:has(.recap){padding:2cqh 0 0}.d3 .mural:has(.recap) .etiq{font-size:5cqh}.d3 .mural:has(.recap)>*+*{margin-top:2.2cqh}.d3 .mural .recap li{font-size:5.4cqh;border-radius:2.4cqh;padding:1.2cqh 2cqw 1.7cqh;gap:0 1.6cqw;min-height:11.4cqh;line-height:1.08}
+
+/* Les règles en 3D : les cartes et les points deviennent des plaques en relief */
+.d3 .mural.intro{--u:1cqh;gap:2.6cqh;padding:0}.d3 .mural.intro>*{margin:0}.d3 .intro .tete-r{gap:2cqw}.d3 .intro .tete-r>*{margin:0}.d3 .mural.intro h1{font-size:14cqh}.d3 .etapes{gap:1.8cqw}.d3 .etapes li{--b:#FFF3D6;--rb:.12;--pb:.35;background:none;box-shadow:none;flex-basis:29cqw;padding:2.6cqh 1.6cqw 3cqh;gap:1.4cqh}.d3 .etapes span{font-size:5.9cqh}.d3 .etapes i{width:15cqh;height:15cqh;font-size:9.4cqh}.d3 .gains li{--b:#FFC61A;--rb:.5;background:none;box-shadow:none;font-size:4.8cqh}
+/* De près : le thème et les points en jeu tiennent sur une ligne, au-dessus de l'image */
+.d3.de-pres .mural.tv-scene:not(:has(.tuiles)):has(.photo,.drapeau,.pays)>:is(.etiq,.enjeu){order:-2}.d3.de-pres .mural.tv-scene:not(:has(.tuiles)):has(.photo,.drapeau,.pays){padding:1cqh 0 0;gap:1.2cqh 2.4cqw}
+.d3.de-pres .mural.tv-scene:has(.photo,.drapeau,.pays):not(:has(.tuiles)) .etiq{--b:#FFC61A;font-size:6.8cqh;font-weight:800;color:#16103A;padding:.16em .7em .24em}.d3.de-pres .mural .enjeu{font-size:6.2cqh}
+.d3.de-pres .mural.tv-scene:not(:has(.tuiles)) .photo{--h:76cqh!important}
+.d3.de-pres .tv-jeu.a-main.visuelle:has(.photo)>.main-a{top:.9vh;font-size:4.2vh;padding:.16em .7em .24em}
+@media(max-aspect-ratio:3/2){.d3.de-pres .mural.tv-scene:has(.photo):not(:has(.tuiles)):has(.enjeu) .etiq{font-size:5.4cqh}.d3.de-pres .mural:has(.photo) .enjeu{font-size:4.8cqh}}

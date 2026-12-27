@@ -10,6 +10,7 @@ NYLON, FOLK, JAZZ, CLAIRE, ETOUFFEE, SATUREE, CONTREB, BASSE, SLAP, SYNTHB, VIOL
 CORDES, CHOEUR, TROMPETTE, TROMBONE, TUBA, SOURDINE, COR, CUIVRES, SAX, TENOR, CLARINETTE, PICCOLO, FLUTE, SIFFLET, OCARINA, CARRE, SCIE = 48, 53, 56, 57, 58, 59, 60, 61, 65, 66, 71, 72, 73, 78, 79, 80, 81
 SITAR, BANJO, KALIMBA, STEEL, TAIKO, BASSON, PAD = 104, 105, 108, 114, 116, 70, 89
 D = dict(k=36, s=38, c=39, h=42, o=46, C=49, r=51, i=37, t=45, T=48, w=56, m=54, b=60, B=61, q=63, Q=64, l=75, W=76, V=77, g=81, a=70, S=55, v=82, G=74)
+LENT = .88  # tous les airs sont joués 12 % plus lentement que le tempo écrit, comme l'animation du titre (LENTEUR, dans js/ui.js)
 # épreuve : (tempo, kit, batterie, pistes[(instrument, volume, notes)], swing)
 J = {
  'qcm': (132, 0, dict(s='x.xx x.xx x.xx x.xx X.xx xxxx X...', k='X... X... X... X... X... X... X...', C='.... .... .... .... .... .... X...'), [
@@ -26,6 +27,14 @@ J = {
    (BASSE, 104, 'A2:.5 A3:.5 A2:.5 A3:.5 D2:.5 D3:.5 D2:.5 D3:.5 G2:.5 G3:.5 G2:.5 G3:.5 E2:.5 E3:.5 G#2:.5 E3:.5 A2:3'), (CORDES, 78, 'C5+E5+A5:1.5 C5+E5+A5:.5 D5+F5+A5:2 B4+D5+G5:1.5 B4+D5+G5:.5 B4+D5+E5+G#5:2 C5+E5+A5:3'), (CLAIRE, 72, 'r:.5 C4+E4+A4:.5 r:.5 C4+E4+A4:.5 r:.5 D4+F4+A4:.5 r:.5 D4+F4+A4:.5 r:.5 B3+D4+G4:.5 r:.5 B3+D4+G4:.5 r:.5 B3+E4+G#4:.5 r:1 A3+C4+E4:3')]),
  'bte': (104, 48, dict(t='x... ..xx x... xxxx X...', C='.... .... .... .... X...'), [
    (COR, 104, 'D4:1.5 A4:.5 A4:2 G4:.5 F4:.5 G4:1 A4:2 D5:4'), (CORDES, 92, 'D3+A3+F4:4 Bb3+D4+G4:2 A3+C#4+E4:2 A3+D4+F#4+A4:4'), (TIMBALE, 108, 'D2:1 r:2 D2:.5 D2:.5 G2:2 A2:.5 A2:.5 A2:.5 A2:.5 D2:4'), (TROMPETTE, 76, 'r:8 A4+D5+F#5:4')]),
+ 'btfilm': (116, 48, dict(s='x.xx x.xx x.xx xxxx X...', C='.... .... .... .... X...'), [
+   (CUIVRES, 92, 'G3+C4+E4:1.5 G3+C4+E4:.5 A3+C4+F4:2 B3+D4+G4:1.5 C4+E4+A4:.5 D4+G4+B4:2 E4+G4+C5:4'), (TROMPETTE, 96, 'G4:1 C5:1 E5:1 D5:.5 C5:.5 D5:1 G5:1 F5:1 D5:1 E5+G5+C6:4'), (CORDES, 80, 'C4+E4+G4:4 B3+D4+G4:4 C4+E4+G4+C5:4'), (TIMBALE, 106, 'C2:1 r:2 C2:.5 C2:.5 G2:2 G2:.5 G2:.5 G2:.5 G2:.5 C2:4')]),
+ 'btserie': (130, 0, dict(k='X..x ..x. X..x ..x. X...', s='.... X... .... X..x X...', h='x.x. x.x. x.x. x.x.', C='.... .... .... .... X...'), [
+   (TENOR, 98, 'E4:.5 G4:.5 C5:1 A4:.5 G4:.5 A4:1 C5:.5 D5:.5 E5:1 D5:1 B4:1 C5:3'), (SLAP, 104, 'C2:1 C3:.5 r:.5 A2:1 G2:.5 A2:.5 F2:1 F3:.5 r:.5 G2:1 B2:1 C2:3'), (CLAIRE, 72, 'r:.5 E4+G4+C5:.5 r:.5 E4+G4+C5:.5 r:.5 E4+A4+C5:.5 r:.5 E4+A4+C5:.5 r:.5 F4+A4+C5:.5 r:.5 F4+A4+C5:.5 r:.5 F4+G4+B4:.5 r:1 E4+G4+C5:3')]),
+ 'btanime': (168, 0, dict(k='X... X... X... X... X.X. X.X. X...', s='..x. ..x. ..x. ..x. ..x. xxxx X...', h='x.x. x.x. x.x. x.x. x.x.', C='X... .... X... .... .... .... X...'), [
+   (CARRE, 54, 'A5:1 C6:.5 B5:.5 A5:1 E5:1 G5:1 B5:.5 A5:.5 G5:1 D5:1 A5:.5 B5:.5 C6:1 B5:.5 C6:.5 D6:1 E6:4'), (SATUREE, 74, 'A2+E3+A3:1.5 A2+E3+A3:.5 F2+C3+F3:2 G2+D3+G3:1.5 G2+D3+G3:.5 E2+B2+E3:2 F2+C3+F3:2 G2+D3+G3:2 A2+E3+A3:4'), (CORDES, 80, 'A4+C5+E5:4 B4+D5+G5:4 A4+C5+F5:2 B4+D5+G5:2 A4+C5+E5+A5:4'), (BASSE, 100, 'A2:1 A2:1 F2:1 F2:1 G2:1 G2:1 E2:1 E2:1 F2:1 F2:1 G2:1 G2:1 A2:4')]),
+ 'btdisney': (112, 48, dict(g='x... .... x... .... X...', C='.... .... .... .... x...'), [
+   (FLUTE, 96, 'G4:1 E5:1.5 D5:.5 C5:1 A4:1 F5:1 E5:1 D5:1 G5+C6:4'), (HARPE, 100, 'C3:.5 E3:.5 G3:.5 C4:.5 E4:.5 G4:.5 C5:.5 E5:.5 F3:.5 A3:.5 C4:.5 F4:.5 G3:.5 B3:.5 D4:.5 G4:.5 C3+G3+E4+C5:4'), (CELESTA, 84, 'r:2 E6:.5 G6:.5 r:1 C7:.5 A6:.5 r:1 F6:.5 G6:.5 B6:.5 D7:.5 C7+E7:4'), (CORDES, 82, 'C4+E4+G4:4 F4+A4+C5:2 F4+G4+B4:2 E4+G4+C5:4')]),
  'images': (108, 25, dict(k='X... ..x. X... .... X...', v='..x. ..x. ..x. ..x.', h='x.x. x.x. x.x. xxxx', i='.... X... .... X...'), [
    (EPIANO, 96, 'D4+F#4+A4+C#5:1.5 D4+F#4+A4+C#5:.5 r:2 G4+B4+D5+F#5:1.5 G4+B4+D5+F#5:.5 A4+C#5+E5:2 D4+F#4+A4+E5:4'), (GLOCK, 62, 'r:2 F#6:.5 A6:.5 r:3 E6:.5 F#6:.5 r:1 D7:3'), (BASSE, 100, 'D2:1.5 D3:.5 r:1 A2:1 G2:1.5 G3:.5 A2:2 D2:4')]),
  'flou': (100, 25, dict(h='o.x. o.x. x.x. x.xx', k='X... .... X... ..x. X...', C='.... .... .... .... X...', w='.... x... .... x...'), [
@@ -107,7 +116,7 @@ def lire(s):  # -> [(début, durée, [notes])] en croches
         t += d
     return out, t
 def compose(k):
-    bpm, kit, bat, pistes, *sw = J[k]; sw = sw[0] if sw else 0; T = 480
+    bpm, kit, bat, pistes, *sw = J[k]; bpm *= LENT; sw = sw[0] if sw else 0; T = 480
     tps = lambda e: int((e + (sw / 3 if abs(e % 1 - .5) < .01 else 0)) * T / 2)  # swing : la double croche du milieu arrive un peu après
     mid = mido.MidiFile(ticks_per_beat=T); ev = []; fin = 0
     for i, (prog, vol, notes) in enumerate(pistes):
@@ -125,7 +134,7 @@ def compose(k):
 def rendre(k):
     """Même studio que les autres sons : deux orchestres superposés, un souffle d'entrée, un impact sur la note finale, la salle qui applaudit."""
     import numpy as np, sons as O, studio_son as S
-    mid, dur = compose(k); y = O.norm(S.jouer(mid, dur)); bpm = J[k][0]; fin = max(sum(float(x.split(':')[1]) for x in p[2].split()[:-1]) for p in J[k][3]) * 30 / bpm; vif = bpm > 112
+    mid, dur = compose(k); y = O.norm(S.jouer(mid, dur)); bpm = J[k][0] * LENT; fin = max(sum(float(x.split(':')[1]) for x in p[2].split()[:-1]) for p in J[k][3]) * 30 / bpm; vif = bpm > 112 * LENT
     s = O.norm(O.prise('reverse-whoosh-short-soft')); a = min(.45, len(s) / S.SR - .04); out = S.pose(s[-int((a + .04) * S.SR):] * S.db(-13), y, a); out = S.pose(out, O.norm(O.prise('boom-hit-soft')), a + fin, -11 if vif else -14); out = S.pose(out, O.norm(O.prise('shimmer-short-soft' if vif else 'shimmer-medium-soft')), a + fin, -19)
     c = O.claps(2.4); out = S.pose(out, c * np.interp(np.arange(len(c)) / S.SR, [0, .3, .9, 2.4], [0, 1, .8, 0])[:, None], a + fin + .05, -17); t = a + dur + 1.1; x = S.master(S.reverbe(out, .2, 1.3)[:int(t * S.SR)], -16); return k, round(S.ecrire(S.fondu(x, .01, 1.1), f'{SORTIE}/{k}.mp3', '112k'), 2)
 if __name__ == '__main__':

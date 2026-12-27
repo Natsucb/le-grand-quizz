@@ -2,7 +2,7 @@
 import * as T from '../vendor/three.mjs'; import PAYS from '../data/pays.js'; import { creerMascotte, vinyle } from './mascottes3d.js'; import { lireTenue } from './mascottes.js'; import { MUR } from './studio-salle.js';
 import { mot, mat, plaque, ecrivable, serre, rebond, doux, approche, hasard, toile, jeter, icone, retourner } from './studio-relief.js'; import { icoTheme } from './ui.js';
 export const ZP = MUR.z + 1.05; // le plan où se posent les textes et la face avant des plaques
-const BLOCS = '.etiq,.lettres>span,.tuile,.puces span,.indices li,.reponse,.res li,.grille b,.grille div>span,.ordre-l li,.ech li>span,.mode,.regles li,.suivante,.tv-invite,.photo>div,.platine>img,.note,.devoile .sous';
+const BLOCS = '.etiq,.lettres>span,.tuile,.puces span,.indices li,.reponse,.res li,.grille b,.grille div>span,.ordre-l li,.ech li>span,.mode,.regles li,.etapes li,.gains li,.suivante,.tv-invite,.photo>div,.platine>img,.note,.devoile .sous';
 const MOTS = '.dit,.geant,.tv-podium h1,.intro h1,.reponse strong,.tv-attente';
 const FOND = '#1A1150';
 export function creerScene(monde, salle, calme, refaire) {

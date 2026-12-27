@@ -1,5 +1,5 @@
 // Les 42 épreuves. Chaque moteur décrit : init, scène publique, commandes du maître du jeu, actions, messages des équipes.
-import { BANQUES, BAC, THEMES, STYLES, melange, tirer, marquerVue, marquerLigne, estNulle, ligneEchelle, lignesMarathon, categorie, nomStyle } from './contenu.js';
+import { BANQUES, GENRES, CHANNEL, BAC, THEMES, STYLES, melange, tirer, marquerVue, marquerLigne, estNulle, ligneEchelle, lignesMarathon, categorie, nomStyle } from './contenu.js';
 import ANECDOTES from '../data/anecdotes.js';
 import { h, ico, typo, pl, liste, deEq, ecoule, enJeu } from './ui.js'; import { CARTES as PLANS, versCarte, versGlobe, distance, enKm } from './cartes.js';
 
@@ -15,12 +15,12 @@ const toutes = (R, H) => { const l = H.eq().filter(e => e.cid && H.enLigne(e)); 
 const JUMEAUX = [['mc', 'id', 'pl', 'sg'], ['nl', 'lu'], ['ro', 'td'], ['ie', 'ci'], ['au', 'nz'], ['si', 'sk']];
 const jumeaux = (a, b) => JUMEAUX.some(g => g.includes(a) && g.includes(b));
 /* ---------- Buzzer ---------- */
-const VALEUR = { buzz: 2, emoji: 2, repliques: 2, bte: 2, duel: 1, voyelles: 2, anagrammes: 2, commun: 2, phrase: 2, traduit: 2, images: 2, depart: 1 };
+const VALEUR = { buzz: 2, emoji: 2, repliques: 2, bte: 2, btfilm: 2, btserie: 2, btanime: 2, btdisney: 2, duel: 1, voyelles: 2, anagrammes: 2, commun: 2, phrase: 2, traduit: 2, images: 2, depart: 1 };
 const majus = s => s.toUpperCase().replace(/Œ/g, 'OE').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 const sansVoyelles = s => majus(s).replace(/[’'-]/g, ' ').replace(/[AEIOUY]/g, '').split(/\s+/).filter(Boolean).join('  ');
 const secouer = s => { const a = [...majus(s)]; let m; do m = melange(a); while (m.join('') === a.join('')); return m.join(' '); };
-/** L'image cachée : elle devient nette en 30 secondes. a : le temps déjà écoulé, t : l'heure du départ (rien quand une équipe a la parole), d : la durée. */
-const DEBUT = { flou: 1500 };
+/** L'image cachée : elle devient nette en 15 secondes, un peu plus quand le temps de réponse est long. a : le temps déjà écoulé, t : l'heure du départ (rien quand une équipe a la parole), d : la durée. */
+const DEBUT = { flou: 900 };
 export const figer = (R, pile) => { if (R.flou?.t) R.flou = { a: Math.max(0, ecoule(R.flou, Date.now()) - (pile ? 0 : 400)), t: 0, d: R.flou.d }; }; // l'image a bougé un peu pendant que le buzz voyageait : on revient à ce que l'équipe a vu
 export const repartir = R => { if (R.flou && !R.flou.t) R.flou.t = Date.now(); };
 const buzzer = {
@@ -28,13 +28,13 @@ const buzzer = {
     const k = R.k;
     if (k === 'duel') { R.items = H.tirer('duel', n).flatMap(g => melange(g.items.filter(x => !estNulle('duel', x.p))).slice(0, 8).map((x, j) => ({ src: x.p, lab: g.q, q: x.p, ch: g.ch, rep: g.ch[x.n], anec: x.anec, neuf: j === 0 }))); }
     else if (k === 'depart') R.items = [buzzer.renfort(H)];
-    else R.items = H.tirer(banqueDe(R), n, true, [], k === 'buzz' ? H.niveaux(n) : null).map(x => buzzer.fiche(k, x));
+    else R.items = H.tirer(pioche(R), n, true, [], k === 'buzz' ? H.niveaux(n) : null).map(x => buzzer.fiche(k, x));
     buzzer.prep(R, H);
   },
   fiche(k, x) {
     const f = (() => {
       if (k === 'btm') return { lab: nomStyle(x), m: x, rep: `${x.w} — ${x.a}`, titre: x.w, art: x.a };
-      if (k === 'bte') return { lab: { Film: 'Quel film ?', 'Série': 'Quelle série ?', Disney: 'Quel Disney ?', Anime: 'Quel anime ?', 'Dessin animé': 'Quel dessin animé ?', 'Jeu vidéo': 'Quel jeu vidéo ?' }[x.s], m: x, rep: x.o, anec: `« ${x.w} », ${x.a}` };
+      if (k === 'bte' || GENRES[k]) return { lab: k === 'btanime' ? 'Quel anime ?' : CHANNEL.has(x.o) ? 'Disney Channel : quel film ou quelle série ?' : { Film: 'Quel film ?', 'Série': 'Quelle série ?', Disney: 'Quel Disney ?', Anime: 'Quel anime ?', 'Dessin animé': 'Quel dessin animé ?', 'Jeu vidéo': 'Quel jeu vidéo ?' }[x.s], m: x, rep: x.o, anec: `« ${x.w} », ${x.a}` };
       if (k === 'indices') return { lab: 'Qui suis-je ?', ind: x.ind, rep: x.r, anec: ANECDOTES.indices?.[x.r] };
       if (k === 'emoji') return { lab: { Film: 'Quel film ?', 'Série': 'Quelle série ?', Chanson: 'Quelle chanson ?', 'Jeu vidéo': 'Quel jeu vidéo ?', Anime: 'Quel anime ?', Expression: 'Quelle expression ?', Livre: 'Quel livre ?', Conte: 'Quel conte ?' }[x.type], emo: x.q, rep: x.r, anec: x.anec };
       if (k === 'repliques') return { lab: { marque: 'De quelle marque est ce slogan ?', hist: 'Qui a dit ça ?' }[x.th] || 'D’où vient cette réplique ?', q: x.q, rep: x.r, anec: x.anec };
@@ -49,10 +49,11 @@ const buzzer = {
     f.src = x.q; return f;
   },
   renfort: H => buzzer.fiche('buzz', H.tirer('buzz', 1, true, [], [2])[0]), // départage : une question à la fois, jusqu'à ce qu'une équipe trouve
-  prep(R, H) { R.res = []; R.hors = R.k === 'depart' ? H.eq().map(e => e.id).filter(i => !R.duel.includes(i)) : []; R.main = null; R.nb = 1; R.etape = 'ouvert'; R.son = false; const x = R.items[R.i]; if (R.k === 'flou') R.flou = { a: 0, t: Date.now() + DEBUT.flou + (R.i ? 0 : 1500), d: Math.round(30000 * H.rythme()) }; if (x.m) H.extrait('charger', x.m); H.ouvrir(); },
+  prep(R, H) { R.res = []; R.hors = R.k === 'depart' ? H.eq().map(e => e.id).filter(i => !R.duel.includes(i)) : []; R.main = null; R.nb = 1; R.etape = 'ouvert'; R.son = false; const x = R.items[R.i]; if (R.k === 'flou') R.flou = { a: 0, t: Date.now() + DEBUT.flou + (R.i ? 0 : 1300), d: Math.round(7500 * (1 + H.rythme())) }; if (x.m) H.extrait('charger', x.m); H.ouvrir(); },
   scene(R, t, H) {
     const x = R.items[R.i], rev = R.etape === 'reveal', s = { lab: x.lab, th: x.th, niv: x.niv, q: x.q, emo: x.emo, ch: x.ch, mot: x.mot, puces: x.puces, gros: !!x.puces };
     if (x.img) { s.img = { ...x.img, cr: rev ? x.img.cr : '' }; s.pre = R.items[R.i + 1]?.img.url; }
+    if (R.k === 'images' && R.etape === 'main') s.img = { cache: 1, r: x.img.cadre[4] }; // une équipe a buzzé : plus personne ne voit la photo avant sa réponse
     if (R.flou && !rev) s.flou = R.flou;
     if (x.ind) s.ind = x.ind.slice(0, R.nb);
     if (x.ind && !rev) s.info = `${pl(6 - R.nb, 'point')} en jeu`;
@@ -207,7 +208,9 @@ const vol = {
 const GAIN = { qcm: 2, serieux: 2, vf: 2, intrus: 2, plusmoins: 2, drapeaux: 2, pays: 2, ordre: 3 };
 const REPRISE = ['qcm', 'serieux', 'intrus', 'drapeaux', 'pays', 'cash'];
 const AIDES = { cash: ['Cash', 4, 'aucune proposition'], carre: ['Carré', 2, 'quatre propositions'], duo: ['Duo', 1, 'deux propositions'] };
-const banqueDe = R => R.k === 'depart' ? 'buzz' : R.k === 'cash' ? 'qcm' : R.k === 'juke' ? 'btm' : R.k === 'grille' ? 'echelle' : R.k === 'flou' ? 'images' : R.k;
+/** Où piocher les questions : un blind test d'un seul genre a sa propre clé. */
+const pioche = R => GENRES[R.k] ? R.k : banqueDe(R);
+const banqueDe = R => GENRES[R.k] ? 'bte' : R.k === 'depart' ? 'buzz' : R.k === 'cash' ? 'qcm' : R.k === 'juke' ? 'btm' : R.k === 'grille' ? 'echelle' : R.k === 'flou' ? 'images' : R.k;
 const oral = {
   init(R, H, n) {
     R.items = tours(H, n); const b = banqueDe(R), dose = b === 'qcm', eq = H.eq().length;
@@ -575,6 +578,8 @@ const marathon = {
   msg() {}, temps(R, H) { H.sfx('temps'); while (R.v.length < 8) R.v.push(0); const n = R.v.filter(Boolean).length; R.etape = 'fin'; H.gagne(R.items[R.i], n * 2, `${n} sur 8`); }
 };
 
+/** La catégorie « Blind tests » du catalogue. */
+export const BLINDS = ['btm', 'bte', 'btfilm', 'btserie', 'btanime', 'btdisney', 'juke'];
 /** Modes de réponse, affichés dans le programme, le catalogue et l'annonce de chaque épreuve : [icône, nom, explication]. */
 export const MODES = {
   theme: ['theme', 'Thème au choix', 'Une équipe choisit son thème parmi plusieurs, puis répond à voix haute.'],
@@ -615,7 +620,7 @@ export function courante(R) {
 /** Remplace la question en cours par une autre, si personne n'a encore marqué dessus. Vrai si c'est fait. */
 export function remplacer(R, H) {
   const m = EPREUVES[R.k].m, t = R.etape, b = banqueDe(R); if (t === 'reveal' || t === 'fin' || m === marathon || m === bac) return false;
-  const niv = m === oral ? oral.q(R).vrai : m === buzzer ? R.items[R.i].niv : 0, autre = (deja = []) => H.tirer(b, 1, true, deja, niv && ['qcm', 'buzz'].includes(b) ? [niv] : null)[0];
+  const niv = m === oral ? oral.q(R).vrai : m === buzzer ? R.items[R.i].niv : 0, autre = (deja = []) => H.tirer(pioche(R), 1, true, deja, niv && ['qcm', 'buzz'].includes(b) ? [niv] : null)[0];
   if (m === cartes) { const y = autre(R.cartes.map(c => c.mot)); if (y) R.cartes[R.c] = y; return !!y; }
   if (m === rafale) { const y = autre(R.qs.map(q => q.q)); if (y) R.qs[R.c] = y; return !!y; }
   if (m === nioui) { const y = autre(R.qs); if (y) R.qs[R.c] = y.q; return !!y; }
@@ -690,8 +695,12 @@ export const EPREUVES = {
   vf: E('Vrai ou Faux', oral, 'orange', 'Une affirmation étonnante : on y croit ou pas ?', ['On lit à chaque équipe une affirmation un peu étonnante.', 'Décidez ensemble si elle est vraie ou fausse, puis répondez à voix haute.', 'Si vous avez raison, vous gagnez 2 points. Si vous avez tort, vous ne perdez rien.'], 2, 'affirmations', .5, true),
   btm: E('Blind Test Musique', buzzer, 'violet', 'Reconnaissez des chansons de tous les styles et de toutes les époques', ['On passe un extrait de chanson. Buzzez dès que vous le reconnaissez : la musique s’arrête et vous répondez.', 'Le titre ou l’artiste rapporte 1 point. Si vous donnez les deux, vous gagnez 3 points.', 'Vous n’avez droit qu’à un essai par extrait. Si vous vous trompez, la musique reprend pour les autres.'], 10, 'extraits', .7),
   bte: E('Blind Test Écran', buzzer, 'rouge', 'Musiques de films, de séries, de Disney, d’animes et de jeux vidéo', ['On passe la musique d’un film, d’une série, d’un Disney, d’un anime ou d’un jeu vidéo.', 'Buzzez et dites de quelle œuvre elle vient. On ne vous demande pas le titre du morceau.', 'Une bonne réponse rapporte 2 points. Si vous vous trompez, la musique reprend pour les autres.'], 10, 'extraits', .7),
-  images: { ...E('Arrêt sur image', buzzer, 'turquoise', 'Un film, une star, un lieu… une image s’affiche sur la télé, à vous de la reconnaître', ['Une image s’affiche sur la télé : un film, une série, un anime, un jeu vidéo, un lieu, un tableau ou une célébrité.', 'Buzzez dès que vous la reconnaissez, puis dites ce que c’est. Une bonne réponse rapporte 2 points.', 'Si vous vous trompez, les autres équipes peuvent encore buzzer.'], 8, 'images', .5), ecran: true },
-  flou: { ...E('L’Image cachée', buzzer, 'violet', 'Une photo toute floue devient nette petit à petit, plus vous buzzez tôt, plus vous gagnez', ['Une image très floue s’affiche sur la télé et devient nette petit à petit. C’est un film, une série, un jeu vidéo, un lieu, un tableau ou une célébrité.', 'Buzzez dès que vous la reconnaissez. Au début, elle vaut 5 points, et elle en perd un toutes les six secondes.', 'Quand une équipe buzze, l’image se fige. Si elle se trompe, elle ne joue plus sur cette image, et ça repart pour les autres.'], 6, 'images', .8), ecran: true },
+  btfilm: E('Blind Test Films', buzzer, 'orange', 'Rien que des musiques de films', ['On passe la musique d’un film. Rien que des films, dans cette épreuve.', 'Buzzez et dites de quel film elle vient. On ne vous demande pas le titre du morceau.', 'Une bonne réponse rapporte 2 points. Si vous vous trompez, la musique reprend pour les autres.'], 8, 'extraits', .7),
+  btserie: E('Blind Test Séries', buzzer, 'turquoise', 'Rien que des génériques et des musiques de séries', ['On passe le générique ou une musique d’une série. Rien que des séries, dans cette épreuve.', 'Buzzez et dites de quelle série elle vient. On ne vous demande pas le titre du morceau.', 'Une bonne réponse rapporte 2 points. Si vous vous trompez, la musique reprend pour les autres.'], 8, 'extraits', .7),
+  btanime: E('Blind Test Animes', buzzer, 'rose', 'Des génériques d’animes, en japonais ou en français', ['On passe le générique ou une musique d’un anime, en japonais ou en français.', 'Buzzez et dites de quel anime elle vient. On ne vous demande pas le titre du morceau.', 'Une bonne réponse rapporte 2 points. Si vous vous trompez, la musique reprend pour les autres.'], 8, 'extraits', .7),
+  btdisney: E('Blind Test Disney', buzzer, 'bleu', 'Les chansons de Disney et Pixar, et les séries de Disney Channel', ['On passe une chanson d’un Disney, d’un Pixar, ou d’un film ou d’une série de Disney Channel.', 'Buzzez et dites de quelle œuvre elle vient. On ne vous demande pas le titre du morceau.', 'Une bonne réponse rapporte 2 points. Si vous vous trompez, la musique reprend pour les autres.'], 8, 'extraits', .7),
+  images: { ...E('Arrêt sur image', buzzer, 'turquoise', 'Un film, une star, un lieu… une image s’affiche sur la télé, à vous de la reconnaître', ['Une image s’affiche sur la télé : un film, une série, un anime, un jeu vidéo, un lieu, un tableau ou une célébrité.', 'Ne buzzez que si vous savez : l’image disparaît dès qu’une équipe buzze. Une bonne réponse rapporte 2 points.', 'Si l’équipe se trompe, l’image revient pour les autres, qui peuvent buzzer à leur tour.'], 8, 'images', .5), ecran: true },
+  flou: { ...E('L’Image cachée', buzzer, 'violet', 'Une photo toute floue devient nette petit à petit, plus vous buzzez tôt, plus vous gagnez', ['Une image très floue s’affiche sur la télé et devient nette petit à petit. C’est un film, une série, un jeu vidéo, un lieu, un tableau ou une célébrité.', 'Buzzez dès que vous la reconnaissez. Au début, elle vaut 5 points, et elle en perd un toutes les trois ou quatre secondes.', 'Quand une équipe buzze, l’image se fige. Si elle se trompe, elle ne joue plus sur cette image, et ça repart pour les autres.'], 6, 'images', .8), ecran: true },
   lieu: E('Où est-ce ?', globe, 'vert', 'Un lieu à placer sur la carte, l’équipe la plus proche gagne', ['On vous donne le nom d’un lieu. À vous de le placer sur une carte du monde, d’Europe ou de France.', 'Touchez la carte sur votre téléphone : elle grossit, et vous pouvez corriger votre point. Validez quand vous êtes d’accord.', 'L’équipe la plus proche gagne 3 points, la deuxième 1 point. Si vous tombez pile dessus, vous gagnez 5 points.'], 5, 'lieux', 1.2),
   serieux: E('Sérieusement ?!', oral, 'rose', 'Des histoires incroyables, et pourtant vraies', ['On pose à chaque équipe une question sur une histoire vraie, mais difficile à croire. Il y a quatre réponses possibles.', 'Personne n’est censé savoir : discutez, éliminez, tentez. Une bonne réponse rapporte 2 points.', 'Si vous vous trompez, les autres équipes peuvent buzzer pour prendre 1 point. On vous raconte ensuite toute l’histoire.'], 2, 'histoires', .9, true),
   nombre: E('Au Pif', saisie, 'turquoise', 'La réponse est un nombre, approchez-vous le plus possible', ['La réponse à chaque question est un nombre. Mettez-vous d’accord et tapez votre estimation sur le téléphone, sans la dire tout haut.', 'L’équipe la plus proche gagne 3 points, la deuxième 1 point.', 'Si vous tombez exactement sur le bon nombre, vous gagnez 5 points.'], 6, 'questions', .9),
@@ -736,6 +745,7 @@ export const FORMULES = {
   classique: { nom: 'Classique', pour: 'Culture, musique et mime : la soirée type.', liste: [['qcm', 2], ['echelle', 1], ['btm', 8], ['serieux', 1], ['cash', 1], ['mime', 1], ['cadeau', 1], ['bte', 8], ['quitte', 1], ['marathon', 1]] },
   ecran: { nom: 'Plein les yeux', pour: 'Des photos, des drapeaux et des cartes. Il faut une télé.', liste: [['images', 6], ['lieu', 4], ['drapeaux', 1], ['emoji', 6], ['flou', 6], ['bte', 6], ['pays', 1], ['lieu', 4], ['marathon', 1]] },
   marathon: { nom: 'Grande soirée', pour: 'Le grand jeu, avec un peu de tout.', liste: [['qcm', 2], ['carte', 1], ['btm', 10], ['cash', 2], ['interdit', 1], ['grille', 3], ['bte', 10], ['serieux', 2], ['nioui', 1], ['cadeau', 1], ['nombre', 4], ['juke', 1], ['expert', 1], ['indices', 4], ['encheres', 2], ['quitte', 1], ['marathon', 1]] },
+  blind: { nom: 'Spécial blind test', pour: 'Rien que de la musique : chansons, films, séries, animes et Disney.', liste: [['btm', 8], ['btfilm', 6], ['btdisney', 6], ['juke', 1], ['btserie', 6], ['btanime', 6], ['btm', 8]] },
   lettres: { nom: 'Mots et méninges', pour: 'Proverbes, lettres et logique.', liste: [['phrase', 8], ['voyelles', 6], ['plusmoins', 2], ['commun', 6], ['interdit', 1], ['ordre', 1], ['nioui', 1], ['traduit', 8], ['cash', 1], ['marathon', 1]] },
   musique: { nom: 'Musique et écran', pour: 'Blind tests, répliques et emojis.', liste: [['btm', 10], ['juke', 1], ['fredonne', 1], ['bte', 10], ['repliques', 8], ['juke', 1], ['emoji', 6]] }
 };

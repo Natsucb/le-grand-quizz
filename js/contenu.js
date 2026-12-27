@@ -71,6 +71,11 @@ export const BANQUES = {
   btm: musique.map(m => ({ ...m, q: m.w + m.a, th: m.s })),
   bte: ecran.map(m => ({ ...m, q: m.o + m.w, th: m.s }))
 };
+/** Les blind tests d'un seul genre : ils piochent dans la banque du Blind Test Écran, avec la même mémoire. Les animes doublés en français comptent aussi comme des animes. */
+const DOUBLES = new Set(['Olive et Tom', 'Nicky Larson', 'Les Chevaliers du Zodiaque', 'Capitaine Flam', 'Goldorak', 'Les Mystérieuses Cités d\'or', 'Albator', 'Candy', 'Cat\'s Eyes', 'Princesse Sarah', 'Jeanne et Serge', 'Tom Sawyer', 'Juliette, je t\'aime', 'Dragon Ball', 'Dragon Ball Z', 'Sailor Moon', 'Ken le survivant', 'Lady Oscar', 'Cobra', 'Ranma ½', 'Le Collège fou, fou, fou', 'Heidi', 'Pokémon']);
+export const GENRES = { btfilm: x => x.s === 'Film', btserie: x => x.s === 'Série', btanime: x => x.s === 'Anime' || x.s === 'Dessin animé' && DOUBLES.has(x.o), btdisney: x => x.s === 'Disney' };
+/** Les films et les séries de Disney Channel, rangés avec Disney et Pixar. */
+export const CHANNEL = new Set(['High School Musical', 'High School Musical 2', 'High School Musical 3', 'Camp Rock', 'Camp Rock 2', 'Hannah Montana', 'Hannah Montana, le film', 'Descendants', 'Descendants 2', 'Descendants 3', 'Violetta', 'Soy Luna', 'Phinéas et Ferb', 'Kim Possible', 'La Bande à Picsou', 'Gravity Falls', 'Phénomène Raven', 'Les Sorciers de Waverly Place', 'Shake It Up', 'Austin et Ally', 'Liv et Maddie', 'Bonne chance Charlie', 'Sonny', 'Jonas', 'Jessie', 'Lizzie McGuire, le film', 'Teen Beach Movie', 'Lemonade Mouth', 'Les Cheetah Girls', 'Zombies', 'Starstruck']);
 export const BAC = bac;
 export const total = Object.values(BANQUES).reduce((n, b) => n + b.reduce((k, x) => k + (Array.isArray(x.items) ? x.items.length : Array.isArray(x.l) && Array.isArray(x.l[0]) ? x.l.length : 1), 0), 0);
 
@@ -119,7 +124,8 @@ const francaise = x => styles(x).some(t => t === 'fr' || t === 'fr1');
 /** Une question dont le thème est retiré ne sort pas. Une chanson de plusieurs styles : si on n'en garde que quelques-uns, un seul suffit ; sinon, aucun ne doit être retiré. */
 const permise = (x, exclus) => !x.th || (!x.e ? !exclus.includes(x.th) : exclus.filter(t => STYLES[t]).length > Object.keys(STYLES).length / 2 ? styles(x).some(t => !exclus.includes(t)) : !styles(x).some(t => exclus.includes(t)));
 export function tirer(banque, n, exclus = [], marquer = true, plan = null) {
-  let base = BANQUES[banque].filter(x => permise(x, exclus) && bonne(banque)(x)); if (!base.length) base = BANQUES[banque];
+  const genre = GENRES[banque]; if (genre) banque = 'bte';
+  let base = BANQUES[banque].filter(x => (genre ? genre(x) : permise(x, exclus)) && bonne(banque)(x)); if (!base.length) base = BANQUES[banque];
   const vues = new Set(lireVues()[banque] || []);
   const doser = (liste, k) => { // un style au poids, moins probable s'il vient de sortir, puis un titre au hasard dans ce style
     const par = {}, nb = {}, pris = [], sortis = new Set(); melange(liste).forEach(x => styles(x).forEach(t => { if (!exclus.includes(t)) (par[t] ||= []).push(x); }));
@@ -130,7 +136,7 @@ export function tirer(banque, n, exclus = [], marquer = true, plan = null) {
       sortis.add(x); pris.push(x);
     }
     return melange(pris); };
-  const choisir = (liste, k) => { if (plan) return parNiveau(liste, plan.slice(-k)); if (banque === 'btm' || banque === 'bte') return doser(liste, k); const pris = [], nb = {}, poids = x => nb[x.th] || 0; liste = melange(liste);
+  const choisir = (liste, k) => { if (plan) return parNiveau(liste, plan.slice(-k)); if (genre) { const o = new Set(), l = melange(liste), neufs = l.filter(x => !o.has(x.o) && o.add(x.o)); return [...neufs, ...l.filter(x => !neufs.includes(x))].slice(0, k); } if (banque === 'btm' || banque === 'bte') return doser(liste, k); const pris = [], nb = {}, poids = x => nb[x.th] || 0; liste = melange(liste);
     while (pris.length < k && liste.length) { let m = 0; for (let i = 1; i < liste.length; i++) if (poids(liste[i]) < poids(liste[m])) m = i; const [x] = liste.splice(m, 1); nb[x.th] = (nb[x.th] || 0) + 1; pris.push(x); } return pris; };
   let out = choisir(base.filter(x => !vues.has(cle(x))), n);
   if (out.length < n) { // tout est déjà passé : on reprend les plus anciennes, jamais celles des dernières parties
