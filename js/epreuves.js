@@ -583,11 +583,11 @@ const PRIX = 3, CHOIX = 5;
 const chant = {
   init(R, H, n) { R.items = tours(H, n); R.vus = []; chant.prep(R, H); },
   prep(R, H) { Object.assign(R, { res: [], etape: 'charge', l: [], dev: null, x: null, ok: null, son: false }); chant.chercher(R, H); },
-  /** Les paroles viennent d'internet : on prépare plus de chansons qu'il n'en faut, et on garde les cinq premières qui répondent. */
+  /** Les paroles viennent d'internet : à chaque place, si une chanson ne répond pas, on essaie la suivante. */
   chercher(R, H) {
-    const j = R.jeton = Math.random(), l = H.tirer('paroles', CHOIX + 4, false, R.vus), la = () => H.vivant(R) && R.jeton === j && R.etape === 'charge'; let reste = l.length;
+    const j = R.jeton = Math.random(), l = H.chansons(R.vus).slice(0, CHOIX), la = () => H.vivant(R) && R.jeton === j && R.etape === 'charge'; let reste = l.length;
     const partir = () => { if (!la()) return; if (R.l.length < 2) { R.etape = 'panne'; return; } R.vus.push(...R.l.map(x => x.q)); R.etape = 'theme'; R.dev = { l: R.l.map((_, i) => Date.now() + 700 + i * 1100) }; H.sfx('revele'); };
-    l.forEach(x => H.paroles(x).then(p => { reste--; if (!la()) return; if (p && R.l.length < CHOIX) R.l.push({ ...x, ly: p }); if (R.l.length === CHOIX || !reste) { partir(); H.maj(); } }));
+    l.forEach(async place => { for (const x of place) { const p = await H.paroles(x); if (!la()) return; if (p) { R.l.push({ ...x, ly: p }); break; } } if (!--reste) { partir(); H.maj(); } });
     H.apres(10000, partir); // au bout de dix secondes, on joue avec ce qui est arrivé
   },
   extrait: R => R.x && ['annonce', 'chante', 'trou', 'reveal'].includes(R.etape) ? R.x : null,

@@ -1,0 +1,1426 @@
+# Chantez la suite : style|décennie|langue|titre|artiste|identifiant Deezer (voir tools/paroles.py)
+2020|2020|en|Blinding Lights|The Weeknd|908604612
+2020|2020|en|Levitating|Dua Lipa|1124841682
+2020|2020|en|As It Was|Harry Styles|1703487577
+2020|2020|en|Flowers|Miley Cyrus|2105158337
+2020|2020|en|drivers license|Olivia Rodrigo|1378342592
+2020|2020|en|Espresso|Sabrina Carpenter|2743578151
+2020|2020|en|Birds of a Feather|Billie Eilish|2801558052
+fr|2020|fr|L'enfer|Stromae|1674114577
+rapfr|2020|fr|Bande organisée|13 Organisé|2191140397
+2020|2020|en|Heat Waves|Glass Animals|1040154662
+2020|2020|en|good 4 u|Olivia Rodrigo|1378342622
+2020|2020|en|Anti-Hero|Taylor Swift|1976903157
+2020|2020|en|Watermelon Sugar|Harry Styles|830336922
+2020|2020|en|Beautiful Things|Benson Boone|2704682202
+2020|2020|en|Houdini|Dua Lipa|2525537871
+2020|2020|en|Unholy|Sam Smith et Kim Petras|1905751117
+2020|2020|en|Good Luck, Babe!|Chappell Roan|2728070371
+2020|2020|en|Die With A Smile|Lady Gaga et Bruno Mars|2947516331
+2020|2020|en|TEXAS HOLD 'EM|Beyoncé|2658723742
+2020|2020|en|Save Your Tears|The Weeknd|908604632
+fr|2020|fr|Voilà|Barbara Pravi|1125778602
+rapfr|2020|fr|La quête|Orelsan|1544258312
+fr|2020|fr|Recommence-moi|Santa|2754899851
+fr|2020|fr|Ceux qu'on était|Pierre Garnier|2642921822
+fr|2020|fr|Mon amour|Slimane|2530801451
+rapfr|2020|fr|La kiffance|Naps|1253711502
+rapfr|2020|fr|Fade up|ZEG P, Hamza et SCH|1797023467
+rapfr|2020|fr|Suavemente|Soolking|1662709912
+rapus|2020|en|luther|Kendrick Lamar et SZA|3106586641
+soul|2020|en|Kill Bill|SZA|2055292027
+afro|2020|en|Water|Tyla|2381294455
+afro|2020|en|Calm Down|Rema|1873297197
+afro|2020|en|Essence|Wizkid|1102672222
+afro|2020|en|Last Last|Burna Boy|1748190317
+afro|2020|en|love nwantiti (ah ah ah)|CKay|752155092
+folk|2020|en|A Bar Song (Tipsy)|Shaboozey|2729273551
+2020|2020|en|Ordinary|Alex Warren|3210709941
+2020|2020|en|Abracadabra|Lady Gaga|3214169391
+2020|2020|en|The Fate of Ophelia|Taylor Swift|3579685431
+2020|2020|en|Don't Start Now|Dua Lipa|793163542
+2020|2020|en|Bad Habits|Ed Sheeran|1409072752
+2020|2020|en|Shivers|Ed Sheeran|1529509452
+2020|2020|en|Easy On Me|Adele|1522223672
+2020|2020|en|Stay|The Kid LAROI et Justin Bieber|1425844092
+2020|2020|en|I'm Good (Blue)|David Guetta et Bebe Rexha|1874467717
+2020|2020|en|Industry Baby|Lil Nas X et Jack Harlow|1439691952
+2020|2020|en|MONTERO (Call Me By Your Name)|Lil Nas X|1283264142
+2020|2020|en|Too Sweet|Hozier|2710032012
+2020|2020|en|Please Please Please|Sabrina Carpenter|2831602002
+2020|2020|en|Stick Season|Noah Kahan|2310201655
+2020|2020|en|BREAK MY SOUL|Beyoncé|1842063507
+2020|2020|en|vampire|Olivia Rodrigo|2440763155
+2020|2020|en|About Damn Time|Lizzo|1818665207
+2020|2020|en|Cold Heart|Elton John et Dua Lipa|1457025872
+2020|2020|en|Pink Pony Club|Chappell Roan|2454854845
+2020|2020|en|Feather|Sabrina Carpenter|2185094157
+2020|2020|en|Lose Control|Teddy Swims|2319265555
+2020|2020|en|Messy|Lola Young|2815968782
+2020|2020|en|Manchild|Sabrina Carpenter|3400077541
+rapus|2020|en|Not Like Us|Kendrick Lamar|2783963122
+fr|2020|fr|Beau-papa|Vianney|1086722842
+fr|2020|fr|Le reste|Clara Luciani|1366461792
+fr|2020|fr|Respire encore|Clara Luciani|1366461822
+fr|2020|fr|Santé|Stromae|1522205252
+fr|2020|fr|Bruxelles je t'aime|Angèle|1573406502
+fr|2020|fr|Donne-moi ton cœur|Louane|1006856112
+fr|2020|fr|Danser encore|HK|3068604731
+rapfr|2020|fr|La terre est ronde|Orelsan|13789085
+rapfr|2020|fr|Jour meilleur|Orelsan|1544258382
+rapfr|2020|fr|Tout va bien|Orelsan|414838132
+rapfr|2020|fr|Mesdames|Grand Corps Malade|1483940222
+rapfr|2020|fr|Alors la zone|Jul|1393203982
+rapfr|2020|fr|Djomb|Bosh|943928002
+rapfr|2020|fr|Spider|GIMS et DYSTINCT|2781673612
+fr|2020|fr|Jolie nana|Aya Nakamura|1137703342
+fr|2020|fr|Baby|Aya Nakamura|2104287777
+fr|2020|fr|La symphonie des éclairs|Zaho de Sagazan|2206500507
+fr|2020|fr|Popcorn salé|Santa|1682630947
+fr|2020|fr|Le dernier jour du disco|Juliette Armanet|1490343272
+fr|2020|fr|Libre|Angèle|1573406512
+fr|2020|fr|Sois pas timide|GIMS|2892756462
+fr|2020|fr|Ciel|GIMS|3045169941
+fr|2020|fr|Ninao|GIMS|3242688291
+fr|2020|fr|Soleil bleu|Bleu Soleil et Luiza|3278913111
+rapfr|2020|fr|Casanova|Soolking et Gazo|2352206125
+rapfr|2020|fr|Laisse-moi|KeBlack|2440390415
+rapfr|2020|fr|Petit génie|Jungeli|2527530731
+rapfr|2020|fr|Saiyan|Heuss l'Enfoiré et Gazo|2298100035
+rapfr|2020|fr|Mélodrama|Disiz et Theodora|3558373981
+fr|2020|fr|Beau|Joseph Kamel|2463390605
+fr|2020|fr|Les filles, les meufs|Marguerite|3315533611
+fr|2020|fr|La maison|Marguerite|3486129781
+fr|2020|fr|Ma faute|Marine|3196072111
+fr|2020|fr|Cœur maladroit|Marine|3363420031
+fr|2020|fr|Mauvais garçon|Helena|3098100311
+fr|2020|fr|Chaque seconde|Pierre Garnier|2997520821
+fr|2020|fr|Nous on sait|Pierre Garnier|2787705112
+fr|2020|fr|Celui qui part|Joseph Kamel|2463390575
+fr|2020|fr|Le jeu|Julien Lieb|3064550791
+fr|2020|fr|Parapluie|Jeck|2405369625
+fr|2020|fr|Tu t'en iras|La Zarra|1533431912
+fr|2020|fr|Évidemment|La Zarra|2157829607
+fr|2020|fr|Comment on fait|Vianney|2389689175
+fr|2020|fr|Un jour je marierai un ange|Pierre de Maere|1586442032
+fr|2020|fr|Dépassé|Nuit Incolore|2036448917
+fr|2020|fr|Dis-moi oui|Santa|3532091011
+fr|2020|fr|La différence|Santa|3147460831
+fr|2020|fr|Les larmes ne coulent pas|Santa|2754899871
+fr|2020|fr|Maman|Louane|3278611801
+fr|2020|fr|La pluie|Louane|2857327472
+fr|2020|fr|Je suis fou|Vianney|2389689195
+fr|2020|fr|Divine|Lenie|3097812281
+fr|2020|fr|Des milliers de je t'aime|Slimane|1890679137
+fr|2020|fr|Doudou|Aya Nakamura|1137703332
+fr|2020|fr|Sexy Nana|Aya Nakamura|3995047821
+fr|2020|fr|Un monde à l'autre|GP Explorer|3538842341
+fr|2020|fr|Ailleurs|Orelsan|3637839292
+fr|2020|fr|Mais je t'aime|Grand Corps Malade et Camille Lellouche|991348192
+fr|2020|fr|Nos plus belles années|Grand Corps Malade et Kimberose|1483940212
+fr|2020|fr|Retiens les rêves|Grand Corps Malade|2493537921
+fr|2020|fr|Parisienne|GIMS et La Mano 1.9|3484365861
+rapfr|2020|fr|Meuda|Tiakola|1759430967
+rapfr|2020|fr|La Nocturne|Tiakola|4304492972
+rapfr|2020|fr|Charger|Triangle des Bermudes|3230517051
+rapfr|2020|fr|Bolide allemand|SDM|2081099277
+rapfr|2020|fr|Cartier Santos|SDM|3015707071
+rapfr|2020|fr|DIE|Gazo|1798370057
+rapfr|2020|fr|NANANI NANANA|Gazo|3102004051
+rapfr|2020|fr|Pélican|L2B|3230221521
+rapfr|2020|fr|KYKY2BONDY|Hamza|3330178491
+rapfr|2020|fr|Mimi|Jul|3330198511
+rapfr|2020|fr|Air Force blanche|GIMS et Jul|3413706011
+rapfr|2020|fr|Phénoménal|Jul|3314018771
+rapfr|2020|fr|Jefe|Ninho|1572268722
+rapfr|2020|fr|Tout va bien|Alonzo, Ninho et Naps|1738308487
+rapfr|2020|fr|Kongolese sous BBL|Theodora|3005445881
+rapfr|2020|fr|Fashion Designa|Theodora|3060824431
+rapfr|2020|fr|Naomi Campbell|Bouss|4448260151
+rapfr|2020|fr|Piano|Werenoi|3340153351
+rapfr|2020|fr|Laboratoire|Werenoi|2194930657
+rapfr|2020|fr|Pilote|PLK et Hamza|1036867162
+rapfr|2020|fr|La vie qu'on mène|Ninho|652380172
+rapfr|2020|fr|Goutte d'eau|Ninho|652380182
+fr|2020|fr|Ma meilleure ennemie|Stromae et Pomme|3289333861
+fr|2020|fr|Fils de joie|Stromae|1674114567
+fr|2020|fr|Mon amour|Stromae|1674114617
+fr|2020|fr|Tristesse|Zaho de Sagazan|2206500567
+fr|2020|fr|Les dormantes|Zaho de Sagazan|2010746347
+fr|2020|fr|Dis-moi que tu m'aimes|Zaho de Sagazan|2206500537
+fr|2020|fr|Aspiration|Zaho de Sagazan|2466058125
+fr|2020|fr|Amour toujours|Clara Luciani|1366461832
+2010|2010|en|Rolling in the Deep|Adele|1174602992
+2010|2010|en|Shape of You|Ed Sheeran|139470659
+2010|2010|en|Uptown Funk|Mark Ronson et Bruno Mars|92734438
+2010|2010|en|Happy|Pharrell Williams|701326562
+2010|2010|en|Bad Guy|Billie Eilish|655095912
+2010|2010|en|Someone Like You|Adele|1174603092
+2010|2010|en|Somebody That I Used to Know|Gotye et Kimbra|119615552
+2010|2010|en|Shake It Off|Taylor Swift|602092492
+2010|2010|en|Radioactive|Imagine Dragons|407110862
+2010|2010|en|Take Me to Church|Hozier|72690686
+2010|2010|en|Call Me Maybe|Carly Rae Jepsen|16670786
+2010|2010|en|Wake Me Up|Avicii|70266756
+electro|2010|en|Titanium|David Guetta et Sia|62847142
+electro|2010|en|Midnight City|M83|92198180
+fr|2010|fr|Alors on danse|Stromae|6297555
+fr|2010|fr|Papaoutai|Stromae|67234288
+fr|2010|fr|Djadja|Aya Nakamura|576851222
+fr|2010|fr|Je veux|Zaz|17199784
+fr|2010|fr|Dernière danse|Indila|74427067
+fr|2010|fr|Balance ton quoi|Angèle|546875572
+fr|2010|fr|Christine|Christine and the Queens|441137172
+fr|2010|fr|Il est où le bonheur|Christophe Maé|124062456
+fr|2010|fr|Ramenez la coupe à la maison|Vegedream|529239981
+rapfr|2010|fr|Basique|Orelsan|414838122
+rapfr|2010|fr|Au DD|PNL|653159322
+rapfr|2010|fr|Désolé|Sexion d'Assaut|5639256
+rapfr|2010|fr|Sapés comme jamais|Gims et Niska|106095102
+2010|2010|en|Counting Stars|OneRepublic|65759979
+2010|2010|en|Royals|Lorde|70403437
+2010|2010|en|Chandelier|Sia|99625792
+rapus|2010|en|Thrift Shop|Macklemore & Ryan Lewis|61424045
+2010|2010|en|Firework|Katy Perry|17135111
+2010|2010|en|Riptide|Vance Joy|83841464
+2010|2010|en|Cheerleader (Felix Jaehn Remix)|OMI|96529792
+2010|2010|en|Dance Monkey|Tones And I|739870792
+2010|2010|en|Old Town Road|Lil Nas X|699056262
+2010|2010|en|Party Rock Anthem|LMFAO|12660659
+2010|2010|en|Havana|Camila Cabello|447098092
+2010|2010|en|Stressed Out|Twenty One Pilots|99976952
+electro|2010|en|Get Lucky|Daft Punk et Pharrell Williams|67238735
+electro|2010|en|Levels|Avicii|14383880
+electro|2010|en|Firestone|Kygo|90726629
+fr|2010|fr|Tout oublier|Angèle et Roméo Elvis|546875592
+fr|2010|fr|Dommage|Bigflo & Oli|422283402
+fr|2010|fr|Makeba|Jain|109176426
+fr|2010|fr|Formidable|Stromae|67929419
+rapfr|2010|fr|Tchikita|Jul|132434634
+rapfr|2010|fr|Réseaux|Niska|408868832
+rapfr|2010|fr|Θ. Macarena|Damso|354918041
+rapfr|2010|fr|DKR|Booba|133165774
+rapfr|2010|fr|Bella|GIMS|72717420
+fr|2010|fr|Andalouse|Kendji Girac|98356864
+fr|2010|fr|Avenir|Louane|3260573431
+rapus|2010|en|HUMBLE.|Kendrick Lamar|350171311
+rapus|2010|en|Hotline Bling|Drake|124603286
+rapus|2010|en|SICKO MODE|Travis Scott|536421002
+rapus|2010|en|Super Bass|Nicki Minaj|412843352
+2010|2010|en|Roar|Katy Perry|71645431
+2010|2010|en|Diamonds|Rihanna|60978718
+2010|2010|en|We Found Love|Rihanna et Calvin Harris|14525574
+2010|2010|en|Blank Space|Taylor Swift|2512293191
+2010|2010|en|Perfect|Ed Sheeran|142986206
+2010|2010|en|Thinking Out Loud|Ed Sheeran|79875064
+2010|2010|en|Photograph|Ed Sheeran|79875054
+2010|2010|en|Hello|Adele|1174604652
+2010|2010|en|Moves Like Jagger|Maroon 5 et Christina Aguilera|83389202
+2010|2010|en|Sugar|Maroon 5|100052800
+2010|2010|en|Sorry|Justin Bieber|112662366
+2010|2010|en|Love Yourself|Justin Bieber|112662368
+2010|2010|en|Baby|Justin Bieber|5606967
+2010|2010|en|All of Me|John Legend|70079770
+2010|2010|en|Let Her Go|Passenger|1744567567
+2010|2010|en|Believer|Imagine Dragons|528330441
+2010|2010|en|Demons|Imagine Dragons|58071451
+2010|2010|en|Pompeii|Bastille|63034985
+2010|2010|en|A Sky Full of Stars|Coldplay|78129603
+2010|2010|en|Paradise|Coldplay|14299589
+2010|2010|en|Hymn for the Weekend|Coldplay|114811546
+2010|2010|en|All About That Bass|Meghan Trainor|113420702
+2010|2010|en|Cheap Thrills|Sia|118986142
+2010|2010|en|What Makes You Beautiful|One Direction|16667911
+2010|2010|en|New Rules|Dua Lipa|366297921
+2010|2010|en|Shallow|Lady Gaga et Bradley Cooper|561856742
+2010|2010|en|7 rings|Ariana Grande|629899842
+2010|2010|en|Sunflower|Post Malone et Swae Lee|602456552
+2010|2010|en|Can't Hold Us|Macklemore & Ryan Lewis|61424044
+2010|2010|en|I Follow Rivers|Lykke Li|9909711
+2010|2010|en|Video Games|Lana Del Rey|16149853
+2010|2010|en|Summertime Sadness|Lana Del Rey|16149860
+2010|2010|en|Budapest|George Ezra|71220746
+2010|2010|en|Shotgun|George Ezra|472898512
+2010|2010|en|Stolen Dance|Milky Chance|1762958607
+2010|2010|en|Someone You Loved|Lewis Capaldi|582143242
+2010|2010|en|Señorita|Shawn Mendes et Camila Cabello|698905582
+2010|2010|en|Prayer in C|Lilly Wood & The Prick|7155162
+2010|2010|en|Lost on You|LP|3785938712
+2010|2010|en|Hey Brother|Avicii|70266758
+2010|2010|en|Cruel Summer|Taylor Swift|737967292
+2010|2010|en|I Wanna Be Yours|Arctic Monkeys|70322142
+rock|2010|en|Do I Wanna Know?|Arctic Monkeys|70322130
+rock|2010|en|Uprising|Muse|4195713
+rock|2010|en|Lonely Boy|The Black Keys|14932098
+electro|2010|en|Don't You Worry Child|Swedish House Mafia|60842359
+electro|2010|en|Summer|Calvin Harris|88936747
+electro|2010|en|This Is What You Came For|Calvin Harris et Rihanna|123883254
+electro|2010|en|Lean On|Major Lazer, DJ Snake et MØ|657813082
+electro|2010|en|Waves (Robin Schulz Remix)|Mr. Probz|1084861832
+electro|2010|en|Mr. Saxobeat|Alexandra Stan|1077700822
+electro|2010|en|Faded|Alan Walker|140295501
+electro|2010|en|Stereo Love|Edward Maya|15543069
+electro|2010|en|Nightcall|Kavinsky|62496771
+ete|2010|fr|Bella ciao|Naestro, GIMS, Vitaa, Dadju et Slimane|571858272
+rapus|2010|en|Love the Way You Lie|Eminem et Rihanna|1853418827
+rapus|2010|en|God's Plan|Drake|533609232
+rapus|2010|en|See You Again|Wiz Khalifa et Charlie Puth|95813354
+fr|2010|fr|L'assasymphonie|Florent Mothe (Mozart, l'opéra rock)|3664988
+fr|2010|fr|On ira|Zaz|65220769
+fr|2010|fr|Je m'en vais|Vianney|612486382
+fr|2010|fr|Pas là|Vianney|605642462
+fr|2010|fr|La Grenade|Clara Luciani|615570352
+fr|2010|fr|Sur ma route|Black M|76395840
+fr|2010|fr|Jour 1|Louane|3027762121
+fr|2010|fr|Si t'étais là|Louane|416171312
+fr|2010|fr|On était beau|Louane|416171292
+fr|2010|fr|La même|GIMS et Vianney|469896122
+fr|2010|fr|Tous les mêmes|Stromae|1910408597
+fr|2010|fr|Ta fête|Stromae|1667182842
+fr|2010|fr|Copines|Aya Nakamura|576851242
+fr|2010|fr|Pookie|Aya Nakamura|576851252
+fr|2010|fr|Carmen|Stromae|4039470451
+fr|2010|fr|Pour oublier|Kendji Girac|532968192
+fr|2010|fr|Color Gitano|Kendji Girac|98356862
+fr|2010|fr|Le coach|Soprano|581222452
+fr|2010|fr|La Seine|Vanessa Paradis et -M-|794969812
+fr|2010|fr|Tourner dans le vide|Indila|74427068
+rapfr|2010|fr|Wati by Night|Sexion d'Assaut|5639255
+rapfr|2010|fr|Ma direction|Sexion d'Assaut|71844509
+rapfr|2010|fr|Avant qu'elle parte|Sexion d'Assaut|16186932
+rapfr|2010|fr|Casquette à l'envers|Sexion d'Assaut|5639242
+rapfr|2010|fr|J'me tire|GIMS|72717406
+rapfr|2010|fr|Zombie|GIMS|72717423
+rapfr|2010|fr|En feu|Soprano|576857882
+rapfr|2010|fr|Fresh Prince|Soprano|576822232
+rapfr|2010|fr|À l'ammoniaque|PNL|783256972
+rapfr|2010|fr|Midi 20|Grand Corps Malade|142750164
+rapfr|2010|fr|Dans ma paranoïa|Jul|75867423
+rapfr|2010|fr|Ma jolie|Jul|378114151
+rapfr|2010|fr|On m'appelle l'ovni|Jul|137261720
+rapfr|2010|fr|Tchoin|Kaaris|135949706
+fr|2010|fr|Onde sensuelle|M|3129679
+fr|2010|fr|Elle me dit|Mika|60716248
+fr|2010|fr|Ego|Willy William|1532967882
+fr|2010|fr|Saint-Claude|Christine and the Queens|441137162
+fr|2010|fr|À nos souvenirs|Trois Cafés Gourmands|4184553182
+fr|2010|fr|Je vole|Louane|3260573441
+rapfr|2010|fr|Est-ce que tu m'aimes ?|GIMS|106095086
+fr|2010|fr|Le sens de la vie|Tal|62033176
+fr|2010|fr|On écrit sur les murs|Kids United|1114732052
+fr|2010|fr|La Loi de Murphy|Angèle|546875602
+fr|2010|fr|Ta marinière|Hoshi|591160032
+fr|2010|fr|L'amour en solitaire|Juliette Armanet|455225282
+fr|2010|fr|Tout donner|GIMS|130855276
+fr|2010|fr|Changer|GIMS|72717421
+fr|2010|fr|Brisé|GIMS|106095084
+fr|2010|fr|Je te pardonne|GIMS et Sia|106095110
+fr|2010|fr|Papa|Bigflo & Oli|422283352
+fr|2010|fr|Demain|Bigflo & Oli et Petit Biscuit|518482302
+fr|2010|fr|Clown|Soprano|576822222
+fr|2010|fr|Cosmo|Soprano|576822202
+fr|2010|fr|Roule|Soprano|576857922
+fr|2010|fr|Mon Everest|Soprano et Marina Kaye|576857872
+fr|2010|fr|Reine|Dadju|429974992
+fr|2010|fr|Jaloux|Dadju|562148732
+rapfr|2010|fr|Moulaga|Heuss l'Enfoiré et Jul|828076942
+rapfr|2010|fr|Khapta|Heuss l'Enfoiré|621314462
+rapfr|2010|fr|Désaccordé|Vald|4336138922
+rapfr|2010|fr|Mafiosa|Lartiste|450365092
+fr|2010|fr|Le chant des sirènes|Fréro Delavega|81263834
+fr|2010|fr|Mon petit pays|Fréro Delavega|81263840
+fr|2010|fr|Emmène-moi|Boulevard des Airs|136331260
+fr|2010|fr|Allez reste|Boulevard des Airs et Vianney|514925522
+fr|2010|fr|On dirait|Amir|123494360
+fr|2010|fr|J'ai cherché|Amir|123494358
+fr|2010|fr|Longtemps|Amir|581235412
+fr|2010|fr|Conmigo|Kendji Girac|98356888
+fr|2010|fr|Les yeux de la mama|Kendji Girac|136806228
+fr|2010|fr|Me quemo|Kendji Girac|136806222
+fr|2010|fr|Paris-Seychelles|Julien Doré|90530211
+fr|2010|fr|Le lac|Julien Doré|132479808
+fr|2010|fr|Coco Câline|Julien Doré|132479804
+fr|2010|fr|La fée|Zaz|17199786
+fr|2010|fr|Viens on s'aime|Slimane|445239222
+fr|2010|fr|Paname|Slimane|137202010
+fr|2010|fr|Avant toi|Vitaa et Slimane|1094348762
+fr|2010|fr|Ça va ça vient|Vitaa et Slimane|698843302
+fr|2010|fr|Tombé|M. Pokora|662914662
+fr|2010|fr|Les planètes|M. Pokora|642013302
+fr|2010|fr|Je ne sais pas|Joyce Jonathan|551785942
+fr|2010|fr|Ça ira|Joyce Jonathan|67973997
+fr|2010|fr|Flou|Angèle|546875672
+fr|2010|fr|Ta reine|Angèle|546875652
+fr|2010|fr|Oui ou non|Angèle|796825132
+fr|2010|fr|Amour plastique|Videoclub|698042932
+fr|2010|fr|Puis t'as dansé avec moi|Hoshi|2425542735
+fr|2010|fr|Toujours debout|Renaud|624631052
+fr|2010|fr|La vie est belle|Indochine|402757442
+fr|2010|fr|Un été français|Indochine|402757482
+fr|2010|fr|Quand c'est ?|Stromae|1616905192
+fr|2010|fr|Te quiero|Stromae|6297552
+fr|2010|fr|Bâtard|Stromae|4031966931
+fr|2010|fr|Elle m'a aimé|Kendji Girac|98356884
+fr|2010|fr|Cool|Kendji Girac|98356870
+fr|2010|fr|No|Louane|416171332
+fr|2010|fr|Nos secrets|Louane|3260573301
+fr|2010|fr|Midi sur novembre|Louane|555656212
+fr|2010|fr|La Thune|Angèle|546875562
+fr|2010|fr|Jalousie|Angèle|546875582
+fr|2010|fr|Perdus|Angèle|770261942
+fr|2010|fr|Un homme debout|Claudio Capéo|136216916
+fr|2010|fr|Riche|Claudio Capéo|136216940
+fr|2010|fr|Ta main|Claudio Capéo|552722262
+fr|2010|fr|États d'amour|Amir|397111802
+fr|2010|fr|5 minutes avec toi|Amir|581235452
+fr|2010|fr|Les gens|Christophe Maé|781460662
+fr|2010|fr|Tombé sous le charme|Christophe Maé|67535294
+fr|2010|fr|La poupée|Christophe Maé|67535296
+fr|2010|fr|Le diable ne s'habille plus en Prada|Soprano|576857892
+fr|2010|fr|Millionnaire|Soprano|576822352
+fr|2010|fr|Hiro|Soprano|354537121
+fr|2010|fr|Rien qu'une fois|Keen'V|126846197
+fr|2010|fr|J'aimerais trop|Keen'V|2491963771
+fr|2010|fr|Celui|Colonel Reyel|73075310
+fr|2010|fr|Aurélie|Colonel Reyel|14490160
+fr|2010|fr|Boum boum boum|Mika|112685314
+fr|2010|fr|S.O.S|Indila|74427070
+fr|2010|fr|Love Story|Indila|74427069
+fr|2010|fr|Le passé|Tal|79089484
+fr|2010|fr|À l'international|Tal|69249408
+fr|2010|fr|Et alors|Shy'm|27465061
+fr|2010|fr|On se fout de nous|Shy'm|62706300
+fr|2010|fr|Juste un instant|M. Pokora|16144079
+fr|2010|fr|À nos actes manqués|M. Pokora|16130829
+fr|2010|fr|Belinda|M. Pokora|1906452197
+fr|2010|fr|Cette année-là|M. Pokora|1906452167
+fr|2010|fr|Sur le fil|Jenifer|3015360561
+fr|2010|fr|Nous|Julien Doré|1533370612
+fr|2010|fr|Porto-Vecchio|Julien Doré|132479802
+fr|2010|fr|Kiss Me Forever|Julien Doré|8238162
+fr|2010|fr|La débâcle des sentiments|Stanislas|953248
+fr|2010|fr|Ton visage|Fréro Delavega|113989352
+fr|2010|fr|Dumbo|Vianney|612486392
+fr|2010|fr|Moi aimer toi|Vianney|612486412
+fr|2010|fr|Versus|Vitaa et Slimane|715881652
+fr|2010|fr|De l'or|Vitaa et Slimane|1094348652
+fr|2010|fr|XY|Vitaa et Slimane|1094348722
+fr|2010|fr|Game Over|Vitaa|72544835
+fr|2010|fr|On t'emmène|Trois Cafés Gourmands|4184378702
+fr|2010|fr|Alors alors|Bigflo & Oli|422283312
+fr|2010|fr|Bienvenue chez moi|Bigflo & Oli|714021842
+fr|2010|fr|Plus tard|Bigflo & Oli|714021812
+fr|2010|fr|Aujourd'hui|Bigflo & Oli|101326458
+fr|2010|fr|Nous aussi|Bigflo & Oli|101326464
+fr|2010|fr|Personne|Bigflo & Oli|422283322
+rapfr|2010|fr|Paradis|Orelsan|414838222
+rapfr|2010|fr|Défaite de famille|Orelsan|414838142
+rapfr|2010|fr|La pluie|Orelsan|414838212
+rapfr|2010|fr|Notes pour trop tard|Orelsan|414838232
+rapfr|2010|fr|Si seul|Orelsan|13789082
+rapfr|2010|fr|Mme Pavoshko|Black M|76395825
+rapfr|2010|fr|Je suis chez moi|Black M|128950996
+rapfr|2010|fr|Je garde le sourire|Black M|89860925
+rapfr|2010|fr|Frérot|Black M|134951450
+rapfr|2010|fr|Balader|Sexion d'Assaut|71844512
+rapfr|2010|fr|Qui t'a dit|Sexion d'Assaut|10308119
+fr|2010|fr|Bob Marley|Dadju|429975012
+fr|2010|fr|Compliqué|Dadju|700948842
+fr|2010|fr|Ma vie|Dadju|770906992
+fr|2010|fr|Comme si de rien n'était|Dadju|429975112
+fr|2010|fr|Loup garou|GIMS|475838942
+fr|2010|fr|Caméléon|GIMS|475838912
+fr|2010|fr|Le prix à payer|GIMS|671490272
+fr|2010|fr|Laissez passer|GIMS|106095096
+fr|2010|fr|Miami Vice|GIMS|668407072
+fr|2010|fr|Mi Gna|GIMS|475838972
+fr|2010|fr|Où je vais|Amel Bent|4945420
+fr|2010|fr|Éblouie par la nuit|Zaz|17199793
+fr|2010|fr|Soulman|Ben l'Oncle Soul|971896332
+fr|2010|fr|Non non non (écouter Barbara)|Camélia Jordana|5323837
+fr|2010|fr|Coups et blessures|BB Brunes|797455232
+fr|2010|fr|Adieu|Cœur de pirate|65760299
+fr|2010|fr|Place de la République|Cœur de pirate|65760305
+fr|2010|fr|Un jour au mauvais endroit|Calogero|78516612
+fr|2010|fr|Le portrait|Calogero|103381088
+fr|2010|fr|On fait comme si|Calogero|910993532
+fr|2010|fr|Fondamental|Calogero|429944922
+fr|2010|fr|Vieillir avec toi|Florent Pagny|1761569067
+fr|2010|fr|Si tu veux m'essayer|Florent Pagny|2391615625
+fr|2010|fr|Le Graal|Kyo|76108761
+rapfr|2010|fr|Dans ma ville, on traîne|Orelsan|414838202
+fr|2010|fr|Hit Sale|Therapie Taxi|426047942
+fr|2010|fr|Kid|Eddy de Pretto|457266442
+fr|2010|fr|Random|Eddy de Pretto|579916272
+rapfr|2010|fr|Trop beau|Lomepal|583177742
+rapfr|2010|fr|Yeux disent|Lomepal|431467462
+rapfr|2010|fr|1000°C|Lomepal|583177702
+rapfr|2010|fr|Malade|Roméo Elvis|634405112
+rapfr|2010|fr|On verra|Nekfeu|101764813
+rapfr|2010|fr|Égérie|Nekfeu|101764803
+rapfr|2010|fr|Ma dope|Nekfeu|101764817
+rapfr|2010|fr|Le monde ou rien|PNL|110805984
+rapfr|2010|fr|DA|PNL|132123602
+fr|2010|fr|Comportement|Aya Nakamura|357548311
+fr|2010|fr|Sucette|Aya Nakamura|576851292
+fr|2010|fr|La dot|Aya Nakamura|576851212
+rapfr|2010|fr|Chocolat|Lartiste|135203382
+rapfr|2010|fr|Bazardée|KeBlack|136127850
+rapfr|2010|fr|Validée|Booba|106733772
+rapfr|2010|fr|92i Veyron|Booba|114438276
+rapfr|2010|fr|Eurotrap|Vald|4335387392
+fr|2010|fr|La vie du bon côté|Keen'V|2491963841
+fr|2010|fr|Femme à la mer|Hoshi|591160052
+fr|2010|fr|Le temps est bon|Bon Entendeur|532589062
+fr|2010|fr|Au Port|Camille|355636881
+fr|2010|fr|À fleur de toi|Vitaa|1118206
+fr|2010|fr|Je me dis que toi aussi|Boulevard des Airs|514925472
+fr|2010|fr|Bruxelles|Boulevard des Airs|136331272
+fr|2010|fr|Ces petits riens|Stacey Kent|1084614192
+fr|2010|fr|Nue|Clara Luciani|615570462
+fr|2010|fr|La baie|Clara Luciani|776124972
+fr|2010|fr|Alexandre|Juliette Armanet|455225332
+fr|2010|fr|À la folie|Juliette Armanet|455225312
+fr|2010|fr|Tilted|Christine and the Queens|447093202
+fr|2010|fr|Tu vas me manquer|Maître Gims|106095108
+fr|2010|fr|Le même que moi|Gary Fico|8142056
+fr|2010|fr|1, 2, 3|Sofia Reyes|457086912
+fr|2010|fr|Pas besoin de toi|Joyce Jonathan|14339865
+fr|2010|fr|Être à la hauteur|Emmanuel Moire|747491442
+fr|2010|fr|Beau malheur|Emmanuel Moire|66342633
+fr|2010|fr|Adieu|Slimane|137202014
+2000|2000|en|Crazy in Love|Beyoncé et JAY-Z|609244
+2000|2000|en|Seven Nation Army|The White Stripes|1153182282
+2000|2000|en|Hips Don't Lie|Shakira et Wyclef Jean|3389132901
+2000|2000|en|Toxic|Britney Spears|15391618
+2000|2000|en|Umbrella|Rihanna|925106
+2000|2000|en|Poker Face|Lady Gaga|734508762
+2000|2000|en|Viva la Vida|Coldplay|3157972
+2000|2000|en|Clint Eastwood|Gorillaz|77528562
+2000|2000|en|In the End|Linkin Park|676183
+2000|2000|en|Hey Ya!|Outkast|628266
+2000|2000|en|I Gotta Feeling|Black Eyed Peas|7706035
+2000|2000|en|Rehab|Amy Winehouse|2176852
+2000|2000|en|Mr. Brightside|The Killers|71955234
+2000|2000|en|Hung Up|Madonna|679217
+2000|2000|en|Can't Get You Out of My Head|Kylie Minogue|3138703
+fr|2000|fr|J'ai demandé à la lune|Indochine|870090
+fr|2000|fr|Moi... Lolita|Alizée|506372122
+fr|2000|fr|Ma philosophie|Amel Bent|565420
+2000|2000|en|Crazy|Gnarls Barkley|2752209141
+2000|2000|en|Bring Me to Life|Evanescence|80274512
+2000|2000|en|Complicated|Avril Lavigne|15587465
+2000|2000|en|Whenever, Wherever|Shakira|15211178
+2000|2000|en|Take Me Out|Franz Ferdinand|4315684
+2000|2000|en|Sex on Fire|Kings of Leon|15531170
+2000|2000|en|Feel Good Inc.|Gorillaz|3129407
+2000|2000|en|Boulevard of Broken Dreams|Green Day|427638182
+2000|2000|en|SexyBack|Justin Timberlake|15489383
+2000|2000|en|Kids|MGMT|536485
+2000|2000|en|Single Ladies (Put a Ring on It)|Beyoncé|2485118
+2000|2000|en|Don't Stop the Music|Rihanna|925108
+2000|2000|en|Yeah!|Usher|13783449
+fr|2000|fr|Sous le vent|Garou et Céline Dion|871455
+fr|2000|fr|Toi + moi|Grégoire|14338038
+fr|2000|fr|Fous ta cagoule|Fatal Bazooka|3498720101
+fr|2000|fr|Respire|Mickey 3D|3092637
+fr|2000|fr|Ça m'énerve|Helmut Fritz|2862281
+rapfr|2000|fr|Confessions nocturnes|Diam's et Vitaa|3113145
+rapfr|2000|fr|La boulette|Diam's|3437034
+rapfr|2000|fr|Gravé dans la roche|Sniper|15044236
+rapfr|2000|fr|J'pète les plombs|Disiz|2423948
+2000|2000|en|Oops!... I Did It Again|Britney Spears|13142617
+2000|2000|en|Womanizer|Britney Spears|82199332
+2000|2000|en|Bad Romance|Lady Gaga|4601933
+2000|2000|en|Paparazzi|Lady Gaga|734508752
+2000|2000|en|Just Dance|Lady Gaga|734508732
+2000|2000|en|Halo|Beyoncé|2485108
+2000|2000|en|Clocks|Coldplay|3098841
+2000|2000|en|The Scientist|Coldplay|3098840
+2000|2000|en|Yellow|Coldplay|3128096
+2000|2000|en|Fix You|Coldplay|3106505
+2000|2000|en|Back to Black|Amy Winehouse|2176856
+2000|2000|en|Valerie|Amy Winehouse et Mark Ronson|7923756
+2000|2000|en|Numb|Linkin Park|14629005
+2000|2000|en|Where Is the Love?|The Black Eyed Peas|1697351967
+2000|2000|en|Pump It|The Black Eyed Peas|7375556
+2000|2000|en|Hot N Cold|Katy Perry|3160142
+2000|2000|en|I Kissed a Girl|Katy Perry|3169173
+2000|2000|en|So What|P!nk|15597825
+2000|2000|en|Murder on the Dancefloor|Sophie Ellis-Bextor|4181750
+2000|2000|en|All the Things She Said|t.A.T.u.|884756
+2000|2000|en|You're Beautiful|James Blunt|2659940
+2000|2000|en|This Love|Maroon 5|1165301
+2000|2000|en|Hey There Delilah|Plain White T's|921959412
+2000|2000|en|I'm Yours|Jason Mraz|2686140
+2000|2000|en|Chasing Cars|Snow Patrol|607028642
+2000|2000|en|Rock Your Body|Justin Timberlake|970410
+2000|2000|en|Cry Me a River|Justin Timberlake|969494
+2000|2000|en|Family Affair|Mary J. Blige|1161679
+2000|2000|en|Apologize|OneRepublic|646330632
+2000|2000|en|Bad Day|Daniel Powter|6685848
+2000|2000|en|Tik Tok|Kesha|15595929
+2000|2000|en|American Idiot|Green Day|773367
+2000|2000|en|Sk8er Boi|Avril Lavigne|15587466
+2000|2000|en|It's My Life|Bon Jovi|577487252
+2000|2000|en|Fallin'|Alicia Keys|959183
+2000|2000|en|Love Story|Taylor Swift|1332676982
+2000|2000|en|Axel F|Crazy Frog|387670601
+2000|2000|en|Teenage Dirtbag|Wheatus|870041
+ete|2000|fr|Les sardines|Patrick Sébastien|2445471485
+fr|2000|fr|Tatoue-moi|Mikelangelo Loconte (Mozart, l'opéra rock)|3664980
+fr|2000|fr|Les rois du monde|Damien Sargue (Roméo et Juliette)|5104476
+fr|2000|fr|Ma liberté de penser|Florent Pagny|983377
+fr|2000|fr|Je suis de celles|Bénabar|838081
+fr|2000|fr|Le dîner|Bénabar|583033
+fr|2000|fr|Manhattan-Kaboul|Renaud et Axelle Red|624630922
+fr|2000|fr|Seul|Garou|871452
+fr|2000|fr|Je fais de toi mon essentiel|Emmanuel Moire (Le Roi Soleil)|778351
+fr|2000|fr|Caravane|Raphaël|3129431
+fr|2000|fr|Aux arbres citoyens|Yannick Noah|365234
+fr|2000|fr|Me gustas tú|Manu Chao|71608366
+fr|2000|fr|Quelqu'un m'a dit|Carla Bruni|78749541
+fr|2000|fr|Dis-moi|BB Brunes|714554
+fr|2000|fr|Louxor j'adore|Katerine|2459887
+fr|2000|fr|Femme like U|K.Maro|2165492407
+fr|2000|fr|Parce qu'on vient de loin|Corneille|138782813
+fr|2000|fr|Ta douleur|Camille|355636791
+fr1|2000|fr|Marie|Johnny Hallyday|7371095
+rapfr|2000|fr|Jeune demoiselle|Diam's|3437122
+rapfr|2000|fr|À nos héros du quotidien|Soprano|770294422
+fr|2000|fr|Alter ego|Jean-Louis Aubert|3088341
+fr|2000|fr|Cassé|Nolwenn Leroy|1095798
+fr|2000|fr|Tout le bonheur du monde|Sinsemilia|1096654652
+fr|2000|fr|SOS d'un terrien en détresse|Grégory Lemarchal|1143619
+2000|2000|en|Relax, Take It Easy|Mika|2333803305
+2000|2000|en|Grace Kelly|Mika|646870592
+2000|2000|en|Rockstar|Nickelback|71828725
+2000|2000|en|How You Remind Me|Nickelback|71828723
+2000|2000|en|Hey, Soul Sister|Train|563683852
+2000|2000|en|Fireflies|Owl City|4188437
+2000|2000|en|Feel|Robbie Williams|3098217
+fr|2000|fr|Je serai (ta meilleure amie)|Lorie|2522298451
+fr|2000|fr|En apesanteur|Calogero|132629150
+fr|2000|fr|Si seulement je pouvais lui manquer|Calogero|132629132
+fr|2000|fr|Face à la mer|Calogero et Passi|132629130
+fr|2000|fr|Rue de la Paix|Zazie|65707467
+fr|2000|fr|Je suis un homme|Zazie|588278342
+fr|2000|fr|Elle, tu l'aimes|Hélène Ségara|907399
+fr|2000|fr|Toutes les femmes de ta vie|L5|2295226
+fr|2000|fr|Double je|Christophe Willem|551700
+fr|2000|fr|On s'attache|Christophe Maé|790933
+fr|2000|fr|Comme des enfants|Cœur de pirate|65802338
+fr|2000|fr|Jardin d'hiver|Henri Salvador|3129603
+fr|2000|fr|Dernière danse|Kyo|614693
+fr|2000|fr|Je cours|Kyo|613641
+fr|2000|fr|Le chemin|Kyo et Sita|443346742
+fr|2000|fr|Butterfly|Superbus|435845132
+fr|2000|fr|Lola|Superbus|3198384621
+fr|2000|fr|J'en rêve encore|Gérald De Palmas|71080023
+fr|2000|fr|Et c'est parti...|Nâdiya|605895
+fr|2000|fr|Amies-ennemies|Nâdiya|549153
+fr|2000|fr|C'est une belle journée|Mylène Farmer|1144396782
+fr|2000|fr|Jacques a dit|Christophe Willem|551679
+fr|2000|fr|C'est dit|Calogero|790202552
+fr|2000|fr|La liste|Rose|3114299
+fr|2000|fr|À la faveur de l'automne|Tété|614534
+fr|2000|fr|Désolé pour hier soir|Tryo|142796992
+fr|2000|fr|Gabriel|Najoua Belyzel|7176710
+fr|2000|fr|4 mots sur un piano|Patrick Fiori et Jean-Jacques Goldman|573736
+fr|2000|fr|Je ne vous oublie pas|Céline Dion|4037098441
+fr|2000|fr|Tout l'or des hommes|Céline Dion|830373452
+fr|2000|fr|Mourir demain|Natasha St-Pier et Pascal Obispo|615453
+fr|2000|fr|Tu trouveras|Natasha St-Pier|860085
+fr|2000|fr|J'en ai marre !|Alizée|506307262
+fr|2000|fr|Un monde parfait|Ilona Mitrecey|1906328537
+fr|2000|fr|Qui de nous deux|M|3130099
+fr|2000|fr|Parle-moi|Isabelle Boulay|130973072
+fr|2000|fr|Allô le monde|Pauline|3109640
+fr|2000|fr|C'est quand le bonheur ?|Cali|3092236
+fr|2000|fr|Juste une photo de toi|M. Pokora|6128517
+fr|2000|fr|Tous ensemble|Johnny Hallyday|1407993452
+soul|90|en|Superstition|Stevie Wonder|596034702
+soul|90|en|Respect|Aretha Franklin|904732
+soul|90|en|My Girl|The Temptations|538643262
+90|90|en|Smells Like Teen Spirit|Nirvana|13693497
+90|90|en|Wannabe|Spice Girls|3133738
+90|90|en|Wonderwall|Oasis|985745702
+90|90|en|...Baby One More Time|Britney Spears|540175
+90|90|en|I Want It That Way|Backstreet Boys|13141170
+soul|90|en|No Scrubs|TLC|1075781
+90|90|en|Zombie|The Cranberries|980117
+90|90|en|What Is Love|Haddaway|3786149242
+90|90|en|Barbie Girl|Aqua|1115044
+90|90|en|Rhythm Is a Dancer|SNAP!|3785942552
+90|90|en|Creep|Radiohead|138547415
+90|90|en|Believe|Cher|786717
+90|90|en|Losing My Religion|R.E.M.|136334560
+90|90|en|Freed from Desire|Gala|6907156
+rapus|90|en|Lose Yourself|Eminem|1109731
+electro|90|en|One More Time|Daft Punk|3135553
+electro|90|en|Around the World|Daft Punk|3129775
+electro|90|en|D.A.N.C.E.|Justice|10284909
+electro|90|en|Blue (Da Ba Dee)|Eiffel 65|89629797
+electro|90|en|Sandstorm|Darude|11390027
+fr|90|fr|Désenchantée|Mylène Farmer|2425807
+fr|90|fr|Allumer le feu|Johnny Hallyday|921379
+fr|90|fr|Foule sentimentale|Alain Souchon|3132726
+fr|90|fr|Pour que tu m'aimes encore|Céline Dion|13163980
+rapfr|90|fr|Je danse le mia|IAM|91045659
+rapfr|90|fr|Bouge de là|MC Solaar|1410517042
+rapfr|90|fr|Laisse pas traîner ton fils|Suprême NTM|870853
+rapfr|90|fr|La tribu de Dana|Manau|2150228
+90|90|en|Torn|Natalie Imbruglia|992131
+90|90|en|Everybody (Backstreet's Back)|Backstreet Boys|15608663
+90|90|en|Livin' la Vida Loca|Ricky Martin|13704591
+soul|90|en|Killing Me Softly With His Song|Fugees|15528008
+rapus|90|en|Gangsta's Paradise|Coolio|1584416372
+90|90|en|Bitter Sweet Symphony|The Verve|398570642
+90|90|en|Saturday Night|Whigfield|1768115937
+90|90|en|Be My Lover|La Bouche|4096754
+90|90|en|Coco Jamboo|Mr. President|3843390581
+90|90|en|Don't Speak|No Doubt|24246391
+90|90|en|Enjoy the Silence|Depeche Mode|68515055
+90|90|en|Vogue|Madonna|723903
+rapus|90|en|U Can't Touch This|MC Hammer|3136389
+electro|90|en|Music Sounds Better with You|Stardust|695110942
+electro|90|en|Lady (Hear Me Tonight)|Modjo|70179720
+electro|90|en|We Are Your Friends|Justice et Simian|2100102627
+electro|90|en|Satisfaction|Benny Benassi|82723672
+electro|90|en|Children|Robert Miles|13190016
+electro|90|en|Insomnia|Faithless|3588857991
+electro|90|en|Pump Up the Jam|Technotronic|2961498
+electro|90|en|Flat Beat|Mr. Oizo|3748159
+electro|90|en|Better Off Alone|Alice Deejay|1802291377
+electro|90|en|Animals|Martin Garrix|2102633427
+rock|90|en|Enter Sandman|Metallica|136408134
+rock|90|en|Back in Black|AC/DC|92720046
+rock|90|en|Paranoid|Black Sabbath|74062292
+rock|90|en|Should I Stay or Should I Go|The Clash|69962764
+rock|90|en|Born to Be Wild|Steppenwolf|540202122
+rock|90|en|Californication|Red Hot Chili Peppers|725274
+rock|90|en|Song 2|Blur|3102130
+rock|90|en|Fortunate Son|Creedence Clearwater Revival|96466138
+rock|90|en|Basket Case|Green Day|678044
+rock|90|en|Chop Suey!|System of a Down|15523781
+rock|90|en|Sultans of Swing|Dire Straits|85047166
+rock|90|en|Du hast|Rammstein|630595142
+rock|90|en|Killing in the Name|Rage Against the Machine|62082829
+rock|90|en|The Passenger|Iggy Pop|3121463
+rock|90|en|Sweet Child O' Mine|Guns N' Roses|518458172
+rock|90|en|London Calling|The Clash|69924599
+fr|90|fr|Tomber la chemise|Zebda|2277531
+fr|90|fr|Le jerk|Thierry Hazard|3786036262
+rapfr|90|fr|Petit frère|IAM|73956352
+rapfr|90|fr|Caroline|MC Solaar|1421656882
+rapfr|90|fr|La fièvre|Suprême NTM|1037928
+rapfr|90|fr|Tonton du bled|113|3217059461
+rapus|90|en|Still D.R.E.|Dr. Dre et Snoop Dogg|128743581
+rapus|90|en|California Love|2Pac et Dr. Dre|87960517
+rapus|90|en|Juicy|The Notorious B.I.G.|2793753
+rapus|90|en|In Da Club|50 Cent|145429536
+rapus|90|en|Rapper's Delight|The Sugarhill Gang|3783071992
+rapus|90|en|Empire State of Mind|JAY-Z et Alicia Keys|90533119
+rapus|90|en|Drop It Like It's Hot|Snoop Dogg et Pharrell Williams|1761305797
+soul|90|en|I Got You (I Feel Good)|James Brown|598055772
+soul|90|en|Ain't No Mountain High Enough|Marvin Gaye et Tammi Terrell|646327092
+soul|90|en|Let's Stay Together|Al Green|97095572
+soul|90|en|Ain't No Sunshine|Bill Withers|2312047
+soul|90|en|Proud Mary|Tina Turner|3142380
+soul|90|en|No One|Alicia Keys|2466262
+soul|90|en|Say My Name|Destiny's Child|580936
+soul|90|en|Celebration|Kool & The Gang|95873824
+soul|90|en|(Sittin' On) The Dock of the Bay|Otis Redding|495824392
+soul|90|en|We Are Family|Sister Sledge|846327
+folk|90|en|Jolene|Dolly Parton|114422238
+folk|90|en|Take Me Home, Country Roads|John Denver|82697686
+folk|90|en|Ring of Fire|Johnny Cash|856630
+folk|90|en|Blowin' in the Wind|Bob Dylan|68584634
+folk|90|en|The Sound of Silence|Simon & Garfunkel|15275788
+folk|90|en|Man! I Feel Like a Woman!|Shania Twain|537991732
+folk|90|en|Cotton Eye Joe|Rednex|674051382
+folk|90|en|Tri martolod|Alan Stivell|1125129
+folk|90|en|I'm Gonna Be (500 Miles)|The Proclaimers|3111030
+90|90|en|I Will Always Love You|Whitney Houston|7675403
+90|90|en|My Heart Will Go On|Céline Dion|14552280
+90|90|en|Black or White|Michael Jackson|15593566
+90|90|en|They Don't Care About Us|Michael Jackson|4603398
+90|90|en|No Limit|2 Unlimited|134706074
+90|90|en|Mr. Vain|Culture Beat|17347911
+90|90|en|All That She Wants|Ace of Base|94676692
+90|90|en|The Sign|Ace of Base|93851026
+90|90|en|What's Up?|4 Non Blondes|2184743
+90|90|en|The Show Must Go On|Queen|4092326741
+90|90|en|I'll Be There for You|The Rembrandts|769477
+90|90|en|Tubthumping|Chumbawamba|3154917
+90|90|en|Truly Madly Deeply|Savage Garden|15177682
+90|90|en|Iris|Goo Goo Dolls|4290138
+90|90|en|MMMBop|Hanson|88685889
+90|90|en|Ironic|Alanis Morissette|789250
+90|90|en|Come As You Are|Nirvana|1543592132
+90|90|en|Don't Look Back in Anger|Oasis|985722002
+90|90|en|Kiss from a Rose|Seal|730428
+90|90|en|Lemon Tree|Fool's Garden|3750996632
+90|90|en|Everybody Hurts|R.E.M.|121921372
+90|90|en|Scatman|Scatman John|99360002
+90|90|en|Virtual Insanity|Jamiroquai|1884719637
+90|90|en|Smooth|Santana et Rob Thomas|82241402
+90|90|en|Two Princes|Spin Doctors|831294
+90|90|en|Lovefool|The Cardigans|910474
+90|90|en|Genie in a Bottle|Christina Aguilera|15627386
+90|90|en|Fly Away|Lenny Kravitz|3129589
+90|90|en|The Rhythm of the Night|Corona|991892732
+90|90|en|Ray of Light|Madonna|778704
+rock|90|en|Thunderstruck|AC/DC|92720102
+rock|90|en|T.N.T.|AC/DC|92720006
+rock|90|en|Nothing Else Matters|Metallica|136408148
+rock|90|en|Wind of Change|Scorpions|927900
+rock|90|en|Still Loving You|Scorpions|14299463
+rock|90|en|Welcome to the Jungle|Guns N' Roses|518458092
+rock|90|en|Under the Bridge|Red Hot Chili Peppers|785176
+rock|90|en|Can't Stop|Red Hot Chili Peppers|725971
+rock|90|en|Otherside|Red Hot Chili Peppers|725261
+rock|90|en|I Love Rock 'n' Roll|Joan Jett|3795205892
+rock|90|en|Have You Ever Seen the Rain|Creedence Clearwater Revival|86391911
+rock|90|en|Bad Moon Rising|Creedence Clearwater Revival|593439072
+rock|90|en|Sweet Home Alabama|Lynyrd Skynyrd|24949681
+rock|90|en|Walk This Way|Aerosmith|2061077777
+rock|90|en|Money for Nothing|Dire Straits|84885581
+rock|90|en|I Was Made for Lovin' You|KISS|2267042
+rock|90|en|Starlight|Muse|3590185
+rock|90|en|Boys Don't Cry|The Cure|409670252
+rock|90|en|Friday I'm in Love|The Cure|409670382
+rock|90|en|A Forest|The Cure|14639134
+rock|90|en|Sunday Bloody Sunday|U2|1579265
+rock|90|en|Beautiful Day|U2|1574190
+rock|90|en|Whole Lotta Love|Led Zeppelin|78671026
+rock|90|en|Self Esteem|The Offspring|378299601
+rock|90|en|Pretty Fly (For a White Guy)|The Offspring|137233982
+rock|90|en|All the Small Things|blink-182|127354207
+rock|90|en|Every You Every Me|Placebo|1895560297
+electro|90|en|Harder, Better, Faster, Stronger|Daft Punk|3138878
+electro|90|en|Da Funk|Daft Punk|3129772
+electro|90|en|Love Is Gone|David Guetta|3107315
+electro|90|en|When Love Takes Over|David Guetta et Kelly Rowland|2531104141
+electro|90|en|Memories|David Guetta et Kid Cudi|5594020
+electro|90|en|Call on Me|Eric Prydz|144203048
+electro|90|en|World, Hold On|Bob Sinclar|2633773772
+electro|90|en|Love Generation|Bob Sinclar|2635211862
+electro|90|en|Firestarter|The Prodigy|62126191
+electro|90|en|The Rockafeller Skank|Fatboy Slim|15686770
+electro|90|en|Praise You|Fatboy Slim|15686777
+electro|90|en|Infinity|Guru Josh Project|2339020575
+electro|90|en|Oxygène, Pt. 4|Jean-Michel Jarre|3788146542
+electro|90|en|Popcorn|Hot Butter|108312306
+electro|90|en|Sexy Boy|Air|41296691
+electro|90|en|Tsunami|DVBBS|463375512
+electro|90|en|I Like to Move It|Reel 2 Real|3808592632
+soul|90|en|Signed, Sealed, Delivered|Stevie Wonder|788643242
+soul|90|en|Isn't She Lovely|Stevie Wonder|538709352
+soul|90|en|I Heard It Through the Grapevine|Marvin Gaye|132196486
+soul|90|en|Sexual Healing|Marvin Gaye|851867
+soul|90|en|Think|Aretha Franklin|904784
+soul|90|en|I Say a Little Prayer|Aretha Franklin|2133626
+soul|90|en|Georgia on My Mind|Ray Charles|3878892091
+soul|90|en|Lady Marmalade|Labelle|1079308
+soul|90|en|Boogie Wonderland|Earth, Wind & Fire|27533081
+soul|90|en|Let's Groove|Earth, Wind & Fire|27533911
+soul|90|en|Ladies' Night|Kool & The Gang|541624322
+soul|90|en|Papa Was a Rollin' Stone|The Temptations|538637072
+soul|90|en|Sex Machine|James Brown|44926141
+soul|90|en|It's a Man's Man's Man's World|James Brown|598055812
+soul|90|en|Lovely Day|Bill Withers|70016835
+soul|90|en|Survivor|Destiny's Child|5817089
+soul|90|en|I'm So Excited|The Pointer Sisters|346967941
+soul|90|en|Ain't Nobody|Chaka Khan|776220
+soul|90|en|Just the Two of Us|Grover Washington Jr. et Bill Withers|3821992
+ete|90|fr|Dur dur d'être bébé !|Jordy|3068705921
+rapus|90|en|Without Me|Eminem|916424
+rapus|90|en|The Real Slim Shady|Eminem|1109737
+rapus|90|en|Stan|Eminem et Dido|1109730
+rapus|90|en|Candy Shop|50 Cent|145429544
+rapus|90|en|The Next Episode|Dr. Dre et Snoop Dogg|128743595
+rapus|90|en|99 Problems|JAY-Z|7646476
+rapus|90|en|Hypnotize|The Notorious B.I.G.|3616651
+rapus|90|en|Jump Around|House of Pain|1584589772
+rapus|90|en|Insane in the Brain|Cypress Hill|1015862
+rapus|90|en|It's Tricky|RUN DMC|994699
+rapus|90|en|Low|Flo Rida|717358
+rapus|90|en|Gettin' Jiggy Wit It|Will Smith|626418
+rapus|90|en|Miami|Will Smith|626419
+rapus|90|en|Ms. Jackson|Outkast|963042
+rapus|90|en|Changes|2Pac|910693
+fr|90|fr|S'il suffisait d'aimer|Céline Dion|627441
+fr|90|fr|J'irai où tu iras|Céline Dion et Jean-Jacques Goldman|13163988
+fr|90|fr|On ne change pas|Céline Dion|627432
+fr|90|fr|Belle|Garou, Daniel Lavoie et Patrick Fiori|226758
+fr|90|fr|Le temps des cathédrales|Bruno Pelletier|226740
+fr|90|fr|Vivo per lei|Hélène Ségara et Andrea Bocelli|907382
+fr|90|fr|Savoir aimer|Florent Pagny|984192
+fr|90|fr|Chanter|Florent Pagny|984203
+fr|90|fr|La nuit je mens|Alain Bashung|921901
+fr|90|fr|Osez Joséphine|Alain Bashung|983903
+fr|90|fr|La corrida|Francis Cabrel|72066525
+fr|90|fr|Saga Africa|Yannick Noah|897928
+fr|90|fr|Je suis malade|Lara Fabian|80921568
+fr|90|fr|Je t'aime|Lara Fabian|80921604
+fr|90|fr|Lucie|Pascal Obispo|3471092231
+fr|90|fr|Bongo Bong|Manu Chao|71590747
+rapfr|90|fr|Demain c'est loin|IAM|73956365
+rapfr|90|fr|Nés sous la même étoile|IAM|73956350
+rapfr|90|fr|Ma Benz|Suprême NTM|870857
+rapfr|90|fr|Nouveau western|MC Solaar|1490805692
+rapfr|90|fr|Solaar pleure|MC Solaar|15003613
+rapfr|90|fr|Angela|Saïan Supa Crew|3135183
+rapfr|90|fr|Pour ceux|Mafia K'1 Fry|614058
+rapfr|90|fr|Simple et funky|Alliance Ethnik|3088069
+rapfr|90|fr|Belsunce Breakdown|Bouga|15642227
+fr|90|fr|Sensualité|Axelle Red|811201692
+folk|90|en|Hallelujah|Leonard Cohen|15218949
+folk|90|en|Suzanne|Leonard Cohen|830880
+folk|90|en|Mrs. Robinson|Simon & Garfunkel|624783
+folk|90|en|Hurt|Johnny Cash|128846783
+folk|90|en|Dans les prisons de Nantes|Tri Yann|102558452
+folk|90|en|La jument de Michao|Nolwenn Leroy|14396027
+fr|90|fr|Tombé pour elle|Pascal Obispo|3471272911
+fr|90|fr|Je dis aime|M|3129678
+fr|90|fr|J't'emmène au vent|Louise Attaque|983238
+fr|90|fr|Ton invitation|Louise Attaque|983242
+fr|90|fr|On ira|Jean-Jacques Goldman|581854
+fr|90|fr|À nos actes manqués|Fredericks Goldman Jones|730170052
+fr|90|fr|Le paradis blanc|Michel Berger|46307091
+90|90|en|Viva Forever|Spice Girls|3134163
+90|90|en|Say You'll Be There|Spice Girls|3133739
+90|90|en|As Long as You Love Me|Backstreet Boys|15608664
+90|90|en|Bye Bye Bye|*NSYNC|71183268
+90|90|en|Angels|Robbie Williams|3138729
+90|90|en|Because You Loved Me|Céline Dion|14552288
+90|90|en|You Get What You Give|New Radicals|2441438
+90|90|en|All Star|Smash Mouth|917717
+fr|90|fr|Tu m'oublieras|Larusso|3528163
+fr|90|fr|Partir un jour|2Be3|3099806
+fr|90|fr|Mangez-moi ! Mangez-moi !|Billy Ze Kick|2150058
+fr|90|fr|Zen|Zazie|1085731
+fr|90|fr|Une femme avec une femme|Mecano|3786029842
+fr|90|fr|Il me dit que je suis belle|Patricia Kaas|6736297
+fr|90|fr|À toutes les filles|Didier Barbelivien et Félix Gray|16943485
+fr|90|fr|Le pouvoir des fleurs|Laurent Voulzy|1082083
+fr|90|fr|Alors regarde|Patrick Bruel|600881
+fr|90|fr|Le lion est mort ce soir|Pow woW|2149986
+fr|90|fr|Je m'appelle Hélène|Hélène Rollès|6580426
+fr|90|fr|Pour l'amour d'un garçon|Hélène Rollès|16558913
+fr|90|fr|Né en 17 à Leidenstadt|Fredericks Goldman Jones|730170002
+rapfr|90|fr|Angela|Hatik|3713170282
+fr|90|fr|Sur la route|Gérald De Palmas|3435031
+fr|90|fr|J'envoie valser|Zazie|1085736
+fr|90|fr|Déjeuner en paix|Stephan Eicher|1137595
+fr|90|fr|L'autre Finistère|Les Innocents|355615171
+fr|90|fr|Un homme extraordinaire|Les Innocents|355615151
+fr|90|fr|L'hymne de nos campagnes|Tryo|142797438
+fr|90|fr|Machistador|M|66675153
+fr|90|fr|Il y a trop de gens qui t'aiment|Hélène Ségara|907396
+fr|90|fr|Dieu m'a donné la foi|Ophélie Winter|881109182
+fr|90|fr|Les poèmes de Michelle|Teri Moïse|886919242
+fr|90|fr|Chanter pour ceux qui sont loin de chez eux|Lââm|1495554532
+fr|90|fr|Voyage en Italie|Lilicub|831730952
+fr|90|fr|J'veux du soleil|Au p'tit bonheur|2329763
+fr|90|fr|Sur un prélude de Bach|Maurane|1089999
+fr|90|fr|L'instant X|Mylène Farmer|2162254
+fr|90|fr|XXL|Mylène Farmer|2162257
+fr|90|fr|Je t'aime mélancolie|Mylène Farmer|2425812
+fr|90|fr|Je sais pas|Céline Dion|13163983
+fr|90|fr|Un homme heureux|William Sheller|982917
+fr|90|fr|Passer ma route|Maxime Le Forestier|1085590
+fr|90|fr|Un jour viendra|Johnny Hallyday|922448
+fr|90|fr|Vivre pour le meilleur|Johnny Hallyday|922465
+fr|90|fr|Diego, libre dans sa tête|Johnny Hallyday|771039542
+rapfr|90|fr|Le bilan|Nèg'Marrons|895161
+rapfr|90|fr|That's My People|Suprême NTM|2189056
+rapfr|90|fr|L'empire du côté obscur|IAM|73956354
+rapfr|90|fr|Qui sème le vent récolte le tempo|MC Solaar|1421656762
+rapfr|90|fr|Mon papa à moi est un gangster|Stomy Bugsy|1041554
+80|80|en|Billie Jean|Michael Jackson|4603408
+80|80|en|Take On Me|a-ha|664107
+80|80|en|Sweet Dreams (Are Made of This)|Eurythmics|561836
+80|80|en|Girls Just Want to Have Fun|Cyndi Lauper|72194071
+80|80|en|Like a Virgin|Madonna|678336
+80|80|en|Africa|Toto|1079668
+80|80|en|The Final Countdown|Europe|858371
+80|80|en|Wake Me Up Before You Go-Go|Wham!|15194531
+80|80|en|Livin' on a Prayer|Bon Jovi|538660022
+80|80|en|I Wanna Dance with Somebody (Who Loves Me)|Whitney Houston|75981528
+80|80|en|Never Gonna Give You Up|Rick Astley|3786363472
+80|80|en|Don't You (Forget About Me)|Simple Minds|5079647
+80|80|en|Eye of the Tiger|Survivor|576431
+fr|80|fr|Les lacs du Connemara|Michel Sardou|882920
+fr|80|fr|L'aventurier|Indochine|1132150
+fr|80|fr|Un autre monde|Téléphone|3135726
+fr|80|fr|Envole-moi|Jean-Jacques Goldman|730187022
+fr|80|fr|Voyage voyage|Desireless|4298172
+fr|80|fr|Joe le taxi|Vanessa Paradis|2202840
+fr|80|fr|Les démons de minuit|Images|4108057
+fr|80|fr|Femme libérée|Cookie Dingler|3423597961
+fr|80|fr|Nuit de folie|Début de Soirée|14515358
+fr|80|fr|Ella, elle l'a|France Gall|46251471
+fr|80|fr|Marcia Baïla|Les Rita Mitsouko|355774881
+fr|80|fr|Mistral gagnant|Renaud|5151905
+80|80|en|Tainted Love|Soft Cell|7303288
+80|80|en|Karma Chameleon|Culture Club|3152791
+80|80|en|Let's Dance|David Bowie|565656032
+80|80|en|Every Breath You Take|The Police|2525864
+80|80|en|With or Without You|U2|347363311
+80|80|en|Another One Bites the Dust|Queen|4092324041
+80|80|en|You Spin Me Round (Like a Record)|Dead or Alive|7411014
+80|80|en|Careless Whisper|George Michael|14525086
+80|80|en|Running Up That Hill|Kate Bush|2173954687
+80|80|en|It's Raining Men|The Weather Girls|831211
+80|80|en|Purple Rain|Prince|374283061
+80|80|en|Jump|Van Halen|97098410
+80|80|en|Beat It|Michael Jackson|4763165
+80|80|en|Time After Time|Cyndi Lauper|72194073
+80|80|en|Forever Young|Alphaville|698274
+80|80|en|Just Can't Get Enough|Depeche Mode|68513610
+fr|80|fr|Partenaire particulier|Partenaire Particulier|2838140
+fr1|80|fr|La groupie du pianiste|Michel Berger|46280411
+fr|80|fr|Quand la musique est bonne|Jean-Jacques Goldman|7120489
+fr|80|fr|Résiste|France Gall|46307001
+fr|80|fr|Week-end à Rome|Étienne Daho|775737962
+fr|80|fr|Libertine|Mylène Farmer|3485962161
+fr|80|fr|Capitaine abandonné|Gold|3785977732
+fr|80|fr|Cœur de loup|Philippe Lafontaine|17426509
+fr|80|fr|Confidence pour confidence|Jean Schultheis|2762327
+fr|80|fr|New York avec toi|Téléphone|3256016
+80|80|en|Thriller|Michael Jackson|555639
+80|80|en|Smooth Criminal|Michael Jackson|4603400
+80|80|en|Radio Ga Ga|Queen|4092326601
+80|80|en|I Want to Break Free|Queen|4092335521
+80|80|en|Under Pressure|Queen et David Bowie|4091932171
+80|80|en|Like a Prayer|Madonna|664507
+80|80|en|La Isla Bonita|Madonna|678372
+80|80|en|Material Girl|Madonna|723861
+80|80|en|Last Night a D.J. Saved My Life|Indeep|62960815
+80|80|en|Enola Gay|Orchestral Manoeuvres in the Dark|3153778
+80|80|en|Big in Japan|Alphaville|698260
+80|80|en|Smalltown Boy|Bronski Beat|428735732
+80|80|en|Total Eclipse of the Heart|Bonnie Tyler|911445762
+80|80|en|Holding Out for a Hero|Bonnie Tyler|911317852
+80|80|en|The Best|Tina Turner|3142379
+80|80|en|What's Love Got to Do with It|Tina Turner|3120266
+80|80|en|I'm Still Standing|Elton John|1171163
+80|80|en|In the Air Tonight|Phil Collins|134036212
+80|80|en|Don't Worry, Be Happy|Bobby McFerrin|3127387
+80|80|en|Relax|Frankie Goes to Hollywood|479307582
+80|80|en|Walk Like an Egyptian|The Bangles|610231
+80|80|en|Don't Stop Believin'|Journey|625643
+80|80|en|The Power of Love|Huey Lewis & The News|3116046
+80|80|en|Fame|Irene Cara|647797132
+80|80|en|I Just Called to Say I Love You|Stevie Wonder|538709362
+80|80|en|Down Under|Men at Work|1030221
+80|80|en|Hello|Lionel Richie|918048
+80|80|en|All Night Long|Lionel Richie|906588
+80|80|en|Take My Breath Away|Berlin|7675055
+80|80|en|Never Let Me Down Again|Depeche Mode|68515052
+80|80|en|Personal Jesus|Depeche Mode|68513563
+80|80|en|Fade to Grey|Visage|2285082
+80|80|en|Maniac|Michael Sembello|540168502
+ete|80|fr|La danse des canards|J.J. Lionel|254954
+ete|80|fr|On va s'aimer|Gilbert Montagné|1142340
+ete|80|fr|Les Sunlights des tropiques|Gilbert Montagné|1142341
+fr|80|fr|L'amour à la plage|Niagara|984876
+fr|80|fr|Il jouait du piano debout|France Gall|46300831
+fr|80|fr|Évidemment|France Gall|61397215
+fr|80|fr|Je te donne|Jean-Jacques Goldman et Michael Jones|730166752
+fr|80|fr|Il suffira d'un signe|Jean-Jacques Goldman|596760
+fr|80|fr|Au bout de mes rêves|Jean-Jacques Goldman|7120484
+fr|80|fr|Cendrillon|Téléphone|3256397
+fr|80|fr|Ça (c'est vraiment toi)|Téléphone|111851366
+fr|80|fr|Trois nuits par semaine|Indochine|1132215
+fr|80|fr|3e sexe|Indochine|1077176
+fr|80|fr|Sans contrefaçon|Mylène Farmer|1989122397
+fr|80|fr|Pourvu qu'elles soient douces|Mylène Farmer|7313318
+fr|80|fr|Gaby oh Gaby|Alain Bashung|519997762
+fr|80|fr|Dès que le vent soufflera|Renaud|2518038
+fr|80|fr|Morgane de toi|Renaud|2518039
+fr|80|fr|L'encre de tes yeux|Francis Cabrel|72064755
+fr|80|fr|Né quelque part|Maxime Le Forestier|2270444
+fr|80|fr|Mon fils ma bataille|Daniel Balavoine|886320
+fr|80|fr|L'Aziza|Daniel Balavoine|886349
+fr|80|fr|Tous les cris les S.O.S.|Daniel Balavoine|886347
+fr|80|fr|Elle est d'ailleurs|Pierre Bachelet|1060044
+fr|80|fr|Les corons|Pierre Bachelet|100936224
+fr|80|fr|Ouragan|Stéphanie de Monaco|745829972
+fr|80|fr|Besoin de rien, envie de toi|Peter et Sloane|3923721831
+fr|80|fr|T'en va pas|Elsa|6915000
+fr|80|fr|Macumba|Jean-Pierre Mader|99095998
+fr|80|fr|Boule de flipper|Corynne Charby|3931647221
+fr|80|fr|Nuit magique|Catherine Lara|2297773
+fr1|80|fr|L'envie|Johnny Hallyday|2178582
+fr1|80|fr|Quelque chose de Tennessee|Johnny Hallyday|2461757
+fr1|80|fr|Je te promets|Johnny Hallyday|2308590
+fr1|80|fr|Être une femme|Michel Sardou|882931
+fr1|80|fr|Mourir sur scène|Dalida|1165849
+fr1|80|fr|Les Bêtises|Sabine Paturel|769250892
+fr1|80|fr|Si j'étais président|Gérard Lenorman|3418035441
+80|80|en|The Winner Takes It All|ABBA|884035
+fr1|80|fr|Femmes... je vous aime|Julien Clerc|68641704
+fr|80|fr|Chacun fait (c'qui lui plaît)|Chagrin d'amour|565581622
+fr|80|fr|Vertige de l'amour|Alain Bashung|2238913
+fr|80|fr|Amoureux solitaires|Lio|122545118
+fr|80|fr|Mise au point|Jakie Quartz|14763490
+fr|80|fr|Toute première fois|Jeanne Mas|3099813
+fr|80|fr|En rouge et noir|Jeanne Mas|3099820
+fr|80|fr|Eve lève-toi|Julie Pietri|3923714001
+fr|80|fr|Il est libre Max|Hervé Cristiani|6427339
+fr|80|fr|Sarbacane|Francis Cabrel|72066478
+fr|80|fr|C'est comme ça|Les Rita Mitsouko|355704321
+fr|80|fr|Andy|Les Rita Mitsouko|355704311
+fr|80|fr|Elle a les yeux revolver|Marc Lavoine|993913
+fr|80|fr|Encore un matin|Jean-Jacques Goldman|730187082
+fr|80|fr|Comme toi|Jean-Jacques Goldman|7120485
+fr|80|fr|Voilà c'est fini|Jean-Louis Aubert|3089507
+fr|80|fr|Quelques mots d'amour|Michel Berger|46280471
+fr|80|fr|Chanter pour ceux qui sont loin de chez eux|Michel Berger|46279231
+80|80|en|Eye in the Sky|The Alan Parsons Project|328213571
+80|80|en|Self Control|Laura Branigan|4288159
+80|80|en|Nothing's Gonna Stop Us Now|Starship|602137932
+80|80|en|Always on My Mind|Pet Shop Boys|15707218
+80|80|en|West End Girls|Pet Shop Boys|462775272
+80|80|en|It's a Sin|Pet Shop Boys|1912802487
+80|80|en|Gold|Spandau Ballet|3130318
+80|80|en|True|Spandau Ballet|3130319
+80|80|en|Notorious|Duran Duran|3130439
+80|80|en|The Wild Boys|Duran Duran|3130438
+80|80|en|Dancing in the Dark|Bruce Springsteen|15586246
+80|80|en|Born in the U.S.A.|Bruce Springsteen|15586213
+80|80|en|Summer of '69|Bryan Adams|88902741
+80|80|en|Need You Tonight|INXS|428612492
+80|80|en|Shout|Tears for Fears|88845907
+80|80|en|Everybody Wants to Rule the World|Tears for Fears|88845911
+80|80|en|Come On Eileen|Dexys Midnight Runners|4255658
+80|80|en|Our House|Madness|130399608
+80|80|en|One Step Beyond|Madness|3069857841
+80|80|en|Nikita|Elton John|1146286
+80|80|en|Englishman in New York|Sting|2525863
+80|80|en|Moonlight Shadow|Mike Oldfield|70093876
+80|80|en|Eternal Flame|The Bangles|608748
+80|80|en|Heaven Is a Place on Earth|Belinda Carlisle|24968371
+80|80|en|Cambodia|Kim Wilde|2896479041
+80|80|en|Kids in America|Kim Wilde|2891799832
+fr|80|fr|Couleur menthe à l'eau|Eddy Mitchell|984522962
+fr|80|fr|Cœur de rocker|Julien Clerc|136331680
+fr|80|fr|Pour le plaisir|Herbert Léonard|142785622
+fr|80|fr|Africa|Rose Laurens|99056370
+fr|80|fr|Le géant de papier|Jean-Jacques Lafon|3579675811
+fr|80|fr|C'est l'amour|Léopold Nord et Vous|2417379575
+fr|80|fr|Les brunes comptent pas pour des prunes|Lio|2417396
+fr|80|fr|Je marche seul|Jean-Jacques Goldman|730166832
+fr|80|fr|Elle a fait un bébé toute seule|Jean-Jacques Goldman|582170
+fr|80|fr|Là-bas|Jean-Jacques Goldman et Sirima|730169682
+fr|80|fr|Débranche|France Gall|61397209
+fr|80|fr|Babacar|France Gall|46251451
+fr|80|fr|Sauver l'amour|Daniel Balavoine|1157007172
+fr|80|fr|Vivre ou survivre|Daniel Balavoine|886324
+fr|80|fr|Je ne suis pas un héros|Daniel Balavoine|886322
+fr|80|fr|Antisocial|Trust|606908
+fr|80|fr|Canary Bay|Indochine|1132016
+fr|80|fr|Tes yeux noirs|Indochine|1048928
+fr|80|fr|Tombé pour la France|Étienne Daho|3456113
+fr|80|fr|Épaule Tattoo|Étienne Daho|803470572
+fr|80|fr|Les valses de Vienne|François Feldman|2112726
+fr|80|fr|Goodbye Marylou|Michel Polnareff|557337022
+fr|80|fr|Pull marine|Isabelle Adjani|2112894
+fr|80|fr|Toi mon toit|Elli Medeiros|2747833231
+fr|80|fr|Cargo|Axel Bauer|3145846901
+fr|80|fr|Étienne|Guesch Patti|2652972922
+fr|80|fr|J'aime regarder les filles|Patrick Coutin|1565615002
+fr|80|fr|Belle-Île-en-Mer, Marie-Galante|Laurent Voulzy|2170521
+fr|80|fr|Le soleil donne|Laurent Voulzy|2170523
+fr|80|fr|Place des grands hommes|Patrick Bruel|600886
+fr|80|fr|Casser la voix|Patrick Bruel|600876
+fr|80|fr|Mon mec à moi|Patricia Kaas|831730962
+fr|80|fr|Mademoiselle chante le blues|Patricia Kaas|2722075692
+fr|80|fr|Encore et encore|Francis Cabrel|72064788
+fr|80|fr|Chante|Les Forbans|3155637511
+fr|80|fr|Les divas du dancing|Philippe Cataldo|64535780
+fr|80|fr|Puisque tu pars|Jean-Jacques Goldman|582165
+fr|80|fr|Pas toi|Jean-Jacques Goldman|730166792
+fr|80|fr|Il changeait la vie|Jean-Jacques Goldman|582152
+fr|80|fr|La vie par procuration|Jean-Jacques Goldman|730166772
+fr|80|fr|La vie ne m'apprend rien|Daniel Balavoine|1157018152
+fr|80|fr|Nougayork|Claude Nougaro|74971698
+fr|80|fr|Lili voulait aller danser|Julien Clerc|136331684
+fr|80|fr|Musulmanes|Michel Sardou|2122907
+fr|80|fr|Si j'étais un homme|Diane Tell|15556979
+fr|80|fr|SOS Amor|Alain Bashung|2239037
+fr|80|fr|Tropique|Muriel Dacq|3226463851
+fr|80|fr|Désir, désir|Laurent Voulzy et Véronique Jannot|2170519
+fr|80|fr|Un enfant de toi|Phil Barney|2301725
+fr|80|fr|Kolé séré|Philippe Lavil et Jocelyne Béroard|1063710
+fr|80|fr|Il tape sur des bambous|Philippe Lavil|1132232
+fr|80|fr|Plus près des étoiles|Gold|90759887
+fr|80|fr|Ville de lumière|Gold|3785977722
+fr|80|fr|Corps à corps|Images|4108061
+fr|80|fr|Comme un avion sans ailes|Charlélie Couture|4708297
+fr|80|fr|Aimons-nous vivants|François Valéry|2635262
+fr|80|fr|Le coup de soleil|Richard Cocciante|3897156851
+fr|80|fr|Le jour s'est levé|Téléphone|114339092
+70|70|en|Bohemian Rhapsody|Queen|4091937401
+70|70|en|Dancing Queen|ABBA|884025
+70|70|en|Stayin' Alive|Bee Gees|139138743
+70|70|en|Hotel California|Eagles|426703682
+70|70|en|I Will Survive|Gloria Gaynor|1421635422
+70|70|en|September|Earth, Wind & Fire|487484142
+70|70|en|Y.M.C.A.|Village People|436646702
+70|70|en|Highway to Hell|AC/DC|92719900
+70|70|en|Smoke on the Water|Deep Purple|121716038
+70|70|en|Le Freak|Chic|72060062
+60|60|en|(I Can't Get No) Satisfaction|The Rolling Stones|7677778
+60|60|en|Hey Jude|The Beatles|116348632
+fr1|60|fr|Que je t'aime|Johnny Hallyday|14113667
+fr1|70|fr|Alexandrie Alexandra|Claude François|793796
+fr1|60|fr|Les Champs-Élysées|Joe Dassin|561685
+fr1|50|fr|La vie en rose|Édith Piaf|3129926
+fr1|50|fr|Ne me quitte pas|Jacques Brel|2296855
+fr1|60|fr|La bohème|Charles Aznavour|3413187
+60|60|en|These Boots Are Made for Walkin'|Nancy Sinatra|71323824
+60|60|en|Oh, Pretty Woman|Roy Orbison|78033230
+60|60|en|I Want You Back|The Jackson 5|4188287
+60|60|en|California Dreamin'|The Mamas & The Papas|2321278
+60|60|en|Paint It, Black|The Rolling Stones|7818900
+60|60|en|Stand by Me|Ben E. King|136710424
+60|60|en|Twist and Shout|The Beatles|116348340
+70|70|en|Don't Stop 'Til You Get Enough|Michael Jackson|15586296
+70|70|en|Go Your Own Way|Fleetwood Mac|63480990
+70|70|en|Rasputin|Boney M.|364962
+70|70|en|Daddy Cool|Boney M.|364951
+70|70|en|Hot Stuff|Donna Summer|4171085682
+70|70|en|Another Brick in the Wall, Pt. 2|Pink Floyd|116914094
+70|70|en|Heart of Glass|Blondie|3121608
+70|70|en|Gimme! Gimme! Gimme! (A Man After Midnight)|ABBA|884041
+70|70|en|Imagine|John Lennon|7193834
+70|70|en|Walk on the Wild Side|Lou Reed|97081744
+70|70|en|Born to Be Alive|Patrick Hernandez|4077573
+70|70|en|Psycho Killer|Talking Heads|747527
+ete|70|fr|L'été indien|Joe Dassin|561683
+fr1|70|fr|Cette année-là|Claude François|793753
+fr1|60|fr|Il est cinq heures, Paris s'éveille|Jacques Dutronc|540432
+fr1|70|fr|La maladie d'amour|Michel Sardou|1086370
+fr1|60|fr|Siffler sur la colline|Joe Dassin|561690
+fr1|70|fr|Le Sud|Nino Ferrer|70659551
+fr1|60|fr|Tous les garçons et les filles|Françoise Hardy|540002
+fr1|60|fr|Non, je ne regrette rien|Édith Piaf|3156614
+fr1|50|fr|La mer|Charles Trenet|3123626
+60|60|en|Fly Me to the Moon|Frank Sinatra|71483067
+60|60|en|Hit the Road Jack|Ray Charles|4194411372
+60|60|en|Can't Help Falling in Love|Elvis Presley|551383
+fr1|60|fr|Les copains d'abord|Georges Brassens|2420855
+fr1|70|fr|L'aigle noir|Barbara|125538466
+fr1|50|fr|Bambino|Dalida|1582022
+fr1|70|fr|Laissez-moi danser|Dalida|7314746
+fr1|60|fr|Et maintenant|Gilbert Bécaud|3474086
+fr1|50|fr|Le poinçonneur des Lilas|Serge Gainsbourg|111025542
+fr1|60|fr|La plus belle pour aller danser|Sylvie Vartan|2504262
+fr1|60|fr|L'école est finie|Sheila|795210
+fr1|60|fr|Poupée de cire, poupée de son|France Gall|639971642
+fr1|70|fr|Mille colombes|Mireille Mathieu|85795157
+fr1|70|fr|Avec le temps|Léo Ferré|2172214
+fr1|50|fr|Les feuilles mortes|Yves Montand|1323202
+fr1|70|fr|L'oiseau et l'enfant|Marie Myriam|3352713141
+fr1|60|fr|Comme d'habitude|Claude François|1090312
+fr1|60|fr|Emmenez-moi|Charles Aznavour|89572411
+fr1|50|fr|Hymne à l'amour|Édith Piaf|29190691
+fr1|50|fr|Y'a d'la joie|Charles Trenet|417196532
+fr1|70|fr|J'ai encore rêvé d'elle|Il était une fois|17099424
+fr1|60|fr|Aline|Christophe|3783107532
+fr1|60|fr|Capri c'est fini|Hervé Vilard|2150209
+fr1|60|fr|Santiano|Hugues Aufray|2235136
+fr|70|fr|Je l'aime à mourir|Francis Cabrel|72064735
+60|60|en|Yesterday|The Beatles|116348612
+60|60|en|Let It Be|The Beatles|116348656
+60|60|en|Here Comes the Sun|The Beatles|116348464
+60|60|en|Yellow Submarine|The Beatles|116348724
+60|60|en|Help!|The Beatles|116348610
+60|60|en|Good Vibrations|The Beach Boys|3091992
+60|60|en|Surfin' U.S.A.|The Beach Boys|3091966
+60|60|en|Unchained Melody|The Righteous Brothers|468253402
+60|60|en|My Way|Frank Sinatra|70835066
+60|60|en|Be My Baby|The Ronettes|12809317
+60|60|en|Suspicious Minds|Elvis Presley|1055776
+60|60|en|A Whiter Shade of Pale|Procol Harum|109300764
+60|60|en|Black Is Black|Los Bravos|2796144
+60|60|en|You Really Got Me|The Kinks|2319655705
+60|60|en|Sugar, Sugar|The Archies|1382508
+60|60|en|Light My Fire|The Doors|3614129
+60|60|fr|Je t'aime… moi non plus|Serge Gainsbourg et Jane Birkin|119874134
+70|70|en|We Will Rock You|Queen|4092312801
+70|70|en|Don't Stop Me Now|Queen|4092329741
+70|70|en|We Are the Champions|Queen|4092339021
+70|70|en|Mamma Mia|ABBA|884030
+70|70|en|Money, Money, Money|ABBA|884036
+70|70|en|Night Fever|Bee Gees|139138751
+70|70|en|Knockin' on Heaven's Door|Bob Dylan|75768727
+70|70|en|Your Song|Elton John|880181
+70|70|en|Rocket Man|Elton John|1144863
+70|70|en|Stairway to Heaven|Led Zeppelin|88003859
+70|70|en|Angie|The Rolling Stones|2124880
+70|70|en|Roxanne|The Police|2525877
+70|70|en|Sunny|Boney M.|364953
+70|70|en|Rivers of Babylon|Boney M.|968798
+70|70|en|In the Navy|Village People|1761597597
+70|70|en|Funkytown|Lipps Inc.|1241609712
+70|70|en|“Heroes”|David Bowie|461043312
+70|70|en|Space Oddity|David Bowie|107465566
+70|70|en|Because the Night|Patti Smith|13438425
+70|70|en|Baker Street|Gerry Rafferty|3169189
+fr|70|fr|Ça plane pour moi|Plastic Bertrand|12216125
+fr|70|fr|Hexagone|Renaud|2518026
+fr|70|fr|Laisse béton|Renaud|2518028
+fr|70|fr|Allô maman bobo|Alain Souchon|2246521
+fr|70|fr|J'ai dix ans|Alain Souchon|2242551
+fr|70|fr|Petite Marie|Francis Cabrel|551991
+fr|70|fr|Le chanteur|Daniel Balavoine|886301
+fr|70|fr|Les mots bleus|Christophe|3783163382
+fr1|60|fr|Le pénitencier|Johnny Hallyday|2329884
+fr1|70|fr|Gabrielle|Johnny Hallyday|2254111
+fr1|70|fr|Magnolias for Ever|Claude François|743754
+fr1|70|fr|Le lundi au soleil|Claude François|535660
+fr1|70|fr|Le téléphone pleure|Claude François|535698
+fr1|60|fr|Belles ! Belles ! Belles !|Claude François|1118096
+fr1|70|fr|Et si tu n'existais pas|Joe Dassin|561686
+fr1|70|fr|L'Amérique|Joe Dassin|561698
+fr1|70|fr|Salut les amoureux|Joe Dassin|561682
+fr1|70|fr|Je vais à Rio|Claude François|793837
+fr1|70|fr|En chantant|Michel Sardou|908789
+fr1|70|fr|Je vais t'aimer|Michel Sardou|774810272
+fr1|70|fr|La java de Broadway|Michel Sardou|2294374
+fr1|60|fr|Ces gens-là|Jacques Brel|1523343152
+fr1|50|fr|Quand on n'a que l'amour|Jacques Brel|931797
+fr1|50|fr|La valse à mille temps|Jacques Brel|70780721
+fr1|60|fr|For me formidable|Charles Aznavour|89572149
+fr1|60|fr|Hier encore|Charles Aznavour|89311277
+fr1|50|fr|Milord|Édith Piaf|3156607
+fr1|50|fr|Padam padam|Édith Piaf|3129934
+fr1|50|fr|La foule|Édith Piaf|3129949
+fr1|70|fr|Paroles paroles|Dalida et Alain Delon|1582058
+fr1|70|fr|Gigi l'amoroso|Dalida|1165859
+fr1|70|fr|Il venait d'avoir 18 ans|Dalida|1165845
+fr1|60|fr|Nathalie|Gilbert Bécaud|3105016
+fr1|60|fr|La montagne|Jean Ferrat|1820871617
+fr1|60|fr|Que serais-je sans toi|Jean Ferrat|1820871687
+fr1|50|fr|La mauvaise réputation|Georges Brassens|1087308
+fr1|50|fr|Le gorille|Georges Brassens|90649353
+fr1|50|fr|Chanson pour l'Auvergnat|Georges Brassens|4550574
+fr1|50|fr|Douce France|Charles Trenet|413669852
+fr1|70|fr|Je suis venu te dire que je m'en vais|Serge Gainsbourg|89077407
+fr1|60|fr|La javanaise|Serge Gainsbourg|508426542
+fr1|60|fr|Mirza|Nino Ferrer|2628773
+fr1|60|fr|Les cornichons|Nino Ferrer|2628774
+fr1|60|fr|Et moi, et moi, et moi|Jacques Dutronc|539703
+fr1|60|fr|J'aime les filles|Jacques Dutronc|540429
+fr1|60|fr|Les cactus|Jacques Dutronc|540428
+fr1|70|fr|San Francisco|Maxime Le Forestier|2439440
+fr1|70|fr|Les rois mages|Sheila|739619
+fr1|60|fr|Vous les copains|Sheila|5511399
+fr1|60|fr|Mon amie la rose|Françoise Hardy|7956107
+fr1|50|fr|Mexico|Luis Mariano|3105007
+fr1|70|fr|La ballade des gens heureux|Gérard Lenorman|513829202
+fr1|70|fr|Laisse-moi t'aimer|Mike Brant|936960382
+fr1|70|fr|Pour un flirt|Michel Delpech|2546103
+fr1|60|fr|Chez Laurette|Michel Delpech|2232685
+fr1|70|fr|Quand j'étais chanteur|Michel Delpech|1160498
+fr1|70|fr|Le Loir-et-Cher|Michel Delpech|3812307172
+fr1|70|fr|Oh les filles|Au Bonheur des Dames|2528533
+fr1|60|fr|Le téléfon|Nino Ferrer|2628776
+fr1|60|fr|Les marionnettes|Christophe|3786121322
+fr1|70|fr|Big Bisou|Carlos|705016622
+fr1|50|fr|Tirelipimpon|Carlos|3409757
+fr1|70|fr|Merci patron|Les Charlots|2280698
+fr1|70|fr|Mon vieux|Daniel Guichard|1126298
+fr1|70|fr|Le premier pas|Claude-Michel Schönberg|6015488
+fr1|70|fr|Made in Normandie|Stone et Charden|1882283597
+fr1|70|fr|L'avventura|Stone et Charden|1882283587
+fr1|70|fr|Une belle histoire|Michel Fugain|3786034662
+fr1|70|fr|Fais comme l'oiseau|Michel Fugain|3786033532
+fr1|70|fr|Attention mesdames et messieurs|Michel Fugain|3786033362
+fr1|70|fr|Chante|Michel Fugain|2307760985
+fr1|70|fr|Vanina|Dave|3923715151
+fr1|70|fr|La maison près de la fontaine|Nino Ferrer|509781482
+70|70|en|Waterloo|ABBA|76376889
+fr1|60|fr|Vesoul|Jacques Brel|2266776
+fr1|70|fr|Ma préférence|Julien Clerc|3105622
+fr1|70|fr|Ce n'est rien|Julien Clerc|3105615
+fr1|70|fr|Holidays|Michel Polnareff|1117109
+fr1|70|fr|On ira tous au paradis|Michel Polnareff|1117125
+fr1|70|fr|Lettre à France|Michel Polnareff|1117105
+fr1|60|fr|La poupée qui fait non|Michel Polnareff|1150885
+fr1|60|fr|Love Me, Please Love Me|Michel Polnareff|1150880
+fr1|60|fr|Göttingen|Barbara|125538468
+fr1|60|fr|Ma plus belle histoire d'amour|Barbara|61033399
+fr|70|fr|Banana Split|Lio|2417394
+fr|70|fr|Si maman si|France Gall|61424388
+60|60|en|I'm a Believer|The Monkees|764920
+60|60|en|Downtown|Petula Clark|3786026142
+60|60|en|Brown Eyed Girl|Van Morrison|71647249
+60|60|en|Bang Bang (My Baby Shot Me Down)|Nancy Sinatra|1110233612
+60|60|en|The House of the Rising Sun|The Animals|107659972
+60|60|en|Son of a Preacher Man|Dusty Springfield|4306166
+60|60|en|Sweet Caroline|Neil Diamond|145434430
+70|70|en|Kung Fu Fighting|Carl Douglas|3803084342
+70|70|en|Video Killed the Radio Star|The Buggles|4255660
+70|70|en|Ring My Bell|Anita Ward|404691712
+70|70|en|Bad Girls|Donna Summer|131742252
+70|70|en|I Feel Love|Donna Summer|1560033
+70|70|en|The Logical Song|Supertramp|2503274
+70|70|en|Dreamer|Supertramp|2503280
+70|70|en|More Than a Feeling|Boston|84340025
+ete|60|fr|Les jolies colonies de vacances|Pierre Perret|3487044821
+fr1|60|fr|Retiens la nuit|Johnny Hallyday|2178419
+fr1|60|fr|Noir c'est noir|Johnny Hallyday|922605
+fr1|60|fr|Adieu monsieur le professeur|Hugues Aufray|1125335
+fr1|60|fr|Bébé requin|France Gall|110873542
+fr1|60|fr|Laisse tomber les filles|France Gall|110873534
+fr1|60|fr|Les play-boys|Jacques Dutronc|540425
+fr1|60|fr|Biche ô ma biche|Frank Alamo|1008834232
+fr1|60|fr|Kilimandjaro|Pascal Danel|10561615
+fr1|70|fr|Toute la musique que j'aime|Johnny Hallyday|424782042
+fr1|70|fr|Chanson sur ma drôle de vie|Véronique Sanson|800613
+fr1|70|fr|Vancouver|Véronique Sanson|800659
+fr1|70|fr|La dernière séance|Eddy Mitchell|923186
+fr1|70|fr|Pas de boogie woogie|Eddy Mitchell|2269602
+fr1|70|fr|Manureva|Alain Chamfort|3567948341
+fr1|70|fr|Prendre un enfant|Yves Duteil|365936121
+fr1|70|fr|Rockollection|Laurent Voulzy|2170507
+fr1|70|fr|Le France|Michel Sardou|774810282
+fr1|70|fr|La bombe humaine|Téléphone|3256040
+fr1|70|fr|Quand t'es dans le désert|Jean-Patrick Capdevielle|3923719791
+fr1|70|fr|Dans les yeux d'Émilie|Joe Dassin|596537
+fr1|70|fr|Le mal aimé|Claude François|535691
+fr1|70|fr|Chanson populaire|Claude François|535680
+fr1|70|fr|Ma gueule|Johnny Hallyday|4246272
+fr1|70|fr|Requiem pour un fou|Johnny Hallyday|2254110
+fr1|70|fr|J'ai oublié de vivre|Johnny Hallyday|2232667
+fr1|70|fr|Oh ! J'cours tout seul|William Sheller|982897
+fr1|70|fr|Tu verras|Claude Nougaro|1101614
+fr1|70|fr|Mamy Blue|Nicoletta|1124793
+fr1|70|fr|Message personnel|Françoise Hardy|2534981481
+fr1|70|fr|Les passantes|Georges Brassens|2305243
+fr1|70|fr|Mon frère|Maxime Le Forestier|2439431
+fr1|70|fr|Le chasseur|Michel Delpech|2546110
+fr1|70|fr|Que Marianne était jolie|Michel Delpech|1572106
+fr1|70|fr|Amoureuse|Véronique Sanson|800576
+fr1|70|fr|Les bals populaires|Michel Sardou|774810502
+fr1|70|fr|J'habite en France|Michel Sardou|774810372
+fr1|70|fr|Voici les clés|Gérard Lenorman|1041861
+fr1|70|fr|Salma ya salama|Dalida|1582043
+fr1|70|fr|J'attendrai|Dalida|1165851
+fr1|70|fr|Le blues du businessman|Claude Dubois|789203032
+fr1|60|fr|Toulouse|Claude Nougaro|739415212
+fr1|60|fr|Armstrong|Claude Nougaro|1101590
+fr1|60|fr|Le bal des Laze|Michel Polnareff|1117111
+fr1|60|fr|Elle était si jolie|Alain Barrière|624149542
+fr1|60|fr|Il est mort le soleil|Nicoletta|2694099712
+fr1|60|fr|Le temps de l'amour|Françoise Hardy|540006
+fr1|60|fr|Comment te dire adieu|Françoise Hardy|4328867092
+fr1|60|fr|Je n'aurai pas le temps|Michel Fugain|1215889722
+fr1|60|fr|Si j'avais un marteau|Claude François|5702248
+fr1|60|fr|Wight Is Wight|Michel Delpech|3711783622
