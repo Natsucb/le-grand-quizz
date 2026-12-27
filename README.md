@@ -1,6 +1,6 @@
 # Le grand Quizz
 
-Un jeu télé à la maison : avec ou sans maître du jeu, des équipes, 47 épreuves, un buzzer sur chaque téléphone, un jingle par épreuve.
+Un jeu télé à la maison : avec ou sans maître du jeu, des équipes, 48 épreuves, un buzzer sur chaque téléphone, un jingle par épreuve.
 On joue tous dans la même pièce ; le site sert de support.
 
 **Jouer : https://natsucb.github.io/le-grand-quizz/**
@@ -48,6 +48,7 @@ Les équipes choisissent elles-mêmes leurs thèmes. « Pause » est sur chaque 
 - **À vous de chanter** : dans Chantez la suite, une équipe choisit sa chanson parmi cinq. La TV passe l'extrait avec ses paroles, puis coupe la musique : l'équipe a 30 secondes pour chanter la ligne suivante, affichée avec un tiret par lettre. Tous les mots : 3 points, quelle que soit la chanson. Personne ne peut reprendre la main. Il faut une TV.
 - **Chacun son tour** : une question par équipe, à voix haute. Dans certaines épreuves, les autres peuvent reprendre au buzzer en cas d'erreur.
 - **La Rafale** : après chaque passage, la TV montre toutes les questions avec leurs réponses, les ratées d'abord, page par page. La même liste s'affiche chez le maître du jeu.
+- **Le Duel** : deux équipes envoient chacune un joueur, et une roulette tire l'épreuve au sort (blind test, emojis, image floue, anagramme…). Trois manches au maximum : le premier qui en gagne deux rapporte 4 points, une égalité 2 points chacun. Toutes les équipes passent autant de fois. Avec un nombre impair d'équipes, chacune joue deux duels.
 - **Au buzzer** : blind tests, répliques, emojis, etc.
 - **Un point sur la carte** : dans Où est-ce ?, chaque équipe place un lieu sur la carte de son téléphone. La plus proche gagne.
 - **Réponse écrite** (facultatif) : Au Pif, Petit Bac, et l'offre secrète de Qui dit mieux ? sont les seules épreuves où l'on écrit sur le téléphone.
@@ -141,7 +142,7 @@ Pour essayer seul, `demo.html` réunit le maître du jeu, la TV et deux téléph
 Avant chaque mise en ligne : `python3 tools/version.py`, pour que les navigateurs ne mélangent pas anciens et nouveaux fichiers.
 Pour essayer en local : `python3 -m http.server` dans ce dossier.
 Pour refabriquer les lettres en relief, si les polices changent : `python3 tools/lettres.py` (fonttools et brotli).
-Pour refabriquer les sons : `python3 tools/sons.py` pour les musiques d'ambiance, les réponses et les bruitages, `python3 tools/jingles.py` pour les 42 jingles, `python3 tools/buzzers.py` pour les 78 buzzers (numpy, mido, fluidsynth et ffmpeg ; les banques et les prises de son à fournir sont citées dans `sounds/CREDITS.md`).
+Pour refabriquer les sons : `python3 tools/sons.py` pour les musiques d'ambiance, les réponses et les bruitages, `python3 tools/jingles.py` pour les jingles des épreuves, `python3 tools/buzzers.py` pour les 78 buzzers (numpy, mido, fluidsynth et ffmpeg ; les banques et les prises de son à fournir sont citées dans `sounds/CREDITS.md`).
 Pour resculpter une mascotte ou un accessoire : `python3 tools/mascottes.py chat` ou `python3 tools/accessoires.py casquette` (numpy, scipy, scikit-image et fast-simplification), puis `node tools/rendus.mjs ma chat casquette` pour ses photos. Les sculptures sont dans `modeles/`, la liste des mascottes, de leurs couleurs et des accessoires dans `js/mascottes.js`.
 Pour redessiner les cartes d'« Où est-ce ? » (`img/cartes`) : `node tools/cartes.mjs <dossier>` (contours Natural Earth, domaine public ; les lieux et leurs coordonnées sont dans `data/lieux.js`).
 

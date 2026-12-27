@@ -5,7 +5,7 @@ import { EPREUVES, figer, repartir } from './epreuves.js';
 import { egal, memeMusique } from './accepter.js';
 import { PAR_PAGE, pl, deEq, liste } from './ui.js';
 
-const M = { oral: EPREUVES.qcm.m, buzzer: EPREUVES.buzz.m, saisie: EPREUVES.nombre.m, globe: EPREUVES.lieu.m, themes: EPREUVES.carte.m, grille: EPREUVES.grille.m, echelle: EPREUVES.echelle.m, nioui: EPREUVES.nioui.m, cartes: EPREUVES.mime.m, rafale: EPREUVES.rafale.m, encheres: EPREUVES.encheres.m, marathon: EPREUVES.marathon.m, chant: EPREUVES.paroles.m };
+const M = { oral: EPREUVES.qcm.m, buzzer: EPREUVES.buzz.m, saisie: EPREUVES.nombre.m, globe: EPREUVES.lieu.m, themes: EPREUVES.carte.m, grille: EPREUVES.grille.m, echelle: EPREUVES.echelle.m, nioui: EPREUVES.nioui.m, cartes: EPREUVES.mime.m, rafale: EPREUVES.rafale.m, encheres: EPREUVES.encheres.m, marathon: EPREUVES.marathon.m, chant: EPREUVES.paroles.m, face: EPREUVES.face.m };
 /** Le Petit Bac demande quelqu'un pour vérifier les copies : il reste réservé aux parties avec un maître du jeu. */
 export const jouable = k => k !== 'bac';
 const VIVE_VOIX = ['buzz', 'commun', 'phrase', 'depart']; // au buzzer, mais à voix haute : un seul essai, puisque le jury voit la réponse
@@ -20,7 +20,7 @@ export function creerPilote(c) {
   const nom = i => H.team(i)?.n || '', moteur = R => EPREUVES[R.k].m, mj = R => moteur(R).mj(R, H);
   const chef = () => c.G().eq.find(e => c.enLigne(e));
   /** Le numéro de la situation : une réponse envoyée pour une autre situation ne compte pas. */
-  const no = R => [R.k, R.i, R.etape, R.rem || 0, R.nb, R.c, R.v?.length, R.hors?.length, R.main || '', R.aide || '', R.faits?.length].join('.');
+  const no = R => [R.k, R.face ? `${R.face.n}-${R.face.prets.length}` : '', R.i, R.etape, R.rem || 0, R.nb, R.c, R.v?.length, R.hors?.length, R.main || '', R.aide || '', R.faits?.length].join('.');
   /** L'équipe qui juge : la suivante dans l'ordre, si son téléphone répond. */
   function jury(eq) {
     const l = H.eq(), i = l.findIndex(e => e.id === eq), tour = [...l.slice(i + 1), ...l.slice(0, i)], R = c.G().R;
@@ -34,7 +34,9 @@ export function creerPilote(c) {
     const m = moteur(R); if (m === M.themes || m === M.marathon) return agir('note', ok ? '1' : '0'); if (m === M.rafale) return agir(ok ? 'trouve' : 'passe', '');
     if (ok) return agir('juste', String(valeur(R, 'juste')));
     const qui = R.main, aVoix = VIVE_VOIX.includes(R.k), seul = aVoix || m === M.grille || m === M.echelle || R.k === 'cash' && R.aide === 'cash';
-    agir('faux', ''); if (!seul) return;
+    const partie = R.face && R.duel.includes(jury(qui)), autre = R.face && R.duel.find(i => i !== qui), libre = autre && !R.hors.includes(autre);
+    agir('faux', ''); if (!seul || R.face && !partie) return; // au duel, le jury ne joue pas : l'adversaire peut encore répondre
+    if (partie && libre) { return agir('offrir', autre); } // à deux équipes, l'adversaire a vu la réponse : l'erreur lui donne la manche
     if (aVoix && !R.duel) H.eq().filter(e => e.id !== qui).forEach(e => H.gagne(e.id, 1, 'Profite de l’erreur'));
     if (R.etape === 'ouvert') agir('reveler', ''); // le jury connaît la réponse : personne ne peut reprendre la question
   }
@@ -56,6 +58,7 @@ export function creerPilote(c) {
     const cherche = eq => ({ eq, tape: 1, in: { k: 'cherche', b: LIBRES.includes(R.k) ? '' : R.k }, dit: 'Votre réponse', fait: v => ecrit(R, v) });
     const juger = (eq, plus = {}) => { const o = mj(R); return { eq: jury(eq), juge: eq, in: { k: 'juge', pour: nom(eq), lire: o.lire || '', rep: texte(o.sec), note: o.note || '', btns: [['0', 'Faux', 'no'], ['1', 'Juste', 'ok']], ...plus }, fait: v => verdict(R, v === '1') }; };
     const proposer = eq => { const l = sc().ch, deja = R.rates?.i === R.i ? R.rates.l : [], l2 = l.map((x, i) => [x, i]).filter(([x]) => !deja.includes(x)); return choix(eq, l2.map(x => x[0]), i => { const x = l2[i][0]; R.pris = { i: R.i, l: x }; const bon = x === (m === M.oral ? M.oral.q(R).ch[M.oral.q(R).bon] : R.items[R.i].rep); if (!bon) R.rates = { i: R.i, l: [...deja, x] }; verdict(R, bon); }, 'Votre réponse', { rangs: l2.map(x => x[1]), dev: t === 'question' ? R.dev?.l : null }); };
+    if (m === M.face) return t !== 'duo' ? [] : R.duel.filter(i => !R.face.prets.includes(i)).map(i => ({ eq: i, in: { k: 'go', l: 'Notre champion est prêt' }, fait: () => agir('pret', i) }));
     if (m === M.oral) {
       if (t === 'mise') return [choix(tour, [1, 2, 3, 4, 5].map(n => pl(n, 'point')), i => agir('mise', String(i + 1)), 'Combien misez-vous ?')];
       if (t === 'aide') return [choix(tour, AIDES.map(a => a[1]), i => agir('aide', AIDES[i][0]), 'Cash, carré ou duo ?')];
@@ -98,6 +101,7 @@ export function creerPilote(c) {
     if (t === 'reveal' || t === 'fin') { const o = mj(R), n = m === M.chant ? R.x.ly.fin - R.x.ly.cut + 5 : m === M.rafale ? 4.5 + 9.5 * Math.min(4, Math.ceil((R.c + 1) / PAR_PAGE)) : Math.min(18, (m === M.themes || m === M.marathon || m === M.globe ? 9 : 5.5) + lu(texte(o.sec) + (o.anec || ''))); return [n, false, () => agir('suivant', ''), 1]; }
     const juge = (s) => tard ? [10, true, () => verdict(R, false)] : [s, true, () => { R.tard = no(R); H.sfx('temps'); }]; // le temps est fini : le jury a encore dix secondes pour trancher
     const musique = (fort, apres, f) => { const n = no(R); if (!R.son && joue !== n) return [1.2, false, () => { joue = n; agir('jouer', ''); }]; return [R.son ? fort : apres, true, f]; };
+    if (m === M.face) return t === 'duo' ? [25, true, () => agir('tirer', '')] : [7.5, false, () => agir('lancer', ''), 1];
     if (m === M.oral) {
       if (t === 'mise') return [20, true, () => agir('mise', '1')]; if (t === 'aide') return [30, true, () => agir('aide', 'carre')]; if (t === 'ouvert') return null;
       if (t === 'question' && R.k === 'cash' && R.aide === 'cash') return juge(25);
@@ -174,7 +178,7 @@ export function creerPilote(c) {
     if (v.par?.k === 'mj') v.par = { k: 'lire' }; if (v.par?.k === 'eq' && (doigt || moteur(R) === M.grille && R.etape === 'theme') && !R.att) v.par = { k: 'tape', id: doigt?.eq || R.items[R.i] };
     if (tv) { if (v.par?.k === 'eq' && v.sc.jury) v.par = { ...v.par, j: v.sc.jury + '.' }; return; } const s = v.sc;
     if (d) { s.in = { ...d.in, n: no(R) }; if (d.dit) s.dit = d.dit; else if (d.in.k === 'juge') { delete s.dit; delete s.lab; delete s.big; delete s.info; } }
-    else if (s.in?.k === 'attente') { const fini = ['reveal', 'fin'].includes(R.etape); s.in = { k: 'attente', t: fini || !prin && s.in.t ? s.in.t : e && oral?.juge === e.id ? `Répondez à voix haute, ${verbe(nom(oral.eq), 'juge', 'jugent')}` : e && s.tour === e.id ? '' : 'Tout se passe sur la télé' }; if (fini && !['gribouille'].includes(R.k)) { if (/^Écoutez/.test(s.dit || '') || R.etape === 'fin') s.dit = s.res?.length ? '' : 'La réponse est sur la télé'; if (!s.dit && !s.res?.length) s.dit = 'La réponse est sur la télé'; } }
+    else if (s.in?.k === 'attente') { const fini = ['reveal', 'fin'].includes(R.etape); s.in = { k: 'attente', t: fini || !prin && s.in.t ? s.in.t : e && oral?.juge === e.id ? `Répondez à voix haute, ${verbe(nom(oral.eq), 'juge', 'jugent')}` : e && s.tour === e.id ? '' : 'Tout se passe sur la télé' }; if (fini && !['gribouille'].includes(R.k)) { if (/^Écoutez/.test(s.dit || '') || R.etape === 'fin' && !R.face) s.dit = s.res?.length ? '' : 'La réponse est sur la télé'; if (!s.dit && !s.res?.length) s.dit = R.face?.qui ? R.face.qui === e?.id ? 'Manche gagnée !' : `Manche pour ${nom(R.face.qui)}` : 'La réponse est sur la télé'; } }
   }
   const doigtTele = l => l.some(x => x.tape); // « Au tour de… » est déjà écrit en haut
   /** La télé montre tout : la question, les propositions, puis la réponse et l'anecdote. */
@@ -192,7 +196,7 @@ export function creerPilote(c) {
     if (m === M.rafale && R.etape === 'jeu' && R.c) t.prec = [R.qs[R.c - 1].r, R.faits?.[R.c - 1]];
     if (oral) { t.jury = `${R.tard === no(R) ? 'Temps écoulé : ' : ''}${verbe(nom(oral.eq), oral.in.btns[0]?.[0] === 'perdu' ? 'pose les questions' : 'juge', oral.in.btns[0]?.[0] === 'perdu' ? 'posent les questions' : 'jugent')}`; }
     if (R.etape === 'main' && l[0]?.in.k === 'cherche') t.jury = 'sur le téléphone';
-    if (fini) { if (o.anec && !s.recap && m !== M.rafale) t.anec = o.anec; if (R.dit?.v && !R.res.some(r => r.p > 0) && m === M.buzzer) t.note = `Leur réponse : ${R.dit.v}`; }
+    if (fini) { if (o.anec && !s.recap && m !== M.rafale) t.anec = o.anec; if (R.dit?.v && !R.face?.qui && !R.res.some(r => r.p > 0) && m === M.buzzer) t.note = `Leur réponse : ${R.dit.v}`; }
     if (/^Au tour /.test(t.lab || '') && doigtTele(l)) delete t.lab; if (!t.lab) delete t.th; return t;
   }
   return { suivre, battre, tient: () => !!P.f, recu, vue, tele, pause, abreger };
@@ -204,6 +208,7 @@ export const REGLES = Object.fromEntries(Object.entries({
   qcm: ['Chaque équipe a ses propres questions, avec quatre réponses possibles.', 'Décidez ensemble, puis touchez votre réponse sur le téléphone. Elle rapporte 2 points.', T],
   buzz: ['Une question s’affiche pour tout le monde. Buzzez dès que vous savez.', V, UN],
   echelle: ['Choisissez un thème sur votre téléphone, puis un niveau de 1 à 10. Le niveau rapporte autant de points.', V, 'Si vous vous trompez, vous ne perdez rien.'],
+  face: ['Deux équipes s’affrontent, et chacune envoie une seule personne. La roulette choisit l’épreuve.', 'Le premier qui buzze répond, sur son téléphone ou à voix haute. S’il se trompe, son adversaire peut répondre.', 'Trois manches au maximum. Le premier qui en gagne deux rapporte 4 points à son équipe. À égalité, 2 points chacune.'],
   duel: ['Trois cases, et des noms qui défilent. Buzzez dès que vous savez dans quelle case va le nom.', 'Touchez ensuite la bonne case sur votre téléphone. Chaque bonne réponse rapporte 1 point.', 'Après deux erreurs, la réponse s’affiche.'],
   vf: ['Une affirmation étonnante s’affiche pour votre équipe.', 'Touchez Vrai ou Faux sur votre téléphone. Une bonne réponse rapporte 2 points, une erreur ne coûte rien.'],
   btm: ['Un extrait passe sur la télé. Buzzez dès que vous le reconnaissez.', 'Écrivez le titre ou l’artiste, et touchez la bonne suggestion. La chanson exacte rapporte 3 points, l’artiste seul 1 point.', 'Si vous vous trompez, la musique reprend pour les autres.'],

@@ -77,3 +77,6 @@
 .d3 .mural:has(.kar) .etiq{display:none}.d3 .mural:has(.kar)>*+*{margin-top:2.6cqh}.d3 .mural.tv-scene:has(.kar.stop){padding-top:7cqh}.d3 .mural .kar{gap:3.4cqh}.d3 .mural .kar.on{min-height:0}
 .d3 .mural .kar>.passe,.d3 .mural .kar>.suit{font-size:min(7.6cqh,calc(200cqw/var(--n)));max-width:92cqw}.d3 .mural .kar>.ici{font-size:min(19cqh,calc(250cqw/var(--n)));max-width:94cqw}
 .d3 .mural .trou{font-size:min(16cqh,calc(178cqw/var(--n)));max-width:92cqw;border-radius:3cqh;gap:.26em .56em;padding:.24em .6em .62em}.d3 .mural .kar.on .trou{font-size:min(7.6cqh,calc(120cqw/var(--n)))}.d3 .mural.rev:has(.kar) .trou{font-size:min(14cqh,calc(170cqw/var(--n)))}.d3 .mural.rev:has(.kar) .passe{font-size:6.4cqh}.d3 .mural:has(.kar) .info{font-size:6.6cqh}
+/* Le Duel : tout tient dans l'écran du plateau */
+.d3 .mural .duel-tv{--m:37cqh;gap:4cqw;width:84cqw;margin:0}.d3 .mural .champion b{font-size:6.4cqh}.d3 .mural .vs{font-size:17cqh}.d3 .mural:has(.duel-tv) .dit{font-size:9.4cqh}.d3 .mural .fente{font-size:10.5cqh}.d3 .mural .roulette p{font-size:4.8cqh}.d3 .mural .champion .manches{font-size:5cqh}.d3 .mural.rev .duel-tv{--m:24cqh}
+.d3 .mural.rev .t-duel{font-size:5cqh;min-width:32cqw}

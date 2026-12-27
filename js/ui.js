@@ -47,7 +47,7 @@ export function scene(s, role, eq) {
   if (s.ech) { const { ech, ...r } = s; return `<div class="cote">${echelle(ech, role, eq)}<div>${scene(r, role)}</div></div>`; }
   if (s.recap && s.page != null) { const n = Math.ceil(s.recap.l.length / PAR_PAGE), l = s.recap.l.slice(s.page * PAR_PAGE, (s.page + 1) * PAR_PAGE); return `<p class="etiq"><span>Les réponses${n > 1 ? ` (${s.page + 1} sur ${n})` : ''}</span></p>${recap(l)}`; }
   if (s.recap && role === 'montre') return recap(s.recap.l);
-  let o = '';
+  let o = s.face && (s.face.grand || role !== 'tv' && role !== 'montre') ? s.face.grand ? affiche(s.face, role) : tableauDuel(s.face, 1) : '';
   if (s.lab) o += `<p class="etiq">${pastilleTh(s.th)}<span>${typo(s.lab)}</span>${s.niv ? `<span class="niv" role="img" aria-label="Question ${NIVEAUX[s.niv]}">${[1, 2, 3].map(i => `<i class="${i <= s.niv ? 'on' : ''}"></i>`).join('')}</span>` : ''}</p>`;
   if (s.img?.cache) o += `<figure class="visuel photo cachee" style="--r:${s.img.r}"><div><span>${ico('chut')}<b>Image cachée</b><small>Elle revient après la réponse</small></span></div><figcaption></figcaption></figure>`;
   else if (s.img?.url) { // cadre : la partie utile de l'image (gauche, haut, largeur, hauteur), puis sa forme (largeur / hauteur)
@@ -56,7 +56,7 @@ export function scene(s, role, eq) {
   }
   else if (s.img) o += s.img.dr ? `<div class="visuel drapeau"><img src="img/drapeaux/${h(s.img.dr)}.svg" alt="Drapeau à deviner"></div>` : `<div class="visuel pays"><svg viewBox="0 0 300 300" role="img" aria-label="Silhouette de pays à deviner"><path d="${PAYS[s.img.pays]?.[1] || ''}"/></svg></div>`;
   if (s.map) o += mappe(s.map, eq, role);
-  if (s.flou) o += `<p class="info enjeu" ${dataFlou(s.flou)}></p>`;
+  if (s.flou && !s.face) o += `<p class="info enjeu" ${dataFlou(s.flou)}></p>`;
   if (s.disque?.vues) o += diapo(s.disque, role);
   else if (s.disque && role === 'tv') o += `<div class="platine ${s.disque.on ? 'joue' : ''} ${s.disque.cov ? 'devoilee' : ''}"><div class="barres">${Array.from({ length: 40 }, (_, i) => `<i style="--a:${i * 9}deg;--t:${(.38 + (i * 7 % 11) / 22).toFixed(2)}s;--h:${(.45 + (i * 5 % 9) / 14).toFixed(2)}"></i>`).join('')}</div><div class="disque ${s.disque.on ? 'tourne' : ''}"><i></i></div>${s.disque.cov ? `<img src="${h(s.disque.cov)}" alt="" onerror="this.parentNode.classList.remove('devoilee');this.remove()">` : ''}</div>`;
   else if (s.disque) o += `<div class="disque ${s.disque.on ? 'tourne' : ''} ${s.disque.cov ? 'pochette' : ''}">${s.disque.cov ? `<img src="${h(s.disque.cov)}" alt="" onerror="this.remove()">` : ''}<i></i></div>`;
@@ -75,6 +75,15 @@ export function scene(s, role, eq) {
   if (s.note) o += `<p class="note">${typo(s.note)}</p>`;
   if (s.info && !s.big) o += `<p class="info">${h(s.info)}</p>`;
   return o;
+}
+/* ---------- Le Duel ---------- */
+/** Où en est le duel : deux noms, un point plein par manche gagnée. */
+export const tableauDuel = (f, petit) => `<div class="t-duel ${petit ? 'petit' : ''}">${f.eq.map(e => `<p style="${teinte(e.c)}" class="${f.fin && f.qui === e.id ? 'gagne' : ''}"><b>${h(e.n)}</b><span role="img" aria-label="${pl(e.mg, 'manche gagnée', 'manches gagnées')}">${[1, 2].map(i => `<i class="${i <= e.mg ? 'on' : ''}"></i>`).join('')}</span></p>`).join('')}</div>`;
+/** L'affiche des deux champions, avec la roulette qui choisit l'épreuve. */
+function affiche(f, role) {
+  const t = encours('duel' + role, f.no, 1200), r = f.l ? encours('roue' + role, f.no + f.jeu, 3400) : 0, fin = f.grand === 'fin', cote = (e, i) => `<div class="champion c${i} ${t ? 'entre-d' : ''} ${fin && f.qui ? f.qui === e.id ? 'vainqueur' : 'battu' : ''}" style="${teinte(e.c)};--t:-${t}ms">${mascotte(e, fin && f.qui ? f.qui === e.id ? 'joie' : 'triste' : 'parle')}<b>${h(e.n)}</b>${fin ? `<span class="manches">${[1, 2].map(n => `<i class="${n <= e.mg ? 'on' : ''}"></i>`).join('')}</span>` : ''}</div>`;
+  const roue = !f.l || role === 'equipe' || role === 'buzzer' ? '' : `<div class="roulette"><div class="fente ${r && role === 'tv' ? 'tourne' : ''}" style="--t:-${r}ms;--n:${f.l.length - 1}"><ul>${(role === 'tv' ? f.l : f.l.slice(-1)).map(([k, n]) => `<li>${ico(k)}<span>${h(n)}</span></li>`).join('')}</ul></div><p class="${r && role === 'tv' ? 'apres' : ''}" style="--t:-${r}ms">${h(f.court)}</p></div>`;
+  return `<div class="duel-tv ${f.grand}">${cote(f.eq[0], 0)}<strong class="vs">VS</strong>${cote(f.eq[1], 1)}</div>${roue}`;
 }
 /* ---------- Les images d'une œuvre ---------- */
 /** Trois vues qui se fondent l'une dans l'autre, sans noir ni éclair. Si aucune ne se charge, la pochette prend leur place. */
@@ -134,7 +143,7 @@ export const classement = (eq) => [...eq].sort((a, b) => b.s - a.s).map((e, i, l
 const joues = {}; const encours = (lieu, cle, max = 3000) => { if (joues[lieu]?.cle !== cle) joues[lieu] = { cle, t: Date.now() }; const t = Date.now() - joues[lieu].t; return t < max ? t + 1 : 0; };
 /* ---------- Le titre de l'épreuve sur la télé ---------- */
 // Chaque épreuve a son entrée en scène ; les autres prennent « tombe ». Les mouvements sont dans css/style.css, sous « lever de rideau ».
-const ENTREES = { buzz: 'eclair', rafale: 'eclair', echelle: 'monte', marathon: 'monte', vf: 'bascule', duel: 'bascule', plusmoins: 'bascule', nioui: 'bascule', quitte: 'bascule', btm: 'vague', fredonne: 'vague', juke: 'vague', paroles: 'vague', btanime: 'vague', btdisney: 'melange', bte: 'cinema', btfilm: 'cinema', btserie: 'cinema', repliques: 'cinema', expert: 'cinema', images: 'photo', flou: 'photo', lieu: 'cotes', anagrammes: 'melange', ordre: 'melange', commun: 'melange', emoji: 'melange', grille: 'melange', voyelles: 'voyelles', phrase: 'frappe', traduit: 'frappe', indices: 'frappe', bac: 'frappe', gribouille: 'trace', mime: 'trace', cadeau: 'boite', serieux: 'boite', interdit: 'tampon', cash: 'tampon', pari: 'tampon', drapeaux: 'cotes', pays: 'cotes', carte: 'cotes', intrus: 'intrus', nombre: 'intrus' };
+const ENTREES = { buzz: 'eclair', rafale: 'eclair', echelle: 'monte', marathon: 'monte', vf: 'bascule', duel: 'bascule', face: 'eclair', plusmoins: 'bascule', nioui: 'bascule', quitte: 'bascule', btm: 'vague', fredonne: 'vague', juke: 'vague', paroles: 'vague', btanime: 'vague', btdisney: 'melange', bte: 'cinema', btfilm: 'cinema', btserie: 'cinema', repliques: 'cinema', expert: 'cinema', images: 'photo', flou: 'photo', lieu: 'cotes', anagrammes: 'melange', ordre: 'melange', commun: 'melange', emoji: 'melange', grille: 'melange', voyelles: 'voyelles', phrase: 'frappe', traduit: 'frappe', indices: 'frappe', bac: 'frappe', gribouille: 'trace', mime: 'trace', cadeau: 'boite', serieux: 'boite', interdit: 'tampon', cash: 'tampon', pari: 'tampon', drapeaux: 'cotes', pays: 'cotes', carte: 'cotes', intrus: 'intrus', nombre: 'intrus' };
 export const LENTEUR = 1.14; // le titre et le jingle prennent leur temps : 14 % de plus que les durées écrites dans css/style.css
 /** Après chaque affichage : l'animation du titre avance au bon rythme. */
 export const ralentir = () => document.querySelector('.lever')?.getAnimations?.({ subtree: true }).forEach(a => { a.playbackRate = 1 / LENTEUR; });
