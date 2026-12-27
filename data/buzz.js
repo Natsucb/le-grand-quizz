@@ -1588,7 +1588,7 @@ web3|Devant quels animaux a été tournée la toute première vidéo de YouTube 
 web3|Quel moteur de recherche français promet de ne pas suivre ses utilisateurs ?|Qwant
 treal1|Dans quelle émission chaque candidat doit-il cacher quelque chose aux autres habitants de la maison ?|« Secret Story »|Le buzzer sert à annoncer qu'on a deviné. Si on se trompe, on perd de l'argent.
 treal1|Dans quelle émission un célibataire distribue-t-il des roses ?|« Le Bachelor »
-treal1|Dans quelle émission des inconnus se découvrent-ils le jour de leur propre mariage ?|« Mariés au premier regard »|Des experts font passer des tests et annoncent un pourcentage de compatibilité.
+treal1|Dans quelle émission des inconnus se disent-ils oui sans s'être jamais vus ?|« Mariés au premier regard »|Des experts font passer des tests et annoncent un pourcentage de compatibilité.
 treal1|Dans quelle émission des amateurs font-ils des gâteaux sous une grande tente ?|« Le Meilleur Pâtissier »|Elle est adaptée d'une émission anglaise, « The Great British Bake Off ».
 treal1|Dans quelle émission le jury écoute-t-il les chanteurs en leur tournant le dos ?|« The Voice »
 treal1|Que doit éteindre un aventurier éliminé de « Koh-Lanta » ?|Son flambeau (sa torche)|« Et sa sentence est irrévocable. »
@@ -1600,7 +1600,7 @@ treal2|Quel mot très court de Denis Brogniart est devenu un mème ?|« Ah ! »|
 treal2|Que cherche-t-on dans la forêt de « Koh-Lanta » pour se protéger d'un vote ?|Un collier d'immunité
 treal2|Quelle famille de Californie s'est fait filmer pendant vingt saisons ?|Les Kardashian|Kourtney, Kim, Khloé, Kendall et Kylie : tous les prénoms des sœurs commencent par un K.
 treal2|Quelle émission de 2004 envoyait des vedettes s'occuper de vaches et de cochons ?|« La Ferme Célébrités »
-treal2|Quelle émission faisait échanger les mères de deux familles ?|« On a échangé nos mamans »
+treal2|Dans quelle émission une mère allait-elle vivre une semaine dans une autre famille ?|« On a échangé nos mamans »
 treal2|Quelle nounou à lunettes et chignon remettait de l'ordre chez les parents débordés ?|Super Nanny|Cathy Sarraï. « Ce n'est pas possible ! »
 treal2|Qui dirigeait le château au lancement de la « Star Academy » ?|Alexia Laroche-Joubert|Avant ça, elle avait travaillé sur « Loft Story ». Elle a ensuite dirigé la société de « Koh-Lanta ».
 treal2|Qui présente « L'amour est dans le pré » ?|Karine Le Marchand
@@ -1609,7 +1609,7 @@ treal2|Dans quelle émission des couples passaient-ils des vacances séparés, e
 treal3|Quel pays a inventé « Big Brother », en 1999 ?|Les Pays-Bas
 treal3|Dans quelle ville de Floride a commencé la série « Les Marseillais » ?|Miami
 snack1|Quelle sauce rouge accompagne souvent les frites ?|Le ketchup|Vers 1830, on le vendait aux États-Unis comme un médicament.
-snack1|Quelle friandise de fête foraine est faite de fils de sucre ?|La barbe à papa|En anglais, « coton doux ». En Inde, on dit « cheveux de vieille dame ».
+snack1|Quelle friandise de fête foraine est faite de fils de sucre ?|La barbe à papa|Aux États-Unis, on dit « bonbon en coton ». En Inde, on dit « cheveux de vieille dame ».
 snack1|Quel œuf en chocolat cache un jouet ?|Le Kinder Surprise
 snack1|Quelle barre chocolatée porte le nom d'une planète ?|Mars|En fait, c'est le nom de famille du fondateur.
 snack1|Quelle barre se casse en doigts pour faire une pause ?|Le KitKat|Au Japon, on en trouve au wasabi, au saké ou à la patate douce.
@@ -1622,7 +1622,7 @@ snack2|Quelle barre à la noix de coco porte le nom d'un célèbre bateau de mut
 snack2|Quel petit bonbon fait jaillir le Coca quand on le plonge dedans ?|Le Mentos|Sa surface pleine de petits trous libère le gaz d'un coup.
 snack2|Quels goûters ronds fourrés au chocolat ont un chevalier sur le paquet ?|Les Prince
 snack2|Quelle marque de sucettes a un logo dessiné par Salvador Dalí ?|Chupa Chups|Il l'aurait fait en une heure, sur un journal, à la terrasse d'un café.
-snack2|Quel plat né en région lyonnaise réunit viande, frites et sauce fromagère dans une galette ?|Le tacos (français)|Il n'a presque rien à voir avec celui des Mexicains.
+snack2|Quel plat, né entre Lyon et Grenoble, réunit viande, frites et sauce fromagère dans une galette ?|Le tacos (français)|Il n'a presque rien à voir avec celui des Mexicains.
 snack2|Quelle chaîne prépare votre sandwich devant vous, pain et garniture au choix ?|Subway
 snack2|Quelle ville du Nord vend des bonbons à la menthe appelés « bêtises » ?|Cambrai|La légende raconte qu'un apprenti s'était trompé dans la recette.
 snack2|De quelle ville de Provence vient le calisson ?|Aix-en-Provence|De l'amande et du melon confit, sous une fine couche de glaçage.
@@ -1654,13 +1654,13 @@ dino1|Qui a réalisé le premier « Jurassic Park » ?|Steven Spielberg|Il est s
 dino1|Comment appelle-t-on les traces d'êtres vivants conservées dans la pierre ?|Des fossiles
 dino1|Quel cousin poilu de l'éléphant vivait pendant l'âge de glace ?|Le mammouth|Les derniers vivaient encore quand on construisait les pyramides d'Égypte.
 dino1|Dans « Jurassic Park », quel insecte garde du sang de dinosaure ?|Le moustique
-dino2|Quel dinosaure avait de grandes plaques sur le dos ?|Le stégosaure|Dix mètres de long, et un cerveau gros comme une prune.
+dino2|Quel dinosaure avait de grandes plaques sur le dos ?|Le stégosaure|Jusqu'à neuf mètres de long, et un cerveau gros comme une prune.
 dino2|Quel dinosaure cuirassé avait une massue au bout de la queue ?|L'ankylosaure
 dino2|Quels animaux d'aujourd'hui descendent des dinosaures ?|Les oiseaux|Votre poulet du dimanche est un cousin du T. rex.
 dino2|Quel reptile volant est souvent pris pour un dinosaure ?|Le ptérodactyle (ptéranodon, ptérosaure)
 dino2|Quelle période vient entre le Trias et le Crétacé ?|Le Jurassique|Elle tire son nom du massif du Jura.
 dino2|Quel félin préhistorique avait des canines immenses ?|Le tigre à dents de sabre (smilodon)|Il n'était pas vraiment de la famille du tigre.
-dino2|Comment s'appelle le petit long-cou du « Petit Dinosaure » ?|Petit-Pied
+dino2|Comment s'appelle le jeune long-cou orphelin du dessin animé « Le Petit Dinosaure » ?|Petit-Pied
 dino2|Quel jouet dinosaure a peur de tout, dans « Toy Story » ?|Rex
 dino2|Quel requin géant disparu avait des dents grandes comme la main ?|Le mégalodon
 dino2|Quel monstre japonais géant sort de la mer et détruit Tokyo ?|Godzilla|Son cri a été fait avec un gant de cuir frotté sur les cordes d'une contrebasse.
@@ -1688,13 +1688,13 @@ record2|Quelle est la planète la plus chaude du Système solaire ?|Vénus|460 d
 record2|Quel est le lac le plus profond du monde ?|Le lac Baïkal|1 642 mètres. Il contient un cinquième de l'eau douce liquide de la planète.
 record2|Quel Autrichien a sauté en parachute depuis 39 kilomètres d'altitude ?|Felix Baumgartner|En 2012, il a dépassé le mur du son avec son seul corps.
 record2|Quelle espèce d'arbre donne les plus hauts du monde ?|Le séquoia|Le plus grand s'appelle Hyperion : 116 mètres. Son emplacement est gardé secret.
-record3|Combien mesurait Robert Wadlow, l'homme le plus grand de l'histoire ?|2,72 mètres|À 8 ans, il portait déjà son père dans les escaliers.
+record3|Combien mesurait Robert Wadlow, l'homme le plus grand de l'histoire ?|2,72 mètres|À 9 ans, il portait déjà son père dans les escaliers.
 record3|Quel oiseau fait la plus longue migration, d'un pôle à l'autre ?|La sterne arctique|Dans sa vie, elle fait l'équivalent de trois allers-retours vers la Lune.
 record3|Quelle ville est la capitale la plus haute du monde ?|La Paz|3 600 mètres d'altitude. Sucre, la capitale officielle de la Bolivie, est plus basse.
 noelt1|Qui aide le Père Noël à fabriquer les jouets ?|Les lutins (elfes)
 noelt1|Sous quelle plante s'embrasse-t-on pendant les fêtes ?|Le gui|Ses baies sont toxiques. Embrassez-vous, mais ne le mangez pas.
 noelt1|Que pose-t-on tout en haut du sapin ?|Une étoile (ou un ange)|C'est celle qui a guidé les Rois mages.
-noelt1|Qui fabrique-t-on avec deux boules de neige et une carotte ?|Un bonhomme de neige
+noelt1|Qui fabrique-t-on l'hiver dans le jardin, avec une carotte pour le nez ?|Un bonhomme de neige
 noelt1|Que laisse-t-on au pied de la cheminée pour recevoir ses cadeaux ?|Ses chaussures (ses chaussons)
 noelt1|Comment appelle-t-on le grand repas du soir du 24 décembre ?|Le réveillon
 noelt1|Quel petit décor réunit Marie, Joseph, un âne et un bœuf ?|La crèche|La première crèche vivante serait celle de François d'Assise, en 1223.
@@ -1704,11 +1704,11 @@ noelt2|Comment s'appellent les petits personnages d'argile des crèches de Prove
 noelt2|Citez un des trois cadeaux des Rois mages.|L'or, l'encens ou la myrrhe
 noelt2|Quel acteur jouait le petit Kevin dans « Maman, j'ai raté l'avion » ?|Macaulay Culkin
 noelt2|Quel écrivain anglais a créé l'avare Scrooge ?|Charles Dickens|« Un chant de Noël », écrit en six semaines parce qu'il avait besoin d'argent.
-noelt2|Quel personnage à fouet accompagne saint Nicolas ?|Le Père Fouettard|Le 6 décembre, surtout dans l'Est. Dans la légende, c'est le boucher qui avait mis les enfants au saloir.
+noelt2|Qui accompagne saint Nicolas pour punir les enfants pas sages ?|Le Père Fouettard|Le 6 décembre, surtout dans l'Est. Dans la légende, c'est le boucher qui avait mis les enfants au saloir.
 noelt2|Quel chocolat emballé dans du papier brillant cache un petit message ?|La papillote|Une spécialité de Lyon. Un apprenti y glissait des mots doux pour sa belle.
 noelt2|Quelle brioche haute de Milan mange-t-on pendant les fêtes ?|Le panettone
 noelt2|Comment souhaite-t-on un joyeux Noël en espagnol ?|Feliz Navidad
-noelt2|Quels coquillages ouvre-t-on à la douzaine pour les fêtes ?|Les huîtres|La moitié de la production française se vend en quelques jours de décembre.
+noelt2|Quels coquillages ouvre-t-on à la douzaine pour les fêtes ?|Les huîtres|À peu près la moitié de la production française se vend pour les fêtes.
 noelt2|Comment appelle-t-on les quatre semaines qui précèdent Noël ?|L'Avent
 noelt2|Quelle boisson aux œufs, au lait et au sucre boit-on en hiver ?|Le lait de poule
 noelt3|Quel conte d'Andersen se termine tristement un soir de fête, dans la neige ?|« La Petite Fille aux allumettes »
@@ -1728,7 +1728,7 @@ college2|Quelle est l'unité de l'intensité électrique ?|L'ampère|Du nom d'An
 college2|Quel écrivain a réécrit « Robinson Crusoé » pour les collégiens, avec « Vendredi » en vedette ?|Michel Tournier
 college2|Sur quelle île Ulysse est-il roi ?|Ithaque|Il met vingt ans à rentrer : dix de guerre et dix de voyage.
 college2|Comment appelle-t-on un nombre qui n'est divisible que par 1 et par lui-même ?|Un nombre premier
-college2|Quelles grandes plaques, en bougeant, provoquent les tremblements de terre ?|Les plaques tectoniques|Elles avancent à peu près à la vitesse où poussent les ongles.
+college2|Quels immenses morceaux de la croûte terrestre provoquent des séismes quand ils bougent ?|Les plaques tectoniques|Elles avancent à peu près à la vitesse où poussent les ongles.
 college2|Quel est le participe passé du verbe « peindre » ?|Peint
 college2|Quelle est la formule de l'aire d'un disque ?|Pi × r² (pi fois le rayon au carré)
 college2|Quelle pièce de Molière fait dire « Que diable allait-il faire dans cette galère ? »|« Les Fourberies de Scapin »
@@ -1782,7 +1782,7 @@ basket3|Quel entraîneur à fort caractère a gagné cinq titres avec San Antoni
 rugby1|Que tape-t-on juste après un essai pour gagner deux points de plus ?|La transformation
 rugby1|Quel nom porte l'équipe de France de rugby ?|Le XV de France (les Bleus)
 rugby1|Dans quel sens est-il interdit de passer le ballon à la main ?|Vers l'avant
-rugby2|Comment appelle-t-on le face-à-face où huit joueurs poussent contre huit autres ?|La mêlée|Près de deux tonnes de chaque côté.
+rugby2|Comment appelle-t-on le face-à-face où huit joueurs poussent contre huit autres ?|La mêlée|Près d'une tonne de chaque côté.
 rugby2|Comment appelle-t-on la remise en jeu où l'on soulève un joueur ?|La touche
 rugby2|Quel bouclier en bois soulève le champion de France ?|Le bouclier de Brennus|Il a été gravé par Charles Brennus. Les joueurs l'ont tellement fait tomber qu'on utilise une copie.
 rugby2|Comment s'appelle le championnat des meilleurs clubs français ?|Le Top 14
@@ -1796,7 +1796,7 @@ rugby2|En quoi est la cuillère que « gagne » le dernier du Tournoi ?|En bois
 rugby2|Quel film raconte la Coupe du monde 1995, avec Morgan Freeman en Mandela ?|« Invictus »
 rugby2|Quel ancien demi de mêlée à lunettes est devenu entraîneur des Bleus en 2019 ?|Fabien Galthié
 rugby2|Quel buteur anglais a donné la Coupe du monde 2003 à son pays ?|Jonny Wilkinson|D'un drop du pied droit, le mauvais, à 26 secondes de la fin.
-rugby2|Quel calendrier montrait les joueurs du Stade français très peu habillés ?|« Les Dieux du Stade »
+rugby2|Quel calendrier montrait des rugbymen parisiens très peu habillés ?|« Les Dieux du Stade »
 rugby3|Quel club chante le « Pilou-Pilou » avant ses matchs ?|Toulon|L'appel commence par « Ah ! Nous les terribles guerriers… ».
 rugby3|Quelle fleur piquante est l'emblème de l'Écosse ?|Le chardon|Un Viking aurait marché dessus pieds nus, et son cri aurait réveillé tout le monde.
 rugby3|Quel nom porte la Coupe du monde de rugby ?|Le trophée Webb-Ellis
@@ -1841,14 +1841,14 @@ poke2|Quel Pokémon violet au grand sourire est l'évolution finale de Fantominu
 poke2|Quel canard a toujours mal à la tête ?|Psykokwak
 poke2|Quel Pokémon porte sur la tête le crâne de sa mère ?|Osselait
 poke3|Quel Japonais a inventé Pokémon ?|Satoshi Tajiri|Enfant, il collectionnait les insectes. Au Japon, Sacha s'appelle Satoshi.
-poke3|Quel oiseau légendaire est de type Électrik ?|Électhor|Avec Artikodin et Sulfura. En anglais, leurs noms finissent par uno, dos et tres.
+poke3|Quel oiseau légendaire lance la foudre, à côté d'Artikodin et de Sulfura ?|Électhor|En anglais, leurs noms finissent par uno, dos et tres.
 trone1|Comment s'appelle le pays noir de Sauron ?|Le Mordor|« On n'entre pas si facilement en Mordor », dit Boromir.
 trone1|Quel elfe blond tire à l'arc aux côtés d'Aragorn ?|Legolas
 trone1|Quel nain à la hache compte ses ennemis avec Legolas ?|Gimli|L'acteur, John Rhys-Davies, était le plus grand de toute la bande : 1,85 mètre.
 trone1|Quelle jeune femme aux cheveux argentés commande des dragons ?|Daenerys Targaryen
 trone1|De quelles armes fondues est fait le Trône de fer ?|Des épées
 trone2|Quel acteur joue Frodon ?|Elijah Wood
-trone2|Quel acteur joue Aragorn ?|Viggo Mortensen|Il gardait son épée avec lui, même au restaurant. La police l'a arrêté une fois.
+trone2|Quel acteur joue Aragorn ?|Viggo Mortensen|Il gardait son épée avec lui, même au restaurant. Des passants ont même appelé la police en le voyant s'entraîner dans la rue.
 trone2|Quel magicien blanc trahit Gandalf ?|Saroumane
 trone2|Quel démon de feu Gandalf affronte-t-il sur un pont ?|Le Balrog
 trone2|Comment s'appellent les arbres qui marchent et parlent ?|Les Ents

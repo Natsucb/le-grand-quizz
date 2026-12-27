@@ -184,13 +184,13 @@ boulot|Les vieux métiers|Que vendait un « bougnat » à Paris ?|Du charbon et 
 mer|Les explorateurs des mers|Quel navigateur a commandé la première expédition à faire le tour du monde, mais est mort en route ?|Magellan|Vasco de Gama|Christophe Colomb|Jacques Cartier|Tué aux Philippines en 1521. Sur cinq bateaux et plus de 230 hommes, un seul navire est rentré, avec 18 marins.
 web|Les réseaux d'avant|Sur quel réseau « Tom » était-il l'ami de tout le monde dès l'inscription ?|MySpace|Copains d'avant|Hi5|Caramail|Tom Anderson, l'un des fondateurs. Il a vendu, puis il est devenu photographe de voyage.
 treal|Les gagnants de « Nouvelle Star »|Qui a gagné en 2007, avec une barrette dans les cheveux ?|Julien Doré|Christophe Willem|Steeve Estatof|Soan|Il avait repris « Moi… Lolita » d'Alizée au ukulélé.
-snack|Les spécialités sucrées de nos villes|Quelle ville de la Drôme est célèbre pour son nougat ?|Montélimar|Valence|Romans|Nyons|Il lui faut au moins 28 % d'amandes et 25 % de miel.
+snack|Les spécialités sucrées de nos villes|Quelle ville de la Drôme est célèbre pour son nougat ?|Montélimar|Valence|Romans|Nyons|La recette officielle demande au moins 30 % d'amandes.
 toutou|Les chiens du cinéma|À quelle race appartient Beethoven, dans le film du même nom ?|Saint-bernard|Labrador|Bobtail|Terre-neuve
 dino|« Jurassic Park »|Quel dinosaure crache du venin au visage du voleur ?|Le dilophosaure|Le gallimimus|Le brachiosaure|Le compsognathus|Le venin et la collerette sont inventés. Le vrai mesurait six mètres.
 record|Les géants|Quelle fleur est la plus grande du monde ?|La rafflésie|Le tournesol|Le lotus|Le nénuphar géant|Un mètre de large, dix kilos, et une odeur de viande pourrie pour attirer les mouches.
 noelt|Les films de Noël|Près de quelle ville habite la famille de « Maman, j'ai raté l'avion » ?|Chicago|New York|Boston|Los Angeles|La maison existe, à Winnetka. Le film a été vendu à l'étranger avec des dizaines de titres différents.
 college|La grammaire|Lequel de ces mots est une préposition ?|Dans|Mais|Vite|Nous|À, dans, par, pour, en, vers, avec, de, sans, sous…
-jo|Les Jeux d'hiver|Quelle ville de Norvège a accueilli les Jeux de 1994 ?|Lillehammer|Bergen|Turin|Tromsø
+jo|Les Jeux d'hiver|Quelle ville de Norvège a accueilli les Jeux de 1994 ?|Lillehammer|Bergen|Oslo|Tromsø|Oslo les avait eus en 1952.
 basket|Les Bleus aux Jeux|Contre quel pays les Français ont-ils perdu la finale des Jeux de Paris ?|Les États-Unis|La Serbie|L'Allemagne|L'Espagne|Curry a marqué quatre tirs à trois points dans les trois dernières minutes.
 rugby|Les stades|Dans quelle ville se trouve le Principality Stadium, au toit qui se ferme ?|Cardiff|Édimbourg|Dublin|Londres|Le toit met vingt minutes à se fermer. Les chœurs gallois font le reste.
 bolide|Les circuits|Dans quel pays se trouve le circuit d'Interlagos ?|Le Brésil|L'Argentine|Le Portugal|Le Mexique|Son nom veut dire « entre les lacs ».

@@ -1839,12 +1839,12 @@ Quel hébergeur de blogs, lié à une radio, a marqué les ados français des an
 Quel Britannique a inventé le Web ?|Tim Berners-Lee|Il a été anobli par la reine. Il n'a jamais déposé de brevet.
 Quel Américain a envoyé le premier e-mail d'une machine à une autre, en 1971 ?|Ray Tomlinson|C'est lui qui a choisi l'arobase. Il ne se souvenait plus de ce qu'il avait écrit.
 # La téléréalité|treal
-Sur quel genre de terre isolée abandonne-t-on les candidats de « Koh-Lanta » ?|Une île
+Où laisse-t-on les candidats de « Koh-Lanta » se débrouiller seuls ?|Sur une île
 Quel métier font les célibataires de « L'amour est dans le pré » ?|Agriculteurs (éleveurs)|Plusieurs centaines de bébés sont nés grâce à l'émission, en comptant tous les pays.
 Avec quoi un chanteur de « The Voice » doit-il convaincre le jury, dos tourné ?|Sa voix
 Quelle réunion du soir décide qui quitte « Koh-Lanta » ?|Le conseil
 Combien d'épreuves y a-t-il dans un épisode du « Meilleur Pâtissier » ?|Trois|Le classique revisité, l'épreuve technique et l'épreuve créative.
-Quel animateur présente la « Star Academy » depuis ses débuts ?|Nikos Aliagas
+Quel animateur a présenté la première « Star Academy », et la présente toujours sur TF1 ?|Nikos Aliagas
 Quel animateur a longtemps envoyé des duos sur les routes dans « Pékin Express » ?|Stéphane Rotenberg|Il présente aussi « Top Chef ».
 Quelle Bretonne, gagnante de la « Star Academy » en 2002, chante « Cassé » ?|Nolwenn Leroy
 Quelle société néerlandaise a créé « Big Brother » ?|Endemol|Du nom de ses fondateurs : Joop van den Ende et John de Mol.
@@ -1852,7 +1852,7 @@ Qui a gagné la toute première saison de « Koh-Lanta », en 2001 ?|Gilles (Nic
 # L'heure du goûter|snack
 Quel dessert rond et plat fait-on sauter dans une poêle ?|La crêpe
 Quelle viennoiserie cache deux barres de chocolat ?|Le pain au chocolat (ou chocolatine)|Ne lancez pas le débat, vous ne finirez jamais la partie.
-Quel dessert glacé mange-t-on en boule, dans un cornet ?|La glace
+Que mange-t-on en boules, dans un cornet ?|De la glace
 Quel dessert au caramel se renverse quand on casse la languette ?|Le Flanby
 Quel biscuit plat de Nantes a quatre « oreilles » ?|Le petit-beurre|52 dents, 24 trous et 4 coins. L'inventeur y aurait vu les semaines, les heures et les saisons.
 Quel biscuit rond cache de la gelée d'orange sous son chocolat ?|Le Pim's
@@ -1896,7 +1896,7 @@ Quel volcan d'Hawaï dépasse l'Everest si on le mesure depuis le fond de la mer
 # Le grand réveillon|noelt
 Dans quoi le Père Noël transporte-t-il les cadeaux sur son dos ?|Sa hotte
 Complétez : « Vive le vent, vive le vent, vive le vent… »|d'hiver
-Quelle guirlande branche-t-on pour éclairer le sapin ?|Une guirlande électrique|La première date de 1882 : 80 ampoules, posées par un associé d'Edison.
+Que branche-t-on pour éclairer le sapin ?|Une guirlande (électrique)|La première date de 1882 : 80 ampoules, posées par un associé d'Edison.
 Avec quel pain sucré sert-on souvent le foie gras ?|Le pain d'épices
 Quel fruit d'automne confit-on dans le sucre pour les fêtes ?|La châtaigne (le marron glacé)
 Quel film suit plusieurs histoires d'amour à Londres avant Noël, avec Hugh Grant ?|« Love Actually »
@@ -1973,7 +1973,7 @@ Quel faux Pokémon, né d'un bug, est devenu une légende des premiers jeux ?|Mi
 # Les terres de fantasy|trone
 Que crache un dragon ?|Du feu
 Quelle forme ont les oreilles des elfes ?|Pointues
-Combien de films compte la trilogie du « Seigneur des anneaux » ?|Trois
+Combien de films racontent « Le Seigneur des anneaux », au cinéma, avec Frodon ?|Trois
 Quelle partie du corps de Sauron, entourée de flammes, surveille tout ?|Son œil
 Quel hobbit fait toujours des bêtises avec Merry ?|Pippin
 Quelle ville est la capitale où se trouve le Trône de fer ?|Port-Réal

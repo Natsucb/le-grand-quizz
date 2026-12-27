@@ -829,7 +829,7 @@ web3|Sous quel nom TikTok existe-t-il en Chine ?|Douyin|WeChat|Weibo|Baidu|Ce so
 treal1|Que sert-on aux candidats pendant l'épreuve de dégustation de « Koh-Lanta » ?|Des vers et des insectes|Des pizzas|Des piments|Du fromage
 treal1|Que risque un candidat « nominé » ?|L'élimination|Une amende|De gagner un voyage|De chanter seul|Le bon verbe français, c'est « nommer ». « Nominer » vient de l'anglais.
 treal2|Dans quel département se trouve le château de la « Star Academy » ?|La Seine-et-Marne|L'Yonne|L'Oise|Le Loiret|À Dammarie-les-Lys, le château des Vives-Eaux.
-treal2|En quelle année a commencé « Loft Story » en France ?|2001|1998|2004|2007|Des gens ont jeté des poubelles devant M6 pour protester.
+treal2|En quelle année a commencé « Loft Story » en France ?|2001|1998|2004|2007|Des gens avaient vidé des poubelles devant M6. En 2026, Arthur, qui produisait l'émission, a avoué que c'étaient des étudiants payés pour faire parler d'elle.
 treal2|Que doit ranger un candidat éliminé de « Top Chef » ?|Ses couteaux|Sa toque|Son tablier|Ses casseroles
 treal2|Dans quelle ville était la villa de la première saison des « Anges » ?|Los Angeles|Miami|Ibiza|Marrakech|Le titre faisait un jeu de mots avec « la cité des Anges ».
 treal2|Quelle chaîne a diffusé « Les Marseillais » ?|W9|NRJ 12|TFX|C8
@@ -843,7 +843,7 @@ snack2|Quelle marque dit qu'il faut la secouer pour réveiller sa pulpe ?|Orangi
 snack2|De quel pays vient Red Bull ?|L'Autriche|Les États-Unis|L'Allemagne|La Suisse|La recette est inspirée d'une boisson thaïlandaise.
 snack2|Quel métier faisait l'inventeur du Coca-Cola ?|Pharmacien|Cuisinier|Barman|Épicier|John Pemberton, à Atlanta, en 1886.
 snack2|Que contient un McFlurry ?|De la glace|Du poulet|Des frites|Du poisson
-snack3|Quelle montagne est dessinée sur les premiers paquets de Toblerone ?|Le Cervin|Le mont Blanc|L'Eiger|Le Mont-Rose|On peut aussi y voir un ours, l'emblème de la ville de Berne.
+snack3|Quelle montagne a longtemps été dessinée sur les paquets de Toblerone ?|Le Cervin|Le mont Blanc|L'Eiger|Le Mont-Rose|Elle a été retirée en 2023, quand une partie de la production a quitté la Suisse. Un ours se cachait dans le dessin.
 snack3|Dans quelle ville a ouvert le premier McDonald's officiel de France, en 1979 ?|Strasbourg|Paris|Lyon|Lille|Il y en avait déjà en région parisienne, mais la marque les a reniés : ils étaient trop sales.
 toutou2|À quoi servent surtout les moustaches du chat ?|À se repérer|À entendre|À respirer|À transpirer|Elles lui disent s'il peut passer dans un trou.
 toutou2|De quelle couleur est la langue du chow-chow ?|Bleue|Rose vif|Blanche|Orange|Elle est rose à la naissance, puis elle fonce en quelques semaines.
@@ -861,7 +861,7 @@ dino2|De quoi le vélociraptor était-il couvert ?|De plumes|De poils|De piquant
 dino2|Quel personnage joue Sam Neill dans « Jurassic Park » ?|Alan Grant|Ian Malcolm|John Hammond|Dennis Nedry
 dino2|Où le voleur du premier « Jurassic Park » cache-t-il les embryons ?|Dans une bombe de mousse à raser|Dans une chaussure|Dans un thermos|Dans un ours en peluche
 dino2|Pourquoi l'oviraptor a-t-il un nom qui veut dire « voleur d'œufs » ?|On s'est trompé sur son compte|Il en mangeait dix par jour|Il volait sans ailes|Il pondait chez les autres|On l'avait trouvé près d'un nid. C'était le sien, et il couvait.
-dino3|À quelle période vivait le tyrannosaure ?|Le Crétacé|Le Jurassique|Le Trias|Le Permien|Au tout début, c'est donc le titre du film qui est faux.
+dino3|À quelle période vivait le tyrannosaure ?|Le Crétacé|Le Jurassique|Le Trias|Le Permien|Il vivait à la toute fin du Crétacé. Il n'avait donc rien à faire dans un « Jurassic Park ».
 dino3|Quel nom porte le tyrannosaure vedette du musée de Chicago ?|Sue|Lucy|Rexy|Stan|Du nom de celle qui l'a trouvé, Sue Hendrickson.
 dino3|Qui a inventé le mot « dinosaure », au XIXe siècle ?|Richard Owen|Charles Darwin|Georges Cuvier|Jules Verne
 record1|Quel mammifère est le plus lent ?|Le paresseux|La tortue|L'éléphant|Le koala|Il descend de son arbre une fois par semaine, pour faire ses besoins. La tortue, elle, est un reptile.
@@ -869,7 +869,7 @@ record2|Combien mesure Burj Khalifa, la plus haute tour du monde ?|828 mètres|5
 record2|Quel est le plus petit os du corps humain ?|L'étrier, dans l'oreille|Le petit orteil|Le coccyx|La rotule|Trois millimètres.
 record2|Combien de hot-dogs Joey Chestnut a-t-il avalés en dix minutes, en 2021 ?|76|36|52|104|Pains compris. Ils les trempent dans l'eau pour que ça glisse.
 record2|Quel pays a la plus longue côte ?|Le Canada|L'Indonésie|L'Australie|La Norvège
-record2|Quel pays boit le plus de café par habitant ?|La Finlande|L'Italie|La France|Le Brésil|Presque quatre tasses par jour. La loi y prévoit des pauses café.
+record2|Quel pays boit le plus de café par habitant ?|La Finlande|L'Italie|La France|Le Brésil|Presque quatre tasses par jour. Les pauses café sont même prévues dans la plupart des accords de travail.
 record2|Combien de temps a duré le plus long match de tennis, à Wimbledon en 2010 ?|11 heures et 5 minutes|6 heures et 33 minutes|8 heures et 11 minutes|14 heures|Isner contre Mahut, sur trois jours. Le tableau des scores est tombé en panne à 47 partout.
 record3|Quelle température record a été relevée dans la Vallée de la Mort, en 1913 ?|56,7 degrés|48,5 degrés|52,1 degrés|63,2 degrés
 record3|Quel pays a le plus grand nombre d'îles ?|La Suède|La Grèce|L'Indonésie|Les Philippines|Plus de 260 000. Presque toutes sont désertes.
@@ -883,7 +883,7 @@ noelt2|Quel jour les enfants espagnols reçoivent-ils surtout leurs cadeaux ?|Le
 noelt2|Quel code postal faut-il écrire pour le Père Noël canadien ?|H0H 0H0|N0E 1L0|P3R 3N0|S4P 1N0|Des milliers de bénévoles répondent aux lettres, dans une trentaine de langues.
 noelt3|Sans compter Rudolphe, combien de rennes tirent le traîneau ?|Huit|Six|Dix|Douze|Ils viennent d'un poème américain de 1823.
 noelt3|Quelle reine de France aurait fait installer un sapin à Versailles en 1738 ?|Marie Leszczynska|Marie-Antoinette|Anne d'Autriche|Catherine de Médicis
-noelt3|Dans quel pays la chèvre de paille géante de Gävle est-elle souvent brûlée par des farceurs ?|La Suède|La Finlande|L'Autriche|L'Islande|Depuis 1966, elle est partie en fumée une fois sur deux ou presque.
+noelt3|Dans quel pays la chèvre de paille géante de Gävle est-elle souvent brûlée par des farceurs ?|La Suède|La Finlande|L'Autriche|L'Islande|Depuis 1966, elle a été brûlée ou abîmée plus d'une fois sur deux.
 college1|Quel mot est bien écrit ?|Parmi|Parmis|Parmit|Parmie
 college1|« J'ai couru » est à quel temps ?|Au passé composé|À l'imparfait|Au plus-que-parfait|Au passé simple
 college2|Quel est le carré de 12 ?|144|124|132|156
@@ -942,7 +942,7 @@ poke2|Combien de Pokémon compte la toute première génération ?|151|100|250|9
 poke3|Quel type est arrivé avec les jeux X et Y, en 2013 ?|Fée|Acier|Ténèbres|Dragon|Pour calmer un peu les dragons, devenus trop forts.
 poke3|Dans quelle région se passent les jeux Or et Argent ?|Johto|Kanto|Hoenn|Sinnoh
 poke3|À quel niveau évolue Salamèche ?|16|10|20|36
-poke3|Quel Pokémon est sur la carte achetée plus de cinq millions de dollars par Logan Paul ?|Pikachu|Dracaufeu|Mewtwo|Tortank|C'était un prix de concours de dessin, au Japon, en 1998. On n'en connaît qu'une quarantaine.
+poke3|Quel Pokémon est sur la carte achetée plus de cinq millions de dollars par Logan Paul ?|Pikachu|Dracaufeu|Mewtwo|Tortank|C'était un prix de concours de dessin, au Japon, en 1998. On n'en connaît qu'une quarantaine. Il l'a revendue plus de 16 millions en 2026.
 trone2|Combien d'anneaux ont été donnés aux hommes ?|Neuf|Trois|Sept|Douze|Trois pour les elfes, sept pour les nains, neuf pour les hommes.
 trone2|Combien de compagnons forment la Communauté de l'Anneau ?|Neuf|Sept|Huit|Douze
 trone2|Qui coupe l'Anneau de la main de Sauron ?|Isildur|Elrond|Aragorn|Gandalf

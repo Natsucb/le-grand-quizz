@@ -174,7 +174,7 @@ philo|Claustrophobie;Arachnophobie;Agoraphobie;Coulrophobie|Des peurs|des phobie
 mer|Horn;Bonne-Espérance;Fréhel;Corse|On les trouve après le mot « cap »|des caps;des lieux au bord de la mer|Le cap Corse est la grande pointe au nord de l'île.
 web|Oiseau;Fantôme;Appareil photo;Note de musique|Des logos de réseaux sociaux|des applis;des réseaux sociaux;des logos|Twitter, Snapchat, Instagram et TikTok.
 treal|Loana;Steevy;Jean-Édouard;Laure|Des candidats de « Loft Story »|le Loft;la première saison du Loft;de la téléréalité|C'était en 2001. Certains soirs, plus de sept millions de personnes regardaient.
-snack|Mars;Lion;Bounty;Twix|Des barres chocolatées|du chocolat;des friandises|
+snack|Churro;Gaufre;Pomme d'amour;Barbe à papa|Ce qu'on mange à la fête foraine|des choses sucrées;des goûters;des desserts;la fête foraine|
 toutou|Félix;Garfield;Azraël;Duchesse|Des chats|des chats de dessins animés;des chats célèbres|Azraël est le chat de Gargamel, et Duchesse vient des « Aristochats ».
 dino|Rex;Casimir;Denver;Yoshi|Des dinosaures|des dinosaures de fiction;des dinosaures gentils|
 record|Everest;Girafe;Séquoia;Burj Khalifa|Les plus hauts du monde|des records de hauteur;des choses très hautes;les plus grands|
