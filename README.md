@@ -1,6 +1,6 @@
 # Le grand Quizz
 
-Un jeu télé à la maison : avec ou sans maître du jeu, des équipes, 46 épreuves, un buzzer sur chaque téléphone, un jingle par épreuve.
+Un jeu télé à la maison : avec ou sans maître du jeu, des équipes, 47 épreuves, un buzzer sur chaque téléphone, un jingle par épreuve.
 On joue tous dans la même pièce ; le site sert de support.
 
 **Jouer : https://natsucb.github.io/le-grand-quizz/**
@@ -41,6 +41,7 @@ Les équipes choisissent elles-mêmes leurs thèmes. « Pause » est sur chaque 
 ### Les familles d'épreuves
 
 - **Thème au choix** : À la carte (un thème parmi trois, trois questions), La Grille, Cadeau empoisonné, Quitte ou double, L'Expert, Le Juke-box et L'Échelle. Dans La Grille, l'équipe touche elle-même sa case sur son téléphone principal ; en cas d'erreur, le maître du jeu a un bouton « Changer de case ».
+- **À vous de chanter** : dans Chantez la suite, une équipe choisit sa chanson parmi cinq. La TV passe l'extrait avec ses paroles, puis coupe la musique : l'équipe a 30 secondes pour chanter la ligne suivante, affichée avec un tiret par lettre. Tous les mots : 3 points, quelle que soit la chanson. Personne ne peut reprendre la main. Il faut une TV.
 - **Chacun son tour** : une question par équipe, à voix haute. Dans certaines épreuves, les autres peuvent reprendre au buzzer en cas d'erreur.
 - **La Rafale** : après chaque passage, la TV montre toutes les questions avec leurs réponses, les ratées d'abord, page par page. La même liste s'affiche chez le maître du jeu.
 - **Au buzzer** : blind tests, répliques, emojis, etc.
@@ -107,6 +108,12 @@ Un identifiant de morceau Deezer en fin de ligne impose la bonne version (4e cha
 
 Aucune musique n'est stockée ici : le site lit les extraits de 30 secondes proposés par Deezer, et à défaut par iTunes.
 
+### Chantez la suite
+
+Aucune parole n'est stockée ici. `data/paroles.js` contient seulement des numéros : la chanson chez [LRCLIB](https://lrclib.net) (un service libre et gratuit de paroles minutées), l'extrait chez Deezer, le décalage entre les deux, la seconde où couper et la signature de la ligne à trouver. Le site va chercher les paroles au moment de jouer. Si elles manquent ou si elles ont changé, la chanson n'est pas proposée ; si LRCLIB ne répond pas du tout, l'épreuve peut être passée.
+
+Pour ajouter des chansons : `python3 tools/paroles.py` (sherpa-onnx et un modèle Whisper, voir l'en-tête du fichier). L'outil écoute chaque extrait, cale les paroles dessus, choisit la ligne à cacher et vérifie qu'on ne l'entend pas avant la coupure.
+
 ### La télé en 3D
 
 Le studio en relief (`js/studio*.js`, `js/mascottes3d.js`, `css/tele.css`) se charge seulement sur l'écran TV. La qualité s'adapte toute seule à la puissance de l'appareil, et si l'écran ne suit pas, la télé reprend son décor dessiné. Dans la salle d'attente, le bouton en haut à droite permet de choisir. On peut aussi forcer le choix dans l'adresse de la télé : `&3d=1` ou `&3d=0`.
@@ -134,3 +141,4 @@ Pour refaire les images en relief des téléphones et de l'iPad (`img/masc` et `
 - Cartes : Natural Earth, domaine public.
 - Polices Bagel Fat One et Bricolage Grotesque : SIL Open Font License.
 - Extraits musicaux : Deezer et iTunes, © leurs ayants droit.
+- Paroles de Chantez la suite : LRCLIB, lues au moment de jouer, © leurs ayants droit.

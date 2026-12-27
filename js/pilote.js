@@ -5,7 +5,7 @@ import { EPREUVES, figer, repartir } from './epreuves.js';
 import { egal, memeMusique } from './accepter.js';
 import { PAR_PAGE, pl, deEq, liste } from './ui.js';
 
-const M = { oral: EPREUVES.qcm.m, buzzer: EPREUVES.buzz.m, saisie: EPREUVES.nombre.m, globe: EPREUVES.lieu.m, themes: EPREUVES.carte.m, grille: EPREUVES.grille.m, echelle: EPREUVES.echelle.m, nioui: EPREUVES.nioui.m, cartes: EPREUVES.mime.m, rafale: EPREUVES.rafale.m, encheres: EPREUVES.encheres.m, marathon: EPREUVES.marathon.m };
+const M = { oral: EPREUVES.qcm.m, buzzer: EPREUVES.buzz.m, saisie: EPREUVES.nombre.m, globe: EPREUVES.lieu.m, themes: EPREUVES.carte.m, grille: EPREUVES.grille.m, echelle: EPREUVES.echelle.m, nioui: EPREUVES.nioui.m, cartes: EPREUVES.mime.m, rafale: EPREUVES.rafale.m, encheres: EPREUVES.encheres.m, marathon: EPREUVES.marathon.m, chant: EPREUVES.paroles.m };
 /** Le Petit Bac demande quelqu'un pour vérifier les copies : il reste réservé aux parties avec un maître du jeu. */
 export const jouable = k => k !== 'bac';
 const VIVE_VOIX = ['buzz', 'commun', 'phrase', 'depart']; // au buzzer, mais à voix haute : un seul essai, puisque le jury voit la réponse
@@ -72,6 +72,7 @@ export function creerPilote(c) {
       if (t === 'jeu') return [juger(j), { eq: j, in: { k: 'go', l: 'Je passe', doux: 1 }, fait: () => agir('note', '0') }];
       if (t === 'decide') return [choix(tour, [`On garde ${pl(R.pot, 'point')}`, `On tente ${2 ** R.c}`], i => agir(i ? 'encore' : 'stop', ''), 'Quitte ou double ?')];
     }
+    if (m === M.chant) { if (t === 'theme') return [choix(tour, R.l.map(x => `${x.w} — ${x.a}`), i => agir('chanson', String(i)), 'Quelle chanson choisissez-vous ?', { dev: R.dev?.l })]; if (t === 'trou') return [juger(tour)]; }
     if (m === M.grille && t === 'question') return [juger(tour)];
     if (m === M.echelle) {
       if (t === 'theme') return [choix(tour, R.th, i => agir('theme', R.th[i]), 'Choisissez un thème')];
@@ -94,7 +95,7 @@ export function creerPilote(c) {
     if (G.phase === 'suspense') { if (G.roule) return null; const d = c.devoiles(); return !d.fini ? [d.l.length ? 5 : 4, false, gestes.devoiler] : d.egal ? [7, false, gestes.departager] : [5, false, gestes.couronner]; }
     if (G.phase !== 'jeu' || !R || R.att) return null;
     const m = moteur(R), t = R.etape, x = R.items[R.i], tard = R.tard === no(R), hasard = l => l[Math.floor(Math.random() * l.length)];
-    if (t === 'reveal' || t === 'fin') { const o = mj(R), n = m === M.rafale ? 4.5 + 9.5 * Math.min(4, Math.ceil((R.c + 1) / PAR_PAGE)) : Math.min(18, (m === M.themes || m === M.marathon || m === M.globe ? 9 : 5.5) + lu(texte(o.sec) + (o.anec || ''))); return [n, false, () => agir('suivant', ''), 1]; }
+    if (t === 'reveal' || t === 'fin') { const o = mj(R), n = m === M.chant ? R.x.ly.fin - R.x.ly.cut + 5 : m === M.rafale ? 4.5 + 9.5 * Math.min(4, Math.ceil((R.c + 1) / PAR_PAGE)) : Math.min(18, (m === M.themes || m === M.marathon || m === M.globe ? 9 : 5.5) + lu(texte(o.sec) + (o.anec || ''))); return [n, false, () => agir('suivant', ''), 1]; }
     const juge = (s) => tard ? [10, true, () => verdict(R, false)] : [s, true, () => { R.tard = no(R); H.sfx('temps'); }]; // le temps est fini : le jury a encore dix secondes pour trancher
     const musique = (fort, apres, f) => { const n = no(R); if (!R.son && joue !== n) return [1.2, false, () => { joue = n; agir('jouer', ''); }]; return [R.son ? fort : apres, true, f]; };
     if (m === M.oral) {
@@ -113,6 +114,7 @@ export function creerPilote(c) {
       if (t === 'theme') return [30, true, () => agir('theme', hasard(R.l))]; if (t === 'rival') return [25, true, () => agir('rival', hasard(H.eq().filter(e => e.id !== x)).id)]; if (t === 'pret') return [30, false, () => agir('partir', '')];
       if (t === 'question') return R.k === 'juke' ? musique(40, 14, () => agir('note', '0')) : juge(25 + lu(R.qs[R.c].q)); if (t === 'decide') return [25, true, () => agir('stop', '')];
     }
+    if (m === M.chant) { if (t === 'charge') return [16, false, () => agir('autres', '')]; if (t === 'panne') return [7, false, () => agir('finir', '')]; if (t === 'theme') return [38, true, () => agir('chanson', String(Math.floor(Math.random() * R.l.length)))]; if (t === 'annonce') return [2.6, false, () => agir('recommencer', '')]; if (t === 'chante') return [(R.son ? R.x.ly.cut + 6 : .5) / lent(), false, () => agir('couper', '')]; if (t === 'trou') return juge(30); }
     if (m === M.grille) { if (t === 'theme') return [30, true, () => { const l = [0, 1, 2, 3, 4].flatMap(a => [0, 1, 2, 3].map(b => `${a}-${b}`)).filter(k => !R.pris.includes(k)); agir('case', hasard(l)); }]; if (t === 'question') return juge(25 + lu(m.q(R)[0])); }
     if (m === M.echelle) { if (t === 'theme') return [30, true, () => agir('theme', hasard(R.th))]; if (t === 'niveau') return [25, true, () => agir('niveau', '3')]; if (t === 'question') return juge(25 + lu(m.q(R)[0])); }
     if (t === 'pret') return [m === M.cartes ? 45 : 30, false, () => agir('partir', '')];
@@ -180,7 +182,7 @@ export function creerPilote(c) {
     const m = moteur(R), t = { ...s }, fini = R.etape === 'reveal' || R.etape === 'fin', l = demandes(R), oral = l.find(x => x.juge), o = fini ? mj(R) : null; delete t.in;
     if (s.disque) t.disque = { on: s.disque.on, cov: fini ? s.disque.cov : null };
     if (R.k === 'ordre') { const z = s.liste; s = { ...s, ch: z || s.puces.map(x => x[0]), rang: !!z, bon: z ? 'tous' : null }; Object.assign(t, { ch: s.ch, rang: s.rang, bon: s.bon }); delete t.puces; delete t.liste; }
-    if (aChoix(R, s)) { const pour = `Pour ${nom(R.items[R.i])}`; if (t.lab?.startsWith(pour)) t.lab = t.lab.slice(pour.length).replace(/^ : /, ''); t.dev = defile(R, s); if (!fini) t.bon = null; if (R.pris?.i === R.i && (R.att || fini)) t.pris = s.ch.indexOf(R.pris.l); }
+    if (aChoix(R, s)) { const pour = `Pour ${nom(R.items[R.i])}`; if (t.lab?.startsWith(pour)) t.lab = t.lab.slice(pour.length).replace(/^ : /, ''); t.dev = m === M.chant ? s.dev : defile(R, s); if (!fini) t.bon = null; if (R.pris?.i === R.i && (R.att || fini)) t.pris = s.ch.indexOf(R.pris.l); }
     if (s.map && !fini) t.map = { c: s.map.c, pts: [] };
     if (m === M.rafale && R.etape === 'jeu' || m === M.themes && R.etape === 'jeu') { t.q = R.qs[R.c].q; delete t.big; t.info = pl(R.nb ?? R.pot, 'bonne réponse', 'bonnes réponses'); }
     if (m === M.marathon && R.etape === 'lecture') { delete t.big; t.q = `${R.c + 1}. ${R.l[R.c][0]}`; }
@@ -240,6 +242,7 @@ export const REGLES = Object.fromEntries(Object.entries({
   quitte: ['Choisissez un thème sur votre téléphone. La première question vaut 1 point.', V, 'Après chaque bonne réponse, gardez vos points ou tentez de doubler : 2, 4, puis 8. Si vous vous trompez, vous repartez avec zéro pour cette épreuve.'],
   cadeau: ['Choisissez un thème sur votre téléphone et offrez-le à l’équipe que ça embête le plus.', 'Elle répond à voix haute à une question dessus, et une autre équipe juge.', 'Si elle trouve, elle gagne 2 points. Sinon, c’est vous qui les gagnez.'],
   expert: ['Choisissez un thème sur votre téléphone, puis la personne qui s’y connaît le mieux.', 'Elle répond seule pendant 45 secondes, à voix haute. Une autre équipe juge.', 'Chaque bonne réponse rapporte 1 point. Dites « je passe » si vous ne savez pas.'],
+  paroles: ['Cinq chansons s’affichent sur la télé. À votre tour, choisissez celle que vous connaissez le mieux sur votre téléphone.', 'La chanson passe avec ses paroles, puis la musique se coupe. Chantez la suite à voix haute : une autre équipe voit les paroles et vous juge.', 'Si vous avez tous les mots, vous gagnez 3 points. Si vous vous trompez, personne ne peut reprendre la main.'],
   juke: ['Choisissez un style de musique sur votre téléphone. Trois extraits suivent, rien que pour vous.', 'Écrivez le titre ou l’artiste, et touchez la bonne suggestion.', 'La chanson exacte rapporte 3 points, l’artiste seul 1 point.'],
   grille: ['Touchez une case de la grille sur votre téléphone : un thème, et 1 à 4 points selon la difficulté.', V, 'Si vous vous trompez, vous ne perdez rien.'],
   nioui: ['Une personne répond pendant 45 secondes sans dire « oui » ni « non ».', 'Une autre équipe lui pose les questions affichées sur son téléphone, et l’arrête à la première erreur.', 'Tenir jusqu’au bout rapporte 3 points. Craquer après 30 secondes, 2 points, et après 15 secondes, 1 point.'],

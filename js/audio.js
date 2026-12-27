@@ -82,9 +82,12 @@ export function choc() {
 export function arreter(nom) { const x = enCours[nom]; delete enCours[nom]; if (x && x.s) { const d = nom === 'tictac' ? .05 : .28; x.g.gain.cancelScheduledValues(ctx.currentTime); x.g.gain.setTargetAtTime(0, ctx.currentTime, d); x.s.stop(ctx.currentTime + d * 6); } }
 export function musique(nom, gain = FONDS[nom]) { if (fond === nom) return; if (fond) arreter(fond); fond = nom; if (nom) jouer(nom, { boucle: true, gain }); }
 export function reglerVolume(v, m) { volume = v; muet = m; if (maitre) maitre.gain.setTargetAtTime(m ? 0 : v, ctx.currentTime, .03); lecteur.volume = m ? 0 : v; lecteur.muted = m; }
-export function extrait(cmd, url) {
-  if (cmd === 'charger') { lecteur.pause(); if (url && lecteur.src !== url) { lecteur.src = url; lecteur.load(); } return Promise.resolve(); }
-  if (cmd === 'jouer') { if (url && lecteur.src !== url) lecteur.src = url; return lecteur.play(); }
+/* Un extrait peut s'arrêter tout seul à une seconde précise : c'est l'appareil qui joue le son qui coupe, sans attendre le réseau. */
+let butee = 0, auBout = null; export const surButee = f => { auBout = f; };
+setInterval(() => { if (butee && !lecteur.paused && lecteur.currentTime >= butee - .02) { butee = 0; lecteur.pause(); auBout?.(lecteur.src); } }, 30);
+export function extrait(cmd, url, o) {
+  if (cmd === 'charger') { butee = 0; lecteur.pause(); if (url && lecteur.src !== url) { lecteur.src = url; lecteur.load(); } return Promise.resolve(); }
+  if (cmd === 'jouer') { if (url && lecteur.src !== url) { lecteur.src = url; butee = 0; } if (o) { butee = o.fin || 0; if (o.de != null && Math.abs(lecteur.currentTime - o.de) > .05) try { lecteur.currentTime = o.de; } catch {} } return lecteur.play(); }
   if (cmd === 'debut') { try { lecteur.currentTime = 0; } catch {} return lecteur.play(); }
   lecteur.pause(); return Promise.resolve();
 }
@@ -95,6 +98,6 @@ const norme = s => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u0
 export async function sources(m) {
   const out = []; if (m.p) out.push(m.p);
   const deezer = async () => { if (!m.d) return; try { const r = await jsonp(`https://api.deezer.com/track/${m.d}?output=jsonp`, 'callback'); if (r && r.preview) out.push(r.preview); } catch {} };
-  const itunes = async () => { try { const r = await jsonp(m.id ? `https://itunes.apple.com/lookup?id=${m.id}&country=fr` : `https://itunes.apple.com/search?term=${encodeURIComponent(m.t || m.w + ' ' + m.a)}&entity=song&country=fr&limit=8`, 'callback'); const l = (r.results || []).filter(x => x.previewUrl); const a = norme(m.a).split(' ')[0]; const x = m.id ? l[0] : l.find(x => norme(x.artistName).includes(a)) || (m.t ? l[0] : null); if (x) out.push(x.previewUrl); } catch {} };
+  const itunes = async () => { if (m.cut) return; /* une chanson à compléter est calée sur l'extrait de Deezer, et lui seul */ try { const r = await jsonp(m.id ? `https://itunes.apple.com/lookup?id=${m.id}&country=fr` : `https://itunes.apple.com/search?term=${encodeURIComponent(m.t || m.w + ' ' + m.a)}&entity=song&country=fr&limit=8`, 'callback'); const l = (r.results || []).filter(x => x.previewUrl); const a = norme(m.a).split(' ')[0]; const x = m.id ? l[0] : l.find(x => norme(x.artistName).includes(a)) || (m.t ? l[0] : null); if (x) out.push(x.previewUrl); } catch {} };
   return { immediat: out[0], async suivant(essayes) { if (!essayes.dz) { essayes.dz = 1; const n = out.length; await deezer(); if (out.length > n) return out[out.length - 1]; } if (!essayes.it) { essayes.it = 1; const n = out.length; await itunes(); if (out.length > n) return out[out.length - 1]; } return null; } };
 }

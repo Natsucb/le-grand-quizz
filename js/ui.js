@@ -27,7 +27,7 @@ export const logo = (c = '') => `<div class="logo ${c}" role="img" aria-label="L
 export const decor = () => `<svg class="decor" viewBox="0 0 800 800" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="46"><circle cx="400" cy="400" r="70"/><circle cx="400" cy="400" r="165"/><circle cx="400" cy="400" r="260"/><circle cx="400" cy="400" r="355"/></g></svg>`;
 /** L'icône d'une épreuve en relief doré, comme à la télé ; le dessin simple prend le relais si l'image manque. */
 export const ico3 = k => `<span class="ico3">${ico(k)}<img src="img/3d/ep-${k}.webp" width="360" height="360" alt="" decoding="async" draggable="false" onload="this.parentNode.classList.add('la')" onerror="this.remove()"></span>`;
-const LET = 'ABCD';
+const LET = 'ABCDE';
 const TEINTES = { geo: 'bleu', hist: 'orange', sci: 'vert', nat: 'vert', cine: 'rouge', serie: 'violet', zik: 'rose', art: 'orange', lit: 'jaune', sport: 'vert', food: 'orange', jv: 'violet', anime: 'rouge', disney: 'bleu', impro: 'jaune', lang: 'turquoise', myth: 'jaune', tech: 'turquoise', region: 'bleu', corps: 'rose', espace: 'violet', marque: 'rouge', nostal: 'rose', quot: 'turquoise', monde: 'turquoise', fete: 'rouge', swars: 'jaune', heros: 'rouge', fanta: 'violet', foot: 'vert', celeb: 'rose', auto: 'bleu', jeux: 'orange', polar: 'turquoise', voyage: 'bleu', amour: 'rose', tele: 'violet', rire: 'jaune', myst: 'violet', argent: 'jaune', maths: 'bleu', droit: 'orange', moto: 'rouge', rap: 'violet', relig: 'turquoise', pol: 'bleu', mode: 'rose', boire: 'rouge', maison: 'orange', etr: 'vert', boulot: 'turquoise', philo: 'rose', mer: 'bleu', serieux: 'vert' };
 export const icoTheme = t => t === 'serieux' ? t : 't_' + t;
 const pastilleTh = t => TEINTES[t] ? `<i class="th" style="${teinte(TEINTES[t])}">${ico(icoTheme(t))}</i>` : '';
@@ -60,6 +60,7 @@ export function scene(s, role, eq) {
   if (s.disque && role === 'tv') o += `<div class="platine ${s.disque.on ? 'joue' : ''} ${s.disque.cov ? 'devoilee' : ''}"><div class="barres">${Array.from({ length: 40 }, (_, i) => `<i style="--a:${i * 9}deg;--t:${(.38 + (i * 7 % 11) / 22).toFixed(2)}s;--h:${(.45 + (i * 5 % 9) / 14).toFixed(2)}"></i>`).join('')}</div><div class="disque ${s.disque.on ? 'tourne' : ''}"><i></i></div>${s.disque.cov ? `<img src="${h(s.disque.cov)}" alt="" onerror="this.parentNode.classList.remove('devoilee');this.remove()">` : ''}</div>`;
   else if (s.disque) o += `<div class="disque ${s.disque.on ? 'tourne' : ''} ${s.disque.cov ? 'pochette' : ''}">${s.disque.cov ? `<img src="${h(s.disque.cov)}" alt="" onerror="this.remove()">` : ''}<i></i></div>`;
   if (s.emo) o += `<div class="emo">${h(s.emo)}</div>`;
+  if (s.kar && role !== 'equipe') o += parolesEcran(s.kar, role);
   if (s.mot) o += `<div class="lettres">${h(s.mot)}</div>`;
   if (s.big) o += `<div class="geant">${h(s.big)}</div>${s.info ? `<p class="info">${h(s.info)}</p>` : ''}`;
   if (s.dit) o += `<h2 class="question dit">${h(s.dit)}</h2>`;
@@ -73,6 +74,19 @@ export function scene(s, role, eq) {
   if (s.note) o += `<p class="note">${typo(s.note)}</p>`;
   if (s.info && !s.big) o += `<p class="info">${h(s.info)}</p>`;
   return o;
+}
+/* ---------- Chantez la suite ---------- */
+/** k : { l : les lignes [seconde, texte], mots : la ligne à trouver (un tiret par lettre, ou les vraies lettres), on : la musique joue, ok }. */
+function parolesEcran(k, role) {
+  const n = k.mots.join(' ').length, i = k.on ? -1 : k.l.length; let j = 0;
+  const trou = `<p class="trou ${k.ok == null ? '' : k.ok ? 'su' : 'rate'}" style="--n:${n}">${k.mots.map(m => `<span>${[...m].map(c => c === '_' ? '<i></i>' : k.ok != null && /[\p{L}\p{N}]/u.test(c) ? `<i style="--r:${j++}"><b>${h(c)}</b></i>` : `<u>${h(c)}</u>`).join('')}</span>`).join(' ')}</p>`;
+  return `<div class="kar ${k.on ? 'on' : 'stop'}">${role === 'mj' ? '' : k.l.map((x, a) => `<p class="${rangKar(a, i, k.l.length)}" style="--n:${x[1].length}">${h(x[1])}</p>`).join('')}${trou}</div>`;
+}
+/** Trois lignes à l'écran : celle qu'on chante, celle d'avant et celle d'après. */
+const rangKar = (a, i, n) => i >= n ? (a >= n - 2 ? 'passe' : '') : a === i ? 'ici' : a === i - 1 ? 'passe' : a === i + 1 || i < 0 && a === 1 ? 'suit' : '';
+export function karaoke(app, k, t) {
+  const l = app.querySelectorAll('.kar>p:not(.trou)'); if (!l.length) return; let i = -1; k.l.forEach((x, a) => { if (x[0] <= t + .12) i = a; });
+  l.forEach((p, a) => { const c = rangKar(a, i, k.l.length + 1); if (p.className !== c) p.className = c; }); app.querySelector('.kar').classList.toggle('bientot', i >= k.l.length - 1);
 }
 /* ---------- L'image cachée ---------- */
 /** Où en est l'image : le temps écoulé depuis le début, sans compter les pauses. */
@@ -110,7 +124,7 @@ export const classement = (eq) => [...eq].sort((a, b) => b.s - a.s).map((e, i, l
 const joues = {}; const encours = (lieu, cle, max = 3000) => { if (joues[lieu]?.cle !== cle) joues[lieu] = { cle, t: Date.now() }; const t = Date.now() - joues[lieu].t; return t < max ? t + 1 : 0; };
 /* ---------- Le titre de l'épreuve sur la télé ---------- */
 // Chaque épreuve a son entrée en scène ; les autres prennent « tombe ». Les mouvements sont dans css/style.css, sous « lever de rideau ».
-const ENTREES = { buzz: 'eclair', rafale: 'eclair', echelle: 'monte', marathon: 'monte', vf: 'bascule', duel: 'bascule', plusmoins: 'bascule', nioui: 'bascule', quitte: 'bascule', btm: 'vague', fredonne: 'vague', juke: 'vague', btanime: 'vague', btdisney: 'melange', bte: 'cinema', btfilm: 'cinema', btserie: 'cinema', repliques: 'cinema', expert: 'cinema', images: 'photo', flou: 'photo', lieu: 'cotes', anagrammes: 'melange', ordre: 'melange', commun: 'melange', emoji: 'melange', grille: 'melange', voyelles: 'voyelles', phrase: 'frappe', traduit: 'frappe', indices: 'frappe', bac: 'frappe', gribouille: 'trace', mime: 'trace', cadeau: 'boite', serieux: 'boite', interdit: 'tampon', cash: 'tampon', pari: 'tampon', drapeaux: 'cotes', pays: 'cotes', carte: 'cotes', intrus: 'intrus', nombre: 'intrus' };
+const ENTREES = { buzz: 'eclair', rafale: 'eclair', echelle: 'monte', marathon: 'monte', vf: 'bascule', duel: 'bascule', plusmoins: 'bascule', nioui: 'bascule', quitte: 'bascule', btm: 'vague', fredonne: 'vague', juke: 'vague', paroles: 'vague', btanime: 'vague', btdisney: 'melange', bte: 'cinema', btfilm: 'cinema', btserie: 'cinema', repliques: 'cinema', expert: 'cinema', images: 'photo', flou: 'photo', lieu: 'cotes', anagrammes: 'melange', ordre: 'melange', commun: 'melange', emoji: 'melange', grille: 'melange', voyelles: 'voyelles', phrase: 'frappe', traduit: 'frappe', indices: 'frappe', bac: 'frappe', gribouille: 'trace', mime: 'trace', cadeau: 'boite', serieux: 'boite', interdit: 'tampon', cash: 'tampon', pari: 'tampon', drapeaux: 'cotes', pays: 'cotes', carte: 'cotes', intrus: 'intrus', nombre: 'intrus' };
 export const LENTEUR = 1.14; // le titre et le jingle prennent leur temps : 14 % de plus que les durées écrites dans css/style.css
 /** Après chaque affichage : l'animation du titre avance au bon rythme. */
 export const ralentir = () => document.querySelector('.lever')?.getAnimations?.({ subtree: true }).forEach(a => { a.playbackRate = 1 / LENTEUR; });

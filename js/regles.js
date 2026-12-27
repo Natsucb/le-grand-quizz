@@ -16,6 +16,7 @@ const R = {
   btserie: blind('t_serie', 'On passe une musique de série', 'Dites le nom de la série'),
   btanime: blind('t_anime', 'On passe une musique d’anime', 'Dites le nom de l’anime'),
   btdisney: blind('t_disney', 'Une musique de Disney, Pixar ou Disney Channel', 'Dites le film ou la série'),
+  paroles: { r: [['list', 'Choisissez une chanson parmi cinq'], ['t_zik', 'On chante, puis la musique se coupe'], ['paroles', 'Chantez la suite : un tiret par lettre']], s: { 2: ['paroles', 'Chantez la suite, une autre équipe juge'] }, p: [['+3', 'tous les mots'], ['0', 'si vous vous trompez']] },
   juke: { r: [['juke', 'Choisissez un style de musique'], ['t_zik', 'Trois extraits, rien que pour vous'], ['mega', 'Dites le titre et l’artiste']], s: { 2: ['edit', 'Écrivez le titre ou l’artiste'] }, p: [['+3', 'titre et artiste'], ['+1', 'un seul des deux']], ps: [['+3', 'la bonne chanson'], ['+1', 'l’artiste seulement']] },
   images: { r: [['images', 'Une photo s’affiche'], BUZZ, ['eye', 'L’image se cache : répondez']], s: { 2: ['edit', 'L’image se cache : écrivez la réponse'] }, p: BON },
   flou: { r: [['flou', 'Une image floue devient nette'], BUZZ, ['timer', 'Plus vous êtes rapides, plus ça rapporte']], p: [['+5', 'tout de suite'], ['+1', 'à la fin']] },

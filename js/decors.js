@@ -1,7 +1,7 @@
 // Les décors de la télé : un par famille d'épreuves, ton sur ton pour que le texte reste lisible sur toutes les couleurs.
 const N = 'fill="#000"', C = 'fill="#fff"', range = n => Array.from({ length: n }, (_, i) => i);
 const FAMILLES = {
-  concert: ['btm', 'juke', 'fredonne', 'btanime', 'btdisney'], cinema: ['bte', 'btfilm', 'btserie', 'images', 'flou', 'repliques'], theatre: ['mime', 'interdit', 'nioui', 'indices'],
+  concert: ['btm', 'juke', 'paroles', 'fredonne', 'btanime', 'btdisney'], cinema: ['bte', 'btfilm', 'btserie', 'images', 'flou', 'repliques'], theatre: ['mime', 'interdit', 'nioui', 'indices'],
   cahier: ['voyelles', 'anagrammes', 'phrase', 'traduit', 'bac', 'gribouille', 'commun', 'emoji'], monde: ['drapeaux', 'pays', 'carte', 'lieu'], foire: ['pari', 'quitte', 'cash', 'encheres', 'marathon', 'echelle', 'cadeau', 'expert']
 };
 export const familleDe = k => Object.keys(FAMILLES).find(f => FAMILLES[f].includes(k)) || 'studio';

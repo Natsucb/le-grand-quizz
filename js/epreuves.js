@@ -1,6 +1,6 @@
-// Les 42 épreuves. Chaque moteur décrit : init, scène publique, commandes du maître du jeu, actions, messages des équipes.
+// Les épreuves. Chaque moteur décrit : init, scène publique, commandes du maître du jeu, actions, messages des équipes.
 import { BANQUES, GENRES, CHANNEL, BAC, THEMES, STYLES, melange, tirer, marquerVue, marquerLigne, estNulle, ligneEchelle, lignesMarathon, categorie, nomStyle } from './contenu.js';
-import ANECDOTES from '../data/anecdotes.js';
+import ANECDOTES from '../data/anecdotes.js'; import { cacher } from './paroles.js';
 import { h, ico, typo, pl, liste, deEq, ecoule, enJeu } from './ui.js'; import { CARTES as PLANS, versCarte, versGlobe, distance, enKm } from './cartes.js';
 
 const nettoie = s => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
@@ -578,11 +578,74 @@ const marathon = {
   msg() {}, temps(R, H) { H.sfx('temps'); while (R.v.length < 8) R.v.push(0); const n = R.v.filter(Boolean).length; R.etape = 'fin'; H.gagne(R.items[R.i], n * 2, `${n} sur 8`); }
 };
 
+/* ---------- Chantez la suite : une chanson au choix parmi cinq, puis la musique se coupe ---------- */
+const PRIX = 3, CHOIX = 5;
+const chant = {
+  init(R, H, n) { R.items = tours(H, n); R.vus = []; chant.prep(R, H); },
+  prep(R, H) { Object.assign(R, { res: [], etape: 'charge', l: [], dev: null, x: null, ok: null, son: false }); chant.chercher(R, H); },
+  /** Les paroles viennent d'internet : on prépare plus de chansons qu'il n'en faut, et on garde les cinq premières qui répondent. */
+  chercher(R, H) {
+    const j = R.jeton = Math.random(), l = H.tirer('paroles', CHOIX + 4, false, R.vus), la = () => H.vivant(R) && R.jeton === j && R.etape === 'charge'; let reste = l.length;
+    const partir = () => { if (!la()) return; if (R.l.length < 2) { R.etape = 'panne'; return; } R.vus.push(...R.l.map(x => x.q)); R.etape = 'theme'; R.dev = { l: R.l.map((_, i) => Date.now() + 700 + i * 1100) }; H.sfx('revele'); };
+    l.forEach(x => H.paroles(x).then(p => { reste--; if (!la()) return; if (p && R.l.length < CHOIX) R.l.push({ ...x, ly: p }); if (R.l.length === CHOIX || !reste) { partir(); H.maj(); } }));
+    H.apres(10000, partir); // au bout de dix secondes, on joue avec ce qui est arrivé
+  },
+  extrait: R => R.x && ['annonce', 'chante', 'trou', 'reveal'].includes(R.etape) ? R.x : null,
+  jouer(R, H, de = 0) { const x = R.x, j = R.jeton = Math.random(); R.etape = 'chante'; R.son = true; R.t0 = Date.now() - de * 1000; H.stop(); H.extrait('jouer', null, { de, fin: x.ly.cut }); if (!H.auto()) H.apres((x.ly.cut - de + 4) * 1000, () => { if (H.vivant(R) && R.jeton === j) chant.couper(R, H); }); }, // si la télé n'a pas dit qu'elle avait coupé
+  /** La musique vient de s'arrêter, juste avant la ligne à retrouver. */
+  couper(R, H) { if (R.etape !== 'chante') return; H.extrait('stop'); R.son = false; R.jeton = 0; R.etape = 'trou'; H.chrono(30); },
+  butee(R, H) { if (R.etape === 'chante') chant.couper(R, H); else R.son = false; },
+  /** Un extrait qui ne se charge pas : l'équipe choisit une autre chanson. */
+  panne(R, H) { R.l = R.l.filter(x => x !== R.x && x.q !== R.x?.q); R.x = null; R.son = false; R.jeton = 0; H.stop(); if (R.l.length) { R.etape = 'theme'; R.dev = null; } else chant.prep(R, H); },
+  scene(R, t, H) {
+    const e = R.items[R.i], n = H.team(e)?.n || '', x = R.x, s = { tour: e, lab: x ? `${x.w}, ${x.a}` : `Au tour ${deEq(n)}` };
+    if (R.etape === 'charge') s.dit = 'Les chansons arrivent…';
+    if (R.etape === 'panne') { s.dit = 'Les paroles ne répondent pas'; s.info = 'Vérifiez la connexion internet'; }
+    if (R.etape === 'theme') { s.dit = 'Quelle chanson choisissez-vous ?'; s.ch = R.l.map(y => `${y.w} — ${y.a}`); s.rang = true; s.dev = R.dev?.l; }
+    if (R.etape === 'annonce') { s.lab = `Pour ${n}`; s.big = x.w; s.info = x.a; }
+    if (['chante', 'trou', 'reveal'].includes(R.etape)) { const fini = R.etape === 'reveal'; s.kar = { l: x.ly.l, t0: R.t0, on: R.etape === 'chante', mots: fini ? x.ly.mots : cacher(x.ly.mots.join(' ')), ok: fini ? R.ok : null }; if (R.etape === 'trou') s.info = `${pl(x.ly.mots.length, 'mot')} à retrouver`; if (fini) s.res = R.res; }
+    if (t && R.etape !== 'reveal') { // les téléphones disent quoi faire, jamais les paroles
+      const m = t === e; if (R.etape === 'chante') s.dit = 'Tout le monde chante !'; if (R.etape === 'annonce') { s.dit = m ? 'C’est parti !' : `Au tour ${deEq(n)}`; delete s.big; }
+      s.in = { k: 'attente', t: R.etape === 'theme' ? (m ? 'Dites votre choix au maître du jeu' : 'Les chansons sont sur la télé') : R.etape === 'trou' ? (m ? 'Concertez-vous, puis chantez la suite à voix haute' : 'Vous connaissez la suite ? Gardez-la pour vous !') : R.etape === 'chante' ? 'Les paroles sont sur la télé' : '' };
+    }
+    return s;
+  },
+  mj(R, H) {
+    const o = { btns: [], plus: '' }, x = R.x, L = (a, b) => `<div class="mj-ligne"><button data-a="${a}" class="b petit">${b}</button></div>`;
+    if (R.etape === 'charge') o.plus = L('autres', 'Réessayer');
+    if (R.etape === 'panne') o.btns = [B('finir', 'Passer cette épreuve', '', 'skip'), B('autres', 'Réessayer', 'go', 'undo')];
+    if (R.etape === 'theme') { o.lire = `${H.team(R.items[R.i])?.n || ''}, quelle chanson choisissez-vous ?`; o.btns = R.l.map((y, i) => B('chanson', `${y.w}, ${y.a}`, 'go', '', String(i))); }
+    if (['annonce', 'chante'].includes(R.etape)) { o.sec = h(x.ly.mots.join(' ')); o.petit = true; o.plus = L('recommencer', 'Reprendre au début'); }
+    if (R.etape === 'trou') { o.sec = h(x.ly.mots.join(' ')); o.note = 'Il faut tous les mots, dans l’ordre. Une petite différence qui s’entend à peine, ça passe.'; o.btns = [B('faux', 'Raté', 'no', 'no'), B('juste', `Juste +${PRIX}`, 'ok', 'ok')]; o.plus = L('reecouter', 'Repasser les dernières secondes'); }
+    if (R.etape === 'reveal') { o.sec = h(x.ly.mots.join(' ')); o.btns = [suiteTour(R, H)]; }
+    return o;
+  },
+  act(R, H, a, v) {
+    if (a === 'finir' && R.etape === 'panne') return H.fin();
+    if (a === 'autres' && ['charge', 'panne'].includes(R.etape)) return chant.prep(R, H);
+    if (a === 'chanson' && R.etape === 'theme' && R.l[+v]) {
+      R.x = R.l[+v]; marquerVue('paroles', R.x); if (STYLES[R.x.s]) marquerVue('btm', { q: R.x.q }); // la même chanson ne revient pas dans un blind test
+      R.etape = 'annonce'; R.son = false; const j = R.jeton = Math.random(); H.stop(); H.extrait('charger', R.x); H.sfx('revele');
+      if (!H.auto()) H.apres(2600, () => { if (H.vivant(R) && R.jeton === j) chant.jouer(R, H); }); return;
+    }
+    if (a === 'recommencer' && ['annonce', 'chante'].includes(R.etape)) return chant.jouer(R, H);
+    if (a === 'reecouter' && R.etape === 'trou') return chant.jouer(R, H, Math.max(0, R.x.ly.cut - 9));
+    if (a === 'couper') return chant.couper(R, H);
+    if ((a === 'juste' || a === 'faux') && R.etape === 'trou') { // tout le monde entend la vraie suite, avec les mots qui se remplissent
+      const ok = a === 'juste', j = R.jeton = Math.random(), { cut, fin } = R.x.ly; H.stop(); H.sfx(a); H.gagne(R.items[R.i], ok ? PRIX : 0, ok ? 'Paroles retrouvées' : 'Raté'); R.ok = ok; R.etape = 'reveal';
+      H.apres(1300, () => { if (!H.vivant(R) || R.jeton !== j || R.etape !== 'reveal') return; R.son = true; H.extrait('jouer', null, { de: Math.max(0, cut - .2), fin }); });
+    }
+    if (a === 'suivant') { R.jeton = 0; R.son = false; H.extrait('stop'); avancerTour(R, H, chant.prep); }
+  },
+  msg() {}, temps(R, H) { H.sfx('temps'); }
+};
+
 /** La catégorie « Blind tests » du catalogue. */
-export const BLINDS = ['btm', 'bte', 'btfilm', 'btserie', 'btanime', 'btdisney', 'juke'];
+export const BLINDS = ['btm', 'bte', 'btfilm', 'btserie', 'btanime', 'btdisney', 'juke', 'paroles'];
 /** Modes de réponse, affichés dans le programme, le catalogue et l'annonce de chaque épreuve : [icône, nom, explication]. */
 export const MODES = {
   theme: ['theme', 'Thème au choix', 'Une équipe choisit son thème parmi plusieurs, puis répond à voix haute.'],
+  chant: ['paroles', 'À vous de chanter', 'Une équipe choisit sa chanson, puis chante la suite à voix haute.'],
   tour: ['mega', 'Chacun son tour', 'Le maître du jeu s’adresse à une seule équipe, qui répond à voix haute.'],
   mixte: ['anagrammes', 'Tour, puis reprise', 'Une question par équipe, à voix haute. Si elle rate, les autres peuvent reprendre au buzzer.'],
   buzz: ['buzz', 'Au buzzer', 'La première équipe qui buzze répond à voix haute.'],
@@ -590,12 +653,12 @@ export const MODES = {
   ecrit: ['tel', 'Réponse écrite', 'Toutes les équipes écrivent en même temps, en silence, sur leur téléphone.'],
   carte: ['lieu', 'Un point sur la carte', 'Toutes les équipes placent un point sur la carte de leur téléphone, en même temps.']
 };
-export const mode = k => { const m = EPREUVES[k].m; return m === themes || m === grille || m === echelle ? 'theme' : m === encheres ? 'offre' : m === buzzer ? 'buzz' : m === globe ? 'carte' : REPRISE.includes(k) ? 'mixte' : EPREUVES[k].tour ? 'tour' : 'ecrit'; };
+export const mode = k => { const m = EPREUVES[k].m; return m === themes || m === grille || m === echelle ? 'theme' : m === chant ? 'chant' : m === encheres ? 'offre' : m === buzzer ? 'buzz' : m === globe ? 'carte' : REPRISE.includes(k) ? 'mixte' : EPREUVES[k].tour ? 'tour' : 'ecrit'; };
 
 /** Ce qui part vers les téléphones et la télé : le maître du jeu est seul à voir les questions et les réponses. La télé y ajoute ensuite les images et les questions à propositions (tele, dans hote.js). */
 export function publique(s) {
   s = { ...s };
-  for (const k of ['q', 'ind', 'ch', 'lu', 'gros', 'puces', 'liste', 'rep', 'note', 'bon', 'emo', 'mot', 'img', 'map', 'pre', 'disque', 'niv', 'recap']) delete s[k];
+  for (const k of ['q', 'ind', 'ch', 'lu', 'gros', 'puces', 'liste', 'rep', 'note', 'bon', 'emo', 'mot', 'img', 'map', 'pre', 'disque', 'niv', 'recap', 'kar', 'dev', 'rang']) delete s[k];
   if (!s.tour) { delete s.lab; delete s.th; } if (s.in?.k === 'buzz') delete s.ech;
   return s;
 }
@@ -608,6 +671,7 @@ export function courante(R) {
   if (m === saisie) return o(x.q, x.q, `${x.n} ${x.unite || ''}`.trim());
   if (m === oral) { const y = oral.q(R); return t === 'mise' ? null : o(y.src, y.img || y.l ? `${y.q} (${y.img ? y.src : y.l.join(', ')})` : y.q, y.img || y.l ? '' : y.ch[y.bon]); }
   if (m === themes) { const y = themes.q(R); return y && (t === 'question' || t === 'jeu') ? R.k === 'juke' ? o(y.q, `${y.w} — ${y.a}`) : o(y.q, y.q, y.r, y.b) : null; }
+  if (m === chant) return R.x && t !== 'panne' ? o(R.x.q, `${R.x.w} — ${R.x.a}`) : null;
   if (m === grille) return R.choix ? deux(grille.q(R)) : null;
   if (m === echelle) return R.niv ? deux(echelle.q(R)) : null;
   if (m === nioui) return t === 'jeu' ? o(R.qs[R.c], R.qs[R.c]) : null;
@@ -625,6 +689,7 @@ export function remplacer(R, H) {
   if (m === rafale) { const y = autre(R.qs.map(q => q.q)); if (y) R.qs[R.c] = y; return !!y; }
   if (m === nioui) { const y = autre(R.qs); if (y) R.qs[R.c] = y.q; return !!y; }
   if (m === encheres && t === 'jeu') { H.fond(null); }
+  if (m === chant) { H.stop(); H.extrait('stop'); chant.prep(R, H); return true; }
   if (m === themes) {
     const y = (R.k === 'juke' ? H.duStyle(R.choisi, 60) : H.duTheme(R.choisi, Array(60).fill(themes.q(R).niv || 2))).find(z => !R.qs.some(q => q.q === z.q)); if (!y) { if (R.k !== 'expert' || R.c + 1 >= R.qs.length) return false; R.qs.splice(R.c, 1); themes.noter(R); return true; }
     if (t === 'question') H.stop(); if (R.k === 'juke') { H.extrait('stop'); R.son = false; }
@@ -646,7 +711,7 @@ export function parole(R) {
   if (R.carton) return { k: 'carton', id: R.carton };
   const m = EPREUVES[R.k].m, t = R.etape;
   if (t === 'main') return { k: 'eq', id: R.main };
-  if (t === 'ouvert' && m.buzz) return { k: 'buzz' };
+  if (t === 'ouvert' && m.buzz) return { k: 'buzz' }; if (m === chant && !['theme', 'trou'].includes(t)) return null;
   if (['reveal', 'fin', 'offres', 'lettre'].includes(t)) return null;
   if (EPREUVES[R.k].tour) return t === 'lecture' ? { k: 'mj' } : { k: 'eq', id: R.cible || R.items[R.i] };
   if (m === encheres && t === 'jeu') return { k: 'eq', id: R.eq };
@@ -671,6 +736,7 @@ function consigneMj(R, H) {
   if (t === 'ouvert' && m !== buzzer && m.buzz) return 'Raté ! Les autres équipes peuvent buzzer pour reprendre la question.';
   if (m === oral) return { mise: `Annoncez le sujet. ${n} mise de 1 à 5 points.`, aide: `Lisez la question sans les propositions. ${n} choisit cash, carré ou duo.`, question: x && oral.q(R).img ? `${montre} Seule ${n} répond.` : R.k === 'cash' ? (R.aide === 'cash' ? `${n} répond sans aide.` : `Lisez les propositions affichées. ${n} répond.`) : R.k === 'vf' ? `Lisez l’affirmation. ${n} répond « vrai » ou « faux ».` : R.k === 'ordre' ? `Lisez les quatre éléments. ${n} donne son ordre à voix haute.` : `Lisez la question et les propositions. Seule ${n} répond.` }[t];
   if (m === themes) { const c = R.cible && equipe(H.team(R.cible)?.n); return { theme: R.k === 'cadeau' ? `Lisez les trois thèmes. ${n} choisit le pire pour une équipe adverse.` : `Lisez les trois ${R.k === 'juke' ? 'styles' : 'thèmes'}. ${n} en choisit un.`, rival: `${n} désigne l’équipe qui reçoit le cadeau.`, pret: `${n} désigne la personne qui répond. Lisez ensuite les questions à la suite, sans pause.`, jeu: 'Lisez la question, touchez Juste ou Faux, et la suivante arrive aussitôt.', decide: `Demandez à ${n} : vous gardez vos points, ou vous continuez ?`, question: R.k === 'juke' ? `Lancez l’extrait. ${n} donne le titre et l’artiste.` : `Lisez la question. Seule ${c || n} répond.` }[t]; }
+  if (m === chant) return { charge: 'Les cinq chansons arrivent dans quelques secondes.', panne: 'Les paroles viennent d’internet et elles n’arrivent pas. Réessayez, ou passez cette épreuve.', theme: `Les chansons sont sur la télé. ${n} en choisit une, touchez-la ici.`, annonce: 'La musique part toute seule.', chante: 'On chante avec la télé ! La musique va se couper toute seule.', trou: `${n} chante la suite, ou la dit. Les autres équipes ne soufflent pas.` }[t];
   if (m === grille) return t === 'theme' ? `${n} touche sa case sur son téléphone. Vous pouvez aussi la toucher ici.` : `Lisez la question. Seule ${n} répond.`;
   if (m === nioui) return t === 'pret' ? `${n} choisit une personne. Elle devra tenir 45 secondes.` : 'Posez vite les questions. À la première erreur, touchez « Il l’a dit ! ».';
   if (m === buzzer) return x.ch ? `${x.neuf ? 'Nouvelle série : annoncez d’abord les trois cases. ' : ''}Lisez « ${x.q} » et attendez qu’une équipe buzze.` : x.m ? (R.son ? 'Écoutez : la musique s’arrête dès qu’une équipe buzze.' : 'Montez le son et lancez l’extrait.') : R.flou ? 'L’image devient nette toute seule. La première équipe qui la reconnaît buzze.' : x.ind ? 'Lisez l’indice. Si personne ne buzze, donnez le suivant.' : x.img ? 'Tout le monde regarde la télé. La première équipe qui reconnaît l’image buzze.' : x.emo || x.mot ? (H.tele() ? 'C’est affiché sur la télé. La première équipe qui trouve buzze.' : montre) : x.puces ? 'Lisez les quatre mots et attendez qu’une équipe buzze.' : 'Lisez à voix haute et attendez qu’une équipe buzze.';
@@ -731,6 +797,7 @@ export const EPREUVES = {
   cadeau: E('Cadeau empoisonné', themes, 'rouge', 'Donnez à une autre équipe le thème qu’elle va détester', ['On vous propose trois thèmes. Choisissez-en un et donnez-le à l’équipe de votre choix, de préférence celle que ça embête le plus.', 'L’équipe qui le reçoit doit répondre à une question dessus.', 'Si elle trouve, elle gagne 2 points. Si elle se trompe, c’est vous qui les gagnez.'], 1, 'cadeaux', 1, true),
   expert: E('L’Expert', themes, 'jaune', 'Une personne répond seule, sur le thème choisi par son équipe', ['Votre équipe choisit un thème parmi trois, puis la personne qui s’y connaît le mieux.', 'Cette personne répond seule pendant 45 secondes. Les autres n’ont pas le droit de souffler.', 'Chaque bonne réponse rapporte 1 point. Si elle ne sait pas, elle dit « je passe ».'], 1, 'thèmes', 1.8, true),
   juke: E('Le Juke-box', themes, 'violet', 'Vous choisissez un style de musique, on vous passe trois extraits', ['On vous propose trois styles de musique. Choisissez celui que vous connaissez le mieux.', 'On vous passe trois extraits, rien que pour vous. Pas besoin de buzzer.', 'Pour chaque extrait, le titre ou l’artiste rapporte 1 point. Si vous donnez les deux, vous gagnez 3 points.'], 1, 'styles', 2.2, true),
+  paroles: { ...E('Chantez la suite', chant, 'rose', 'La musique se coupe : à vous de retrouver la suite des paroles', ['Cinq chansons s’affichent sur la télé. À votre tour, choisissez celle que vous connaissez le mieux.', 'La chanson passe avec ses paroles à l’écran, puis la musique se coupe. Chantez la suite : chaque tiret est une lettre, et on vous dit combien il y a de mots.', 'Si vous avez tous les mots, vous gagnez 3 points, quelle que soit la chanson. Si vous vous trompez, personne ne peut reprendre la main.'], 1, 'chanson', 1.8, true), ecran: true },
   grille: E('La Grille', grille, 'bleu', 'Vous choisissez un thème et une difficulté de 1 à 4 dans la grille', ['La grille a cinq thèmes, avec des questions à 1, 2, 3 et 4 points. Plus une question vaut de points, plus elle est difficile.', 'À votre tour, touchez une case sur votre téléphone, par exemple « Cinéma pour 3 ». Chaque case ne sert qu’une fois.', 'Si vous vous trompez, vous ne perdez rien, mais les autres équipes peuvent buzzer pour gagner la moitié des points.'], 2, 'cases', 1, true),
   nioui: E('Ni oui ni non', nioui, 'vert', 'Tenez 45 secondes sans dire « oui » ni « non »', ['Une personne de l’équipe répond aux questions du maître du jeu pendant 45 secondes.', 'Elle ne doit dire ni « oui » ni « non ». « Ouais », « si » et les signes de tête sont interdits aussi, et il faut répondre à chaque fois.', 'Si elle tient jusqu’au bout, elle gagne 3 points. Si elle craque après 30 secondes, elle en gagne 2, et 1 seul après 15 secondes.'], 1, 'passages', 1.4, true),
   marathon: E('Le Grand Huit', marathon, 'rouge', 'Huit questions à retenir, puis huit réponses dans l’ordre', ['Une personne par équipe vient jouer, sans aide. On lui lit huit questions à la suite, et elle ne répond pas encore.', 'Elle a ensuite 60 secondes pour donner les huit réponses dans l’ordre. Si elle a un trou, elle dit « je passe ».', 'Chaque bonne réponse rapporte 2 points. Avec huit sur huit, elle gagne 4 points de plus.'], 1, 'passage', 2.2, true)
@@ -745,7 +812,7 @@ export const FORMULES = {
   classique: { nom: 'Classique', pour: 'Culture, musique et mime : la soirée type.', liste: [['qcm', 2], ['echelle', 1], ['btm', 8], ['serieux', 1], ['cash', 1], ['mime', 1], ['cadeau', 1], ['bte', 8], ['quitte', 1], ['marathon', 1]] },
   ecran: { nom: 'Plein les yeux', pour: 'Des photos, des drapeaux et des cartes. Il faut une télé.', liste: [['images', 6], ['lieu', 4], ['drapeaux', 1], ['emoji', 6], ['flou', 6], ['bte', 6], ['pays', 1], ['lieu', 4], ['marathon', 1]] },
   marathon: { nom: 'Grande soirée', pour: 'Le grand jeu, avec un peu de tout.', liste: [['qcm', 2], ['carte', 1], ['btm', 10], ['cash', 2], ['interdit', 1], ['grille', 3], ['bte', 10], ['serieux', 2], ['nioui', 1], ['cadeau', 1], ['nombre', 4], ['juke', 1], ['expert', 1], ['indices', 4], ['encheres', 2], ['quitte', 1], ['marathon', 1]] },
-  blind: { nom: 'Spécial blind test', pour: 'Rien que de la musique : chansons, films, séries, animes et Disney.', liste: [['btm', 8], ['btfilm', 6], ['btdisney', 6], ['juke', 1], ['btserie', 6], ['btanime', 6], ['btm', 8]] },
+  blind: { nom: 'Spécial blind test', pour: 'Rien que de la musique : chansons, films, séries, animes et Disney.', liste: [['btm', 8], ['btfilm', 6], ['btdisney', 6], ['paroles', 1], ['juke', 1], ['btserie', 6], ['btanime', 6], ['btm', 8]] },
   lettres: { nom: 'Mots et méninges', pour: 'Proverbes, lettres et logique.', liste: [['phrase', 8], ['voyelles', 6], ['plusmoins', 2], ['commun', 6], ['interdit', 1], ['ordre', 1], ['nioui', 1], ['traduit', 8], ['cash', 1], ['marathon', 1]] },
-  musique: { nom: 'Musique et écran', pour: 'Blind tests, répliques et emojis.', liste: [['btm', 10], ['juke', 1], ['fredonne', 1], ['bte', 10], ['repliques', 8], ['juke', 1], ['emoji', 6]] }
+  musique: { nom: 'Musique et écran', pour: 'Blind tests, répliques et emojis.', liste: [['btm', 10], ['paroles', 1], ['fredonne', 1], ['bte', 10], ['repliques', 8], ['juke', 1], ['emoji', 6]] }
 };

@@ -26,7 +26,7 @@ export function creerScene(monde, salle, calme, refaire) {
   function composer(ecran, l, h, V) {
     el = ecran; L = l; H = h; tour++; if (el) {
         // rien à montrer que des mots : l'emblème du thème ou de l'épreuve tient la scène
-      const S = V?.phase === 'jeu' ? V.sc : null, nu = S && !el.querySelector('.visuel,.emo,.lettres,.platine,.grille,.ech,.res,.tuiles,.recap,.indices,.puces,.ordre-l') && !/^[^a-z]*$|^.{0,5}$/i.test(el.querySelector('.geant')?.textContent.trim() ?? 'mots ici'); if (nu && !el.querySelector('.embleme')) el.insertAdjacentHTML('afterbegin', '<i class="embleme"></i>');
+      const S = V?.phase === 'jeu' ? V.sc : null, nu = S && !el.querySelector('.visuel,.emo,.lettres,.platine,.grille,.ech,.res,.tuiles,.recap,.indices,.puces,.ordre-l,.kar') && !/^[^a-z]*$|^.{0,5}$/i.test(el.querySelector('.geant')?.textContent.trim() ?? 'mots ici'); if (nu && !el.querySelector('.embleme')) el.insertAdjacentHTML('afterbegin', '<i class="embleme"></i>');
       decouper(); let r = 0; const vus = {}, cle = s => (vus[s] = (vus[s] || 0) + 1, s + '#' + vus[s]), base = V ? V.phase + (V.ep?.no || '') : '';
       for (const n of el.querySelectorAll(BLOCS)) {
         if (!n.offsetWidth) continue; const st = getComputedStyle(n); if (st.visibility === 'hidden') continue; const c = st.getPropertyValue('--b').trim() || FOND, ray = parseFloat(st.getPropertyValue('--rb')) || .3, ep = parseFloat(st.getPropertyValue('--pb')) || .3, b = boite(n), petit = n.matches('.ech span,.grille span');
