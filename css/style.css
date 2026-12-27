@@ -450,3 +450,9 @@ button.lien{background:none;border:0;padding:4px 8px;font:inherit;text-decoratio
 .tv.de-pres:not(.d3) .tv-scene:not(:has(.tuiles)):has(.photo,.drapeau,.pays)>:is(.etiq,.enjeu){order:-2;margin:0}.tv.de-pres:not(.d3) .tv-scene:not(:has(.tuiles)):has(.photo,.drapeau,.pays)>.etiq,.montre:has(.photo:not(.mappe)) .etiq{background:#FFC61A;color:#16103A;font-weight:800;font-size:min(5.4vh,4.4vw);padding:.2em .75em .28em;border-radius:99px}.tv.de-pres:not(.d3) .tv-scene:has(.photo)>.enjeu{font-size:min(5.4vh,4.4vw)}
 .flou img{transition:filter .22s linear}
 .tv.de-pres:not(.d3) .tv-jeu.visuelle:has(.photo)>.main-a{margin-top:1vh;font-size:min(4.6vh,4.6vw);padding:.2em .7em .28em}
+/* Téléphone : le halo du buzzer s'arrête au bord de l'écran, sinon la page glisse sur le côté */
+.eq>#app{overflow-x:clip}
+/* Rafale, iPad du maître du jeu : le résumé tient sur deux colonnes, pour moins faire défiler */
+@media(min-width:900px){.mj-jeu .recap{grid-template-columns:1fr 1fr}.mj-jeu .recap li{font-size:16px;grid-template-columns:auto 1fr minmax(0,auto)}.mj-jeu .recap li>b{max-width:11em}.mj-jeu:has(.recap)>.mj-scene{min-height:0}}
+/* Emojis à deviner, écran du maître du jeu */
+.mj-scene .emo{font-size:clamp(40px,11vmin,88px);line-height:1.15;letter-spacing:.06em;text-align:center}
