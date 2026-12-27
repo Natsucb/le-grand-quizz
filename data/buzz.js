@@ -1750,7 +1750,7 @@ jo2|Quel engin pilotent les Jamaïcains de « Rasta Rockett » ?|Un bobsleigh|Le
 jo2|Quel sprinteur américain a gagné quatre titres à Berlin, en 1936 ?|Jesse Owens
 jo2|Quelle danse née dans la rue est devenue une épreuve à Paris en 2024 ?|Le breakdance (breaking)|Elle ne sera pas au programme suivant, à Los Angeles.
 jo2|Quel sport associe ski de fond et tir à la carabine ?|Le biathlon|Le cœur bat à toute vitesse, et il faut viser une cible grande comme une balle de golf quand on tire couché. Un raté, et c'est souvent un tour de plus à skier.
-jo2|Quel biathlète français a gagné cinq titres olympiques ?|Martin Fourcade|Un sixième lui est revenu après coup, quand un Russe a été puni pour dopage.
+jo2|Quel biathlète français a six titres olympiques ?|Martin Fourcade|Il a reçu le sixième en 2026, seize ans après la course : le vainqueur russe a été puni pour dopage.
 jo2|Dans quel sport brillent les frères Félix et Alexis Lebrun ?|Le tennis de table
 jo2|Dans quelle ville grecque allume-t-on la flamme, avec un miroir et le soleil ?|Olympie
 jo3|Quelle gymnaste roumaine de 14 ans a eu la première note de 10, en 1976 ?|Nadia Comaneci|Le tableau n'était pas prévu pour : il a affiché 1,00.
@@ -1769,7 +1769,7 @@ basket2|Quelle équipe de Boston joue en vert, avec un trèfle ?|Les Celtics
 basket2|Comment surnommait-on l'équipe américaine des Jeux de Barcelone ?|La Dream Team|Jordan, Magic Johnson, Larry Bird... Ses adversaires lui demandaient des autographes.
 basket2|Quelle faute commet-on en avançant ballon en main, sans dribbler ?|Un marcher
 basket2|Quel pivot français a été élu quatre fois meilleur défenseur de la NBA ?|Rudy Gobert
-basket2|Quel pivot géant des Lakers est surnommé « Shaq » ?|Shaquille O'Neal|Il chausse du 57.
+basket2|Quel pivot géant des Lakers est surnommé « Shaq » ?|Shaquille O'Neal|Il mesure 2,16 mètres.
 basket2|Quel joueur grec surnomme-t-on le « Greek Freak » ?|Giannis Antetokounmpo|Enfant, il vendait des lunettes et des montres dans les rues d'Athènes.
 basket2|Quel pivot serbe de Denver adore les chevaux de course ?|Nikola Jokić|Le soir de son titre, il a demandé quand il pourrait rentrer à la maison.
 basket2|Quelle équipe de New York joue au Madison Square Garden ?|Les Knicks

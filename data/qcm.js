@@ -882,7 +882,7 @@ noelt2|Quel jour fête-t-on Noël en Russie ?|Le 7 janvier|Le 24 décembre|Le 31
 noelt2|Quel jour les enfants espagnols reçoivent-ils surtout leurs cadeaux ?|Le 6 janvier|Le 24 décembre|Le 28 décembre|Le 1er janvier|Ce sont les Rois mages qui les apportent.
 noelt2|Quel code postal faut-il écrire pour le Père Noël canadien ?|H0H 0H0|N0E 1L0|P3R 3N0|S4P 1N0|Des milliers de bénévoles répondent aux lettres, dans une trentaine de langues.
 noelt3|Sans compter Rudolphe, combien de rennes tirent le traîneau ?|Huit|Six|Dix|Douze|Ils viennent d'un poème américain de 1823.
-noelt3|Quelle reine de France a fait installer un sapin à Versailles en 1738 ?|Marie Leszczynska|Marie-Antoinette|Anne d'Autriche|Catherine de Médicis
+noelt3|Quelle reine de France aurait fait installer un sapin à Versailles en 1738 ?|Marie Leszczynska|Marie-Antoinette|Anne d'Autriche|Catherine de Médicis
 noelt3|Dans quel pays la chèvre de paille géante de Gävle est-elle souvent brûlée par des farceurs ?|La Suède|La Finlande|L'Autriche|L'Islande|Depuis 1966, elle est partie en fumée une fois sur deux ou presque.
 college1|Quel mot est bien écrit ?|Parmi|Parmis|Parmit|Parmie
 college1|« J'ai couru » est à quel temps ?|Au passé composé|À l'imparfait|Au plus-que-parfait|Au passé simple
