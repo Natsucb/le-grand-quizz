@@ -167,7 +167,7 @@ Pour remonter les musiques d'attente : `python3 tools/fonds.py <dossier des morc
 - [three.js](https://threejs.org), allégé dans `vendor/three.mjs` : licence MIT.
 - Cartes : Natural Earth, domaine public. Régions de France : IGN et Insee, contours simplifiés par [Grégoire David](https://github.com/gregoiredavid/france-geojson), Licence Ouverte.
 - Logos : [Simple Icons](https://simpleicons.org) et [SVG Logos](https://github.com/gilbarbara/logos), dessins en CC0. Les marques et leurs logos appartiennent à leurs propriétaires.
-- Photos des célébrités, des monuments et des objets : Wikimedia Commons, avec l'auteur et la licence affichés sous chaque photo à la révélation.
+- Photos des célébrités et des monuments : Wikimedia Commons. Photos des objets de « C'est combien ? » : Wikimedia Commons, Open Food Facts, Open Beauty Facts et Open Products Facts (CC BY-SA 3.0), ou la photo du site de la marque ou du magasin. L'auteur ou la source est affiché sous chaque photo à la révélation.
 - Polices Bagel Fat One et Bricolage Grotesque : SIL Open Font License.
 - Extraits musicaux : Deezer et iTunes, © leurs ayants droit.
 - Paroles de Chantez la suite : LRCLIB, lues au moment de jouer, © leurs ayants droit.

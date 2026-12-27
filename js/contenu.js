@@ -69,7 +69,7 @@ export const BANQUES = {
   lieu: L(lieux).map(([c, nom, lat, lon, anec]) => ({ th: 'geo', c, nom, q: ouEst(nom), lat: +lat, lon: +lon, anec })),
   // sans : la version où le nom a été effacé, à montrer tant que la réponse n'est pas tombée. o : l'endroit d'où part le zoom, en % de l'image.
   logos: L(logos).map(([r, ok, f, sans, fond, o, anec]) => ({ th: 'marque', q: `Logo : ${r}`, r, note: ok ? `On accepte aussi : ${ok.split(';').join(', ')}.` : '', img: `img/logos/${f}.svg`, sans: sans ? `img/logos/${f}-sans.svg` : '', fond: fond || '#fff', o: o.split(',').map(Number), anec })),
-  prix: L(prix).map(([q, n, anec, img, cadre, cr]) => ({ th: 'argent', q, n: +n, anec, img, cadre: cadre.split(',').map(Number), cr })),
+  prix: L(prix).map(([q, n, anec, img, cadre, cr, fam]) => ({ th: 'argent', fam, q, n: +n, anec, img, cadre: cadre.split(',').map(Number), cr })),
   images: L(images).map(([type, r, ok, img, cadre, cr]) => ({ th: { Film: 'cine', 'Série': 'serie', Anime: 'anime', 'Dessin animé': 'disney', 'Jeu vidéo': 'jv', 'Célébrité': 'hist', Lieu: 'geo', Tableau: 'art' }[type], type, q: `${type} : ${r}`, r, note: ok ? `On accepte aussi : ${ok.split(';').join(', ')}.` : '', img, cadre: cadre.split(',').map(Number), cr })),
   btm: musique.map(m => ({ ...m, q: m.w + m.a, th: m.s })),
   bte: ecran.map(m => ({ ...m, q: m.o + m.w, th: m.s })),
@@ -144,8 +144,8 @@ export function tirer(banque, n, exclus = [], marquer = true, plan = null) {
       sortis.add(x); pris.push(x);
     }
     return melange(pris); };
-  const choisir = (liste, k) => { if (plan) return parNiveau(liste, plan.slice(-k)); if (genre) { const o = new Set(), l = melange(liste), neufs = l.filter(x => !o.has(x.o) && o.add(x.o)); return [...neufs, ...l.filter(x => !neufs.includes(x))].slice(0, k); } if (banque === 'btm' || banque === 'bte') return doser(liste, k); const pris = [], nb = {}, poids = x => nb[x.th] || 0; liste = melange(liste);
-    while (pris.length < k && liste.length) { let m = 0; for (let i = 1; i < liste.length; i++) if (poids(liste[i]) < poids(liste[m])) m = i; const [x] = liste.splice(m, 1); nb[x.th] = (nb[x.th] || 0) + 1; pris.push(x); } return pris; };
+  const choisir = (liste, k) => { if (plan) return parNiveau(liste, plan.slice(-k)); if (genre) { const o = new Set(), l = melange(liste), neufs = l.filter(x => !o.has(x.o) && o.add(x.o)); return [...neufs, ...l.filter(x => !neufs.includes(x))].slice(0, k); } if (banque === 'btm' || banque === 'bte') return doser(liste, k); const pris = [], nb = {}, rayon = x => x.fam || x.th, poids = x => nb[rayon(x)] || 0; liste = melange(liste);
+    while (pris.length < k && liste.length) { let m = 0; for (let i = 1; i < liste.length; i++) if (poids(liste[i]) < poids(liste[m])) m = i; const [x] = liste.splice(m, 1); nb[rayon(x)] = (nb[rayon(x)] || 0) + 1; pris.push(x); } return pris; };
   const piocher = (base, n) => {
   let out = choisir(base.filter(x => !vues.has(cle(x))), n);
   if (out.length < n) { // tout est déjà passé : on reprend les plus anciennes, jamais celles des dernières parties
