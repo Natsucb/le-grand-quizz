@@ -1,6 +1,6 @@
 // Les épreuves. Chaque moteur décrit : init, scène publique, commandes du maître du jeu, actions, messages des équipes.
 import { BANQUES, GENRES, CHANNEL, BAC, THEMES, STYLES, melange, tirer, marquerVue, marquerLigne, estNulle, ligneEchelle, lignesMarathon, categorie, nomStyle } from './contenu.js';
-import ANECDOTES from '../data/anecdotes.js'; import { cacher } from './paroles.js';
+import { vuesDe } from './oeuvres.js'; import ANECDOTES from '../data/anecdotes.js'; import { cacher } from './paroles.js';
 import { h, ico, typo, pl, liste, deEq, ecoule, enJeu } from './ui.js'; import { CARTES as PLANS, versCarte, versGlobe, distance, enKm } from './cartes.js';
 
 const nettoie = s => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
@@ -57,7 +57,7 @@ const buzzer = {
     if (R.flou && !rev) s.flou = R.flou;
     if (x.ind) s.ind = x.ind.slice(0, R.nb);
     if (x.ind && !rev) s.info = `${pl(6 - R.nb, 'point')} en jeu`;
-    if (x.m) s.disque = { on: R.son, cov: rev ? x.m.c : null };
+    if (x.m) { const v = vuesDe(x.m); s.disque = { on: R.son, cov: rev ? x.m.c : null, vues: rev ? v : null }; if (v) s.pre = v.l; }
     if (rev) { s.rep = x.rep; s.res = R.res; if (x.ch) s.bon = x.ch.indexOf(x.rep); }
     s.main = R.etape === 'main' ? R.main : null;
     if (x.puces) s.lu = 1;

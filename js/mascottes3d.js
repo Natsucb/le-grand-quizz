@@ -61,9 +61,9 @@ const BRAS = { calme: [.0, .0], dodo: [-.3, -.3], triste: [-.4, -.4], joie: [9, 
 const poseeEn = (o, p) => { o.position.set(p[0], p[1], p[2]); return o; };
 /** Construit une mascotte. deco : { t : couleur, h : chapeau, l : lunettes, c : cou, m : main, d : dos }. Rend { g, humeur(h), animer(t, dt), couronner(oui), pret(f) } ; f est appelée quand la sculpture est là. */
 export function creerMascotte(k, deco = {}) {
-  if (!MASCOTTES[k]) k = Object.keys(MASCOTTES)[0]; deco = deco || {}; const g = new T.Group(), corps = new T.Group(); g.add(corps); let S = null, vif = true; const suite = [];
+  if (!MASCOTTES[k]) k = Object.keys(MASCOTTES)[0]; deco = deco || {}; const g = new T.Group(), geste = new T.Group(), assise = new T.Group(), corps = new T.Group(); g.add(geste); geste.add(assise); assise.add(corps); let S = null, vif = true; const suite = [];
   const acc = Object.entries(ACCESSOIRES).map(([c, { l }]) => l[deco[c]] && [c, deco[c]]).filter(Boolean), noms = [k, 'roi', ...acc.map(a => a[1])];
-  let hum = '', cible = [0, 0], saut = 0, reg = 0, dan = 0, ner = 0, roi = false, cligne = 0; const dec = Math.random() * 9, a = [0, 0]; const yeux = [], bras = [], parts = {}, mobiles = []; let larme, chap, cour, voix, ly = 0, mach, sc = [];
+  let hum = '', cible = [0, 0], saut = 0, reg = 0, dan = 0, ner = 0, roi = false, cligne = 0; const dec = Math.random() * 9, a = [0, 0]; const yeux = [], bras = [], parts = {}, mobiles = []; let bouge = false, larme, chap, cour, voix, ly = 0, mach, sc = [];
   function construire() {
     S = lus[k]; geoOeil(); const pal = tonsDe(k)[deco.t] || tonsDe(k)[0], id = k + (deco.t || 0); const fixe = [], os = {}, hu = {};
     for (const p of S.pieces) { if (MOUVANTS.has(p.n)) (hu[p.n] ||= []).push(p); else if (p.o !== 'corps') (os[p.o + (p.s ? '!' + p.s : '') + (p.p ? p.p[0] : '')] ||= []).push(p); else if (p.s) (os['corps!' + p.s] ||= []).push(p); else fixe.push(p); }
@@ -87,7 +87,7 @@ export function creerMascotte(k, deco = {}) {
       const arcs = h === 'joie' && parts.rieur; yeux.forEach(y => { y.o.visible = !arcs; y.c.visible = h === 'dodo'; });
     },
     jeter() { vif = false; g.traverse(o => { if (o.geometry?.userData.jetable) o.geometry.dispose(); }); }, couronner(oui) { roi = oui; if (!S) return; cour.visible = oui; if (chap) chap.visible = !oui; sc.forEach(([c, o]) => { o.visible = c === 'h' ? !oui && !chap : !lus[deco[c]]; }); }, yeux: () => yeux.map(() => 1 - cligne), sauter() { saut = 1; },
-    /** o : { regard : tourner la tête vers quelqu'un, danse : ce qu'on entend (0 à 1), stress : le temps presse } */
+    /** o : { regard : tourner la tête vers quelqu'un, danse : ce qu'on entend (0 à 1), stress : le temps presse, geste : la pose d'une emote (js/emotes.js) } */
     animer(t, dt, o = {}) {
       if (!S) return; reg += ((o.regard || 0) - reg) * Math.min(1, dt * 4); dan += ((hum === 'calme' || hum === 'joie' ? o.danse || 0 : 0) - dan) * Math.min(1, dt * 3); ner += ((hum === 'calme' ? o.stress || 0 : 0) - ner) * Math.min(1, dt * 3);
       const u = t + dec, vite = 1 - Math.exp(-dt * 9), joie = hum === 'joie', ph = u * (joie ? 7.5 : 1), bond = joie ? Math.abs(Math.sin(ph)) : 0; saut = Math.max(0, saut - dt * 1.5); const s2 = Math.sin(saut * Math.PI);
@@ -98,6 +98,7 @@ export function creerMascotte(k, deco = {}) {
       yeux.forEach(y => { y.p.rotation.set(-.98 + cligne * 1.75, 0, hum === 'triste' ? y.s * -.32 : 0); if (!S.neon) y.b.rotation.set(ry, rx, 0); else y.o.scale.y = y.y * Math.max(.08, 1 - cligne * .92); });
       const cri = .55 + .45 * Math.sin(u * 13) * Math.sin(u * 5.3); if (voix && hum === 'parle') voix.scale.y = .45 + .7 * cri; if (mach) mach.rotation.x += ((hum === 'parle' ? .12 + .5 * cri : OUV[hum] * (S.ouv || .55)) - mach.rotation.x) * Math.min(1, dt * 20);
       for (const [n, h, i] of mobiles) { if (n === 'queue') h.rotation.set(0, Math.sin(u * (joie ? 9 : 2.2)) * (joie ? .3 : .16), Math.sin(u * 1.6) * .05); else if (n === 'tige') h.rotation.set(Math.cos(u * 3.1) * .05, 0, Math.sin(u * (joie ? 15 : 2.7) + i) * (joie ? .2 : .07)); else if (n === 'aile') { h.rotation.x = Math.sin(u * 27) * .16; h.rotation.y = Math.sin(u * 27 + 1) * .1; } else if (n === 'dos') h.rotation.x = .04 + Math.sin(u * 2.3) * .025 + bond * .16; else if (n === 'fil') h.rotation.z = -bras[1].rotation.z - corps.rotation.z + Math.sin(u * 1.7) * .08; }
+      { const q = o.geste; if (q) { const c = q.c ? S.b[1] : 0; geste.position.set(q.x, q.y + c, q.z); assise.position.y = -c; geste.rotation.set(q.rx, q.ry, q.rz); geste.scale.set(2 - q.sy, q.sy, 2 - q.sy); [q.bg, q.bd].forEach((v, i) => { const b = bras[i], but = (i ? 1 : -1) * (S.br + v * (S.lv - S.br)); b.rotation.z += (but - b.rotation.z) * q.force; b.rotation.x += q.ax; }); bouge = true; } else if (bouge) { bouge = false; geste.position.set(0, 0, 0); assise.position.y = 0; geste.rotation.set(0, 0, 0); geste.scale.set(1, 1, 1); } }
       if (larme.visible) { const q = (u * .6) % 1; larme.position.y = ly - q * .28; larme.position.z = S.lr[2] + .02 + q * .03; const e = .036 * (1 - q * .7); larme.scale.set(e, e * 1.35, e); } if (cour.visible) cour.children[0].rotation.y = u * .6;
     } };
   if (noms.every(n => lus[n])) construire(); else { const u = Promise.allSettled(noms.map(charger)); u.then(() => { if (vif && lus[k] && lus.roi) construire(); }); }

@@ -1,5 +1,5 @@
 // Le plateau de la télé : un pupitre par équipe, sa mascotte derrière. Il vit hors de l'écran de jeu, pour que les animations ne repartent pas à zéro à chaque mise à jour.
-import { h, teinte, humeur } from './ui.js'; import { mascotte } from './mascottes.js'; import { decorDe, familleDe } from './decors.js';
+import { h, teinte, humeur } from './ui.js'; import { mascotte } from './mascottes.js'; import { decorDe, familleDe } from './decors.js'; import { EMOTES, agiter, bulle } from './emotes.js';
 /** Cet écran sait-il afficher le plateau en 3D (js/studio.js) ? « ?3d=0 » dans l'adresse, le bouton de la salle d'attente ou une machine trop lente l'empêchent. */
 export const choix3d = v => { try { if (v === undefined) return localStorage.getItem('lgq-3d'); localStorage.setItem('lgq-3d', v); } catch {} };
 export function capable3d() {
@@ -8,7 +8,7 @@ export function capable3d() {
 }
 const calme = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
 export function creerPlateau() {
-  const fond = document.createElement('div'), noir = document.createElement('div'), pl = document.createElement('ul'), postes = {}, joie = {}, attend = {}; let decor = null;
+  const fond = document.createElement('div'), noir = document.createElement('div'), pl = document.createElement('ul'), postes = {}, joie = {}, attend = {}, geste = {}; let decor = null;
   fond.className = 'fond-tv'; noir.className = 'noir'; pl.className = 'plateau'; document.body.prepend(fond, noir); document.body.append(pl);
   const ecrireScore = (x, s) => { if (x.score.textContent !== s) x.score.textContent = s; };
   const bondir = x => { if (!calme()) x.score.animate([{ transform: 'scale(1)' }, { transform: 'scale(1.9) rotate(-6deg)' }, { transform: 'scale(1)' }], { duration: 520, easing: 'cubic-bezier(.2,1.5,.4,1)' }); };
@@ -33,7 +33,7 @@ export function creerPlateau() {
         if (V.phase === 'salon') { li.classList.add('arrive'); joie[e.id] = Date.now() + 2600; setTimeout(() => postes[e.id] === x && redessiner(der), 2700); }
       }
       if (pl.children[i] !== x.li) pl.insertBefore(x.li, pl.children[i] || null);
-      const hum = joie[e.id] > Date.now() ? 'joie' : humeur(V, e.id), hors = V.phase === 'jeu' && !fini && (V.hors || []).includes(e.id);
+      const hum = geste[e.id] ? EMOTES[geste[e.id]].h : joie[e.id] > Date.now() ? 'joie' : humeur(V, e.id), hors = V.phase === 'jeu' && !fini && (V.hors || []).includes(e.id);
       x.li.style.cssText = teinte(e.c); x.li.classList.toggle('main', main === e.id); x.li.classList.toggle('tour', !main && !fini && tour === e.id); x.li.classList.toggle('gagne', fini && hum === 'joie');
       x.li.classList.toggle('eteint', hors || !!(main || !fini && tour) && (main || tour) !== e.id);
       if (x.vu !== e.m + (e.a || '') + hum) { x.vu = e.m + (e.a || '') + hum; x.qui.innerHTML = mascotte(e, hum); } if (x.nom.textContent !== e.n) x.nom.textContent = e.n;
@@ -56,6 +56,8 @@ export function creerPlateau() {
       }
       redessiner(V);
     },
+    /** L'emote d'une équipe. Faux si le plateau n'est pas à l'écran. */
+    emote(id, k) { const x = postes[id], r = x?.qui.getBoundingClientRect(); if (!r?.height || !document.body.classList.contains('avec-plateau') || r.top > innerHeight - r.height * .5) return false; geste[id] = k; redessiner(der); agiter(x.qui, k); bulle(k, r.x + r.width / 2, r.y, Math.min(r.height * .4, innerHeight * .075)); setTimeout(() => { if (geste[id] === k) { delete geste[id]; if (postes[id]) redessiner(der); } }, EMOTES[k].d); return true; },
     /** Dans la salle d'attente : l'équipe essaie son buzzer, sa mascotte saute. */
     coucou(id) { const x = postes[id]; if (!x || !der) return; joie[id] = Date.now() + 1300; redessiner(der); setTimeout(() => postes[id] && redessiner(der), 1350); if (!calme()) x.li.animate([{ transform: 'none' }, { transform: 'translateY(-9%)' }, { transform: 'none' }, { transform: 'translateY(-4%)' }, { transform: 'none' }], { duration: 620 }); }
   };

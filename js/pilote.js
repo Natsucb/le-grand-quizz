@@ -180,7 +180,7 @@ export function creerPilote(c) {
   /** La télé montre tout : la question, les propositions, puis la réponse et l'anecdote. */
   function tele(R, s, aChoix, defile) {
     const m = moteur(R), t = { ...s }, fini = R.etape === 'reveal' || R.etape === 'fin', l = demandes(R), oral = l.find(x => x.juge), o = fini ? mj(R) : null; delete t.in;
-    if (s.disque) t.disque = { on: s.disque.on, cov: fini ? s.disque.cov : null };
+    if (s.disque) t.disque = { on: s.disque.on, cov: fini ? s.disque.cov : null, vues: fini ? s.disque.vues : null };
     if (R.k === 'ordre') { const z = s.liste; s = { ...s, ch: z || s.puces.map(x => x[0]), rang: !!z, bon: z ? 'tous' : null }; Object.assign(t, { ch: s.ch, rang: s.rang, bon: s.bon }); delete t.puces; delete t.liste; }
     if (aChoix(R, s)) { const pour = `Pour ${nom(R.items[R.i])}`; if (t.lab?.startsWith(pour)) t.lab = t.lab.slice(pour.length).replace(/^ : /, ''); t.dev = m === M.chant ? s.dev : defile(R, s); if (!fini) t.bon = null; if (R.pris?.i === R.i && (R.att || fini)) t.pris = s.ch.indexOf(R.pris.l); }
     if (s.map && !fini) t.map = { c: s.map.c, pts: [] };

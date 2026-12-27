@@ -54,6 +54,10 @@ Une ligne « À faire » indique au maître du jeu quoi lire et quoi attendre à
 
 Le premier téléphone est le **téléphone principal** : lui seul envoie les rares réponses écrites et affiche les cartes secrètes (mime, dessin, mots interdits), pour que les coéquipiers ne voient pas la réponse. Les autres servent de buzzers. Si le téléphone principal s'éteint, un coéquipier peut prendre le relais d'un geste. On peut rejoindre une équipe en cours de partie.
 
+### Les emotes
+
+En touchant sa mascotte en haut de son téléphone, une équipe lui fait faire un geste sur la télé : danse, coucou, bravo, mort de rire, salto, toupie, bisou, trop fort, quoi, snif, grrr, dodo. Pendant une question, la mascotte passe juste la tête dans un coin de l'écran. Une emote toutes les deux secondes par équipe. Le maître du jeu peut les couper dans les réglages.
+
 ### Pour toutes les générations
 
 - La formule **« En famille »** est réglée par défaut, avec un temps de réponse « Tranquille » (une fois et demie plus long). « Normal » et « Rapide » se choisissent au salon ou dans les réglages.
@@ -109,6 +113,10 @@ Un identifiant de morceau Deezer en fin de ligne impose la bonne version (4e cha
 Dans le Blind Test Musique, 65 % des titres sont sortis depuis 2000 (réglage `PART_RECENTE` dans `js/contenu.js`), le reste vient de toutes les époques d'avant.
 
 Aucune musique n'est stockée ici : le site lit les extraits de 30 secondes proposés par Deezer, et à défaut par iTunes.
+
+### Images des œuvres
+
+Quand un film, une série, un anime, un dessin animé ou un jeu est reconnu, l'écran montre jusqu'à trois vues de sa bande-annonce ou de son générique à la place de la pochette de l'album. Les adresses (YouTube) sont dans `data/oeuvres.js`. Après avoir ajouté des titres au blind test écran : `python3 tools/oeuvres.py`, puis regardez le résultat. Si une vidéo disparaît, la pochette revient.
 
 ### Chantez la suite
 

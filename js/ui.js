@@ -57,7 +57,8 @@ export function scene(s, role, eq) {
   else if (s.img) o += s.img.dr ? `<div class="visuel drapeau"><img src="img/drapeaux/${h(s.img.dr)}.svg" alt="Drapeau à deviner"></div>` : `<div class="visuel pays"><svg viewBox="0 0 300 300" role="img" aria-label="Silhouette de pays à deviner"><path d="${PAYS[s.img.pays]?.[1] || ''}"/></svg></div>`;
   if (s.map) o += mappe(s.map, eq, role);
   if (s.flou) o += `<p class="info enjeu" ${dataFlou(s.flou)}></p>`;
-  if (s.disque && role === 'tv') o += `<div class="platine ${s.disque.on ? 'joue' : ''} ${s.disque.cov ? 'devoilee' : ''}"><div class="barres">${Array.from({ length: 40 }, (_, i) => `<i style="--a:${i * 9}deg;--t:${(.38 + (i * 7 % 11) / 22).toFixed(2)}s;--h:${(.45 + (i * 5 % 9) / 14).toFixed(2)}"></i>`).join('')}</div><div class="disque ${s.disque.on ? 'tourne' : ''}"><i></i></div>${s.disque.cov ? `<img src="${h(s.disque.cov)}" alt="" onerror="this.parentNode.classList.remove('devoilee');this.remove()">` : ''}</div>`;
+  if (s.disque?.vues) o += diapo(s.disque, role);
+  else if (s.disque && role === 'tv') o += `<div class="platine ${s.disque.on ? 'joue' : ''} ${s.disque.cov ? 'devoilee' : ''}"><div class="barres">${Array.from({ length: 40 }, (_, i) => `<i style="--a:${i * 9}deg;--t:${(.38 + (i * 7 % 11) / 22).toFixed(2)}s;--h:${(.45 + (i * 5 % 9) / 14).toFixed(2)}"></i>`).join('')}</div><div class="disque ${s.disque.on ? 'tourne' : ''}"><i></i></div>${s.disque.cov ? `<img src="${h(s.disque.cov)}" alt="" onerror="this.parentNode.classList.remove('devoilee');this.remove()">` : ''}</div>`;
   else if (s.disque) o += `<div class="disque ${s.disque.on ? 'tourne' : ''} ${s.disque.cov ? 'pochette' : ''}">${s.disque.cov ? `<img src="${h(s.disque.cov)}" alt="" onerror="this.remove()">` : ''}<i></i></div>`;
   if (s.emo) o += `<div class="emo">${h(s.emo)}</div>`;
   if (s.kar && role !== 'equipe') o += parolesEcran(s.kar, role);
@@ -75,6 +76,15 @@ export function scene(s, role, eq) {
   if (s.info && !s.big) o += `<p class="info">${h(s.info)}</p>`;
   return o;
 }
+/* ---------- Les images d'une œuvre ---------- */
+/** Trois vues qui se fondent l'une dans l'autre, sans noir ni éclair. Si aucune ne se charge, la pochette prend leur place. */
+function diapo(d, role) {
+  const { l, cadre: [x, y, w, t, r], cr } = d.vues, p = (a, b) => (100 * a / b).toFixed(2) + '%', e = encours('vues' + role, l[0], 1e9);
+  return `<figure class="visuel photo vues n${l.length}" style="--r:${r}" data-cov="${h(d.cov || '')}"><div>${l.map((u, i) => `<img src="${h(u)}" alt="" referrerpolicy="no-referrer" decoding="async" style="width:${p(1, w)};height:${p(1, t)};left:-${p(x, w)};top:-${p(y, t)};--t:${i * 4000 - e}ms">`).join('')}</div><figcaption>${h(cr)}</figcaption></figure>`;
+}
+const sansVue = i => { const f = i.closest?.('.vues'); if (!f) return; i.remove(); if (f.querySelector('img')) return; if (!f.dataset.cov) return f.remove(); f.className = 'visuel photo'; f.style.setProperty('--r', 1); f.firstChild.innerHTML = `<img src="${h(f.dataset.cov)}" alt="" style="width:100%;height:100%">`; f.dataset.cov = ''; f.lastChild.textContent = ''; };
+// une vidéo retirée de YouTube ne donne pas d'erreur, mais une petite image grise de 120 pixels
+if (typeof document !== 'undefined') { document.addEventListener('error', ev => sansVue(ev.target), true); document.addEventListener('load', ev => { if (ev.target.naturalWidth && ev.target.naturalWidth <= 120) sansVue(ev.target); }, true); }
 /* ---------- Chantez la suite ---------- */
 /** k : { l : les lignes [seconde, texte], mots : la ligne à trouver (un tiret par lettre, ou les vraies lettres), on : la musique joue, ok }. */
 function parolesEcran(k, role) {
