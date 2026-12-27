@@ -80,3 +80,5 @@
 /* Le Duel : tout tient dans l'écran du plateau */
 .d3 .mural .duel-tv{--m:37cqh;gap:4cqw;width:84cqw;margin:0}.d3 .mural .champion b{font-size:6.4cqh}.d3 .mural .vs{font-size:17cqh}.d3 .mural:has(.duel-tv) .dit{font-size:9.4cqh}.d3 .mural .fente{font-size:10.5cqh}.d3 .mural .roulette p{font-size:4.8cqh}.d3 .mural .champion .manches{font-size:5cqh}.d3 .mural.rev .duel-tv{--m:24cqh}
 .d3 .mural.rev .t-duel{font-size:5cqh;min-width:32cqw}
+/* Dernier Chrono : les chronos sur l'écran du plateau */
+.d3 .mural .chronos.grand{width:92cqw;gap:2cqw;font-size:6cqh}.d3 .mural .chronos.grand strong{font-size:40cqh}.d3 .mural:has(.dit) .chronos.grand strong,.d3 .mural.rev .chronos.grand strong{font-size:27cqh}.d3 .mural .chronos.grand:has(li:nth-child(5)) strong{font-size:17cqh}.d3 .mural:has(.dit,.question) .chronos.grand:has(li:nth-child(5)) strong{font-size:11cqh}.d3 .mural:has(.question) .chronos.grand{font-size:4.6cqh}.d3 .mural:has(.question) .chronos.grand strong{font-size:13cqh}

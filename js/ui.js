@@ -47,7 +47,7 @@ export function scene(s, role, eq) {
   if (s.ech) { const { ech, ...r } = s; return `<div class="cote">${echelle(ech, role, eq)}<div>${scene(r, role)}</div></div>`; }
   if (s.recap && s.page != null) { const n = Math.ceil(s.recap.l.length / PAR_PAGE), l = s.recap.l.slice(s.page * PAR_PAGE, (s.page + 1) * PAR_PAGE); return `<p class="etiq"><span>Les réponses${n > 1 ? ` (${s.page + 1} sur ${n})` : ''}</span></p>${recap(l)}`; }
   if (s.recap && role === 'montre') return recap(s.recap.l);
-  let o = s.face && (s.face.grand || role !== 'tv' && role !== 'montre') ? s.face.grand ? affiche(s.face, role) : tableauDuel(s.face, 1) : '';
+  let o = s.fatal && !s.q ? chronos(s.fatal, role) : s.face && (s.face.grand || role !== 'tv' && role !== 'montre') ? s.face.grand ? affiche(s.face, role) : tableauDuel(s.face, 1) : '';
   if (s.lab) o += `<p class="etiq">${pastilleTh(s.th)}<span>${typo(s.lab)}</span>${s.niv ? `<span class="niv" role="img" aria-label="Question ${NIVEAUX[s.niv]}">${[1, 2, 3].map(i => `<i class="${i <= s.niv ? 'on' : ''}"></i>`).join('')}</span>` : ''}</p>`;
   if (s.img?.cache) o += `<figure class="visuel photo cachee" style="--r:${s.img.r}"><div><span>${ico('chut')}<b>Image cachée</b><small>Elle revient après la réponse</small></span></div><figcaption></figcaption></figure>`;
   else if (s.img?.url) { // cadre : la partie utile de l'image (gauche, haut, largeur, hauteur), puis sa forme (largeur / hauteur)
@@ -74,8 +74,12 @@ export function scene(s, role, eq) {
   if (s.rep && !(s.ch && role !== 'equipe')) o += `<div class="reponse"><small>Réponse</small><strong style="--m:${Math.max(...String(s.rep).split(/[\s-]+/).map(x => x.length), 5)}">${typo(s.rep)}</strong></div>`;
   if (s.note) o += `<p class="note">${typo(s.note)}</p>`;
   if (s.info && !s.big) o += `<p class="info">${h(s.info)}</p>`;
+  if (s.fatal && s.q) o += chronos(s.fatal, role);
   return o;
 }
+/* ---------- Dernier Chrono ---------- */
+/** Les chronos de toutes les équipes. Celui qui tourne suit le chrono de la page (battre), les autres montrent le temps mis de côté. */
+export const chronos = (f, role) => `<ul class="chronos ${role === 'tv' ? 'grand' : 'petit'}" style="--nc:${f.eq.length > 4 ? Math.ceil(f.eq.length / 2) : f.eq.length};--nt:${f.eq.length === 2 || f.eq.length === 4 ? 2 : 3}">${f.eq.map(e => `<li style="${teinte(e.c)};--p:${(e.ms / 600).toFixed(1)}%" class="${e.out ? 'sorti' : ''} ${e.la ? 'la' : ''} ${e.gagne ? 'gagne' : ''}"><b>${h(e.n)}</b><strong ${e.la && f.etape === 'jeu' ? 'data-vif' : ''}>${Math.ceil(e.ms / 1000)}</strong><i></i></li>`).join('')}</ul>`;
 /* ---------- Le Duel ---------- */
 /** Où en est le duel : deux noms, un point plein par manche gagnée. */
 export const tableauDuel = (f, petit) => `<div class="t-duel ${petit ? 'petit' : ''}">${f.eq.map(e => `<p style="${teinte(e.c)}" class="${f.fin && f.qui === e.id ? 'gagne' : ''}"><b>${h(e.n)}</b><span role="img" aria-label="${pl(e.mg, 'manche gagnée', 'manches gagnées')}">${[1, 2].map(i => `<i class="${i <= e.mg ? 'on' : ''}"></i>`).join('')}</span></p>`).join('')}</div>`;
@@ -136,6 +140,7 @@ export const resultats = (res, eq) => !res || !res.length ? '' : `<ul class="res
 export const minuteur = t => t ? `<div class="minuteur" data-fin="${t.fin}" data-dur="${t.dur}"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44"/><circle class="arc" cx="50" cy="50" r="44" pathLength="100"/></svg><b></b></div>` : '';
 export function battre(maintenant) {
   defloute(maintenant);
+  { const v = document.querySelector('[data-vif]'), c = v && document.querySelector('.minuteur'); if (c) { const r = Math.max(0, +c.dataset.fin - maintenant), s = Math.ceil(r / 1000), li = v.parentNode; if (v.textContent !== '' + s) v.textContent = s; li.style.setProperty('--p', Math.min(100, r / 600).toFixed(1) + '%'); li.classList.toggle('presse', s <= 10); } }
   document.querySelectorAll('[data-fin]').forEach(e => { const r = Math.max(0, +e.dataset.fin - maintenant), s = Math.ceil(r / 1000); const b = e.querySelector('b'); if (b.textContent !== '' + s) b.textContent = s; e.querySelector('.arc').style.strokeDashoffset = 100 - 100 * r / +e.dataset.dur; e.classList.toggle('urgent', s <= 5); });
 }
 export const classement = (eq) => [...eq].sort((a, b) => b.s - a.s).map((e, i, l) => ({ ...e, rang: l.findIndex(x => x.s === e.s) + 1 }));
@@ -143,7 +148,7 @@ export const classement = (eq) => [...eq].sort((a, b) => b.s - a.s).map((e, i, l
 const joues = {}; const encours = (lieu, cle, max = 3000) => { if (joues[lieu]?.cle !== cle) joues[lieu] = { cle, t: Date.now() }; const t = Date.now() - joues[lieu].t; return t < max ? t + 1 : 0; };
 /* ---------- Le titre de l'épreuve sur la télé ---------- */
 // Chaque épreuve a son entrée en scène ; les autres prennent « tombe ». Les mouvements sont dans css/style.css, sous « lever de rideau ».
-const ENTREES = { buzz: 'eclair', rafale: 'eclair', echelle: 'monte', marathon: 'monte', vf: 'bascule', duel: 'bascule', face: 'eclair', plusmoins: 'bascule', nioui: 'bascule', quitte: 'bascule', btm: 'vague', fredonne: 'vague', juke: 'vague', paroles: 'vague', btanime: 'vague', btdisney: 'melange', bte: 'cinema', btfilm: 'cinema', btserie: 'cinema', repliques: 'cinema', expert: 'cinema', images: 'photo', flou: 'photo', lieu: 'cotes', anagrammes: 'melange', ordre: 'melange', commun: 'melange', emoji: 'melange', grille: 'melange', voyelles: 'voyelles', phrase: 'frappe', traduit: 'frappe', indices: 'frappe', bac: 'frappe', gribouille: 'trace', mime: 'trace', cadeau: 'boite', serieux: 'boite', interdit: 'tampon', cash: 'tampon', pari: 'tampon', drapeaux: 'cotes', pays: 'cotes', carte: 'cotes', intrus: 'intrus', nombre: 'intrus' };
+const ENTREES = { buzz: 'eclair', rafale: 'eclair', echelle: 'monte', marathon: 'monte', vf: 'bascule', duel: 'bascule', face: 'eclair', fatal: 'bascule', plusmoins: 'bascule', nioui: 'bascule', quitte: 'bascule', btm: 'vague', fredonne: 'vague', juke: 'vague', paroles: 'vague', btanime: 'vague', btdisney: 'melange', bte: 'cinema', btfilm: 'cinema', btserie: 'cinema', repliques: 'cinema', expert: 'cinema', images: 'photo', flou: 'photo', lieu: 'cotes', anagrammes: 'melange', ordre: 'melange', commun: 'melange', emoji: 'melange', grille: 'melange', voyelles: 'voyelles', phrase: 'frappe', traduit: 'frappe', indices: 'frappe', bac: 'frappe', gribouille: 'trace', mime: 'trace', cadeau: 'boite', serieux: 'boite', interdit: 'tampon', cash: 'tampon', pari: 'tampon', drapeaux: 'cotes', pays: 'cotes', carte: 'cotes', intrus: 'intrus', nombre: 'intrus' };
 export const LENTEUR = 1.14; // le titre et le jingle prennent leur temps : 14 % de plus que les durées écrites dans css/style.css
 /** Après chaque affichage : l'animation du titre avance au bon rythme. */
 export const ralentir = () => document.querySelector('.lever')?.getAnimations?.({ subtree: true }).forEach(a => { a.playbackRate = 1 / LENTEUR; });

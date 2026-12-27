@@ -1,6 +1,6 @@
 # Le grand Quizz
 
-Un jeu télé à la maison : avec ou sans maître du jeu, des équipes, 48 épreuves, un buzzer sur chaque téléphone, un jingle par épreuve.
+Un jeu télé à la maison : avec ou sans maître du jeu, des équipes, 49 épreuves, un buzzer sur chaque téléphone, un jingle par épreuve.
 On joue tous dans la même pièce ; le site sert de support.
 
 **Jouer : https://natsucb.github.io/le-grand-quizz/**
@@ -48,6 +48,7 @@ Les équipes choisissent elles-mêmes leurs thèmes. « Pause » est sur chaque 
 - **À vous de chanter** : dans Chantez la suite, une équipe choisit sa chanson parmi cinq. La TV passe l'extrait avec ses paroles, puis coupe la musique : l'équipe a 30 secondes pour chanter la ligne suivante, affichée avec un tiret par lettre. Tous les mots : 3 points, quelle que soit la chanson. Personne ne peut reprendre la main. Il faut une TV.
 - **Chacun son tour** : une question par équipe, à voix haute. Dans certaines épreuves, les autres peuvent reprendre au buzzer en cas d'erreur.
 - **La Rafale** : après chaque passage, la TV montre toutes les questions avec leurs réponses, les ratées d'abord, page par page. La même liste s'affiche chez le maître du jeu.
+- **Dernier Chrono** : chaque équipe a son chrono de 60 secondes, qui ne tourne que pendant son tour. Une bonne réponse l'arrête et passe la main à l'équipe suivante ; une erreur le laisse tourner. À zéro, l'équipe est éliminée. La dernière encore en jeu gagne 6 points, l'avant-dernière 3 (à partir de trois équipes). Le maître du jeu peut mettre en pause, annuler sa dernière réponse, ou rendre trois secondes quand la réponse est tombée sur le gong. Les questions sont celles de La Rafale.
 - **Le Duel** : deux équipes envoient chacune un joueur, et une roulette tire l'épreuve au sort (blind test, emojis, image floue, anagramme…). Trois manches au maximum : le premier qui en gagne deux rapporte 4 points, une égalité 2 points chacun. Toutes les équipes passent autant de fois. Avec un nombre impair d'équipes, chacune joue deux duels.
 - **Au buzzer** : blind tests, répliques, emojis, etc.
 - **Un point sur la carte** : dans Où est-ce ?, chaque équipe place un lieu sur la carte de son téléphone. La plus proche gagne.

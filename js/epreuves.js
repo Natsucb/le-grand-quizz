@@ -157,6 +157,63 @@ const face = {
   msg() {}, temps() {}
 };
 
+/* ---------- Dernier Chrono : chaque équipe a sa minute, la dernière encore en jeu gagne ---------- */
+export const GAIN_CHRONO = 6, GAIN_DAUPHIN = 3; const MINUTE = 60000, SURSIS = 3000;
+const fatal = {
+  init(R, H, n) { R.items = Array.from({ length: n }, () => ({})); fatal.prep(R, H); },
+  prep(R, H) {
+    const l = melange(H.eq().map(e => e.id)); delete R.avant; delete R.t0;
+    Object.assign(R, { res: [], etape: 'pret', l, eq: l[0], out: [], perdu: null, tps: Object.fromEntries(l.map(i => [i, MINUTE])), qs: H.tirer('rafale', 24, false), c: 0, nb: 0, faits: [] });
+  },
+  vivants: (R, H) => R.l.filter(i => !R.out.includes(i) && H.team(i)),
+  /** L'équipe d'après, dans l'ordre du tour, qui a encore du temps. */
+  suivante(R, H, de) { const v = fatal.vivants(R, H), n = R.l.length, p = R.l.indexOf(de); for (let j = 1; j <= n; j++) { const i = R.l[(p + j) % n]; if (v.includes(i)) return i; } return de; },
+  lancer(R, H) { R.etape = 'jeu'; R.perdu = null; H.stop(); R.chrono = { fin: Date.now() + R.tps[R.eq], dur: MINUTE }; },
+  /** Le temps qui reste à l'équipe qui joue est mis de côté. */
+  garder(R, H) { if (R.chrono) R.tps[R.eq] = Math.max(300, R.chrono.fin - Date.now()); H.stop(); },
+  avancer(R, H, bon) { marquerVue('rafale', R.qs[R.c]); R.faits[R.c] = bon ? 1 : 0; if (++R.c >= R.qs.length) R.qs.push(...H.tirer('rafale', 12, false, R.qs.map(x => x.q))); },
+  scene(R, t, H) {
+    const e = R.eq, n = H.team(e)?.n || '', s = { fatal: { etape: R.etape, eq: R.l.map(i => H.team(i)).filter(Boolean).map(x => ({ id: x.id, n: x.n, c: x.c, m: x.m, a: x.a, ms: R.tps[x.id], out: R.out.includes(x.id), la: x.id === e && R.etape !== 'fin', gagne: R.etape === 'fin' && !R.out.includes(x.id) })) } };
+    if (R.etape === 'pret') s.dit = t === e ? 'Vous commencez !' : `${n} ${/^les /i.test(n) ? 'commencent' : 'commence'}`;
+    if (R.etape === 'jeu') { s.tour = e; if (t) s.dit = t === e ? 'À vous !' : ''; }
+    if (R.etape === 'pause') s.dit = 'Chrono en pause';
+    if (R.etape === 'perdu') s.dit = t === R.perdu ? 'Votre temps est écoulé' : `Temps écoulé pour ${(H.team(R.perdu)?.n || '').replace(/^(Les?|La) /, x => x.toLowerCase())}`;
+    if (R.etape === 'fin') { s.res = R.res; const l = R.qs.slice(0, R.c).filter((x, i) => !R.faits[i]).map(x => [x.q, x.r, 0]); if (l.length) s.recap = { l, t0: R.t0 }; } // les questions ratées, avec leur réponse
+    if (t) s.in = { k: 'attente', t: R.etape === 'fin' ? '' : R.out.includes(t) ? 'Vous n’avez plus de temps. On ne souffle pas !' : R.etape !== 'jeu' ? '' : t === e ? 'Répondez vite, à voix haute' : t === fatal.suivante(R, H, e) ? 'Préparez-vous, c’est bientôt à vous' : 'On ne souffle pas !' };
+    return s;
+  },
+  mj(R, H) {
+    const o = { btns: [], plus: '' }, q = R.qs[R.c], n = H.team(R.eq)?.n || '';
+    if (R.etape === 'pret') o.btns = [B('partir', 'Lancer le chrono', 'go', 'timer')];
+    if (R.etape === 'jeu') { o.lire = q.q; o.sec = h(q.r); o.btns = [B('pause', 'Pause', '', 'timer'), B('passe', 'Faux / passe', 'no', 'no'), B('trouve', 'Juste', 'ok', 'ok')]; }
+    if (R.etape === 'pause') o.btns = [...(R.avant ? [B('retour', 'Annuler la dernière réponse', '', 'undo')] : []), B('reprendre', `Reprendre avec ${n}`, 'go', 'play')];
+    if (R.etape === 'perdu') o.btns = [B('sauver', 'Sa réponse était bonne', '', 'undo'), fatal.vivants(R, H).length > 1 ? B('reprendre', `Continuer avec ${n}`, 'go', 'play') : B('reprendre', 'Résultat', 'go', 'trophy')];
+    if (R.etape === 'fin') o.btns = [R.i + 1 < R.items.length ? B('suivant', 'Manche suivante', 'go', 'next') : B('suivant', 'Fin de l’épreuve', 'go', 'trophy')];
+    return o;
+  },
+  act(R, H, a) {
+    if (a === 'partir' && R.etape === 'pret') { fatal.lancer(R, H); H.fond('musique-rafale'); }
+    if ((a === 'trouve' || a === 'passe') && R.etape === 'jeu') {
+      const bon = a === 'trouve'; fatal.garderAvant(R); H.sfx(bon ? 'points' : 'faux'); if (bon) { R.nb++; fatal.garder(R, H); R.eq = fatal.suivante(R, H, R.eq); } fatal.avancer(R, H, bon); if (bon) fatal.lancer(R, H);
+    }
+    if (a === 'pause' && R.etape === 'jeu') { fatal.garder(R, H); R.etape = 'pause'; H.fond(null); H.sfx('tap'); }
+    if (a === 'retour' && R.etape === 'pause' && R.avant) { Object.assign(R, { eq: R.avant.eq, tps: R.avant.tps, c: R.avant.c, avant: null }); R.faits.length = R.c; R.rem = (R.rem || 0) + 1; H.sfx('tap'); }
+    if (a === 'sauver' && R.etape === 'perdu') { R.out = R.out.filter(i => i !== R.perdu); R.tps[R.perdu] = SURSIS; R.faits[R.c - 1] = 1; R.eq = fatal.suivante(R, H, R.perdu); fatal.lancer(R, H); H.fond('musique-rafale'); H.sfx('points'); return; } // répondu sur le gong : trois secondes lui sont rendues
+    if (a === 'reprendre' && (R.etape === 'pause' || R.etape === 'perdu')) { if (fatal.vivants(R, H).length < 2) return fatal.finir(R, H); if (!fatal.vivants(R, H).includes(R.eq)) R.eq = fatal.suivante(R, H, R.eq); fatal.lancer(R, H); H.fond('musique-rafale'); }
+    if (a === 'suivant' && R.etape === 'fin') { H.stop(); H.fond(null); if (++R.i >= R.items.length) return H.fin(); fatal.prep(R, H); }
+  },
+  /** De quoi revenir en arrière si le maître du jeu a touché le mauvais bouton. */
+  garderAvant(R) { R.avant = { eq: R.eq, c: R.c, tps: { ...R.tps, [R.eq]: Math.max(300, R.chrono ? R.chrono.fin - Date.now() : R.tps[R.eq]) } }; },
+  finir(R, H) {
+    const [g] = fatal.vivants(R, H), d = [...R.out].reverse().find(i => H.team(i)); R.etape = 'fin'; R.t0 = Date.now(); R.eq = g; H.fond(null);
+    if (g) H.gagne(g, GAIN_CHRONO, 'Dernier encore en jeu'); if (d && R.l.length > 2) H.gagne(d, GAIN_DAUPHIN, 'Avant-dernier'); H.sfx('tadam');
+  },
+  /** Partie reprise sur un autre appareil : le chrono attend un geste. */
+  repris(R) { if (R.etape === 'jeu') R.etape = 'pause'; },
+  msg() {},
+  temps(R, H) { if (R.etape !== 'jeu') return; const p = R.eq; R.tps[p] = 0; R.out.push(p); fatal.avancer(R, H, false); H.fond(null); H.sfx('temps'); Object.assign(R, { etape: 'perdu', perdu: p, avant: null, eq: fatal.suivante(R, H, p) }); }
+};
+
 /* ---------- Nombre à deviner / remise en ordre ---------- */
 const fmt = n => n.toLocaleString('fr-FR', { useGrouping: n >= 10000, maximumFractionDigits: 2 });
 const saisie = {
@@ -269,7 +326,7 @@ const REPRISE = ['qcm', 'serieux', 'intrus', 'drapeaux', 'pays', 'cash'];
 const AIDES = { cash: ['Cash', 4, 'aucune proposition'], carre: ['Carré', 2, 'quatre propositions'], duo: ['Duo', 1, 'deux propositions'] };
 /** Où piocher les questions : un blind test d'un seul genre a sa propre clé. */
 const pioche = R => GENRES[R.k] ? R.k : banqueDe(R);
-const banqueDe = R => GENRES[R.k] ? 'bte' : R.k === 'depart' ? 'buzz' : R.k === 'cash' ? 'qcm' : R.k === 'juke' ? 'btm' : R.k === 'grille' ? 'echelle' : R.k === 'flou' ? 'images' : R.k;
+const banqueDe = R => GENRES[R.k] ? 'bte' : R.k === 'depart' ? 'buzz' : R.k === 'cash' ? 'qcm' : R.k === 'juke' ? 'btm' : R.k === 'grille' ? 'echelle' : R.k === 'flou' ? 'images' : R.k === 'fatal' ? 'rafale' : R.k;
 const oral = {
   init(R, H, n) {
     R.items = tours(H, n); const b = banqueDe(R), dose = b === 'qcm', eq = H.eq().length;
@@ -712,7 +769,7 @@ export const MODES = {
   ecrit: ['tel', 'Réponse écrite', 'Toutes les équipes écrivent en même temps, en silence, sur leur téléphone.'],
   carte: ['lieu', 'Un point sur la carte', 'Toutes les équipes placent un point sur la carte de leur téléphone, en même temps.']
 };
-export const mode = k => { const m = EPREUVES[k].m; return m === themes || m === grille || m === echelle ? 'theme' : m === chant ? 'chant' : m === encheres ? 'offre' : m === buzzer || m === face ? 'buzz' : m === globe ? 'carte' : REPRISE.includes(k) ? 'mixte' : EPREUVES[k].tour ? 'tour' : 'ecrit'; };
+export const mode = k => { const m = EPREUVES[k].m; return m === themes || m === grille || m === echelle ? 'theme' : m === chant ? 'chant' : m === encheres ? 'offre' : m === buzzer || m === face ? 'buzz' : m === fatal ? 'tour' : m === globe ? 'carte' : REPRISE.includes(k) ? 'mixte' : EPREUVES[k].tour ? 'tour' : 'ecrit'; };
 
 /** Ce qui part vers les téléphones et la télé : le maître du jeu est seul à voir les questions et les réponses. La télé y ajoute ensuite les images et les questions à propositions (tele, dans hote.js). */
 export function publique(s) {
@@ -735,7 +792,7 @@ export function courante(R) {
   if (m === echelle) return R.niv ? deux(echelle.q(R)) : null;
   if (m === nioui) return t === 'jeu' ? o(R.qs[R.c], R.qs[R.c]) : null;
   if (m === cartes) return t === 'jeu' ? o(R.cartes[R.c].mot, R.cartes[R.c].mot) : null;
-  if (m === rafale) return t === 'jeu' ? deux([R.qs[R.c].q, R.qs[R.c].r]) : null;
+  if (m === rafale || m === fatal) return t === 'jeu' ? deux([R.qs[R.c].q, R.qs[R.c].r]) : null;
   if (m === encheres) return o(x.q, x.q);
   if (m === marathon) return t === 'lecture' ? deux(R.l[R.c]) : t === 'reponse' ? deux(R.l[R.v.length]) : null;
   return null;
@@ -745,7 +802,7 @@ export function remplacer(R, H) {
   const m = EPREUVES[R.k].m, t = R.etape, b = banqueDe(R); if (t === 'reveal' || t === 'fin' || m === marathon || m === bac || m === face) return false;
   const niv = m === oral ? oral.q(R).vrai : m === buzzer ? R.items[R.i].niv : 0, autre = (deja = []) => H.tirer(pioche(R), 1, true, deja, niv && ['qcm', 'buzz'].includes(b) ? [niv] : null)[0];
   if (m === cartes) { const y = autre(R.cartes.map(c => c.mot)); if (y) R.cartes[R.c] = y; return !!y; }
-  if (m === rafale) { const y = autre(R.qs.map(q => q.q)); if (y) R.qs[R.c] = y; return !!y; }
+  if (m === rafale || m === fatal) { const y = autre(R.qs.map(q => q.q)); if (y) R.qs[R.c] = y; return !!y; }
   if (m === nioui) { const y = autre(R.qs); if (y) R.qs[R.c] = y.q; return !!y; }
   if (m === encheres && t === 'jeu') { H.fond(null); }
   if (m === chant) { H.stop(); H.extrait('stop'); chant.prep(R, H); return true; }
@@ -769,7 +826,7 @@ export function remplacer(R, H) {
 export function parole(R) {
   if (R.carton) return { k: 'carton', id: R.carton };
   const m = EPREUVES[R.k].m, t = R.etape;
-  if (m === face) return null; if (t === 'main') return { k: 'eq', id: R.main };
+  if (m === face) return null; if (m === fatal) return t === 'jeu' ? { k: 'eq', id: R.eq } : null; if (t === 'main') return { k: 'eq', id: R.main };
   if (t === 'ouvert' && m.buzz) return { k: 'buzz' }; if (m === chant && !['theme', 'trou'].includes(t)) return null;
   if (['reveal', 'fin', 'offres', 'lettre'].includes(t)) return null;
   if (EPREUVES[R.k].tour) return t === 'lecture' ? { k: 'mj' } : { k: 'eq', id: R.cible || R.items[R.i] };
@@ -785,7 +842,8 @@ export function carton(R, H, id) {
 export const aFaire = (R, H) => { const t = consigneMj(R, H); return t && t.replace(/(^|[.!?] )(\p{Ll})/gu, (_, a, b) => a + b.toUpperCase()); };
 const equipe = n => !n ? 'l’équipe' : /équipe/i.test(n) ? n : `l’équipe ${n}`;
 function consigneMj(R, H) {
-  const m = EPREUVES[R.k].m, t = R.etape, x = R.items[R.i], n = equipe(H.team(t === 'main' ? R.main : m === encheres ? R.eq : x)?.n);
+  const m = EPREUVES[R.k].m, t = R.etape, x = R.items[R.i], n = equipe(H.team(t === 'main' ? R.main : m === encheres || m === fatal ? R.eq : x)?.n);
+  if (m === fatal) return { pret: `Lisez les questions à la suite, sans pause. ${n} commence, et la main passe à chaque bonne réponse.`, jeu: `${n} répond. Si c’est juste, son chrono s’arrête et la main passe. Sinon, lisez-lui la question suivante.`, pause: `Le chrono attend. C’est à ${n} de répondre.`, perdu: 'Son chrono est à zéro. Si la réponse est tombée juste avant, vous pouvez rendre trois secondes.', fin: 'La dernière équipe encore en jeu gagne. Revoyez les questions ratées, puis passez à la suite.' }[t];
   if (m === face) return { duo: `Chaque équipe désigne une personne : ${liste(R.duel.map(i => H.team(i)?.n))}. Puis tirez l’épreuve au sort.`, roue: `C’est tombé sur « ${EPREUVES[R.face.jeu]?.nom} » : ${(COURT[R.face.jeu] || '').replace(/ \?$/, '')}. Les deux champions prennent leur téléphone.`, fin: R.res.length > 1 ? 'Égalité : les deux équipes se partagent les points.' : R.res.length ? `${H.team(R.face.qui)?.n} : duel gagné !` : 'Personne n’a trouvé, personne ne marque.' }[t];
   if (R.face && t === 'reveal') return R.face.qui ? `Manche pour ${equipe(H.team(R.face.qui)?.n)}.` : 'Personne ne marque cette manche.';
   if (t === 'main') return `${R.k === 'btm' && !R.face ? `Écoutez la réponse de ${n}, puis touchez ce qui est juste.` : `Écoutez la réponse de ${n}, puis touchez Juste ou Faux.`}`;
@@ -818,6 +876,7 @@ export const EPREUVES = {
   qcm: E('Le Grand Départ', oral, 'bleu', 'Une question par équipe, avec quatre réponses possibles', ['Chaque équipe a droit à ses propres questions, avec quatre réponses possibles.', 'Parlez-en entre vous, puis donnez votre réponse à voix haute. Si elle est bonne, vous gagnez 2 points. Les questions sont de plus en plus dures.', 'Si vous vous trompez, les autres équipes peuvent buzzer pour répondre à votre place et prendre 1 point.'], 2, 'questions', .8, true),
   buzz: E('Buzz Éclair', buzzer, 'jaune', 'Des questions de culture générale, la plus rapide répond', ['On pose une question à tout le monde. Dès que vous avez la réponse, buzzez.', 'Attendez d’avoir la parole pour répondre. Une bonne réponse rapporte 2 points.', 'Si vous vous trompez, vous ne pouvez plus répondre à cette question et les autres équipes peuvent buzzer.'], 10, 'questions', .5),
   echelle: E('L’Échelle', echelle, 'vert', 'Vous choisissez la difficulté de votre question, de 1 à 10', ['À votre tour, choisissez un thème parmi les trois proposés, puis un niveau de 1 à 10. Le 1 est très facile, le 10 est vraiment dur.', 'Une bonne réponse rapporte autant de points que le niveau : au niveau 6, vous gagnez 6 points.', 'Si vous vous trompez, vous ne perdez rien, mais les autres équipes peuvent buzzer pour gagner la moitié des points.'], 2, 'tours', 1.2, true),
+  fatal: E('Dernier Chrono', fatal, 'turquoise', 'Une minute chacun, et la dernière équipe encore en jeu gagne', ['Chaque équipe a son propre chrono de 60 secondes. Il ne tourne que pendant son tour.', 'Une question très courte arrive. Si vous répondez juste, votre chrono s’arrête et c’est à l’équipe suivante. Si vous vous trompez ou si vous passez, il continue de tourner et vous avez une autre question.', 'À zéro, vous êtes éliminés. La dernière équipe encore en jeu gagne 6 points. À partir de trois équipes, l’avant-dernière en gagne 3.'], 1, 'manche', 1.3),
   face: E('Le Duel', face, 'violet', 'Un joueur contre un autre, sur une épreuve tirée au sort', ['Deux équipes s’affrontent, et chacune envoie une seule personne. Les autres regardent, sans souffler.', 'La roulette choisit l’épreuve : blind test, emojis, image floue, anagramme… Le premier qui buzze répond. S’il se trompe, son adversaire peut répondre.', 'Le duel se joue en trois manches au maximum. Le premier qui en gagne deux rapporte 4 points à son équipe. À égalité, 2 points chacune.'], 1, 'tour', 2.2),
   duel: E('Dans quelle case ?', buzzer, 'rose', 'Fromage, commune, ou les deux ? À vous de classer', ['On annonce trois cases, par exemple « fromage », « commune » ou « les deux ». Ensuite, on lit des noms un par un.', 'Buzzez dès que vous savez dans quelle case va le nom. Chaque bonne réponse rapporte 1 point.', 'Si vous vous trompez, une autre équipe peut buzzer. Après deux erreurs, on donne la réponse.'], 2, 'séries', 2.5),
   vf: E('Vrai ou Faux', oral, 'orange', 'Une affirmation étonnante : on y croit ou pas ?', ['On lit à chaque équipe une affirmation un peu étonnante.', 'Décidez ensemble si elle est vraie ou fausse, puis répondez à voix haute.', 'Si vous avez raison, vous gagnez 2 points. Si vous avez tort, vous ne perdez rien.'], 2, 'affirmations', .5, true),
@@ -866,14 +925,14 @@ export const EPREUVES = {
 };
 // Le départage n'est pas une épreuve du catalogue : il ne sort qu'en cas d'égalité à la fin.
 Object.defineProperty(EPREUVES, 'depart', { value: E('Départage', buzzer, 'jaune', '', [], 1, 'question', 1) });
-export const duree = (k, n, nbEq) => { const e = EPREUVES[k]; if (k === 'face') return e.min * n * (nbEq % 2 ? nbEq : Math.max(2, nbEq) / 2) + 1; return e.min * n * (e.tour ? Math.max(2, nbEq) : 1) + 1; };
+export const duree = (k, n, nbEq) => { const e = EPREUVES[k]; if (k === 'fatal') return e.min * n * Math.max(2, nbEq) + 1; if (k === 'face') return e.min * n * (nbEq % 2 ? nbEq : Math.max(2, nbEq) / 2) + 1; return e.min * n * (e.tour ? Math.max(2, nbEq) : 1) + 1; };
 export const FORMULES = {
-  famille: { nom: 'En famille', pour: 'Pour toutes les générations, de 15 à 80 ans. On se parle, on rit, et le téléphone sert surtout de buzzer.', liste: [['qcm', 1], ['carte', 1], ['btm', 8], ['cadeau', 1], ['face', 1], ['serieux', 1], ['grille', 2], ['mime', 1], ['juke', 1], ['marathon', 1]] },
+  famille: { nom: 'En famille', pour: 'Pour toutes les générations, de 15 à 80 ans. On se parle, on rit, et le téléphone sert surtout de buzzer.', liste: [['qcm', 1], ['carte', 1], ['btm', 8], ['cadeau', 1], ['face', 1], ['serieux', 1], ['grille', 2], ['mime', 1], ['juke', 1], ['fatal', 1], ['marathon', 1]] },
   express: { nom: 'Express', pour: 'Une petite demi-heure pour découvrir le jeu.', liste: [['qcm', 1], ['carte', 1], ['btm', 6], ['cadeau', 1], ['marathon', 1]] },
   themes: { nom: 'À vous de choisir', pour: 'Rien que des épreuves où l’équipe choisit son thème.', liste: [['carte', 1], ['cadeau', 2], ['juke', 1], ['grille', 2], ['quitte', 1], ['expert', 1], ['echelle', 1]] },
-  classique: { nom: 'Classique', pour: 'Culture, musique et mime : la soirée type.', liste: [['qcm', 2], ['echelle', 1], ['btm', 8], ['serieux', 1], ['cash', 1], ['face', 1], ['mime', 1], ['cadeau', 1], ['bte', 8], ['quitte', 1], ['marathon', 1]] },
+  classique: { nom: 'Classique', pour: 'Culture, musique et mime : la soirée type.', liste: [['qcm', 2], ['echelle', 1], ['btm', 8], ['serieux', 1], ['cash', 1], ['face', 1], ['mime', 1], ['cadeau', 1], ['bte', 8], ['quitte', 1], ['fatal', 1], ['marathon', 1]] },
   ecran: { nom: 'Plein les yeux', pour: 'Des photos, des drapeaux et des cartes. Il faut une télé.', liste: [['images', 6], ['lieu', 4], ['drapeaux', 1], ['emoji', 6], ['flou', 6], ['bte', 6], ['pays', 1], ['face', 1], ['lieu', 4], ['marathon', 1]] },
-  marathon: { nom: 'Grande soirée', pour: 'Le grand jeu, avec un peu de tout.', liste: [['qcm', 2], ['carte', 1], ['btm', 10], ['cash', 2], ['interdit', 1], ['grille', 3], ['bte', 10], ['serieux', 2], ['nioui', 1], ['cadeau', 1], ['face', 1], ['nombre', 4], ['juke', 1], ['expert', 1], ['indices', 4], ['encheres', 2], ['quitte', 1], ['marathon', 1]] },
+  marathon: { nom: 'Grande soirée', pour: 'Le grand jeu, avec un peu de tout.', liste: [['qcm', 2], ['carte', 1], ['btm', 10], ['cash', 2], ['interdit', 1], ['grille', 3], ['bte', 10], ['serieux', 2], ['nioui', 1], ['cadeau', 1], ['face', 1], ['nombre', 4], ['juke', 1], ['expert', 1], ['indices', 4], ['encheres', 2], ['fatal', 1], ['quitte', 1], ['marathon', 1]] },
   blind: { nom: 'Spécial blind test', pour: 'Rien que de la musique : chansons, films, séries, animes et Disney.', liste: [['btm', 8], ['btfilm', 6], ['btdisney', 6], ['paroles', 1], ['juke', 1], ['btserie', 6], ['btanime', 6], ['btm', 8]] },
   lettres: { nom: 'Mots et méninges', pour: 'Proverbes, lettres et logique.', liste: [['phrase', 8], ['voyelles', 6], ['plusmoins', 2], ['commun', 6], ['interdit', 1], ['ordre', 1], ['nioui', 1], ['traduit', 8], ['cash', 1], ['marathon', 1]] },
   musique: { nom: 'Musique et écran', pour: 'Blind tests, répliques et emojis.', liste: [['btm', 10], ['paroles', 1], ['fredonne', 1], ['bte', 10], ['repliques', 8], ['face', 1], ['juke', 1], ['emoji', 6]] }

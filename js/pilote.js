@@ -5,7 +5,7 @@ import { EPREUVES, figer, repartir } from './epreuves.js';
 import { egal, memeMusique } from './accepter.js';
 import { PAR_PAGE, pl, deEq, liste } from './ui.js';
 
-const M = { oral: EPREUVES.qcm.m, buzzer: EPREUVES.buzz.m, saisie: EPREUVES.nombre.m, globe: EPREUVES.lieu.m, themes: EPREUVES.carte.m, grille: EPREUVES.grille.m, echelle: EPREUVES.echelle.m, nioui: EPREUVES.nioui.m, cartes: EPREUVES.mime.m, rafale: EPREUVES.rafale.m, encheres: EPREUVES.encheres.m, marathon: EPREUVES.marathon.m, chant: EPREUVES.paroles.m, face: EPREUVES.face.m };
+const M = { oral: EPREUVES.qcm.m, buzzer: EPREUVES.buzz.m, saisie: EPREUVES.nombre.m, globe: EPREUVES.lieu.m, themes: EPREUVES.carte.m, grille: EPREUVES.grille.m, echelle: EPREUVES.echelle.m, nioui: EPREUVES.nioui.m, cartes: EPREUVES.mime.m, rafale: EPREUVES.rafale.m, encheres: EPREUVES.encheres.m, marathon: EPREUVES.marathon.m, chant: EPREUVES.paroles.m, face: EPREUVES.face.m, fatal: EPREUVES.fatal.m };
 /** Le Petit Bac demande quelqu'un pour vérifier les copies : il reste réservé aux parties avec un maître du jeu. */
 export const jouable = k => k !== 'bac';
 const VIVE_VOIX = ['buzz', 'commun', 'phrase', 'depart']; // au buzzer, mais à voix haute : un seul essai, puisque le jury voit la réponse
@@ -25,13 +25,14 @@ export function creerPilote(c) {
   function jury(eq) {
     const l = H.eq(), i = l.findIndex(e => e.id === eq), tour = [...l.slice(i + 1), ...l.slice(0, i)], R = c.G().R;
     const libres = R.duel ? [...tour.filter(e => !R.duel.includes(e.id)), ...tour] : tour;
+    if (R.out?.length) libres.sort((a, b) => R.out.includes(b.id) - R.out.includes(a.id)); // une équipe éliminée juge volontiers : elle n'a plus rien à préparer
     return (libres.find(e => c.enLigne(e)) || l[i])?.id;
   }
 
   /* ---------- Bonne ou mauvaise réponse ---------- */
   const valeur = (R, a) => mj(R).btns.filter(b => b.a === a).pop()?.v ?? '';
   function verdict(R, ok) {
-    const m = moteur(R); if (m === M.themes || m === M.marathon) return agir('note', ok ? '1' : '0'); if (m === M.rafale) return agir(ok ? 'trouve' : 'passe', '');
+    const m = moteur(R); if (m === M.themes || m === M.marathon) return agir('note', ok ? '1' : '0'); if (m === M.rafale || m === M.fatal) return agir(ok ? 'trouve' : 'passe', '');
     if (ok) return agir('juste', String(valeur(R, 'juste')));
     const qui = R.main, aVoix = VIVE_VOIX.includes(R.k), seul = aVoix || m === M.grille || m === M.echelle || R.k === 'cash' && R.aide === 'cash';
     const partie = R.face && R.duel.includes(jury(qui)), autre = R.face && R.duel.find(i => i !== qui), libre = autre && !R.hors.includes(autre);
@@ -59,6 +60,7 @@ export function creerPilote(c) {
     const juger = (eq, plus = {}) => { const o = mj(R); return { eq: jury(eq), juge: eq, in: { k: 'juge', pour: nom(eq), lire: o.lire || '', rep: texte(o.sec), note: o.note || '', btns: [['0', 'Faux', 'no'], ['1', 'Juste', 'ok']], ...plus }, fait: v => verdict(R, v === '1') }; };
     const proposer = eq => { const l = sc().ch, deja = R.rates?.i === R.i ? R.rates.l : [], l2 = l.map((x, i) => [x, i]).filter(([x]) => !deja.includes(x)); return choix(eq, l2.map(x => x[0]), i => { const x = l2[i][0]; R.pris = { i: R.i, l: x }; const bon = x === (m === M.oral ? M.oral.q(R).ch[M.oral.q(R).bon] : R.items[R.i].rep); if (!bon) R.rates = { i: R.i, l: [...deja, x] }; verdict(R, bon); }, 'Votre réponse', { rangs: l2.map(x => x[1]), dev: t === 'question' ? R.dev?.l : null }); };
     if (m === M.face) return t !== 'duo' ? [] : R.duel.filter(i => !R.face.prets.includes(i)).map(i => ({ eq: i, in: { k: 'go', l: 'Notre champion est prêt' }, fait: () => agir('pret', i) }));
+    if (m === M.fatal) { const je = { eq: R.eq, in: { k: 'go' } }; return t === 'pret' ? [{ ...je, in: { k: 'go', l: 'Lancer le chrono' }, fait: () => agir('partir', '') }] : t === 'pause' ? [{ ...je, in: { k: 'go', l: 'Reprendre' }, fait: () => agir('reprendre', '') }] : t === 'jeu' ? [juger(R.eq), { ...je, in: { k: 'go', l: 'Je passe', doux: 1 }, fait: () => agir('passe', '') }] : []; }
     if (m === M.oral) {
       if (t === 'mise') return [choix(tour, [1, 2, 3, 4, 5].map(n => pl(n, 'point')), i => agir('mise', String(i + 1)), 'Combien misez-vous ?')];
       if (t === 'aide') return [choix(tour, AIDES.map(a => a[1]), i => agir('aide', AIDES[i][0]), 'Cash, carré ou duo ?')];
@@ -98,10 +100,11 @@ export function creerPilote(c) {
     if (G.phase === 'suspense') { if (G.roule) return null; const d = c.devoiles(); return !d.fini ? [d.l.length ? 5 : 4, false, gestes.devoiler] : d.egal ? [7, false, gestes.departager] : [5, false, gestes.couronner]; }
     if (G.phase !== 'jeu' || !R || R.att) return null;
     const m = moteur(R), t = R.etape, x = R.items[R.i], tard = R.tard === no(R), hasard = l => l[Math.floor(Math.random() * l.length)];
-    if (t === 'reveal' || t === 'fin') { const o = mj(R), n = m === M.chant ? R.x.ly.fin - R.x.ly.cut + 5 : m === M.rafale ? 4.5 + 9.5 * Math.min(4, Math.ceil((R.c + 1) / PAR_PAGE)) : Math.min(18, (m === M.themes || m === M.marathon || m === M.globe ? 9 : 5.5) + lu(texte(o.sec) + (o.anec || ''))); return [n, false, () => agir('suivant', ''), 1]; }
+    if (t === 'reveal' || t === 'fin') { const o = mj(R), n = m === M.fatal ? 6 + 9.5 * Math.min(4, Math.ceil(R.faits.filter(x => !x).length / PAR_PAGE)) : m === M.chant ? R.x.ly.fin - R.x.ly.cut + 5 : m === M.rafale ? 4.5 + 9.5 * Math.min(4, Math.ceil((R.c + 1) / PAR_PAGE)) : Math.min(18, (m === M.themes || m === M.marathon || m === M.globe ? 9 : 5.5) + lu(texte(o.sec) + (o.anec || ''))); return [n, false, () => agir('suivant', ''), 1]; }
     const juge = (s) => tard ? [10, true, () => verdict(R, false)] : [s, true, () => { R.tard = no(R); H.sfx('temps'); }]; // le temps est fini : le jury a encore dix secondes pour trancher
     const musique = (fort, apres, f) => { const n = no(R); if (!R.son && joue !== n) return [1.2, false, () => { joue = n; agir('jouer', ''); }]; return [R.son ? fort : apres, true, f]; };
     if (m === M.face) return t === 'duo' ? [25, true, () => agir('tirer', '')] : [7.5, false, () => agir('lancer', ''), 1];
+    if (m === M.fatal) return t === 'pret' ? [30, false, () => agir('partir', '')] : t === 'pause' ? [20, false, () => agir('reprendre', '')] : t === 'perdu' ? [4.5, false, () => agir('reprendre', '')] : null;
     if (m === M.oral) {
       if (t === 'mise') return [20, true, () => agir('mise', '1')]; if (t === 'aide') return [30, true, () => agir('aide', 'carre')]; if (t === 'ouvert') return null;
       if (t === 'question' && R.k === 'cash' && R.aide === 'cash') return juge(25);
@@ -193,7 +196,8 @@ export function creerPilote(c) {
     if (R.etape === 'niveau' || R.etape === 'pret') { if (R.k === 'gribouille' || m === M.cartes) t.dit = `${verbe(nom(R.items[R.i]), 'se prépare', 'se préparent')}`; }
     // La réponse à la question d'avant, quand on enchaîne sans s'arrêter.
     if (m === M.themes && ['question', 'jeu', 'decide'].includes(R.etape) && R.v.length) { const y = R.qs[R.v.length - 1]; t.prec = [R.k === 'juke' ? `${y.w} — ${y.a}` : y.r, R.v[R.v.length - 1]]; }
-    if (m === M.rafale && R.etape === 'jeu' && R.c) t.prec = [R.qs[R.c - 1].r, R.faits?.[R.c - 1]];
+    if (m === M.fatal && R.etape === 'jeu') t.q = R.qs[R.c].q;
+    if ((m === M.rafale || m === M.fatal) && R.etape === 'jeu' && R.c) t.prec = [R.qs[R.c - 1].r, R.faits?.[R.c - 1]];
     if (oral) { t.jury = `${R.tard === no(R) ? 'Temps écoulé : ' : ''}${verbe(nom(oral.eq), oral.in.btns[0]?.[0] === 'perdu' ? 'pose les questions' : 'juge', oral.in.btns[0]?.[0] === 'perdu' ? 'posent les questions' : 'jugent')}`; }
     if (R.etape === 'main' && l[0]?.in.k === 'cherche') t.jury = 'sur le téléphone';
     if (fini) { if (o.anec && !s.recap && m !== M.rafale) t.anec = o.anec; if (R.dit?.v && !R.face?.qui && !R.res.some(r => r.p > 0) && m === M.buzzer) t.note = `Leur réponse : ${R.dit.v}`; }
@@ -208,6 +212,7 @@ export const REGLES = Object.fromEntries(Object.entries({
   qcm: ['Chaque équipe a ses propres questions, avec quatre réponses possibles.', 'Décidez ensemble, puis touchez votre réponse sur le téléphone. Elle rapporte 2 points.', T],
   buzz: ['Une question s’affiche pour tout le monde. Buzzez dès que vous savez.', V, UN],
   echelle: ['Choisissez un thème sur votre téléphone, puis un niveau de 1 à 10. Le niveau rapporte autant de points.', V, 'Si vous vous trompez, vous ne perdez rien.'],
+  fatal: ['Chaque équipe a son chrono de 60 secondes. Il ne tourne que pendant son tour.', 'Une question s’affiche : répondez à voix haute, une autre équipe voit la réponse et juge. Si c’est juste, votre chrono s’arrête et la main passe. Sinon, il continue avec une autre question.', 'À zéro, vous êtes éliminés. La dernière équipe encore en jeu gagne 6 points. À partir de trois équipes, l’avant-dernière en gagne 3.'],
   face: ['Deux équipes s’affrontent, et chacune envoie une seule personne. La roulette choisit l’épreuve.', 'Le premier qui buzze répond, sur son téléphone ou à voix haute. S’il se trompe, son adversaire peut répondre.', 'Trois manches au maximum. Le premier qui en gagne deux rapporte 4 points à son équipe. À égalité, 2 points chacune.'],
   duel: ['Trois cases, et des noms qui défilent. Buzzez dès que vous savez dans quelle case va le nom.', 'Touchez ensuite la bonne case sur votre téléphone. Chaque bonne réponse rapporte 1 point.', 'Après deux erreurs, la réponse s’affiche.'],
   vf: ['Une affirmation étonnante s’affiche pour votre équipe.', 'Touchez Vrai ou Faux sur votre téléphone. Une bonne réponse rapporte 2 points, une erreur ne coûte rien.'],

@@ -8,6 +8,7 @@ const R = {
   qcm: { r: [['list', 'Une question, quatre réponses possibles'], DITES, RATE], s: { 1: TOUCHEZ }, p: REPRIS },
   buzz: { r: [['mega', 'Une question pour tout le monde'], BUZZ, PAROLE], s: { 0: ['tv', 'Une question s’affiche pour tout le monde'], 2: JUGE }, p: BON, ps: UNSEUL },
   echelle: { r: [['theme', 'Choisissez un thème parmi trois'], ['echelle', 'Choisissez un niveau de 1 à 10'], ['mega', 'Répondez à voix haute']], s: { 2: JUGE }, p: [['+1 à +10', 'le niveau choisi'], ['0', 'si vous vous trompez']] },
+  fatal: { r: [['timer', '60 secondes par équipe'], ['ok', 'Juste ? Votre chrono s’arrête'], ['no', 'Faux ? Il continue de tourner']], p: [['+6', 'dernier encore en jeu'], ['+3', 'avant-dernier']] },
   face: { r: [['face', 'Un champion par équipe'], ['des', 'La roulette choisit l’épreuve'], ['buzz', 'Buzzez avant votre adversaire']], p: [['+4', 'premier à deux manches'], ['+2', 'chacun à égalité']] },
   duel: { r: [['grille', 'Trois cases, et des noms qui défilent'], BUZZ, ['mega', 'Dites dans quelle case va le nom']], s: { 2: ['tel', 'Touchez la case où va le nom'] }, p: [['+1', 'par nom bien classé']] },
   vf: { r: [['serieux', 'Une affirmation étonnante pour votre équipe'], ['mega', 'Vrai ou faux ? Décidez et répondez']], s: { 1: ['tel', 'Vrai ou faux ? Décidez et touchez'] }, p: [['+2', 'bonne réponse'], ['0', 'si vous vous trompez']] },

@@ -214,7 +214,7 @@ export function ouvrirTv(code, ici) {
   const depres = () => { const x = V?.phase === 'jeu' && V.sc; return !!x && (x.page != null || !!(x.img || x.map || x.emo || x.mot) && !x.res?.length && !x.face?.fin); };
   // Rafale : le score d'abord, puis les réponses, page par page, sans rien toucher.
   const feuille = () => { const r = V?.phase === 'jeu' && V.sc?.recap, d = r ? net.heureHote() - r.t0 - 4500 : -1; return d < 0 ? undefined : Math.floor(d / 9500) % Math.ceil(r.l.length / PAR_PAGE); };
-  const visuel = () => { const x = V?.phase === 'jeu' && V.sc; return !!x && !!(x.page != null || V.auto && (x.q || x.ind || x.liste || x.puces) || x.ch || x.img || x.map || x.emo || x.mot || x.gril || x.disque || x.ech || x.kar || x.face?.grand && x.face.grand !== 'fin' || x.res?.length > 2); };
+  const visuel = () => { const x = V?.phase === 'jeu' && V.sc; return !!x && !!(x.page != null || V.auto && (x.q || x.ind || x.liste || x.puces) || x.ch || x.img || x.map || x.emo || x.mot || x.gril || x.disque || x.ech || x.kar || x.fatal && x.fatal.etape !== 'fin' || x.face?.grand && x.face.grand !== 'fin' || x.res?.length > 2); };
   /* Les paroles suivent le son joué ici ; si le son sort du maître du jeu, elles suivent l'heure du départ. */
   setInterval(() => { const k = V?.phase === 'jeu' && V.sc.kar; if (k?.on && !V.auto?.pause) karaoke(app, k, url && son.lecteur.src === url && (!son.lecteur.paused || son.lecteur.currentTime > 0) && !V.ici ? son.lecteur.currentTime : (net.heureHote() - k.t0) / 1000); }, 60);
   // Les propositions arrivent une par une : chacune a son heure, donnée par le maître du jeu.
