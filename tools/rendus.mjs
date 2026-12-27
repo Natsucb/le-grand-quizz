@@ -4,7 +4,7 @@ const { chromium } = createRequire(import.meta.url)('playwright'), R = path.join
 const srv = http.createServer((q, r) => fs.readFile(path.join(R, q.url.split('?')[0]), (e, b) => { r.writeHead(e ? 404 : 200, { 'content-type': MIME[path.extname(q.url)] || 'text/plain' }); r.end(b); })).listen(0, async () => {
   const b = await chromium.launch({ args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] }), p = await b.newPage(); p.on('pageerror', e => console.log(e.message)); await p.goto(`http://localhost:${srv.address().port}/tools/rendus.html`); await p.waitForFunction('window.pret');
   const [mas, acc, ep] = await p.evaluate(() => faire('cadre')), quoi = process.argv[2] || 'maben', noms = process.argv.slice(3), voulu = k => !noms.length || noms.includes(k), L = [];
-  if (quoi.includes('m')) for (const k of mas.filter(voulu)) for (const h of ['calme', 'parle', 'joie', 'triste', 'dodo', 'joie-roi']) L.push([`m/${k}/${h}`, `masc/${k}-${h}`]);
+  if (quoi.includes('m')) for (const k of mas.filter(voulu)) for (const h of process.env.HUMEURS?.split(',') || ['calme', 'parle', 'joie', 'triste', 'dodo', 'joie-roi']) L.push([`m/${k}/${h}`, `masc/${k}-${h}`]);
   if (quoi.includes('a')) for (const k of acc.filter(voulu)) L.push([`a/${k}`, 'masc/acc-' + k]);
   if (quoi.includes('b')) L.push(['b/socle/or', '3d/socle-or'], ['b/socle/blanc', '3d/socle-blanc'], ...['rouge', 'blanc', 'vert', 'gris'].map(c => [`b/${c}`, '3d/dome-' + c]));
   if (quoi.includes('n')) L.push(['n/sapin', '3d/sapin']);
