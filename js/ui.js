@@ -52,6 +52,7 @@ export function scene(s, role, eq) {
   if (s.ech) { const { ech, ...r } = s; return `<div class="cote">${echelle(ech, role, eq)}<div>${scene(r, role)}</div></div>`; }
   if (s.recap && (s.page != null || role === 'montre')) return retour(s.recap.l);
   let o = s.fatal && !s.q ? chronos(s.fatal, role) : s.face && (s.face.grand || role !== 'tv' && role !== 'montre') ? s.face.grand ? affiche(s.face, role) : tableauDuel(s.face, 1) : '';
+  if (s.pile) o += chronoCache(s.pile, role, eq);
   if (s.lab) o += `<p class="etiq" style="--n:${s.lab.length}">${pastilleTh(s.th)}<span>${typo(s.lab)}</span>${s.niv ? `<span class="niv" role="img" aria-label="Question ${NIVEAUX[s.niv]}">${[1, 2, 3].map(i => `<i class="${i <= s.niv ? 'on' : ''}"></i>`).join('')}</span>` : ''}</p>`;
   if (s.img?.cache) o += `<figure class="visuel photo cachee" style="--r:${s.img.r}"><div><span>${ico('chut')}<b>Image cachée</b><small>Elle revient après la réponse</small></span></div><figcaption></figcaption></figure>`;
   else if (s.img?.logo) { const [x, y] = s.img.o; o += `<figure class="visuel photo logo-m" style="--r:1.3"><div style="background:${h(s.img.fond)}"><div class="recul" ${s.flou ? dataFlou(s.flou) : ''} style="--ox:${x}%;--oy:${y}%"><img src="${h(s.img.url)}" alt="Logo à deviner" decoding="sync" onerror="this.dispatchEvent(new Event('sans-photo',{bubbles:true}))"></div></div></figure>`; }
@@ -70,6 +71,8 @@ export function scene(s, role, eq) {
   if (s.mot) o += `<div class="lettres">${h(s.mot)}</div>`;
   if (s.big) o += `<div class="geant">${h(s.big)}</div>${s.info ? `<p class="info">${h(s.info)}</p>` : ''}`;
   if (s.dit) o += `<h2 class="question dit">${h(s.dit)}</h2>`;
+  if (s.axe) o += axe(s.axe, role, eq);
+  if (s.cof) o += quatreEnigmes(s.cof, eq);
   if (s.gril) o += `<div class="grille ${role === 'equipe' || role === 'buzzer' ? 'rangs' : ''}">${s.gril.th.map((t, c) => `<div><b><span>${pastilleTh(s.gril.ic?.[c])}${typo(t)}</span></b>${[1, 2, 3, 4].map((p, l) => { const pris = s.gril.pris.includes(`${c}-${l}`); return role === 'mj' ? `<button data-a="case" data-v="${c}-${l}" ${pris ? 'disabled' : ''} class="p${p}" aria-label="${h(t)}, ${p}">${pris ? '' : p}</button>` : role === 'equipe' && s.in?.k === 'case' ? `<button data-j="case" data-s="${c}-${l}" ${pris ? 'disabled' : ''} class="p${p}" aria-label="${h(t)}, ${p}">${pris ? '' : p}</button>` : `<span class="${pris ? 'pris' : 'p' + p}">${pris ? '' : p}</span>`; }).join('')}</div>`).join('')}</div>`;
   if (s.q) o += `<h2 class="question ${s.q.length > 95 ? 'longue' : ''}">${typo(s.q)}</h2>`;
   if (s.ind) o += `<ol class="indices">${s.ind.map((x, i) => `<li class="${i === s.ind.length - 1 ? 'neuf' : ''}">${h(x)}</li>`).join('')}</ol>`;
@@ -85,6 +88,32 @@ export function scene(s, role, eq) {
 /* ---------- Dernier Chrono ---------- */
 /** Les chronos de toutes les équipes. Celui qui tourne suit le chrono de la page (battre), les autres montrent le temps mis de côté. */
 export const chronos = (f, role) => `<ul class="chronos ${role === 'tv' ? 'grand' : 'petit'}" style="--nc:${f.eq.length > 4 ? Math.ceil(f.eq.length / 2) : f.eq.length};--nt:${f.eq.length === 2 || f.eq.length === 4 ? 2 : 3}">${f.eq.map(e => `<li style="${teinte(e.c)};--p:${(e.ms / 600).toFixed(1)}%" class="${e.out ? 'sorti' : ''} ${e.la ? 'la' : ''} ${e.gagne ? 'gagne' : ''}"><b>${h(e.n)}</b><strong ${e.la && f.etape === 'jeu' ? 'data-vif' : ''}>${Math.ceil(e.ms / 1000)}</strong><i></i></li>`).join('')}</ul>`;
+/* ---------- Pile à temps ---------- */
+/** p : { n : les secondes à atteindre, t0 : l'heure du départ, vue : le temps où le chrono se voit, eq : qui a appuyé, et quand une fois la manche finie }. */
+function chronoCache(p, role, eq = []) {
+  const vise = `<p class="vise">Il faut appuyer à <b>${p.n} secondes</b></p>`;
+  if (p.etape === 'annonce') return `<div class="pile annonce"><p>Le temps à atteindre</p><strong>${p.n}</strong><p>secondes</p></div>`;
+  if (p.etape === 'jeu') return `<div class="pile jeu">${vise}<strong data-pile="${p.t0},${p.vue}"></strong>${role === 'tv' || role === 'mj' ? `<ul class="appuis">${eq.map(e => `<li style="${teinte(e.c)}" class="${p.eq.some(x => x.id === e.id) ? 'on' : ''}">${h(e.n)}${ico('ok')}</li>`).join('')}</ul>` : ''}</div>`;
+  const n = p.n * 1000, l = Math.max(400, ...p.eq.map(x => Math.abs(x.t - n))) * 1.12; if (role === 'equipe' || role === 'buzzer') return '';
+  return `<div class="pile fin">${axe({ g: 'Trop tôt', d: 'Trop tard', but: { x: 50, txt: `${p.n} s` }, pts: p.eq.map(x => ({ id: x.id, x: 50 + 50 * (x.t - n) / l })) }, role, eq)}</div>`;
+}
+let image = 0, ecart = 0; // le chrono défile à chaque image, à l'heure du maître du jeu
+const defiler = () => {
+  image = 0; const l = document.querySelectorAll('[data-pile]'); if (!l.length) return; const t = Date.now() + ecart;
+  l.forEach(e => { const [t0, vue] = e.dataset.pile.split(',').map(Number), d = t - t0, [c, x] = d < -3000 ? ['pret', 'Prêts ?'] : d < 0 ? ['dec', '' + Math.ceil(-d / 1000)] : d < vue ? ['court', (d / 1000).toFixed(3).replace('.', ',')] : ['cache', '?']; if (e.textContent !== x) e.textContent = x; if (e.dataset.c !== c) e.dataset.c = c; });
+  image = requestAnimationFrame(defiler);
+};
+/* ---------- Le Curseur ---------- */
+/** a : { g, d : les deux bouts, pts : les curseurs des équipes (x en % de la ligne), but : { x, z : les zones [demi-largeur, points], txt } }. */
+export function axe(a, role, eq = []) {
+  const { but } = a, t = but && !a.secret ? encours('axe' + role, a.g + but.x + a.pts.length, 2500) : 0;
+  return `<figure class="axe ${but ? 'vu' : ''}"><div class="ligne" ${role === 'mj' && a.poser ? 'data-poser' : ''} ${a.glisse ? 'data-glisse' : ''}><span>${but?.z ? [...but.z].reverse().map(([l, p]) => `<i class="zone z${p}" style="left:${but.x - l}%;width:${2 * l}%"></i>`).join('') : ''}</span>${but?.z ? but.z.flatMap(([l, p], i) => { const m = i ? (l + but.z[i - 1][0]) / 2 : 0; return m ? [[but.x - m, p], [but.x + m, p]] : [[but.x, p]]; }).filter(([x]) => x > 1.5 && x < 98.5).map(([x, p]) => `<u style="left:${x}%">${p}</u>`).join('') : but ? `<u class="top" style="left:${but.x}%">${h(but.txt)}</u>` : ''}${a.pts.map((p, i) => { const e = eq.find(q => q.id === p.id); return `<i class="aig ${t ? 'tombe' : ''}" style="${teinte(e?.c)};left:${p.x}%;--t:${i * 160 - t}ms"><b>${h((e?.n || '').replace(/^(les|la|le|l’|l') ?/i, '').slice(0, 1).toUpperCase())}</b></i>`; }).join('')}</div><figcaption><b>${h(a.g)}</b><b>${h(a.d)}</b></figcaption></figure>`;
+}
+/* ---------- Le Coffre ---------- */
+/** c : { l : les énigmes { q, r : le chiffre s'il est connu, e : l'explication }, faux : les codes ratés de chaque équipe }. */
+function quatreEnigmes(c, eq = []) {
+  return `<div class="coffre ${c.rev ? 'fin' : ''} ${c.ouvert ? 'ouvert' : ''}"><ol>${c.l.map((x, i) => `<li class="${x.r != null ? 'su' : ''}" style="--n:${Math.max(24, x.q.length)}"><div><p>${typo(x.q)}</p>${x.e ? `<small>${typo(x.e)}</small>` : ''}</div><b>${x.r ?? '?'}</b></li>`).join('')}</ol>${c.faux.length ? `<ul class="appuis">${c.faux.map(f => { const e = eq.find(q => q.id === f.id); return e ? `<li class="non" style="${teinte(e.c)}">${h(e.n)}${ico('no')}${f.n > 1 ? f.n : ''}</li>` : ''; }).join('')}</ul>` : ''}</div>`;
+}
 /* ---------- Le Duel ---------- */
 /** Où en est le duel : deux noms, un point plein par manche gagnée. */
 export const tableauDuel = (f, petit) => `<div class="t-duel ${petit ? 'petit' : ''} ${f.defi ? 'defi' : ''}">${f.eq.map(e => `<p style="${teinte(e.c)}" class="${f.fin && f.qui === e.id ? 'gagne' : ''}"><b>${h(e.n)}</b>${f.defi ? '' : `<span role="img" aria-label="${pl(e.mg, 'manche gagnée', 'manches gagnées')}">${[1, 2].map(i => `<i class="${i <= e.mg ? 'on' : ''}"></i>`).join('')}</span>`}</p>`).join('')}</div>`;
@@ -134,7 +163,7 @@ function mappe(m, eq = [], role) {
   return `<figure class="visuel photo mappe" style="--r:${r.toFixed(3)}"><div ${role === 'mj' && !m.but ? 'data-poser' : ''}><img src="img/cartes/${m.c}.svg" alt="${CARTES[m.c].nom}" style="width:${100 * z}%;height:${100 * z}%;left:${-100 * x0 * z}%;top:${-100 * y0 * z}%">${m.pts.map((p, i) => { const e = eq.find(q => q.id === p.id); return e ? `<i class="pin ${t ? 'tombe' : ''}" style="${teinte(e.c)};${pose(p.x, p.y)};--t:${(m.pts.length - i) * 160 - t}ms"></i>` : ''; }).join('')}${m.but ? `<i class="but ${t ? 'tombe' : ''}" style="${pose(...m.but)};--t:${m.pts.length * 160 + 500 - t}ms"></i>` : ''}</div></figure>`;
 }
 export const badgeMode = m => `<span class="mode">${ico(m[0])}${m[1]}</span>`;
-const PAROLE = { ecrit: ['tel', 'En silence, on écrit'], point: ['lieu', 'Placez votre point, en silence'], buzz: ['buzz', 'On buzze avant de parler'], mj: ['mj', 'La parole est au maître du jeu'], att: ['eye', 'Et la bonne réponse est…'], lire: ['eye', 'Lisez bien, on ne répond pas encore'] };
+const PAROLE = { ecrit: ['tel', 'En silence, on écrit'], point: ['lieu', 'Placez votre point, en silence'], buzz: ['buzz', 'On buzze avant de parler'], mj: ['mj', 'La parole est au maître du jeu'], att: ['eye', 'Et la bonne réponse est…'], stop: ['timer', 'On compte en silence'], code: ['tel', 'Cherchez ensemble, à voix basse'], lire: ['eye', 'Lisez bien, on ne répond pas encore'] };
 /** Bandeau « qui a la parole ? » ; moi : l'équipe qui regarde (rien pour la TV). */
 export function bandeauParole(p, eq, moi) {
   if (!p) return ''; const e = p.id && eq.find(x => x.id === p.id); if (p.id && !e) return '';
@@ -144,8 +173,9 @@ export function bandeauParole(p, eq, moi) {
   return `<p class="parole">${ico(PAROLE[p.k][0])}<span>${PAROLE[p.k][1]}</span></p>`;
 }
 export const resultats = (res, eq) => !res || !res.length ? '' : `<ul class="res">${res.map(r => { const e = eq.find(x => x.id === r.id); return e ? `<li style="${teinte(e.c)}"><b>${h(e.n)}</b><span>${h(r.txt)}</span><em class="${r.p > 0 ? 'plus' : r.p < 0 ? 'moins' : ''}">${pts(r.p)}</em></li>` : ''; }).join('')}</ul>`;
-export const minuteur = t => t ? `<div class="minuteur" data-fin="${t.fin}" data-dur="${t.dur}"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44"/><circle class="arc" cx="50" cy="50" r="44" pathLength="100"/></svg><b></b></div>` : '';
+export const minuteur = t => t && !t.cache ? `<div class="minuteur" data-fin="${t.fin}" data-dur="${t.dur}"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44"/><circle class="arc" cx="50" cy="50" r="44" pathLength="100"/></svg><b></b></div>` : '';
 export function battre(maintenant) {
+  ecart = maintenant - Date.now(); if (!image) defiler();
   defloute(maintenant);
   { const v = document.querySelector('[data-vif]'), c = v && document.querySelector('.minuteur'); if (c) { const r = Math.max(0, +c.dataset.fin - maintenant), s = Math.ceil(r / 1000), li = v.parentNode; if (v.textContent !== '' + s) v.textContent = s; li.style.setProperty('--p', Math.min(100, r / 600).toFixed(1) + '%'); li.classList.toggle('presse', s <= 10); } }
   document.querySelectorAll('[data-fin]').forEach(e => { const r = Math.max(0, +e.dataset.fin - maintenant), s = Math.ceil(r / 1000); const b = e.querySelector('b'); if (b.textContent !== '' + s) b.textContent = s; e.querySelector('.arc').style.strokeDashoffset = 100 - 100 * r / +e.dataset.dur; e.classList.toggle('urgent', s <= 5); });
@@ -155,7 +185,7 @@ export const classement = (eq) => [...eq].sort((a, b) => b.s - a.s).map((e, i, l
 const joues = {}; const encours = (lieu, cle, max = 3000) => { if (joues[lieu]?.cle !== cle) joues[lieu] = { cle, t: Date.now() }; const t = Date.now() - joues[lieu].t; return t < max ? t + 1 : 0; };
 /* ---------- Le titre de l'épreuve sur la télé ---------- */
 // Chaque épreuve a son entrée en scène ; les autres prennent « tombe ». Les mouvements sont dans css/style.css, sous « lever de rideau ».
-const ENTREES = { buzz: 'eclair', rafale: 'eclair', echelle: 'monte', marathon: 'monte', vf: 'bascule', duel: 'bascule', face: 'eclair', fatal: 'bascule', plusmoins: 'bascule', nioui: 'bascule', quitte: 'bascule', btm: 'vague', fredonne: 'vague', juke: 'vague', paroles: 'vague', btanime: 'vague', btdisney: 'melange', bte: 'cinema', btfilm: 'cinema', btserie: 'cinema', repliques: 'cinema', expert: 'cinema', images: 'photo', prix: 'photo', logos: 'photo', flou: 'photo', lieu: 'cotes', anagrammes: 'melange', ordre: 'melange', commun: 'melange', emoji: 'melange', grille: 'melange', voyelles: 'voyelles', phrase: 'frappe', traduit: 'frappe', indices: 'frappe', bac: 'frappe', gribouille: 'trace', mime: 'trace', cadeau: 'boite', serieux: 'boite', interdit: 'tampon', cash: 'tampon', pari: 'tampon', drapeaux: 'cotes', pays: 'cotes', carte: 'cotes', intrus: 'intrus', nombre: 'intrus' };
+const ENTREES = { buzz: 'eclair', rafale: 'eclair', echelle: 'monte', marathon: 'monte', vf: 'bascule', duel: 'bascule', face: 'eclair', fatal: 'bascule', plusmoins: 'bascule', nioui: 'bascule', quitte: 'bascule', btm: 'vague', fredonne: 'vague', juke: 'vague', paroles: 'vague', btanime: 'vague', btdisney: 'melange', bte: 'cinema', btfilm: 'cinema', btserie: 'cinema', repliques: 'cinema', expert: 'cinema', images: 'photo', prix: 'photo', logos: 'photo', flou: 'photo', lieu: 'cotes', anagrammes: 'melange', ordre: 'melange', commun: 'melange', emoji: 'melange', grille: 'melange', voyelles: 'voyelles', phrase: 'frappe', traduit: 'frappe', indices: 'frappe', bac: 'frappe', gribouille: 'trace', mime: 'trace', cadeau: 'boite', serieux: 'boite', interdit: 'tampon', cash: 'tampon', pari: 'tampon', drapeaux: 'cotes', pays: 'cotes', carte: 'cotes', intrus: 'intrus', nombre: 'intrus', pile: 'tampon', curseur: 'cotes', coffre: 'boite' };
 export const LENTEUR = 1.14; // le titre et le jingle prennent leur temps : 14 % de plus que les durées écrites dans css/style.css
 /** Après chaque affichage : l'animation du titre avance au bon rythme. */
 export const ralentir = () => document.querySelector('.lever')?.getAnimations?.({ subtree: true }).forEach(a => { a.playbackRate = 1 / LENTEUR; });

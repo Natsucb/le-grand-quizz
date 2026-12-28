@@ -85,3 +85,6 @@
 .d3 .mural .champion em{font-size:5cqh}
 .d3 .mural.rev:has(.vrai){grid-template-columns:auto minmax(0,42cqw)!important;gap:3cqh 3cqw!important}.d3 .mural.rev:has(.vrai)>.photo{grid-row:1/3;--h:78cqh!important;--l:46cqw!important}.d3 .mural.rev:has(.vrai)>.reponse strong{font-size:10.5cqh}.d3 .mural.rev:has(.vrai)>.reponse{grid-column:2;align-self:end;width:100%;box-sizing:border-box}.d3 .mural.rev:has(.vrai)>.res{grid-column:2;align-self:start;width:100%!important;max-width:none!important;gap:1.8cqh;font-size:5.2cqh}.d3 .mural.rev:has(.vrai)>.res span{display:block!important;text-align:right}.d3 .mural.rev:has(.vrai)>.res:has(li:nth-child(5)){font-size:3.9cqh;gap:1cqh}
 .d3 .mural:has(.photo.clair)>.etiq{font-size:min(5.4cqh,80cqw/(.51*var(--n,20) + 1.5))!important}
+/* Pile à temps, Le Curseur et Le Coffre : tout tient dans l'écran du plateau */
+.d3 .mural .pile{font-size:6cqh}.d3 .mural .pile.annonce{font-size:7cqh}.d3 .mural .pile.fin{width:88cqw}.d3 .mural .axe{width:84cqw;font-size:7.4cqh;margin:2.4em auto .2em}.d3 .mural.rev .axe{font-size:6cqh}.d3 .mural .coffre{width:93cqw;font-size:min(5.3cqh,3cqw)}.d3 .mural .coffre.fin{font-size:min(4.7cqh,2.6cqw)}.d3 .mural .appuis{margin-top:.5em}
+.d3 .mural:has(.axe) .dit{font-size:7.6cqh}.d3 .mural:not(.rev):has(.axe:not(.vu)) .axe{font-size:5.7cqh}

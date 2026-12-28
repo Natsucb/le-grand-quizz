@@ -113,7 +113,7 @@ function vue(cid) {
   if (roles[cid] === 'tv') { v.vol = G.muet ? 0 : G.vol; v.ici = !!G.sonIci; }
   if (cache) v.voile = 1; if (G.phase === 'suspense') v.sus = devoiles();
   if (G.phase === 'intro' || G.phase === 'jeu') { const p = encours(), x = EPREUVES[p.k]; v.ep = { k: G.duel ? 'buzz' : p.k, nom: x.nom, coul: x.coul, regle: x.regle, mode: MODES[mode(p.k)], no: G.ri + 1, sur: G.prog.length }; }
-  if (R && ep) { v.ep.i = R.i + 1; v.ep.n = R.items.length; v.cle = cleJeu(); v.sc = roles[cid] === 'tv' ? tele(R, ep.m.scene(R, null, H)) : telephone(R, e && e.cid !== cid ? sceneBuzzer(R, ep, e.id) : ep.m.scene(R, e ? e.id : null, H), e); if (R.etape === 'main') v.qui = R.qui || ''; if (R.k === 'fatal' && R.etape !== 'fin') v.hors = R.out; if (R.hors?.length && (R.etape === 'main' || R.etape === 'ouvert')) v.hors = R.face && roles[cid] !== 'tv' ? R.hors.filter(i => R.duel.includes(i)) : R.hors; v.par = parole(R); if (R.att) { v.att = 1; v.par = { k: 'att' }; } v.chrono = R.chrono; }
+  if (R && ep) { v.ep.i = R.i + 1; v.ep.n = R.items.length; v.cle = cleJeu(); v.sc = roles[cid] === 'tv' ? tele(R, ep.m.scene(R, null, H)) : telephone(R, e && e.cid !== cid ? sceneBuzzer(R, ep, e.id) : ep.m.scene(R, e ? e.id : null, H), e); if (R.etape === 'main') v.qui = R.qui || ''; if (R.k === 'fatal' && R.etape !== 'fin') v.hors = R.out; if (R.hors?.length && (R.etape === 'main' || R.etape === 'ouvert')) v.hors = R.face && roles[cid] !== 'tv' ? R.hors.filter(i => R.duel.includes(i)) : R.hors; v.par = parole(R); if (R.att) { v.att = 1; v.par = { k: 'att' }; } v.chrono = R.chrono?.cache ? null : R.chrono; }
   if (G.phase === 'scores') { v.suiv = G.prog[G.ri + 1] ? EPREUVES[G.prog[G.ri + 1].k].nom : null; v.nd = G.nd || 0; const x = vise(); if (x) v.vise = x.n; if (v.prin) v.defi = offre(e); }
   if (roles[cid] === 'tv') v.pre = suivante(); if (pilote) pilote.vue(v, e, v.prin, roles[cid] === 'tv');
   return v;
@@ -140,6 +140,7 @@ function tele(R, s) {
   else if (!t.dit && !t.lab && !t.big && !t.gril && !t.info && !t.disque) t.dit = fini ? 'Écoutez la réponse' : 'Écoutez bien le maître du jeu';
   if (R.k === 'prix' && fini) Object.assign(t, { rep: s.rep, vrai: 1 }); // le vrai prix tombe sur la télé, à côté de ce que chaque équipe a tapé
   if (s.recap) t.recap = s.recap;
+  if (s.pile || s.axe || s.cof || R.k === 'coffre') return { pile: s.pile, axe: s.axe, cof: s.cof, dit: s.dit, res: s.res, tour: s.tour };
   if (s.fatal) return { fatal: s.fatal, dit: s.dit, res: s.res, tour: s.tour, recap: s.recap };
   if (R.face && s.face.grand) return { face: s.face, dit: s.dit, res: s.res };
   if (!t.lab) delete t.th;
@@ -158,7 +159,7 @@ function defile(R, s) {
 // Buzzer en plus : il buzze comme les autres, mais ne voit ni les cartes secrètes ni les champs de réponse.
 function sceneBuzzer(R, ep, id) {
   const s = ep.m.scene(R, id, H), k = s.in?.k; if (k === 'buzz' || k === 'bilan') return s;
-  const v = ep.m.scene(R, null, H), t = k === 'pret' || k === 'carte' || k === 'dessin' ? 'À votre équipe de deviner !' : k === 'case' ? 'Concertez-vous : la case se choisit sur le téléphone principal' : k === 'lieu' ? 'Concertez-vous : le point se place sur le téléphone principal' : k && k !== 'attente' ? 'Concertez-vous : la réponse s’écrit sur le téléphone principal' : s.in?.t || '';
+  const v = ep.m.scene(R, null, H), t = k === 'pret' || k === 'carte' || k === 'dessin' ? 'À votre équipe de deviner !' : k === 'case' ? 'Concertez-vous : la case se choisit sur le téléphone principal' : k === 'stop' ? 'Une seule personne appuie, sur le téléphone principal' : k === 'cible' ? 'Attendez l’indice, sans regarder le téléphone principal' : k === 'curseur' ? 'Concertez-vous : le curseur se place sur le téléphone principal' : k === 'coffre' ? 'Cherchez ensemble : le code se tape sur le téléphone principal' : k === 'lieu' ? 'Concertez-vous : le point se place sur le téléphone principal' : k && k !== 'attente' ? 'Concertez-vous : la réponse s’écrit sur le téléphone principal' : s.in?.t || '';
   return { ...v, in: { k: 'attente', t } };
 }
 const pousser = () => net && Object.keys(roles).forEach(c => { if (Date.now() - (vus[c] || 0) < 20000) net.envoyer(c, vue(c)); });
@@ -214,7 +215,13 @@ function recevoir(cid, m) {
   if (m.t === 'buzz') return buzzer(e, m, prenomDe(e, cid));
   if (e.cid !== cid) return;
   if (m.t === 'defi') { defi(e, m); return maj(); }
+  if (m.t === 'jeu' && m.k === 'curseur' && !m.fini) return glisser(e, m);
   if (m.t === 'jeu' && G.phase === 'jeu' && (!m.cle || m.cle === cleJeu() || m.k === 'bac')) { moteur().msg(G.R, H, e.id, m); maj(); }
+}
+/** Le curseur que l'équipe fait glisser : la télé le suit sans redessiner tout l'écran. */
+function glisser(e, m) {
+  if (G.phase !== 'jeu' || G.pause || m.cle !== cleJeu()) return; moteur().msg(G.R, H, e.id, m); const x = G.R.essai; if (x == null) return;
+  clients('tv').forEach(c => net.envoyer(c, { t: 'glisse', x })); if (!pilote) app.querySelectorAll('.mj-scene .aig').forEach(i => { i.style.left = x + '%'; });
 }
 /* ---------- Le défi : entre deux épreuves, une équipe en provoque une autre et tente de lui voler des points ---------- */
 const vise = () => G.vise && Date.now() - G.vise.t < 60000 && H.team(G.vise.id); // l'équipe qui est en train de préparer son défi
@@ -274,7 +281,7 @@ const battreTic = v => surTv() ? auxTvs({ t: 'tic', v }) : v ? son.jouer('tictac
 function battement() {
   if (cedee) return; reveil();
   if (pilote) { vus[TELE] = Date.now(); if (pilote.battre()) maj(); } else battre(Date.now()); const R = G.R;
-  if (G.phase === 'jeu' && R && R.chrono) { const r = R.chrono.fin - Date.now(); tic(r > 0 && r <= 5000); if (r <= 0 && !pilote?.tient()) { R.chrono = null; tic(false); moteur().temps(R, H); maj(); } }
+  if (G.phase === 'jeu' && R && R.chrono) { const r = R.chrono.fin - Date.now(); tic(r > 0 && r <= 5000 && !R.chrono.cache); if (r <= 0 && !pilote?.tient()) { R.chrono = null; tic(false); moteur().temps(R, H); maj(); } }
   const s = G.eq.map(e => +!!enLigne(e) + ':' + (e.tels || []).filter(t => present(t.c)).length).join() + clients('tv').length; if (s !== signature) { const abs = x => (x.match(/0:/g) || []).length; if (signature && abs(s) > abs(signature)) souci(G, 'Un téléphone d’équipe s’est déconnecté'); signature = s; rendre(); pousser(); }
 }
 
@@ -328,10 +335,10 @@ function rendre() {
   battre(Date.now());
 }
 // Plein écran sans la réponse : le maître du jeu peut tourner son iPad vers les joueurs.
-const amontrer = s => s.img || s.map || s.emo || s.mot || s.gril || s.recap;
+const amontrer = s => s.img || s.map || s.emo || s.mot || s.gril || s.recap || s.cof;
 function grandEcran() {
   const R = G.R; if (!R) return ''; const s = EPREUVES[R.k].m.scene(R, null, H), g = R.etape === 'main' && H.team(R.main); if (!amontrer(s)) { panneau = null; return ''; }
-  return `<div class="montre" data-g="fermer" role="dialog" aria-modal="true" aria-label="Écran à montrer aux équipes"><div>${g ? `<div class="main-a" style="${teinte(g.c)}">${ico('buzz')}<span>${h(g.n)}</span></div>` : ''}${scene({ lab: s.map ? R.items[R.i].nom : s.lab, th: s.th, img: s.img, map: s.map, flou: s.flou, emo: s.emo, mot: s.mot, gril: s.gril, recap: s.recap }, 'montre', G.eq)}${s.map ? resultats(s.res, G.eq) : ''}</div><p>Touchez l’écran pour revenir</p></div>`;
+  return `<div class="montre" data-g="fermer" role="dialog" aria-modal="true" aria-label="Écran à montrer aux équipes"><div>${g ? `<div class="main-a" style="${teinte(g.c)}">${ico('buzz')}<span>${h(g.n)}</span></div>` : ''}${scene({ lab: s.map ? R.items[R.i].nom : s.lab, th: s.th, img: s.img, map: s.map, flou: s.flou, emo: s.emo, mot: s.mot, gril: s.gril, recap: s.recap, cof: s.cof }, 'montre', G.eq)}${s.map ? resultats(s.res, G.eq) : ''}</div><p>Touchez l’écran pour revenir</p></div>`;
 }
 function volet() {
   if (panneau === 'montrer') return grandEcran();

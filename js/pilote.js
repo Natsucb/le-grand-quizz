@@ -5,7 +5,7 @@ import { EPREUVES, figer, repartir } from './epreuves.js';
 import { egal, memeMusique } from './accepter.js';
 import { pl, deEq, liste } from './ui.js';
 
-const M = { oral: EPREUVES.qcm.m, buzzer: EPREUVES.buzz.m, saisie: EPREUVES.nombre.m, globe: EPREUVES.lieu.m, themes: EPREUVES.carte.m, grille: EPREUVES.grille.m, echelle: EPREUVES.echelle.m, nioui: EPREUVES.nioui.m, cartes: EPREUVES.mime.m, rafale: EPREUVES.rafale.m, encheres: EPREUVES.encheres.m, marathon: EPREUVES.marathon.m, chant: EPREUVES.paroles.m, face: EPREUVES.face.m, fatal: EPREUVES.fatal.m };
+const M = { oral: EPREUVES.qcm.m, buzzer: EPREUVES.buzz.m, saisie: EPREUVES.nombre.m, globe: EPREUVES.lieu.m, themes: EPREUVES.carte.m, grille: EPREUVES.grille.m, echelle: EPREUVES.echelle.m, nioui: EPREUVES.nioui.m, cartes: EPREUVES.mime.m, rafale: EPREUVES.rafale.m, encheres: EPREUVES.encheres.m, marathon: EPREUVES.marathon.m, chant: EPREUVES.paroles.m, face: EPREUVES.face.m, fatal: EPREUVES.fatal.m, pile: EPREUVES.pile.m, coffre: EPREUVES.coffre.m };
 /** Le Petit Bac demande quelqu'un pour vérifier les copies : il reste réservé aux parties avec un maître du jeu. */
 export const jouable = k => k !== 'bac';
 const VIVE_VOIX = ['buzz', 'commun', 'phrase', 'depart']; // au buzzer, mais à voix haute : un seul essai, puisque le jury voit la réponse
@@ -61,7 +61,7 @@ export function creerPilote(c) {
     const juger = (eq, plus = {}) => { const o = mj(R); return { eq: jury(eq), juge: eq, in: { k: 'juge', pour: nom(eq), lire: o.lire || '', rep: texte(o.sec), note: o.note || '', btns: [['0', 'Faux', 'no'], ['1', 'Juste', 'ok']], ...plus }, fait: v => verdict(R, v === '1') }; };
     const proposer = eq => { const l = sc().ch, deja = R.rates?.i === R.i ? R.rates.l : [], l2 = l.map((x, i) => [x, i]).filter(([x]) => !deja.includes(x)); return choix(eq, l2.map(x => x[0]), i => { const x = l2[i][0]; R.pris = { i: R.i, l: x }; const bon = x === (m === M.oral ? M.oral.q(R).ch[M.oral.q(R).bon] : R.items[R.i].rep); if (!bon) R.rates = { i: R.i, l: [...deja, x] }; verdict(R, bon); }, 'Votre réponse', { rangs: l2.map(x => x[1]), dev: t === 'question' ? R.dev?.l : null }); };
     if (m === M.face) return t !== 'duo' ? [] : R.duel.filter(i => !R.face.prets.includes(i)).map(i => ({ eq: i, in: { k: 'go', l: 'Notre champion est prêt' }, fait: () => agir('pret', i) }));
-    if (m === M.fatal) { const je = { eq: R.eq, in: { k: 'go' } }; return t === 'pret' ? [{ ...je, in: { k: 'go', l: 'Lancer le chrono' }, fait: () => agir('partir', '') }] : t === 'pause' ? [{ ...je, in: { k: 'go', l: 'Reprendre' }, fait: () => agir('reprendre', '') }] : t === 'jeu' ? [juger(R.eq), { ...je, in: { k: 'go', l: 'Je passe', doux: 1 }, fait: () => agir('passe', '') }] : []; }
+    if (m === M.fatal) { const je = { eq: R.eq, in: { k: 'go' } }; return t === 'pret' ? [{ ...je, in: { k: 'go', l: 'Lancer le chrono' }, fait: () => agir('partir', '') }] : t === 'pause' || t === 'relais' ? [{ ...je, in: { k: 'go', l: t === 'pause' ? 'Reprendre' : 'Lancer notre chrono' }, fait: () => agir('reprendre', '') }] : t === 'jeu' ? [juger(R.eq), { ...je, in: { k: 'go', l: 'Je passe', doux: 1 }, fait: () => agir('passe', '') }] : []; }
     if (m === M.oral) {
       if (t === 'mise') return [choix(tour, [1, 2, 3, 4, 5].map(n => pl(n, 'point')), i => agir('mise', String(i + 1)), 'Combien misez-vous ?')];
       if (t === 'aide') return [choix(tour, AIDES.map(a => a[1]), i => agir('aide', AIDES[i][0]), 'Cash, carré ou duo ?')];
@@ -105,7 +105,8 @@ export function creerPilote(c) {
     const juge = (s) => tard ? [10, true, () => verdict(R, false)] : [s, true, () => { R.tard = no(R); H.sfx('temps'); }]; // le temps est fini : le jury a encore dix secondes pour trancher
     const musique = (fort, apres, f) => { const n = no(R); if (!R.son && joue !== n) return [1.2, false, () => { joue = n; agir('jouer', ''); }]; return [R.son ? fort : apres, true, f]; };
     if (m === M.face) return t === 'duo' ? [25, true, () => agir('tirer', '')] : [7.5, false, () => agir('lancer', ''), 1];
-    if (m === M.fatal) return t === 'pret' ? [30, false, () => agir('partir', '')] : t === 'pause' ? [20, false, () => agir('reprendre', '')] : t === 'perdu' ? [4.5, false, () => agir('reprendre', '')] : null;
+    if (m === M.fatal) return t === 'pret' ? [30, false, () => agir('partir', '')] : t === 'pause' ? [20, false, () => agir('reprendre', '')] : t === 'relais' ? [10, false, () => agir('reprendre', '')] : t === 'perdu' ? [4.5, false, () => agir('reprendre', '')] : null;
+    if (t === 'annonce' && (m === M.pile || m === M.coffre)) return [m === M.pile ? 7 : 6, false, () => agir('partir', ''), 1];
     if (m === M.oral) {
       if (t === 'mise') return [20, true, () => agir('mise', '1')]; if (t === 'aide') return [30, true, () => agir('aide', 'carre')]; if (t === 'ouvert') return null;
       if (t === 'question' && R.k === 'cash' && R.aide === 'cash') return juge(25);
@@ -148,6 +149,7 @@ export function creerPilote(c) {
   const abreger = () => { if (P.f) P.fin = 0; };
   function pause(v) {
     const G = c.G(), R = G.R; if (!!G.pause === v || !['intro', 'jeu', 'scores', 'suspense'].includes(G.phase) || R?.att || G.roule) return;
+    if (v && R?.k === 'pile' && R.etape === 'jeu') agir('refaire', ''); // on ne met pas en pause un chrono caché : la manche recommencera
     if (v) { G.pause = { t: Date.now(), fond: G.fond, son: !!R?.son, ch: R?.chrono || null }; if (R) { R.chrono = null; if (R.son) H.extrait('stop'); figer(R, 1); } H.stopTic(); H.fond(null); H.sfx('tap'); return; }
     const p = G.pause, d = Date.now() - p.t; G.pause = null; if (P.fin) P.fin += d;
     if (R) { if (p.ch) R.chrono = { fin: p.ch.fin + d, dur: p.ch.dur }; if (R.dev) R.dev.l = R.dev.l.map(t => t > p.t ? t + d : t); if (R.t0) R.t0 += d; if (R.etape === 'ouvert') { repartir(R); R.ouvertA = Date.now(); } if (p.son) H.extrait('jouer'); }
@@ -200,7 +202,7 @@ export function creerPilote(c) {
     // La réponse à la question d'avant, quand on enchaîne sans s'arrêter.
     if (m === M.themes && ['question', 'jeu', 'decide'].includes(R.etape) && R.v.length) { const y = R.qs[R.v.length - 1]; t.prec = [R.k === 'juke' ? `${y.w} — ${y.a}` : y.r, R.v[R.v.length - 1]]; }
     if (m === M.fatal && R.etape === 'jeu') t.q = R.qs[R.c].q;
-    if ((m === M.rafale || m === M.fatal) && R.etape === 'jeu' && R.c) t.prec = [R.qs[R.c - 1].r, R.faits?.[R.c - 1]];
+    if ((m === M.rafale || m === M.fatal) && ['jeu', 'relais'].includes(R.etape) && R.c) t.prec = [R.qs[R.c - 1].r, R.faits?.[R.c - 1]];
     if (oral) { t.jury = `${R.tard === no(R) ? 'Temps écoulé : ' : ''}${verbe(nom(oral.eq), oral.in.btns[0]?.[0] === 'perdu' ? 'pose les questions' : 'juge', oral.in.btns[0]?.[0] === 'perdu' ? 'posent les questions' : 'jugent')}`; }
     if (R.etape === 'main' && l[0]?.in.k === 'cherche') t.jury = 'sur le téléphone';
     if (fini) { if (o.anec && !s.recap && m !== M.rafale) t.anec = o.anec; if (R.dit?.v && !R.face?.qui && !R.res.some(r => r.p > 0) && m === M.buzzer) t.note = `Leur réponse : ${R.dit.v}`; }
@@ -215,7 +217,10 @@ export const REGLES = Object.fromEntries(Object.entries({
   qcm: ['Chaque équipe a ses propres questions, avec quatre réponses possibles.', 'Décidez ensemble, puis touchez votre réponse sur le téléphone. Elle rapporte 2 points.', T],
   buzz: ['Une question s’affiche pour tout le monde. Buzzez dès que vous savez.', V, UN],
   echelle: ['Choisissez un thème sur votre téléphone, puis un niveau de 1 à 10. Le niveau rapporte autant de points.', V, 'Si vous vous trompez, vous ne perdez rien.'],
-  fatal: ['Chaque équipe a son chrono de 60 secondes. Il ne tourne que pendant son tour.', 'Une question s’affiche : répondez à voix haute, une autre équipe voit la réponse et juge. Si c’est juste, votre chrono s’arrête et la main passe. Sinon, il continue avec une autre question.', 'À zéro, vous êtes éliminés. La dernière équipe encore en jeu gagne 6 points. À partir de trois équipes, l’avant-dernière en gagne 3.'],
+  fatal: ['Chaque équipe a son chrono de 60 secondes. Il ne tourne que pendant son tour.', 'Une question s’affiche : répondez à voix haute, une autre équipe voit la réponse et juge. Si c’est juste, votre chrono s’arrête, et l’équipe suivante lance le sien quand elle est prête. Sinon, il continue avec une autre question.', 'À zéro, vous êtes éliminés. La dernière équipe encore en jeu gagne 6 points. À partir de trois équipes, l’avant-dernière en gagne 3.'],
+  pile: ['Un temps à atteindre s’affiche, par exemple 9 secondes. Après un décompte, le chrono démarre sur la télé.', 'Au bout de deux secondes et demie, il se cache. Comptez dans votre tête et appuyez sur votre téléphone quand vous pensez que c’est l’heure. On n’appuie qu’une fois.', 'L’équipe la plus proche gagne 3 points. À un dixième de seconde près, elle en gagne 5.'],
+  curseur: ['Une ligne va d’un extrême à l’autre, par exemple de « nul » à « génial ». Une personne de l’équipe voit en secret, sur le téléphone, où se trouve la cible.', 'Elle donne un seul indice à voix haute, sans chiffre et sans parler de gauche ni de droite. Puis elle touche « Mon indice est donné » et rend le téléphone.', 'Son équipe place le curseur. En plein dans la cible, c’est 4 points. Un peu à côté, 3 ou 2 points.'],
+  coffre: ['Quatre énigmes s’affichent en même temps. La réponse de chacune est un chiffre, de 0 à 9.', 'Mettez les quatre chiffres dans l’ordre et tapez le code sur votre téléphone. Si le code est faux, vous attendez 8 secondes avant de réessayer.', 'La première équipe qui ouvre le coffre gagne 5 points. Si ça bloque, un chiffre est donné, puis un deuxième, et le coffre vaut 1 point de moins à chaque fois.'],
   face: ['Deux équipes s’affrontent, et chacune envoie une seule personne. La roulette choisit l’épreuve.', 'Le premier qui buzze répond, sur son téléphone ou à voix haute. S’il se trompe, son adversaire peut répondre.', 'Trois manches au maximum. Le premier qui en gagne deux rapporte 4 points à son équipe. À égalité, 2 points chacune.'],
   duel: ['Trois cases, et des noms qui défilent. Buzzez dès que vous savez dans quelle case va le nom.', 'Touchez ensuite la bonne case sur votre téléphone. Chaque bonne réponse rapporte 1 point.', 'Après deux erreurs, la réponse s’affiche.'],
   vf: ['Une affirmation étonnante s’affiche pour votre équipe.', 'Touchez Vrai ou Faux sur votre téléphone. Une bonne réponse rapporte 2 points, une erreur ne coûte rien.'],
