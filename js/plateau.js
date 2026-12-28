@@ -2,8 +2,11 @@
 import { h, teinte, humeur } from './ui.js'; import { mascotte } from './mascottes.js'; import { decorDe, familleDe, foule } from './decors.js'; import { EMOTES, agiter, bulle } from './emotes.js';
 /** Cet écran sait-il afficher le plateau en 3D (js/studio.js) ? « ?3d=0 » dans l'adresse, le bouton de la salle d'attente ou une machine trop lente l'empêchent. */
 export const choix3d = v => { try { if (v === undefined) return localStorage.getItem('lgq-3d'); localStorage.setItem('lgq-3d', v); } catch {} };
+/** Cet écran n'a pas suivi : il garde le décor dessiné pendant trois jours, puis on retente. */
+export const trop3d = () => { try { localStorage.setItem('lgq-3d', ''); localStorage.setItem('lgq-lent', Date.now()); } catch {} };
+const fatigue = () => { try { return Date.now() - localStorage.getItem('lgq-lent') < 2592e5; } catch { return false; } };
 export function capable3d() {
-  const p = new URLSearchParams(location.search).get('3d'); if (p === '0') return false; if (p) return true; if (choix3d() === 'non') return false;
+  const p = new URLSearchParams(location.search).get('3d'); if (p === '0') return false; if (p) return true; if (choix3d() === 'non' || choix3d() !== 'oui' && fatigue()) return false;
   try { const g = document.createElement('canvas').getContext('webgl2', { failIfMajorPerformanceCaveat: true }); if (!g) return false; const x = g.getExtension('WEBGL_debug_renderer_info'), n = x ? g.getParameter(x.UNMASKED_RENDERER_WEBGL) : ''; g.getExtension('WEBGL_lose_context')?.loseContext(); return !/swiftshader|llvmpipe|software/i.test(n); } catch { return false; }
 }
 const calme = () => matchMedia('(prefers-reduced-motion:reduce)').matches;

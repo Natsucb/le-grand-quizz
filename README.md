@@ -138,7 +138,7 @@ Pour ajouter des chansons : `python3 tools/paroles.py` (sherpa-onnx et un modèl
 
 ### La télé en 3D
 
-Le studio en relief (`js/studio*.js`, `js/mascottes3d.js`, `css/tele.css`) se charge seulement sur l'écran TV. La qualité s'adapte toute seule à la puissance de l'appareil, et si l'écran ne suit pas, la télé reprend son décor dessiné. Dans la salle d'attente, le bouton en haut à droite permet de choisir. On peut aussi forcer le choix dans l'adresse de la télé : `&3d=1` ou `&3d=0`.
+Le studio en relief (`js/studio*.js`, `js/mascottes3d.js`, `css/tele.css`) se charge seulement sur l'écran TV. La qualité s'adapte toute seule à la puissance de l'appareil, mesurée toutes les 2 secondes : si l'écran peine, on enlève des halos, des ombres, des reflets et une partie du public, jamais de la netteté, et les effets reviennent quand il est de nouveau à l'aise. S'il ne suit toujours pas au niveau le plus léger, la télé reprend son décor dessiné pendant trois jours. Pour essayer un niveau : `&qualite=0` à `&qualite=5` dans l'adresse de la télé. Dans la salle d'attente, le bouton en haut à droite permet de choisir. On peut aussi forcer le choix dans l'adresse de la télé : `&3d=1` ou `&3d=0`.
 
 Du 1er décembre au 6 janvier, le jeu se décore pour Noël tout seul : sapins, guirlandes, neige légère, public en bonnets (`js/saison.js`, `js/studio-noel.js`). Le maître du jeu peut l'enlever dans ses réglages, et la télé le propose à l'accueil quand on joue sans maître du jeu. Pour voir le décor hors saison, ou sans : `?noel=1` ou `?noel=0` dans l'adresse.
 

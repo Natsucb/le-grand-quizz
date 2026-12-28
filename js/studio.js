@@ -1,8 +1,10 @@
 // La télé en 3D : un vrai plateau, avec sa salle, son public, ses lumières, ses pupitres et ses mascottes. Chargé seulement sur la télé, et seulement si elle en est capable ; sinon js/plateau.js garde la version dessinée.
 import * as T from '../vendor/three.mjs'; import { COULEURS, LENTEUR, classement, humeur } from './ui.js'; import { familleDe } from './decors.js'; import { creerMascotte, vinyle } from './mascottes3d.js'; import { lireTenue } from './mascottes.js'; import { EMOTES, pose, bulle } from './emotes.js';
-import { creerSalle, MUR, AMBIANCES } from './studio-salle.js'; import { neigePupitre } from './studio-noel.js'; import { creerScene, ZP } from './studio-jeux.js'; import { energie } from './audio.js'; import { mot, titre, mat, serre, approche, rebond, doux, hasard, toile, jeter, icone } from './studio-relief.js';
+import { creerSalle, MUR, AMBIANCES } from './studio-salle.js'; import { neigePupitre } from './studio-noel.js'; import { creerScene, ZP } from './studio-jeux.js'; import { energie } from './audio.js'; import { trop3d } from './plateau.js'; import { mot, titre, mat, serre, approche, rebond, doux, hasard, toile, jeter, icone } from './studio-relief.js';
 const params = new URLSearchParams(location.search), immobile = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
-const NIVEAUX = [{ px: .55, refl: 0 }, { px: .8, refl: .22 }, { px: 1, refl: .3, ombre: 1 }, { px: 1, refl: .34, ombre: 1, halo: 4 }, { px: 1.5, refl: .5, ombre: 1, halo: 2 }];
+/* Les niveaux de détail. Quand l'écran peine, on enlève des effets (halos, ombres, reflets, une partie du public), jamais de la netteté : px ne passe pas sous 1. pas : une image dessinée sur deux, régulière. */
+const NIVEAUX = [{ px: 1, foule: .6, pas: 2 }, { px: 1, foule: .8 }, { px: 1, foule: 1, refl: .22, ombre: 1 }, { px: 1.25, foule: 1, refl: .3, ombre: 1, halo: 4 }, { px: 1.5, foule: 1, refl: .5, ombre: 1, halo: 2 }, { px: 2, foule: 1, refl: .5, ombre: 1, halo: 2 }], MAX = NIVEAUX.length - 1;
+const memoire = v => { try { if (v === undefined) return parseInt(localStorage.getItem('lgq-niveau')); localStorage.setItem('lgq-niveau', v); } catch {} };
 /** tropLent : appelé si l'écran n'arrive pas à suivre ; la télé reprend alors son décor dessiné. */
 export async function creerStudio({ tropLent }) {
   await Promise.all(['40px Bagel', '800 40px Brico', '700 40px Brico'].map(f => document.fonts.load(f, 'Aé1'))).catch(() => {});
@@ -119,27 +121,33 @@ export async function creerStudio({ tropLent }) {
   }
   /* ---------- La page, collée sur le mur ---------- */
   let page = null, pl = 1, ph = 1; const coin = new T.Vector3(); let larg = 0, hautE = 0;
+  // Sur un écran d'ordinateur ordinaire, Chrome dessine les textes du mur à leur taille de base puis les agrandit : ils devenaient un peu flous. Dessinés d'emblée plus grands (zoom), ils sont réduits, et restent nets.
+  const loupe = () => navigator.userAgentData && devicePixelRatio < 1.25 ? 1.31 : 1; let zo = 1;
   const dims = () => { pl = Math.round(innerWidth * .78); ph = Math.round(pl * MUR.h / MUR.l); };
-  function composer() { if (!page) return; dims(); page.style.width = pl + 'px'; page.style.height = ph + 'px'; page.style.setProperty('--vl', Math.round(V && depres() ? Math.min(.94, cam.aspect * vueMur() / MUR.l * .95) * pl : .84 * pl) + 'px'); jeu.composer(document.body.classList.contains('titre-3d') ? null : page, pl, ph, V); coller(); }
+  function composer() { if (!page) return; dims(); page.style.width = pl + 'px'; page.style.height = ph + 'px'; zo = loupe(); page.style.zoom = zo === 1 ? '' : zo; page.style.setProperty('--vl', Math.round(V && depres() ? Math.min(.94, cam.aspect * vueMur() / MUR.l * .95) * pl : .84 * pl) + 'px'); jeu.composer(document.body.classList.contains('titre-3d') ? null : page, pl, ph, V); coller(); }
   function coller() { // la page suit la perspective du mur
     if (!page) return; const q = [[-1, 1], [1, 1], [1, -1], [-1, -1]].map(([x, y]) => { coin.set(x * MUR.l / 2, MUR.y + y * MUR.h / 2, ZP).project(cam); return [(coin.x * .5 + .5) * larg, (-coin.y * .5 + .5) * hautE]; }), [[x0, y0], [x1, y1], [x2, y2], [x3, y3]] = q, dx1 = x1 - x2, dx2 = x3 - x2, dy1 = y1 - y2, dy2 = y3 - y2, sx = x0 - x1 + x2 - x3, sy = y0 - y1 + y2 - y3, D = dx1 * dy2 - dx2 * dy1 || 1, g = (sx * dy2 - dx2 * sy) / D, k = (dx1 * sy - sx * dy1) / D;
-    page.style.transform = `matrix3d(${[(x1 - x0 + g * x1) / pl, (y1 - y0 + g * y1) / pl, 0, g / pl, (x3 - x0 + k * x3) / ph, (y3 - y0 + k * y3) / ph, 0, k / ph, 0, 0, 1, 0, x0, y0, 0, 1].map(v => +v.toFixed(7)).join()})`;
+    const lz = pl * zo, hz = ph * zo; page.style.transform = `matrix3d(${[(x1 - x0 + g * x1) / lz, (y1 - y0 + g * y1) / lz, 0, g / pl, (x3 - x0 + k * x3) / hz, (y3 - y0 + k * y3) / hz, 0, k / ph, 0, 0, 1, 0, x0 / zo, y0 / zo, 0, 1].map(v => +v.toFixed(7)).join()})`;
   }
 
   /* ---------- Image par image ---------- */
-  let niv = 3, compo = null, halo = null, der = 0; const force = params.get('qualite');
+  R.shadowMap.autoUpdate = false; let niv = 3, compo = null, halo = null, der = 0; const force = params.get('qualite');
   function regler(n) {
-    niv = n; const N = NIVEAUX[n]; larg = innerWidth; hautE = innerHeight; const px = Math.min(devicePixelRatio || 1, N.px * (larg < 1100 ? 1.4 : 1), 2560 / larg); R.setPixelRatio(px); R.setSize(larg, hautE, false); cam.aspect = larg / hautE; cam.fov = 2 * Math.atan(Math.tan(18 * Math.PI / 180) * Math.max(1, 1.74 / cam.aspect)) * 180 / Math.PI; cam.updateProjectionMatrix(); salle.poussiere.material.uniforms.px.value = salle.regie.px.value = px * hautE / 720; if (salle.decoNoel) salle.decoNoel.flocons.material.uniforms.px.value = px * hautE / 720; salle.public_.remplir([.72, .9, 1, 1, 1][n], n > 1);
+    niv = n; const N = NIVEAUX[n]; larg = innerWidth; hautE = innerHeight; const px = Math.min(devicePixelRatio || 1, N.px * (larg < 1100 ? 1.4 : 1), 2560 / larg); R.setPixelRatio(px); R.setSize(larg, hautE, false); cam.aspect = larg / hautE; cam.fov = 2 * Math.atan(Math.tan(18 * Math.PI / 180) * Math.max(1, 1.74 / cam.aspect)) * 180 / Math.PI; cam.updateProjectionMatrix(); salle.poussiere.material.uniforms.px.value = salle.regie.px.value = px * hautE / 720; if (salle.decoNoel) salle.decoNoel.flocons.material.uniforms.px.value = px * hautE / 720; salle.public_.remplir(N.foule, n > 1); R.shadowMap.needsUpdate = true;
     const om = !!N.ombre; if (cle.castShadow !== om) { cle.castShadow = om; R.shadowMap.enabled = om; S.traverse(o => { [].concat(o.material || []).forEach(m => { m.needsUpdate = true; }); }); } salle.sol.force.value = N.refl ? 1 : 0; if (N.refl) salle.cible2.setSize(Math.round(larg * px * N.refl), Math.round(hautE * px * N.refl)); compo?.dispose(); compo = null;
     if (N.halo) { const hr = N.halo; compo = new T.EffectComposer(R, new T.WebGLRenderTarget(larg * px, hautE * px, { type: T.HalfFloatType, samples: 4 })); compo.addPass(new T.RenderPass(S, cam)); halo = new T.UnrealBloomPass(new T.Vector2(larg * px / hr, hautE * px / hr), .38, .6, 1.12); { // un point éblouissant isolé ne doit pas faire de flash : on moyenne quatre voisins en donnant peu de poids au plus fort
       const f = halo.materialHighPassFilter; f.fragmentShader = f.fragmentShader.replace('vec4 texel = texture2D( tDiffuse, vUv );', `vec2 d = 1. / vec2( textureSize( tDiffuse, 0 ) ); vec4 texel = vec4( 0. ); float w = 0.;
         for ( int i = 0; i < 4; i ++ ) { vec3 c = texture2D( tDiffuse, vUv + d * vec2( i < 2 ? -1. : 1., i % 2 == 0 ? -1. : 1. ) ).rgb; float s = c.r + c.g + c.b; if ( ! ( s < 1e4 ) ) c = vec3( 0. ); c = clamp( c, 0., 4. ); float k = 1. / ( 1. + luminance( c ) * 2. ); texel.rgb += c * k; w += k; } texel = vec4( texel.rgb / w, 1. );`); f.needsUpdate = true;
     } compo.addPass(halo); halo.setSize(larg * px * 2 / hr, hautE * px * 2 / hr); compo.addPass(new T.OutputPass()); }
   }
-  regler(force ? Math.min(4, +force) : 3); const secondes = []; let mesure = 0, lents = 0, monteOk = !force;
-  function juger(dt) { // la qualité suit ce que l'écran sait faire
-    if (force || document.hidden || dt > .5) return; secondes.push(dt); mesure += dt; if (mesure < 2.5) return; const m = [...secondes].sort((a, b) => a - b)[secondes.length >> 1]; secondes.length = 0; mesure = 0;
-    if (m > 1 / 38) { monteOk = false; if (niv > 0) { regler(niv - 1); lents = 0; } else if (m > 1 / 16 && ++lents > 2) { try { localStorage.setItem('lgq-3d', 'non'); } catch {} tropLent(); } } else if (m < 1 / 55 && monteOk && niv < 4 && devicePixelRatio * larg < 4000) regler(niv + 1);
+  /* La qualité suit ce que l'écran sait faire, mesuré par tranches de 2 secondes : un ralentissement qui dure enlève des effets, un écran à l'aise en regagne. */
+  regler(force ? Math.min(MAX, +force) : Math.min(3, Math.max(1, memoire() || 3))); const durees = []; let mesure = 0, tranche = 0, lents = 0, aise = 0, montees = 6, tard = 0, plafond = MAX, derniereMontee = -99;
+  function juger(dt) {
+    if (force || document.hidden || dt > .5) return; durees.push(dt); mesure += dt; if (mesure < 2) return; const m = durees.sort((x, y) => x - y)[durees.length >> 1]; durees.length = 0; mesure = 0; if (++tranche < 3) return; // les premières secondes, tout se charge
+    if (m > 1 / 45) {
+      aise = 0; if (++lents < 2 && m < 1 / 26) return; lents = 0; if (tranche - derniereMontee < 6) plafond = niv - 1; // ce niveau-là est trop lourd ici : on n'y revient plus
+      if (niv > 0) { regler(Math.max(0, niv - (m > 1 / 26 ? 2 : 1))); memoire(niv); } else if (m > 1 / 28 && ++tard > 3) { trop3d(); tropLent(); }
+    } else { lents = tard = 0; if (m < 1 / 55 && ++aise >= (tranche < 8 ? 1 : 6) && niv < Math.min(MAX, plafond) && montees > 0) { aise = 0; montees--; derniereMontee = tranche; regler(niv + 1); memoire(niv); } }
   }
   let chrono = null, vivant = true, musique = 0, presse = false;
   /* Ce qu'on entend fait vivre le plateau. Pendant un extrait de blind test (illisible pour la page), un balancement régulier le remplace. */
@@ -151,13 +159,15 @@ export async function creerStudio({ tropLent }) {
     if (ph === 'final') { const w = V.eq.find(e => but[e.id]?.roi), P = w && postes[w.id]; ici.x = P?.x || 0; ici.z = P?.z || 0; return 'final'; }
     const m = V.sc?.main && postes[V.sc.main]; if (m) { ici.x = m.x; ici.z = m.z; ici.c.copy(m.c); return 'main'; } if (c) { ici.r = c.r; ici.s = c.s; return 'chrono'; } return 'jeu';
   }
+  let nImage = 0;
   function image(dt, montrer = true) {
     temps += dt; elan = Math.max(0, elan - dt / 2.6); ecouter(dt); const main = V?.phase === 'jeu' && !!V.sc?.main; animerTitre(dt); cadrer(); const k = 1 - Math.exp(-dt * vite); cP.lerp(bP, k); cL.lerp(bL, k); cam.position.copy(cP); cam.lookAt(cL); cam.updateMatrixWorld(); cam.matrixWorldInverse.copy(cam.matrixWorld).invert();
     const c = chrono?.(); presse = !!c && c.s <= 6; animerPostes(dt); animerVols(dt); animerConfettis(dt); salle.sol.chrono.value = c ? c.r : -1; salle.sol.urg.value = approche(salle.sol.urg.value, c && c.s <= 5 ? 1 : 0, dt, 3); jeu.cote.color.copy(salle.coul.cb.value).lerp(salle.coul.cc.value, .35); jeu.animer(temps, dt, main && !petit ? 0 : 1);
     salle.animer(temps, dt, { calme: petit ? .5 : 1, son: musique * (petit ? .5 : 1), batons: ['salon', 'scores', 'final'].includes(V?.phase) || T3 ? 1 : V?.sc?.disque?.on ? .9 : 0 }); salle.regie.animer(temps, dt, cam, conduite(c), ici, immobile()); coller(); if (!montrer) return;
-    if (salle.sol.force.value) salle.refleter(R, cam); compo ? compo.render() : R.render(S, cam);
+    if (niv > 3 || ++nImage & 1) R.shadowMap.needsUpdate = true; if (salle.sol.force.value) salle.refleter(R, cam); compo ? compo.render() : R.render(S, cam);
   }
-  const boucle = n => { if (!vivant) return; const dt = (n - der) / 1000; der = n; try { image(Math.min(.06, Math.max(.001, dt))); } catch (e) { console.warn('Décor 3D arrêté', e); return tropLent(); } if (vivant) { juger(dt); requestAnimationFrame(boucle); } };
+  let passe = 0, retenu = 0;
+  const boucle = n => { if (!vivant) return; const dt = (n - der) / 1000; der = n; retenu += dt; if (NIVEAUX[niv].pas && ++passe % NIVEAUX[niv].pas) { juger(dt); return requestAnimationFrame(boucle); } const d = retenu; retenu = 0; try { image(Math.min(.06, Math.max(.001, d))); } catch (e) { console.warn('Décor 3D arrêté', e); return tropLent(); } if (vivant) { juger(dt); requestAnimationFrame(boucle); } };
   const taille = () => { regler(niv); composer(); }; addEventListener('resize', taille); toileEl.addEventListener('webglcontextlost', e => { e.preventDefault(); if (vivant) tropLent(); });
   function detruire() { if (!vivant) return; vivant = false; removeEventListener('resize', taille); toileEl.remove(); document.body.classList.remove('d3', 'titre-3d', 'gros-plan'); if (page) page.style.cssText = ''; R.dispose(); }
   document.body.prepend(toileEl); document.body.classList.add('d3'); salle.colorer('nuit', true); salle.changer('studio');
