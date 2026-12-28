@@ -23,7 +23,7 @@ float motif(float m,vec2 p){float r=length(p),a=atan(p.y,p.x);
 void main(){vec2 p=(vUv-.5)*dim;float m=mix(motif(m0,p),motif(m1,p),fondu);float v=length(p/dim*vec2(1.7,1.75));float cen=smoothstep(.42,1.22,v);
  vec3 c=mix(ca*.72,mix(ca,cb,.62),cen);vec3 cx=mix(cb,cd,smoothstep(.1,.9,.5+.5*sin(p.x*.16+p.y*.22-t*.13))*.55*cen);c+=cx*m*mix(.10,.92+son*.35,cen)*calme+cc*m*m*.24*cen*calme;float od=length(p-vec2(onde.x,-dim.y*.5))-onde.z*13.;c+=ondeC*exp(-od*od*.55)*onde.w*mix(.12,.6,cen);
  vec2 px=fract(p*14.)-.5;c*=.93+.07*smoothstep(.5,.2,max(abs(px.x),abs(px.y)));gl_FragColor=vec4(c,1.);${FIN}}`;
-const SOL = `varying vec3 vP;varying vec4 vR;uniform sampler2D refl;uniform float t,chrono,urg,force,son;uniform vec3 cb,cc,ca,cd,ondeC;uniform vec4 onde;${BRUIT}
+const SOL = `varying vec3 vP;varying vec4 vR;uniform sampler2D refl;uniform float t,chrono,urg,force,son;uniform vec3 cb,cc,ca,cd,ondeC;uniform vec4 onde;vec3 net(vec3 c){float s=c.r+c.g+c.b;return s>=0.&&s<1e4?min(c,vec3(3.)):vec3(0.);}${BRUIT}
 float an(float r,float R,float e){return 1.-smoothstep(e,e+fwidth(r)*1.5,abs(r-R));}
 void main(){vec2 p=vP.xz-vec2(0.,-2.);float r=length(p),a=atan(p.x,-p.y);vec3 c=vec3(.006,.004,.02)+ca*.10*smoothstep(17.,2.,r);
  float gr=an(fract(r*.5)-.5,0.,.004)*.05+smoothstep(.985,1.,cos(a*36.))*.05*smoothstep(3.,8.,r);c+=cb*gr*smoothstep(13.,11.,r);
@@ -31,7 +31,7 @@ void main(){vec2 p=vP.xz-vec2(0.,-2.);float r=length(p),a=atan(p.x,-p.y);vec3 c=
  vec2 da=fract(vP.xz*1.15)-.5;vec2 di=floor(vP.xz*1.15);float vg=.5+.5*sin(length(di)*.62-t*.75)*cos(di.x*.21+t*.19);c+=mix(cb,cd,smoothstep(.2,.8,b2(di*.13+t*.05)))*smoothstep(.30,.24,max(abs(da.x),abs(da.y)))*vg*vg*(.075+son*.10)*smoothstep(10.2,8.6,r);
  float od=length(vP.xz-onde.xy)-onde.z*15.;c+=ondeC*(exp(-od*od*1.1)*.75+exp(-max(0.,-od)*.45)*step(od,0.)*.13)*onde.w;
  float n=(a+3.14159265)/6.2831853;vec3 k=mix(cc,vec3(1.,.10,.05),urg);float se=smoothstep(.12,.2,abs(fract(n*60.)-.5)*2.);c+=k*an(r,10.6,.17)*se*mix(.07,1.7*step(n,chrono)+.05,step(.0,chrono));if(chrono>=0.)c+=k*.25*exp(-abs(r-10.6)*2.2)*step(n,chrono);
- if(force>0.){vec2 u=vR.xy/vR.w;float d=length(vP-cameraPosition);vec2 j=(vec2(h2(vP.xz*91.),h2(vP.zx*73.))-.5)*.006;vec3 q=vec3(0.);q+=textureLod(refl,u+j,1.).rgb*.45;q+=textureLod(refl,u-j*1.7,2.6).rgb*.35;q+=textureLod(refl,u,4.).rgb*.2;float fr=.20+.55*pow(1.-abs(normalize(vP-cameraPosition).y),3.);c+=min(q,vec3(3.))*fr*force*smoothstep(30.,14.,r);}
+ if(force>0.){vec2 u=vR.xy/vR.w;float d=length(vP-cameraPosition);vec2 j=(vec2(h2(vP.xz*91.),h2(vP.zx*73.))-.5)*.006;vec3 q=vec3(0.);q+=net(textureLod(refl,u+j,1.).rgb)*.45;q+=net(textureLod(refl,u-j*1.7,2.6).rgb)*.35;q+=net(textureLod(refl,u,4.).rgb)*.2;float fr=.20+.55*pow(1.-abs(normalize(vP-cameraPosition).y),3.);c+=min(q,vec3(3.))*fr*force*smoothstep(30.,14.,r);}
  c*=smoothstep(46.,16.,r)*.9+.1;gl_FragColor=vec4(c,1.);${FIN}}`;
 
 export function creerSalle(scene) {

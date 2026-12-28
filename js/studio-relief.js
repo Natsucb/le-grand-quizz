@@ -1,5 +1,7 @@
 // Studio 3D : lettres en relief, plaques arrondies, petites animations. Tout ce qui s'écrit ou se pose dans la salle passe par ici.
 import * as T from '../vendor/three.mjs'; import LETTRES from '../data/lettres.js'; import { ico } from './icones.js';
+// Un reflet calculé de travers sur un seul pixel (valeur infinie) devenait un carré blanc une fois flouté dans le sol ou les halos : on borne chaque point à la source.
+T.ShaderChunk.opaque_fragment = T.ShaderChunk.opaque_fragment.replace('gl_FragColor = vec4( outgoingLight,', 'float sommeL = outgoingLight.r + outgoingLight.g + outgoingLight.b; gl_FragColor = vec4( sommeL >= 0. && sommeL < 1e4 ? min( outgoingLight, vec3( 12. ) ) : vec3( 0. ),');
 export const serre = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), melange = (a, b, k) => a + (b - a) * k, doux = x => x * x * (3 - 2 * x);
 /** Arrive en dépassant un peu, puis se pose. */
 export const rebond = x => x >= 1 ? 1 : x <= 0 ? 0 : 1 + 2.3 * (x - 1) ** 3 + 1.3 * (x - 1) ** 2;
