@@ -33,7 +33,7 @@ export function creerNoel(monde, u, MUR) {
   /* ---------- Les sapins ---------- */
   for (const s of [-1, 1]) { const l = [], c = creerSapin(s, (...a) => l.push(a)); c.position.set(s * 10.95, 0, -7.35); c.scale.setScalar(.98); g.add(c); c.updateMatrixWorld(true); l.forEach(([v, i, r]) => lampe(c.localToWorld(v), i, r)); }
   /* ---------- Neige sur le cadre de l'écran ---------- */
-  const haut = MUR.y + MUR.h / 2 + .36, L2 = MUR.l / 2 + .42; pose(congere([-1, -.5, 0, .5, 1].map(k => [k * L2, haut, MUR.z + .3]), .27, 260, 2, 0), neigeM(), 0, 0, 0, g);
+  const haut = MUR.y + MUR.h / 2 + .6, L2 = MUR.l / 2 + .55; pose(congere([-1, -.5, 0, .5, 1].map(k => [k * L2, haut, MUR.z + .3]), .27, 260, 2, 0), neigeM(), 0, 0, 0, g);
   /* ---------- Guirlandes lumineuses tendues dans la salle ---------- */
   const fil = new T.MeshStandardMaterial({ color: '#0C2A20', roughness: .8 }), tendre = (a, b, creux, n, r) => { const A = new T.Vector3(...a), B = new T.Vector3(...b), pts = []; for (let i = 0; i <= 24; i++) { const k = i / 24, v = A.clone().lerp(B, k); v.y -= creux * 4 * k * (1 - k); pts.push(v); } const c = new T.CatmullRomCurve3(pts); g.add(new T.Mesh(new T.TubeGeometry(c, 40, .03, 5), fil)); for (let i = 1; i < n; i++) { const v = c.getPoint(i / n); v.y -= .13; lampe(v, i + (b[0] > 0 ? 2 : 0), r); } };
   for (const s of [-1, 1]) { tendre([s * 10.7, 13.7, -8.4], [s * 20, 14.6, -10], 1.7, 15, .15); tendre([s * 10.8, 11.2, -8.6], [s * 21, 11.4, -13], 1.5, 15, .14); }

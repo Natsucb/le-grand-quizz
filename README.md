@@ -157,7 +157,20 @@ Pour redessiner les cartes d'« Où est-ce ? » (`img/cartes`) : `node tools/car
 
 Pour refaire les logos (`img/logos`, `data/logos.js`) : `node tools/logos.mjs <dossier>` ; la liste, les couleurs et les réponses sont dans `tools/logos.txt`.
 
-Pour refaire les images en relief des téléphones et de l'iPad (`img/masc` et `img/3d`) : `node tools/rendus.mjs` (Playwright).
+Pour refaire les photos des mascottes et des accessoires (`img/masc`) et le sapin : `node tools/rendus.mjs` (Playwright).
+
+Le plateau, les décors et les objets des épreuves sont modelés dans [Blender](https://www.blender.org), par des scripts (`pip install bpy pillow`, sans ouvrir le logiciel). `tools/blender/atelier.py` contient les outils communs. Chaque commande accepte des noms, pour ne refaire qu'un objet :
+
+```
+python3 tools/blender/plateau.py          # pupitres, socles, colonnes, cadre de l'écran, projecteurs
+python3 tools/blender/decors.py           # enceintes, clap, rideaux, globe, grande roue…
+python3 tools/blender/epreuves.py         # l'objet de chaque épreuve : volume pour la télé et image pour les téléphones
+python3 tools/blender/buzzer.py           # le gros buzzer des téléphones
+```
+
+Les volumes vont dans `modeles/` (`p-`, `d-`, `e-`) et les images, calculées avec Cycles, dans `img/3d`. `js/formes3d.js` les pose sur le plateau. Après un changement, augmentez `TIRAGE` dans `js/mascottes.js`.
+
+Les mascottes ont un squelette, calculé au chargement par `js/mascottes3d.js` : tête, buste, épaules, coudes, oreilles, queue, cape. Les humeurs et les petits gestes d'attente y sont décrits (`RIENS`), les emotes dans `js/emotes.js`.
 
 Pour remonter les musiques d'attente : `python3 tools/fonds.py <dossier des morceaux>`. Pour remettre les régions sur la carte de France : `node tools/regions.mjs`.
 

@@ -9,10 +9,11 @@ export function studio(toile) {
 }
 /** L'appareil photo : 1 unité = 205 pixels sur une image de 480 de large, les pieds en bas. */
 export const objectif = (l, h) => { const e = 205 * l / 480, o = new T.OrthographicCamera(-l / 2 / e, l / 2 / e, h / e - .16, -.16, .1, 50); o.position.z = 12; return o; };
+const POSE = { photo: true };
 /** Fait prendre la pose : les yeux ouverts, le geste en place. */
 export function poser(m, hum, roi) {
-  m.humeur(hum); m.couronner(!!roi); m.g.rotation.y = hum === 'triste' ? 0 : -.1; let q = .4; for (let i = 0; i < 90; i++) m.animer(q += 1 / 30, 1 / 30);
-  for (let i = 0; i < 400; i++) { m.animer(q += .012, .012); if (i > 60 && (hum !== 'joie' || m.corps.position.y > .18) && (hum === 'dodo' || m.yeux().every(y => y > .6))) break; } m.corps.position.y *= .35;
+  m.humeur(hum); m.couronner(!!roi); m.g.rotation.y = hum === 'triste' ? 0 : -.1; let q = .4; for (let i = 0; i < 90; i++) m.animer(q += 1 / 30, 1 / 30, POSE);
+  m.corps.position.y *= .35;
 }
 let atelier, modele = null, rate = false; const file = []; let occupe = false, attente = 0;
 const ranger = () => { clearTimeout(attente); attente = setTimeout(() => { if (occupe || !atelier) return; modele?.m.jeter(); modele = null; atelier.R.dispose(); atelier.R.forceContextLoss?.(); atelier = null; }, 45000); };
