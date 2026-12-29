@@ -308,4 +308,65 @@ myth|☀️🪶👦⬇️|Icare|Mythe|On oublie que son père, lui, est bien arr
 jeux|🔍🕯️🏠🔪|Le Cluedo|Jeu|Inventé par un Anglais qui s'ennuyait dans les abris, pendant la guerre.
 jeux|🎩🏨💵🚂|Le Monopoly|Jeu|Inventé par une femme pour critiquer les propriétaires.
 jeux|🚢💥🔢|La bataille navale|Jeu|Au départ, juste un papier, un crayon et beaucoup de mauvaise foi.
+lang|🍓🐷|Donner de la confiture aux cochons|Expression|Ou jeter des perles aux pourceaux, dans la version chic.
+lang|🧠🐘|Avoir une mémoire d'éléphant|Expression|Les éléphants reconnaissent vraiment des amis des années après.
+lang|🍞⏰❌|Être long comme un jour sans pain|Expression|Pour un Français, il n'y a pas plus long.
+lang|🐔🥚🥇|Tuer la poule aux œufs d'or|Expression|Merci La Fontaine.
+lang|👂🧱|Les murs ont des oreilles|Expression|Dans les immeubles récents, ils ont aussi la télé du voisin.
+lang|🔥🏠💨|Il n'y a pas de fumée sans feu|Expression|Sauf avec les cigarettes électroniques.
+lang|🌧️☀️|Après la pluie, le beau temps|Expression|Sauf en Bretagne, où c'est le même jour.
+lang|🐦🐦🪨|Faire d'une pierre deux coups|Expression|Les Anglais tuent deux oiseaux. Nous, on ne donne pas de détails.
+cine|🧑‍🚀🌽🕳️|Interstellar|Film|Pour le film, on a vraiment planté des hectares de maïs. Et on les a revendus.
+cine|🎤🇬🇧🎸🦷|Bohemian Rhapsody|Film|Rami Malek a gardé les fausses dents après le tournage.
+cine|🏍️✈️😎|Top Gun|Film|Les ventes de lunettes de soleil ont décollé avec.
+cine|🐒🍌🟡👓|Les Minions|Film|Leur langue mélange du français, de l'espagnol, de l'italien et beaucoup de banane.
+cine|🕺🌃🪩|La Fièvre du samedi soir|Film|John Travolta s'était entraîné des mois. Le costume blanc aussi a fait carrière.
+cine|🚕🗽🔫|Taxi Driver|Film|Robert De Niro a vraiment conduit un taxi à New York pour se préparer.
+cine|🕶️🇫🇷🐔|OSS 117|Film|« J'aime me beurrer la biscotte. »
+cine|🐅🚣|L'Odyssée de Pi|Film|Le tigre est presque toujours une image de synthèse.
+cine|🦁🤖🌪️👠|Le Magicien d'Oz|Film|Les chaussures rouges de Dorothy ont été volées, puis vendues une fortune en 2024.
+cine|⛏️🌕🚀🇫🇷📽️|Le Voyage dans la Lune|Film|Georges Méliès, 1902. La fusée arrive dans l'œil.
+cine|🤡🃏🌃|Joker|Film|Joaquin Phoenix a perdu plus de vingt kilos pour le rôle.
+cine|👨‍🚒🔥🏢|La Tour infernale|Film|Steve McQueen et Paul Newman ont exigé le même nombre de répliques.
+disney|🐼🔴👧|Alerte rouge|Film|La jeune Mei se change en panda roux géant dès qu'elle s'énerve.
+disney|🔥💧❤️🏙️|Élémentaire|Film|Une histoire d'amour entre une flamme et un garçon tout en eau.
+disney|🎺🐈🎹👻|Soul|Film|Le premier Pixar avec un héros musicien de jazz.
+serie|🎩🐝👑💌|La Chronique des Bridgerton|Série|Les tubes d'aujourd'hui y sont joués par un quatuor à cordes.
+serie|👨‍🍳🥪🐻|The Bear|Série|On y crie « Oui, chef ! » à peu près toutes les dix secondes.
+serie|🧟🍄🎸|The Last of Us|Série|Le champignon existe vraiment, mais il ne s'attaque qu'aux fourmis.
+serie|📱🖤|Black Mirror|Série|Le miroir noir, c'est l'écran éteint de votre téléphone.
+serie|🔥🐉👑👩‍🦳|House of the Dragon|Série|Deux siècles avant « Game of Thrones », et déjà la même famille épuisante.
+zik|👩🐆🌳|Roar|Chanson|Katy Perry, au milieu de la jungle.
+zik|☕🎤👱‍♀️|Espresso|Chanson|Sabrina Carpenter, 2024.
+zik|🐎🤠🛣️|Old Town Road|Chanson|Lil Nas X avait acheté la musique trente dollars.
+zik|🎆🌃👩|Firework|Chanson|Katy Perry.
+zik|🧟‍♀️🎸🇮🇪|Zombie|Chanson|The Cranberries. Une chanson sur la guerre, pas sur les morts-vivants.
+zik|👶🦈|Baby Shark|Chanson|La vidéo la plus vue de l'histoire de YouTube. Désolé pour votre soirée.
+geo|🍺🍟🍫🧇|La Belgique|Pays|On y mange les frites avec une petite fourchette, et surtout pas avec n'importe quelle sauce.
+geo|🍕🛵🏛️👢|L'Italie|Pays|La botte aide un peu.
+geo|🐉🏮🥢🧱|La Chine|Pays|Avec un seul fuseau horaire pour tout le pays.
+geo|☘️🍺🐑🎻|L'Irlande|Pays|Le symbole officiel, c'est la harpe. Le trèfle fait surtout les bars.
+geo|⚽🎭🏖️🦜|Le Brésil|Pays|Cinq étoiles sur le maillot.
+geo|🗿🌊🌋|L'île de Pâques|Lieu|Les statues ont un corps entier, enterré sous la terre.
+geo|🌉🌁🚋🔒|San Francisco|Lieu|Le pont, le brouillard, le tramway et Alcatraz.
+hist|👑🍰🪓|Marie-Antoinette|Personnage|La phrase sur la brioche n'est sans doute pas d'elle.
+hist|🔥⚔️👧🏰|Jeanne d'Arc|Personnage|Elle avait environ 19 ans.
+hist|🌞👑💃|Louis XIV|Personnage|Il dansait sur scène, et il a tenu le rôle du soleil à 14 ans.
+sport|🥊🦋🐝|Mohamed Ali|Sportif|« Voler comme un papillon, piquer comme une abeille. »
+sport|⚡🏃🇯🇲|Usain Bolt|Sportif|À Pékin, en 2008, il disait se nourrir surtout de nuggets.
+sport|🎾🏆🟠🇪🇸|Rafael Nadal|Sportif|Quatorze Roland-Garros. À lui tout seul.
+sport|🥋🇫🇷🐻|Teddy Riner|Sportif|Son surnom, c'est Teddy Bear.
+food|🐸🦵|Les cuisses de grenouille|Plat|On en mange aussi beaucoup en Indonésie.
+food|🧀🍞🔥🍷|La fondue savoyarde|Plat|Celui qui perd son pain a un gage.
+food|🥚🍞🥛🍯|Le pain perdu|Plat|Perdu pour personne.
+marque|🐎🏇🎀🍊|Hermès|Marque|Au départ, la maison faisait des harnais pour chevaux.
+marque|👻📱|Snapchat|Marque|Le petit fantôme avait un visage au début.
+marque|🐦➡️❌|X|Marque|Twitter a perdu son oiseau en 2023.
+myst|🛸📐🌾|Les cercles dans les blés|Mystère|En 1991, deux Anglais ont avoué : une planche et une corde.
+myst|🔺✈️🚢🌊|Le triangle des Bermudes|Mystère|Les accidents n'y sont pas plus fréquents qu'ailleurs.
+myst|🦶❄️🏔️|Le yéti|Mystère|Les poils analysés venaient surtout d'ours.
+jeux|🔵🔴🟡🟢🎲🐴|Les petits chevaux|Jeu|Il faut un 6 pour sortir. Toujours un 6.
+jeux|⚫⚪♟️|Les dames|Jeu|Souffler n'est pas jouer. Et ce n'est plus dans la règle officielle.
+lit|🔔⛪🧍‍♂️|Notre-Dame de Paris|Livre|Victor Hugo. Le livre a aidé à sauver la cathédrale, qui tombait en ruine.
+lit|⚡🧟‍♂️👨‍🔬|Frankenstein|Livre|C'est le nom du savant. La créature, elle, n'en a pas.
 `;

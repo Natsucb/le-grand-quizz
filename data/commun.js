@@ -179,7 +179,7 @@ toutou|Félix;Garfield;Azraël;Duchesse|Des chats|des chats de dessins animés;d
 dino|Rex;Casimir;Denver;Yoshi|Des dinosaures|des dinosaures de fiction;des dinosaures gentils|
 record|Everest;Girafe;Séquoia;Burj Khalifa|Les plus hauts du monde|des records de hauteur;des choses très hautes;les plus grands|
 noelt|Nordmann;Épicéa;Nobilis;Douglas|Des sapins|des arbres de Noël;des conifères;des arbres|
-college|Mais;Ou;Et;Donc|Des conjonctions de coordination|des petits mots de liaison;Mais où est donc Ornicar|Il manque « or », « ni » et « car » : « Mais où est donc Ornicar ? »
+college|Compas;Équerre;Règle;Rapporteur|La trousse de géométrie|le matériel de maths;des outils de géométrie;des instruments de mesure|Le compas sert aussi à percer la gomme.
 jo|Chamonix;Grenoble;Albertville;Paris|Des villes françaises qui ont accueilli les Jeux|les Jeux olympiques;des villes olympiques|
 basket|Bulls;Hornets;Grizzlies;Raptors|Des équipes de NBA|du basket;des équipes de basket;des animaux|Des taureaux, des frelons, des ours et des dinosaures.
 rugby|Pilier;Talonneur;Ailier;Arrière|Des postes au rugby|le rugby;des joueurs de rugby|
@@ -187,4 +187,57 @@ bolide|Monza;Suzuka;Silverstone;Spa|Des circuits de Formule 1|des circuits autom
 poke|Feu;Eau;Plante;Dragon|Des types de Pokémon|Pokémon;des éléments|
 trone|Stark;Lannister;Targaryen;Baratheon|Des familles de « Game of Thrones »|des maisons de Westeros;« Game of Thrones »;des familles nobles|
 mechant|Loki;Thanos;Ultron;Bouffon vert|Des méchants de chez Marvel|des méchants;des ennemis des Avengers;des super-vilains|
+peur|Tronçonneuse;Hache;Couteau;Griffes|Des armes de films d'horreur|des choses qui coupent;des outils;des objets tranchants|Aucune de ces armes n'est très discrète, d'ailleurs.
+tennis|Terre battue;Gazon;Dur;Moquette|Des surfaces de tennis|des sols;des terrains;le tennis|La moquette a disparu du grand circuit en 2009.
+velo|Selle;Guidon;Pédale;Rayon|Des pièces de vélo|le vélo;une bicyclette
+combat|Jab;Crochet;Uppercut;Direct|Des coups de boxe|la boxe;des coups de poing
+monta|Verte;Bleue;Rouge;Noire|Les pistes de ski|des couleurs;des couleurs de pistes
+meteo|Mistral;Tramontane;Autan;Sirocco|Des vents|la météo;le sud de la France
+jardin|Bêche;Râteau;Binette;Sécateur|Des outils de jardin|le jardinage;des outils
+pain|Baguette;Ficelle;Flûte;Bâtard|Des pains|la boulangerie;des choses qu'on achète à la boulangerie
+antik|Toge;Sandales;Gladiateur;Aqueduc|La Rome antique|les Romains;l'Antiquité;l'Empire romain
+cheva|Donjon;Créneau;Herse;Pont-levis|Un château fort|le Moyen Âge
+pirate|Sabre;Jambe de bois;Perroquet;Bandeau sur l'œil|Les pirates|un pirate
+scene|Rideau;Souffleur;Coulisses;Trois coups|Le théâtre|un spectacle
+paris|Bastille;Nation;Châtelet;République|Des stations de métro parisien|des places de Paris;Paris
+usa|Manhattan;Brooklyn;Queens;Bronx|Des quartiers de New York|New York;les États-Unis|Le cinquième, que tout le monde oublie, c'est Staten Island.
+nippon|Sushi;Sumo;Manga;Karaoké|Le Japon|des mots japonais
+vacan|Parasol;Serviette;Tongs;Maillot|La plage|les vacances;l'été
+bebe|Couche;Tétine;Biberon;Poussette|Un bébé|des choses de bébé;la puériculture
+nom|Sylvester;Bruce;Arnold;Jason|Des prénoms d'acteurs de films d'action|des prénoms;des acteurs|Stallone, Willis, Schwarzenegger et Statham.
+danse|Plié;Jeté;Pointe;Entrechat|Des mots de la danse classique|la danse;des pas de danse
+argent|Oseille;Blé;Pèze;Thune|Des mots pour dire « argent »|l'argent;l'argot
+lang|Vers;Vert;Verre;Vair|Ils se prononcent pareil|homophones ;même son|Et la pantoufle de Cendrillon reste un sujet de dispute.
+nat|Seiche;Pieuvre;Limace;Escargot|Des mollusques|Des animaux mous ;invertébrés ;ils n'ont pas d'os|La pieuvre est donc une cousine de l'escargot. Une cousine très douée.
+nat|Baleine;Dauphin;Orque;Cachalot|Des mammifères marins|cétacés ;ils vivent dans la mer ;ils respirent de l'air|L'orque fait partie de la famille des dauphins.
+geo|Rhône;Garonne;Loire;Seine|Des fleuves français|fleuves ;ils se jettent dans la mer ;cours d'eau|La Loire est le plus long : plus de mille kilomètres.
+geo|Mer Noire;Mer Rouge;Mer Blanche;Mer Jaune|Des mers avec un nom de couleur|mers ;couleurs|La mer Rouge doit peut-être son nom à une algue.
+hist|1515;1789;1914;1945|Des dates célèbres de l'histoire|dates ;des guerres et des révolutions ;années importantes|1515, c'est Marignan. C'est souvent la seule date qui reste de l'école.
+sci|Fer;Cuivre;Or;Zinc|Des métaux|éléments chimiques|Nous avons chacun quelques grammes de fer dans le corps.
+corps|Biceps;Mollet;Fessier;Abdominaux|Des muscles|on les travaille à la salle de sport|Le grand fessier est l'un des plus gros du corps. Asseyez-vous et remerciez-le.
+maison|Évier;Baignoire;Lavabo;Douche|Ils ont un robinet|il y a de l'eau ;on s'y lave ;ils peuvent se boucher ;ils ont une bonde|Et tous finissent par se boucher un dimanche.
+cine|Alien;Seven;Shining;Scream|Des films qui font peur|films d'horreur ;titres d'un seul mot ;titres gardés en anglais|Dans « Seven », on ne voit presque jamais les meurtres. On les imagine, et c'est pire.
+cine|Louis de Funès;Bourvil;Fernandel;Jean Lefebvre|Des acteurs comiques français|acteurs ;comiques ;ils faisaient rire|Bourvil et de Funès n'ont tourné ensemble que quelques films, dont « La Grande Vadrouille ».
+serie|Joey;Marge;Sheldon;Barney|Des personnages de séries comiques|personnages de séries ;séries américaines|Sheldon a même eu droit à une série sur son enfance.
+zik|Aznavour;Brel;Brassens;Ferré|Des chanteurs à textes|chanteurs francophones ;grands noms de la chanson ;chanteurs morts|Brel, Brassens et Ferré se sont retrouvés autour d'un micro en 1969, pour une photo devenue célèbre.
+zik|Ut;Clé;Portée;Soupir|Des mots de la musique|solfège ;partition ;musique|Un soupir, en musique, c'est un silence. Dans un couple, moins.
+sport|Ippon;Smash;Strike;Panenka|Des mots du sport|gestes gagnants ;judo, tennis, bowling et football|Panenka est le nom du joueur tchécoslovaque qui a osé ce penalty en 1976.
+jv|Zelda;Peach;Lara Croft;Samus|Des héroïnes de jeux vidéo|personnages féminins de jeux vidéo ;personnages de jeux|En 1986, beaucoup de joueurs ont fini « Metroid » avant de découvrir que Samus était une femme.
+anime|Chopper;Nami;Zoro;Sanji|Des personnages de « One Piece »|équipage de Luffy ;pirates au chapeau de paille|Chopper est un renne. Il a mangé le fruit de l'humain.
+disney|Bourriquet;Tigrou;Porcinet;Coco Lapin|Les amis de Winnie l'ourson|personnages de Winnie l'ourson ;Winnie|Les vraies peluches qui les ont inspirés sont à la bibliothèque de New York.
+disney|Mushu;Sébastien;Timon;Jiminy Cricket|Les petits compagnons des héros Disney|personnages Disney ;amis du héros ;animaux Disney|Jiminy est un criquet, et il est aussi la conscience de Pinocchio.
+marque|Kärcher;Frigidaire;Scotch;Sopalin|Des marques devenues des mots courants|marques ;noms de marques|Sopalin vient de « Société du papier-linge ».
+nostal|Goldorak;Albator;Candy;Capitaine Flam|Des dessins animés de notre enfance|dessins animés japonais ;années 80 ;héros de dessins animés|« Goldorak » est arrivé en France un 3 juillet 1978, et les cours de récré ne s'en sont pas remises.
+fete|Cotillons;Serpentins;Confettis;Langue de belle-mère|On les sort pour faire la fête|accessoires de fête ;Nouvel An ;anniversaire ;carnaval|On en retrouve encore sous le canapé en juillet.
+auto|Clignotant;Rétroviseur;Volant;Boîte à gants|On les trouve dans une voiture|voiture ;pièces de voiture ;équipement|Au début, elle servait bien à ranger les gants de conduite.
+voyage|Yen;Baht;Roupie;Dong|Des monnaies d'Asie|monnaies ;argent|Le dong est la monnaie du Vietnam : on y est vite millionnaire.
+amour|Lapin;Râteau;Vent;Veste|On se les prend en amour|un échec amoureux ;on peut s'en prendre un ;se faire refuser|Poser un lapin, se prendre un râteau, un vent ou une veste : le français a beaucoup souffert.
+boulot|Pot de départ;Entretien;Pointeuse;Badge|On les trouve au travail|travail ;bureau ;entreprise|Le pot de départ, seul jour où tout le monde connaît votre prénom.
+mer|Bâbord;Hublot;Ancre;Gouvernail|Des mots de bateau|bateau ;marine ;navire|Bâbord, c'est la gauche. Pour s'en souvenir : dans « batterie », le « ba » est à gauche.
+meteo|Bruine;Averse;Crachin;Giboulée|Des sortes de pluie|la pluie ;ça mouille ;météo|En Bretagne, on a encore d'autres mots.
+peur|Freddy;Jason;Chucky;Ghostface|Des tueurs de films d'horreur|méchants de films ;films d'horreur ;personnages qui font peur|Jason ne porte son masque de hockey qu'à partir du troisième film.
+nippon|Sumo;Origami;Haïku;Tatami|Des mots japonais|Japon ;mots qui viennent du japonais|Un haïku compte dix-sept syllabes. En japonais, du moins.
+usa|Miami;Dallas;Chicago;Boston|Des villes américaines|villes des États-Unis|Chicago n'est pas la ville la plus venteuse du pays, malgré son surnom.
+danse|Pointes;Tutu;Barre;Arabesque|La danse classique|le ballet ;danse|Le mot « tutu » viendrait de « cucu ». Personne n'aime en parler à l'Opéra.
+espion|Moneypenny;Q;Jaws;Goldfinger|Des personnages de James Bond|James Bond;007;les films d'espionnage|Jaws s'appelle « Requin » en version française, à cause de ses dents en acier.
 `;

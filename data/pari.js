@@ -197,4 +197,38 @@ bolide|Les circuits|Dans quel pays se trouve le circuit d'Interlagos ?|Le Brési
 poke|Les légendaires|Quel Pokémon a été créé en laboratoire à partir de Mew ?|Mewtwo|Lugia|Ho-Oh|Artikodin|Il n'a pas remercié les savants : il a détruit le laboratoire.
 trone|Les maisons de Westeros|Quel est l'emblème des Targaryen ?|Un dragon à trois têtes|Un cerf couronné|Une pieuvre|Une rose
 mechant|Les méchants de Disney|Qui est le méchant d'« Hercule » ?|Hadès|Jafar|Frollo|Gaston|Il a les cheveux en feu, et ils changent de couleur quand il s'énerve.
+peur|Les monstres|En quelle année Mary Shelley a-t-elle publié « Frankenstein » ?|1818|1788|1868|1908|Elle l'a commencé à 18 ans, un été pluvieux, lors d'un concours d'histoires qui font peur entre amis.
+tennis|Les surfaces|Quel tournoi du Grand Chelem s'est joué sur trois surfaces différentes depuis sa création ?|L'US Open|Wimbledon|Roland-Garros|L'Open d'Australie|Gazon, terre battue, puis dur. Jimmy Connors l'a gagné sur les trois.
+velo|Les records|Quel coureur a gagné le plus d'étapes du Tour de France ?|Mark Cavendish|Eddy Merckx|Bernard Hinault|Mario Cipollini|35 victoires. Il a battu le record de Merckx en 2024, à 39 ans.
+combat|La boxe|Comment s'appelait Mohamed Ali à sa naissance ?|Cassius Clay|Joe Louis|Sonny Liston|Malcolm Little|Il a changé de nom en 1964, juste après son premier titre mondial.
+monta|L'alpinisme|Qui a escaladé la paroi d'El Capitan sans corde, dans le film « Free Solo » ?|Alex Honnold|Alain Robert|Reinhold Messner|Kilian Jornet|Près de 900 mètres de mur à mains nues, en moins de quatre heures.
+meteo|Les records de froid|Quel est le record de froid mesuré sur Terre, à la station Vostok ?|Moins 89 degrés|Moins 60 degrés|Moins 273 degrés|Moins 120 degrés|En Antarctique, en juillet 1983. L'eau bouillante jetée en l'air y devient de la glace avant de retomber.
+cheva|Les châteaux|Dans quelle région construit-on Guédelon, un château fort neuf, avec les outils du Moyen Âge ?|La Bourgogne|La Bretagne|L'Alsace|La Dordogne|Les travaux ont commencé en 1997. Et ils ne sont pas pressés de finir.
+pirate|Les explorateurs|Qui a été le premier au pôle Sud, en 1911 ?|Roald Amundsen|Robert Falcon Scott|Ernest Shackleton|Jean-Baptiste Charcot|Scott est arrivé cinq semaines plus tard et a trouvé le drapeau norvégien. Il est mort sur le chemin du retour.
+espion|Les espions du cinéma|Comment s'appelle l'agent amnésique joué par Matt Damon ?|Jason Bourne|Jack Ryan|Ethan Hunt|Harry Palmer|Repêché en mer avec deux balles dans le dos et un numéro de compte en banque sous la peau.
+scene|Les comédies musicales|Quelle chanson vient du « Roi Soleil » ?|« Je fais de toi mon essentiel »|« L'Envie d'aimer »|« Belle »|« Ça ira mon amour »|Chantée par Emmanuel Moire, qui jouait Louis XIV.
+paris|Les rues de Paris|Quelle est la plus longue rue de Paris ?|La rue de Vaugirard|La rue de Rivoli|La rue La Fayette|Le boulevard Haussmann|Plus de quatre kilomètres. La plus courte, la rue des Degrés, fait moins de six mètres.
+usa|L'Amérique|Quelle ville est surnommée la « Windy City », la ville du vent ?|Chicago|Boston|Miami|Denver|D'après certains, ce n'est pas à cause de la météo, mais des hommes politiques qui parlaient beaucoup.
+nippon|Les traditions du Japon|Que fait-on au Japon avec le « kintsugi » ?|On répare la vaisselle avec de l'or|On plie du papier|On arrange des fleurs|On prépare le thé|On montre la cassure au lieu de la cacher. Un bol réparé vaut parfois plus qu'un neuf.
+vacan|Les manèges|Quel pays a inventé les montagnes russes, avec des toboggans de glace ?|La Russie|Les États-Unis|La France|L'Allemagne|Pour une fois, le nom ne ment pas. Mais en russe, on les appelle… « montagnes américaines ».
+bebe|La famille|Comment appelle-t-on le mari de votre sœur ?|Mon beau-frère|Mon cousin|Mon neveu|Mon gendre
+nom|Les vrais noms|Quel chanteur s'appelle Farrokh Bulsara ?|Freddie Mercury|David Bowie|Elton John|Prince|Il est né à Zanzibar, et il collectionnait les timbres.
+danse|Les danses du monde|De quel pays vient la salsa, à l'origine ?|Cuba|L'Espagne|Le Mexique|Le Brésil|Et elle a grandi à New York, avec les musiciens portoricains. « Salsa » veut dire « sauce ».
+hist|Les surnoms|Quel roi de France était surnommé « le Bien-Aimé » ?|Louis XV|Louis XIII|Henri IV|François Ier|Au début du règne. À la fin, on ne l'aimait plus beaucoup.
+sci|Les éléments|Quel gaz est le plus abondant dans l'air qu'on respire ?|L'azote|L'oxygène|Le gaz carbonique|L'hydrogène|78 %. L'oxygène, qui prend toute la lumière, n'en fait que 21.
+nat|Les groupes|Comment appelle-t-on un groupe d'étourneaux en vol ?|Une nuée|Une meute|Une harde|Un essaim|Des milliers d'oiseaux, et pas un accident.
+serie|Les villes de séries|Dans quelle ville habitent les Simpson ?|Springfield|Quahog|South Park|Hawkins|Il y a des dizaines de Springfield aux États-Unis. C'était le but.
+sport|La natation|Combien de médailles d'or Léon Marchand a-t-il gagnées à Paris en 2024 ?|Quatre|Deux|Trois|Six|Dont deux le même soir. Les séances s'arrêtaient partout pour regarder.
+sport|Le golf|Comment appelle-t-on un trou réussi en un coup de moins que prévu ?|Un birdie|Un eagle|Un bogey|Un putt|Deux coups de moins, c'est un aigle. Les golfeurs aiment les oiseaux.
+food|Les pâtes|Que veut dire « penne » en italien ?|Des plumes|Des tubes|Des doigts|Des crayons|Pour écrire à la sauce tomate.
+food|Les sauces|Quel aliment se cache dans le houmous ?|Le pois chiche|La lentille|L'aubergine|Le haricot blanc|Le mot veut simplement dire « pois chiche » en arabe.
+lang|Les faux amis|En anglais, que veut dire « library » ?|Une bibliothèque|Une librairie|Un cahier|Un libraire|La librairie, c'est « bookshop ». Ne partez pas sans payer.
+corps|La peau|Quelle est la partie du corps où la peau est la plus fine ?|Les paupières|Les joues|Les poignets|Les lèvres|Un demi-millimètre.
+heros|Les identités secrètes|Quel est le vrai nom de Superman dans la vie de tous les jours ?|Clark Kent|Peter Parker|Bruce Wayne|Tony Stark|Une paire de lunettes, et plus personne ne le reconnaît.
+jeux|Les règles|Au Monopoly, combien touche-t-on en passant par la case Départ, dans l'ancienne version en francs ?|20 000 francs|10 000 francs|5 000 francs|50 000 francs|Le seul salaire qui n'a jamais été augmenté.
+auto|Les plaques|Quel pays a la plaque avec la lettre E ?|L'Espagne|L'Estonie|L'Égypte|L'Équateur|E comme « España ».
+myst|Les légendes|Quelle ville engloutie est racontée par Platon ?|L'Atlantide|Ys|Avalon|El Dorado|On la cherche partout, de Santorin aux Bahamas.
+jardin|Le potager|Quel fruit pousse au bout de tiges qui courent sur le sol, les « stolons » ?|La fraise|Le melon|La framboise|La groseille|Un seul plant peut coloniser tout un carré.
+pain|La boulangerie|Pourquoi fait-on des entailles sur une baguette avant de la cuire ?|Pour que le gaz s'échappe sans déchirer la croûte|Pour qu'elle cuise deux fois plus vite|Pour compter les parts|Pour y glisser le beurre|On appelle ça la grigne. Chaque boulanger a son coup de lame.
+antik|L'Antiquité|Que faisait un rétiaire dans l'arène ?|Il combattait avec un filet et un trident|Il annonçait les combats|Il nourrissait les lions|Il ramassait les paris|Il se battait presque sans armure : il lui restait surtout la course.
 `;

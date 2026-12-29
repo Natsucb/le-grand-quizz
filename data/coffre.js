@@ -121,4 +121,39 @@ savoir|Combien de rennes tirent le traîneau du père Noël, avec Rodolphe ?|9|H
 savoir|Combien de personnes dans un quatuor ?|4|Trois pour un trio, cinq pour un quintette.
 savoir|À la naissance, combien de dents a un bébé, presque toujours ?|0|La première sort vers six mois.
 savoir|Combien de personnes ont marché sur Mars ?|0|Seuls des robots y sont allés.
+suite|45 – 36 – 27 – 18 – ?|9|La table de 9, à l'envers.
+suite|1 – 3 – ? – 7 – 9|5|Les nombres impairs.
+suite|20 – 17 – 14 – 11 – 8 – ?|5|On enlève 3 à chaque fois.
+suite|64 – 49 – 36 – 25 – 16 – ?|9|8 × 8, 7 × 7, 6 × 6… et 3 × 3.
+suite|0 – 1 – 3 – ? – 10 – 15|6|On ajoute 1, puis 2, puis 3, puis 4…
+suite|625 – 125 – 25 – ? – 1|5|On divise par 5 à chaque fois.
+calcul|🍓 + 🍓 + 🍓 = 15 et 🍓 + 🍋 = 7. Combien vaut 🍋 ?|2|La fraise vaut 5.
+calcul|🚗 + 🚗 = 16 et 🚗 − 🚲 = 5. Combien vaut 🚲 ?|3|La voiture vaut 8.
+calcul|🐶 × 🐶 = 49 et 🐶 + 🐰 = 13. Combien vaut 🐰 ?|6|Le chien vaut 7.
+calcul|🎈 + 🎈 + 🎈 + 🎈 = 12 et 🎁 = 🎈 × 3. Combien vaut 🎁 ?|9|Le ballon vaut 3.
+calcul|🌵 − 🌸 = 4 et 🌸 + 🌸 = 6. Combien vaut 🌵 ?|7|La fleur vaut 3.
+calcul|🍩 × 🍪 = 12 et 🍩 = 3. Combien vaut 🍪 ?|4|3 × 4.
+calcul|J'ai 10 bonbons. J'en mange 3, j'en donne 2, et on m'en rend 1. Combien m'en reste-t-il ?|6|10 − 3 − 2 + 1.
+mots|Combien de voyelles dans « ORDINATEUR » ?|5|O, I, A, E et U.
+mots|Combien de fois la lettre E dans « EXTRÊMEMENT », accents compris ?|4|Un au début, un ê, et deux vers la fin.
+mots|Quel chiffre se cache dans le mot « TROISIÈME » ?|3|TROIS, puis IÈME.
+mots|Combien de lettres dans le mot « ordinateur », sans compter les voyelles ?|5|R, D, N, T et R.
+mots|A vaut 1, B vaut 2, C vaut 3… Combien vaut C + D ?|7|3 + 4.
+mots|En chiffres romains, combien font IX − II ?|7|9 − 2.
+mots|Combien de jours de la semaine contiennent la lettre R ?|3|Mardi, mercredi et vendredi.
+mots|Combien de mois de l'année commencent par la lettre J ?|3|Janvier, juin et juillet.
+mots|Combien de couleurs du drapeau français contiennent la lettre L ?|2|Bleu et blanc.
+savoir|Combien de pattes a un scorpion, sans compter ses pinces ?|8|C'est un cousin des araignées.
+savoir|Combien d'étages, visités par le public, compte la tour Eiffel ?|3|Le dernier est tout en haut, à 276 mètres.
+savoir|Combien de couleurs a l'arc-en-ciel, d'après la tradition ?|7|Newton en voulait sept, comme les notes de musique.
+savoir|Combien de cordes a une basse électrique classique ?|4|Deux de moins qu'une guitare.
+savoir|Combien de cavaliers a chaque joueur au début d'une partie d'échecs ?|2|Un de chaque côté, juste après les tours.
+savoir|Combien de joueurs dans une équipe de volley sur le terrain ?|6|Trois devant, trois derrière.
+savoir|Combien de lunes a la Terre ?|1|Et c'est déjà beaucoup de poèmes.
+savoir|Combien de bras a une pieuvre ?|8|Et trois cœurs, mais ce n'était pas la question.
+savoir|Combien d'as y a-t-il dans un jeu de cartes ?|4|Trèfle, carreau, cœur et pique.
+savoir|Combien de membres comptait le groupe ABBA ?|4|Deux couples, puis deux divorces.
+savoir|Combien de sabots a un cheval ?|4|Un par patte. Il marche sur l'ongle d'un seul doigt.
+savoir|Combien d'actes compte « Le Bourgeois gentilhomme » de Molière ?|5|Et des danses entre chaque.
+savoir|Combien d'yeux a un cyclope ?|1|Au milieu du front. Pas de deuxième chance.
 `;

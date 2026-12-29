@@ -129,4 +129,33 @@ Vous vous appelez bien Gérard ?
 « Gérard », ça vous plairait comme prénom ?
 Vous avez plus de vingt ans ?
 Vous avez déjà menti sur votre âge ?
+Vous mettez votre réveil à l'avance ?
+Vous avez déjà parlé à une plante ?
+Vous avez déjà mangé un dessert avant le plat ?
+Vous léchez le couvercle du yaourt ?
+Vous avez déjà ri à un enterrement ?
+Vous relisez vos messages avant de les envoyer ?
+Vous avez déjà envoyé un message à la mauvaise personne ?
+Vous connaissez votre numéro de téléphone par cœur ?
+Vous savez faire un créneau du premier coup ?
+Vous avez déjà mis un pull à l'envers ?
+Vos chaussettes sont assorties, là ?
+Vous venez de vérifier vos chaussettes ?
+Vous avez déjà oublié un anniversaire ?
+Vous connaissez la date de naissance de votre mère ?
+Vous avez déjà revendu un cadeau ?
+Vous lisez les conditions générales avant de cliquer ?
+Vous savez monter un meuble sans la notice ?
+Il vous reste toujours des vis à la fin ?
+Vous avez déjà salué quelqu'un qui saluait la personne derrière vous ?
+Vous goûtez les pâtes pour savoir si elles sont cuites ?
+Vous finissez les assiettes des autres ?
+Vous avez déjà poussé une porte marquée « Tirez » ?
+Vous avez déjà cherché vos lunettes alors qu'elles étaient sur votre nez ?
+Vous répondez toujours aussi vite ?
+C'est un piège, vous l'aviez vu ?
+Vous dormez côté fenêtre ?
+Vous gardez les sacs en plastique dans un sac en plastique ?
+Vous avez déjà dansé sur une table ?
+Vous préférez qu'on change de sujet ?
 `;

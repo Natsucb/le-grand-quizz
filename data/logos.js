@@ -204,4 +204,31 @@ Strava||strava|||55,33|
 John Deere||johndeere|||80,50|
 Husqvarna||husqvarna|||28,45|
 AlloCiné|Allo Ciné|allocine||#FECC00|48,60|
+Apple Podcasts|Podcasts;Podcast|applepodcasts|||43,70|
+Google Agenda|Google Calendar;Agenda;Calendar|googlecalendar|||40,68|Le 31 n’est pas la date du jour : il ne change jamais sur le logo.
+Google Meet|Meet|googlemeet|||25,25|
+Google Home|Google Nest;Home|googlehome|||35,63|
+Gemini|Google Gemini;Google|googlegemini|||55,30|Avant, cette intelligence artificielle s’appelait Bard.
+Claude|Anthropic;Claude AI|claude|||50,25|
+Perplexity|Perplexity AI|perplexity|||38,23|
+Mistral|Mistral AI;Le Chat|mistral|||45,75|Une société française, née à Paris en 2023. Le logo dessine un M.
+DeepL|Deep L|deepl|||70,25|Le traducteur en ligne vient d’Allemagne, de Cologne.
+Revolut||revolut|||28,20|Une banque née à Londres en 2015.
+Shopify||shopify|||40,53|Une société canadienne, créée au départ pour vendre des snowboards.
+Audible|Amazon Audible|audible|||55,68|
+NordVPN|Nord VPN;Nord|nordvpn|||80,73|Les youtubeurs en parlent plus souvent que de leur famille.
+Brave||brave|||58,58|Un navigateur internet, comme Chrome ou Firefox.
+Infiniti||infiniti|||43,53|La marque de luxe de Nissan. Le logo peut se lire comme une route qui part vers l’horizon.
+Lada|Lada Niva|lada|||38,53|Le logo représente un bateau à voile de la Volga, le fleuve qui passe devant l’usine.
+Polestar||polestar|||50,40|Une marque suédoise de voitures électriques, proche de Volvo.
+RAM|Dodge Ram;Dodge|ram|1||60,30|Une marque américaine de pick-up. « Ram » veut dire bélier en anglais.
+MLB|Major League Baseball;ligue de baseball;baseball américain|mlb|||43,58|C’est la ligue américaine de baseball.
+Star Trek||startrek||#111|75,53|L’insigne se porte sur la poitrine, et il sert aussi de téléphone.
+Blender|Blender 3D|blender|||55,65|Un logiciel gratuit pour faire de la 3D. Le film « Flow » a été fait avec.
+Notion||notion|||68,45|
+Figma||figma|||48,30|
+Kickstarter||kickstarter|||75,20|Le site où l’on finance des projets avant qu’ils existent, et parfois à la place.
+OnlyFans|Only Fans|onlyfans|||20,60|Faites semblant de chercher un peu avant de répondre.
+Wattpad||wattpad|||35,78|Le roman « After » est d’abord paru sur ce site.
+Kodi|XBMC|kodi|||33,55|Il s’appelait XBMC, car il tournait au départ sur la première Xbox.
 `;

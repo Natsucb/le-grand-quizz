@@ -187,4 +187,23 @@ tele|« Top ! Je suis… »|Questions pour un champion|Julien Lepers, les fiches
 tele|« Consonne. Voyelle. Voyelle. »|Des chiffres et des lettres|Le tirage. L'émission a duré plus de cinquante ans, un record parmi les jeux télévisés français.
 tele|« Achète une voyelle ! »|La Roue de la fortune|Le jeu des lettres. Les voyelles se paient, les consonnes rapportent.
 rire|« C'est l'histoire d'un mec. »|Coluche|Son sketch le plus connu, et il ne raconte jamais l'histoire. Il a fondé les Restos du Cœur en 1985.
+cine|« Yippee-ki-yay… »|Piège de cristal|Bruce Willis, pieds nus, dans une tour pleine de voleurs. On vous laisse finir la phrase.
+cine|« J'ai glissé, chef ! »|La Septième Compagnie|Pitivier, dans la boue. Et il va glisser encore.
+cine|« Êtes-vous prêt à voir jusqu'où descend le terrier du lapin ? »|Matrix|Morpheus, avec une pilule dans chaque main.
+cine|« Un anneau pour les gouverner tous. »|Le Seigneur des anneaux|C'est écrit dessus, mais il faut le passer au feu pour le lire.
+cine|« Votre manque de foi me consterne. »|Star Wars|Dark Vador, qui étrangle à distance un collègue en réunion.
+serie|« Faut arrêter ces conneries de nord et de sud ! »|Kaamelott|Karadoc et Perceval, perdus, comme d'habitude.
+anime|« C'est moi qui deviendrai Hokage ! »|Naruto|Il le répète assez pour qu'on finisse par le croire.
+lit|« Le petit chat est mort. »|L'École des femmes|Agnès, chez Molière. Arnolphe espérait des nouvelles plus intéressantes.
+lit|« Nous partîmes cinq cents… »|Le Cid|Corneille. Et ils arrivent trois mille au port.
+lit|« Tout est pour le mieux dans le meilleur des mondes. »|Candide|Pangloss, chez Voltaire. Il lui arrive pourtant à peu près tout.
+lit|« Familles, je vous hais ! »|Les Nourritures terrestres|André Gide. À ne pas broder sur un coussin de Noël.
+hist|« Qui m'aime me suive ! »|Philippe VI|Le roi de France, pour emmener ses chevaliers en guerre.
+hist|« Ralliez-vous à mon panache blanc ! »|Henri IV|Sur le champ de bataille d'Ivry, avec une grande plume sur le casque.
+hist|« Souviens-toi du vase de Soissons ! »|Clovis|Le soldat, lui, n'a pas eu le temps de s'en souvenir longtemps.
+hist|« La garde meurt mais ne se rend pas. »|Cambronne|À Waterloo. Le mot plus court qu'on lui prête est resté plus célèbre.
+pol|« Travailler plus pour gagner plus. »|Nicolas Sarkozy|Pendant la campagne de 2007.
+pol|« Moi, président de la République… »|François Hollande|Répété quinze fois de suite face à Nicolas Sarkozy, en 2012.
+pol|« Parce que c'est notre projet ! »|Emmanuel Macron|En meeting, en décembre 2016. Sa voix ne s'en est pas remise tout de suite.
+rire|« Ça m'énerve ! »|Helmut Fritz|Une chanson, un manteau, une entrée refusée chez Ladurée. Tout l'énervait.
 `;

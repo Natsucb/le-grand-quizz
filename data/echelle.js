@@ -1992,4 +1992,268 @@ Dans quel film le tueur porte-t-il un masque de fantôme qui hurle ?|« Scream �
 Quel méchant à mèche joue Gary Oldman dans « Le Cinquième Élément » ?|Zorg|Lui et Bruce Willis ne se croisent jamais dans le film.
 Quelle infirmière glaciale dirige le service dans « Vol au-dessus d'un nid de coucou » ?|Ratched
 Quel tueur à la coupe au bol joue sa victime à pile ou face, chez les frères Coen ?|Anton Chigurh|Javier Bardem, dans « No Country for Old Men ». Il disait que sa coiffure le déprimait.
+# Les films qui font peur|peur
+De quoi se nourrissent les vampires ?|De sang
+À quelle fête américaine se déguise-t-on en monstre le 31 octobre ?|Halloween
+Quel monstre se transforme les nuits de pleine lune ?|Le loup-garou
+Quel légume accroche-t-on pour éloigner les vampires ?|L'ail
+Comment s'appelle le clown de « Ça » ?|Grippe-Sou (ou Pennywise)
+Quel réalisateur anglais a tourné « Psychose » et « Les Oiseaux » ?|Alfred Hitchcock
+Dans quel film un petit garçon dit-il « Je vois des gens qui sont morts » ?|Sixième Sens
+Dans quel genre de bâtiment Norman Bates tue-t-il ses clients ?|Un motel
+Quel réalisateur italien a tourné « Suspiria » ?|Dario Argento
+Quel film muet allemand de 1922 raconte l'histoire du comte Orlok ?|Nosferatu
+# Le tennis, balle de match|tennis
+Avec quoi frappe-t-on la balle ?|Une raquette
+Qu'y a-t-il au milieu du court ?|Un filet
+Dans quelle ville se joue Roland-Garros ?|Paris
+Combien de joueurs y a-t-il sur le court pour un match en double ?|Quatre
+Quel score vient après 30 ?|40
+Dans quelle ville se joue l'US Open ?|New York
+Quel Espagnol a gagné Roland-Garros 2024 et 2025 ?|Carlos Alcaraz
+Quelle compétition par équipes de pays a été gagnée par la France de Noah en 1991 ?|La Coupe Davis
+Quelle Allemande a réussi le Grand Chelem et l'or olympique la même année, en 1988 ?|Steffi Graf
+Quel Australien est le seul à avoir gagné deux fois les quatre grands tournois dans la même année ?|Rod Laver
+# En selle !|velo
+Avec quoi freine-t-on sur un vélo ?|Les freins (ou les mains, le guidon)
+Sur quoi appuie-t-on avec les pieds ?|Les pédales
+Qu'utilise-t-on pour regonfler un pneu ?|Une pompe
+Que porte le premier du Tour de France sur le dos ?|Le maillot jaune
+Comment s'appelle le vélo fait pour rouler dans la montagne et la boue ?|Le VTT
+En quelle saison a lieu le Tour de France ?|L'été
+Quel objet lourd le vainqueur de Paris-Roubaix soulève-t-il ?|Un pavé
+Combien de fois Bernard Hinault a-t-il gagné le Tour ?|Cinq
+Comment s'appelle le tour d'Espagne ?|La Vuelta
+Quel grimpeur italien surnommé « le Pirate » a gagné le Tour 1998 ?|Marco Pantani
+# Sur le ring|combat
+Que portent les boxeurs dans la bouche ?|Un protège-dents
+De quelle couleur est la première ceinture de judo ?|Blanche
+Comment s'appelle la tenue du judoka ?|Le kimono (ou judogi)
+Quel boxeur Sylvester Stallone joue-t-il ?|Rocky
+Que frappe-t-on à l'entraînement, accroché au plafond ?|Le sac de frappe (ou punching-ball)
+Que signifient les lettres K.-O. en anglais ?|Knock-out
+Quel acteur jouait dans « Karaté Kid » en 2010, aux côtés du fils de Will Smith ?|Jackie Chan
+De quel pays vient le kung-fu ?|La Chine
+Quelle judoka portait le drapeau français aux Jeux de Tokyo, avant d'y gagner deux médailles d'or ?|Clarisse Agbégnénou
+Quel Français, surnommé « le Bombardier marocain », a été champion du monde des moyens en 1948 ?|Marcel Cerdan
+# Les sommets|monta
+Que faut-il chausser pour descendre une piste enneigée ?|Des skis
+Quel est le plus haut sommet du monde ?|L'Everest
+Quelle petite fille suisse vit dans les alpages avec son grand-père ?|Heidi
+Que descend-on assis, à deux, quand on ne sait pas skier ?|La luge
+Quel grand oiseau est le symbole des montagnes ?|L'aigle
+Quel fromage fait-on fondre au-dessus des pommes de terre et de la charcuterie ?|La raclette
+Quelle chaîne de montagnes longe toute l'Amérique du Sud ?|Les Andes
+Quelle ville est surnommée la capitale des Alpes ?|Grenoble
+Quel est le point culminant des Pyrénées ?|L'Aneto
+Quel Italien a été le premier à gravir les quatorze sommets de plus de 8 000 mètres ?|Reinhold Messner
+# Quel temps !|meteo
+Qu'ouvre-t-on quand il pleut ?|Un parapluie
+Que construit-on dans le jardin en hiver, avec une carotte pour le nez ?|Un bonhomme de neige
+Que devient l'eau quand il gèle ?|De la glace
+Combien de couleurs dit-on qu'il y a dans l'arc-en-ciel ?|Sept
+À quelle température l'eau gèle-t-elle ?|Zéro degré
+Quelle saison commence en mars ?|Le printemps
+Quelle couleur de vigilance Météo-France est la plus grave ?|Rouge
+Quelle ligne imaginaire partage la Terre entre nord et sud, là où il fait chaud toute l'année ?|L'équateur
+Que mesure un anémomètre ?|La vitesse du vent
+Quelles pluies arrivent chaque été en Inde ?|La mousson
+# Le jardin en fleurs|jardin
+De quelle couleur est l'herbe ?|Verte
+Que faut-il donner aux plantes quand il fait chaud ?|De l'eau
+Quelle fleur blanche et jaune effeuille-t-on en disant « je t'aime, un peu, beaucoup » ?|La marguerite
+Que devient la fleur du pommier ?|Une pomme
+Quel mollusque sans coquille dévore les salades la nuit ?|La limace
+Quel insecte fait du miel avec les fleurs ?|L'abeille
+Quel vert donne leur couleur aux feuilles ?|La chlorophylle
+Quel outil sert à tailler les rosiers ?|Le sécateur
+Comment appelle-t-on une plante qui ne vit qu'un an ?|Une annuelle
+Quel mot désigne le fait de couvrir la terre de paille ou de copeaux ?|Le paillage
+# Le plateau de fromages|pain
+Avec quoi fait-on du fromage ?|Du lait
+Que mange-t-on avec le fromage, à table, en France ?|Du pain
+Quel fromage râpe-t-on sur les pâtes, à l'italienne ?|Le parmesan
+Quel fromage normand a la forme d'un cœur ?|Le neufchâtel
+Quel animal donne le lait du crottin de Chavignol ?|La chèvre
+De quel pays vient la feta ?|La Grèce
+Quel fromage à croûte orange et forte odeur vient de Bourgogne ?|L'époisses
+Dans quel département affine-t-on le roquefort ?|L'Aveyron
+Quel gros fromage auvergnat porte le nom de son département ?|Le cantal
+Quel fromage du Nord est surnommé « le vieux puant » ?|Le maroilles (ou le vieux-lille)
+# Trésors de l'Antiquité|antik
+Quelle grande tombe pointue les pharaons faisaient-ils construire ?|Une pyramide
+Comment s'appelait la capitale de l'Empire romain ?|Rome
+Quel animal tirait les chars de course ?|Le cheval
+Quelle reine d'Égypte Elizabeth Taylor a-t-elle jouée au cinéma ?|Cléopâtre
+Quel gros insecte porte bonheur dans l'Égypte antique ?|Le scarabée
+Quelle grande compétition sportive est née à Olympie ?|Les Jeux olympiques
+Quel empereur est accusé d'avoir regardé brûler Rome ?|Néron
+Quel aqueduc romain à trois étages se visite près de Nîmes ?|Le pont du Gard
+Quel temple égyptien a été découpé et déplacé pour échapper à un barrage ?|Abou Simbel
+Quelle ville rivale de Rome se trouvait près de l'actuelle Tunis ?|Carthage
+# Chevaliers et châteaux forts|cheva
+Sur quel animal se déplace un chevalier ?|Un cheval
+Avec quelle arme se bat-il ?|Une épée
+Qui a été brûlée vive à Rouen en 1431 ?|Jeanne d'Arc
+Qui a retiré l'épée du rocher ?|Le roi Arthur
+Quel personnage joue Christian Clavier dans « Les Visiteurs » ?|Jacquouille
+Comment appelle-t-on l'amuseur du roi, avec des grelots ?|Le bouffon (ou le fou)
+Quelle coupe sacrée cherchent les chevaliers de la Table ronde ?|Le Graal
+Quel chevalier était « sans peur et sans reproche » ?|Bayard
+Quel combat sur le dos d'un cheval, à la lance, amusait la foule ?|La joute (ou le tournoi)
+Quel écrivain du XIIe siècle a raconté Lancelot et Perceval ?|Chrétien de Troyes
+# À l'abordage !|pirate
+Sur quoi naviguent les pirates ?|Un bateau
+Que voit-on sur leur drapeau ?|Une tête de mort
+Dans quoi range-t-on un trésor ?|Un coffre
+Comment s'appelle le navire de Jack Sparrow ?|Le Black Pearl (ou la Perle noire)
+Quel poste d'observation se trouve en haut du mât ?|La vigie (ou le nid-de-pie)
+Avec quoi regarde-t-on au loin, d'un seul œil ?|Une longue-vue
+Dans quel film Tom Hanks parle-t-il à un ballon nommé Wilson ?|Seul au monde
+Quel écrivain a écrit « L'Île au trésor » ?|Robert Louis Stevenson
+Quel port breton est surnommé la cité corsaire ?|Saint-Malo
+Quel cap redouté se trouve tout au bout de l'Amérique du Sud ?|Le cap Horn
+# Top secret|espion
+Quel est le prénom de Bond ?|James
+Quelle reine a joué dans un sketch avec lui pour les Jeux de Londres ?|Elizabeth II
+Quel objet permet de voir loin sans être vu ?|Des jumelles
+De quelle couleur est la panthère associée à l'inspecteur Clouseau ?|Rose
+Quel dessin animé raconte trois lycéennes espionnes de Beverly Hills ?|Totally Spies
+Quel acteur blond a joué James Bond de 2006 à 2021 ?|Daniel Craig
+Quel mur séparait les espions de l'Est et de l'Ouest jusqu'en 1989 ?|Le mur de Berlin
+Comment s'appelle le service secret extérieur de la France ?|La DGSE
+Comment s'appelle l'organisation criminelle ennemie de James Bond ?|Le Spectre
+Quel diplomate du XVIIIe siècle s'habillait en femme et espionnait pour Louis XV ?|Le chevalier d'Éon
+# En scène !|scene
+Où sont assis les gens qui regardent une pièce ?|Dans la salle (ou dans le public)
+Quelle couleur a souvent le rideau d'un théâtre ?|Rouge
+Comment appelle-t-on ceux qui jouent la pièce ?|Les acteurs (ou les comédiens)
+Qui a écrit « Roméo et Juliette » ?|William Shakespeare
+Comment appelle-t-on les couloirs cachés derrière la scène ?|Les coulisses
+Comment appelle-t-on les derniers balcons, tout en haut, les moins chers ?|Le poulailler (ou le paradis)
+Quel est le vrai nom de Molière ?|Jean-Baptiste Poquelin
+Quelle comédie musicale a fait connaître « L'Envie d'aimer » ?|Les Dix Commandements
+Quelle comédie musicale américaine transporte Roméo et Juliette à New York ?|West Side Story
+Dans quelle ville du Vaucluse a lieu le plus grand festival de théâtre de France ?|Avignon
+# Paname|paris
+De quel pays Paris est-elle la capitale ?|La France
+Quelle tour voit-on sur toutes les cartes postales ?|La tour Eiffel
+Comment s'appelle le train sous la ville ?|Le métro
+Sur quelle avenue défilent les soldats le 14 Juillet ?|Les Champs-Élysées
+Où se trouve la Joconde ?|Au Louvre
+Quelle flamme brûle toujours sous l'Arc de triomphe ?|Celle du Soldat inconnu
+Quel musée a de gros tuyaux colorés à l'extérieur ?|Le Centre Pompidou (ou Beaubourg)
+Quel pont parisien était couvert de cadenas d'amoureux ?|Le pont des Arts
+Dans quel arrondissement se trouve la tour Eiffel ?|Le 7e
+Quelle devise latine de Paris veut dire « il est battu par les flots, mais ne sombre pas » ?|Fluctuat nec mergitur
+# Le rêve américain|usa
+Quelle langue parle-t-on surtout aux États-Unis ?|L'anglais
+Quel sandwich rond les Américains ont-ils rendu célèbre ?|Le hamburger
+Quel géant de la livraison en ligne est né à Seattle ?|Amazon
+Dans quelle ville se trouve le pont rouge du Golden Gate ?|San Francisco
+Quel quartier de Los Angeles est la capitale du cinéma ?|Hollywood
+Quelle ville a accueilli les Jeux d'été en 1984, et de nouveau en 2028 ?|Los Angeles
+Quel président a été assassiné à Dallas en 1963 ?|John F. Kennedy
+Combien de bandes compte le drapeau américain ?|13
+Dans quel État se trouve le Grand Canyon ?|L'Arizona
+Quel État a pour surnom « l'État de l'étoile solitaire » ?|Le Texas
+# Au pays du Soleil-Levant|nippon
+Quel animal en plastique ou en porcelaine lève la patte à l'entrée des magasins ?|Un chat (maneki-neko)
+Comment appelle-t-on une bande dessinée japonaise ?|Un manga
+Quel combat oppose des lutteurs énormes ?|Le sumo
+Quel jeu de grilles avec des chiffres porte un nom japonais ?|Le sudoku
+Quel espion habillé en noir lance des étoiles ?|Le ninja
+Quelle est la monnaie du Japon ?|Le yen
+Quelle ville a accueilli les Jeux olympiques de 2021 ?|Tokyo
+Comment s'appelle l'alcool de riz japonais ?|Le saké
+Quel est le nom du tapis de paille sur lequel on marche et on dort ?|Le tatami
+Comment appelle-t-on les bains dans des sources chaudes ?|Un onsen
+# Vive les vacances|vacan
+En quelle saison sont les grandes vacances ?|L'été
+Que porte-t-on pour se baigner ?|Un maillot de bain
+Que gonfle-t-on autour des bras d'un enfant qui ne sait pas nager ?|Des brassards
+Que construit-on avec un seau et une pelle ?|Un château de sable
+Quel vélo d'eau à pédales loue-t-on à la plage ?|Un pédalo
+Quel parc d'attractions est à Marne-la-Vallée ?|Disneyland Paris
+Sur quoi flotte-t-on allongé, à la plage ou à la piscine ?|Un matelas gonflable (pneumatique)
+Comment appelle-t-on une maison louée à la campagne pour les vacances ?|Un gîte
+Quel personnage de Jacques Tati passe ses vacances au bord de la mer en 1953 ?|Monsieur Hulot
+Quel parc d'attractions de Copenhague, ouvert en 1843, a inspiré Walt Disney ?|Tivoli
+# Bébés et compagnie|bebe
+Que fait un bébé quand il a faim ?|Il pleure (il crie)
+Où dort un nouveau-né ?|Dans un berceau (ou un lit)
+Comment pousse-t-on un bébé en promenade ?|En poussette (ou en landau)
+Comment appelle-t-on les parents de vos parents ?|Les grands-parents
+Combien de bébés y a-t-il quand ce sont des jumeaux ?|Deux
+Comment appelle-t-on un bébé né trop tôt ?|Un prématuré
+Que coupe-t-on juste après la naissance ?|Le cordon (ombilical)
+Si vous êtes le parrain d'une petite fille, qu'est-elle pour vous ?|Votre filleule
+Combien de dents de lait a un enfant, en tout ?|20
+Comment s'appelle l'organe qui nourrit le bébé pendant la grossesse ?|Le placenta
+# Quel nom !|nom
+Quel est le prénom de Zidane ?|Zinédine
+Quel prénom porte la sœur de Bart Simpson qui joue du saxophone ?|Lisa
+Quel est le prénom de Mozart ?|Wolfgang (Wolfgang Amadeus)
+Quel est le nom de famille du roi du chocolat Willy ?|Wonka
+Sous quel nom connaît-on la chanteuse née Gassion, dite « la Môme » ?|Édith Piaf
+Quel est le nom de famille de Stromae ?|Van Haver
+Comment s'appelle Batman quand il enlève son masque ?|Bruce Wayne
+Sous quel nom connaît-on François-Marie Arouet ?|Voltaire
+Quel pape s'appelait Karol Wojtyla ?|Jean-Paul II
+Sous quel nom connaît-on Reginald Dwight ?|Elton John
+# Entrez dans la danse|danse
+Avec quelle partie du corps danse-t-on surtout ?|Les pieds (ou les jambes)
+Combien de personnes dansent un slow ensemble ?|Deux
+Quelle danse de mariage se fait en battant des ailes ?|La danse des canards
+Quel métier fait Billy Elliot dans le film ?|Danseur
+Quelle émission de TF1 fait valser des célébrités devant un jury ?|Danse avec les stars
+Quelle danse des années 20 fait bouger les genoux dans tous les sens ?|Le charleston
+Dans quel film avec Travolta un vendeur de peinture devient-il roi de la piste ?|La Fièvre du samedi soir
+Quel ballet de Tchaïkovski raconte une princesse changée en oiseau ?|Le Lac des cygnes
+Quelle danse française électro se dansait en 2007 avec les bras dans tous les sens ?|La tecktonik
+Quelle danseuse américaine est morte étranglée par son écharpe à Nice, en 1927 ?|Isadora Duncan
+# Les fables et les animaux qui parlent|lit
+Qui a écrit « La Cigale et la Fourmi » ?|Jean de La Fontaine
+Dans la fable, qui gagne la course contre le lièvre ?|La tortue
+Que tient le corbeau dans son bec ?|Un fromage
+Quel animal veut devenir aussi gros que le bœuf ?|La grenouille
+Dans « Le Chat botté », de quel marquis invente-t-il le nom ?|Le marquis de Carabas
+Comment s'appelle l'ours du « Livre de la jungle » ?|Baloo
+Dans la fable, qui discute avec le chien au cou pelé ?|Le loup
+Quel auteur grec a inspiré La Fontaine ?|Ésope
+Dans « La Ferme des animaux » d'Orwell, quels animaux prennent le pouvoir ?|Les cochons
+Dans « Les Animaux malades de la peste », quel animal est jugé coupable ?|L'âne|Il a mangé un peu d'herbe. Le lion, lui, avait mangé le berger.
+# Le bon temps des années 2000|nostal
+Quelle monnaie arrive dans nos poches en 2002 ?|L'euro
+Quel jeu de Nokia faisait grandir un serpent ?|Snake
+Quel baladeur blanc a lancé Apple en 2001 ?|L'iPod
+Quel site de blogs, lancé par une radio, avait conquis tous les ados ?|Le Skyblog
+Quelle émission enfermait des candidats sous l'œil des caméras en 2001 ?|« Loft Story »
+Quelle messagerie envoyait des « wizz » ?|MSN Messenger
+Quel tube d'O-Zone a fait danser l'été 2004 ?|« Dragostea din tei »
+Quelle grenouille de sonnerie de téléphone est devenue numéro un des ventes en 2005 ?|Crazy Frog
+Qui a gagné la première « Star Academy » en France ?|Jenifer
+Quelle console de Sony est sortie en France en novembre 2000 ?|La PlayStation 2
+# La grande vaisselle|quot
+De quel côté de l'assiette pose-t-on la fourchette ?|À gauche
+Quel objet sert à râper le fromage ?|Une râpe
+Dans quel verre sert-on le champagne ?|Une flûte (ou une coupe)
+Avec quoi égoutte-t-on les pâtes ?|Une passoire (ou un égouttoir)
+Comment s'appelle le plat marocain avec un couvercle pointu ?|Le tajine
+Quel ustensile sert à monter les blancs en neige ?|Un fouet (ou un batteur)
+Quelle cuillère est la plus petite, celle du café ou celle du dessert ?|Celle du café
+Dans quelle ville du Limousin fait-on une porcelaine célèbre ?|Limoges
+Quelle ville d'Auvergne est célèbre pour ses couteaux ?|Thiers|Laguiole, c'est en Aveyron.
+Comment appelle-t-on la grande assiette posée sous l'autre, pour décorer ?|L'assiette de présentation (ou sous-assiette)
+# La tête dans les nuages|meteo
+Que voit-on dans le ciel quand il pleut et qu'il fait soleil ?|Un arc-en-ciel
+Qu'entend-on après l'éclair ?|Le tonnerre
+Quel nuage touche le sol ?|Le brouillard
+Quel appareil mesure la température ?|Le thermomètre
+Comment s'appelle la pluie gelée qui tombe en billes ?|La grêle
+Quel vent fait claquer les volets en Provence ?|Le mistral
+Quel instrument mesure la pression de l'air ?|Le baromètre
+Comment appelle-t-on le gros nuage d'orage ?|Le cumulonimbus
+Quel instrument mesure la vitesse du vent ?|L'anémomètre
+L'orage est à un kilomètre. Combien de secondes entre l'éclair et le tonnerre, à peu près ?|Trois secondes|Le son parcourt un kilomètre en trois secondes à peu près.
 `;

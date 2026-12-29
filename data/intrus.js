@@ -210,4 +210,67 @@ bolide|Lequel n'a jamais été champion du monde ?|Stirling Moss|Jenson Button|N
 poke|Lequel n'est pas un Pokémon ?|Agumon|Racaillou|Rattata|Nosferapti|C'est un Digimon, la série rivale.
 trone|Lequel ne fait pas partie de la Communauté de l'Anneau ?|Faramir|Boromir|Legolas|Pippin|C'est le petit frère de Boromir.
 mechant|Lequel n'est pas un ennemi de Batman ?|Loki|Le Pingouin|Double-Face|L'Épouvantail|C'est le frère de Thor.
+peur|Lequel n'est pas un tueur de film d'horreur ?|Doc Brown|Freddy|Jason|Michael Myers|C'est le savant de « Retour vers le futur ».
+tennis|Lequel n'est pas un tournoi du Grand Chelem ?|Le tournoi de Monte-Carlo|Wimbledon|Roland-Garros|L'US Open|Le quatrième, c'est l'Open d'Australie.
+velo|Lequel n'est pas une course cycliste ?|La Transat Jacques-Vabre|Paris-Roubaix|Le Giro|Liège-Bastogne-Liège|C'est une course à la voile.
+combat|Lequel n'est pas un art martial ?|L'origami|Le karaté|L'aïkido|Le taekwondo|C'est l'art de plier le papier.
+monta|Lequel n'est pas un massif français ?|Les Carpates|Les Vosges|Le Jura|Les Cévennes|Elles sont surtout en Roumanie. C'est là que vivait le comte Dracula, dans le roman.
+meteo|Lequel n'est pas un nuage ?|Le terminus|Le cumulus|Le stratus|Le cirrus|C'est un bout de ligne de bus.
+jardin|Lequel ne pousse pas sous la terre ?|Le petit pois|Le radis|La betterave|La pomme de terre|Il pousse dans une cosse, sur une tige qui grimpe.
+pain|Lequel n'est pas un fromage de chèvre ?|Le reblochon|Le crottin de Chavignol|Le sainte-maure|Le rocamadour|C'est du lait de vache. Et son nom vient d'une fraude : les fermiers « re-blochaient », ils trayaient une deuxième fois en cachette.
+antik|Lequel n'a jamais dirigé l'Empire romain ?|Périclès|Néron|Trajan|Auguste|C'est un homme politique d'Athènes. C'est lui qui a fait construire le Parthénon.
+cheva|Qui n'est pas un chevalier de la Table ronde ?|D'Artagnan|Lancelot|Perceval|Gauvain|C'est un mousquetaire, et il est né mille ans plus tard.
+pirate|Qui n'est pas un pirate ?|Le capitaine Nemo|Barbe Noire|Rackham le Rouge|Jack Sparrow|Il commande un sous-marin, le Nautilus.
+espion|Qui n'est pas un espion ?|Sherlock Holmes|James Bond|Jason Bourne|Austin Powers|C'est un détective privé, au 221B Baker Street.
+scene|Laquelle n'est pas une comédie musicale ?|« Le Malade imaginaire »|« Le Roi Soleil »|« Grease »|« Cats »|C'est une pièce de Molière. Avec de la musique, d'ailleurs, à sa création.
+paris|Lequel n'est pas un monument parisien ?|Le pont du Gard|Le Panthéon|L'Arc de triomphe|La Conciergerie
+usa|Laquelle n'est pas une ville américaine ?|Toronto|Boston|Denver|Seattle|Elle est au Canada. Et ce n'est même pas la capitale.
+nippon|Laquelle n'est pas une ville japonaise ?|Shanghai|Kyoto|Osaka|Hiroshima|Elle est en Chine.
+vacan|Lequel n'est pas un parc d'attractions ?|Rungis|Walibi|Nigloland|Europa-Park|C'est un immense marché pour les restaurants. Il y a du monde aussi, mais à 3 heures du matin.
+bebe|Lequel n'est pas un meuble ou un objet de bébé ?|Le tabouret de bar|Le berceau|La chaise haute|La table à langer
+nom|Lequel n'est pas un vrai nom de famille devenu un mot courant ?|Parapluie|Poubelle|Silhouette|Sandwich|Silhouette était ministre des Finances, et Sandwich un comte anglais.
+danse|Laquelle ne se danse pas ?|La paella|La salsa|La bachata|La rumba|Elle se mange, avec du riz et du safran.
+maths|Lequel n'est pas un nombre premier ?|9|7|11|13|C'est 3 fois 3.
+rap|Lequel n'est pas un rappeur ?|Vianney|Ninho|Damso|Niska
+relig|Laquelle n'est pas une fête religieuse ?|La fête du Travail|Pâques|L'Aïd|Hanoucca
+mode|Lequel ne se met pas aux pieds ?|Le béret|Le mocassin|L'espadrille|La ballerine
+philo|Laquelle n'est pas une phobie ?|La philatélie|L'arachnophobie|La claustrophobie|L'agoraphobie|C'est collectionner les timbres. Sans danger, en principe.
+treal|Laquelle n'est pas une émission de cuisine ?|« Pékin Express »|« Top Chef »|« MasterChef »|« Le Meilleur Pâtissier »
+snack|Lequel n'est pas une barre chocolatée ?|Le Curly|Le Mars|Le Lion|Le Twix|Il est au goût de cacahuète.
+noelt|Lequel n'est pas un dessert de Noël ?|La paella|La bûche|Le panettone|Le pain d'épices
+college|Lequel n'est pas un état de la matière ?|Mou|Liquide|Solide|Gazeux
+jo|Lequel n'est pas un sport olympique d'hiver ?|Le badminton|Le curling|Le biathlon|Le patinage artistique|Il se joue l'été, et c'est même le sport de raquette le plus rapide.
+rugby|Laquelle n'est pas une équipe du Top 14 ?|Les Girondins|Le Stade toulousain|Le Racing 92|Le Stade rochelais|Ils jouent au foot.
+bolide|Lequel n'est pas un circuit de Formule 1 ?|Rungis|Monza|Silverstone|Suzuka
+trone|Laquelle n'est pas une famille de « Game of Thrones » ?|Les Capulet|Les Lannister|Les Stark|Les Targaryen|C'est la famille de Juliette.
+mechant|Lequel est gentil ?|Samsagace|Sauron|Saroumane|Le roi-sorcier
+quot|Lequel ne va pas dans la salle de bains ?|Le grille-pain|Le rasoir|Le peigne|Le gant de toilette|Et surtout pas à côté de la baignoire.
+swars|Lequel n'est pas une planète de « Star Wars » ?|Pandora|Tatooine|Hoth|Naboo|C'est la lune d'« Avatar ».
+heros|Lequel n'est pas un Avenger ?|Batman|Thor|Hulk|Hawkeye|Il est chez DC, la concurrence.
+foot|Lequel n'a jamais joué au PSG ?|Zinédine Zidane|Neymar|Ronaldinho|David Beckham
+celeb|Qui n'est pas un ou une Kardashian ?|Gigi|Kim|Khloé|Kourtney|C'est Gigi Hadid, mannequin.
+polar|Lequel n'est pas un détective ?|Moriarty|Hercule Poirot|Columbo|Sherlock Holmes|C'est l'ennemi de Holmes, professeur de maths le jour.
+voyage|Laquelle n'est pas une ville d'Italie ?|Séville|Milan|Naples|Turin
+amour|Lequel n'est pas un couple célèbre ?|Laurel et Hardy|Roméo et Juliette|Tristan et Iseut|Bonnie et Clyde|Un duo, oui. Un couple, non.
+tele|Laquelle n'est pas une chaîne de télé ?|RTL2|Arte|W9|M6|C'est une radio.
+myst|Lequel ne porte pas malheur, d'après la superstition ?|Le trèfle à quatre feuilles|Le chat noir|Le miroir cassé|Le vendredi 13
+geo|Quel pays n'est pas en Amérique du Sud ?|Le Costa Rica|Le Pérou|Le Chili|L'Uruguay|Il est en Amérique centrale. Et il n'a plus d'armée depuis 1948.
+geo|Quel fleuve ne coule pas en Europe ?|L'Orénoque|Le Danube|Le Rhin|La Tamise|Il coule au Venezuela.
+hist|Qui n'a pas été empereur ?|Louis XIV|Napoléon Ier|Charlemagne|Auguste|Roi seulement, si l'on ose dire.
+sci|Quel appareil ne sert pas à mesurer ?|Le périscope|Le thermomètre|Le baromètre|L'altimètre|Il sert à voir sans être vu.
+nat|Quel animal n'a pas de coquille ni de carapace ?|La limace|L'escargot|La tortue|L'huître|Un escargot qui a raté son achat immobilier.
+nat|Quel animal n'hiberne pas ?|Le renard|La marmotte|Le hérisson|Le loir|Lui, en hiver, il cherche à manger.
+cine|Quel film n'est pas avec Tom Cruise ?|« Armageddon »|« Top Gun »|« Mission impossible »|« Minority Report »|C'est Bruce Willis qui va sur l'astéroïde.
+cine|Quel film n'est pas avec Omar Sy ?|« Le Petit Nicolas »|« Intouchables »|« Samba »|« Chocolat »|Il ne pouvait pas être partout. Presque.
+serie|Quelle série ne se passe pas dans un bureau ?|« Lost »|« The Office »|« Caméra Café »|« Mad Men »|Une île déserte. Certains préfèrent.
+zik|Quelle chanson n'est pas d'ABBA ?|« Hot Stuff »|« Waterloo »|« Mamma Mia »|« Fernando »|Elle est de Donna Summer.
+zik|Qui n'est pas chanteur de rock ?|Luciano Pavarotti|Mick Jagger|Freddie Mercury|Bruce Springsteen|Il a quand même chanté avec Bono, Sting et les Spice Girls.
+sport|Quel sport ne se pratique pas dans l'eau ?|Le curling|Le water-polo|La plongée|La natation artistique|Il se pratique sur de l'eau, mais gelée.
+food|Lequel n'est pas un plat végétarien ?|Le cassoulet|La ratatouille|Le gratin de courgettes|La soupe au pistou|Canard, saucisse, porc : il a tout pris.
+disney|Lequel n'est pas un animal ?|Lumière|Baloo|Dumbo|Simba|C'est un chandelier. Très bien élevé.
+marque|Quelle marque n'est pas japonaise ?|Samsung|Toyota|Sony|Nintendo|Elle est coréenne.
+lang|Lequel n'est pas un signe de ponctuation ?|L'accent aigu|La virgule|Le point-virgule|Les deux-points|Le point-virgule, lui, est en danger ; protégeons-le.
+jv|Quel jeu n'est pas de Nintendo ?|« Crash Bandicoot »|« Zelda »|« Animal Crossing »|« Metroid »|Il était même la mascotte de la PlayStation, en face.
+polar|Quel objet n'est pas une arme du Cluedo ?|La tronçonneuse|Le chandelier|La clé anglaise|La corde|Le chandelier suffisait.
+mer|Lequel ne vit pas dans la mer ?|Le têtard|L'oursin|La méduse|L'hippocampe|Il grandit dans l'eau douce, puis il devient grenouille.
 `;

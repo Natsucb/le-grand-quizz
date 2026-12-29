@@ -152,4 +152,70 @@ monde|CARNAVAL|Une fête
 sci|MICROSCOPE|Un instrument
 sci|TÉLESCOPE|Un instrument
 sci|MOLÉCULE|En chimie
+nat|ÉLÉPHANT|Un animal
+nat|PINGOUIN|Un animal
+nat|ESCARGOT|Un animal
+nat|MÉSANGE|Un oiseau
+nat|TOURNESOL|Une fleur
+nat|CHÂTAIGNE|Un fruit
+food|TIRAMISU|Un dessert
+food|MAYONNAISE|Une sauce
+food|SAUCISSON|Ça se mange
+food|NOUGATINE|Une gourmandise
+food|CAFETIÈRE|Un objet de la cuisine
+geo|DANEMARK|Un pays
+geo|INDONÉSIE|Un pays
+geo|FINLANDE|Un pays
+geo|MADRID|Une ville
+geo|BUDAPEST|Une ville
+region|MONTPELLIER|Une ville
+region|LIMOGES|Une ville
+sport|MARATHON|Une course
+sport|PLONGEON|Un sport
+sport|TROPHÉE|Un mot du sport
+sport|VESTIAIRE|Un mot du sport
+zik|CLARINETTE|Un instrument
+zik|CONTREBASSE|Un instrument
+zik|ORCHESTRE|Un mot de la musique
+zik|REFRAIN|Un mot de la musique
+quot|COUVERTURE|Un objet
+quot|ESCABEAU|Un objet
+quot|SERPILLIÈRE|Un objet
+corps|OMOPLATE|Un os
+corps|SOURCIL|Une partie du visage
+hist|GUILLOTINE|Un mot d'histoire
+hist|MOLIÈRE|Un auteur
+espace|GALAXIE|Un mot de l'espace
+espace|SATELLITE|Un mot de l'espace
+disney|POCAHONTAS|Une héroïne Disney
+myth|ACHILLE|Un héros grec
+myth|MÉDUSE|Un monstre grec
+meteo|TONNERRE|La météo
+meteo|BROUILLARD|La météo
+meteo|GIBOULÉE|La météo
+jardin|SÉCATEUR|Un outil
+jardin|CITRONNIER|Un arbre
+pain|REBLOCHON|Un fromage
+pain|BRIOCHE|Ça s'achète à la boulangerie
+cheva|ARBALÈTE|Une arme
+cheva|CATAPULTE|Une arme
+pirate|BOUSSOLE|Un objet
+pirate|NAUFRAGE|Une mésaventure
+scene|SOUFFLEUR|Un métier du théâtre
+scene|COULISSES|Un lieu du théâtre
+usa|WASHINGTON|Une ville
+usa|FLORIDE|Un État américain
+nippon|SAMOURAÏ|Un guerrier
+nippon|ORIGAMI|Un art du papier
+vacan|PARASOL|Un objet
+vacan|CAMPING|Des vacances
+bebe|POUSSETTE|Pour les bébés
+bebe|BERCEUSE|Pour les bébés
+danse|ENTRECHAT|Un pas de danse
+danse|CLAQUETTES|Une danse
+monta|TÉLÉSIÈGE|À la montagne
+monta|AVALANCHE|À la montagne
+velo|GUIDON|Une pièce de vélo
+tennis|RAQUETTE|Un objet
+peur|CAUCHEMAR|Ça fait peur
 `;

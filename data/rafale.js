@@ -1806,4 +1806,126 @@ Il répare les dents ?|Le dentiste
 Pays du saké ?|Le Japon
 Pays de la tequila ?|Le Mexique
 Pays du whiskey Jameson ?|L'Irlande
+Le petit de la jument ?|Le poulain
+Où dort l'abeille ?|Dans la ruche
+Le plus gros félin ?|Le tigre
+L'arbre des dattes ?|Le palmier (ou le dattier)
+Le fruit du pommier ?|La pomme
+Le fruit du figuier ?|La figue
+Le pays de Mozart ?|L'Autriche
+Le vent froid de la vallée du Rhône ?|Le mistral
+100 − 37 ?|63
+50 % de 80 ?|40
+10 % de 250 ?|25
+Combien de mois ont 28 jours au moins ?|Douze
+Le premier mois de l'année ?|Janvier
+Le septième jour de la semaine, en France ?|Dimanche
+Celui qui juge un match ?|L'arbitre
+Celle qui vend des fleurs ?|La fleuriste
+La machine qu'on remplit d'assiettes sales ?|Le lave-vaisselle
+L'outil pour planter un clou ?|Le marteau
+L'outil pour couper une planche ?|La scie
+Le vêtement du judoka ?|Le kimono (ou judogi)
+Le sport de Roger Federer ?|Le tennis
+L'auteur des « Misérables » ?|Victor Hugo
+L'auteur de « Tartuffe » ?|Molière
+Le détective à la moustache d'Agatha Christie ?|Hercule Poirot
+La rivale de Coca-Cola ?|Pepsi
+L'ennemi de Batman qui rit tout le temps ?|Le Joker
+Le vrai nom de Spider-Man ?|Peter Parker
+Le gaz des ballons qui s'envolent ?|L'hélium
+L'os du crâne qui bouge quand on parle ?|La mâchoire (ou la mandibule)
+Le muscle qui bat ?|Le cœur
+L'organe pour entendre ?|L'oreille
+Le docteur des dents ?|Le dentiste
+Le docteur des enfants ?|Le pédiatre
+Le docteur de la peau ?|Le dermatologue
+Le dessert italien au café ?|Le tiramisu
+La boisson faite avec du raisin ?|Le vin (ou le jus de raisin)
+L'alcool des pirates ?|Le rhum
+La viande du magret ?|Le canard
+Le pain long français ?|La baguette
+Le plat breton rond et plat ?|La crêpe (ou la galette)
+La devise de la France, premier mot ?|Liberté
+L'hymne français ?|La Marseillaise
+La femme de Louis XVI ?|Marie-Antoinette
+La femme de Napoléon, la première ?|Joséphine
+Le pays des pharaons ?|L'Égypte
+Le musée de la Joconde ?|Le Louvre
+Le moyen de transport de la sorcière ?|Le balai
+Le moyen de transport du Père Noël ?|Le traîneau
+Le bateau de Venise ?|La gondole
+La chanteuse de « Hello », version 2015 ?|Adele
+Le chanteur de « Thriller » ?|Michael Jackson
+Le groupe de Freddie Mercury ?|Queen
+Le héros vert de « Zelda » ?|Link
+Le hérisson bleu ?|Sonic
+Le mangeur de fantômes ?|Pac-Man
+Le Pokémon jaune ?|Pikachu
+Le ninja blond ?|Naruto
+Le lion du « Roi lion », le fils ?|Simba
+Le bonhomme de neige d'Elsa ?|Olaf
+Ce que mange Blanche-Neige ?|Une pomme empoisonnée
+Le pays du ramen ?|Le Japon
+Le pays du reggae ?|La Jamaïque
+Le pays de la vodka et des poupées qui s'emboîtent ?|La Russie
+Le pays du cricket et du curry, un milliard et demi d'habitants ?|L'Inde
+La ville des bergamotes ?|Nancy
+La ville du beffroi et de la Braderie ?|Lille
+La ville du jet d'eau géant, en Suisse ?|Genève
+Le quartier des affaires près de Paris ?|La Défense
+La colline du Sacré-Cœur ?|Montmartre
+L'avenue du défilé du 14 Juillet ?|Les Champs-Élysées
+Le parfum du sirop de l'orgeat ?|L'amande
+Le fromage à trous de Tom et Jerry ?|L'emmental (ou le gruyère)
+La saucisse piquante du couscous ?|La merguez
+La pâtisserie longue au chocolat ou au café ?|L'éclair
+La pâtisserie feuilletée à la crème, glacée sur le dessus ?|Le mille-feuille
+Le bonbon noir en rouleau ?|La réglisse
+La boisson du goûter, chaude et marron ?|Le chocolat chaud
+Le mot pour un avion sans moteur ?|Le planeur
+Le mot pour une peur sans raison ?|La phobie
+Le mot pour cent ans ?|Un siècle
+Le mot pour dix ans ?|Une décennie
+Le mot pour mille ans ?|Un millénaire
+Le mot pour quelqu'un qui mange de tout ?|Omnivore
+Le mot pour un animal qui mange de l'herbe ?|Herbivore
+Le nom de famille d'Homer ?|Simpson
+Le nom de famille de Sherlock ?|Holmes
+Le nom de famille de Bilbon ?|Sacquet (ou Bessac)
+Le voleur gentleman ?|Arsène Lupin
+L'homme qui vit avec les singes, une liane à la main ?|Tarzan
+Le magicien du roi Arthur ?|Merlin
+Le bandit de la forêt de Sherwood ?|Robin des Bois
+Le drapeau des pirates ?|Le pavillon noir
+La petite fée de Peter Pan ?|Clochette
+Le coup le plus fort au tennis, au-dessus de la tête ?|Le smash
+Le mot du tennis pour 40-40 ?|Égalité
+Le mot du judo pour une victoire directe ?|Ippon
+Le carton pour une exclusion ?|Rouge
+La tenue du skieur contre le soleil ?|Le masque (ou les lunettes)
+La piste de ski la plus dure ?|La noire
+La piste de ski la plus facile ?|La verte
+L'abri de glace des Inuits ?|L'igloo
+Le chien de sauvetage en montagne ?|Le saint-bernard
+La danse en ligne des mariages, à la queue leu leu ?|La chenille
+La danse à trois temps ?|La valse
+La danse à l'envers sur la tête ?|Le breakdance (ou hip-hop)
+La chaussure de la danseuse classique ?|Le chausson (ou la pointe)
+La jupe de la danseuse classique ?|Le tutu
+Le tissu qui se lève au théâtre ?|Le rideau
+La personne qui a écrit la pièce ?|L'auteur (ou le dramaturge)
+Le premier mot d'un bébé, souvent ?|Papa (ou maman)
+Le lit du bébé ?|Le berceau
+La maman de la maman ?|La grand-mère
+Le frère du papa ?|L'oncle
+La fille de l'oncle ?|La cousine
+Le fils du frère ?|Le neveu
+L'outil pour couper les roses ?|Le sécateur
+L'outil pour ramasser les feuilles ?|Le râteau
+Le petit bonhomme à bonnet posé sur la pelouse ?|Le nain de jardin
+Le tas où on met les épluchures ?|Le compost
+La fleur jaune qui suit le soleil ?|Le tournesol
+La fleur des morts, à la Toussaint ?|Le chrysanthème
+La fleur dont on dit « je t'aime, un peu… » ?|La marguerite
 `;

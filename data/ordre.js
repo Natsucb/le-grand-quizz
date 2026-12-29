@@ -160,4 +160,47 @@ bolide|Champions, du plus ancien au plus récent|Juan Manuel Fangio|Alain Prost|
 poke|Évolutions, de la première à la dernière|Salamèche|Reptincel|Dracaufeu|Méga-Dracaufeu|
 trone|Ceux qui ont eu l'Anneau, dans l'ordre|Sauron|Isildur|Gollum|Bilbon|
 mechant|Films, du plus ancien au plus récent|« Psychose »|« Les Dents de la mer »|« Scream »|« Joker »|1960, 1975, 1996 et 2019.
+peur|Du plus ancien au plus récent|« Nosferatu »|« L'Exorciste »|« Le Silence des agneaux »|« Get Out »|1922, 1973, 1991 et 2017. Le premier est muet, et il fait encore peur.
+tennis|Dans l'ordre de l'année|Open d'Australie|Roland-Garros|Wimbledon|US Open|Janvier, fin mai, fin juin et fin août.
+velo|Du plus ancien au plus récent vainqueur du Tour|Jacques Anquetil|Eddy Merckx|Miguel Indurain|Tadej Pogacar|Leurs premières victoires : 1957, 1969, 1991 et 2020.
+combat|De la catégorie la plus légère à la plus lourde|Mouche|Coq|Plume|Lourd|Autour de 50, 53 et 57 kilos. Après, on passe à des noms beaucoup moins vexants.
+monta|De la plus basse à la plus haute|La butte Montmartre|Le puy de Dôme|Le mont Blanc|L'Everest|130, 1 465, 4 807 et 8 849 mètres. L'Everest s'est fait mesurer pour la première fois sans que personne n'y monte.
+meteo|Du vent le plus faible au plus fort|Une brise|Un vent fort|Une tempête|Un ouragan|Sur l'échelle de Beaufort, l'ouragan commence à 118 kilomètres à l'heure.
+jardin|De la plus petite à la plus grosse graine|Le pavot|Le petit pois|Le noyau d'abricot|La noix de coco|Oui, la noix de coco est une graine. Elle peut traverser un océan avant de germer.
+pain|Pour faire du pain, dans l'ordre|Pétrir|Laisser lever|Enfourner|Laisser refroidir|Et résister à la dernière étape, c'est ça le plus dur.
+antik|Du plus ancien au plus récent|Ramsès II|Périclès|Jules César|Néron|XIIIe siècle, Ve siècle et Ier siècle avant J.-C., puis Ier siècle après.
+cheva|Du plus ancien au plus récent|Le baptême de Clovis|Le sacre de Charlemagne|La première croisade|La mort de Jeanne d'Arc|Vers 500, 800, 1096 et 1431.
+pirate|Du plus ancien au plus récent voyage|Marco Polo en Chine|Christophe Colomb en Amérique|Le premier tour du monde (Magellan)|James Cook en Australie|1275, 1492, 1522 et 1770. Magellan n'a pas fini le sien : il est mort aux Philippines.
+espion|Du plus ancien au plus récent film de James Bond|« Goldfinger »|« Moonraker »|« GoldenEye »|« Skyfall »|1964, 1979, 1995 et 2012.
+scene|De la plus ancienne à la plus récente comédie musicale française|« Starmania »|« Notre-Dame de Paris »|« Le Roi Soleil »|« 1789, les amants de la Bastille »|1979 sur scène, 1998, 2005 et 2012.
+paris|Du plus ancien au plus récent|Notre-Dame|Les Invalides|La tour Eiffel|Le Centre Pompidou|Commencés ou ouverts en 1163, vers 1670, 1889 et 1977.
+usa|Du plus ancien au plus récent président|George Washington|Abraham Lincoln|John F. Kennedy|Bill Clinton|1789, 1861, 1961 et 1993.
+nippon|Du nord au sud du Japon|Sapporo|Tokyo|Hiroshima|Okinawa|Sapporo est sous la neige l'hiver, et Okinawa a des plages tropicales.
+vacan|Du plus ancien au plus récent|Les premiers congés payés|Le premier Club Med|Le Parc Astérix|Le film « Camping »|1936, 1950, 1989 et 2006.
+bebe|Dans l'ordre où un bébé apprend|Sourire|S'asseoir|Marcher|Faire des phrases|Environ 2 mois, 7 mois, 1 an et 2 à 3 ans. Et le « non » arrive très tôt.
+nom|Du prénom le plus court au plus long|Léa|Jules|Mathilde|Maximilien|Trois, cinq, huit et dix lettres.
+danse|De la plus ancienne mode à la plus récente|Le charleston|Le twist|Le disco|Le Gangnam Style|Années 1920, 1960, 1970, et 2012.
+geo|Du moins peuplé au plus peuplé|Le Luxembourg|La Belgique|L'Espagne|L'Allemagne|Moins d'un million, douze, près de cinquante et plus de quatre-vingts millions.
+geo|De la capitale la plus proche de Paris à la plus lointaine|Bruxelles|Rome|Le Caire|Tokyo|Bruxelles est à une heure vingt en train. Tokyo, on évite le train.
+hist|Du plus ancien au plus récent|La bataille d'Azincourt|La prise de la Bastille|La bataille de Verdun|La chute du mur de Berlin|1415, 1789, 1916, 1989.
+hist|Voyages dans l'espace, du premier au dernier|La chienne Laïka|Youri Gagarine|Neil Armstrong|Thomas Pesquet|1957, 1961, 1969 et 2016.
+cine|Films avec Jean Dujardin, du plus ancien au plus récent|« Brice de Nice »|« OSS 117 : Le Caire, nid d'espions »|« The Artist »|« Présidents »|2005, 2006, 2011, 2021.
+cine|Films de Christopher Nolan, du plus ancien au plus récent|« Memento »|« Inception »|« Interstellar »|« Oppenheimer »|2000, 2010, 2014, 2023.
+serie|Du plus ancien au plus récent lancement|« Columbo »|« Friends »|« Breaking Bad »|« Stranger Things »|1968 pour le tout premier « Columbo », 1994, 2008, 2016.
+zik|Du plus ancien au plus récent album|« Thriller »|« Nevermind »|« Discovery »|« 21 »|Michael Jackson 1982, Nirvana 1991, Daft Punk 2001, Adele 2011.
+zik|Tubes de Stromae, du plus ancien au plus récent|« Alors on danse »|« Papaoutai »|« Santé »|« Ma meilleure ennemie »|2009, 2013, 2021, et 2024 avec Pomme pour la série « Arcane ».
+sport|Au rugby, de ce qui rapporte le moins à ce qui rapporte le plus|La transformation|Le drop|L'essai|L'essai transformé|2, 3, 5 et 7.
+food|Du plus petit au plus grand|Le petit pois|La clémentine|Le melon|La citrouille|Le record de citrouille dépasse les mille kilos. Le petit pois n'a pas de record.
+jv|Grand Theft Auto, du plus ancien au plus récent|« Vice City »|« San Andreas »|« GTA IV »|« GTA V »|2002, 2004, 2008, 2013.
+anime|Films de Miyazaki, du plus ancien au plus récent|« Mon voisin Totoro »|« Princesse Mononoké »|« Le Voyage de Chihiro »|« Le Garçon et le Héron »|1988, 1997, 2001, 2023.
+disney|Princesses, de la plus ancienne à la plus récente|Blanche-Neige|Ariel|Mulan|Vaiana|1937, 1989, 1998, 2016.
+foot|Coupes du monde, dans l'ordre des vainqueurs|Italie|Espagne|Allemagne|France|2006, 2010, 2014, 2018.
+heros|Films, du plus ancien au plus récent|« Superman » avec Christopher Reeve|« Batman » de Tim Burton|« Spider-Man » avec Tobey Maguire|« Iron Man »|1978, 1989, 2002, 2008.
+jeux|Du plus ancien au plus récent jeu|Les échecs|Le Monopoly|Le Trivial Pursuit|Le Dobble|Plus de mille ans, 1935, vers 1980, 2009.
+tele|Présentateurs du 20 heures de TF1, du plus ancien au plus récent|Roger Gicquel|Patrick Poivre d'Arvor|Laurence Ferrari|Gilles Bouleau|Années 70, 1987, 2008, 2012.
+celeb|Du plus âgé au plus jeune|Catherine Deneuve|Jean Reno|Omar Sy|Kylian Mbappé|1943, 1948, 1978, 1998.
+web|Du plus ancien au plus récent|YouTube|WhatsApp|Snapchat|ChatGPT|2005, 2009, 2011, 2022.
+poke|Du plus petit au plus grand|Pikachu|Dracaufeu|Ronflex|Onix|40 centimètres, 1,70 m, 2,10 m et presque 9 mètres.
+maison|Pour peindre un mur, dans l'ordre|Lessiver|Reboucher les trous|Passer la sous-couche|Peindre|Dans la vraie vie, on commence par peindre. Et on le regrette.
+voyage|À l'aéroport, dans l'ordre|Enregistrer la valise|Passer la sécurité|Embarquer|Décoller|Et courir, un peu partout entre les étapes.
 `;

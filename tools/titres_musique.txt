@@ -2069,3 +2069,56 @@ fr|La lettre|Renan Luce|2961345|2000
 fr|Encore un soir|Céline Dion|130855172|2010
 2000|Kryptonite|3 Doors Down|2511224|
 fr|Sur un air latino|Lorie|2522298381|2000
+2010|Sax|Fleur East
+2010|Domino|Jessie J
+2010|Love Me Like You Do|Ellie Goulding
+2010|Ophelia|The Lumineers
+2020|Mystical Magical|Benson Boone
+2020|Wildflower|Billie Eilish
+2020|Snooze|SZA
+2000|How to Save a Life|The Fray
+2000|Unwritten|Natasha Bedingfield
+fr|Quand je marche|Ben Mazué||2020
+fr|Aspiration|Zaho de Sagazan||2020
+fr|Nous|Julien Doré||2020
+fr|Tout le monde (sauf toi)|Clara Luciani||2020
+fr|Garçon|Koxie||2000
+fr|C'est chelou|Zaho||2000
+electro|Blue Monday|New Order
+electro|Turn Down for What|DJ Snake
+electro|Losing It|FISHER
+electro|Opus|Eric Prydz
+rock|Ruby|Kaiser Chiefs
+rock|R U Mine?|Arctic Monkeys
+rock|Everlong|Foo Fighters
+rock|The Pretender|Foo Fighters
+rock|Toxicity|System Of A Down
+latino|NUEVAYoL|Bad Bunny
+rapus|FE!N|Travis Scott
+rapus|Lucid Dreams|Juice WRLD
+rapfr|Toto et Ninetta|Jul
+rapfr|Ne reviens pas|Gradur
+rapfr|Solitaire|Werenoi
+soul|Leave the Door Open|Bruno Mars
+soul|Tightrope|Janelle Monáe
+soul|I Need a Dollar|Aloe Blacc
+soul|Location|Khalid
+folk|Skinny Love|Bon Iver
+2010|Issues|Julia Michaels
+2010|Praying|Kesha
+2010|Youngblood|5 Seconds of Summer
+2010|Marvin Gaye|Charlie Puth
+2020|That's So True|Gracie Abrams
+2020|Ghost|Justin Bieber
+2020|Choosin' Texas|Ella Langley
+2020|Moonlight|Kali Uchis
+2020|It's ok I'm ok|Tate McRae
+2020|undressed|sombr
+2020|12 to 12|sombr
+2020|Opalite|Taylor Swift
+fr|Tandem|Vanessa Paradis||90
+fr|Les Nuits parisiennes|Louise Attaque||90
+fr|J'aime plus Paris|Thomas Dutronc||2000
+fr|Ça va ça va|Claudio Capéo||2010
+fr|Si on disait|M. Pokora||2020
+fr|Mosaïque solitaire|Damso||2010

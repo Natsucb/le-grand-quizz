@@ -1887,4 +1887,423 @@ mechant2|Quel acteur a reçu un Oscar après sa mort pour le rôle du Joker ?|He
 mechant3|Quel acteur joue Voldemort ?|Ralph Fiennes
 mechant3|Quel acteur autrichien joue le nazi poli d'« Inglourious Basterds » ?|Christoph Waltz
 mechant3|Comment s'appelle le chef des voleurs dans « Piège de cristal » ?|Hans Gruber|Premier grand rôle d'Alan Rickman au cinéma, le futur Rogue de « Harry Potter ».
+peur1|Quel comte de Transylvanie dort dans un cercueil ?|Dracula|Il est né dans le roman de Bram Stoker, en 1897. L'auteur n'avait jamais mis les pieds en Transylvanie.
+peur1|Quel objet rouge flotte au-dessus de la bouche d'égout dans « Ça » ?|Un ballon|Depuis le film, certains parents évitent d'en acheter des rouges pour les anniversaires.
+peur1|Quelle poupée rousse en salopette est un tueur ?|Chucky|Son nom complet, Charles Lee Ray, mélange ceux de trois criminels célèbres.
+peur2|Quel réalisateur a fait le premier grand film de zombies, « La Nuit des morts-vivants » ?|George Romero|Le mot « zombie » n'est jamais prononcé dans le film.
+peur2|Dans quel film faut-il répondre à « C'est quoi, ton film d'horreur préféré ? » au téléphone ?|Scream|Drew Barrymore était sur l'affiche. Elle meurt au bout de douze minutes.
+peur2|Quel savant a donné vie à un monstre fait de morceaux de cadavres ?|Frankenstein|Tout le monde appelle la créature comme ça, mais elle n'a pas de nom.
+peur2|Dans « Psychose », dans quelle pièce a lieu la scène la plus célèbre ?|La douche (la salle de bains)|Quarante-cinq secondes à l'écran, sept jours de tournage.
+peur2|Qui a écrit « Ça », « Shining » et « Carrie » ?|Stephen King|Il avait jeté le début de « Carrie » à la poubelle. C'est sa femme qui l'a ressorti.
+peur2|Quel animal géant terrorise les plages d'Amity ?|Un requin|La mécanique du faux requin tombait toujours en panne. Spielberg l'a donc peu montré, et c'est encore plus effrayant.
+peur3|Quel film de 1999 raconte la disparition de trois étudiants dans une forêt, caméra au poing ?|Le Projet Blair Witch|Tourné avec quelques dizaines de milliers de dollars, il en a rapporté près de 250 millions.
+peur3|Quel film japonais raconte une cassette vidéo qui tue en sept jours ?|Ring|La fille aux cheveux noirs qui sort de la télé s'appelle Sadako.
+peur3|Quel tueur se cache derrière le masque de Halloween ?|Michael Myers|Le masque, c'est un visage du capitaine Kirk de « Star Trek », peint en blanc.
+tennis1|Que dit l'arbitre de tennis quand le score est de 40 partout ?|Égalité|En anglais, on dit « deuce ». Ça vient du français « à deux ».
+tennis2|Quel objet le ramasseur tend-il au joueur entre deux points, à part la balle ?|Une serviette|Depuis le Covid, les joueurs vont souvent la chercher eux-mêmes dans une boîte.
+tennis2|Quelles deux sœurs américaines ont dominé le tennis des années 2000 ?|Venus et Serena Williams|Leur père avait écrit leur programme d'entraînement avant même leur naissance.
+tennis2|Comment s'appelle le jeu qu'on joue à six jeux partout ?|Le tie-break (ou jeu décisif)|Inventé par un Américain qui trouvait les matchs trop longs pour la télévision.
+tennis2|Quel Serbe détient le record de titres du Grand Chelem chez les hommes ?|Novak Djokovic|Il mange un brin d'herbe du court quand il gagne Wimbledon.
+tennis3|Quel tournoi du Grand Chelem se joue à New York, fin août ?|L'US Open|On y joue la nuit, sous les projecteurs, et le public est nettement moins sage qu'à Londres.
+tennis3|Quel Américain gagnait dans les années 80 en hurlant sur les arbitres ?|John McEnroe|Son « You cannot be serious ! » est devenu le titre de son livre.
+velo1|En quelle saison se court le Tour de France ?|L'été|En juillet, trois semaines, et plus de 3 000 kilomètres.
+velo1|Comment appelle-t-on le gros groupe de coureurs qui roulent ensemble ?|Le peloton|Dedans, à l'abri du vent, on fait beaucoup moins d'efforts.
+velo1|Quelle partie du corps le cycliste protège-t-il avec un casque ?|La tête|Il n'est obligatoire chez les pros que depuis 2003.
+velo2|Quel coureur américain a perdu ses sept Tours de France pour dopage ?|Lance Armstrong|Il a tout avoué à la télé, devant Oprah Winfrey.
+velo2|Quelle distribution de cadeaux passe avant les coureurs du Tour ?|La caravane|Elle dure une demi-heure et lance des millions d'objets. On a vu des gens se battre pour un bob.
+velo2|Quel Breton surnommé « le Blaireau » a gagné cinq Tours ?|Bernard Hinault|Il est le dernier Français à avoir gagné, en 1985.
+velo2|Dans quelle épreuve chaque coureur part-il tout seul, avec un casque pointu ?|Le chrono (ou contre-la-montre)
+velo2|Que boivent traditionnellement les vainqueurs du Tour pendant la dernière étape, sur leur vélo ?|Du champagne|Une coupe pour la photo, puis on la rend à la voiture. Il reste les Champs-Élysées à faire.
+velo2|Combien de « grands Tours » y a-t-il chaque année, en cyclisme ?|Trois|Italie, France, Espagne.
+velo3|Quel Français, éternel deuxième, n'a jamais porté le maillot jaune ?|Raymond Poulidor|Il a pourtant fini huit fois sur le podium. Son petit-fils, Mathieu van der Poel, l'a porté, lui.
+velo3|Quelle Française a gagné le Tour de France Femmes 2025 ?|Pauline Ferrand-Prévot|Un an après avoir été championne olympique de VTT à Paris.
+velo3|Quel accessoire du vélo Shimano et Campagnolo fabriquent-ils pour changer de vitesse ?|Le dérailleur|Il a été interdit sur le Tour jusqu'en 1937 : les organisateurs trouvaient ça trop facile.
+combat1|Dans quel sport les combattants très lourds se poussent-ils hors d'un cercle ?|Le sumo|Certains mangent 7 000 calories par jour, et font la sieste juste après pour grossir.
+combat1|Comment s'appelle le carré entouré de cordes où l'on boxe ?|Le ring|« Ring » veut dire « anneau ». Au départ, c'était un cercle tracé dans l'herbe.
+combat2|Comment s'appelle la victoire immédiate au judo ?|Un ippon|Le mot est passé dans la langue courante, surtout chez les commentateurs de foot.
+combat2|Dans quel sport de combat se bat-on sur un tatami en attrapant la veste de l'autre ?|Le judo|La France est le deuxième pays du monde en médailles, juste derrière celui qui l'a inventé.
+combat2|Quelle arme utilise-t-on au kendo ?|Un sabre en bambou|Il fait beaucoup de bruit, mais il casse avant les os.
+combat2|Quel boxeur se vantait d'être « le plus grand » et a refusé de partir au Vietnam ?|Mohamed Ali|On lui a retiré son titre et son droit de boxer pendant plus de trois ans.
+combat2|Dans quel sport français utilise-t-on les pieds et les poings, avec des chaussures ?|La savate (ou boxe française)|Elle est née dans les rues de Paris et sur les bateaux de Marseille.
+combat3|Quel Camerounais de France est devenu champion des lourds de l'UFC en 2021 ?|Francis Ngannou|Il avait dormi dans un parking à Paris avant de trouver une salle.
+combat3|Dans quel pays Mohamed Ali a-t-il battu George Foreman en 1974 ?|Le Zaïre (la RD Congo aujourd'hui)|Il s'est laissé frapper dans les cordes pendant sept rounds, le temps que l'autre se fatigue.
+combat3|Quel art martial israélien est enseigné à l'armée et à la police ?|Le krav maga|Aucune règle, aucun point : le but est de s'en sortir vivant et de partir en courant.
+monta1|Sur quoi s'assoit-on pour monter en haut des pistes ?|Un télésiège|Le tire-fesses, c'est le téléski, et le nom dit tout.
+monta1|Quelle plante velue et blanche est le symbole des montagnes ?|L'edelweiss|Le nom vient de l'allemand : « noble » et « blanc ».
+monta1|Quel plat savoyard se mange avec des pommes de terre et du reblochon ?|La tartiflette|Elle a été inventée dans les années 80 pour vendre plus de reblochon. Et ça a très bien marché.
+monta1|Comment appelle-t-on une énorme coulée de neige qui dévale la montagne ?|Une avalanche|Elle peut dépasser les 200 kilomètres à l'heure.
+monta2|Quels guides de l'Himalaya portent souvent les charges des alpinistes ?|Les sherpas|C'est le nom d'un peuple, pas d'un métier.
+monta1|Que porte-t-on sur les yeux pour skier ?|Un masque (ou des lunettes)|D'où le bronzage de raton laveur au retour des vacances.
+monta2|Quel sport de neige se pratique les deux pieds sur une seule planche ?|Le snowboard|Son ancêtre s'appelait le « snurfer », un mélange de « snow » et « surf ».
+monta2|Qui a gravi l'Everest le premier avec le sherpa Tensing Norgay, en 1953 ?|Edmund Hillary|Il était apiculteur en Nouvelle-Zélande.
+monta2|Quel sommet suisse est dessiné sur les photos de Zermatt et ressemble à une pyramide ?|Le Cervin|Les Suisses allemands l'appellent Matterhorn, et les Italiens Cervino.
+monta3|Quel sommet a été le premier « 8 000 » gravi, en 1950, par une équipe française ?|L'Annapurna|Maurice Herzog y a perdu ses gants, puis ses doigts.
+monta3|Quel massif italien est connu pour ses falaises qui deviennent roses le soir ?|Les Dolomites|Des soldats y ont creusé des tunnels pendant la Première Guerre mondiale. On les visite encore.
+monta3|Quel nom porte l'abri de montagne où dorment les alpinistes ?|Un refuge|On y dîne à 18 h 30 et on se lève à 2 heures du matin. Les grasses matinées, c'est en bas.
+meteo1|Que tombe-t-il du ciel sous forme de petites boules de glace dures ?|La grêle|Le plus gros grêlon pesé aux États-Unis faisait presque un kilo.
+meteo1|Quel objet montre d'où vient le vent, souvent en forme de coq, sur les clochers ?|Une girouette|Et on le dit aussi de quelqu'un qui change d'avis tout le temps.
+meteo2|Quel nom porte un nuage posé par terre ?|Le brouillard|Si on voit à plus d'un kilomètre, ce n'est que de la brume.
+meteo2|Quel phénomène colore le ciel en vert dans le Grand Nord ?|Une aurore boréale|Ce sont des particules du Soleil qui frappent l'air. Au pôle Sud, on dit « aurore australe ».
+meteo2|Quel phénomène du Pacifique porte le nom de l'enfant Jésus en espagnol ?|El Niño|Des pêcheurs du Pérou l'appelaient comme ça parce qu'il arrivait vers Noël.
+meteo2|Quel gaz, qu'on recrache en respirant, réchauffe la planète ?|Le CO2 (dioxyde de carbone)|Les vaches, elles, font surtout du méthane. Et ça sort par-devant, en rotant.
+meteo2|Quel mot désigne une longue période sans pluie ?|La sécheresse|Dans le désert d'Atacama, au Chili, certaines stations n'ont pas vu une goutte pendant des années.
+meteo3|Quel vent chaud apporte parfois du sable du Sahara jusqu'en France ?|Le sirocco|Après son passage, les voitures sont couvertes de poussière orange.
+meteo3|Quel amiral anglais a donné son nom à l'échelle qui classe le vent de 0 à 12 ?|Beaufort|À 0, la fumée monte tout droit. À 12, c'est l'ouragan.
+meteo3|Comment appelle-t-on la glace très fine et transparente qui se forme sur la route ?|Le verglas|Les Québécois disent « glace noire ».
+jardin1|Avec quoi arrose-t-on les plantes à la main ?|Un arrosoir
+jardin2|Quel petit bonhomme à bonnet rouge, en plâtre, se fait parfois kidnapper sur la pelouse ?|Le nain de jardin|Dans les années 90, un « front de libération » les ramenait en forêt.
+jardin1|Quelle machine passe-t-on sur la pelouse le dimanche, à la grande joie des voisins ?|La tondeuse|Et le dimanche, il y a souvent des horaires à respecter.
+jardin2|Avec quoi pique-t-on la terre pour la retourner avant de semer ?|Une bêche (ou une fourche-bêche)|Beaucoup de jardiniers ne le font plus : ça dérange les vers de terre.
+jardin2|Quelle fleur offre-t-on le 1er mai ?|Le muguet|Il porte bonheur, mais tout est toxique dedans, même l'eau du vase.
+jardin2|Quel outil à dents sert à ramasser les feuilles mortes ?|Le râteau|C'est aussi ce qu'on se prend quand on se fait refuser un rendez-vous.
+jardin2|Quel ver est le meilleur ami du jardinier ?|Le ver de terre (ou lombric)|Coupé en deux, il ne fait pas deux vers. Au mieux, la moitié avec la tête s'en sort.
+jardin2|Dans quel pays cultive-t-on des champs entiers de tulipes ?|Les Pays-Bas|Au XVIIe siècle, un seul bulbe a pu valoir le prix d'une maison.
+jardin3|Quel jardinier a dessiné les jardins de Versailles pour Louis XIV ?|André Le Nôtre|Le roi l'aimait tellement qu'il a écrit lui-même un guide pour bien visiter ses jardins.
+jardin3|Quelle ville a donné son nom à la bouillie bleue qui soigne la vigne ?|Bordeaux|Au départ, on en mettait au bord des chemins pour dégoûter les voleurs de raisin.
+pain1|Quel fromage normand rond se vend dans une boîte en bois ?|Le camembert|La boîte date de 1890. Avant, il voyageait sur de la paille et arrivait en piteux état.
+pain1|Comment appelle-t-on le bout de la baguette qu'on mange sur le chemin du retour ?|Le quignon (ou le croûton)|Suivant la région, c'est le crouton, le quignon, le cul ou l'entame. Et ça peut finir en dispute.
+pain1|Quel animal vit dans les trous du fromage, dans les dessins animés ?|La souris|En vrai, elle préfère nettement les céréales et le sucre.
+pain1|Quelle viennoiserie a deux noms et déclenche une guerre dans le Sud-Ouest ?|Le pain au chocolat (ou la chocolatine)|Des députés ont même voulu défendre « chocolatine » à l'Assemblée.
+pain2|Avec quel fromage fait-on l'aligot ?|La tomme fraîche|Il doit filer. S'il ne file pas, c'est de la purée.
+pain2|Quel fromage hollandais rond a une peau de cire rouge ?|L'édam|Il se gardait si bien que les marins l'emportaient pour des mois en mer.
+pain2|Quel boulanger parisien est devenu célèbre avec sa grosse miche au levain ?|Poilâne
+pain2|Quel fromage du Haut-Doubs fait-on fondre au four dans sa boîte en épicéa ?|Le mont-d'or|Il ne se fabrique que du 15 août au 15 mars.
+pain3|Quel fromage sent si fort qu'on raconte qu'il est interdit dans les transports parisiens ?|L'époisses|Napoléon en raffolait. L'interdiction, elle, est une légende.
+pain3|Quel fromage suisse se racle en forme de petites fleurs ?|La tête-de-moine|On utilise une manivelle inventée exprès, la girolle, parce que le résultat ressemble au champignon.
+pain3|Avec quelle céréale fait-on le vrai pain noir allemand ?|Le seigle|Le pumpernickel cuit pendant au moins seize heures.
+antik1|Quel monument triangulaire servait de tombe aux pharaons ?|La pyramide|Celle de Khéops est restée le plus haut bâtiment du monde pendant plus de 3 800 ans.
+antik1|Comment appelle-t-on un mort enveloppé de bandelettes ?|Une momie|On retirait le cerveau par le nez, avec un crochet.
+antik1|Quel petit félin les Égyptiens de l'Antiquité adoraient-ils, jusqu'à en faire des momies ?|Le chat|À sa mort, on se rasait les sourcils en signe de deuil.
+antik2|Sur quelle plante écrivaient les Égyptiens ?|Le papyrus|C'est de là que vient notre mot « papier ».
+antik2|Quel esclave gladiateur a mené une révolte contre Rome ?|Spartacus|Il a tenu tête à l'armée romaine pendant deux ans.
+antik2|Dans quelle ville grecque se dresse le Parthénon ?|Athènes|Il était peint de toutes les couleurs. Le marbre tout blanc, c'est juste que la peinture est partie.
+antik3|Quel fils adoptif est devenu le premier empereur romain ?|Auguste (ou Octave)|Le mois d'août porte son nom.
+antik3|Quelle reine d'Égypte portait une haute coiffe bleue sur un buste célèbre, à Berlin ?|Néfertiti|Son nom veut dire « la belle est venue ».
+antik3|Quelle guerre la ruse du grand cheval de bois a-t-elle terminée ?|La guerre de Troie|D'après la légende, elle durait depuis dix ans, pour une histoire de femme enlevée.
+cheva1|Que porte un roi sur la tête ?|Une couronne|Les rois de France étaient sacrés à Reims, presque tous.
+cheva1|Comment s'appelle l'armure de tête du chevalier ?|Le heaume (ou casque)|Avec, on voyait à travers une fente et on n'entendait presque rien.
+cheva1|Quelle tour est la plus haute et la plus solide du château fort ?|Le donjon|C'est là qu'habitait le seigneur. Les cachots au sous-sol, c'est surtout au cinéma.
+cheva2|Quel shérif poursuit Robin des Bois ?|Le shérif de Nottingham|Chez Disney, c'est un loup, et il vole les pièces des pauvres jusque dans leur plâtre.
+cheva2|Comment appelle-t-on le fossé plein d'eau autour d'un château ?|Les douves|Elles servaient aussi d'égout. Personne n'avait envie d'y nager.
+cheva2|Quelle guerre a commencé en 1337 entre la France et l'Angleterre ?|La guerre de Cent Ans|Elle a duré 116 ans, avec de longues pauses.
+cheva2|Quel jeune homme aide le chevalier et porte ses armes ?|L'écuyer|Il espérait devenir chevalier à son tour, vers 20 ans.
+cheva2|Quelle machine de guerre lançait d'énormes pierres ?|La catapulte (ou le trébuchet)|On lançait aussi des animaux morts pour rendre les gens malades.
+cheva3|Quelle forêt bretonne est liée à Merlin ?|Brocéliande (ou Paimpont)|On y visite son tombeau : trois pierres et beaucoup de petits papiers avec des vœux.
+cheva3|Quel roi d'Angleterre surnommé « Cœur de Lion » parlait surtout français ?|Richard Ier|En dix ans de règne, il n'a passé que six mois en Angleterre.
+cheva3|Quelle cérémonie faisait d'un jeune homme un chevalier ?|L'adoubement|On lui donnait une épée, et une bonne tape sur la nuque pour qu'il s'en souvienne.
+pirate1|Que cherchent les pirates, marqué d'une croix sur la carte ?|Un trésor|Presque aucun vrai pirate n'a enterré le sien. Ils dépensaient tout au port.
+pirate1|Quel oiseau se pose sur l'épaule du pirate ?|Le perroquet
+pirate1|Que porte un pirate sur un œil ?|Un bandeau (ou un cache-œil)|Une théorie dit que c'était pour garder un œil habitué au noir, avant de descendre dans la cale.
+pirate2|Dans quelle mer se cachaient Barbe Noire et les plus célèbres pirates ?|La mer des Caraïbes
+pirate2|Quel navigateur a donné son nom à l'Amérique ?|Amerigo Vespucci|Christophe Colomb, lui, a toujours cru être arrivé en Asie.
+pirate3|Quel pirate se mettait des mèches allumées sous le chapeau pour faire peur ?|Barbe Noire|De son vrai nom Edward Teach. Il a reçu une vingtaine de coups d'épée avant de tomber.
+pirate3|Quel voyageur vénitien a raconté son séjour chez l'empereur de Chine ?|Marco Polo|Il a dicté son livre en prison, à un voisin de cellule.
+pirate3|Quel bateau pirate fantôme commande Davy Jones ?|Le Hollandais volant
+espion1|Comment 007 se présente-t-il toujours ?|« Bond, James Bond »|La toute première fois, c'était à une table de jeu, une cigarette à la bouche.
+espion2|Comment appelle-t-on un espion infiltré qui travaille pour l'ennemi ?|Une taupe (ou un agent double)
+espion2|Quel était le service secret de l'Union soviétique ?|Le KGB|Vladimir Poutine y a travaillé seize ans, dont une partie en Allemagne de l'Est.
+espion2|Quel animal a donné son nom à un petit micro caché, en espionnage ?|La mouche (ou une punaise)|Sur un mur ou sous une table, on ne la remarque pas.
+espion2|Comment appelle-t-on le fait de remplacer chaque lettre par une autre pour cacher un message ?|Un code (ou le chiffrement)|Jules César le faisait déjà : il décalait tout de trois lettres.
+espion2|Quelle encre maison disparaît, puis réapparaît quand on chauffe la feuille ?|Le jus de citron
+espion2|Quel agent américain a révélé en 2013 que la NSA écoutait tout le monde ?|Edward Snowden|Il vit en Russie depuis.
+espion2|Quel espion maladroit est joué par Rowan Atkinson, alias Mr Bean ?|Johnny English|Au départ, c'était une pub pour une carte bancaire.
+espion3|Quel mathématicien anglais a percé la machine allemande Enigma ?|Alan Turing|C'est aussi un des pères de l'ordinateur. Il est aujourd'hui sur les billets de 50 livres.
+espion3|Quel gadget Q fournit-il à Bond, au poignet, dans presque tous les films ?|Une montre|Rolex, Seiko, puis Omega. Selon les films, elle scie, elle explose ou elle attire le métal.
+espion3|Quel écrivain anglais a écrit « L'Espion qui venait du froid » ?|John le Carré|Il était vraiment espion quand il a écrit ses premiers romans.
+scene1|Quelle personne souffle leur texte aux acteurs qui l'ont oublié ?|Le souffleur|Il était caché dans un petit trou à l'avant de la scène.
+scene1|Que fait le public à la fin quand il est content ?|Il applaudit
+scene1|Quel est le nom de l'avare dans la pièce de Molière ?|Harpagon|Louis de Funès l'a joué au cinéma, en paon.
+scene2|Quelle pièce de Shakespeare finit mal pour deux jeunes amoureux de Vérone ?|Roméo et Juliette|Toute l'histoire dure à peine cinq jours.
+scene2|Quelle comédie musicale française a pour tube « Le Temps des cathédrales » ?|Notre-Dame de Paris|Bruno Pelletier, Garou, Hélène Ségara : tout le casting est devenu célèbre.
+scene2|Quel ballet de Tchaïkovski se danse souvent à Noël ?|Casse-Noisette
+scene2|Quelle troupe québécoise d'acrobates, sans aucun animal, joue sous un grand chapiteau bleu et jaune ?|Le Cirque du Soleil|Ses fondateurs étaient des artistes de rue.
+scene2|Quel monstre masqué est amoureux d'une chanteuse, sous le palais Garnier ?|Le Fantôme de l'Opéra|Il y a vraiment une réserve d'eau sous le bâtiment. Les pompiers s'y entraînent.
+scene2|Quelle récompense française porte le nom d'un auteur et récompense le théâtre ?|Un Molière
+scene3|Quel personnage au grand nez parle de son « roc », son « pic », son « cap » ?|Cyrano de Bergerac|Il a existé, et il a écrit un voyage sur la Lune.
+scene3|Quel auteur de pièces a écrit « La Cantatrice chauve », où il n'y a pas de cantatrice ?|Eugène Ionesco|Elle se joue à Paris, au théâtre de la Huchette, sans arrêt ou presque depuis 1957.
+scene3|Quelle comédie musicale tirée d'un roman de Victor Hugo fait un malheur à Londres depuis 1985 ?|Les Misérables
+paris1|Quel monument de fer devait être démonté au bout de vingt ans ?|La tour Eiffel|C'est la radio qui l'a sauvée : elle faisait une antenne formidable.
+paris1|Quel fleuve traverse la capitale ?|La Seine|On a recommencé à s'y baigner l'été 2025, après un siècle d'interdiction.
+paris2|Quel cabaret de Pigalle a perdu ses ailes une nuit d'avril 2024 ?|Le Moulin Rouge|Elles ont été refaites à temps pour les Jeux.
+paris2|Dans quel musée parisien peut-on voir la Vénus de Milo ?|Le Louvre|Il lui manque les bras. On ne les a jamais retrouvés, et personne ne sait ce qu'elle tenait.
+paris2|Quels bateaux touristiques portent un nom d'insecte ?|Les bateaux-mouches|Rien à voir avec la bestiole : on les construisait dans le quartier de la Mouche, à Lyon.
+paris2|Où sont rangés les os de six millions de Parisiens, sous la ville ?|Les catacombes|Il fait 14 degrés toute l'année. On n'en visite qu'un kilomètre et demi. Le reste est interdit, et très fréquenté.
+paris2|Dans quel jardin parisien les enfants poussent-ils des petits voiliers sur le bassin ?|Le Luxembourg|Les Parisiens disent « le Luco ». Le Sénat est juste devant.
+paris2|Quel objet apporté d'Égypte se dresse au milieu de la place de la Concorde ?|L'obélisque|Il a plus de 3 000 ans. En échange, la France a offert une horloge qui n'a jamais bien marché.
+paris3|Quel architecte a dessiné les bouches de métro vertes, façon plantes ?|Hector Guimard|Beaucoup ont été jetées à la ferraille avant qu'on se rende compte qu'elles étaient belles.
+paris3|Comment s'appelait Paris au temps des Romains ?|Lutèce|Il en reste des arènes, cachées derrière des immeubles du 5e arrondissement.
+paris3|Quel architecte a dessiné la pyramide du Louvre ?|Ieoh Ming Pei|Tout le monde l'a détestée au début.
+usa1|Quelle ville est surnommée « Big Apple », la Grosse Pomme ?|New York|Le surnom vient des courses de chevaux : la pomme, c'était le gros lot.
+usa1|Que porte un cow-boy sur la tête ?|Un chapeau (un Stetson)|John Stetson, lui, venait du New Jersey, pas du Far West.
+usa1|Quel véhicule jaune prend-on à New York en levant la main ?|Un taxi|Au cinéma, il s'arrête tout de suite. En vrai, il faut parfois lever la main vingt minutes.
+usa2|Quel jour férié américain tombe le 4 juillet ?|La fête nationale (Independence Day)
+usa2|Quelle ancienne prison se visite sur une île devant San Francisco ?|Alcatraz|Al Capone y jouait du banjo dans l'orchestre des prisonniers.
+usa3|Quel président a aboli l'esclavage aux États-Unis ?|Abraham Lincoln|Il a été assassiné dans un théâtre, cinq jours après la reddition du Sud.
+usa3|Quel État américain a été vendu par Napoléon, avec tout le centre du pays ?|La Louisiane|Quinze millions de dollars. Le territoire a doublé la taille des États-Unis.
+usa3|Quel parc national est connu pour ses geysers, dans le Wyoming ?|Yellowstone|Le premier parc national du monde, en 1872. Il est posé sur un énorme volcan.
+nippon1|Quel plat japonais est fait de riz vinaigré et de poisson cru ?|Les sushis|Au départ, le riz servait juste à conserver le poisson, et on le jetait.
+nippon1|Quel volcan enneigé est le symbole du Japon ?|Le mont Fuji
+nippon1|Quel cercle rouge voit-on sur le drapeau japonais ?|Le soleil|Le nom du pays, Nihon, veut dire « origine du soleil ».
+nippon2|Quels guerriers japonais portaient deux sabres ?|Les samouraïs|Ils ont été interdits de sabre en 1876.
+nippon2|Quel gros robot de dessin animé japonais lance ses poings ?|Goldorak|En France, il a fait exploser les audiences en 1978.
+nippon2|Quelles artistes au visage blanc jouent de la musique et servent le thé ?|Les geishas|Les toutes premières étaient des hommes.
+nippon2|Quel personnage de chat blanc sans bouche vient du Japon ?|Hello Kitty|D'après ses créateurs, ce n'est pas un chat mais une petite fille anglaise.
+nippon2|Quel est le métier de quelqu'un qui dessine des mangas ?|Mangaka
+nippon3|Quelle ville japonaise a été la capitale pendant plus de mille ans, avant Tokyo ?|Kyoto|Elle compte près de deux mille temples et sanctuaires.
+nippon3|Quel petit poème japonais tient en 17 syllabes ?|Le haïku
+nippon3|Quel poisson mortel seuls des chefs diplômés ont le droit de préparer ?|Le fugu|Son poison est mille fois plus fort que le cyanure, et il n'y a pas d'antidote.
+vacan1|Avec quoi construit-on un château sur la plage ?|Du sable|Le secret : un seau d'eau pour huit seaux de sable.
+vacan1|Où dort-on au camping ?|Dans une tente|On retrouve toujours un caillou exactement sous son dos.
+vacan1|Quel jeu de boules sort-on dès que le soleil est là ?|La pétanque|Le nom vient du provençal « pieds plantés ».
+vacan1|Que ramène-t-on pour coller sur le frigo ?|Un aimant (ou magnet)|Les gens qui en ont trop finissent par changer de frigo.
+vacan2|Quel film avec Franck Dubosc se passe aux Flots Bleus ?|Camping|Il a été tourné près de la dune du Pilat, dans un vrai camping.
+vacan2|Comment appelle-t-on les vacanciers de juillet, en guerre avec les « aoûtiens » ?|Les juilletistes
+vacan2|Quel parc à thème près de Poitiers est tourné vers l'image et le futur ?|Le Futuroscope|Il a ouvert en 1987, quand le téléphone portable n'existait presque pas.
+vacan2|Quel gâteau rond vend-on sur les plages en criant ?|Le beignet (ou le chichi)
+vacan2|Quelle autoroute relie Lyon à Marseille et bouchonne tous les étés ?|L'A7|On l'appelle l'autoroute du Soleil.
+vacan2|Quelle heure de l'après-midi est sacrée en vacances, les yeux fermés ?|La sieste
+vacan3|Quel parc de l'Oise a été dessiné autour des albums d'Uderzo et Goscinny ?|Le Parc Astérix
+vacan3|Quel chanteur a mis la nationale 7 en musique ?|Charles Trenet|De Paris à Menton. On pouvait y rester bloqué une journée entière.
+vacan3|Quel parc allemand, près de Strasbourg, est l'un des plus visités d'Europe ?|Europa-Park|Il appartient à une famille de fabricants de manèges, dont l'atelier date de 1780.
+bebe1|Que met-on aux fesses d'un bébé ?|Une couche|Il en faut autour de 5 000 avant qu'il soit propre.
+bebe1|Que boit un nouveau-né ?|Du lait
+bebe1|Quel objet tout doux l'enfant emmène-t-il partout et refuse-t-il qu'on lave ?|Un doudou|Les parents prudents en achètent deux. Ça ne marche jamais, l'enfant sait très bien lequel est le vrai.
+bebe2|Quel métier fait celle ou celui qui aide à accoucher, en dehors du médecin ?|Sage-femme|Un homme qui fait ce métier est aussi une sage-femme : « sage » parle du savoir, et « femme » de la patiente.
+bebe2|Quel examen permet de voir le bébé dans le ventre ?|L'échographie|La technique vient du sonar des sous-marins.
+bebe2|Sur quoi change-t-on un bébé, dans sa chambre ?|Une table à langer|« Langer », ça vient du temps où on l'enroulait dans des langes.
+bebe2|Comment appelle-t-on les parents de votre mari ou de votre femme ?|Les beaux-parents|« Beau » était un mot de politesse, au Moyen Âge.
+bebe2|Quel petit jeu fait rire tous les bébés, derrière les mains ?|Coucou-caché|Avant 8 mois, il croit vraiment que vous avez disparu.
+bebe3|Quelle psychanalyste parlait des enfants à la radio dans les années 70 ?|Françoise Dolto|Son fils est devenu une star de la chanson : c'est Carlos.
+bebe3|Comment appelle-t-on la partie molle du crâne d'un bébé ?|La fontanelle
+bebe3|Quelle pédagogie laisse l'enfant choisir ses activités, du nom d'une Italienne ?|Montessori|Les fondateurs de Google sont passés par là.
+nom1|Quel prénom de garçon, très porté au début des années 90, est devenu une blague ?|Kevin|Il doit beaucoup à Kevin Costner et au Kevin de « Maman, j'ai raté l'avion ».
+nom1|Quel prénom portent la femme de Shrek et beaucoup d'Écossaises ?|Fiona
+nom2|Quel chanteur belge s'appelle en vrai Paul Van Haver ?|Stromae|C'est « maestro » en verlan.
+nom2|Quelle chanteuse a gardé son prénom, Rihanna, qui n'est que son deuxième ? Quel est le premier ?|Robyn|Robyn Rihanna Fenty. D'où le nom de sa marque de maquillage.
+nom2|Quel prénom porte la reine des neiges ?|Elsa|En 2014, beaucoup de petites filles l'ont reçu à la naissance, aux États-Unis surtout.
+nom2|Quelle actrice s'appelait en vrai Norma Jeane ?|Marilyn Monroe|Monroe, c'est le nom de jeune fille de sa mère.
+nom2|Quel rappeur s'appelle Gandhi Djuna sur ses papiers ?|Gims (ou Maître Gims)
+nom2|Quel prénom biblique porte le premier homme ?|Adam|En hébreu, il a un rapport avec la terre.
+nom2|Quelle chanteuse rousse a pris pour nom de scène celui d'une actrice américaine des années 30 ?|Mylène Farmer|Elle s'appelle en vrai Mylène Gautier, et elle est née au Québec.
+nom3|Quel comique s'appelait Michel Colucci ?|Coluche
+nom3|Quel chanteur s'appelait Shahnourh Aznavourian ?|Charles Aznavour|Il a transformé son nom pour qu'on puisse le lire sur les affiches.
+nom3|Quel peintre espagnol a gardé le nom de famille de sa mère pour signer ?|Pablo Picasso|Son nom complet compte une vingtaine de mots.
+danse1|Quelle danse se danse joue contre joue, avec une rose dans les films ?|Le tango|Au début, dans les quartiers pauvres de Buenos Aires, des hommes le dansaient entre eux.
+danse1|Quelle danse d'été de 1996 se fait en tournant les bras puis les hanches ?|La Macarena|Les deux chanteurs avaient 48 ans et n'en revenaient pas.
+danse1|Que porte une danseuse classique, tout en voile ?|Un tutu
+danse2|Quelle danse à trois temps dansait-on aux bals de Vienne ?|La valse|Au début, elle a choqué : on se tenait beaucoup trop près.
+danse2|Quelle danse française avec jambes en l'air a rendu célèbre le Moulin Rouge ?|Le cancan (ou french cancan)
+danse2|Quelle danse a fait son entrée aux Jeux olympiques de Paris ?|Le breaking (ou breakdance)|Une Australienne, Raygun, a fini avec zéro point et une célébrité mondiale.
+danse2|Quel film avec Patrick Swayze a rendu célèbre un porté au-dessus de l'eau ?|Dirty Dancing|L'eau était si froide qu'on n'a pas filmé de près : ils avaient les lèvres bleues.
+danse2|Quelle danse des années 60 consiste à tourner sur place comme pour écraser une cigarette ?|Le twist
+danse2|Quel musicien coréen a fait danser le monde comme un cavalier en 2012 ?|Psy (Gangnam Style)
+danse3|Quel chorégraphe né à Marseille a fait danser « Le Boléro » sur une grande table rouge ?|Maurice Béjart|C'est aussi la danse qu'on voit à la fin du film « Les Uns et les Autres ».
+danse3|Comment appelle-t-on le plus haut titre à l'Opéra de Paris ?|Danseur étoile (ou danseuse étoile)|La nomination se fait par surprise, sur scène, à la fin d'un spectacle.
+danse3|Quelle danse guerrière font les rugbymen néo-zélandais avant un match ?|Le haka
+argent1|Où met-on ses pièces quand on est enfant ?|Dans une tirelire
+maths1|Comment appelle-t-on un polygone à trois côtés ?|Un triangle
+maths2|Comment appelle-t-on un polygone à huit côtés ?|Un octogone|Comme le panneau stop. Et comme la cage de MMA.
+maths3|Quel mathématicien italien a donné son nom à la suite 1, 1, 2, 3, 5, 8 ?|Fibonacci|Il l'a trouvée en comptant des lapins. Imaginaires, les lapins.
+droit1|Quel objet en bois le juge tape-t-il sur la table, dans les films américains ?|Un marteau|Les juges français n'en ont jamais eu.
+moto2|Quelle mobylette bleue a fait rêver les ados des années 70 ?|La Motobécane (ou Mobylette « la Bleue »)|En rentrant, on sentait l'essence, et on en était assez fier.
+rap1|Quel rappeur a allumé le chaudron olympique au Vieux-Port de Marseille en 2024 ?|Jul|Devant 150 000 personnes, avec son signe de la main.
+rap2|Quel groupe a chanté « Je danse le Mia » ?|IAM
+rap3|Quel rappeur s'appelle Élie Yaffa ?|Booba
+relig2|Comment appelle-t-on le chef des moines d'une abbaye ?|L'abbé
+relig3|Quel mont Moïse gravit-il pour recevoir les Dix Commandements ?|Le mont Sinaï
+pol2|Quelle couleur d'écharpe porte le maire ?|Bleu, blanc, rouge|Le bleu se met près du cou. Ça tombe toujours du mauvais côté au moins une fois.
+pol2|Quel président mangeait des pommes dans les Guignols ?|Jacques Chirac
+mode1|Que met-on autour du cou quand il fait froid ?|Une écharpe
+mode2|Quelle créatrice française est liée au numéro 5 ?|Coco Chanel|C'était le cinquième échantillon qu'on lui a fait sentir.
+mode2|Quel vêtement en toile bleue portaient les chercheurs d'or ?|Le jean
+mode3|Quelle fibre produit une chenille ?|La soie|Un seul cocon donne un fil de près d'un kilomètre.
+boire2|Quel apéro jaune de Marseille se boit avec de l'eau ?|Le pastis|Il devient trouble quand on ajoute l'eau : c'est l'huile d'anis qui se réveille.
+maison1|Dans quelle pièce dort-on ?|La chambre
+maison2|Quelle pâte blanche bouche les trous dans les murs ?|L'enduit|Les étudiants utilisent du dentifrice avant l'état des lieux.
+maison3|Quelle marque française a inventé la cocotte-minute en 1953 ?|SEB
+etr2|Que veut dire « ciao » en italien ?|Salut (bonjour et au revoir)|À l'origine, à Venise, ça voulait dire « votre esclave ».
+boulot3|Quel métier fait un apiculteur ?|Il élève des abeilles
+philo2|Comment appelle-t-on quelqu'un qui n'arrive pas à dormir ?|Un insomniaque
+mer2|Quel navigateur commandait le bateau « La Calypso » ?|Le commandant Cousteau
+web1|Comment appelle-t-on un petit visage jaune dans un message ?|Un emoji (ou un smiley)
+web2|Comment appelle-t-on un message non désiré qui remplit la boîte mail ?|Un spam (ou un pourriel)|Le nom vient d'une marque de jambon en boîte, et d'un sketch des Monty Python.
+web2|Quelle encyclopédie en ligne peut être modifiée par tout le monde ?|Wikipédia
+argent1|Comment appelle-t-on le petit papier qu'on reçoit après avoir payé ?|Le ticket de caisse
+argent3|Quel milliardaire français dirige LVMH ?|Bernard Arnault|Le groupe possède Louis Vuitton, Dior, Sephora et des dizaines d'autres marques.
+maths1|Combien de côtés a un carré ?|Quatre
+maths3|Quelle machine à calculer Blaise Pascal a-t-il inventée à 19 ans ?|La pascaline|C'était pour aider son père, qui passait ses nuits à calculer des impôts.
+droit2|Quel mot désigne quelqu'un qui commet le même délit une deuxième fois ?|Un récidiviste
+droit2|Qui défend, au tribunal, quelqu'un qui n'a pas choisi son défenseur ?|Un avocat commis d'office
+moto3|Quelle course part de France vers l'Afrique à l'origine et se court maintenant en Arabie saoudite ?|Le Dakar
+rap2|Quel rappeur belge a sorti « Macarena », rien à voir avec la danse ?|Damso
+rap2|Quelle chanteuse a cartonné en 2018 avec « Djadja » ?|Aya Nakamura
+relig2|Quel saint coupe son manteau en deux pour un pauvre ?|Saint Martin|Il était soldat romain. L'autre moitié du manteau appartenait à l'armée : il n'avait pas le droit de la donner.
+relig2|Quel fruit Ève aurait-elle croqué, d'après les tableaux ?|La pomme|La Bible parle seulement d'un « fruit ». La pomme vient sans doute d'un jeu de mots en latin.
+pol2|Quel président français a été réélu en 2002 avec plus de 82 % des voix ?|Jacques Chirac|Face à Jean-Marie Le Pen. Un score qu'aucun président n'avait eu avant lui.
+pol2|Quelle réunion a lieu à l'Élysée presque tous les mercredis matin ?|Le Conseil des ministres
+pol3|Quelle ministre a fait voter le droit à l'avortement en 1974-1975 ?|Simone Veil|Elle est entrée au Panthéon en 2018, avec son mari.
+mode2|De quelles chaussures en plastique à trous se moque-t-on, avant de finir par en acheter ?|Les Crocs|Au départ, elles étaient faites pour aller sur un bateau.
+mode2|Quel mannequin allemand a présenté la mode à la télé américaine, et adore Halloween ?|Heidi Klum|En 2022, elle s'est déguisée en ver de terre géant.
+mode3|Quel métier fait celui qui coud des costumes sur mesure ?|Tailleur
+boire1|Quelle boisson brune mousse et se sert à la pression ?|La bière
+boire2|Quel vin rosé ou rouge aux fruits vient d'Espagne ?|La sangria
+maison2|Quel objet rond et magique passe la serpillière tout seul ?|Le robot aspirateur|Les chats s'en servent comme taxi.
+maison2|Quel petit appareil rond, au plafond, est obligatoire dans les logements ?|Le détecteur de fumée|Depuis 2015. Et sa pile lâche toujours à 3 heures du matin.
+etr2|Que veut dire « sorry » ?|Désolé (ou pardon)
+etr3|Comment dit-on « santé » en trinquant, en italien ?|Cin cin (ou salute)
+boulot1|Qui apprend à lire aux enfants ?|Le maître ou la maîtresse (l'instituteur)
+boulot2|Quel jour les salariés en France sont-ils tous en congé grâce aux ouvriers de Chicago ?|Le 1er mai
+philo2|Quel mot désigne la peur de rater quelque chose, avec quatre lettres en anglais ?|Le FOMO|« Fear of missing out ». C'est pour ça que vous regardez votre téléphone en mangeant.
+philo2|Quel test dessine votre personnalité avec quatre lettres, comme INFJ ?|Le MBTI|Il a été inventé par une mère et sa fille, pendant la guerre. Les psychologues n'y croient pas beaucoup.
+philo3|Quel philosophe français a écrit « L'Étranger » et jouait gardien de but ?|Albert Camus|La tuberculose l'a obligé à arrêter le foot.
+mer1|De quel poisson voit-on l'aileron dépasser de l'eau dans les films qui font peur ?|Le requin|Il tue moins de dix personnes par an dans le monde. Lui, on le pêche par dizaines de millions.
+mer2|Quel animal gélatineux pique les baigneurs ?|La méduse
+mer3|Quel crustacé vit dans la coquille d'un autre ?|Le bernard-l'ermite|Quand il trouve une meilleure coquille, il déménage. Parfois, ils font la queue par taille.
+web2|Quel site de vidéos appartient à Google ?|YouTube|Au départ, c'était un site de rencontres en vidéo.
+web3|Quel mot-clic les victimes de harcèlement ont-elles partagé en 2017 ?|MeToo (ou Balance ton porc)
+treal2|Qui a présenté la « Star Academy » à sa création en 2001 ?|Nikos Aliagas
+treal2|Dans quelle émission des célibataires se rencontrent-ils dans le noir ?|L'amour est aveugle
+snack1|Quelle sauce jaune va avec le hot-dog ?|La moutarde
+snack2|Quel biscuit rectangulaire a 52 dents tout autour ?|Le petit-beurre|Les quatre coins pour les saisons, les dents pour les semaines. C'est ce que racontait son inventeur.
+snack3|Quelle chaîne de burgers, née en Belgique, a failli disparaître de France quand Burger King l'a rachetée ?|Quick|Elle a survécu, et elle rouvre même des restaurants.
+toutou1|Que cache un chien dans le jardin ?|Un os
+toutou2|Quelle chienne a été le premier animal à faire le tour de la Terre ?|Laïka|C'était une chienne errante de Moscou. Elle n'est pas revenue.
+toutou3|Quelle race de lévrier court le plus vite ?|Le greyhound|Presque 70 kilomètres à l'heure. Le reste du temps, il dort sur le canapé.
+dino1|Que pondaient les dinosaures ?|Des œufs|Les plus gros faisaient à peu près la taille d'un ballon de foot.
+dino2|Quel petit dinosaure rapide a une griffe en forme de faucille ?|Le vélociraptor|En vrai, il avait la taille d'une dinde. Avec des plumes.
+dino3|Quel dinosaure porte un grand bouclier osseux et trois cornes ?|Le tricératops
+record2|Quel Jamaïcain a couru le 100 mètres en 9 secondes 58 ?|Usain Bolt|En 2009. Il avait mangé des nuggets presque tous les jours pendant ses Jeux de Pékin, un an avant.
+noelt1|Quelle volaille farcie mange-t-on le 25 décembre ?|La dinde
+noelt2|Quel film raconte un monstre vert qui veut voler Noël ?|Le Grinch|Jim Carrey a pris des cours pour supporter le maquillage, avec un spécialiste de la torture.
+noelt2|Quel fruit exotique et cher offrait-on aux enfants à Noël, autrefois ?|Une orange
+noelt3|Quel chanteur corse a rendu célèbre « Petit Papa Noël » en 1946 ?|Tino Rossi|Plus de trente millions de disques vendus.
+college1|Quel sac porte-t-on sur le dos au collège ?|Un cartable (ou sac à dos)|Il pèse souvent plus de sept kilos.
+college2|Dans quelle matière dissèque-t-on parfois une grenouille ?|La SVT (les sciences naturelles)
+college2|Qui a écrit « Le Corbeau et le Renard » ?|Jean de La Fontaine|Il s'est inspiré des fables d'Ésope, vieilles de plus de deux mille ans.
+jo2|Quel sport d'hiver se joue avec des balais et des grosses pierres ?|Le curling|Le granit des pierres vient presque toujours de la même petite île écossaise.
+jo2|Quelle ville a accueilli les Jeux d'été en 2016 ?|Rio de Janeiro
+jo3|Quelle Néerlandaise a gagné le marathon des Jeux de Paris ?|Sifan Hassan|Elle avait aussi couru le 5 000 et le 10 000 mètres, quelques jours avant.
+basket2|Combien de quart-temps y a-t-il dans un match ?|Quatre
+basket3|Quelle ville américaine a pour équipe le Heat ?|Miami
+rugby1|Combien de joueurs a une équipe de rugby à XV ?|Quinze
+rugby2|Quel demi de mêlée toulousain a aussi gagné l'or olympique à sept ?|Antoine Dupont|Il a quitté le rugby à XV quelques mois pour ça.
+rugby2|Quelle compétition oppose la France, l'Angleterre, l'Irlande, l'Écosse, le pays de Galles et l'Italie ?|Le Tournoi des Six Nations
+rugby2|Comment s'appelle l'équipe de Nouvelle-Zélande ?|Les All Blacks
+rugby3|Quel pays a pour surnom les Springboks ?|L'Afrique du Sud|C'est une petite antilope.
+bolide1|Que met-on dans le réservoir d'une voiture de course ?|De l'essence (ou du carburant)
+bolide2|Quel Néerlandais a gagné quatre titres de 2021 à 2024 ?|Max Verstappen|Il a couru sa première course en F1 à 17 ans, avant d'avoir son permis de conduire.
+bolide2|Dans quel pays se court le Grand Prix de Silverstone ?|L'Angleterre (le Royaume-Uni)
+bolide2|De quel pays vient l'écurie McLaren ?|Le Royaume-Uni|Elle a été fondée par un Néo-Zélandais, Bruce McLaren.
+poke1|De quelle couleur est Bulbizarre, à peu près ?|Vert (ou bleu-vert)
+poke2|Quel jeu sur téléphone a fait sortir tout le monde dans la rue à l'été 2016 ?|Pokémon Go|Des gens sont tombés dans des mares. Un musée a même dû demander qu'on arrête d'y venir pour ça.
+poke2|Quel Pokémon rose berce ses ennemis en chantant ?|Rondoudou|Il se vexe quand on s'endort et dessine sur les visages au feutre.
+poke3|Quel Pokémon ressemble à une taupe à trois têtes ?|Triopikeur
+trone1|Quelle créature volante et géante appartient à Daenerys ?|Un dragon
+trone2|Que dit-on toujours dans la famille Stark sur la saison froide ?|L'hiver vient (Winter is coming)
+trone2|Quelle sœur Stark apprend à se battre avec une petite épée nommée Aiguille ?|Arya
+trone3|Quel pays de prairies sert de maison aux hobbits ?|La Comté|Le décor existe toujours en Nouvelle-Zélande. On y sert même de la bière.
+mechant2|Quel robot venu du futur poursuit Sarah Connor ?|Terminator
+mechant2|Quel frère jaloux de Thor joue des tours à tout le monde ?|Loki
+mechant2|Quel professeur de chimie devient trafiquant dans « Breaking Bad » ?|Walter White|Son chapeau est exposé dans un musée à Washington.
+mechant3|Quelle infirmière en chef terrorise l'hôpital dans « Vol au-dessus d'un nid de coucou » ?|Mildred Ratched
+geo2|Quelle île se partagent Haïti et la République dominicaine ?|Hispaniola (ou Saint-Domingue)|Christophe Colomb y a installé la première ville espagnole d'Amérique.
+geo3|Quel lac d'Afrique est partagé entre l'Ouganda, le Kenya et la Tanzanie ?|Le lac Victoria
+hist2|Quelle ligne de forts devait protéger la France en 1940 ?|La ligne Maginot|Les Allemands sont passés à côté.
+hist2|Quel jour les Alliés ont-ils débarqué en Normandie ?|Le 6 juin 1944|Il était prévu la veille. C'est la météo qui a tout décalé.
+hist3|Quelle femme a assassiné Marat dans sa baignoire ?|Charlotte Corday|Il restait dans l'eau toute la journée à cause d'une maladie de peau.
+sci2|Quel métal est attiré par un aimant et rouille ?|Le fer
+sci3|Quel tableau range tous les éléments chimiques ?|Le tableau de Mendeleïev (tableau périodique)|Il a laissé des cases vides, en devinant ce qu'on allait trouver. Il avait raison.
+nat3|Quel animal marin peut faire repousser ses bras ?|L'étoile de mer|Certaines arrivent à refaire un corps entier à partir d'un seul bras.
+cine2|Dans quel film Louis de Funès se déguise-t-il en rabbin ?|Les Aventures de Rabbi Jacob
+cine2|Quel film raconte un paraplégique riche et son aide à domicile de banlieue ?|Intouchables|Près de vingt millions d'entrées en France.
+cine2|Dans quel film Neo doit-il choisir entre une pilule bleue et une rouge ?|Matrix
+cine3|Quel film de 1994 commence par deux tueurs qui parlent de burgers ?|Pulp Fiction
+serie2|Quelle série raconte des collègues dans une usine à papier ?|The Office
+serie2|Quel avocat de « Breaking Bad » a eu sa propre série ?|Saul Goodman|« Better Call Saul ». L'acteur a fait une crise cardiaque sur le tournage, et il est revenu.
+serie2|Quelle série britannique imagine ce que la technologie peut faire de pire ?|Black Mirror
+serie3|Quelle série raconte l'accident de la centrale en 1986 ?|Chernobyl
+zik2|Quel chanteur a fait « La Bohème » ?|Charles Aznavour
+zik3|Quel groupe a sorti « The Dark Side of the Moon » ?|Pink Floyd|L'album est resté plus de 900 semaines dans le classement américain.
+art2|Quel musée de New York a la forme d'une spirale ?|Le Guggenheim
+art2|Quel artiste japonaise met des pois partout ?|Yayoi Kusama|Elle vit volontairement dans un hôpital psychiatrique, près de son atelier.
+lit3|Quel auteur a créé Boule et Bill ?|Roba
+sport3|Quel perchiste français a tenu le record du monde avant Duplantis ?|Renaud Lavillenie|6,16 mètres en 2014. Il est resté ami avec celui qui l'a battu.
+food2|Quelle sauce verte mexicaine est faite à l'avocat ?|Le guacamole
+food2|Quel dessert glacé porte le nom d'une cantatrice australienne ?|La pêche Melba|Inventée par Auguste Escoffier pour Nellie Melba.
+food3|Quel gâteau hongrois ou autrichien au chocolat a un hôtel à son nom, à Vienne ?|La Sachertorte|L'hôtel et une pâtisserie se sont fait un procès pendant des années pour savoir qui avait la vraie.
+jv2|Quel jeu met en scène Ellie et Joel dans un monde infecté ?|The Last of Us
+jv2|Quelle princesse Mario sauve-t-il tout le temps ?|Peach
+jv2|Dans quelle série de jeux joue-t-on Kratos, un guerrier très en colère ?|God of War
+jv3|Quel studio français a fait « Clair Obscur : Expedition 33 » ?|Sandfall Interactive|Une petite équipe de Montpellier, et le jeu de l'année 2025.
+anime2|Dans quel anime des ados jouent-ils au volley au lycée Karasuno ?|Haikyū!!
+anime2|Dans quel anime Tanjirō combat-il des monstres avec un sabre ?|Demon Slayer
+anime2|Quel héros de « My Hero Academia » naît sans pouvoir ?|Izuku Midoriya (Deku)
+anime3|Quel mangaka a créé « Dragon Ball » ?|Akira Toriyama|Beaucoup de ses noms viennent de la nourriture : Gohan, c'est le riz. Végéta, les légumes.
+disney2|Quel film Disney se passe en Colombie, dans une maison magique ?|Encanto|« Ne parlons pas de Bruno » a battu « Libérée, délivrée » dans les classements.
+disney2|Quel petit robot nettoie la Terre abandonnée ?|Wall-E
+disney2|Quelle princesse chinoise part à la guerre à la place de son père ?|Mulan
+disney2|Quel cow-boy en jouet a peur de se faire remplacer ?|Woody
+disney3|Quel lapin est l'ami de Bambi ?|Panpan
+impro2|Quelle heure est-il quand la petite aiguille et la grande sont toutes les deux sur le 12 ?|Midi (ou minuit)
+impro3|Quel animal le mot « Canaries » désigne-t-il à l'origine, dans le nom des îles ?|Le chien|« Canaria » vient du latin « canis ». Les oiseaux ont pris le nom des îles, pas l'inverse.
+lang2|Que veut dire « poser un lapin » ?|Ne pas venir à un rendez-vous|Au XIXe siècle, ça voulait dire partir sans payer une dame.
+lang2|Quel petit signe met-on sur le « e » de « forêt » ?|Un accent circonflexe|Il remplace un « s » disparu : on disait « forest ». Comme en anglais.
+lang3|Quel mot désigne deux mots qui se prononcent pareil, comme « mer » et « mère » ?|Des homophones (ou homonymes)
+myth2|Quel cheval à une corne aime les jeunes filles, dans les légendes ?|La licorne|C'est l'animal officiel de l'Écosse.
+tech2|Quel réseau sans fil relie un casque à un téléphone ?|Le Bluetooth|C'est le surnom d'un roi viking, Harald à la dent bleue.
+tech2|Quel appareil envoie des images et survole les mariages ?|Un drone
+tech3|Quelle marque a sorti le premier téléphone portable, en 1983 ?|Motorola|Près de 800 grammes, une demi-heure de conversation et près de 4 000 dollars.
+region2|Dans quelle ville se tient la Braderie et ses montagnes de moules-frites ?|Lille
+corps2|Quelle hormone monte quand on a peur ?|L'adrénaline
+corps3|Comment appelle-t-on le mal de tête d'un seul côté, avec la lumière qui gêne ?|La migraine
+espace2|Quel mot désigne un « caillou » qui brille en entrant dans l'air ?|Une étoile filante (ou un météore)|La plupart sont plus petites qu'un petit pois.
+espace3|Quelle planète a perdu son titre en 2006 ?|Pluton|Celui qui a tout déclenché a écrit un livre : « Comment j'ai tué Pluton ».
+marque2|Quelle marque de café vend des capsules avec George Clooney ?|Nespresso|What else ?
+marque3|Quelle marque de luxe a pour logo deux C ?|Chanel
+nostal2|Quel bonbon en poudre pétillait sur la langue ?|Les cailloux qui craquent (pétillants)
+nostal2|Quel jeu d'adresse consistait à enlever un os sans faire sonner le patient ?|Docteur Maboul
+nostal3|Quelle émission avait pour stars Casimir, Hippolyte et François ?|L'Île aux enfants
+quot1|Avec quoi se brosse-t-on les dents ?|Du dentifrice (et une brosse à dents)
+quot2|Quel jour met-on les horloges à l'heure d'hiver, fin octobre ?|Un dimanche|À 3 heures du matin, il est 2 heures. On dort une heure de plus, sauf si on a des enfants.
+quot2|Quel papier faut-il présenter pour voter, avec la carte d'électeur ?|Une pièce d'identité
+monde2|Quel chapeau pointu ou large protège du soleil au Mexique ?|Le sombrero|« Sombra » veut dire « ombre ».
+monde3|Quel peuple nomade vit sous des yourtes ?|Les Mongols|On doit entrer du pied droit, et ne jamais marcher sur le seuil.
+fete2|Quelle fête célèbre les morts en France, début novembre, avec des chrysanthèmes ?|La Toussaint (ou la fête des Morts)|Évitez donc d'en offrir à votre belle-mère.
+fete3|Quelle fête de la bière a lieu surtout en septembre, malgré son nom ?|L'Oktoberfest
+swars2|Quel petit robot bleu et blanc fait « bip » ?|R2-D2|Un acteur était dedans, Kenny Baker. Il mesurait 1,12 mètre.
+swars2|Quels soldats blancs tirent toujours à côté ?|Les stormtroopers
+swars3|Quel Jedi joué par Samuel L. Jackson a voulu un sabre violet ?|Mace Windu|Il voulait pouvoir se repérer dans une bataille à trois cents personnes.
+heros2|Quelle méchante chatte joue avec les nerfs de Batman ?|Catwoman
+heros2|Quel héros peut arrêter le temps avec un œil vert autour du cou ?|Doctor Strange
+fanta2|Quel elfe de maison est libéré grâce à une chaussette ?|Dobby
+fanta3|Quel objet choisit la maison de chaque élève ?|Le Choixpeau
+foot2|Quel gardien a fait gagner l'Argentine aux tirs au but en 2022 ?|Emiliano Martínez|Son arrêt devant Kolo Muani, à la dernière seconde, empêche encore des Français de dormir.
+foot2|Quel jeune joueur du Barça a gagné l'Euro 2024 à 17 ans ?|Lamine Yamal|Il révisait ses examens pendant la compétition.
+foot3|Quel Suédois parle de lui à la troisième personne et se prend pour un dieu ?|Zlatan Ibrahimovic
+celeb2|Quel acteur a réalisé « Les Petits Mouchoirs », sur une bande de copains en vacances ?|Guillaume Canet
+auto2|Quel petit logiciel vous dit « faites demi-tour dès que possible » ?|Le GPS
+auto2|Que met-on sur le pare-brise l'hiver pour enlever la glace ?|Un grattoir (ou une raclette)|Ou une vieille carte de fidélité, comme tout le monde.
+jeux2|Dans quel jeu désigne-t-on un coupable la nuit, les yeux fermés ?|Loup-garou (Les Loups-garous de Thiercelieux)
+jeux2|Quel jeu de lettres se joue avec des dés dans une boîte, en trois minutes ?|Le Boggle
+jeux2|Quel jeu fait chercher un petit homme en pull rayé ?|Où est Charlie ?
+jeux3|Quel jeu de cartes pose cinquante-deux cartes tout seul, sur l'ordinateur au bureau ?|Le solitaire|Il a été ajouté à Windows pour apprendre aux gens à se servir de la souris.
+polar2|Que volent les voleurs au Louvre en octobre 2025, en passant par une nacelle ?|Des bijoux (de la Couronne)|En sept minutes, un dimanche matin, pendant les heures d'ouverture.
+polar3|Quel terme désigne un crime dont on n'a jamais trouvé le coupable, en anglais ?|Un cold case
+voyage2|Quel mur géant traverse la Chine ?|La Grande Muraille
+voyage3|Quelle mosquée d'Istanbul a d'abord été une église ?|Sainte-Sophie
+amour2|Dans quel film Hugh Grant tient-il une librairie et tombe amoureux d'une star ?|Coup de foudre à Notting Hill
+amour2|Quel genre de livre raconte des histoires d'amour, avec Harlequin ?|La romance (roman d'amour, à l'eau de rose)
+amour3|Quel poète a écrit « Un seul être vous manque et tout est dépeuplé » ?|Lamartine
+tele2|Dans quelle émission de M6 des inconnus se reçoivent-ils à table chacun leur tour, avant de se noter ?|Un dîner presque parfait
+tele2|Quel présentateur animait « Touche pas à mon poste » ?|Cyril Hanouna
+tele2|Quel jeu fait dire « C'est mon dernier mot, Jean-Pierre » ?|Qui veut gagner des millions ?
+tele3|Quel concours de chansons réunit toute l'Europe en mai ?|L'Eurovision|La France l'a gagné cinq fois. La dernière, en 1977.
+rire2|Quel film des Nuls fait gagner un prix au Festival de Cannes pendant qu'on tue les projectionnistes ?|La Cité de la peur|« On ne peut pas tromper mille personnes une fois. Si, on peut tromper une fois mille personnes. »
+rire2|Quel mot désigne une blague qu'on fait au téléphone ?|Un canular (téléphonique)
+rire3|Quelle série de Kyan Khojandi racontait tout très vite ?|Bref
+myst2|Quel cercle de pierres dressées se trouve en Angleterre ?|Stonehenge|Certaines pierres viennent du pays de Galles, à plus de 200 kilomètres. L'une vient même d'Écosse.
+myst2|Quelle île du Pacifique a des centaines de têtes géantes ?|L'île de Pâques|Elles ont un corps, enterré sous la terre.
+myst3|Quelle forme apparaît la nuit dans les champs de blé anglais ?|Les agroglyphes (cercles de culture, crop circles)|Deux retraités ont avoué en 1991 : une planche, une corde, et beaucoup de bières.
+tennis1|Quel fruit les joueurs mangent-ils souvent entre deux jeux ?|Une banane|Facile à digérer, et l'emballage est fourni.
+espion1|Dans les films, quel engin affiche un compte à rebours jusqu'à zéro ?|Une bombe|Le héros coupe toujours le bon fil, une seconde avant la fin.
 `;

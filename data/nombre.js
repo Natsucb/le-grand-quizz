@@ -244,4 +244,80 @@ bolide|En quelle année a eu lieu le premier championnat du monde de Formule 1 ?
 poke|En quelle année sont sortis les premiers jeux Pokémon au Japon ?|1996||En France, il a fallu attendre 1999.
 trone|En quelle année est sorti au cinéma le premier « Seigneur des anneaux » ?|2001||
 mechant|En quelle année est sorti « Le Silence des agneaux » ?|1991||
+peur|En quelle année est sorti « L'Exorciste » ?|1973||Des ambulances attendaient parfois devant les cinémas, tellement les gens tournaient de l'œil.
+tennis|Quelle est la hauteur du filet au milieu d'un court de tennis ?|91|centimètres|Aux poteaux, il est plus haut : 1,07 mètre. D'où l'intérêt de viser le milieu.
+velo|Combien d'étapes compte le Tour de France, en général ?|21|étapes|Avec deux jours de repos. Les coureurs en profitent pour… faire du vélo.
+combat|Combien de combats professionnels Rocky Marciano a-t-il gagnés sans jamais perdre ?|49|combats|C'est le seul champion des lourds à avoir pris sa retraite invaincu.
+monta|Combien de kilomètres de pistes compte le domaine des Trois Vallées, environ ?|600|kilomètres|C'est le plus grand domaine relié du monde.
+meteo|Quel est le record de chaleur en France, à Vérargues, en juin 2019 ?|46|degrés|Dans l'Hérault. C'était la première fois que la France dépassait les 45.
+jardin|Combien de kilos pesait la plus grosse citrouille du monde en 2023 ?|1247|kilos|Le poids d'une petite voiture. Elle venait des États-Unis, et elle avait même un prénom : Michael Jordan.
+pain|Combien de baguettes la France produit-elle par an, environ, en milliards ?|6|milliards|Presque 200 par seconde.
+antik|En quelle année Jules César a-t-il été assassiné, avant notre ère ?|44|avant J.-C.|Le 15 mars, de vingt-trois coups de couteau, en plein Sénat.
+cheva|En quelle année Jeanne d'Arc a-t-elle été brûlée à Rouen ?|1431||Elle avait 19 ans. L'Église l'a rejugée et innocentée vingt-cinq ans plus tard.
+pirate|En quelle année est sorti le premier « Pirates des Caraïbes » ?|2003||Disney s'inquiétait beaucoup : Johnny Depp jouait bizarrement et avait des dents en or.
+espion|En quelle année est sorti « James Bond 007 contre Dr No », le premier film ?|1962||Sean Connery portait déjà une moumoute.
+scene|En quelle année Molière est-il mort, juste après une représentation ?|1673||Le 17 février, quelques heures après avoir joué « Le Malade imaginaire ».
+usa|En quelle année les États-Unis ont-ils déclaré leur indépendance ?|1776||Le 4 juillet. La France les a aidés avec des bateaux, des soldats et beaucoup d'argent.
+nippon|Combien de distributeurs automatiques y a-t-il au Japon, environ, en millions ?|4|millions|Un pour une trentaine d'habitants. On y trouve du café chaud, de la soupe, et parfois des parapluies.
+vacan|En quelle année le Parc Astérix a-t-il ouvert ?|1989||Le 30 avril, trois ans avant l'arrivée de Mickey.
+bebe|Combien pèse un nouveau-né en moyenne en France, en grammes ?|3300|grammes|Le record est à près de dix kilos. On a une pensée pour la maman.
+nom|En quelle année le prénom Kevin a-t-il été le plus donné en France ?|1991||Plus de 13 000 petits Kevin cette année-là. Ils ont la trentaine, et certains sont médecins.
+danse|En quelle année est sortie la « Macarena » qu'on a dansée partout, dans sa version remixée ?|1995||Elle est restée quatorze semaines numéro un aux États-Unis en 1996.
+art|En quelle année le musée du Louvre a-t-il ouvert ?|1793||Pendant la Révolution, un an après la chute du roi.
+anime|En quelle année est sorti « Mon voisin Totoro » au Japon ?|1988||Il est sorti le même jour qu'un film bouleversant, « Le Tombeau des lucioles ». Les parents choisissaient mal l'ordre.
+celeb|En quelle année Lady Diana est-elle morte à Paris ?|1997||Le 31 août, dans le tunnel de l'Alma.
+tele|En quelle année a commencé « Fort Boyard » ?|1990||L'émission a été vendue dans des dizaines de pays, qui viennent tous tourner au même fort.
+geo|Combien de pays bordent la France métropolitaine, micro-États compris ?|8|pays|Belgique, Luxembourg, Allemagne, Suisse, Italie, Monaco, Espagne et Andorre.
+geo|Quelle est l'altitude du Cervin ?|4478|mètres|En forme de Toblerone, ou l'inverse.
+region|Combien de kilomètres sépare la Corse du continent français, au plus près ?|170|kilomètres|Elle est deux fois plus près de l'Italie.
+hist|Combien d'années a duré la guerre de Cent Ans ?|116|ans|De 1337 à 1453. « La guerre de Cent Seize Ans », ça sonnait moins bien.
+hist|En quelle année Lascaux a-t-elle été découverte ?|1940||Par des adolescents, et selon la légende, grâce à leur chien Robot.
+nat|Combien de bras a une étoile de mer classique ?|5|bras|S'il en manque un, il repousse.
+nat|Combien de kilos peut peser un hippopotame mâle, environ ?|1500|kilos|Et il court plus vite que vous.
+corps|Combien d'os a un adulte ?|206|os|
+espace|Combien de temps met la lumière du Soleil pour arriver jusqu'à nous, en minutes environ ?|8|minutes|S'il s'éteignait, on aurait donc le temps de finir son café.
+espace|En quelle année Youri Gagarine est-il allé dans l'espace ?|1961||Un seul tour de la Terre, 108 minutes en tout.
+cine|En quelle année est sorti « Pulp Fiction » ?|1994||La même année que « Forrest Gump » et « Le Roi lion ».
+cine|En quelle année est sorti « Bienvenue chez les Ch'tis » ?|2008||L'office de tourisme de Bergues ne s'en est pas encore remis.
+cine|En quelle année est sorti le premier « Avatar » ?|2009||
+cine|Combien de films compte la saga « Rocky », sans les « Creed » ?|6|films|Entre le premier et le dernier, Stallone a pris trente ans.
+serie|Combien de saisons compte « Desperate Housewives » ?|8|saisons|Et un nombre de morts étonnant pour une rue aussi jolie.
+serie|En quelle année « La Casa de papel » a-t-elle débuté en Espagne ?|2017||
+zik|En quelle année est né Jean-Jacques Goldman ?|1951||
+zik|En quelle année est sortie « Seven Nation Army » ?|2003||Un hymne de stade né d'un essai de guitare en Australie.
+sport|Quelle longueur fait une course de Formule 1, au minimum, à l'arrondi ?|305|kilomètres|Sauf à Monaco, où 260 suffisent.
+sport|En quelle année Paris a-t-il accueilli les Jeux pour la deuxième fois ?|1924||Cent ans pile avant les troisièmes.
+food|Combien de plis aurait la toque d'un grand chef, selon la légende ?|100|plis|Un pli pour chaque façon de cuisiner un œuf.
+food|En quelle année le Nutella est-il né ?|1964||La recette vient d'une époque où le cacao manquait : on l'a allongé avec des noisettes.
+food|En quelle année McDonald's a-t-il ouvert son restaurant de Strasbourg, le premier officiel de France ?|1979||Il y en avait déjà eu à Paris, mais la maison mère s'était fâchée avec leur patron.
+jv|En quelle année est sorti « Tetris » ?|1984||Alexeï Pajitnov l'a inventé à Moscou, et n'a presque rien touché pendant dix ans.
+jv|En quelle année est sorti Pac-Man ?|1980||
+jv|En quelle année est sortie la Game Boy en Europe ?|1990||L'une d'elles a survécu à un bombardement, et elle marche encore.
+anime|En quelle année « Goldorak » est-il arrivé en France ?|1978||
+disney|En quelle année est sorti « Blanche-Neige et les Sept Nains » ?|1937||À l'époque, tout Hollywood parlait de « la folie de Disney ».
+disney|En quelle année est sortie « La Reine des neiges » ?|2013||Les parents s'en souviennent très bien.
+marque|En quelle année est née la marque Lego ?|1932||Au début, des jouets en bois.
+marque|En quelle année le premier magasin Ikea a-t-il ouvert en Suède ?|1958||À Älmhult. On cherche encore la sortie.
+nostal|En quelle année le Tamagotchi est-il arrivé en France ?|1997||
+nostal|En quelle année la télé française est-elle passée à la couleur ?|1967||Le 1er octobre, sur la deuxième chaîne.
+tele|En quelle année « Des chiffres et des lettres » s'est-elle arrêtée à la télé ?|2024||Après plus d'un demi-siècle de voyelles.
+tele|En quelle année a commencé « Koh-Lanta » en France ?|2001||
+tele|En quelle année Canal+ a-t-elle été lancée ?|1984||En clair pour quelques-uns, en gribouillis pour les autres.
+foot|En quelle année l'OM a-t-il gagné la Ligue des champions ?|1993||Une tête de Basile Boli. À jamais les premiers.
+foot|En quelle année le PSG a-t-il gagné sa première Ligue des champions ?|2025||Cinq à zéro contre l'Inter Milan.
+auto|En quelle année la limite est-elle passée à 80 km/h sur les routes en France ?|2018||Le sujet le plus sûr pour gâcher un repas.
+auto|En quelle année est sortie la première Clio ?|1990||
+fanta|Combien d'anneaux de pouvoir ont été donnés aux hommes, chez Tolkien ?|9|anneaux|Trois pour les elfes, sept pour les nains, neuf pour les hommes, et un qui gâche tout.
+jeux|Combien de pièces a chaque joueur au début d'une partie d'échecs ?|16|pièces|Dont huit pions, qui partent toujours en premier et reviennent rarement.
+polar|En quelle année Sherlock Holmes est-il apparu ?|1887||
+voyage|En quelle année le tunnel sous la Manche a-t-il été inauguré ?|1994||La reine d'Angleterre est venue en train.
+voyage|Quelle est la hauteur de la tour Eiffel, antennes comprises ?|330|mètres|Elle grandit de quelques centimètres quand il fait chaud.
+amour|En quelle année le mariage pour tous a-t-il été voté en France ?|2013||
+celeb|En quelle année est née Beyoncé ?|1981||
+tech|En quelle année WhatsApp a-t-elle été lancée ?|2009||
+tech|En quelle année ChatGPT a-t-il été ouvert au public ?|2022||Un million d'inscrits en cinq jours.
+lit|En quelle année est paru le premier « Harry Potter » en Angleterre ?|1997||Cinq cents exemplaires seulement au premier tirage. Ils valent une fortune.
+lit|Combien de tomes compte « À la recherche du temps perdu » ?|7|tomes|
+fete|En quelle année a eu lieu la première « Fête des voisins » à Paris ?|1999||Chacun apporte un plat, et on se retrouve avec huit taboulés.
+paris|Combien d'arrondissements compte Paris ?|20||Ils s'enroulent en escargot à partir du Louvre.
 `;

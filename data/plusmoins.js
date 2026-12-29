@@ -175,4 +175,56 @@ bolide|Qui a gagné le plus de titres ?|Alain Prost|Ayrton Senna|Quatre contre t
 poke|Lequel a le plus petit numéro dans le Pokédex ?|Bulbizarre|Salamèche|Le 1 contre le 4.
 trone|Quel livre est sorti en premier ?|« Le Seigneur des anneaux »|« Le Trône de fer »|1954 contre 1996.
 mechant|Quel film est sorti en premier ?|« Halloween »|« Scream »|1978 contre 1996.
+peur|Quel film d'horreur est le plus vieux ?|« L'Exorciste »|« Shining »|1973 contre 1980.
+tennis|Quel tournoi est le plus ancien ?|Wimbledon|Roland-Garros|1877 contre 1891, sous un autre nom et réservé aux clubs français.
+velo|Quel sommet du Tour est le plus haut ?|Le Galibier|L'Alpe d'Huez|2 642 mètres contre 1 850. Mais l'Alpe a 21 virages numérotés.
+combat|Quel sport est entré le premier aux Jeux olympiques ?|La lutte|Le judo|Elle était déjà là dans l'Antiquité. Le judo est arrivé en 1964, à Tokyo.
+monta|Quel sommet dépasse l'autre ?|Le mont Blanc|Le Cervin|Un peu plus de 4 800 mètres, contre 4 478. Mais le Cervin est plus photogénique : il a longtemps été dessiné sur le Toblerone.
+meteo|Où tombe-t-il le plus d'eau dans l'année ?|Nice|Londres|Plus de 700 millimètres par an contre 600 environ. Mais à Nice, ça tombe d'un coup, et on n'en parle plus.
+jardin|Quel légume contient le plus d'eau ?|Le concombre|La carotte|96 % contre 88 environ.
+pain|Quel fromage contient le plus de gras ?|Le brillat-savarin|Le camembert|C'est un « triple crème » : on ajoute de la crème au lait. Il porte le nom d'un gourmand célèbre.
+antik|Qui était là en premier ?|La pyramide de Khéops|Le Colisée|Plus de 2 600 ans d'écart. Pour les Romains, c'était déjà un vieux monument à visiter.
+cheva|Qui a régné en premier ?|Charlemagne|Saint Louis|Sacré empereur en 800, contre 1226 pour l'autre.
+pirate|Qui a vécu en premier ?|Christophe Colomb|Barbe Noire|Mort en 1506, contre 1718 pour le pirate.
+espion|Quel acteur a tourné le plus de James Bond officiels ?|Roger Moore|Daniel Craig|Sept contre cinq. Mais Craig est resté le plus longtemps dans le costume : quinze ans.
+scene|Quelle comédie musicale est la plus ancienne ?|« Starmania »|« Notre-Dame de Paris »|1978 pour l'album, contre 1998.
+paris|Lequel est le plus haut ?|La tour Montparnasse|L'Arc de triomphe|209 mètres contre 50.
+usa|Quel État est le plus grand ?|L'Alaska|Le Texas|Presque deux fois et demie le Texas. Ça agace beaucoup de Texans.
+nippon|Quelle agglomération est la plus peuplée, banlieue comprise ?|Tokyo|New York|Plus de 35 millions de personnes, contre une vingtaine.
+vacan|Quel parc a ouvert en premier ?|Disneyland Paris|Le parc Walt Disney Studios|1992 contre 2002. Le deuxième s'appelle Disney Adventure World depuis 2026.
+bebe|Quel petit reste le plus longtemps dans le ventre de sa mère ?|L'éléphant|L'être humain|Vingt-deux mois contre neuf.
+nom|Quel prénom a été le plus donné en France au XXe siècle ?|Marie|Nathalie|Nathalie a eu son heure de gloire dans les années 60. Marie est restée en tête pendant des dizaines d'années.
+danse|Quelle danse est la plus ancienne ?|La valse|Le twist|XVIIIe siècle contre 1960.
+geo|Quelle capitale est la plus au nord ?|Londres|Paris|51 degrés contre 49. Et on le sent.
+geo|Quel pays a le plus de frontières terrestres avec des voisins ?|L'Allemagne|L'Italie|Neuf voisins contre six, en comptant le Vatican et Saint-Marin.
+geo|Quel désert est le plus grand ?|L'Antarctique|Le Sahara|Un désert, c'est un endroit où il ne tombe presque rien. Le sable n'est pas obligatoire.
+hist|Qui a vécu le plus longtemps ?|Voltaire|Mozart|83 ans contre 35.
+hist|Qu'est-ce qui est arrivé en premier ?|L'invention de l'imprimerie de Gutenberg|Le premier voyage de Christophe Colomb|Vers 1450, contre 1492.
+sci|Qu'est-ce qui est le plus froid ?|L'azote liquide|Un congélateur|Moins 196 degrés contre moins 18. Dans les deux cas, on met des gants.
+nat|Quel animal a le plus gros cerveau ?|Le cachalot|L'éléphant|Près de huit kilos, contre cinq. Et le vôtre, un kilo quatre.
+nat|Quel oiseau a la plus grande envergure ?|L'albatros hurleur|Le condor des Andes|Plus de 3,50 mètres ailes ouvertes pour les plus grands.
+corps|Qu'est-ce qui bat le plus vite au repos ?|Le cœur d'un bébé|Le cœur d'un adulte|Environ 130 battements par minute contre 70.
+corps|Quel doigt a le moins d'os ?|Le pouce|L'auriculaire|Deux contre trois.
+espace|Qu'est-ce qui est le plus loin de nous ?|Le Soleil|La Lune|150 millions de kilomètres contre 384 000. La Lune a juste l'air collante.
+food|Qu'est-ce qui contient le plus de caféine, à poids égal ?|Le café en grains|Le chocolat noir|Loin devant.
+food|Qu'est-ce qui cuit le plus longtemps ?|Un œuf dur|Un œuf à la coque|Dix minutes contre trois. Et entre les deux, il y a l'œuf mollet.
+cine|Quel film est le plus long ?|« Le Seigneur des anneaux : Le Retour du roi »|« Avatar »|Trois heures vingt et une contre deux heures quarante-deux. Et on ne parle pas de la version longue.
+cine|Quel film français a fait le plus d'entrées en France ?|« Bienvenue chez les Ch'tis »|« Intouchables »|Vingt millions et demi contre dix-neuf millions et demi. Un million de Ch'tis d'écart.
+serie|Quelle série a le plus de saisons ?|« Grey's Anatomy »|« Lost »|Plus de vingt contre six. À l'hôpital, il se passe toujours quelque chose.
+zik|Quelle chanson est la plus longue ?|« Stairway to Heaven » de Led Zeppelin|« Yesterday » des Beatles|Huit minutes contre deux.
+zik|Qui est né en premier ?|Édith Piaf|Johnny Hallyday|1915 contre 1943.
+sport|Quel sport a le ballon le plus lourd ?|Le basket|Le volley|Environ 600 grammes contre 270.
+sport|Quel match dure le plus longtemps, en temps de jeu officiel ?|Le football|Le basket en NBA|90 minutes contre 48. Mais avec les pauses, la NBA vous garde deux heures et demie.
+jv|Quelle console s'est le plus vendue ?|La PlayStation 2|La Wii|Environ 160 millions contre 100.
+jv|Quel jeu s'est le plus vendu ?|« Minecraft »|« Mario Kart 8 »|Plus de 300 millions d'exemplaires. Des cubes.
+disney|Quel film est sorti en premier ?|« Peter Pan »|« Le Livre de la jungle »|1953 contre 1967.
+auto|Laquelle est la plus lourde ?|Une Tesla Model S|Une Twingo des années 90|Plus de deux tonnes contre huit cents kilos. Les batteries, ça pèse.
+voyage|Quelle ville est la plus loin de Paris ?|Sydney|New York|Presque 17 000 kilomètres contre 5 800.
+voyage|Quel pays est le plus visité au monde ?|La France|Les États-Unis|Plus de cent millions de visiteurs en 2025. Et ils sont tous devant la Joconde.
+boulot|Qui a le plus de vacances par la loi ?|Un salarié français|Un salarié américain|Cinq semaines contre zéro : aux États-Unis, la loi n'en prévoit aucune.
+celeb|Qui a le plus d'abonnés sur Instagram ?|Cristiano Ronaldo|Kylian Mbappé|Plus de 600 millions. Personne n'en a plus que lui sur la planète.
+foot|Quel club a gagné le plus de Ligues des champions ?|Le Real Madrid|Le FC Barcelone|Quinze contre cinq.
+toutou|Quel chien est le plus lourd ?|Le saint-bernard|Le dalmatien|Jusqu'à 80 kilos contre 30.
+mer|Qu'est-ce qui est le plus rapide ?|Un paquebot|Un nageur olympique|Une quarantaine de kilomètres-heure contre huit. Ne tombez pas.
+lang|Quelle langue est la plus parlée au monde, en comptant ceux qui l'ont apprise ?|L'anglais|L'espagnol|Environ un milliard et demi de personnes. Dont vous, un peu, après deux verres.
 `;

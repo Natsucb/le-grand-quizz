@@ -161,4 +161,38 @@ lang|Impossible n'est pas…|français|On l'attribue à Napoléon.
 hist|C'est un petit pas pour l'homme…|un bond de géant pour l'humanité|Neil Armstrong, en 1969. Il aurait oublié un petit mot en route.
 nostal|Il était un petit navire…|qui n'avait jamais navigué|Et si vous écoutez la suite, ils veulent manger le plus jeune.
 zik|Je t'aime…|moi non plus|Serge Gainsbourg et Jane Birkin, en 1969. Le Vatican l'avait condamnée. Une pub gratuite.
+lang|Une image vaut…|mille mots|On l'attribue souvent à Confucius, qui n'y est sans doute pour rien.
+lang|Qui a bu…|boira|Un proverbe très entendu en fin de soirée.
+lang|Bon sang…|ne saurait mentir|À dire quand le petit fait exactement les mêmes bêtises que son père.
+lang|Qui s'y frotte…|s'y pique|La devise de Nancy, avec un chardon dessus.
+lang|À bon chat…|bon rat|Quand l'adversaire est aussi malin que vous.
+lang|À chaque jour…|suffit sa peine|Il vient de la Bible, et il sert surtout le vendredi à 17 heures.
+lang|C'est la goutte d'eau…|qui fait déborder le vase|Et c'est toujours la chaussette sale de trop.
+lang|Il n'y a que les imbéciles…|qui ne changent pas d'avis|Très pratique quand on vient justement d'en changer.
+lang|La critique est aisée…|et l'art est difficile|Destouches, au dix-huitième siècle.
+lang|Un homme averti…|en vaut deux|Une femme avertie aussi, le proverbe a juste oublié de le dire.
+lang|Les petits ruisseaux…|font les grandes rivières|Le proverbe préféré des tirelires.
+lang|Chien qui aboie…|ne mord pas|Le facteur n'est pas entièrement d'accord.
+lang|L'oisiveté est mère…|de tous les vices|Le canapé, lui, n'a rien demandé.
+lang|Rien ne sert de courir…|il faut partir à point|La Fontaine, « Le Lièvre et la Tortue ».
+lang|Tous les goûts…|sont dans la nature|À dire devant une pizza à l'ananas.
+lang|Une fois n'est pas…|coutume|Pour reprendre du dessert.
+lit|Longtemps…|je me suis couché de bonne heure|Marcel Proust. La première phrase, il en reste environ trois mille pages.
+lit|Aujourd'hui, maman est morte…|Ou peut-être hier, je ne sais pas|Albert Camus, « L'Étranger ».
+lit|Rome, l'unique objet…|de mon ressentiment|Corneille, « Horace ».
+lit|Sous le pont Mirabeau…|coule la Seine|Guillaume Apollinaire.
+lit|Les sanglots longs…|des violons de l'automne|Paul Verlaine. Lu à la radio de Londres, il annonçait le Débarquement.
+lit|Ô temps…|suspends ton vol|Lamartine, « Le Lac ». Souvent cité dans les avions, à tort.
+lit|Mignonne, allons voir…|si la rose|Ronsard. Une drague du seizième siècle.
+marque|Parce que…|je le vaux bien|L'Oréal. La phrase date des années 70.
+marque|On se lève tous…|pour Danette|Et on se rassied tous avec une cuillère.
+marque|Castorama…|partenaire du bonheur|Bien avant « C'est castoche ».
+marque|Omo est là…|et la saleté s'en va|Avec, ensuite, des chimpanzés qui parlaient.
+quot|Attention à la marche…|en descendant du train|La même voix, dans presque toutes les gares : Simone Hérault.
+hist|Dieu et…|mon droit|La devise des rois d'Angleterre. Et elle est en français.
+hist|Honni soit…|qui mal y pense|Une histoire de jarretière tombée pendant un bal.
+hist|J'y suis…|j'y reste|Le général Mac Mahon, en Crimée.
+hist|Après moi…|le déluge|Attribué à Louis XV ou à Madame de Pompadour.
+hist|Ils ne passeront…|pas|À Verdun, en 1916.
+noelt|Il est né…|le divin enfant|Jouez, hautbois, résonnez, musettes.
 `;

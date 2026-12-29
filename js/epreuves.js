@@ -12,7 +12,7 @@ const suiviRep = (R, H) => { const l = H.eq().filter(e => e.cid); return l.lengt
 const toutes = (R, H) => { const l = H.eq().filter(e => e.cid && H.enLigne(e)); return l.length > 0 && !sansTel(H).length && l.every(e => R.rep[e.id]); };
 
 // Drapeaux presque identiques : jamais proposés ensemble.
-const JUMEAUX = [['mc', 'id', 'pl', 'sg'], ['nl', 'lu'], ['ro', 'td'], ['ie', 'ci'], ['au', 'nz'], ['si', 'sk']];
+const JUMEAUX = [['mc', 'id', 'pl', 'sg'], ['nl', 'lu'], ['ro', 'td'], ['ie', 'ci'], ['au', 'nz'], ['si', 'sk'], ['sn', 'ml'], ['ro', 'md', 'ad'], ['qa', 'bh'], ['ht', 'li'], ['cr', 'th'], ['ie', 'ci', 'it']];
 const jumeaux = (a, b) => JUMEAUX.some(g => g.includes(a) && g.includes(b));
 /* ---------- Buzzer ---------- */
 const VALEUR = { buzz: 2, emoji: 2, repliques: 2, bte: 2, btfilm: 2, btserie: 2, btanime: 2, btdisney: 2, duel: 1, voyelles: 2, anagrammes: 2, commun: 2, phrase: 2, traduit: 2, images: 2, depart: 1 };

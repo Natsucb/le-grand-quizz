@@ -174,4 +174,39 @@ Jeu vidéo|Vallée de la rosée des étoiles|Stardew Valley|La vie à la ferme. 
 Jeu vidéo|Monde de l'art de la guerre|World of Warcraft|De Blizzard. Des gens s'y sont rencontrés, et mariés pour de vrai.
 Jeu vidéo|Écrasement de bonbons|Candy Crush|Sur téléphone, et surtout aux toilettes.
 Jeu vidéo|Parmi nous|Among Us|Trouver l'imposteur. Le jeu était sorti depuis deux ans sans que personne n'y joue, avant le confinement.
+Chanson|Sale type|Bad Guy|Billie Eilish, 2019. Enregistrée dans la chambre de son frère.
+Chanson|Comme c'était|As It Was|Harry Styles, 2022.
+Chanson|Réveille-moi|Wake Me Up|Avicii, 2013. (« Wake Me Up Before You Go-Go » de Wham! : ça se défend.)
+Chanson|Oiseaux de même plume|Birds of a Feather|Billie Eilish. En français, on dirait « Qui se ressemble s'assemble ».
+Chanson|Funk des beaux quartiers|Uptown Funk|Mark Ronson et Bruno Mars. Le « funk », lui, ne se traduit pas.
+Chanson|Quelqu'un que je connaissais avant|Somebody That I Used to Know|Gotye et Kimbra, 2011.
+Chanson|Meurtre sur la piste de danse|Murder on the Dancefloor|Sophie Ellis-Bextor. Le film « Saltburn » l'a fait revenir en 2024.
+Chanson|Fais-moi voler jusqu'à la Lune|Fly Me to the Moon|Frank Sinatra. Des astronautes l'ont écoutée en route.
+Chanson|Étrangers dans la nuit|Strangers in the Night|Frank Sinatra, 1966.
+Chanson|Garçon en skateboard|Sk8er Boi|Avril Lavigne, 2002.
+Chanson|Vivre sur une prière|Livin' on a Prayer|Bon Jovi, 1986.
+Chanson|Conte de fées de New York|Fairytale of New York|The Pogues. Une chanson de Noël qui commence en cellule de dégrisement.
+Chanson|Les gouttes de pluie n'arrêtent pas de me tomber sur la tête|Raindrops Keep Fallin' on My Head|B. J. Thomas, 1969.
+Film|Vertige|Vertigo|En France, c'est devenu « Sueurs froides ».
+Film|Dur à mourir avec vengeance|Die Hard with a Vengeance|En France : « Une journée en enfer ».
+Film|Jacuzzi à voyager dans le temps|Hot Tub Time Machine|En France : « La Machine à démonter le temps ».
+Film|La Gueule de bois|The Hangover|En France, on l'appelle « Very Bad Trip ». Un titre anglais remplacé par un autre titre anglais.
+Film|Aucun pays pour les vieux hommes|No Country for Old Men|Oscar du meilleur film en 2008.
+Film|Baiser français|French Kiss|Avec Meg Ryan et Kevin Kline.
+Film|Tout, partout, tout à la fois|Everything Everywhere All at Once|Sept Oscars en 2023.
+Film|Jour de l'indépendance|Independence Day|Les extraterrestres attaquent un 2 juillet.
+Film|Il était une fois à Hollywood|Once Upon a Time in Hollywood|Quentin Tarantino, 2019.
+Film|Quelqu'un vola au-dessus du nid de coucou|One Flew Over the Cuckoo's Nest|Avec Jack Nicholson. Cinq Oscars.
+Film|Tueurs nés|Natural Born Killers|Oliver Stone, d'après une idée de Tarantino.
+Série|Mieux vaut appeler Saul|Better Call Saul|L'avocat de « Breaking Bad » a eu droit à sa série.
+Série|La Fabuleuse Madame Maisel|The Marvelous Mrs. Maisel|New York, les années 50, et une femme au foyer qui fait du stand-up.
+Série|Les Bleus de Hill Street|Hill Street Blues|En France : « Capitaine Furillo ».
+Série|Deux hommes et demi|Two and a Half Men|En France : « Mon oncle Charlie ».
+Série|Et juste comme ça…|And Just Like That...|La suite de « Sex and the City ».
+Jeu vidéo|Le Souffle du sauvage|Breath of the Wild|Zelda, 2017.
+Jeu vidéo|Effet de masse|Mass Effect|Un voyage dans l'espace où l'on choisit qui aimer et qui sauver.
+Jeu vidéo|Demi-vie|Half-Life|On y joue un physicien armé d'un pied-de-biche.
+Jeu vidéo|Chevalier creux|Hollow Knight|Un jeu d'insectes, fait par une toute petite équipe australienne.
+Jeu vidéo|Ça en prend deux|It Takes Two|Il ne se joue qu'à deux. Le titre avait prévenu.
+Jeu vidéo|Trop cuit !|Overcooked!|Une cuisine, quatre cuisiniers, zéro calme.
 `;

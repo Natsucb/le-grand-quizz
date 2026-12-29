@@ -188,4 +188,91 @@ france|Espelette|43.340|-1.448|En automne, on y fait sécher les piments sur les
 france|La pointe du Raz|48.040|-4.741|On la croit souvent à l'extrême ouest de la France. C'est en fait la pointe de Corsen, plus au nord.
 france|La montagne Sainte-Victoire|43.539|5.645|Cézanne l'a peinte plus de quatre-vingts fois.
 france|Le mont Ventoux|44.167|5.283|Son sommet est couvert de cailloux blancs : de loin, on dirait de la neige.
+monde|La Grande Muraille de Chine|40.354|116.007|Non, on ne la voit pas de la Lune. Un astronaute chinois l'a cherchée depuis l'espace, sans succès.
+monde|Le mont Rushmore|43.879|-103.459|Quatre présidents américains, sculptés à la dynamite. Les nez font six mètres.
+monde|Le parc de Yellowstone|44.6|-110.5|Le plus vieux parc national du monde. Il est posé sur un énorme volcan.
+monde|Le triangle des Bermudes|25|-71|Il n'y a pas plus de bateaux perdus là qu'ailleurs, mais c'est moins vendeur.
+monde|Alcatraz|37.827|-122.423|Trois évadés ont disparu en 1962, sur un radeau en imperméables. On ne les a jamais retrouvés.
+monde|San Francisco|37.775|-122.419|Le brouillard y est si fréquent que les habitants lui ont donné un prénom : Karl.
+monde|Los Angeles|34.05|-118.24|La ville des anges, et des embouteillages.
+monde|Washington|38.9|-77.04|Attention : à l'autre bout du pays, il y a aussi un État qui s'appelle Washington.
+monde|Toronto|43.7|-79.4|La plus grande ville du Canada, mais pas sa capitale.
+monde|Québec|46.81|-71.21|La seule ville d'Amérique du Nord, au nord du Mexique, qui a gardé ses remparts.
+monde|Ottawa|45.42|-75.69|La capitale du Canada. Presque tout le monde répond Toronto ou Montréal.
+monde|Cancún|21.16|-86.85|Avant 1970, il n'y avait là qu'une poignée d'habitants et une cocoteraie.
+monde|Bogota|4.71|-74.07|La ville est à 2 600 mètres d'altitude : on y vient avec un pull.
+monde|Brasilia|-15.79|-47.88|Une capitale construite en moins de quatre ans, dont le plan ressemble à un avion.
+monde|La Paz|-16.5|-68.15|Ici, le métro est un téléphérique.
+monde|Les chutes d'Iguazú|-25.69|-54.44|Elles sont à cheval sur le Brésil et l'Argentine.
+monde|Santiago du Chili|-33.45|-70.67|On peut y skier et se baigner dans la même journée, si l'on se lève tôt.
+monde|La Martinique|14.65|-61.0|La montagne Pelée y a détruit la ville de Saint-Pierre en 1902.
+monde|La Guadeloupe|16.2|-61.5|Vue du ciel, l'île a la forme d'un papillon.
+monde|Mayotte|-12.83|45.15|Elle est devenue un département français en 2011.
+monde|Saint-Pierre-et-Miquelon|46.8|-56.2|Un bout de France à vingt-cinq kilomètres du Canada.
+monde|Casablanca|33.57|-7.59|Le film du même nom a été tourné en Californie.
+monde|Alger|36.75|3.06|On l'appelle « Alger la Blanche », pour la couleur de ses maisons.
+monde|Tunis|36.8|10.18|Les ruines de Carthage sont juste à côté.
+monde|Abidjan|5.35|-4.0|La plus grande ville de Côte d'Ivoire. La capitale est Yamoussoukro.
+monde|Lagos|6.45|3.4|Une des plus grandes villes d'Afrique, au Nigeria.
+monde|Addis-Abeba|9.02|38.75|Le nom veut dire « nouvelle fleur ».
+monde|Bagdad|33.31|44.36|C'est la ville des contes des Mille et Une Nuits.
+monde|Doha|25.29|51.53|La finale du Mondial 2022 s'est jouée juste à côté, à Lusail.
+monde|New Delhi|28.61|77.21|La capitale de l'Inde. On cite souvent Bombay, qui est surtout la capitale du cinéma.
+monde|Les Maldives|4.17|73.51|Le pays le plus plat du monde : son point le plus haut est à 2,40 mètres environ.
+monde|Shanghai|31.23|121.47|Son train magnétique, qui va à l'aéroport, a longtemps roulé à plus de 400 km/h.
+monde|Hiroshima|34.39|132.46|Tout le centre a été reconstruit après 1945.
+monde|Manille|14.6|120.98|C'est la capitale des Philippines.
+monde|Jakarta|-6.2|106.82|La ville s'enfonce : l'Indonésie construit une nouvelle capitale ailleurs.
+monde|Auckland|-36.85|174.76|La plus grande ville de Nouvelle-Zélande, construite sur une cinquantaine de volcans.
+monde|La Tasmanie|-42|146.6|Le diable de Tasmanie existe vraiment, et il ne tourne pas sur lui-même.
+europe|Bruges|51.21|3.22|Ses canaux lui valent le surnom de « Venise du Nord », comme une dizaine d'autres villes.
+europe|Palerme|38.12|13.36|C'est la capitale de la Sicile.
+europe|Turin|45.07|7.69|La ville de Fiat et de la pâte à tartiner au chocolat et aux noisettes.
+europe|Florence|43.77|11.25|Le vrai « David » de Michel-Ange est au musée. Celui de la place est une copie.
+europe|Vérone|45.44|10.99|On y montre le balcon de Juliette. Il a été ajouté vers 1940.
+europe|Valence, en Espagne|39.47|-0.38|C'est la patrie de la paella.
+europe|Benidorm|38.54|-0.13|Des gratte-ciel au bord de la plage. On la surnomme le « Manhattan » espagnol.
+europe|Majorque|39.6|3.0|La plus grande des îles Baléares.
+europe|Manchester|53.48|-2.24|Deux grands clubs de foot, et la ville d'Oasis.
+europe|Belfast|54.6|-5.93|C'est là qu'on a construit le Titanic.
+europe|Cologne|50.94|6.96|L'eau de Cologne vient bien de là.
+europe|Francfort|50.11|8.68|La Banque centrale européenne y a son siège.
+europe|Salzbourg|47.8|13.04|C'est la ville natale de Mozart.
+europe|Cracovie|50.06|19.94|Elle a été la capitale de la Pologne avant Varsovie.
+europe|Belgrade|44.8|20.46|Deux fleuves s'y rejoignent : la Save et le Danube.
+europe|Sofia|42.7|23.32|Une capitale qui porte un prénom.
+europe|Sarajevo|43.86|18.41|L'attentat de 1914 qui a déclenché la guerre y a eu lieu. Les JO d'hiver de 1984 aussi.
+europe|Bilbao|43.26|-2.93|Son musée Guggenheim est couvert de plaques de titane.
+europe|La Crète|35.2|24.9|Dans la légende, le Minotaure habite là.
+europe|Bergen|60.39|5.32|Il y pleut plus de deux cents jours par an.
+europe|Corfou|39.62|19.92|Sissi, l'impératrice, y avait un palais.
+france|Pau|43.3|-0.37|Henri IV y est né, au château.
+france|Deauville|49.36|0.07|Ses fameuses planches datent de 1923. Elles protégeaient les robes du sable.
+france|Le Touquet|50.52|1.59|Son nom complet est Le Touquet-Paris-Plage.
+france|Dunkerque|51.04|2.38|Au carnaval, le maire jette des harengs à la foule.
+france|Lens|50.43|2.83|Le stade Bollaert peut accueillir plus de monde que la ville n'a d'habitants.
+france|Amiens|49.89|2.3|Sa cathédrale est la plus vaste de France. Jules Verne a vécu dans la ville.
+france|Le parc Astérix|49.134|2.571|Il a ouvert en 1989, trois ans avant Disneyland Paris.
+france|Chamonix|45.92|6.87|Les premiers Jeux olympiques d'hiver y ont eu lieu, en 1924.
+france|Courchevel|45.415|6.634|L'aéroport de la station a une piste en pente, et pas de seconde chance.
+france|Valence|44.93|4.89|On y entre dans le Midi, selon la formule : « À Valence, le Midi commence. »
+france|Nîmes|43.84|4.36|Ses arènes romaines servent encore, pour des concerts.
+france|Arles|43.68|4.63|Van Gogh y a peint environ deux cents tableaux en quinze mois.
+france|Toulon|43.12|5.93|Le plus grand port militaire de France.
+france|Porto-Vecchio|41.59|9.28|Une des villes de Corse les plus visitées l'été.
+france|Rocamadour|44.8|1.62|Un village accroché à sa falaise, et un petit fromage de chèvre.
+france|Oradour-sur-Glane|45.93|1.04|Le village détruit en 1944 a été laissé tel quel, pour qu'on n'oublie pas.
+france|Bourges|47.08|2.4|Son Printemps fait venir des chanteurs depuis 1977.
+france|Domrémy, le village de Jeanne d'Arc|48.44|5.67|Le village s'appelle aujourd'hui Domrémy-la-Pucelle.
+france|Épernay|49.04|3.96|Sous l'avenue de Champagne, il y a plus de cent kilomètres de caves.
+france|Les Sables-d'Olonne|46.5|-1.78|Le Vendée Globe part et arrive là.
+france|Belle-Île-en-Mer|47.33|-3.19|C'est la plus grande des îles bretonnes.
+france|Quimper|48.0|-4.1|La ville des bols à oreilles avec le prénom dessus.
+france|Carnac|47.59|-3.08|Près de trois mille menhirs, plantés bien avant Obélix.
+france|Besançon|47.24|6.02|Victor Hugo y est né, et la ville a longtemps fabriqué des montres.
+france|Mulhouse|47.75|7.34|Un des plus grands musées automobiles du monde est là, avec sa collection de Bugatti.
+france|Poitiers|46.58|0.34|Charles Martel, 732 : la date que tout le monde retient.
+france|Chartres|48.45|1.49|Les vitraux de la cathédrale ont donné leur nom à un bleu.
+france|Le cap d'Agde|43.28|3.51|Célèbre pour ses plages, dont une où l'on bronze sans marques.
+france|Gergovie|45.71|3.12|Vercingétorix y a battu César, en 52 avant Jésus-Christ.
 `;

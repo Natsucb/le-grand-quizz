@@ -90,4 +90,24 @@ On l’oublie tout de suite|On s’en souvient toute sa vie|un repas, un film, u
 Vacances pourries|Vacances de rêve|une destination, une activité, un temps
 Petite faim|Repas de fête|un plat, un restaurant
 Pas pratique|Très pratique|un vêtement, un objet, un moyen de transport
+Pas confortable|Très confortable|un siège, une chaussure, une position pour dormir
+Se casse facilement|Incassable|un objet, une promesse, une matière
+Pas piquant|Bouche en feu|un plat, une sauce, un légume
+Pas collant|Très collant|une matière, un aliment, un ex
+Se fait en cinq minutes|Se fait en dix ans|un plat, des études, un travail
+Mauvais pour un premier rendez-vous|Parfait pour un premier rendez-vous|un lieu, un repas, un sujet de discussion
+Pas bronzé|Écrevisse|une célébrité, une personne en vacances, un métier
+Mauvais animal de compagnie|Animal de compagnie parfait|un animal
+Ne servirait à rien sur une île déserte|Vous sauverait la vie sur une île déserte|un objet
+Objet de l'ancien temps|Objet du futur|un objet, une machine, un vêtement
+Personne n'en parle|Tout le monde en parle|un film, une actualité, un régime
+On en rit tout de suite|On en rit dix ans plus tard|une bêtise, une photo, une chute
+Chanson qu'on oublie|Chanson qui reste dans la tête|une chanson
+Très mauvais voleur|Voleur de génie|un personnage, un animal, un métier
+Mauvais colocataire|Colocataire idéal|une célébrité, un personnage de film
+Ne fait pas mal du tout|Fait très mal|un accident, un soin, un sport
+Pas malin|Très rusé|un animal, un personnage, un politique
+Repas du lundi soir|Repas de mariage|un plat, une boisson, un dessert
+Sport de canapé|Sport de champion|un sport, une activité
+Se dit à voix basse|Se crie|un mot, une phrase, une nouvelle
 `;

@@ -492,4 +492,92 @@ Le squelette|2
 Le calendrier de l'Avent|1|Du 1er au 24 décembre.
 La galette|3|C'est à l'Épiphanie. Et le plus jeune passe sous la table.
 Rudolph|1|Le renne au nez rouge, inventé pour une publicité en 1939.
+# Japonais ou coréen ?|Japon|Corée du Sud|Ni l'un ni l'autre
+Le kimchi|2|Des légumes fermentés et piquants. Il y en a à tous les repas.
+Le karaoké|1|Le mot veut dire « orchestre vide ». L'ambiance, elle, dépend des voisins.
+« Squid Game »|2
+Hello Kitty|1|Selon sa marque, ce n'est pas un chat, c'est une petite fille.
+Samsung|2
+Le taekwondo|2
+Le nem|3|Il vient du Vietnam.
+Sony|1
+BTS|2
+Le panda géant|3|Il vit en Chine.
+# Louis : roi, artiste ou autre chose ?|Roi de France|Artiste|Autre chose
+Louis XIV|1
+Louis Vuitton|3|Il fabriquait des malles. Il était parti de chez lui à 13 ans, à pied.
+Louis de Funès|2
+Louis XVI|1
+Louis Armstrong|2|Son prénom se prononçait plutôt « Lewis », à l'anglaise.
+Louis-Philippe|1|Le dernier roi de France, à une couronne près.
+Louis Pasteur|3
+Louis XV|1
+Louis Blériot|3|Le premier à traverser la Manche en avion, en 1909.
+Louis IX|1|Plus connu sous le nom de Saint Louis.
+# Paris ou New York ?|Paris|New York|Les deux
+La statue de la Liberté|3|Celle de Paris est plus petite, sur une île de la Seine.
+Le Moulin-Rouge|1
+Central Park|2
+Un quartier appelé Chinatown|3|Celui de Paris est dans le treizième arrondissement.
+Broadway|2
+Le Sacré-Cœur|1
+Times Square|2
+Les catacombes ouvertes au public|3|New York a aussi les siennes, sous une vieille cathédrale.
+Le Centre Pompidou|1
+Wall Street|2
+# Boulangerie ou poissonnerie ?|Boulangerie|Poissonnerie|Ni l'un ni l'autre
+Le bulot|2
+La fougasse|1
+La limande|2
+Le bâtard|1|C'est un pain, entre la baguette et le gros pain.
+Le lieu noir|2
+La religieuse|1|Deux choux l'un sur l'autre, avec une collerette de crème.
+La raie|2
+Le paleron|3|C'est un morceau de bœuf. Essayez à côté.
+Le pet-de-nonne|1|Un beignet. Tout léger, d'où le nom, paraît-il.
+La plie|2
+# Pièce de théâtre ou plat en sauce ?|Pièce de théâtre|Plat|Ni l'un ni l'autre
+L'Avare|1
+La blanquette|2
+Tartuffe|1|Il y a aussi un dessert glacé italien, le tartufo. Avec un seul f.
+Le bourguignon|2
+Ruy Blas|1
+L'osso buco|2
+Phèdre|1
+Le waterzooi|2|Une spécialité de Gand, en Belgique.
+Andromaque|1
+La Joconde|3
+# Garçon, fille ou les deux ?|Prénom de garçon|Prénom de fille|Les deux
+Camille|3
+Gérard|1
+Dominique|3
+Solène|2
+Claude|3|Claude François d'un côté, Claude Chirac de l'autre.
+Gaston|1
+Sacha|3
+Maxence|1
+Charlie|3
+Apolline|2
+# Chaud ou froid ?|Se mange chaud|Se mange froid|Les deux
+Le gaspacho|2|C'est une soupe froide. Ne la passez pas au micro-ondes.
+La raclette|1
+Le carpaccio|2
+La tartiflette|1
+Le café|3|Glacé, ça marche aussi.
+Le sorbet|2
+La fondue|1
+La quiche|3|Le lendemain, debout, devant le frigo.
+Le taboulé|2
+Le pot-au-feu|1
+# Lac, mer ou fleuve ?|Lac|Mer|Fleuve
+Le Titicaca|1|Entre le Pérou et la Bolivie, à 3 800 mètres d'altitude.
+L'Adriatique|2
+Le Danube|3
+Le Baïkal|1|Le plus profond du monde, en Sibérie.
+L'Amazone|3
+La Baltique|2
+Le Léman|1|Ne dites pas « lac de Genève » à un habitant de Lausanne.
+La Tamise|3
+L'Égée|2
+Le Mékong|3
 `;

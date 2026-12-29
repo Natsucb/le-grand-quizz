@@ -342,4 +342,58 @@ Qu'a-t-on au bout des doigts ?|Les ongles
 Quel est le plus gros doigt de la main ?|Le pouce
 De quelle couleur est le sang ?|Rouge
 Par où respire-t-on, à part la bouche ?|Le nez
+# Le wagon de la plage
+Que met-on sur la peau pour ne pas brûler ?|De la crème solaire
+Que construit-on avec un seau et une pelle ?|Un château de sable
+Quel animal marche de travers ?|Le crabe
+Quel drapeau interdit la baignade ?|Le rouge
+Que met-on à ses pieds, avec un bruit de claquement ?|Des tongs
+Quel oiseau vole les frites ?|La mouette (ou le goéland)
+Quel jeu se joue avec des boules et un cochonnet ?|La pétanque
+Dans quoi souffle-t-on pour gonfler un matelas ?|La valve
+# Le wagon du bureau
+Avec quoi agrafe-t-on ?|Une agrafeuse
+Que boit-on à la pause ?|Du café (ou du thé)
+Comment appelle-t-on le jour où on ne travaille pas grâce à une fête ?|Un jour férié
+Que met-on dans une photocopieuse ?|Du papier
+Quel jour commence la semaine de travail, en général ?|Lundi
+Comment appelle-t-on celui qui commande ?|Le chef (ou le patron)
+Que reçoit-on à la fin du mois ?|Son salaire
+Que fait-on quand on arrête de travailler pour toujours ?|On prend sa retraite
+# Le wagon des chevaliers
+Que porte un chevalier pour se protéger la tête ?|Un casque (ou un heaume)
+Quel animal monte-t-il ?|Un cheval
+Quel roi avait une table ronde ?|Le roi Arthur
+Où vit un seigneur ?|Dans un château fort
+Que doit-on baisser pour entrer dans un château fort ?|Le pont-levis
+Quelle bête crache du feu dans les contes ?|Le dragon
+Que tient un chevalier dans l'autre main que l'épée ?|Un bouclier
+Comment s'appelle le combat à cheval avec des lances ?|La joute (ou un tournoi)
+# Le wagon des bébés
+Que change-t-on plusieurs fois par jour ?|La couche
+Dans quoi boit un bébé ?|Un biberon
+Que chante-t-on pour l'endormir ?|Une berceuse
+Que suce-t-il pour se calmer ?|Une tétine (ou son pouce)
+Dans quoi le promène-t-on ?|Une poussette (ou un landau)
+Qu'est-ce qui pousse et le fait pleurer ?|Ses dents
+Quel objet tout doux ne faut-il jamais perdre ?|Son doudou
+Que fait-il avant de marcher ?|Il se met à quatre pattes
+# Le wagon de l'Amérique
+Quel est le grand oiseau du blason américain ?|L'aigle (ou le pygargue)
+Quelle est la monnaie des États-Unis ?|Le dollar
+Où habite le président ?|À la Maison-Blanche
+Quelle ville du désert est pleine de casinos ?|Las Vegas
+Quel plat rond met-on entre deux pains ?|Un steak haché (ou un hamburger)
+Dans quelle ville est Hollywood ?|Los Angeles
+Quelle fête se passe le quatrième jeudi de novembre ?|Thanksgiving
+Combien d'États y a-t-il ?|Cinquante
+# Le wagon du Japon
+Quelle est la capitale ?|Tokyo
+Quel plat mélange riz et poisson cru ?|Le sushi (ou le maki)
+Avec quoi mange-t-on ?|Des baguettes
+Comment s'appelle la bande dessinée japonaise ?|Le manga
+Quel sport oppose deux hommes très lourds ?|Le sumo
+Quel arbre fleurit en rose au printemps ?|Le cerisier
+Comment s'appelle le train très rapide ?|Le Shinkansen
+Que chante-t-on dans une petite salle entre amis ?|Du karaoké
 `;

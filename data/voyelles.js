@@ -181,4 +181,67 @@ fete|Poisson d'avril|Une farce
 corps|Colonne vertébrale|Le corps
 corps|Cage thoracique|Le corps
 myth|Le cheval de Troie|Une légende
+cine|Le Fabuleux Destin d'Amélie Poulain|Un film
+cine|OSS 117 : Le Caire, nid d'espions|Un film
+cine|Qu'est-ce qu'on a fait au Bon Dieu ?|Un film
+cine|Le Grand Blond avec une chaussure noire|Un film
+cine|Gladiator|Un film
+cine|Le Parrain|Un film
+cine|Interstellar|Un film
+disney|La Petite Sirène|Un Disney
+disney|Les Mondes de Ralph|Un Disney
+disney|Vaiana, la légende du bout du monde|Un Disney
+serie|Grey's Anatomy|Une série
+serie|Dix pour cent|Une série
+serie|Les Mystères de l'amour|Une série
+zik|Aux Champs-Élysées|Une chanson
+zik|Alors on danse|Une chanson
+zik|La Vie en rose|Une chanson
+zik|Mylène Farmer|Une chanteuse
+zik|Indochine|Un groupe
+lit|Le Petit Prince|Un livre
+lit|Les Fleurs du mal|Un livre
+lit|Au Bonheur des Dames|Un livre
+lit|Cyrano de Bergerac|Une pièce de théâtre
+geo|Nouvelle-Orléans|Une ville
+geo|Saint-Pétersbourg|Une ville
+geo|Royaume-Uni|Un pays
+geo|Nouvelle-Calédonie|Une île
+geo|Cordillère des Andes|Des montagnes
+food|Choucroute garnie|Un plat
+food|Pommes dauphine|Ça se mange
+food|Fondue savoyarde|Un plat
+food|Pain au chocolat|Ça se mange
+food|Île flottante|Un dessert
+food|Bouillabaisse|Un plat
+nat|Rhinocéros|Un animal
+nat|Libellule|Un animal
+nat|Poisson-clown|Un animal
+hist|Vercingétorix|Un personnage historique
+hist|Léonard de Vinci|Un personnage historique
+hist|La Révolution française|Un moment d'histoire
+sport|Planche à voile|Un sport
+sport|Course d'orientation|Un sport
+sport|Zinédine Zidane|Un sportif
+sport|Teddy Riner|Un sportif
+tele|Le Bigdil|Une émission
+tele|Attention à la marche|Une émission
+tele|Recherche appartement ou maison|Une émission
+quot|Grille-pain|Un objet
+quot|Sèche-cheveux|Un objet
+quot|Boîte aux lettres|Un objet
+quot|Carte de fidélité|Un objet
+lang|Mettre les pieds dans le plat|Une expression
+lang|Avoir le cœur sur la main|Une expression
+lang|Chercher midi à quatorze heures|Une expression
+lang|Tomber dans les pommes|Une expression
+myst|Triangle des Bermudes|Un lieu mystérieux
+peur|Vendredi 13|Un film qui fait peur
+vacan|Montagnes russes|Une attraction
+vacan|Auto-tamponneuses|Une attraction
+cheva|Pont-levis|Un mot du château fort
+espion|Agent secret|Un métier
+paris|Moulin-Rouge|Un lieu de Paris
+usa|Hollywood Boulevard|Un lieu des États-Unis
+nippon|Pays du Soleil-Levant|Un surnom de pays
 `;

@@ -326,4 +326,191 @@ trone|Un acteur du « Seigneur des anneaux » avait rencontré Tolkien.|V|Christ
 mechant|Le masque du tueur d'« Halloween » était un masque de « Star Trek ».|V|Celui du capitaine Kirk, acheté moins de deux dollars et repeint en blanc.
 mechant|Le même acteur portait le costume de Dark Vador et faisait sa voix.|F|David Prowse était dessous, et James Earl Jones parlait.
 mechant|Dans « Les Dents de la mer », on voit le requin dès les premières minutes.|F|Il faut attendre plus d'une heure. Le requin mécanique tombait tout le temps en panne.
+peur|Le bruit de la douche de « Psychose » a été fait en poignardant un melon.|V|Hitchcock avait fait essayer plusieurs melons au bruiteur.
+peur|« Le Projet Blair Witch » a été tourné en noir et blanc uniquement.|F|Il mélange la couleur et le noir et blanc.
+peur|Le mot « vampire » désigne aussi une vraie chauve-souris qui boit du sang.|V|Elle vit en Amérique et boit deux cuillères à soupe par nuit, surtout sur des vaches.
+tennis|Le nom de Roland-Garros vient d'un joueur de tennis.|F|C'était un aviateur. Il jouait un peu, mais il était surtout connu pour avoir traversé la Méditerranée.
+tennis|À Wimbledon, un faucon chasse les pigeons.|V|Il s'appelle Rufus, et il a son propre badge d'accès.
+tennis|Le tennis descend du jeu de paume, qui se jouait au départ à la main.|V|D'où son nom. Et « tennis » vient de « Tenez ! », ce qu'on criait avant de servir.
+velo|Au début du XXe siècle, des coureurs du Tour ont pris le train pour tricher.|V|En 1904, les quatre premiers du classement ont été éliminés, entre autres pour ça.
+velo|Le dernier du Tour de France a droit à un maillot officiel.|F|Il a juste un surnom : la lanterne rouge, comme celle qu'on accrochait au dernier wagon.
+velo|Un coureur du Tour peut brûler plus de 6 000 calories dans une étape de montagne.|V|Trois fois ce que mange un adulte dans la journée. Certains avalent des pâtes dès le petit déjeuner.
+combat|Au catch, le gagnant est décidé à l'avance.|V|Mais les chutes et les blessures, elles, sont bien réelles.
+combat|Au sumo, il n'y a pas de catégories de poids.|V|Un lutteur de 100 kilos peut donc tomber sur un adversaire de 200. Chez les pros en tout cas.
+combat|Le karaté utilise des épées en bois.|F|Karaté veut dire « main vide ».
+monta|L'air du sommet de l'Everest contient trois fois moins d'oxygène à chaque inspiration.|V|C'est pour ça que presque tout le monde y monte avec une bouteille.
+monta|Le mont Blanc a toujours la même hauteur.|F|La neige du sommet change. On le remesure tous les deux ans.
+monta|L'eau bout à une température plus basse en haut d'une montagne.|V|Autour de 85 degrés en haut du mont Blanc. Les pâtes y sont donc plus longues à cuire.
+meteo|Il peut faire trop froid pour qu'il neige.|F|Il neige même en Antarctique. Mais comme l'air très froid est sec, il neige très peu.
+meteo|Chaque seconde, il y a des dizaines d'éclairs dans le monde.|V|Entre 40 et 50. La Terre ne s'arrête donc jamais d'avoir de l'orage quelque part.
+meteo|Une goutte de pluie a la forme d'une larme.|F|Elle est ronde, et les plus grosses ressemblent à un petit pain à hamburger.
+jardin|Une tomate se garde mieux au réfrigérateur.|F|Le froid lui fait perdre son goût. Laissez-la sur la table.
+jardin|Les plantes peuvent « appeler » des insectes au secours.|V|Attaqué par des chenilles, le maïs lâche une odeur qui attire de petites guêpes. Elles s'occupent du reste.
+jardin|Il faut couper la queue des cerises pour qu'elles mûrissent après la cueillette.|F|Les cerises ne mûrissent plus du tout une fois cueillies, avec ou sans queue.
+pain|La croûte blanche du camembert est une moisissure.|V|Un petit champignon, le Penicillium. Et oui, ça se mange.
+pain|L'ancêtre du croissant vient d'Autriche.|V|C'était le « kipferl » de Vienne. D'où le mot « viennoiserie ». La pâte feuilletée, elle, est bien française.
+pain|Charles de Gaulle se plaignait de gouverner un pays aux centaines de fromages.|V|« Comment voulez-vous gouverner un pays où il existe 258 variétés de fromage ? » Le chiffre change selon les versions.
+antik|Les pyramides ont été bâties par des esclaves fouettés.|F|C'étaient des ouvriers payés en pain et en bière. On a retrouvé leur village et leurs tombes.
+antik|Les Romains se levaient tous les matins pour voter pour leur empereur.|F|Personne ne l'élisait. L'armée, en revanche, avait souvent son mot à dire.
+antik|Dans les toilettes publiques romaines, on s'asseyait côte à côte.|V|Sans cloisons. On discutait, et une éponge au bout d'un bâton servait à tout le monde.
+cheva|Les gens du Moyen Âge croyaient presque tous que la Terre était plate.|F|Les savants savaient qu'elle était ronde depuis les Grecs. L'histoire de la Terre plate vient surtout du XIXe siècle.
+cheva|Au Moyen Âge, il existait des bains publics dans les villes.|V|On les appelait des étuves. Paris en comptait une bonne vingtaine.
+cheva|Un chevalier en armure qui tombait ne pouvait pas se relever.|F|Une armure pesait 20 à 25 kilos bien répartis. On pouvait courir et monter à cheval avec.
+pirate|Les pirates faisaient souvent marcher leurs prisonniers sur la planche.|F|C'est surtout une image de livres et de films.
+pirate|Des pirates votaient pour choisir leur capitaine.|V|Et s'il était mauvais, on le remplaçait. Il y avait même des indemnités prévues pour une jambe perdue.
+pirate|Il n'y a plus aucun pirate sur les mers aujourd'hui.|F|Il y a encore des attaques chaque année, surtout en Asie du Sud-Est et près de l'Afrique.
+espion|La CIA a essayé d'utiliser un chat comme espion.|V|Avec un micro dans l'oreille et une antenne dans la queue. Le projet a coûté des millions et n'a jamais servi.
+espion|James Bond commande son vodka-martini à la cuillère, pas au shaker.|F|C'est l'inverse : au shaker, pas à la cuillère.
+espion|Des pigeons équipés d'appareils photo ont servi à l'armée.|V|Pendant la Première Guerre mondiale, avec un petit appareil accroché au ventre.
+scene|À la Comédie-Française, on peut encore voir le fauteuil de Molière.|V|Celui de sa dernière représentation, tout usé, est exposé derrière une vitre.
+scene|Au temps de Shakespeare, Juliette était jouée par un garçon.|V|Les femmes n'avaient pas le droit de monter sur scène en Angleterre.
+scene|On peut dire « corde » dans un théâtre sans problème.|F|C'est un mot interdit, qui porte malheur. On dit « guinde », « fil » ou « bout ».
+paris|Il n'y a aucun panneau stop dans Paris.|V|Le dernier, dans le 16e, a disparu il y a une dizaine d'années.
+paris|La tour Eiffel a déjà été vendue par un escroc.|V|Victor Lustig, en 1925. Il l'a vendue à un ferrailleur, trop honteux pour porter plainte.
+paris|Paris est plus grande que Marseille en surface.|F|Marseille est plus de deux fois plus étendue : 240 km² contre 105.
+usa|La Maison-Blanche a déjà été incendiée par les Anglais.|V|En 1814. On raconte qu'ils ont d'abord mangé le dîner du président, qui était encore chaud.
+usa|La ville de New York s'appelait La Nouvelle-Amsterdam.|V|Fondée par des Hollandais, puis prise par les Anglais en 1664.
+usa|Les États-Unis ont une frontière avec la Russie sur terre.|F|Mais deux îles, une dans chaque pays, sont à moins de 4 kilomètres l'une de l'autre.
+nippon|Au Japon, on lit les mangas de droite à gauche.|V|Les premiers traduits en français étaient imprimés à l'envers. Du coup, tous les héros étaient gauchers.
+nippon|Au Japon, il faut laisser un gros pourboire au restaurant.|F|On risque même de vous courir après pour vous rendre l'argent.
+nippon|Les pastèques carrées existent vraiment au Japon.|V|On les fait pousser dans une boîte. Elles coûtent très cher et ne sont pas bonnes : c'est pour décorer.
+vacan|On bronze aussi à travers la vitre d'une voiture.|F|Le verre arrête les UVB, ceux qui font bronzer. Mais pas tous les UVA, qui font vieillir la peau.
+vacan|On peut prendre un coup de soleil sous les nuages.|V|Une bonne partie des UV passe quand même.
+vacan|Le sable des plages vient de la mer, qui le fabrique avec du sel.|F|Ce sont surtout des roches et des coquillages usés pendant des milliers d'années.
+bebe|On ne se souvient presque jamais de ses deux premières années.|V|Le cerveau grandit trop vite. Vos « souvenirs » viennent souvent des photos.
+bebe|Un nouveau-né pleure de vraies larmes dès le premier jour.|F|Il crie très bien, mais les larmes n'arrivent qu'au bout de quelques semaines.
+bebe|Les jumeaux ont toujours les mêmes empreintes digitales.|F|Même les vrais jumeaux ont des empreintes différentes.
+nom|En France, un officier d'état civil peut signaler un prénom ridicule à la justice.|V|Un juge a déjà refusé « Nutella » et « Fraise ».
+nom|Le prénom Clémentine vient du fruit.|F|C'est l'inverse, ou presque : le fruit porte le nom d'un religieux, le frère Clément.
+nom|Le mot « poubelle » vient d'un nom de famille.|V|Eugène Poubelle, préfet de la Seine. Ses descendants ont dû en entendre, à l'école.
+danse|Le rock acrobatique est une épreuve des Jeux olympiques.|F|Il est reconnu par le comité, mais il n'a jamais été au programme.
+danse|La danse classique utilise surtout des mots italiens.|F|Tous les mots sont français, partout dans le monde : plié, jeté, entrechat.
+danse|La valse se danse sur quatre temps.|F|Trois : un, deux, trois, et on recommence.
+argent|Les pièces en euros ont une face différente selon les pays.|V|La face avec le chiffre est commune. L'autre, chaque pays la choisit.
+argent|Un commerçant peut refuser qu'on le paie avec cent pièces.|V|Il a le droit d'en refuser au-delà de cinquante par achat.
+maths|Un carré est un rectangle.|V|Il a quatre angles droits, c'est tout ce qu'on demande à un rectangle.
+droit|Trouver un billet par terre et le garder peut être considéré comme un vol.|V|En théorie, il faut le rapporter aux objets trouvés.
+moto|À moto, on se penche du côté du virage.|V|Sinon, la moto vous le fait vite comprendre.
+moto|Les motards se saluent en levant deux doigts.|V|En forme de V. Même quand ils ne se connaissent pas.
+rap|Orelsan a joué dans un film qu'il a coécrit, « Comment c'est loin ».|V|Avec son copain Gringe. Le film raconte deux types qui n'arrivent pas à écrire une chanson.
+rap|Diam's rappe toujours sur scène chaque été.|F|Elle a arrêté en 2012 et mené une vie loin de la musique.
+relig|Le pape habite dans un pays qui n'est pas l'Italie.|V|Le Vatican, le plus petit pays du monde, au milieu de Rome.
+relig|Bouddha était à l'origine un prince.|V|Il a quitté son palais, sa femme et son fils pour chercher la sagesse.
+pol|On vote à partir de 16 ans en France.|F|18 ans. En Autriche, en revanche, c'est bien 16 ans.
+pol|Les Françaises ont le droit de vote depuis 1944.|V|Elles s'en sont servies pour la première fois en avril 1945.
+mode|Le mot « denim » vient d'une ville française.|V|« De Nîmes ».
+boire|Le bouchon de champagne peut sortir à plus de 50 kilomètres à l'heure.|V|La pression dans la bouteille est trois fois celle d'un pneu de voiture.
+boire|Le vin rouge vient toujours de raisin à la chair rouge.|F|La chair est presque toujours blanche. C'est la peau qui colore.
+maison|Une lumière LED consomme beaucoup moins qu'une ancienne ampoule.|V|Près de dix fois moins pour la même lumière.
+maison|Le marchand de meubles IKEA donne des prénoms et des noms de lieux à ses produits.|V|Son fondateur était dyslexique et se trompait dans les numéros.
+etr|La langue la plus parlée comme langue maternelle est l'anglais.|F|C'est le chinois mandarin. L'espagnol est deuxième.
+etr|Le mot allemand « Handschuh », le gant, veut dire mot à mot « chaussure de main ».|V|Les Allemands sont des gens logiques.
+boulot|Le 1er mai est le seul jour férié obligatoirement chômé en France.|V|Les autres dépendent de l'entreprise. Sauf pour les hôpitaux, les trains et quelques courageux.
+boulot|Il existe des testeurs de toboggans aquatiques.|V|Un Anglais a fait ce métier pendant des années pour une agence de voyages.
+philo|Le bac de philo existe depuis Napoléon.|V|Il est arrivé avec la création du bac, en 1808.
+mer|Le triangle des Bermudes avale plus de bateaux que les autres mers.|F|Pas plus qu'ailleurs, par rapport au trafic. C'est surtout un très bon sujet de livre.
+mer|La mer Morte est tellement salée qu'on y flotte sans nager.|V|Près de dix fois plus salée que l'océan. Évitez d'y aller juste après vous être rasé.
+web|La première vidéo de YouTube montre un homme devant des éléphants.|V|Dix-neuf secondes au zoo de San Diego, par l'un des fondateurs.
+web|Le Wi-Fi est l'abréviation de « Wireless Fidelity ».|F|C'est juste un nom de marque qui sonnait bien, trouvé par une agence de pub.
+treal|Loana et Christophe ont gagné « Loft Story » en 2001.|V|Plus de sept millions de personnes regardaient le soir de la finale : la moitié des télés allumées.
+treal|Le premier « Koh-Lanta » a été présenté par Denis Brogniart.|F|C'était Hubert Auriol, l'ancien pilote du Dakar.
+snack|Le roi du poulet frit, le Colonel Sanders, a vraiment existé.|V|Il a commencé à vendre son poulet dans une station-service. Il était colonel, mais seulement d'honneur.
+toutou|Un chat retombe toujours sur ses pattes, même d'un tabouret.|F|Il lui faut un peu de hauteur pour se retourner.
+toutou|Un chien transpire surtout par les pattes.|V|Pour se rafraîchir, il compte plutôt sur sa langue.
+toutou|Les chats dorment plus de la moitié de la journée.|V|Entre 12 et 16 heures. Et ils vous regardent quand même comme si c'était vous le paresseux.
+dino|Le T. rex avait plusieurs dents de plus de 20 centimètres.|V|En comptant la racine. Il en perdait et elles repoussaient.
+dino|Les ptérodactyles étaient des dinosaures.|F|C'étaient des reptiles volants. Des cousins.
+dino|Il y a eu des dinosaures en France.|V|On a retrouvé des milliers d'œufs près d'Aix-en-Provence.
+record|Le plus grand bateau de croisière du monde est plus long que la tour Eiffel n'est haute.|V|L'« Icon of the Seas » fait 365 mètres.
+record|Le guépard peut courir vite pendant une heure.|F|Trente secondes, à peine. Après, il doit se reposer.
+noelt|En Australie, on fête parfois Noël à la plage.|V|C'est l'été là-bas. Le Père Noël arrive de temps en temps en surf.
+noelt|Le sapin de Noël vient de Provence.|F|Il vient d'Alsace et d'Allemagne. La Provence a donné les santons.
+college|Après « après que », on met l'indicatif.|V|« Après qu'il est parti ». Personne ne le fait, même pas les journalistes.
+college|Victor Hugo a écrit « Les Trois Mousquetaires ».|F|C'est Alexandre Dumas.
+jo|Les Jeux olympiques n'ont jamais été annulés.|F|1916, 1940 et 1944, à cause des guerres. Ceux de 2020 ont juste été décalés.
+basket|Wembanyama a été choisi en premier à la draft NBA 2023.|V|2,24 mètres. Il fait aussi des échecs dans la rue, sous la pluie, avec des inconnus.
+basket|Au basket, on a le droit de botter le ballon avec le pied.|F|C'est même sifflé, si c'est fait exprès.
+rugby|Au rugby, les arbitres portent un micro.|V|On entend tout ce qu'ils disent. Certains sont devenus célèbres pour leur calme.
+rugby|Au rugby, on a le droit de plaquer un joueur qui n'a pas le ballon.|F|C'est une faute, et souvent un carton.
+bolide|Le volant d'une Formule 1 coûte plus cher que beaucoup de voitures.|V|Des dizaines de milliers d'euros, avec une vingtaine de boutons.
+bolide|Les pilotes de Formule 1 changent de vitesse avec un levier.|F|Avec des palettes derrière le volant, depuis plus de trente ans.
+poke|Une carte Pokémon s'est vendue plus de quinze millions de dollars.|V|Une « Pikachu Illustrator », vendue par le youtubeur Logan Paul en février 2026.
+poke|Pikachu est inspiré d'un écureuil.|V|C'est ce que raconte sa dessinatrice. Il avait la bouche pleine de réserves.
+trone|Un gobelet de café a été oublié dans une scène de la saison 8 de « Game of Thrones ».|V|Posé tranquillement devant Daenerys. Il a été effacé quelques jours plus tard.
+trone|« Le Retour du roi » a gagné onze Oscars.|V|Onze nominations, onze victoires.
+mechant|Le chat du chef du Spectre, dans « James Bond », est noir.|F|Il est blanc, et il a l'air plus méchant que son maître.
+geo|La Turquie est à la fois en Europe et en Asie.|V|À Istanbul, on change de continent en prenant le métro.
+sci|Le son se déplace plus vite dans l'eau que dans l'air.|V|Plus de quatre fois plus vite. Les baleines s'entendent à des centaines de kilomètres.
+nat|Les hippocampes mâles portent les bébés.|V|La femelle dépose ses œufs dans sa poche, et il se débrouille.
+cine|Dans « Titanic », c'est James Cameron qui a fait le dessin de Rose.|V|Les mains qu'on voit sont les siennes. Il est gaucher, alors on a retourné l'image.
+serie|Dans « Friends », les acteurs principaux ont négocié ensemble leurs salaires.|V|Jusqu'à un million de dollars par épisode pour chacun.
+serie|« Game of Thrones » a été tournée en grande partie en Espagne, Croatie et Irlande du Nord.|V
+serie|Dans « Les Simpson », Bart a 10 ans depuis plus de trente ans.|V|Lui, la rentrée en sixième, il n'est pas pressé.
+zik|Beethoven a fini sa vie complètement sourd.|V|À la première de la Neuvième, on a dû le retourner pour qu'il voie le public applaudir.
+zik|Les quatre Beatles savaient tous lire la musique.|F|Aucun ne savait la lire. Ça ne les a pas trop gênés.
+art|La « Vénus de Milo » a perdu ses bras pendant la Révolution.|F|On l'a trouvée sans bras, en 1820, sur une île grecque.
+art|Degas ne peignait que des danseuses.|F|Aussi des chevaux, des repasseuses et des femmes au bain.
+lit|Le premier « Harry Potter » est sorti avant l'an 2000.|V|En 1997.
+lit|Jules Verne a fait le tour du monde en quatre-vingts jours.|F|Il a surtout voyagé dans son bureau d'Amiens. Une journaliste, Nellie Bly, l'a fait en 72 jours.
+lit|Le mot « kleenex » se trouve dans le dictionnaire français.|V
+sport|Au bowling, un strike, c'est quand on fait tomber toutes les quilles d'un coup.|V
+sport|Le golf a été joué sur la Lune.|V|Par Alan Shepard, en 1971. Il a tapé deux balles, qui y sont toujours.
+food|La carotte rend aimable.|F|On le dit aux enfants. Aucun effet constaté.
+food|Les bananes sont légèrement radioactives.|V|À cause du potassium. Il faudrait en manger des millions d'un coup pour s'inquiéter.
+jv|Tetris a été inventé en Union soviétique.|V|Par Alexeï Pajitnov, en 1984. Il a mis des années à toucher de l'argent avec.
+jv|La PlayStation est née d'une dispute avec Nintendo.|V|Les deux marques devaient faire une console ensemble. Nintendo a changé d'avis, et Sony s'est vengé.
+jv|Mario est le nom d'un vrai propriétaire d'entrepôt.|V|Mario Segale, qui louait un hangar à Nintendo aux États-Unis.
+anime|« One Piece » compte plus de 1 000 épisodes.|V|Il faudrait plus de quinze jours sans dormir pour tout voir.
+disney|Walt Disney s'est fait congeler après sa mort.|F|Il a été incinéré. Mais la rumeur ne veut pas mourir, elle.
+disney|« Toy Story 2 » a failli être effacé pour de bon.|V|Une salariée en avait une copie chez elle, sur l'ordinateur de la maison.
+impro|Il est interdit de mourir à Longyearbyen, dans l'Arctique.|F|C'est une légende, mais presque vraie : on n'y enterre plus personne, parce que le sol gelé conserve les corps.
+impro|Le Royaume-Uni a déjà fait la guerre pour un cochon.|V|En 1859, contre les Américains, sur une petite île. Un seul mort : le cochon.
+impro|Il existe un concours du meilleur imitateur de mouette.|V|En Belgique, à La Panne. Un garçon anglais de 9 ans y a fait sensation en 2024.
+lang|« Oiseau » est le plus court mot qui contient les cinq voyelles a, e, i, o, u.|V|Et on n'en prononce aucune comme elle s'écrit.
+myth|Le jeudi porte le nom d'un dieu romain.|V|Jupiter. En anglais, « Thursday », c'est le jour de Thor.
+myth|Mercure est le dieu romain des voyageurs et des voleurs.|V|Et des commerçants aussi. Les Romains ne faisaient pas de différence.
+myth|Aphrodite est la déesse de la guerre.|F|De l'amour. La guerre, c'est Arès et Athéna.
+tech|Le premier SMS disait « Joyeux Noël ».|V|Envoyé en décembre 1992, en Angleterre. Le téléphone qui l'a reçu ne pouvait pas répondre.
+tech|Un ordinateur de la mission Apollo était moins puissant qu'un téléphone d'aujourd'hui.|V|De très, très loin.
+region|La Corse a été italienne avant d'être française.|V|Génoise, plus exactement. La France l'a récupérée en 1768, un an avant la naissance de Napoléon.
+corps|Un bâillement est contagieux, même quand on lit le mot.|V|Vous venez peut-être de bâiller.
+espace|Dans l'espace, on grandit de quelques centimètres.|V|La colonne se détend. Au retour, on reperd tout, avec le mal de dos en prime.
+marque|Nintendo fabriquait des cartes à jouer avant les jeux vidéo.|V|Depuis 1889. Elle en vend encore au Japon.
+marque|Le logo de Toblerone a longtemps caché un ours.|V|Dans le dessin de la montagne. C'était l'emblème de Berne, la ville du chocolat.
+nostal|La cassette audio se rembobinait avec un crayon.|V|Le six pans allait pile dans le trou.
+nostal|Le Minitel n'a été arrêté qu'en 2012.|V|Des agriculteurs s'en servaient encore tous les jours.
+quot|En France, on peut enterrer son poisson rouge dans son jardin.|V|Et même un chien, à condition qu'il pèse moins de 40 kilos.
+quot|Il faut toujours rincer les pots de yaourt avant de les jeter au tri.|F|Il suffit de bien les vider.
+monde|En Islande, beaucoup de gens n'ont pas de vrai nom de famille.|V|On ajoute « -son » ou « -dóttir » au prénom du père ou de la mère. L'annuaire est classé par prénoms.
+fete|La fête des Mères a la même date partout dans le monde.|F|En mai dans beaucoup de pays, en mars au Royaume-Uni.
+fete|La galette des rois a déjà changé de nom pendant la Révolution.|V|On l'a appelée « galette de l'Égalité ». Les rois n'étaient plus trop à la mode.
+swars|Yoda était une marionnette dans les premiers films.|V|Animée par Frank Oz, qui faisait aussi Miss Piggy.
+swars|« Star Wars » se passe dans le futur.|F|« Il y a bien longtemps, dans une galaxie très lointaine… »
+swars|Chewbacca a été inspiré par un chien.|V|Celui de George Lucas, un grand malamute qui montait à l'avant de la voiture. Il s'appelait Indiana.
+heros|Spider-Man a d'abord été refusé par l'éditeur.|V|Le patron de Marvel trouvait que les gens détestaient les araignées.
+heros|Deadpool sait qu'il est dans une bande dessinée.|V|Il parle au lecteur, et ça agace tous les autres héros.
+fanta|Le quai 9 ¾ existe à la gare de King's Cross.|V|Avec un demi-chariot planté dans le mur, une file d'attente et une boutique.
+fanta|Le prénom de Voldemort est Tom.|V|Tom Elvis Jedusor. « Elvis », c'est seulement dans la version française, pour que l'anagramme marche.
+fanta|Harry Potter et Voldemort ont tous les deux des baguettes à plume de phénix.|V|Du même phénix.
+foot|Un but marqué directement sur une touche ne compte pas.|V|Si quelqu'un la touche au passage, si.
+foot|La Coupe du monde a déjà été volée.|V|En 1966, en Angleterre. C'est un chien, Pickles, qui l'a retrouvée sous une haie.
+foot|Un match de foot dure deux fois 40 minutes.|F|Deux fois 45. Les 40 minutes, c'est au rugby.
+celeb|Brad Pitt a déjà porté un costume de poulet pour un petit boulot.|V|Devant un restaurant de Los Angeles, avant d'être connu.
+celeb|D'après l'ancien majordome de Diana, le roi Charles III fait repasser ses lacets.|V|C'est bien ce qu'il a raconté. Le roi, lui, a démenti une partie de ces histoires.
+celeb|Leonardo DiCaprio doit son prénom à Léonard de Vinci.|V|Sa mère a senti un coup de pied devant un tableau du peintre, à Florence.
+auto|La première amende pour excès de vitesse a été donnée à 13 kilomètres à l'heure.|V|En Angleterre, en 1896. La limite était de 3 kilomètres à l'heure. Le policier l'a rattrapé à vélo.
+auto|Il faut klaxonner deux fois avant de doubler en France.|F|Le klaxon sert à prévenir d'un danger immédiat, rien d'autre.
+jeux|Le Monopoly a été inventé pour critiquer les propriétaires.|V|Par une Américaine, Lizzie Magie, en 1904. Le message s'est un peu perdu.
+polar|Agatha Christie a disparu pendant onze jours.|V|En 1926. On l'a retrouvée dans un hôtel, inscrite sous le nom de la maîtresse de son mari.
+polar|La criminelle Violette Nozière a été guillotinée.|F|Sa peine a été changée, puis elle a été libérée et même réhabilitée.
+polar|Un détecteur de mensonges ne se trompe jamais.|F|Il mesure le stress. On peut être innocent et très stressé.
+voyage|Big Ben est le nom de la cloche, pas de la tour.|V|La tour s'appelle Elizabeth Tower depuis 2012.
+amour|Les manchots changent de partenaire chaque jour.|F|Beaucoup retrouvent le même d'une année sur l'autre. Certains offrent même un caillou.
+tele|L'Australie participe à l'Eurovision.|V|Depuis 2015. Personne ne sait très bien pourquoi, mais tout le monde est content.
+tele|Fort Boyard a servi de prison.|V|Après la Commune, notamment. Il était trop petit et trop tard pour servir de fort.
+tele|Le journal de 20 heures existe en France depuis 1949.|V|Au début, il n'y avait même pas de présentateur à l'écran.
+rire|Rire fait travailler les abdos.|V|Ça ne remplace pas la salle, hélas.
+rire|Les rats rient quand on les chatouille.|V|Mais dans des sons trop aigus pour nos oreilles.
+rire|Charlie Chaplin a perdu un concours de sosies de lui-même.|F|L'histoire a été publiée partout, mais personne n'en a trouvé la preuve.
+myst|Au Japon, le chiffre 4 porte malheur.|V|Il se prononce comme le mot « mort ». Beaucoup d'immeubles n'ont pas de 4e étage.
 `;

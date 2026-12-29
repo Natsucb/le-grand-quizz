@@ -1032,3 +1032,95 @@ Anime|Fate/stay night|Brave Shine|Aimer|Brave Shine Aimer|976211572
 Anime|Death Parade|Flyers|BRADIO|Flyers BRADIO|3440788731
 Anime|Overlord|Clattanoia|OxT|Clattanoia OxT|2403083575
 Anime|Re:Zero|Redo|Konomi Suzuki|redo Konomi Suzuki|2358580505
+Film|Bohemian Rhapsody|Somebody to Love|Queen|Somebody to Love Queen
+Film|Shaun of the Dead|Don't Stop Me Now|Queen|Don't Stop Me Now Queen
+Film|Zombieland|For Whom the Bell Tolls|Metallica|For Whom the Bell Tolls Metallica
+Film|Baby Driver|Bellbottoms|The Jon Spencer Blues Explosion|Bellbottoms The Jon Spencer Blues Explosion
+Film|Kingsman : Services secrets|Free Bird|Lynyrd Skynyrd|Free Bird Lynyrd Skynyrd
+Film|Saltburn|Murder on the Dancefloor|Sophie Ellis-Bextor|Murder on the Dancefloor Sophie Ellis-Bextor
+Film|500 jours ensemble|You Make My Dreams|Daryl Hall & John Oates|You Make My Dreams Daryl Hall & John Oates
+Film|Juno|Anyone Else But You|The Moldy Peaches|Anyone Else But You The Moldy Peaches
+Film|Donnie Darko|Mad World|Gary Jules|Mad World Gary Jules
+Film|Everything Everywhere All at Once|This Is a Life|Son Lux|This Is a Life Son Lux
+Film|Tron : L'Héritage|Derezzed|Daft Punk|Derezzed Daft Punk
+Film|Rasta Rockett|I Can See Clearly Now|Jimmy Cliff|I Can See Clearly Now Jimmy Cliff
+Film|SOS Fantômes 2|On Our Own|Bobby Brown|On Our Own Bobby Brown
+Film|La Folle Journée de Ferris Bueller|Oh Yeah|Yello|Oh Yeah Yello
+Film|Ted|Everybody Needs a Best Friend|Norah Jones|Everybody Needs a Best Friend Norah Jones
+Film|Yesterday|Yesterday|Himesh Patel|Yesterday Himesh Patel
+Film|Projet X|Heads Will Roll|Yeah Yeah Yeahs|Heads Will Roll Yeah Yeah Yeahs
+Film|Very Bad Trip|Right Round|Flo Rida|Right Round Flo Rida
+Film|Freaky Friday|Take Me Away|Christina Vidal|Take Me Away Christina Vidal
+Film|Lolita malgré moi|Jingle Bell Rock|Bobby Helms|Jingle Bell Rock Bobby Helms
+Film|Burlesque|Show Me How You Burlesque|Christina Aguilera|Show Me How You Burlesque Christina Aguilera
+Film|Pitch Perfect|Cups|Anna Kendrick|Cups Anna Kendrick
+Film|À l'Ouest, rien de nouveau|Remains|Volker Bertelmann|Remains Volker Bertelmann
+Film|Les Quatre Fantastiques : Premiers pas|The Fantastic Four: First Steps|Michael Giacchino|The Fantastic Four: First Steps Michael Giacchino
+Film|28 jours plus tard|In The House - In A Heartbeat|John Murphy|In The House - In A Heartbeat John Murphy
+Série|Umbrella Academy|I Think We're Alone Now|Tiffany|I Think We're Alone Now Tiffany
+Série|Mr. Robot|1.0_1-hellofriend.wav|Mac Quayle|1.0_1-hellofriend.wav Mac Quayle
+Série|Chernobyl|Bridge of Death|Hildur Guðnadóttir|Bridge of Death Hildur Guðnadóttir
+Série|House of the Dragon|The Prince That Was Promised|Ramin Djawadi|The Prince That Was Promised Ramin Djawadi
+Série|24 heures chrono|24 Theme|Sean Callery|24 Theme Sean Callery
+Série|Cold Case|Nara|E.S. Posthumus|Nara E.S. Posthumus
+Série|Black Mirror|Anyone Who Knows What Love Is|Irma Thomas|Anyone Who Knows What Love Is Irma Thomas
+Série|Riverdale|Sugar, Sugar|The Archies|Sugar, Sugar The Archies
+Disney|La Planète au trésor|I'm Still Here|John Rzeznik|I'm Still Here John Rzeznik
+Disney|Winnie l'ourson|Winnie the Pooh|Disney Studio Chorus|Winnie the Pooh Disney Studio Chorus
+Disney|Raya et le dernier dragon|Lead the Way|Jhené Aiko|Lead the Way Jhené Aiko
+Disney|Élémentaire|Steal the Show|Lauv|Steal the Show Lauv
+Disney|Atlantide, l'empire perdu|Where the Dream Takes You|Mýa|Where the Dream Takes You Mýa
+Disney|Bambi|Love Is a Song|Donald Novis|Love Is a Song Donald Novis
+Disney|Dumbo|Baby Mine|Betty Noyes|Baby Mine Betty Noyes
+Disney|Alice au pays des merveilles|Alice's Theme|Danny Elfman|Alice's Theme Danny Elfman
+Anime|Undead Unluck|01|Queen Bee|01 Queen Bee
+Anime|Ranking of Kings|BOY|King Gnu|BOY King Gnu
+Anime|Akame ga Kill!|Skyreach|Sora Amamiya|Skyreach Sora Amamiya
+Anime|Violet Evergarden|Sincerely|TRUE|Sincerely TRUE
+Anime|Zom 100|Song of the Dead|KANA-BOON|Song of the Dead KANA-BOON
+Anime|A Silent Voice|Koi wo Shita no wa|aiko|Koi wo Shita no wa aiko
+Anime|Wind Breaker|Absolute Zero|natori|Absolute Zero natori
+Anime|Sakamoto Days|Hashire Sakamoto|Vaundy|Hashire Sakamoto Vaundy
+Anime|Takopi|Happy Lucky Chappy|ano|Happy Lucky Chappy ano
+Anime|Le Garçon et le Héron|Spinning Globe|Kenshi Yonezu|Spinning Globe Kenshi Yonezu
+Anime|K-On!|Don't Say Lazy|Mio Akiyama|Don't Say Lazy Mio Akiyama
+Dessin animé|Le Robot sauvage|Kiss the Sky|Maren Morris|Kiss the Sky Maren Morris
+Dessin animé|Trolls 2 : Tournée mondiale|The Other Side|SZA|The Other Side SZA
+Dessin animé|Le Grinch|You're a Mean One, Mr. Grinch|Tyler, The Creator|You're a Mean One, Mr. Grinch Tyler, The Creator
+Dessin animé|Megamind|Bad to the Bone|George Thorogood|Bad to the Bone George Thorogood
+Dessin animé|Comme des bêtes|Welcome to New York|Taylor Swift|Welcome to New York Taylor Swift
+Dessin animé|Hôtel Transylvanie|Problem (Monster Remix)|Becky G|Problem  Becky G
+Dessin animé|Les Croods|Shine Your Way|Owl City|Shine Your Way Owl City
+Dessin animé|Avatar, le dernier maître de l'air|Avatar's Love|Jeremy Zuckerman|Avatar's Love Jeremy Zuckerman
+Dessin animé|Les Simpson, le film|Spider Pig|Hans Zimmer|Spider Pig Hans Zimmer
+Dessin animé|Coraline|Exploration|Bruno Coulais|Exploration Bruno Coulais
+Dessin animé|Les Noces funèbres|Remains of the Day|Danny Elfman|Remains of the Day Danny Elfman
+Dessin animé|Popeye|I'm Popeye the Sailor Man|Billy Costello|I'm Popeye the Sailor Man Billy Costello
+Dessin animé|Super Mario Galaxy, le film|Super Mario Galaxy|Brian Tyler|Super Mario Galaxy Brian Tyler
+Jeu vidéo|Dark Souls|Gwyn, Lord of Cinder|Motoi Sakuraba|Gwyn, Lord of Cinder Motoi Sakuraba
+Jeu vidéo|Ori and the Blind Forest|Ori, Lost in the Storm|Gareth Coker|Ori, Lost in the Storm Gareth Coker
+Jeu vidéo|Journey|Nascence|Austin Wintory|Nascence Austin Wintory
+Jeu vidéo|Metal Gear Rising|Rules of Nature|Jason Charles Miller|Rules of Nature Jason Charles Miller
+Jeu vidéo|Horizon Zero Dawn|Aloy's Theme|Joris de Man|Aloy's Theme Joris de Man
+Jeu vidéo|Resident Evil 4|Serenity|Capcom Sound Team|Serenity Capcom Sound Team
+Jeu vidéo|Borderlands|Ain't No Rest for the Wicked|Cage The Elephant|Ain't No Rest for the Wicked Cage The Elephant
+Jeu vidéo|Warframe|We All Lift Together|Keith Power|We All Lift Together Keith Power
+Jeu vidéo|Assassin's Creed Odyssey|Legend of the Eagle Bearer|The Flight|Legend of the Eagle Bearer The Flight
+Jeu vidéo|Assassin's Creed Brotherhood|Master Assassin|Jesper Kyd|Master Assassin Jesper Kyd
+Jeu vidéo|Clash Royale|Clash Royale|Supercell|Clash Royale Supercell
+Jeu vidéo|Banjo-Kazooie|Spiral Mountain|Grant Kirkhope|Spiral Mountain Grant Kirkhope
+Jeu vidéo|Hades II|Coral Crown|Scylla and the Sirens|Coral Crown Scylla and the Sirens
+Jeu vidéo|Final Fantasy XVI|Find the Flame|Masayoshi Soken|Find the Flame Masayoshi Soken
+Jeu vidéo|Persona 3|Burn My Dread|Yumi Kawamura|Burn My Dread Yumi Kawamura
+Jeu vidéo|Persona 4|Reach Out to the Truth|Shihoko Hirata|Reach Out to the Truth Shihoko Hirata
+Jeu vidéo|Need for Speed: Most Wanted|Nine Thou|Styles of Beyond|Nine Thou Styles of Beyond
+Film|Beetlejuice Beetlejuice|MacArthur Park|Richard Harris|MacArthur Park Richard Harris
+Film|Bridget Jones : Folle de lui|It Isn't Perfect But It Might Be|Olivia Dean|It Isn't Perfect But It Might Be Olivia Dean
+Film|Tenet|The Plan|Travis Scott|The Plan Travis Scott
+Film|Troie|Remember|Josh Groban|Remember Josh Groban
+Film|Pearl Harbor|There You'll Be|Faith Hill|There You'll Be Faith Hill
+Film|Le Pôle Express|Believe|Josh Groban|Believe Josh Groban
+Film|P.S. I Love You|Same Mistake|James Blunt|Same Mistake James Blunt
+Film|Magic Mike|Pony|Ginuwine|Pony Ginuwine
+Film|Lost in Translation|Just Like Honey|The Jesus and Mary Chain|Just Like Honey The Jesus and Mary Chain
+Film|Virgin Suicides|Playground Love|Air|Playground Love Air

@@ -962,4 +962,261 @@ mechant2|Comment s'appelle l'homme en costume qui se multiplie dans « Matrix »
 mechant2|Que tient Norman Bates, dans « Psychose » ?|Un motel|Une pharmacie|Une station-service|Une épicerie|Le sang de la scène de la douche était du sirop de chocolat.
 mechant3|Quel ordinateur se retourne contre l'équipage dans « 2001, l'Odyssée de l'espace » ?|HAL 9000 (CARL)|Skynet|Mother|R2-D2
 mechant3|Dans quel film trouve-t-on l'insaisissable Keyser Söze ?|« Usual Suspects »|« Seven »|« Snatch »|« Heat »
+peur1|Dans « L'Exorciste », de quoi souffre la petite Regan ?|Elle est possédée par un démon|Elle est somnambule|Elle est devenue vampire|Elle parle aux fantômes|Le vomi vert, c'était de la purée de pois.
+peur1|Quel outil est l'arme de « Massacre à la… » ?|Tronçonneuse|Perceuse|Scie sauteuse|Débroussailleuse|Le film est sorti en 1974. On y voit en fait très peu de sang.
+peur2|Que porte Jason sur le visage dans « Vendredi 13 » ?|Un masque de hockey|Un sac en papier|Un masque de clown|Un bas nylon|Il ne le trouve que dans le troisième film. Dans le premier, ce n'est même pas lui le tueur.
+peur2|Dans « Scream », que demande souvent le tueur au téléphone ?|Le film d'horreur préféré|L'heure exacte|Le nom du chien|Une pizza|Et il ne vaut mieux pas se tromper dans la réponse.
+peur2|Comment s'appelle la poupée possédée de la saga « Conjuring » ?|Annabelle|Chucky|Clarisse|Betty|La vraie poupée existe : c'est une poupée de chiffon toute simple, bien moins effrayante.
+peur2|Dans « Sans un bruit », que risque-t-on si l'on parle ?|D'être tué par des créatures|D'être paralysé|De réveiller les morts|De perdre la vue|Beaucoup de spectateurs racontent n'avoir pas osé manger leur pop-corn.
+peur3|Quel réalisateur a tourné « Get Out » ?|Jordan Peele|James Wan|Wes Craven|John Carpenter|Avant, il faisait rire à la télé américaine avec des sketchs.
+tennis1|Combien de points faut-il marquer au minimum pour gagner un jeu ?|4|3|5|6|15, 30, 40, jeu. Les sommes viendraient d'un ancien jeu de paume, mais personne n'en est sûr.
+tennis1|Que mange-t-on par tonnes à Wimbledon ?|Des fraises à la crème|Des frites|Des crêpes|Des huîtres|Plus de 30 tonnes de fraises en deux semaines.
+tennis1|Quelle couleur est obligatoire pour les joueurs à Wimbledon ?|Le blanc|Le vert|Le bleu|Le noir|Même les semelles sont surveillées. Federer s'est fait rappeler à l'ordre pour des semelles orange.
+tennis2|Quel ancien joueur de tennis français chante « Saga Africa » ?|Yannick Noah|Henri Leconte|Guy Forget|Gaël Monfils|Il l'a fait chanter à toute l'équipe de Coupe Davis en 1991, sur le court.
+tennis2|De quel pays vient Iga Swiatek ?|La Pologne|La Tchéquie|La Croatie|La Russie|Quand elle a gagné son premier Roland-Garros, à 19 ans, elle n'avait jamais gagné de tournoi sur le grand circuit.
+tennis2|Comment appelle-t-on un jeu perdu à zéro point ?|Un jeu blanc|Un jeu nul|Une bulle|Un jeu mort|Une bulle, c'est un set perdu 6-0.
+tennis3|Qui a battu Rafael Nadal à Roland-Garros en 2009, sa première défaite là-bas ?|Robin Söderling|Roger Federer|Novak Djokovic|Andy Murray|Le Suédois l'a sorti en huitièmes. Federer en a profité pour gagner le tournoi.
+tennis3|Combien de jours a duré le match Isner-Mahut à Wimbledon en 2010 ?|3|2|4|5|Le tableau d'affichage s'est arrêté à 47 partout : il n'était pas prévu pour aller plus loin.
+velo1|Où arrive presque toujours la dernière étape du Tour ?|Sur les Champs-Élysées|Au pied de la tour Eiffel|Au Stade de France|À Versailles|En 2024, à cause des Jeux olympiques, elle est arrivée à Nice.
+velo1|Pour quoi le porteur du maillot vert est-il le meilleur au Tour de France ?|Les sprints|La montagne|Les descentes|Le contre-la-montre|Il y a aussi un maillot blanc, pour le meilleur jeune.
+velo2|Quel pays organise le Giro ?|L'Italie|L'Espagne|Le Portugal|La Suisse|Le premier porte un maillot rose, la couleur du journal « La Gazzetta dello Sport ».
+velo2|Quel Slovène a gagné plusieurs Tours de France dans les années 2020 ?|Tadej Pogacar|Primoz Roglic|Jonas Vingegaard|Remco Evenepoel|Il a gagné son premier la veille de ses 22 ans.
+velo2|Que sont les secteurs de Paris-Roubaix ?|Des routes pavées|Des tunnels|Des montées|Des ponts|Le vainqueur gagne d'ailleurs un vrai pavé, monté sur un socle.
+velo3|Quel col du Tour est le plus haut de ceux-ci ?|Le Galibier|Le Tourmalet|L'Aubisque|Le Ventoux|2 642 mètres. Quand la haute montagne est arrivée sur le Tour, en 1910, un coureur a traité les organisateurs d'assassins.
+velo3|Quel coureur a perdu le Tour 1989 pour huit secondes ?|Laurent Fignon|Bernard Hinault|Greg LeMond|Pedro Delgado|C'est l'écart le plus serré de l'histoire. Greg LeMond l'a dépassé le dernier jour.
+combat1|De quel pays vient le judo ?|Le Japon|La Chine|La Corée|Le Brésil|Il a été inventé en 1882 par Jigoro Kano, un professeur qui pesait à peine 50 kilos.
+combat1|Quelle ceinture vient juste après la marron au judo ?|La noire|La bleue|La rouge|La blanche|Au-dessus, il y a encore dix dans. Les tout derniers ont droit à une ceinture rouge.
+combat2|Dans quel sport s'affronte-t-on dans une cage à huit côtés ?|Le MMA|La boxe thaï|Le catch|La lutte|On l'appelle l'octogone. Et quand deux rappeurs veulent s'y retrouver, ça fait la une.
+combat2|Que lancent les sumos avant le combat ?|Du sel|Du riz|Du sable|De l'eau|Pour purifier le cercle. Un tournoi en consomme des centaines de kilos.
+combat2|Quel boxeur a mordu l'oreille d'Evander Holyfield en 1997 ?|Mike Tyson|Lennox Lewis|George Foreman|Joe Frazier|Un bout est tombé sur le ring. Les deux hommes sont devenus amis, et ils ont même vendu des bonbons en forme d'oreille.
+combat2|Dans quel sport peut-on frapper avec les coudes et les genoux ?|La boxe thaï|La boxe anglaise|Le judo|La lutte|Avant le combat, les boxeurs font une danse pour saluer leur professeur.
+combat3|Quelle Française a remporté l'or olympique en boxe à Rio en 2016 ?|Estelle Mossely|Sarah Ourahmoune|Clarisse Agbégnénou|Aya Cissokho|Le jour de son anniversaire. Son compagnon, Tony Yoka, a gagné l'or deux jours plus tard.
+monta1|Quel est le plus haut sommet des Alpes ?|Le mont Blanc|Le Cervin|La Meije|La Jungfrau|Les premiers à arriver en haut, en 1786, étaient un médecin et un chercheur de cristaux.
+monta1|Quel chien sauve les gens perdus dans la neige, avec son petit tonneau ?|Le saint-bernard|Le husky|Le malinois|Le berger des Pyrénées|Le tonneau est une invention de peintre. Ils n'en ont jamais porté pour de vrai.
+monta2|Dans quel massif se trouve le pic du Midi de Bigorre ?|Les Pyrénées|Les Vosges|Le Massif central|Les Alpes|Il y a un observatoire au sommet. La NASA y a photographié la Lune avant d'y envoyer des hommes.
+monta2|Quel animal des montagnes siffle pour prévenir du danger ?|La marmotte|Le chamois|Le bouquetin|L'aigle royal|Un seul sifflet : ça vient du ciel. Plusieurs : ça vient du sol.
+monta2|Combien de sommets dépassent 8 000 mètres dans le monde ?|14|7|3|32|Tous dans l'Himalaya et le Karakoram. Reinhold Messner a été le premier à tous les gravir.
+monta3|Quel est le deuxième plus haut sommet du monde ?|Le K2|Le Kangchenjunga|L'Annapurna|Le Lhotse|Il est bien plus dangereux que l'Everest. On l'a gravi l'hiver pour la première fois en 2021.
+meteo1|Que voit-on quand il pleut et qu'il fait soleil en même temps ?|Un arc-en-ciel|Une éclipse|Une aurore boréale|Un mirage|Il faut avoir le soleil dans le dos. Et dans la réalité, il fait un cercle complet.
+meteo2|Quel appareil annonce s'il va faire beau en mesurant la pression de l'air ?|Le baromètre|Le thermomètre|L'anémomètre|Le pluviomètre
+meteo2|De quoi est fait un nuage ?|De gouttelettes d'eau|De fumée|De poussière|De vapeur invisible|Un gros nuage de beau temps pèse plusieurs centaines de tonnes. Et il flotte quand même.
+meteo2|Comment appelle-t-on un cyclone dans l'Atlantique nord ?|Un ouragan|Un typhon|Une tornade|Un tsunami|Dans le Pacifique ouest, on dit un typhon. C'est exactement la même chose.
+meteo3|Quelle température est la même en degrés Celsius et en Fahrenheit ?|Moins 40|Zéro|100|Moins 273|C'est le seul point où les deux échelles se croisent.
+jardin1|Quel insecte du jardin mange les pucerons ?|La coccinelle|La limace|La guêpe|Le perce-oreille|Une seule en mange des dizaines par jour. On en vend même par boîtes aux jardiniers.
+jardin1|Que met-on au milieu du potager pour éloigner les oiseaux ?|Un épouvantail|Un nain de jardin|Un arrosoir|Une cabane
+jardin2|Quelle plante aromatique éloigne les moustiques et parfume les pâtes ?|Le basilic|Le thym|Le persil|La ciboulette|Les Italiens le mettent sur le bord de la fenêtre. Pour les deux raisons.
+jardin2|Sur quoi poussent les fraises ?|De petites plantes au ras du sol|Un arbre|Un buisson épineux|Une liane
+jardin2|Que devient-on si l'on a la main verte ?|Doué pour les plantes|Malade|Jaloux|Écologiste
+jardin2|Quelle fleur tourne la tête vers le soleil quand elle est jeune ?|Le tournesol|La rose|La tulipe|Le lys|Une fois adulte, il s'arrête et reste tourné vers l'est.
+jardin3|Dans quelle famille range-t-on la tomate, la pomme de terre et l'aubergine ?|Les solanacées|Les cucurbitacées|Les rosacées|Les légumineuses|Le tabac et la belladone en font aussi partie. Une famille à surveiller.
+jardin3|Que produit-on avec un composteur ?|De l'engrais naturel|De l'essence|Du savon|De l'eau potable
+pain1|Comment appelle-t-on quelqu'un qui vend et affine des fromages ?|Un fromager|Un crémeux|Un laitier|Un maraîcher|Il existe un concours du meilleur ouvrier de France, avec col bleu-blanc-rouge.
+pain1|Que faut-il ajouter à la farine et à l'eau pour faire lever le pain ?|De la levure|Du sucre|De l'huile|Du beurre
+pain2|Dans quelle région est né le munster ?|Les Vosges et l'Alsace|La Normandie|L'Auvergne|La Savoie
+pain2|Dans quel pays est né le bagel ?|La Pologne|Les États-Unis|L'Irlande|L'Italie|Il a traversé l'Atlantique avec les familles juives parties s'installer à New York.
+pain2|Quel fromage grec met-on dans la salade ?|La feta|La mozzarella|Le halloumi|La ricotta|Depuis 2002, seule la Grèce a le droit d'utiliser ce nom en Europe.
+pain3|Combien de lait faut-il pour faire un kilo de comté, environ ?|10 litres|2 litres|25 litres|50 litres|Une meule entière demande donc plus de 400 litres.
+pain3|Depuis quelle année la baguette est-elle inscrite au patrimoine de l'Unesco ?|2022|2010|2016|1998|On en mange environ six milliards par an en France.
+antik1|Comment s'appelaient les rois de l'Égypte antique ?|Les pharaons|Les empereurs|Les sultans|Les tsars|Le mot veut dire « grande maison ». C'était d'abord le nom du palais.
+antik2|Quel héros grec n'avait qu'un point faible, au talon ?|Achille|Ulysse|Hector|Persée|Sa mère l'avait trempé dans un fleuve magique en le tenant par là.
+antik2|Quel jeune pharaon a été retrouvé presque intact dans sa tombe en 1922 ?|Toutânkhamon|Ramsès II|Khéops|Akhenaton|Il est mort vers 18 ou 19 ans. Dans sa tombe, il y avait même un poignard fait dans du fer de météorite.
+antik3|Quel général de Carthage a traversé les Alpes avec des éléphants ?|Hannibal|Scipion|Spartacus|Pompée|Une petite quarantaine d'éléphants au départ. Presque tous sont morts de froid pendant l'hiver.
+antik3|Quel philosophe grec a été condamné à boire du poison ?|Socrate|Platon|Aristote|Diogène|De la ciguë. Il n'a jamais rien écrit : on le connaît grâce à ses élèves.
+cheva2|Quelle fée a élevé Lancelot au fond d'un lac ?|Viviane|Clochette|Carabosse|Mélusine|D'où son nom complet : Lancelot du Lac.
+cheva2|Quelle maladie a tué au moins un tiers des Européens vers 1350 ?|La peste noire|La grippe|La variole|Le choléra|Les gens accusaient l'air, les astres, les étrangers. C'étaient surtout des puces.
+cheva2|Où pouvait-on voir les chevaliers s'affronter à la lance devant le public ?|Dans un tournoi|Dans un donjon|Dans une abbaye|Dans une taverne|Le roi Henri II en est mort, un éclat de lance dans l'œil.
+cheva2|Comment appelle-t-on un paysan attaché à la terre de son seigneur ?|Un serf|Un vassal|Un page|Un écuyer
+cheva3|Quel roi de France a passé des années prisonnier en Angleterre après la bataille de Poitiers ?|Jean le Bon|Charles VI|Philippe le Bel|Louis XI|La rançon était énorme. C'est pour la payer qu'on a créé le franc.
+cheva3|Quel ordre de moines-soldats a été arrêté un vendredi 13 octobre 1307 ?|Les Templiers|Les Franciscains|Les Hospitaliers|Les Bénédictins|Philippe le Bel leur devait beaucoup d'argent. C'est plus simple d'arrêter la banque.
+pirate1|Que dessine-t-on sur le drapeau noir des pirates ?|Une tête de mort|Un dragon|Une ancre|Un perroquet|En anglais, on l'appelle le « Jolly Roger ». Beaucoup de bateaux se rendaient rien qu'en le voyant.
+pirate1|Comment s'appelle le pirate joué par Johnny Depp ?|Jack Sparrow|Barbe Noire|Will Turner|Davy Jones|Il a copié la démarche du guitariste Keith Richards, qui a ensuite joué son père.
+pirate2|Quel est le vrai métier d'un corsaire ?|Attaquer les ennemis avec l'accord du roi|Transporter du bois|Pêcher la baleine|Dessiner des cartes|C'est la grande différence avec un pirate, qui, lui, travaille à son compte.
+pirate2|Dans quelle ville est né le corsaire Surcouf ?|Saint-Malo|La Rochelle|Marseille|Dunkerque|Il a pris la mer à 13 ans et fini très riche.
+pirate3|Quel pirate de roman a une seule jambe et un perroquet sur l'épaule ?|Long John Silver|Le capitaine Flint|Barberousse|Rackham le Rouge|Il vient de « L'Île au trésor ». Le perroquet et la carte avec une croix, c'est ce livre qui les a inventés.
+pirate3|Quelle femme pirate naviguait avec Rackham et Mary Read ?|Anne Bonny|Grace O'Malley|Jeanne de Clisson|Lady Marian|Condamnée à être pendue, elle a dit qu'elle était enceinte. On n'a plus jamais entendu parler d'elle.
+espion1|Qui est la patronne ou le patron de James Bond ?|M|Q|X|Z|Q, c'est celui qui fabrique les gadgets.
+espion1|Que se passe-t-il avec les messages de « Mission impossible » ?|Ils s'autodétruisent|Ils sont chantés|Ils sont en latin|Ils changent de couleur|« Dans cinq secondes. » C'est le moment de reculer.
+espion2|Comment s'appelle l'agent joué par Jean Dujardin dans « OSS 117 » ?|Hubert Bonisseur de La Bath|Jean-Michel Bretelle|Georges Abitbol|Hubert de la Poutre|Le personnage de roman existait quatre ans avant James Bond.
+espion2|Quel service secret américain a son siège à Langley ?|La CIA|Le FBI|La NSA|Le Pentagone|Elle a un vrai compte sur les réseaux sociaux, avec beaucoup d'humour. Son premier message : « Nous ne pouvons ni confirmer ni nier que ceci est notre premier tweet. »
+espion2|Quelle artiste de music-hall française d'origine américaine était aussi agent secret ?|Joséphine Baker|Mistinguett|Édith Piaf|Arletty|Elle passait des messages à l'encre invisible sur ses partitions. Elle est au Panthéon.
+espion2|Quelle série française suit des agents de la DGSE ?|« Le Bureau des légendes »|« Engrenages »|« Braquo »|« Mafiosa »|De vrais agents ont dit que c'était la série la plus proche de leur travail.
+espion3|Comment s'appelle la secrétaire de M, dans les James Bond ?|Moneypenny|Vesper|Pussy Galore|Solitaire|Elle flirte avec Bond depuis 1962, et ça n'avance pas.
+espion3|Quel écrivain, lui-même ancien du renseignement, a inventé James Bond ?|Ian Fleming|John le Carré|Graham Greene|Tom Clancy|Il a pris le nom à l'auteur d'un livre sur les oiseaux. Il cherchait le nom le plus banal possible.
+scene1|Que lance-t-on aux artistes qu'on a adorés ?|Des fleurs|Des tomates|Des clés|Des pièces|Les tomates, c'est pour l'autre cas.
+scene1|Combien de coups frappe-t-on avant le lever du rideau ?|Trois|Cinq|Un|Dix|Avec un bâton appelé le brigadier. En vrai, il y en a souvent une rafale de petits juste avant.
+scene2|Qui joue Quasimodo dans la première version de « Notre-Dame de Paris » ?|Garou|Patrick Fiori|Daniel Lavoie|Florent Pagny|« Belle » est restée numéro un pendant plus de trois mois.
+scene2|Que ne doit-on jamais faire sur une scène, parce que ça porte malheur ?|Siffler|Rire|Courir|Éternuer|Avant, les machinistes se donnaient des ordres en sifflant. On risquait de recevoir un décor sur la tête.
+scene2|Quelle comédie musicale fait chanter des chats ?|« Cats »|« Annie »|« Hair »|« Rent »|Le film de 2019 a tellement surpris qu'il a été corrigé alors qu'il était déjà au cinéma.
+scene2|Dans « Mamma Mia ! », quel groupe a écrit toutes les chansons ?|ABBA|Queen|Les Bee Gees|Boney M.
+scene3|Quel quartier de New York est célèbre pour ses comédies musicales ?|Broadway|Harlem|Brooklyn|Soho|À Londres, c'est le West End.
+scene3|Qui a écrit la musique de « Starmania » ?|Michel Berger|Luc Plamondon|Richard Cocciante|Serge Lama|Plamondon, lui, a écrit les paroles.
+paris1|Sur quelle rive de la Seine se trouve la tour Eiffel ?|La rive gauche|La rive droite|Une île|Un pont
+paris2|Quel grand magasin parisien a une immense coupole en vitrail ?|Les Galeries Lafayette|Le BHV|La Samaritaine|Tati|En 1919, un pilote a réussi à poser son avion sur le toit. C'était interdit, bien sûr.
+paris2|Quel carrefour réunit douze avenues autour d'un arc ?|La place de l'Étoile|La place de la Concorde|La Bastille|La place Vendôme|Aucune ligne au sol. En cas d'accident, les assurances partagent souvent les torts.
+paris2|Quelle île se trouve juste à côté de l'île de la Cité ?|L'île Saint-Louis|L'île d'Oléron|L'île de Ré|L'île Seguin|On y fait la queue pour les glaces Berthillon.
+paris2|Quelle tour de bureaux noire, près d'une gare, déplaît à beaucoup de Parisiens ?|La tour Montparnasse|La tour First|La tour Pleyel|La tour Eiffel|On dit que c'est de là qu'on a la plus belle vue de Paris, parce qu'on ne la voit pas.
+paris3|Quel cimetière parisien accueille Jim Morrison et Édith Piaf ?|Le Père-Lachaise|Montparnasse|Montmartre|Passy|C'est l'un des cimetières les plus visités du monde. On embrassait tellement la tombe d'Oscar Wilde qu'il a fallu la mettre sous verre.
+paris3|Quel préfet a transformé Paris au XIXe siècle avec de grands boulevards ?|Haussmann|Poubelle|Rambuteau|Lépine|Il a fait démolir presque 20 000 maisons.
+usa1|Quel plat les Américains mangent-ils devant le base-ball ?|Un hot-dog|Une quiche|Un couscous|Une raclette|Le 4 juillet, à New York, le champion en avale plus de soixante-dix en dix minutes.
+usa2|Quelle est la plus grande ville du Texas ?|Houston|Dallas|Austin|San Antonio|C'est là que se trouve le centre de contrôle de la NASA. D'où le fameux « Houston, on a un problème ».
+usa2|Dans quel État se trouve Hollywood ?|La Californie|Le Nevada|La Floride|L'Arizona
+usa2|Quel jour les Américains mangent-ils de la dinde en famille, en novembre ?|Thanksgiving|Independence Day|Halloween|Labor Day|Le président gracie une dinde chaque année. Une seule, les autres ont moins de chance.
+usa2|Quel État est fait d'îles volcaniques au milieu du Pacifique ?|Hawaï|L'Alaska|La Floride|Le Maine|Dernier État à rejoindre les autres, en 1959.
+usa3|Combien les États-Unis ont-ils payé l'Alaska à la Russie, en 1867 ?|7,2 millions de dollars|100 millions de dollars|1 dollar|500 000 dollars|Les gens ont trouvé ça ridicule. Puis on y a trouvé de l'or, et du pétrole.
+usa3|Quelles têtes sont sculptées au mont Rushmore, avec Washington, Jefferson et Roosevelt ?|Lincoln|Kennedy|Franklin|Reagan|Le visage de Washington fait 18 mètres de haut. Au départ, on voulait les sculpter jusqu'à la taille.
+nippon1|Dans quoi prend-on un bain très chaud au Japon ?|Un onsen|Un ryokan|Un tatami|Un obi|Souvent, les tatouages y sont interdits : ça fait penser aux yakuzas.
+nippon2|Comment s'appelle la tenue traditionnelle japonaise ?|Le kimono|Le sari|Le boubou|Le poncho
+nippon2|Quelles fleurs les Japonais admirent-ils au printemps en pique-niquant ?|Celles des cerisiers|Les lotus|Les tournesols|Les orchidées|La télé annonce les dates de floraison, comme la météo.
+nippon2|Que doit-on enlever avant d'entrer dans une maison japonaise ?|Ses chaussures|Son chapeau|Sa montre|Ses gants|Et on met d'autres chaussons pour aller aux toilettes.
+nippon2|Quel est le train à grande vitesse japonais ?|Le Shinkansen|Le Maglev Express|Le TGV Nippon|Le Hikari-Go|En 2017, une compagnie s'est excusée parce qu'un train était parti avec 20 secondes d'avance.
+nippon3|Que veut dire « karaoké », mot à mot ?|Orchestre vide|Belle voix|Fausse note|Chant du soir|Et son inventeur n'a jamais déposé de brevet. Il n'a presque rien gagné avec.
+nippon3|Combien y a-t-il de grandes îles principales au Japon ?|4|2|7|12|Honshu, Hokkaido, Kyushu et Shikoku. Et des milliers de petites.
+vacan1|Que met-on pour ne pas brûler à la plage ?|De la crème solaire|De l'huile d'olive|Du sel|De la mousse à raser
+vacan1|Quel parc a pour emblème une souris ?|Disneyland|Le Parc Astérix|Europa-Park|Le Puy du Fou|Quand il a ouvert, en 1992, il s'appelait Euro Disney. Et il a perdu beaucoup d'argent.
+vacan2|Dans quel parc trouve-t-on « Tonnerre 2 Zeus » ?|Le Parc Astérix|Disneyland Paris|Walibi|Nigloland|C'est un grand huit en bois de plus d'un kilomètre.
+vacan2|Combien de semaines de congés payés a un salarié en France, au minimum ?|5|4|6|3|La cinquième date de 1982.
+vacan2|Dans quel département se trouve le Puy du Fou ?|La Vendée|La Vienne|Les Landes|L'Oise|Le spectacle du soir réunit des milliers de bénévoles des villages d'à côté.
+vacan3|Que veut dire le « Med » de Club Med ?|Méditerranée|Médical|Médaille|Médiéval|Au début, on dormait sous la tente et on faisait la vaisselle à tour de rôle.
+vacan3|Dans quel pays se trouvait le tout premier Club Med, en 1950 ?|L'Espagne|La Grèce|L'Italie|Le Maroc|À Majorque, dans des tentes de l'armée américaine.
+bebe1|Combien de temps dure une grossesse ?|9 mois|6 mois|12 mois|7 mois|Et les deux dernières semaines comptent double, d'après toutes les mamans.
+bebe1|Qui apporte une pièce quand un enfant perd une dent, en France ?|La petite souris|La cigogne|Le lapin|Le lutin|Dans les pays anglophones, c'est une fée.
+bebe2|Quel animal apporte les bébés, dans les histoires ?|La cigogne|Le pélican|Le cygne|Le hibou|Elle niche sur les cheminées, et elle revient au printemps, comme beaucoup de naissances.
+bebe2|Comment appelle-t-on trois bébés nés en même temps ?|Des triplés|Des tierces|Des trios|Des triades
+bebe2|Que veut dire « faire ses nuits », pour un bébé ?|Dormir sans se réveiller|Naître la nuit|Faire des cauchemars|Rester au berceau|Les parents en parlent comme d'une médaille olympique.
+bebe2|À quel âge un enfant doit-il commencer l'école en France, depuis 2019 ?|3 ans|6 ans|2 ans|5 ans|Avant, c'était 6 ans.
+bebe3|Quel est le nom de la peur de quitter ses parents, vers 8 mois ?|L'angoisse de séparation|Le syndrome du nid|La crise du berceau|La peur du noir
+bebe3|Quel médecin a donné son nom au test fait aux bébés à la naissance, noté sur 10 ?|Virginia Apgar|Françoise Dolto|Maria Montessori|Marie Curie|Une anesthésiste américaine. Votre toute première note, c'est elle.
+nom2|Quel est le vrai nom de Johnny Hallyday ?|Jean-Philippe Smet|Claude Moine|Hervé Forneri|Christian Blondieau|Claude Moine, c'est Eddy Mitchell. Hervé Forneri, Dick Rivers. Et Christian Blondieau, son beau-père Long Chris.
+nom2|Quel est le vrai nom de David Bowie ?|David Jones|David Smith|David Brown|David Cooper|Un autre David Jones était déjà connu, dans les Monkees. Il a pris le nom d'un couteau.
+nom2|De quel prénom « Lola » est-il le diminutif, au départ ?|Dolores|Louise|Laurence|Charlotte|En espagnol. Et « Dolores » veut dire « douleurs », c'est moins gai.
+nom3|Quel est le vrai nom de l'actrice Whoopi Goldberg ?|Caryn Johnson|Norma Goldman|Diana Wood|Betty Perske|« Whoopi » vient du coussin péteur, le « whoopee cushion ». Elle assume.
+nom3|Quel est le nom de famille le plus porté en France ?|Martin|Dupont|Durand|Bernard|Plus de 200 000 personnes, loin devant Bernard. Dupont n'est que vingt-deuxième.
+danse1|Que porte une danseuse classique à ses pieds pour monter tout en haut ?|Des pointes|Des échasses|Des bottines|Des patins|Une paire s'use parfois en une seule soirée.
+danse1|Quelle danse espagnole se fait en claquant des talons et des mains ?|Le flamenco|Le tango|La bachata|La polka
+danse2|Dans quel pays la samba est-elle la reine du carnaval ?|Le Brésil|Le Mexique|Cuba|Le Portugal|Chaque école a son thème, ses costumes et des milliers de danseurs.
+danse2|Quelle danse grecque a été inventée pour un film ?|Le sirtaki|Le hassapiko|La polka|Le madison|C'était pour « Zorba le Grec », en 1964. L'acteur avait mal au pied, alors on a simplifié les pas.
+danse2|Quelle danse fait-on en ligne, les mains sur les épaules de celui de devant ?|La chenille|Le madison|La macarena|La lambada
+danse3|Dans quelle ville est née la danse hip-hop ?|New York|Los Angeles|Chicago|Detroit|Dans le Bronx, dans les années 70, pendant des fêtes de quartier.
+danse3|Quel danseur soviétique a demandé l'asile à l'aéroport du Bourget en 1961 ?|Rudolf Noureev|Mikhaïl Baryshnikov|Vaslav Nijinski|Serge Lifar|Il a plus tard dirigé le ballet de l'Opéra de Paris.
+argent1|Que glisse-t-on dans un distributeur pour retirer des billets ?|Une carte bancaire|Un chéquier|Une pièce|Un ticket de caisse
+argent2|Quel est le plus gros billet en euros encore fabriqué ?|200 €|500 €|100 €|1 000 €|On a arrêté le 500 parce qu'il plaisait surtout aux trafiquants.
+argent3|Que voit-on sur les billets en euros ?|Des ponts et des portes|Des présidents|Des animaux|Des peintres|Aucun n'existait en vrai, pour ne vexer personne. Puis une ville des Pays-Bas les a tous construits.
+maths1|Combien font 7 fois 8 ?|56|54|48|63|C'est la réponse que les écoliers ratent le plus souvent, avec 6 fois 8.
+droit1|Que porte un avocat au tribunal, en France ?|Une robe noire|Une perruque|Un uniforme bleu|Une toge rouge|Elle descend de la soutane des prêtres : au Moyen Âge, beaucoup d'avocats étaient des hommes d'Église.
+droit2|Combien de jurés y a-t-il dans une cour d'assises, en première instance ?|6|12|9|3|Douze, c'est dans les films américains.
+droit3|Qui a écrit « Le Dernier Jour d'un condamné » pour demander la fin de la peine de mort ?|Victor Hugo|Émile Zola|Albert Camus|Voltaire|En 1829. La France l'a abolie cent cinquante-deux ans plus tard.
+moto1|Combien de roues a un side-car avec sa moto ?|3|2|4|5
+moto2|À partir de quel âge peut-on conduire un scooter de 50 cm³ en France ?|14 ans|16 ans|12 ans|18 ans|Avec le permis AM. Les parents tremblent un peu.
+moto3|Quel Italien aux cheveux colorés portait le numéro 46 en MotoGP ?|Valentino Rossi|Max Biaggi|Marco Simoncelli|Andrea Iannone|Neuf titres de champion du monde. Son père courait aussi avec le 46.
+rap1|Quel duo de frères rappeurs vient des Tarterêts ?|PNL|Bigflo et Oli|Djadja et Dinaz|Casseurs Flowters|Ils ont tourné un clip tout en haut de la tour Eiffel.
+rap2|Quel rappeur a écrit « Suicide social » ?|Orelsan|Nekfeu|Vald|Lomepal|Presque six minutes sans refrain, où il se fâche avec tout le monde.
+relig3|Combien d'apôtres suivaient Jésus ?|12|7|10|13|C'est de là que vient la peur d'être treize à table.
+pol1|Combien de temps dure le mandat du président français ?|5 ans|7 ans|4 ans|6 ans|C'était sept ans jusqu'en 2002.
+pol3|Quel président français a créé la fête de la Musique, avec Jack Lang ?|François Mitterrand|Jacques Chirac|Georges Pompidou|Valéry Giscard d'Estaing|En 1982. Le premier soir, on n'était pas sûr que quelqu'un vienne.
+mode2|Quel vêtement s'est appelé comme un atoll où l'on testait des bombes ?|Le bikini|Le bermuda|Le poncho|Le duffle-coat|Aucun mannequin ne voulait le porter en 1946. On a dû engager une danseuse nue.
+boire2|Avec quoi mélange-t-on la bière pour faire un panaché ?|De la limonade|Du cola|Du sirop de menthe|Du jus d'orange
+maison3|Que signifie « T3 » pour un appartement ?|Trois pièces, sans la cuisine|Trois chambres|Troisième étage|Trente mètres carrés
+etr1|Que veut dire « thank you » ?|Merci|Bonjour|Pardon|Au revoir
+etr2|Dans quelle langue dit-on « obrigado » pour remercier ?|Le portugais|L'espagnol|L'italien|Le roumain|Une femme dit « obrigada ».
+etr3|Que veut dire « kaputt » en allemand ?|Cassé|Chapeau|Fini de manger|Interdit
+boulot2|Comment appelle-t-on le document qui raconte son parcours pour trouver un travail ?|Un CV|Un RIB|Un K-bis|Un RTT|Curriculum vitae : « le déroulement de la vie », en latin.
+philo2|Quel médecin autrichien faisait allonger ses patients sur un divan ?|Sigmund Freud|Carl Jung|Alfred Adler|Hans Asperger|Il préférait être assis derrière, pour ne pas être regardé toute la journée.
+mer1|Quel gros navire emmène des milliers de touristes en croisière ?|Un paquebot|Un chalutier|Un porte-avions|Un remorqueur|Les plus gros ont vingt ponts, des patinoires et des toboggans.
+mer2|Comment appelle-t-on le côté droit d'un bateau, quand on regarde vers l'avant ?|Tribord|Bâbord|La poupe|Le large|Pour s'en souvenir : « batterie », bâ à gauche, tri à droite.
+web1|Quel symbole met-on devant un mot-clé sur les réseaux ?|#|@|&|%
+web2|Comment s'appelait X avant qu'Elon Musk ne change son nom ?|Twitter|Tumblr|Myspace|Vine|Un drôle de changement : tout le monde continue à dire « un tweet ».
+treal1|Dans « Koh-Lanta », avec quoi dort-on souvent au début ?|À même le sol, ou sur du bambou|Dans un lit|Dans une caravane|Dans un hôtel
+treal2|Quel animateur présente « Top Chef » en France ?|Stéphane Rotenberg|Denis Brogniart|Nikos Aliagas|Cyril Lignac|C'est aussi lui qui court derrière les candidats de « Pékin Express ».
+snack1|Quel goûter est fait de deux biscuits ronds et noirs avec de la crème blanche ?|Oreo|Granola|BN|Petit Écolier|Il existe depuis 1912. On n'a jamais tranché : on tourne, on lèche, ou on croque.
+snack2|Quel sandwich turc a conquis les nuits françaises ?|Le kebab|Le gyros|Le falafel|Le burrito|On en vend plusieurs centaines de millions par an en France.
+snack3|Que contient un « fish and chips » ?|Du poisson pané et des frites|Du poulet et des chips|Du crabe et du riz|Des crevettes et des nachos
+toutou1|Que fait un chat quand il est content ?|Il ronronne|Il aboie|Il siffle|Il hulule
+toutou2|Quel chien de police renifle, tire et ressemble à un berger allemand ?|Le malinois|Le caniche|Le beagle|Le lévrier|Il vient de la ville belge de Malines.
+toutou3|Quel chien très bouclé allait chercher les canards dans l'eau, à l'origine ?|Le caniche|Le bichon|Le cocker|Le shih tzu|Son nom vient de « cane ».
+dino2|Quel dinosaure au long cou mangeait en haut des arbres ?|Le brachiosaure|Le vélociraptor|Le tricératops|Le stégosaure
+dino3|Comment appelle-t-on quelqu'un qui étudie les fossiles ?|Un paléontologue|Un archéologue|Un géologue|Un spéléologue|L'archéologue, lui, cherche des traces d'humains. Ross, dans « Friends », en a assez qu'on les confonde.
+record1|Quel est l'animal le plus haut du monde ?|La girafe|L'éléphant|L'autruche|L'ours polaire|Son cou a sept vertèbres, comme le nôtre.
+noelt2|Quel est le nom du renne au nez rouge ?|Rudolph|Olaf|Éclair|Danseur
+college1|Combien de continents apprend-on le plus souvent en France ?|6|5|7|4|Ça dépend des pays : aux États-Unis, on en compte sept.
+jo2|Quel sprinteur jamaïcain a gagné huit titres olympiques ?|Usain Bolt|Yohan Blake|Carl Lewis|Asafa Powell|Il en avait neuf. On lui en a retiré un en relais, à cause du dopage d'un copain d'équipe.
+basket3|Quel pays a battu la France en finale des Jeux de Tokyo et de Paris ?|Les États-Unis|L'Espagne|La Serbie|L'Australie|À Paris, Stephen Curry a mis quatre tirs à trois points dans les trois dernières minutes.
+bolide1|Combien de roues a une Formule 1 ?|4|6|3|8|Sauf la Tyrrell P34, qui en avait six. Elle a même gagné une course.
+bolide2|Quel Britannique a gagné sept titres de champion du monde, comme Schumacher ?|Lewis Hamilton|Jenson Button|Damon Hill|George Russell|Il est passé chez Ferrari en 2025.
+poke1|Dans quoi enferme-t-on un Pokémon ?|Une Poké Ball|Une cage|Un bocal|Une lampe
+poke3|En quoi évolue Salamèche ?|Reptincel|Dracaufeu|Feunard|Pyroli
+trone1|Quel objet rend Frodon invisible ?|L'Anneau|Une cape|Une épée|Une potion
+mechant1|Quelle méchante veut un manteau en peau de petits chiens ?|Cruella|Ursula|Médusa|La reine de cœur
+mechant2|Quel méchant cherche à prendre la place de Mufasa ?|Scar|Shere Khan|Jafar|Hadès
+mechant3|Quelle infirmière torture Paul Sheldon dans « Misery » ?|Annie Wilkes|Nurse Ratched|Carrie White|Mallory Knox|Kathy Bates a eu l'Oscar. Elle est adorable, paraît-il.
+geo3|Quel pays d'Amérique du Sud n'a pas d'accès à la mer, avec la Bolivie ?|Le Paraguay|L'Uruguay|L'Équateur|Le Guyana|Il a quand même une marine, sur ses fleuves.
+hist1|Quelle guerre a commencé en 1914 ?|La Première Guerre mondiale|La guerre de Cent Ans|La guerre de Crimée|La guerre froide|Les soldats pensaient être rentrés pour Noël.
+hist2|Quel tsar a fait construire Saint-Pétersbourg ?|Pierre le Grand|Ivan le Terrible|Nicolas II|Alexandre Ier|Il mesurait deux mètres. Et il faisait payer un impôt aux barbus.
+hist3|Quel roi de France a révoqué l'édit de Nantes ?|Louis XIV|Henri IV|Louis XIII|François Ier|Son grand-père Henri IV l'avait signé pour protéger les protestants.
+sci1|Que devient l'eau à 100 degrés ?|De la vapeur|De la glace|Du sel|De l'huile|Au niveau de la mer, du moins.
+sci3|Quelle particule ne porte aucune charge ?|Le neutron|Le proton|L'électron|L'ion
+nat1|Quel oiseau fait la roue avec ses plumes ?|Le paon|Le flamant|Le cygne|Le toucan|Seul le mâle le fait. La femelle regarde, l'air pas très convaincue.
+nat2|De quelle couleur est la peau d'un ours polaire, sous ses poils ?|Noire|Blanche|Rose|Grise|Et ses poils ne sont pas blancs : ils sont transparents.
+nat3|Combien d'yeux ont la plupart des araignées ?|8|2|6|4|Et beaucoup y voient quand même très mal.
+cine1|Quel acteur joue le gladiateur Maximus dans le film de 2000 ?|Russell Crowe|Mel Gibson|Brad Pitt|Gerard Butler|Il a failli ne pas dire « Je me vengerai, dans cette vie ou dans l'autre ». Il trouvait ça nul.
+cine2|Quelle actrice joue Lara Croft dans le film de 2001 ?|Angelina Jolie|Milla Jovovich|Kate Beckinsale|Charlize Theron
+cine3|Quel réalisateur coréen a tourné « Old Boy » ?|Park Chan-wook|Bong Joon-ho|Kim Ki-duk|Hong Sang-soo|L'acteur a mangé quatre poulpes vivants pour une seule scène. Il est bouddhiste, et il s'est excusé auprès de chacun.
+serie2|Quelle série raconte des riches New-Yorkais espionnés par un blog ?|« Gossip Girl »|« Newport Beach »|« Riverdale »|« Pretty Little Liars »
+serie3|Dans quelle ville se passe « How I Met Your Mother » ?|New York|Chicago|Boston|Philadelphie
+zik1|Quel instrument Elton John joue-t-il ?|Le piano|La batterie|Le violon|La harpe
+art1|Que tient la Joconde dans ses bras ?|Rien|Un chat|Un enfant|Un livre|Ses mains sont juste posées l'une sur l'autre.
+lit1|Quel animal est Idéfix ?|Un chien|Un chat|Un sanglier|Un coq|Il pleure quand on arrache un arbre.
+lit3|Qui a écrit « 1984 » ?|George Orwell|Aldous Huxley|Ray Bradbury|H. G. Wells|Il a inversé les chiffres de 1948, l'année où il l'a fini. C'est ce qu'on raconte.
+food3|Quelle épice donne sa couleur jaune au curry ?|Le curcuma|Le safran|Le paprika|Le cumin|Il tache tout, pour toujours.
+jv2|Quelle console Nintendo se branche à la télé et s'emporte partout ?|La Switch|La Wii|La GameCube|La Game Gear
+jv3|Dans quel jeu incarne-t-on un tueur chauve avec un code-barres ?|« Hitman »|« Splinter Cell »|« Max Payne »|« Metal Gear Solid »
+anime1|De quelle couleur sont les cheveux de Naruto ?|Blonds|Noirs|Bleus|Rouges
+anime2|Dans « Spy × Family », quel est le don secret de la petite Anya ?|Elle lit dans les pensées|Elle vole|Elle est invisible|Elle parle aux chats
+anime3|Quel studio a fait « Le Garçon et le Héron » ?|Ghibli|Toei|MAPPA|Madhouse
+disney2|Quel animal est Timon ?|Un suricate|Un singe|Une hyène|Un lémurien
+disney3|Quel film Pixar raconte une rencontre entre l'eau et le feu ?|« Élémentaire »|« Vice-versa »|« Luca »|« Soul »
+impro1|Combien de temps faut-il pour digérer un chewing-gum avalé ?|Quelques jours, il ressort entier|Sept ans|Une heure|Il reste à vie|Les parents ont menti.
+impro3|Combien de temps dort une girafe par jour, en liberté ?|Moins de deux heures|Huit heures|Seize heures|Vingt heures|Et souvent debout.
+lang2|Que veut dire « tirer les vers du nez » ?|Faire parler quelqu'un|Se moucher|Se moquer|Pêcher à la ligne
+myth1|Quelle arme porte Cupidon ?|Un arc|Une épée|Un marteau|Une lance
+myth2|Quelle créature est moitié femme, moitié poisson ?|La sirène|La harpie|Le centaure|La gorgone|Dans la mythologie grecque, c'était plutôt une femme-oiseau.
+myth3|Que se passe-t-il quand on coupe une tête à l'Hydre de Lerne ?|Deux repoussent à la place|Elle meurt|Elle se rendort|Elle devient un serpent
+tech3|Que veut dire « PDF » ?|Portable Document Format|Print Digital File|Personal Data Folder|Page De Fin
+region3|Dans quelle région se trouve le canal du Midi ?|L'Occitanie|La Provence|La Nouvelle-Aquitaine|La Bourgogne
+marque2|Quelle marque de stylos est orange et transparente ?|Bic|Waterman|Reynolds|Stabilo|Le trou dans le bouchon permet de respirer si un enfant l'avale.
+nostal2|Quelle petite voiture miniature se collectionnait en France ?|Majorette|Tonka|Meccano|Playmobil
+quot2|Combien de temps faut-il pour un œuf à la coque ?|3 minutes|10 minutes|30 secondes|7 minutes
+quot2|Que faut-il composer pour appeler les pompiers en France ?|18|15|17|19|Le 15, c'est le Samu. Le 17, la police.
+monde2|Dans quel pays roule-t-on en tuk-tuk ?|La Thaïlande|La Norvège|Le Canada|L'Argentine
+fete1|Que lance-t-on au carnaval ?|Des confettis|Des cailloux|Des pièces|Des glaçons|En italien, « confetti » désigne en fait des dragées.
+fete3|Quel jour fête-t-on la Saint-Patrick ?|Le 17 mars|Le 1er mars|Le 14 avril|Le 30 mars
+swars2|Quel acteur a joué Luke Skywalker ?|Mark Hamill|Harrison Ford|Alec Guinness|Billy Dee Williams|Il est aussi la voix du Joker dans beaucoup de dessins animés.
+swars3|Quel est le vrai nom de l'Empereur ?|Sheev Palpatine|Wilhuff Tarkin|Mace Windu|Count Dooku
+heros2|Quel super-héros porte un bouclier rond ?|Captain America|Thor|Batman|Daredevil
+fanta2|Quel est le métier de Hagrid ?|Garde-chasse|Gardien de prison|Forgeron|Cuisinier
+fanta3|Quelle formule efface la mémoire ?|Oubliettes|Accio|Stupéfix|Protego
+foot2|Quel Portugais a gagné cinq Ballons d'or ?|Cristiano Ronaldo|Luis Figo|Eusébio|Deco
+foot3|Quel joueur français a gagné le Ballon d'or 2025 ?|Ousmane Dembélé|Kylian Mbappé|Karim Benzema|Antoine Griezmann
+celeb1|Quel métier fait Omar Sy ?|Acteur|Footballeur|Chanteur d'opéra|Astronaute
+celeb3|Quelle actrice française a joué dans « Inception » et « La Môme » ?|Marion Cotillard|Audrey Tautou|Léa Seydoux|Eva Green
+auto1|Combien de places a une Smart classique ?|2|4|5|1
+jeux2|Quelle case rend triste au Monopoly ?|La prison|Le départ|Le parc gratuit|La gare de Lyon
+jeux3|Quel jeu de société se passe sur une île, avec du bois, du blé et des moutons ?|« Catane »|« Carcassonne »|« Dixit »|« 7 Wonders »
+polar1|Que relève la police scientifique sur les verres ?|Des empreintes|Des recettes|Des timbres|Des étiquettes
+polar2|Quel tueur en série célèbre a été joué par Zac Efron en 2019 ?|Ted Bundy|Charles Manson|Jeffrey Dahmer|John Wayne Gacy
+voyage1|Quel document faut-il pour prendre l'avion loin ?|Un passeport|Une carte Vitale|Un chéquier|Un permis de conduire
+amour1|Que dessine-t-on pour dire « je t'aime » ?|Un cœur|Un trèfle|Un pique|Une lune
+amour2|Quel objet Cendrillon perd-elle en quittant le prince ?|Une chaussure de verre|Une bague|Un collier|Un gant
+tele2|Qui présentait « Le Maillon faible » en disant sèchement « au revoir » ?|Laurence Boccolini|Évelyne Thomas|Flavie Flament|Julie Andrieu
+rire2|Qui prête sa voix française à Gru dans « Moi, moche et méchant » ?|Gad Elmaleh|Jamel Debbouze|Kad Merad|Dany Boon
+myst2|Quel nom porte la planche à lettres pour parler aux esprits ?|Ouija|Karma|Totem|Feng shui|Un vendeur de jouets l'a déposée en 1891. C'était un jeu de société.
+cheva1|Que porte un chevalier au bras pour parer les coups ?|Un bouclier|Un éventail|Une lanterne|Un drapeau|On y peignait ses armoiries, pour être reconnu malgré le casque.
+cheva1|Quelle est l'arme préférée de Robin des Bois ?|L'arc|La lance|La fronde|La hache|Dans les films, il fend en deux la flèche de son adversaire. En vrai, c'est presque impossible.
+nom1|Quel prénom est aussi le nom d'une fleur ?|Rose|Chloé|Manon|Léa|Comme Iris ou Violette. Chloé veut dire « jeune pousse » en grec : c'était presque bon.
+nom1|Quel prénom ne se raccourcit pas en « Alex » ?|Axel|Alexandre|Alexandra|Alexis|Les mêmes lettres, mais pas dans le bon ordre.
+meteo1|Quel nuage touche le sol et empêche de voir la route ?|Le brouillard|Le cumulus|L'orage|Le grésil|On parle de brouillard quand on voit à moins d'un kilomètre. Au-delà, c'est de la brume.
+antik1|Dans l'Antiquité, qui portait la toge ?|Les Romains|Les Gaulois|Les Vikings|Les Huns|Une pièce de laine de cinq mètres de long. Impossible de la mettre seul sans se tromper.
+paris1|Comment appelle-t-on les habitants de Paris ?|Les Parisiens|Les Parigots-les-Tours|Les Parisois|Les Lutins|« Les Lutins », ç'aurait pourtant bien collé avec l'ancien nom, Lutèce.
+paris1|Que trouve-t-on sous la pyramide du Louvre ?|L'entrée du musée|Une piscine|Un parking à vélos|Le bureau du maire|Elle a été très critiquée à son ouverture, en 1989. Comme la tour Eiffel avant elle.
+usa1|Que voit-on sur le drapeau américain ?|Des étoiles et des bandes|Un aigle et un soleil|Une feuille et deux bandes|Une croix et des lions|Cinquante étoiles pour les États, treize bandes pour les premières colonies.
+nippon1|Avec quoi mange-t-on ses nouilles au Japon ?|Des baguettes|Une fourchette à deux dents|Les doigts|Une paille|Aspirer ses nouilles en faisant du bruit ne choque personne là-bas.
 `;

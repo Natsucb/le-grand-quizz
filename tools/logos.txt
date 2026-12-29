@@ -202,3 +202,30 @@ strava|s:strava||||||Strava||
 johndeere|s:johndeere||||||John Deere||
 husqvarna|s:husqvarna||||||Husqvarna||
 allocine|s:allocine|#111|#FECC00||||AlloCiné|Allo Ciné|
+applepodcasts|s:applepodcasts||||||Apple Podcasts|Podcasts;Podcast|
+googlecalendar|s:googlecalendar||||||Google Agenda|Google Calendar;Agenda;Calendar|Le 31 n’est pas la date du jour : il ne change jamais sur le logo.
+googlemeet|s:googlemeet||||||Google Meet|Meet|
+googlehome|s:googlehome||||||Google Home|Google Nest;Home|
+googlegemini|s:googlegemini||||||Gemini|Google Gemini;Google|Avant, cette intelligence artificielle s’appelait Bard.
+claude|s:claude||||||Claude|Anthropic;Claude AI|
+perplexity|s:perplexity|#1A8A94|||||Perplexity|Perplexity AI|
+mistral|s:mistralai||||||Mistral|Mistral AI;Le Chat|Une société française, née à Paris en 2023. Le logo dessine un M.
+deepl|s:deepl||||||DeepL|Deep L|Le traducteur en ligne vient d’Allemagne, de Cologne.
+revolut|s:revolut||||||Revolut||Une banque née à Londres en 2015.
+shopify|s:shopify||||||Shopify||Une société canadienne, créée au départ pour vendre des snowboards.
+audible|s:audible||||||Audible|Amazon Audible|
+nordvpn|s:nordvpn||||||NordVPN|Nord VPN;Nord|Les youtubeurs en parlent plus souvent que de leur famille.
+brave|s:brave||||||Brave||Un navigateur internet, comme Chrome ou Firefox.
+infiniti|s:infiniti||||||Infiniti||La marque de luxe de Nissan. Le logo peut se lire comme une route qui part vers l’horizon.
+lada|s:lada||||||Lada|Lada Niva|Le logo représente un bateau à voile de la Volga, le fleuve qui passe devant l’usine.
+polestar|s:polestar|#111|||||Polestar||Une marque suédoise de voitures électriques, proche de Volvo.
+ram|s:ram|#111||0,17,24,24|||RAM|Dodge Ram;Dodge|Une marque américaine de pick-up. « Ram » veut dire bélier en anglais.
+mlb|s:mlb||||||MLB|Major League Baseball;ligue de baseball;baseball américain|C’est la ligue américaine de baseball.
+startrek|s:startrek|#FFE200|#111||||Star Trek||L’insigne se porte sur la poitrine, et il sert aussi de téléphone.
+blender|s:blender||||||Blender|Blender 3D|Un logiciel gratuit pour faire de la 3D. Le film « Flow » a été fait avec.
+notion|s:notion||||||Notion||
+figma|s:figma||||||Figma||
+kickstarter|s:kickstarter||||||Kickstarter||Le site où l’on finance des projets avant qu’ils existent, et parfois à la place.
+onlyfans|s:onlyfans||||||OnlyFans|Only Fans|Faites semblant de chercher un peu avant de répondre.
+wattpad|s:wattpad||||||Wattpad||Le roman « After » est d’abord paru sur ce site.
+kodi|s:kodi||||||Kodi|XBMC|Il s’appelait XBMC, car il tournait au départ sur la première Xbox.

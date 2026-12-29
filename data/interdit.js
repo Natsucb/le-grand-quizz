@@ -256,4 +256,54 @@ Télé-réalité|caméra;émission;candidats;Loft
 Pub|télé;marque;vendre;affiche
 Ouija|esprits;planche;lettres;morts
 Horoscope|signe;astrologie;journal;avenir
+Tiramisu|café ; mascarpone ; dessert ; Italie
+Trottoir|marcher ; rue ; piéton ; route
+Nid-de-poule|route ; trou ; voiture ; oiseau
+Cerf-volant|plage ; vent ; ficelle ; voler
+Guillotine|Révolution ; tête ; couper ; Louis XVI
+Moulin à vent|farine ; ailes ; Pays-Bas ; tourner
+Pickpocket|voler ; métro ; portefeuille ; poche
+Brocante|vieux ; vendre ; chiner ; vide-grenier
+Karting|voiture ; course ; circuit ; petit
+Paintball|peinture ; tirer ; billes ; équipe
+Laser game|tirer ; noir ; gilet ; pistolet
+Montgolfière|ballon ; ciel ; air chaud ; panier
+Péage|autoroute ; payer ; barrière ; ticket
+Ouvreuse|cinéma ; théâtre ; place ; pourboire
+Pop-corn|cinéma ; maïs ; salé ; film
+Food truck|camion ; manger ; burger ; rue
+Barista|café ; Starbucks ; mousse ; lait
+Sommelier|vin ; restaurant ; bouteille ; goûter
+Croque-monsieur|jambon ; fromage ; pain ; madame
+Œuf à la coque|mouillettes ; cuire ; minutes ; jaune
+Purée|pommes de terre ; écraser ; bébé ; jambon
+Ketchup|tomate ; frites ; rouge ; sauce
+Cannelle|épice ; Noël ; pomme ; bâton
+Sérénade|chanter ; balcon ; amoureux ; guitare
+Témoin de mariage|mariés ; signer ; discours ; alliances
+Jarretière|mariée ; cuisse ; mariage ; enlever
+Belle au bois dormant|princesse ; dormir ; baiser ; fuseau
+Tour de Babel|langue ; Bible ; haut ; comprendre
+Boîte noire|avion ; accident ; enregistrer ; orange
+Tour de contrôle|avion ; aéroport ; atterrir ; radar
+Décalage horaire|avion ; heure ; dormir ; voyage
+Sac de couchage|dormir ; camping ; tente ; froid
+Marshmallow|bonbon ; feu ; griller ; guimauve
+Colonie de vacances|enfants ; été ; moniteur ; parents
+Crème solaire|plage ; soleil ; peau ; indice
+Tongs|plage ; pieds ; chaussures ; été
+Maillot de bain|piscine ; plage ; nager ; bikini
+Château de sable|plage ; seau ; pelle ; construire
+Maître-nageur|piscine ; plage ; sauver ; sifflet
+Bonneteau|cartes ; arnaque ; rue ; perdre
+Croupier|casino ; roulette ; cartes ; jetons
+Ventriloque|marionnette ; parler ; ventre ; bouche
+Hypnose|dormir ; pendule ; yeux ; Messmer
+Placard|vêtements ; ranger ; porte ; caché
+Clé à molette|serrer ; outil ; boulon ; plombier
+Papier peint|mur ; colle ; coller ; rouleau
+Mezzanine|lit ; étage ; hauteur ; dormir
+Paillasson|pieds ; porte ; essuyer ; entrée
+Chasse au trésor|carte ; pirate ; chercher ; coffre
+Perroquet|oiseau ; répéter ; parler ; pirate
 `;
