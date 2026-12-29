@@ -1023,6 +1023,28 @@ export function carton(R, H, id) {
   const m = EPREUVES[R.k].m; if (!m.buzz || !['ouvert', 'main'].includes(R.etape) || R.main === id || R.hors.includes(id)) return;
   R.hors.push(id); if (R.etape === 'ouvert' && H.eq().every(e => R.hors.includes(e.id))) m.act(R, H, 'reveler');
 }
+/** Une autre équipe peut-elle répondre après une erreur ? [oui ou non, la règle en une phrase] ; null quand toutes les équipes jouent en même temps. */
+export function regleReprise(k, aide) {
+  const m = EPREUVES[k].m, un = 'La première qui buzze répond, pour 1 point.';
+  if ([saisie, globe, prix, bac, pile, coffre].includes(m)) return null;
+  if (m === face) return [1, 'Si le premier se trompe, son adversaire peut répondre.'];
+  if (k === 'duel') return [1, 'Une deuxième équipe peut buzzer. Après deux erreurs, on donne la réponse.'];
+  if (m === buzzer) return [1, 'Les autres équipes peuvent buzzer. Celle qui s’est trompée ne joue plus sur cette question.'];
+  if (k === 'cash') return aide === 'duo' ? [0, 'En duo, une erreur et on passe à la suite.'] : aide ? [1, un] : [1, 'En cash et en carré, la première qui buzze répond pour 1 point. En duo, non.'];
+  if (REPRISE.includes(k)) return [1, un];
+  if (m === grille || m === echelle) return [1, 'La première qui buzze répond, pour la moitié des points.'];
+  if (k === 'cadeau') return [0, 'Si l’équipe se trompe, les 2 points vont à celle qui a offert le thème.'];
+  if (m === encheres) return [0, 'Si l’équipe rate son pari, chaque autre équipe gagne 2 points.'];
+  if (m === fatal) return [0, 'L’équipe garde la main jusqu’à une bonne réponse ou la fin de son chrono.'];
+  return [0, m === chant || m === oral || m === themes ? 'Une erreur, et on passe à la suite.' : 'Une seule équipe joue à la fois.'];
+}
+/** Le même rappel pendant le jeu, avec les équipes qui peuvent encore répondre. */
+export function reprise(R, H) {
+  if (R.k === 'depart' || ['reveal', 'fin', 'mise', 'theme', 'niveau', 'charge', 'panne', 'duo', 'roue'].includes(R.etape)) return null;
+  const x = regleReprise(R.face ? 'face' : R.k, R.aide); if (!x) return null; if (!x[0] || !R.hors?.length || !['ouvert', 'main'].includes(R.etape)) return x;
+  const l = H.eq().filter(e => e.id !== R.main && !R.hors.includes(e.id) && (!R.duel || R.duel.includes(e.id))).map(e => e.n), fin = R.k === 'duel' && R.etape === 'main';
+  return l.length && !fin ? [1, `${R.etape === 'main' ? 'En cas d’erreur, il restera' : 'Peuvent encore buzzer :'} ${liste(l)}.`] : [0, 'Plus personne ne peut répondre après cette équipe.'];
+}
 /** Ce que le maître du jeu doit faire maintenant, en une phrase. */
 export const aFaire = (R, H) => { const t = consigneMj(R, H); return t && t.replace(/(^|[.!?] )(\p{Ll})/gu, (_, a, b) => a + b.toUpperCase()); };
 const equipe = n => !n ? 'l’équipe' : /équipe/i.test(n) ? n : `l’équipe ${n}`;

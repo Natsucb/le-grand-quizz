@@ -219,7 +219,7 @@ export function creerPilote(c) {
       const patron = !e || prin && chef() === e; // e absent : c'est la télé elle-même, avec sa souris ou au doigt
       if (m.k === 'suite') { if (!e) { if (P.vite && !G.pause) abreger(); } else if (P.vite && !G.pause && m.n === P.cle) { P.prets.add(e.id); if (H.eq().filter(x => c.enLigne(x)).every(x => P.prets.has(x.id))) abreger(); } }
       else if (m.k === 'pause') pause(true); else if (m.k === 'reprise') pause(false); else if (!patron) return true;
-      else if (['formule', 'dose', 'rythme', 'mus'].includes(m.k) && G.phase === 'salon') { if (m.k !== 'formule' || H.formules[m.v]) gestes[m.k](m.v); }
+      else if (['formule', 'dose', 'pub', 'rythme', 'mus'].includes(m.k) && G.phase === 'salon') { if (m.k !== 'formule' || H.formules[m.v]) gestes[m.k](m.v); }
       else if (m.k === 'voix' && (G.phase === 'salon' || G.pause) && voix.MODES_VOIX.some(x => x[0] === m.v)) { G.voix = m.v; if (G.phase === 'salon') { if (m.v) voix.dire([m.v === 'tout' ? 'Bonsoir ! Je lirai les règles, les questions et les réponses.' : 'Bonsoir ! Je lirai les règles et les scores.']); else voix.taire(); } }
       else if (m.k === 'partir' && G.phase === 'salon' && G.eq.length > 1) gestes.partir();
       else if (m.k === 'passer' && G.pause) { const d = !!G.duel; pause(false); if (!d && ['jeu', 'intro'].includes(G.phase)) gestes.passer(); } else if (m.k === 'finir' && G.pause) { pause(false); gestes.finir(); }
@@ -237,7 +237,7 @@ export function creerPilote(c) {
   function vue(v, e, prin, tv) {
     const G = c.G(), R = G.R, a = v.auto = { chef: chef()?.n || '' }; if (e && prin && chef() === e) a.moi = 1;
     if (G.pause) a.pause = 1; if (G.pause && a.moi) a.partis = G.eq.length > 2 ? G.eq.filter(x => !c.enLigne(x)).map(x => ({ id: x.id, n: x.n })) : [];
-    if (G.phase === 'salon') { a.f = G.formule; a.dose = G.dose || 'moyen'; a.rythme = G.rythme || 1; a.mus = c.musique(); a.dur = H.duree(); } if (voix.existe() && (G.phase === 'salon' || G.pause)) a.voix = [G.voix ?? 'tout', voix.MODES_VOIX];
+    if (G.phase === 'salon') { a.f = G.formule; a.dose = G.dose || 'moyen'; a.pub = G.pub || 'tous'; a.rythme = G.rythme || 1; a.mus = c.musique(); a.dur = H.duree(); } if (voix.existe() && (G.phase === 'salon' || G.pause)) a.voix = [G.voix ?? 'tout', voix.MODES_VOIX];
     if (v.ep && REGLES[v.ep.k]) v.ep.regle = REGLES[v.ep.k];
     if (P.f && !P.voix && P.cache && P.dur > 3000 && !G.pause) a.fil = { fin: P.fin, dur: P.dur }; if (P.vite && P.f && !G.pause) { a.n = P.cle; a.prets = [...P.prets]; }
     if (!R || G.phase !== 'jeu') return; const l = demandes(R), d = e && l.find(x => x.eq === e.id), oral = l.find(x => x.juge), doigt = l.find(x => x.tape);

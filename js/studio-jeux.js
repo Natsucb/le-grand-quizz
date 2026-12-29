@@ -34,7 +34,7 @@ export function creerScene(monde, salle, calme, refaire) {
       }
       let w = 0; for (const n of el.querySelectorAll('.relief>span')) {
         const t = n.textContent, p = getComputedStyle(n), f = parseFloat(p.fontSize), b = boite(n), taille = f / L * MUR.l; if (!t.trim()) continue; const gros = !n.closest('.tv-attente'), base2 = b.y + b.h / 2 - (.5 * n.offsetHeight + .436 * f) / L * MUR.l; // la ligne d'écriture
-        poser(base + cle('mot' + t + n.parentNode.className.replace(/\b(entre|relief)\b/g, '')), n, { ...b, y: base2 + .35 * taille }, g => { const m = mot(t, { taille, prof: gros ? .17 : .1, fin: taille < .7, face: FACE, cote: COTE }); m.position.z = n.closest('.reponse') ? .02 : -.05; g.add(m); return (temps, x) => { m.children.forEach(q => { const k = rebond(serre((x.t - q.userData.i * .028) * 2.2)); q.scale.setScalar(q.userData.t * Math.max(.001, k)); q.position.y = calme() ? 0 : Math.sin(temps * 1.5 + q.position.x * .9 + x.but.x * .9) * taille * .018; }); }; }, { retard: .08 + w * .09, entre: 'fixe' }); w++;
+        poser(base + cle('mot' + t + n.parentNode.className.replace(/\b(entre|relief)\b/g, '')), n, { ...b, y: base2 + .35 * taille }, g => { const m = mot(t, { taille, prof: gros ? .17 : .1, fin: taille < .7, face: n.closest('.reponse') ? NUIT : FACE, cote: COTE }); m.position.z = n.closest('.reponse') ? .02 : -.05; g.add(m); return (temps, x) => { m.children.forEach(q => { const k = rebond(serre((x.t - q.userData.i * .028) * 2.2)); q.scale.setScalar(q.userData.t * Math.max(.001, k)); q.position.y = calme() ? 0 : Math.sin(temps * 1.5 + q.position.x * .9 + x.but.x * .9) * taille * .018; }); }; }, { retard: .08 + w * .09, entre: 'fixe' }); w++;
       }
       const em = el.querySelector('.embleme'); if (em) { const k = S.th ? icoTheme(S.th) : V.ep.k; poser(base + 'embleme' + k, em, boite(em), (g, b) => { const o = new T.Group(), m = S.th ? icone(k, OR, OR) : objetEpreuve(k, () => icone(k, OR, OR)); o.add(m); m.scale.setScalar(b.h * (S.th ? 1 : 1.15)); g.add(o); return (t, x) => { o.rotation.y = Math.sin(t * .8) * .55 + (1 - doux(serre(x.t * .9))) * 5; o.position.y = Math.sin(t * 1.2) * .1; }; }, { z: ZP + .5 }); }
       const pl = el.querySelector('.platine'); if (pl && S?.disque) { const x = poser(base + 'platine', pl, boite(pl), vinyl, { z: ZP - .1 }); x.on = S.disque.on; x.sorti = pl.classList.contains('devoilee'); }
@@ -54,7 +54,7 @@ export function creerScene(monde, salle, calme, refaire) {
       x.anim?.(temps, x, dt);
     }
   }
-  const OR = mat('#FFC61A', { emissive: '#FFA800', emissiveIntensity: .32, roughness: .24, metalness: .4 }), FACE = mat('#EFEBFF', { emissive: '#FFFFFF', emissiveIntensity: .05, roughness: .6, envMapIntensity: .4 }), COTE = mat('#6A4BFF', { roughness: .35 });
+  const OR = mat('#FFC61A', { emissive: '#FFA800', emissiveIntensity: .32, roughness: .24, metalness: .4 }), FACE = mat('#EFEBFF', { emissive: '#FFFFFF', emissiveIntensity: .05, roughness: .6, envMapIntensity: .4 }), COTE = mat('#6A4BFF', { roughness: .35 }), NUIT = mat('#1D1150', { roughness: .5, envMapIntensity: .3 });
   /* le disque et son anneau de barres */
   function vinyl(g, b) {
     const R = Math.min(b.l, b.h) / 2, plateau = new T.Group(), axe = new T.Group(); g.add(axe); axe.add(plateau); axe.rotation.x = -.3;

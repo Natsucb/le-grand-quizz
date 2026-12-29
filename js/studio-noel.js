@@ -4,7 +4,7 @@ const FIN = '\n#include <tonemapping_fragment>\n#include <colorspace_fragment>\n
 export const TONS = ['#FF3B30', '#FFC93C', '#35D07F', '#4FA8FF', '#FF6FB5'];
 const neigeM = () => new T.MeshStandardMaterial({ color: '#C9D6EE', roughness: .85, envMapIntensity: .8 });
 /** Un bourrelet de neige, qui suit une ligne et s'arrondit au bout. */
-function congere(pts, r, n, graine = 0, coule = .55) {
+export function congere(pts, r, n, graine = 0, coule = .55) {
   const c = new T.CatmullRomCurve3(pts.map(p => new T.Vector3(...p)), false, 'catmullrom', .12), R = 14, g = new T.TubeGeometry(c, n, 1, R - 1), a = g.attributes.position, long = c.getLength(), o = new T.Vector3();
   for (let i = 0; i <= n; i++) { const k = i / n, m = c.getPointAt(k), x = k * long / r, b = Math.sqrt(Math.max(0, 1 - Math.max(0, 1 - Math.min(k, 1 - k) * long / r) ** 2)), f = r * b * (1 + .16 * Math.sin(x * .55 + graine) + .11 * Math.sin(x * 1.23 + graine * 2) + .07 * Math.sin(x * 2.1)); for (let j = 0; j < R; j++) { const q = i * R + j; o.set(a.getX(q), a.getY(q), a.getZ(q)).sub(m); const bas = o.y < 0 ? 1 + coule * Math.max(0, Math.sin(x * .83 + graine * 3)) ** 3 : .8; a.setXYZ(q, m.x + o.x * f, m.y + o.y * f * bas, m.z + o.z * f); } }
   g.computeVertexNormals(); return g;
@@ -15,7 +15,7 @@ export function neigePupitre() {
   CAP ||= congere([[-1.16, 1.61, .15], [-1.17, 1.61, .6], [-1.15, 1.6, 1.08], [-.6, 1.6, 1.13], [0, 1.6, 1.13], [.6, 1.6, 1.13], [1.15, 1.6, 1.08], [1.17, 1.61, .6], [1.16, 1.61, .15]], .135, 150);
   const m = new T.Mesh(CAP, CAPM ||= neigeM()); m.receiveShadow = true; return m;
 }
-const pose = (geo, m, x, y, z, d) => { const o = new T.Mesh(geo, m); o.position.set(x, y, z); d.add(o); return o; };
+export const pose = (geo, m, x, y, z, d) => { const o = new T.Mesh(geo, m); o.position.set(x, y, z); d.add(o); return o; };
 /** Un sapin décoré, ses cadeaux au pied. lampe(point, n°, rayon) reçoit la place de chaque ampoule. */
 let SAPIN;
 export function creerSapin(s, lampe) {
@@ -27,19 +27,27 @@ export function creerSapin(s, lampe) {
     [[-1.35, .42, .95, .78, '#E5342B', '#FFC61A'], [-.45, .3, 1.55, .58, '#F4F1FF', '#E5342B'], [1.05, .36, 1.25, .7, '#2F6BFF', '#F4F1FF']].forEach(([x, , z, t, a, b], i) => { const p = new T.Group(); p.position.set(x * -s, t * .42, z); p.rotation.y = i * .5 - .3; c.add(p); pose(new T.RoundedBoxGeometry(t, t * .84, t, 3, .05), vinyle(a, .35), 0, 0, 0, p); for (const k of [0, 1]) pose(new T.BoxGeometry(k ? t * .2 : t * 1.02, t * .86, k ? t * 1.02 : t * .2), vinyle(b, .3), 0, 0, 0, p); for (const k of [-1, 1]) { const n = pose(new T.TorusGeometry(t * .14, t * .045, 6, 14), vinyle(b, .3), k * t * .13, t * .52, 0, p); n.rotation.set(0, .4 * k, k * .5); } });
   return c;
 }
+/** Tend un fil avec ses ampoules entre deux points. */
+export function tendeur(g, lampe, color) {
+  const fil = new T.MeshStandardMaterial({ color, roughness: .8 }); return (a, b, creux, n, r) => { const A = new T.Vector3(...a), B = new T.Vector3(...b), pts = []; for (let i = 0; i <= 24; i++) { const k = i / 24, v = A.clone().lerp(B, k); v.y -= creux * 4 * k * (1 - k); pts.push(v); } const c = new T.CatmullRomCurve3(pts); g.add(new T.Mesh(new T.TubeGeometry(c, 40, .03, 5), fil)); for (let i = 1; i < n; i++) { const v = c.getPoint(i / n); v.y -= .13; lampe(v, i + (b[0] > 0 ? 2 : 0), r); } };
+}
+/** Toutes les ampoules d'une décoration, d'un seul bloc : elles respirent doucement. */
+export function lampions(g, u, lampes, teintes) {
+  const LM = new T.ShaderMaterial({ uniforms: { t: u.t, son: u.son }, vertexShader: 'attribute vec3 ton;varying vec3 c,nn;varying float k;void main(){c=ton;nn=normalize(normalMatrix*normal);k=instanceMatrix[3].x*3.1+instanceMatrix[3].y*5.7;gl_Position=projectionMatrix*modelViewMatrix*instanceMatrix*vec4(position,1.);}', fragmentShader: `varying vec3 c,nn;varying float k;uniform float t,son;void main(){float v=.72+.28*sin(t*.9+k)+son*.25;gl_FragColor=vec4((c*1.25+.10)*v*(.62+.6*nn.z),1.);${FIN}}` }), lg = new T.SphereGeometry(1, 10, 7), LI = new T.InstancedMesh(lg, LM, lampes.length), tons = new Float32Array(lampes.length * 3), C = new T.Color();
+  const O = new T.Object3D(); lampes.forEach(([v, i, r], k) => { O.position.copy(v); O.scale.set(r, r * 1.2, r); O.updateMatrix(); LI.setMatrixAt(k, O.matrix); C.set(teintes[i % teintes.length]).toArray(tons, k * 3); }); lg.setAttribute('ton', new (LI.instanceMatrix.constructor)(tons, 3)); LI.frustumCulled = false; g.add(LI);
+}
 export function creerNoel(monde, u, MUR) {
-  const g = new T.Group(), O = new T.Object3D(), lampes = [];
+  const g = new T.Group(), lampes = [];
   const lampe = (v, i, r = .1) => lampes.push([v.clone(), i, r]);
   /* ---------- Les sapins ---------- */
   for (const s of [-1, 1]) { const l = [], c = creerSapin(s, (...a) => l.push(a)); c.position.set(s * 10.95, 0, -7.35); c.scale.setScalar(.98); g.add(c); c.updateMatrixWorld(true); l.forEach(([v, i, r]) => lampe(c.localToWorld(v), i, r)); }
   /* ---------- Neige sur le cadre de l'écran ---------- */
   const haut = MUR.y + MUR.h / 2 + .6, L2 = MUR.l / 2 + .55; pose(congere([-1, -.5, 0, .5, 1].map(k => [k * L2, haut, MUR.z + .3]), .27, 260, 2, 0), neigeM(), 0, 0, 0, g);
   /* ---------- Guirlandes lumineuses tendues dans la salle ---------- */
-  const fil = new T.MeshStandardMaterial({ color: '#0C2A20', roughness: .8 }), tendre = (a, b, creux, n, r) => { const A = new T.Vector3(...a), B = new T.Vector3(...b), pts = []; for (let i = 0; i <= 24; i++) { const k = i / 24, v = A.clone().lerp(B, k); v.y -= creux * 4 * k * (1 - k); pts.push(v); } const c = new T.CatmullRomCurve3(pts); g.add(new T.Mesh(new T.TubeGeometry(c, 40, .03, 5), fil)); for (let i = 1; i < n; i++) { const v = c.getPoint(i / n); v.y -= .13; lampe(v, i + (b[0] > 0 ? 2 : 0), r); } };
+  const tendre = tendeur(g, lampe, '#0C2A20');
   for (const s of [-1, 1]) { tendre([s * 10.7, 13.7, -8.4], [s * 20, 14.6, -10], 1.7, 15, .15); tendre([s * 10.8, 11.2, -8.6], [s * 21, 11.4, -13], 1.5, 15, .14); }
   for (const s of [-1, 1]) for (let i = 0; i < 9; i++) { const p = a => [s * Math.sin(a) * 18.8, 1.12, -Math.cos(a) * 18.8]; tendre(p(.38 + i * .165), p(.38 + (i + 1) * .165), .34, 7, .085); } // feston le long du muret
-  const LM = new T.ShaderMaterial({ uniforms: { t: u.t, son: u.son }, vertexShader: 'attribute vec3 ton;varying vec3 c,nn;varying float k;void main(){c=ton;nn=normalize(normalMatrix*normal);k=instanceMatrix[3].x*3.1+instanceMatrix[3].y*5.7;gl_Position=projectionMatrix*modelViewMatrix*instanceMatrix*vec4(position,1.);}', fragmentShader: `varying vec3 c,nn;varying float k;uniform float t,son;void main(){float v=.72+.28*sin(t*.9+k)+son*.25;gl_FragColor=vec4((c*1.25+.10)*v*(.62+.6*nn.z),1.);${FIN}}` }), lg = new T.SphereGeometry(1, 10, 7), LI = new T.InstancedMesh(lg, LM, lampes.length), tons = new Float32Array(lampes.length * 3), C = new T.Color();
-  lampes.forEach(([v, i, r], k) => { O.position.copy(v); O.scale.set(r, r * 1.2, r); O.updateMatrix(); LI.setMatrixAt(k, O.matrix); C.set(TONS[i % 5]).toArray(tons, k * 3); }); lg.setAttribute('ton', new (LI.instanceMatrix.constructor)(tons, 3)); LI.frustumCulled = false; g.add(LI);
+  lampions(g, u, lampes, TONS);
   /* ---------- Les flocons ---------- */
   const n = 340, pp = new Float32Array(n * 3); for (let i = 0; i < n; i++) { pp[i * 3] = (hasard(i + 11) - .5) * 40; pp[i * 3 + 1] = hasard(i + 511) * 17; pp[i * 3 + 2] = -14 + hasard(i + 911) * 24; } const pg = new T.BufferGeometry(); pg.setAttribute('position', new T.BufferAttribute(pp, 3));
   const flocons = new T.Points(pg, new T.ShaderMaterial({ transparent: true, depthWrite: false, uniforms: { t: u.t, px: { value: 1 } }, vertexShader: 'uniform float t,px;varying float a;void main(){vec3 p=position;float k=fract(p.x*7.3+p.z*3.1);p.y=mod(p.y-t*(.42+k*.38),17.);p.x+=sin(t*.35+k*40.)*.8+sin(t*.11+k*9.)*.6;vec4 m=modelViewMatrix*vec4(p,1.);a=(.45+.5*k)*smoothstep(0.,1.2,p.y)*smoothstep(17.,14.,p.y)*smoothstep(4.,9.,-m.z);gl_PointSize=px*(46.+k*64.)/-m.z;gl_Position=projectionMatrix*m;}', fragmentShader: 'varying float a;void main(){float d=length(gl_PointCoord-.5);gl_FragColor=vec4(vec3(.92,.96,1.),a*smoothstep(.5,.22,d));}' })); flocons.frustumCulled = false; flocons.renderOrder = 6; g.add(flocons);

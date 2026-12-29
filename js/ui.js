@@ -2,7 +2,7 @@ import { CARTES, forme } from './cartes.js'; import { ico } from './icones.js'; 
 export { ico };
 export const h = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 /** Texte affiché : apostrophe courbe, et jamais de guillemet ou de point d'interrogation seul en début de ligne. */
-export const typo = s => h(String(s ?? '').replace(/'/g, '’').replace(/« /g, '«\u00a0').replace(/ ([»?!:;%€])/g, '\u00a0$1'));
+export const typo = s => h(String(s ?? '').replace(/'/g, '’').replace(/« /g, '«\u00a0').replace(/ ([»?!:;%€])/g, '\u00a0$1')).replace(/[^\s\u00a0]+-(?:t-)?(?:on|ils?|elles?|je|tu|vous|nous|ce|là|ci)\b/gi, '<span class="soude">$&</span>');
 export const COULEURS = { rouge: ['Rouge', '#E5342B', '#fff'], bleu: ['Bleu', '#2447F9', '#fff'], jaune: ['Jaune', '#FFC61A', '#16103A'], vert: ['Vert', '#0A8A5F', '#fff'], rose: ['Rose', '#FF7BB5', '#16103A'], orange: ['Orange', '#FF8A1F', '#16103A'], violet: ['Violet', '#7A3CF0', '#fff'], turquoise: ['Turquoise', '#22C3DD', '#16103A'] };
 const NUIT = ['Nuit', '#2A1D6B', '#fff']; // fond du classement et de la fin : toutes les couleurs d'équipe s'y détachent
 export const teinte = c => { const x = c === 'nuit' ? NUIT : COULEURS[c] || COULEURS.bleu; return `--eq:${x[1]};--eqt:${x[2]}`; };
@@ -13,6 +13,11 @@ export const liste = l => l.length < 3 ? l.join(' et ') : `${l.slice(0, -1).join
 export const aEq = n => /^les /i.test(n) ? 'aux ' + n.slice(4) : /^le /i.test(n) ? 'au ' + n.slice(3) : 'à ' + n;
 export const deEq = n => /^les /i.test(n) ? 'des ' + n.slice(4) : /^le /i.test(n) ? 'du ' + n.slice(3) : /^[aeiouyàâéèêëîïôöùûü]/i.test(n) ? 'd’' + n : 'de ' + n;
 /** L'humeur de la mascotte d'une équipe, d'après ce que tout le monde voit à l'écran. */
+/** L'humeur du présentateur : il parle quand on lit une question, fête une bonne réponse, compatit sinon. */
+export function humeurPr(V) {
+  const s = V.sc; if (V.phase === 'final') return 'joie'; if (V.phase === 'suspense') return 'parle'; if (V.phase !== 'jeu' || !s) return 'calme';
+  if (s.res?.length) return s.res.some(r => r.p > 0) ? 'joie' : 'triste'; return !s.main && ['mj', 'lire'].includes(V.par?.k) ? 'parle' : 'calme';
+}
 export function humeur(V, id) {
   const s = V.sc; if (V.phase === 'jeu' && s) {
     const r = s.res?.filter(x => x.id === id) || []; if (s.res?.length) return r.length ? r.reduce((n, x) => n + x.p, 0) > 0 ? 'joie' : 'triste' : 'calme';

@@ -5,7 +5,7 @@ import ordre from '../data/ordre.js'; import repliques from '../data/repliques.j
 import mime from '../data/mime.js'; import gribouille from '../data/gribouille.js'; import fredonne from '../data/fredonne.js'; import pari from '../data/pari.js';
 import bac from '../data/bac.js'; import marathon from '../data/marathon.js'; import rafale from '../data/rafale.js'; import echelle from '../data/echelle.js';
 import voyelles from '../data/voyelles.js'; import anagrammes from '../data/anagrammes.js'; import commun from '../data/commun.js'; import phrase from '../data/phrase.js'; import traduit from '../data/traduit.js'; import plusmoins from '../data/plusmoins.js';
-import drapeaux from '../data/drapeaux.js'; import pays from '../data/pays.js'; import serieux from '../data/serieux.js'; import musique from '../data/musique.js'; import ecran from '../data/ecran.js'; import images from '../data/images.js'; import logos from '../data/logos.js'; import prix from '../data/prix.js'; import lieux from '../data/lieux.js'; import curseur from '../data/curseur.js'; import coffre from '../data/coffre.js'; import jumeaux from '../data/jumeaux.js'; import paroles from '../data/paroles.js';
+import drapeaux from '../data/drapeaux.js'; import pays from '../data/pays.js'; import serieux from '../data/serieux.js'; import musique from '../data/musique.js'; import ecran from '../data/ecran.js'; import images from '../data/images.js'; import logos from '../data/logos.js'; import prix from '../data/prix.js'; import lieux from '../data/lieux.js'; import curseur from '../data/curseur.js'; import coffre from '../data/coffre.js'; import jumeaux from '../data/jumeaux.js'; import paroles from '../data/paroles.js'; import * as AGES from '../data/ages.js';
 
 export const THEMES = { geo: 'Géographie', hist: 'Histoire', sci: 'Sciences', nat: 'Animaux et nature', cine: 'Cinéma', serie: 'Séries', zik: 'Musique', art: 'Art', lit: 'Livres et BD', sport: 'Sport', food: 'Cuisine', jv: 'Jeux vidéo', anime: 'Manga et anime', disney: 'Disney et Pixar', impro: 'Improbable', lang: 'Mots et langues', myth: 'Mythologie', tech: 'Techno', region: 'France et régions', corps: 'Corps et santé', espace: 'Espace', marque: 'Marques et pubs', nostal: 'Nostalgie', quot: 'Vie quotidienne', monde: 'Cultures du monde', fete: 'Fêtes et traditions', swars: 'Star Wars', heros: 'Super-héros', fanta: 'Harry Potter et fantasy', foot: 'Football', celeb: 'People et célébrités', auto: 'Voitures et transports', jeux: 'Jeux et hasard', polar: 'Crimes et enquêtes', voyage: 'Voyages et monuments', amour: 'Amour et mariage', tele: 'Télé et émissions', rire: 'Humour', myst: 'Mystères et superstitions', argent: 'Argent et finances', maths: 'Mathématiques', droit: 'Droit et justice', moto: 'Motos et deux-roues', rap: 'Rap français', relig: 'Religions', pol: 'Politique', mode: 'Mode et beauté', boire: 'Vins et apéro', maison: 'Maison et bricolage', etr: 'Langues étrangères', boulot: 'Métiers et travail', philo: 'Philo et psycho', mer: 'Mer et bateaux', web: 'Internet et réseaux sociaux', treal: 'Téléréalité', snack: 'Fast-food et goûters', toutou: 'Chiens et chats', dino: 'Dinosaures', record: 'Records du monde', noelt: 'Noël', college: 'Retour au collège', jo: 'Jeux olympiques', basket: 'Basket et NBA', rugby: 'Rugby', bolide: 'Formule 1', poke: 'Pokémon', trone: 'Seigneur des anneaux et Game of Thrones', mechant: 'Méchants de films et séries', peur: 'Films d’horreur et frissons', tennis: 'Tennis', velo: 'Cyclisme et Tour de France', combat: 'Boxe et sports de combat', monta: 'Montagne et ski', meteo: 'Météo et climat', jardin: 'Jardin et potager', pain: 'Fromages et boulangerie', antik: 'Égypte, Grèce et Rome antiques', cheva: 'Moyen Âge et chevaliers', pirate: 'Pirates et aventuriers', espion: 'Espions et agents secrets', scene: 'Théâtre et comédies musicales', paris: 'Paris', usa: 'États-Unis', nippon: 'Japon', vacan: 'Vacances et parcs d’attractions', bebe: 'Bébés et vie de famille', nom: 'Prénoms et vrais noms', danse: 'Danse' };
 // Les styles sont rangés par famille, pour l'affichage et pour varier les propositions du juke-box. Leur fréquence dépend de POIDS.
@@ -114,7 +114,33 @@ const bonne = b => x => !estNulle(b, x.q || x.mot);
 /** Question [énoncé, réponse] d'un niveau de L'Échelle ; si elle a été retirée, celle du niveau le plus proche. */
 export const ligneEchelle = (th, niv) => { const l = BANQUES.echelle.find(x => x.q === th).l; const vues = new Set(lireVues().lignes || []), ok = [0, -1, 1, -2, 2, -3, 3].map(d => l[niv - 1 + d]).filter(x => x && !estNulle('echelle', x[0])); return ok.slice(0, 3).find(x => !vues.has(x[0])) || ok[0] || l[niv - 1]; };
 /** Les huit questions d'un Grand Huit ; une question retirée est remplacée par celle d'une autre série. */
-export const lignesMarathon = g => { const libres = melange(BANQUES.marathon.filter(x => x !== g).flatMap(x => x.l).filter(x => !estNulle('marathon', x[0]))); const vues = new Set(lireVues().lignes || []), dite = x => estNulle('marathon', x[0]) || vues.has(x[0]); return g.l.map(x => dite(x) ? libres.find((y, i) => !dite(y) && libres.splice(i, 1)) || x : x); };
+export const lignesMarathon = g => { const libres = melange(BANQUES.marathon.filter(x => x !== g).flatMap(x => x.l).filter(x => !estNulle('marathon', x[0]))); const vues = new Set(lireVues().lignes || []), dite = x => estNulle('marathon', x[0]) || vues.has(x[0]) || !convient('marathon', x); return g.l.map(x => dite(x) ? libres.find((y, i) => !dite(y) && libres.splice(i, 1)) || x : x); };
+
+/* ---------- Public ----------  Devant des jeunes, les vieilles références quittent le jeu ; devant des aînés, les toutes récentes. */
+export const PUBLICS = { jeunes: 'Moins de 30 ans', tous: 'Tous les âges', aines: 'Plus de 50 ans' };
+export const PUBLIC_DIT = { jeunes: 'Que des musiques sorties depuis 2000, et sans les vieux films, les vieilles émissions ni le thème Nostalgie.', tous: 'Un peu de tout, pour que chaque génération ait sa chance.', aines: 'Surtout des musiques d’avant 2010, et sans jeux vidéo, animes, rap ni réseaux sociaux.' };
+let pub = 'tous'; export const viser = p => { pub = PUBLICS[p] ? p : 'tous'; };
+const mot = l => new RegExp('(?<![\\p{L}\\d])(' + l.map(x => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|') + ')(?![\\p{L}\\d])', 'u');
+const VIEUX = { mots: mot(AGES.MOTS_A), noms: new Set([...AGES.OEUVRES_A, ...AGES.TITRES_A, ...AGES.DIRE_A]), themes: AGES.THEMES_A }, NEUF = { mots: mot(AGES.MOTS_J), noms: new Set([...AGES.OEUVRES_J, ...AGES.TITRES_J, ...AGES.DIRE_J]), themes: AGES.THEMES_J };
+const TITRE = {}; musique.forEach(m => { TITRE[m.w.toLowerCase()] ||= m; }); // le même titre à fredonner ou à traduire : son époque vient du blind test
+const epoque = x => x.z || [x.s, ...(x.e || [])].find(t => /^\d+$/.test(t)), genres = x => [x.s, ...(x.e || [])];
+const dAge = { jeunes: x => { const d = epoque(x); return d ? +d >= 2000 : genres(x).some(t => ['electro', 'rapfr', 'rapus', 'kpop', 'japon', 'latino', 'afro', 'noel', 'Disney'].includes(t)); },
+  aines: x => { if (genres(x).some(t => ['rapfr', 'rapus', 'kpop', 'japon', 'electro'].includes(t))) return false; const d = epoque(x); return !d || +d < 2010 && +d >= 50 || +d === 2000 || AGES.FAMILIERS.some(n => x.a.includes(n)); } };
+const triees = { jeunes: new WeakMap(), aines: new WeakMap() };
+const convient = (b, x) => { if (pub === 'tous') return true; const m = triees[pub]; if (m.has(x)) return m.get(x); const ok = juger(b, x); m.set(x, ok); return ok; };
+function juger(b, x) {
+  if (x.s === 'Disney' && b === 'paroles') return pub === 'jeunes' || !CHANNEL.has(x.a); if (b === 'btm' || b === 'paroles') return dAge[pub](x);
+  const L = pub === 'jeunes' ? VIEUX : NEUF; if (Array.isArray(x)) return !L.mots.test(x.join(' § '));
+  if (b === 'bte') return !L.noms.has(x.o) && (pub === 'jeunes' || x.s !== 'Anime' && (x.s !== 'Jeu vidéo' || ['Tetris', 'Pac-Man', 'Super Mario Bros.', 'Sonic'].includes(x.o)));
+  if (L.themes.includes(x.th) && b !== 'images') return false;
+  if (b === 'images') { if (pub === 'aines' && (x.th === 'anime' || x.th === 'jv' && !['Tetris', 'Pac-Man', 'Sonic'].includes(x.r))) return false; }
+  if ([x.r, x.q, x.mot].some(n => n && L.noms.has(n))) return false;
+  const chanson = b === 'fredonne' ? TITRE[x.mot.split(' — ')[0].toLowerCase()] : x.type === 'Chanson' ? TITRE[(x.r || x.q).toLowerCase()] : null; if (chanson && !dAge[pub](chanson)) return false;
+  return !L.mots.test([x.q, x.r, x.mot, x.c?.[0], b === 'commun' ? x.l.join(' ; ') : '', b === 'traduit' ? x.anec : ''].join(' § '));
+}
+/** Garde ce qui parle au public choisi, sauf s'il ne reste pas assez de choix. */
+const cibler = (b, l, mini) => { if (pub === 'tous') return l; const f = l.filter(x => convient(b, x)); return f.length >= mini ? f : l; };
+const styleVide = s => pub !== 'tous' && BANQUES.btm.filter(x => genres(x).includes(s) && convient('btm', x)).length < 8;
 
 /* ---------- Difficulté ---------- */
 export const DOSES = { facile: 'Facile', moyen: 'Équilibrée', corse: 'Corsée' };
@@ -135,7 +161,7 @@ const francaise = x => styles(x).some(t => t === 'fr' || t === 'fr1');
 const permise = (x, exclus) => !x.th || (!x.e ? !exclus.includes(x.th) : exclus.filter(t => STYLES[t]).length > Object.keys(STYLES).length / 2 ? styles(x).some(t => !exclus.includes(t)) : !styles(x).some(t => exclus.includes(t)));
 export function tirer(banque, n, exclus = [], marquer = true, plan = null) {
   const genre = GENRES[banque]; if (genre) banque = 'bte';
-  let base = BANQUES[banque].filter(x => (genre ? genre(x) : permise(x, exclus)) && bonne(banque)(x)); if (!base.length) base = BANQUES[banque];
+  let base = BANQUES[banque].filter(x => (genre ? genre(x) : permise(x, exclus)) && bonne(banque)(x)); if (!base.length) base = BANQUES[banque]; base = cibler(banque, base, Math.max(12, n * 2));
   const vues = new Set(lireVues()[banque] || []);
   const doser = (liste, k) => { // un style au poids, moins probable s'il vient de sortir, puis un titre au hasard dans ce style
     const par = {}, nb = {}, pris = [], sortis = new Set(), rayon = t => t === 'Channel' ? 'Disney' : t; melange(liste).forEach(x => (channel(x) ? ['Channel'] : styles(x)).forEach(t => { if (!exclus.includes(t)) (par[t] ||= []).push(x); }));
@@ -157,7 +183,7 @@ export function tirer(banque, n, exclus = [], marquer = true, plan = null) {
   return out; };
   const quota = q => Math.floor(q) + (Math.random() < q % 1 ? 1 : 0); let out;
   if (genre === GENRES.btdisney) { const a = piocher(base.filter(channel), quota(n * PART_CHANNEL)); out = melange([...a, ...piocher(base.filter(x => !channel(x)), n - a.length)]); }
-  else if (banque === 'btm') { // les deux parts sont tirées à part : 65 % de titres sortis depuis 2000, le reste de toutes les époques d'avant
+  else if (banque === 'btm' && pub === 'tous') { // les deux parts sont tirées à part : 65 % de titres sortis depuis 2000, le reste de toutes les époques d'avant
     const a = piocher(base.filter(recente), quota(n * PART_RECENTE)), b = piocher(base.filter(x => !recente(x)), n - a.length);
     out = melange([...a, ...b, ...(a.length + b.length < n ? piocher(base.filter(x => recente(x) && !a.includes(x)), n - a.length - b.length) : [])]);
   } else out = piocher(base, n);
@@ -167,10 +193,10 @@ export function tirer(banque, n, exclus = [], marquer = true, plan = null) {
 
 /* ---------- Chantez la suite ----------  z : décennie, g : langue (fr ou en) */
 const RECENTES = ['2020', '2010'], TUBES = ['2000', '90', '80'];
-const PLACES = [x => x.g === 'fr' && RECENTES.includes(x.z), x => x.g === 'en' && RECENTES.includes(x.z), x => RECENTES.includes(x.z), x => TUBES.includes(x.z), () => true], DISNEY = () => true;
+const PLACES = [x => x.g === 'fr' && RECENTES.includes(x.z), x => x.g === 'en' && RECENTES.includes(x.z), x => RECENTES.includes(x.z), x => TUBES.includes(x.z), () => true], DISNEY = () => true, AINES = [x => x.g === 'fr' && ['60', '70'].includes(x.z), x => x.g === 'fr' && x.z === '80', x => x.g === 'fr' && ['90', '2000'].includes(x.z), x => x.g === 'fr', () => true];
 /** Cinq chansons qui ne se ressemblent pas : une française récente, une anglaise récente, une autre récente, un tube des années 80 à 2000, une au hasard. Une fois sur deux, la dernière est une chanson de Disney (a : le film). Pour chaque place, trois titres : si les paroles du premier n'arrivent pas, on essaie le suivant. */
 export function tirerChansons(exclus = [], deja = []) {
-  const base = BANQUES.paroles.filter(x => permise(x, exclus) && bonne('paroles')(x) && !deja.includes(x.q)), vues = new Set(lireVues().paroles || []), libres = melange((base.length > 7 ? base : BANQUES.paroles).filter(x => x.s !== 'Disney')), disney = melange(base.filter(x => x.s === 'Disney')), pris = new Set(), artistes = new Set();
+  const base = BANQUES.paroles.filter(x => permise(x, exclus) && bonne('paroles')(x) && convient('paroles', x) && !deja.includes(x.q)), vues = new Set(lireVues().paroles || []), libres = melange((base.length > 7 ? base : BANQUES.paroles).filter(x => x.s !== 'Disney')), disney = melange(base.filter(x => x.s === 'Disney')), pris = new Set(), artistes = new Set();
   const nom = x => x.a.split(/ et |, | & /)[0], prendre = ok => {
     const canal = Math.random() < PART_CHANNEL, d = ok === DISNEY && disney.filter(x => !pris.has(x) && !artistes.has(nom(x))), dd = d && [d.filter(x => CHANNEL.has(x.a) === canal && !vues.has(cle(x))), d.filter(x => CHANNEL.has(x.a) === canal), d].find(l => l.length);
     if (dd) { pris.add(dd[0]); artistes.add(nom(dd[0])); return dd[0]; }
@@ -180,7 +206,7 @@ export function tirerChansons(exclus = [], deja = []) {
     }
     return null;
   };
-  const places = [...PLACES.slice(0, -1), Math.random() < .5 ? DISNEY : PLACES.at(-1)].map(ok => ({ ok, l: [prendre(ok)] })); for (let i = 0; i < 2; i++) places.forEach(p => p.l.push(prendre(p.ok)));
+  const places = [...(pub === 'aines' ? AINES : PLACES).slice(0, -1), Math.random() < .5 ? DISNEY : PLACES.at(-1)].map(ok => ({ ok, l: [prendre(ok)] })); for (let i = 0; i < 2; i++) places.forEach(p => p.l.push(prendre(p.ok)));
   return melange(places.map(p => p.l.filter(Boolean)));
 }
 
@@ -191,17 +217,17 @@ const ORALES = [...BANQUES.buzz.map(x => ({ b: 'buzz', th: x.th, niv: x.niv, q: 
 const neuve = v => x => !(v[x.b] || []).includes(cle(x)) && bonne(x.b)(x);
 /** n thèmes au hasard, d'abord ceux qui ont encore au moins min questions jamais posées. */
 export function tirerThemes(n, deja = [], exclus = [], min = 4) {
-  const v = lireVues(), nb = {}; ORALES.filter(neuve(v)).forEach(x => { nb[x.th] = (nb[x.th] || 0) + 1; });
-  const ok = Object.keys(THEMES).filter(t => !exclus.includes(t)), l = melange(ok.filter(t => !deja.includes(t)));
+  const v = lireVues(), nb = {}; ORALES.filter(x => neuve(v)(x) && convient(x.b, x)).forEach(x => { nb[x.th] = (nb[x.th] || 0) + 1; });
+  const ages = pub === 'jeunes' ? AGES.THEMES_A : pub === 'aines' ? AGES.THEMES_J : [], ok = Object.keys(THEMES).filter(t => !exclus.includes(t) && !ages.includes(t)), l = melange(ok.filter(t => !deja.includes(t)));
   const out = [...l.filter(t => nb[t] >= min), ...l.filter(t => !(nb[t] >= min)), ...melange(ok.filter(t => deja.includes(t))), ...melange(Object.keys(THEMES).filter(t => !ok.includes(t)))];
   return out.slice(0, n);
 }
 /** Questions d'un thème, une par niveau demandé. Une question déjà posée ne revient que si ce niveau, et les niveaux voisins, sont épuisés. */
-export function tirerDuTheme(th, plan) { const l = ORALES.filter(x => x.th === th && bonne(x.b)(x)), f = neuve(lireVues()), out = parNiveau(l.filter(f), plan); return [...out, ...parNiveau(l.filter(x => !f(x)), plan.slice(out.length))]; }
+export function tirerDuTheme(th, plan) { const l = cibler('buzz', ORALES.filter(x => x.th === th && bonne(x.b)(x)), 8), f = neuve(lireVues()), out = parNiveau(l.filter(f), plan); return [...out, ...parNiveau(l.filter(x => !f(x)), plan.slice(out.length))]; }
 /** Catégorie d'un thème de L'Échelle ou de La Grille, pour son dessin. */
 export const categorie = titre => BANQUES.echelle.find(x => x.q === titre)?.th;
 export function tirerStyles(n, deja = [], exclus = []) {
-  const tous = Object.keys(STYLES), ok = tous.filter(s => !exclus.includes(s)), out = [], autreFam = s => !out.some(o => famille[o] === famille[s]);
+  const tous = Object.keys(STYLES), ok = tous.filter(s => !exclus.includes(s) && !styleVide(s)), out = [], autreFam = s => !out.some(o => famille[o] === famille[s]);
   while (out.length < n) { // d'abord des styles neufs de familles différentes, puis ce qui reste
     const l = [ok.filter(s => !deja.includes(s) && autreFam(s)), ok.filter(s => !deja.includes(s)), ok, tous].map(x => x.filter(s => !out.includes(s))).find(x => x.length); if (!l) break;
     out.push(auPoids(l.map(s => [s, POIDS[s]])));
@@ -209,7 +235,7 @@ export function tirerStyles(n, deja = [], exclus = []) {
   return out;
 }
 export function tirerDuStyle(s, n) {
-  const v = new Set(lireVues().btm || []), l = melange(BANQUES.btm.filter(x => styles(x).includes(s) && bonne('btm')(x))), tri = [...l.filter(x => !v.has(cle(x))), ...l.filter(x => v.has(cle(x)))];
+  const v = new Set(lireVues().btm || []), l = melange(cibler('btm', BANQUES.btm.filter(x => styles(x).includes(s) && bonne('btm')(x)), n)), tri = [...l.filter(x => !v.has(cle(x))), ...l.filter(x => v.has(cle(x)))];
   if (!DECENNIES.has(s)) return tri.slice(0, n);
   const a = [tri.filter(francaise), tri.filter(x => !francaise(x))], out = []; if (Math.random() < .5) a.reverse();
   while (out.length < n && (a[0].length || a[1].length)) { const x = a[0].shift(); if (x) out.push(x); a.reverse(); } // une française, une étrangère, et ainsi de suite

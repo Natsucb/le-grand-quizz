@@ -1,5 +1,5 @@
 // Studio 3D : la salle. Sol brillant, mur d'écrans, gradins et public, projecteurs, poussière dans la lumière, et les grands objets de chaque famille d'épreuves.
-import * as T from '../vendor/three.mjs'; import { vinyle } from './mascottes3d.js'; import { mot, mat, serre, approche, rebond, doux, toile, hasard } from './studio-relief.js'; import { creerRegie, faisGeo, BRUIT } from './studio-lumiere.js'; import { creerPublic } from './studio-public.js'; import { creerNoel } from './studio-noel.js'; import { noel, enSaison } from './saison.js'; import { forme, semer, chargerFormes } from './formes3d.js';
+import * as T from '../vendor/three.mjs'; import { vinyle } from './mascottes3d.js'; import { mot, mat, serre, approche, rebond, doux, toile, hasard } from './studio-relief.js'; import { creerRegie, faisGeo, BRUIT } from './studio-lumiere.js'; import { creerPublic } from './studio-public.js'; import { creerNoel } from './studio-noel.js'; import { creerAn } from './studio-an.js'; import { fete } from './saison.js'; import { forme, semer, chargerFormes } from './formes3d.js';
 /** Les objets à charger avant de monter la salle. */
 export const MOBILIER = ['p-lyre', 'p-pylone', 'p-rampe', 'p-ecran', 'p-estrade', 'p-buzzer'];
 export const MUR = { l: 21, h: 10.4, y: 8.3, z: -9 };
@@ -49,7 +49,8 @@ export function creerSalle(scene) {
   const lame = new T.ShaderMaterial({ uniforms: { t, son, ...coul }, vertexShader: 'varying vec2 vUv;varying float k;void main(){vUv=uv;k=instanceMatrix[3].x;gl_Position=projectionMatrix*modelViewMatrix*instanceMatrix*vec4(position,1.);}', fragmentShader: `varying vec2 vUv;varying float k;uniform float t,son;uniform vec3 cb,cc,ca,cd;void main(){float i=abs(k);float h=.34+.2*sin(t*.62+i*.9)+.13*sin(t*1.07+i*2.3)+son*(.28+.16*sin(i*5.1+t*2.1));float y=vUv.y,b=smoothstep(.16,.26,fract(y*34.))*smoothstep(1.,.9,fract(y*34.));float m=smoothstep(h+.05,h-.05,y);vec3 c=mix(ca*.55,mix(cb,cd,smoothstep(.1,.75,y)),m)*(.4+.6*b)*(.5+.75*m);c+=cc*exp(-abs(y-h)*26.)*.8;c*=.45+.55*smoothstep(.0,.2,vUv.x)*smoothstep(1.,.8,vUv.x);gl_FragColor=vec4(c*.95,1.);${FIN}}` });
   const montants = {}, lames = new T.InstancedMesh(new T.BoxGeometry(.75, 1, .3), lame, 10), O = new T.Object3D(); for (let i = 0; i < 10; i++) { const s = i % 2 ? 1 : -1, k = i >> 1; O.position.set(s * (12 + k * 1.75), 6.4 - k * .5, -9.8 + k * k * .16 + k * .2); O.rotation.set(0, -s * k * .1, 0); O.scale.set(.5, 12.6 - k * 1.3, .8); O.updateMatrix(); lames.setMatrixAt(i, O.matrix); const H = 12.6 - k * 1.3; for (const [q, y, h] of [['pied', 0, 1], ['fut', .8, H - 1], ['haut', H + .05, 1]]) { O.position.y = y; O.scale.set(1, h, 1); O.updateMatrix(); (montants[q] ||= []).push(O.matrix.clone()); } } monde.add(lames); for (const q in montants) semer('p-pylone', montants[q], monde, q);
   // gradins, public et décorations de fête
-  const fetes = { value: noel() ? 1 : 0 }, salleU = { t, son, coul, noel: fetes }, public_ = creerPublic(monde, salleU, ajoute), foule = public_.foule, EQ = 8, decoNoel = enSaison() ? creerNoel(monde, salleU, MUR) : null; decoNoel?.montrer(!!fetes.value);
+  const fetes = { value: fete() === 'noel' ? 1 : 0 }, nouvelAn = { value: fete() === 'an' ? 1 : 0 }, salleU = { t, son, coul, noel: fetes, an: nouvelAn }, public_ = creerPublic(monde, salleU, ajoute), foule = public_.foule, EQ = 8, decos = {}; let enFete = '', dense = 1;
+  function decorer(f) { enFete = f; if (f && !decos[f]) { decos[f] = (f === 'an' ? creerAn : creerNoel)(monde, salleU, MUR); decos[f].flocons.material.uniforms.px.value = dense; } for (const k in decos) decos[k].montrer(k === f); } decorer(fete());
   // la main courante devant le premier rang, et la rampe au bord de la scène
   { const m = new T.Mesh(new T.TorusGeometry(18.95, .07, 8, 110, 3.8), matiereOr()); m.rotation.set(-Math.PI / 2, 0, Math.PI / 2 - 1.9); m.position.y = 1.06; monde.add(m); }
   { const l = []; for (let i = 0; i < 31; i++) { const a = (i - 15) / 15 * 1.3; O.position.set(Math.sin(a) * 13.1, 0, Math.cos(a) * 13.1 - 2); O.rotation.set(0, a, 0); O.scale.setScalar(1.15); O.updateMatrix(); l.push(O.matrix.clone()); } semer('p-rampe', l, monde); }
@@ -62,12 +63,12 @@ export function creerSalle(scene) {
   // le sol et son reflet
   const cible2 = new T.WebGLRenderTarget(640, 360, { type: T.HalfFloatType, generateMipmaps: true, minFilter: T.LinearMipmapLinearFilter }), matR = new T.Matrix4(), solU = { t, son, onde, ondeC, ...coul, refl: { value: cible2.texture }, matR: { value: matR }, chrono: { value: -1 }, urg: { value: 0 }, force: { value: 1 } };
   const solG = new T.CircleGeometry(48, 72); solG.rotateX(-Math.PI / 2); const sol = ajoute(solG, new T.ShaderMaterial({ uniforms: solU, vertexShader: 'varying vec3 vP;varying vec4 vR;uniform mat4 matR;void main(){vec4 w=modelMatrix*vec4(position,1.);vP=w.xyz;vR=matR*w;gl_Position=projectionMatrix*viewMatrix*w;}', fragmentShader: SOL }));
-  const cr = new T.PerspectiveCamera(), dir = new T.Vector3(), plan = new T.Plane(), pc = new T.Vector4(), q = new T.Vector4(), cachesR = [poussiere, sol, ciel, ...public_.objets, ...decoNoel ? [decoNoel.flocons] : [], tr, ...regie.reflets];
+  const cr = new T.PerspectiveCamera(), dir = new T.Vector3(), plan = new T.Plane(), pc = new T.Vector4(), q = new T.Vector4(), cachesR = [poussiere, sol, ciel, ...public_.objets, tr, ...regie.reflets];
   function refleter(renderer, cam) {
     cam.getWorldDirection(dir); cr.position.set(cam.position.x, -cam.position.y, cam.position.z); cr.up.set(0, 1, 0); cr.lookAt(cam.position.x + dir.x, -(cam.position.y + dir.y), cam.position.z + dir.z); cr.projectionMatrix.copy(cam.projectionMatrix); cr.updateMatrixWorld(); cr.matrixWorldInverse.copy(cr.matrixWorld).invert();
     matR.set(.5, 0, 0, .5, 0, .5, 0, .5, 0, 0, .5, .5, 0, 0, 0, 1).multiply(cr.projectionMatrix).multiply(cr.matrixWorldInverse);
     plan.set(new T.Vector3(0, 1, 0), 0).applyMatrix4(cr.matrixWorldInverse); pc.set(plan.normal.x, plan.normal.y, plan.normal.z, plan.constant); const p = cr.projectionMatrix.elements; q.set((Math.sign(pc.x) + p[8]) / p[0], (Math.sign(pc.y) + p[9]) / p[5], -1, (1 + p[10]) / p[14]); pc.multiplyScalar(2 / pc.dot(q)); p[2] = pc.x; p[6] = pc.y; p[10] = pc.z + 1; p[14] = pc.w;
-    cachesR.forEach(o => { o.visible = false; }); const a = renderer.getRenderTarget(), om = renderer.shadowMap.autoUpdate, tm = renderer.toneMapping; renderer.shadowMap.autoUpdate = false; renderer.toneMapping = T.NoToneMapping; renderer.setRenderTarget(cible2); renderer.clear(); renderer.render(scene, cr); renderer.setRenderTarget(a); renderer.shadowMap.autoUpdate = om; renderer.toneMapping = tm; cachesR.forEach(o => { o.visible = true; });
+    for (const k in decos) decos[k].flocons.visible = false; cachesR.forEach(o => { o.visible = false; }); const a = renderer.getRenderTarget(), om = renderer.shadowMap.autoUpdate, tm = renderer.toneMapping; renderer.shadowMap.autoUpdate = false; renderer.toneMapping = T.NoToneMapping; renderer.setRenderTarget(cible2); renderer.clear(); renderer.render(scene, cr); renderer.setRenderTarget(a); renderer.shadowMap.autoUpdate = om; renderer.toneMapping = tm; cachesR.forEach(o => { o.visible = true; }); for (const k in decos) decos[k].flocons.visible = true;
   }
   // grands objets de chaque famille
   const objets = {}, scenes = {}; let famille = '';
@@ -75,7 +76,7 @@ export function creerSalle(scene) {
     if (f === famille) return; famille = f; mur.m0.value = mur.m1.value; mur.m1.value = FAM[f] || 0; mur.fondu.value = 0;
     if (!scenes[f]) { const g = new T.Group(), x = scenes[f] = { g, k: 0 }; monde.add(g); chargerFormes(BESOINS[f] || []).then(() => { x.anim = OBJETS[f]?.(g); x.pret = true; g.traverse(o => { if (o.isMesh) o.castShadow = false; }); }).catch(() => {}); }
   }
-  return { mur, sol: solU, monde, changer, refleter, cible2, poussiere, public_, decoNoel, faisceau: regie.faisceau, faisGeo, coul, regie,
+  return { mur, sol: solU, monde, changer, refleter, cible2, poussiere, public_, faisceau: regie.faisceau, faisGeo, coul, regie,
     /** Les supporters : la couleur de chaque équipe, dans l'ordre. */
     supporters(l) { foule.nb.value = l.length; l.forEach((c, i) => foule.eqc.value[i].set(c)); },
     feter(i, v = 1.5) { foule.fete.value[i] = Math.max(foule.fete.value[i], v); },
@@ -83,11 +84,11 @@ export function creerSalle(scene) {
     onder(x, z, c, f = 1) { onde.value.set(x, z, 0, f); ondeC.value.set(c); },
     /** Couleurs de la salle : le nom d'une couleur de l'épreuve, ou celles d'une équipe. */
     colorer(c, net) { const a = AMBIANCES[c] || AMBIANCES.nuit; ['ca', 'cb', 'cc', 'cd'].forEach((k, i) => { cible[k].set(a[i]); if (net) coul[k].value.copy(cible[k]); }); },
-    /** Met ou enlève les décorations de Noël. */
-    fetes(oui) { const v = oui && decoNoel ? 1 : 0; if (v === fetes.value) return; fetes.value = v; decoNoel?.montrer(!!v); public_.repeindre(); },
+    /** Change les décorations : '', 'noel' ou 'an'. */
+    fetes(f) { if (f === enFete) return; decorer(f); fetes.value = f === 'noel' ? 1 : 0; nouvelAn.value = f === 'an' ? 1 : 0; public_.repeindre(); }, grain(v) { dense = v; for (const k in decos) decos[k].flocons.material.uniforms.px.value = v; },
     joie(v) { foule.joie.value = Math.max(foule.joie.value, v); },
     animer(temps, dt, o) {
-      t.value = temps; const k = 1 - Math.exp(-dt * 2.6); for (const c in cible) coul[c].value.lerp(cible[c], k); mur.fondu.value = Math.min(1, mur.fondu.value + dt * 1.1); mur.calme.value = approche(mur.calme.value, o.calme, dt, 2.5); foule.joie.value = Math.max(0, foule.joie.value - dt * .34); for (let i = 0; i < EQ; i++) foule.fete.value[i] = Math.max(0, foule.fete.value[i] - dt * .4); foule.batons.value = approche(foule.batons.value, o.batons, dt, 1.2); public_.animer(temps, dt, o.batons > .5);
+      t.value = temps; const k = 1 - Math.exp(-dt * 2.6); for (const c in cible) coul[c].value.lerp(cible[c], k); mur.fondu.value = Math.min(1, mur.fondu.value + dt * 1.1); mur.calme.value = approche(mur.calme.value, o.calme, dt, 2.5); foule.joie.value = Math.max(0, foule.joie.value - dt * .34); for (let i = 0; i < EQ; i++) foule.fete.value[i] = Math.max(0, foule.fete.value[i] - dt * .4); foule.batons.value = approche(foule.batons.value, o.batons, dt, 1.2); public_.animer(temps, dt, o.batons > .5); decos[enFete]?.animer?.(temps);
       son.value = regie.son.value = approche(son.value, o.son, dt, o.son > son.value ? 9 : 3); onde.value.z += dt * .62; onde.value.w = Math.max(0, onde.value.w - dt * .5);
       for (const n in scenes) { const x = scenes[n]; if (!x.pret) continue; x.k = serre(x.k + (n === famille ? dt * .9 : -dt * 1.8)); x.g.visible = x.k > 0; if (x.g.visible) { const e = n === famille ? rebond(x.k) : x.k; x.g.position.y = (1 - e) * -9; x.anim?.(temps, dt, son.value); } }
     } };

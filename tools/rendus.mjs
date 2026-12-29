@@ -6,7 +6,7 @@ const srv = http.createServer((q, r) => fs.readFile(path.join(R, q.url.split('?'
   const [mas, acc] = await p.evaluate(() => faire('cadre')), quoi = process.argv[2] || 'man', noms = process.argv.slice(3), voulu = k => !noms.length || noms.includes(k), L = [];
   if (quoi.includes('m')) for (const k of mas.filter(voulu)) for (const h of process.env.HUMEURS?.split(',') || ['calme', 'parle', 'joie', 'triste', 'dodo', 'joie-roi']) L.push([`m/${k}/${h}`, `masc/${k}-${h}`]);
   if (quoi.includes('a')) for (const k of acc.filter(voulu)) L.push([`a/${k}`, 'masc/acc-' + k]);
-  if (quoi.includes('n')) L.push(['n/sapin', '3d/sapin']);
+  if (quoi.includes('n')) L.push(['n/sapin', '3d/sapin'], ['n/an/1', '3d/bouquet']);
   for (const d of ['3d', 'masc']) fs.mkdirSync(path.join(R, 'img', d), { recursive: true }); let n = 0; for (const [q, f] of L) { const d = await p.evaluate(q => faire(q), q).catch(e => (console.log(q, e.message.slice(0, 200)), null)); if (d) { const o = Buffer.from(d, 'base64'); n += o.length; fs.writeFileSync(path.join(R, 'img', f + '.webp'), o); } }
   console.log(L.length, 'images,', Math.round(n / 1024), 'Ko'); await b.close(); srv.close();
 });
