@@ -10,11 +10,11 @@ export const souci = (G, quoi) => { if (G.phase === 'salon' || G.phase === 'fina
 const rater = (G, c) => { const e = enCours(G); if (e && c?.q && e.ratees.length < 40 && !e.ratees.some(x => x.q === c.q)) e.ratees.push({ q: c.q, r: c.r }); };
 /** À appeler après chaque changement : quand une réponse tombe, on note si quelqu'un l'a trouvée. */
 export function suivreQuestion(G) {
-  const R = G.R; if (!R || G.duel || G.defi || R.etape !== 'reveal' || !G.jo) return; const cle = `${G.ri}.${R.i}.${R.rem || 0}`; if (G.jo.cle === cle) return; G.jo.cle = cle;
+  const R = G.R; if (!R || G.beurre || G.duel || G.defi || R.etape !== 'reveal' || !G.jo) return; const cle = `${G.ri}.${R.i}.${R.rem || 0}`; if (G.jo.cle === cle) return; G.jo.cle = cle;
   const e = enCours(G); if (e) e.nb++; if (EPREUVES[R.k].m.buzz && !R.res.some(r => r.p > 0)) rater(G, courante(R));
 }
 /** Les épreuves à thème enchaînent plusieurs questions : on note les fausses une à une, avant de passer à la suite. */
-export const suivreReponse = (G, a, v) => { const R = G.R; if (G.defi || a !== 'note' || R.etape !== 'question') return; const e = enCours(G); if (e) e.nb++; if (!+v) rater(G, courante(R)); };
+export const suivreReponse = (G, a, v) => { const R = G.R; if (G.beurre || G.defi || a !== 'note' || R.etape !== 'question') return; const e = enCours(G); if (e) e.nb++; if (!+v) rater(G, courante(R)); };
 const min = ms => Math.max(1, Math.round(ms / 60000)), heures = m => m < 60 ? `${m} min` : `${Math.floor(m / 60)} h ${String(m % 60).padStart(2, '0')}`;
 export function compteRendu(G, date = new Date()) {
   const J = G.jo; if (!J?.ep.length) return ''; const nom = k => EPREUVES[k]?.nom || k, fin = Math.max(...J.ep.map(e => e.t1 || Date.now())), L = [`Le grand Quizz, compte rendu du ${date.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}`, `${pl(G.eq.length, 'équipe')}, ${pl(J.ep.length, 'épreuve')}, ${heures(min(fin - J.deb))} de jeu.`];

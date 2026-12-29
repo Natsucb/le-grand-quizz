@@ -1,6 +1,6 @@
 # Le grand Quizz
 
-Un jeu télé à la maison : avec ou sans maître du jeu, des équipes, 53 épreuves, un buzzer sur chaque téléphone, un jingle par épreuve.
+Un jeu télé à la maison : avec ou sans maître du jeu, des équipes, 54 épreuves, un buzzer sur chaque téléphone, un jingle par épreuve.
 On joue tous dans la même pièce ; le site sert de support.
 
 **Jouer : https://natsucb.github.io/le-grand-quizz/**
@@ -11,7 +11,7 @@ On joue tous dans la même pièce ; le site sert de support.
 2. **Équipes** : un premier téléphone par équipe scanne le QR code et touche « Créer une équipe » (nom, couleur, son de buzzer). De 2 à 8 équipes. Une équipe sans téléphone peut être ajoutée à la main.
    **Grande équipe ?** Les autres joueurs scannent le même code et touchent « Rejoindre une équipe » : jusqu'à dix téléphones par équipe, chacun avec son buzzer. Le premier qui buzze donne la main à son équipe, et son prénom s'affiche.
 3. **TV (facultatif)** : sur l'ordinateur relié à la télé, ouvrez le site, choisissez « Écran TV », entrez le code et cliquez une fois sur la page pour autoriser le son. Une tablette peut aussi servir d'écran. Dès qu'une TV est connectée, tout le son sort d'elle ; pour le garder chez le maître du jeu : Réglages, « Sur cet appareil ».
-4. Choisissez une formule (En famille, Express, À vous de choisir, Classique, Grande soirée, Mots et méninges, Musique et écran, Plein les yeux) ou composez votre programme, puis « Lancer la partie ».
+4. Choisissez une formule (En famille, Express, À vous de choisir, Classique, Au buzzer, Fous rires, Plein les yeux, Grande soirée, Spécial blind test, Mots et méninges, Musique et écran) ou composez votre programme, puis « Lancer la partie ».
 
 **Le maître du jeu lit les questions à voix haute**, avec les propositions s'il y en a. Elles ne s'affichent jamais sur les téléphones. Les téléphones servent de buzzer et disent à qui c'est le tour. La TV donne le tour, le chrono, les scores et tout ce qui se devine avec les yeux : images, drapeaux, silhouettes, emojis et lettres. Elle affiche aussi la question et ses propositions dans les épreuves à choix (Le Grand Départ, Sérieusement ?!, Vrai ou Faux, L'Intrus, Le Match, Le Pari, Drapeaux, Silhouettes, Dans quelle case ?, Remets de l'ordre, et Cash, carré ou duo une fois le carré ou le duo demandé). Partout ailleurs, elle ne montre pas la question. Les propositions apparaissent une par une, au rythme de la lecture, sans rien toucher. Quand le maître du jeu valide, un roulement de tambour de deux secondes précède la réponse (« Je me suis trompé » l'annule, « Montrer tout de suite » l'écourte), puis la bonne case s'allume en vert. Sans TV, il n'y a pas de roulement.
 Les points se corrigent à tout moment avec les boutons − et + sous chaque équipe.
@@ -72,6 +72,7 @@ En touchant sa mascotte en haut de son téléphone, une équipe lui fait faire u
 
 ### Pour toutes les générations
 
+- **Un essai pour du beurre** : quand une épreuve s'annonce, le maître du jeu peut lancer un essai avant de commencer. Une seule question ou une seule équipe, aucun point compté, puis on revient aux règles. « Arrêter l'essai » y met fin à tout moment.
 - La formule **« En famille »** est réglée par défaut, avec un temps de réponse « Tranquille » (une fois et demie plus long). « Normal » et « Rapide » se choisissent au salon ou dans les réglages.
 - Le Blind Test Musique passe 65 % de titres sortis depuis 2000, et les blind tests dosent les styles selon leur popularité : tubes et chanson française souvent, jazz, K-pop ou pop japonaise plus rarement (réglage `POIDS` dans `js/contenu.js`). Chaque style peut être retiré dans les réglages.
 - Les chants de Noël sont activés du 25 novembre au 6 janvier ; le reste de l'année, on peut les remettre dans les réglages.
@@ -95,6 +96,8 @@ Aucune épreuve ne demande de répondre en même temps à voix haute. Selon l'é
 - **Compte rendu de soirée** : sur le podium final, un bouton prépare un texte à envoyer (temps passé, questions signalées, questions que personne n'a trouvées, soucis de son ou de connexion). Il ne contient aucun nom.
 - **Une question ratée ?** Le bouton « Nulle » la retire du jeu sur cet appareil et en pose une autre. La liste des questions signalées se partage depuis le podium ou les réglages ; faites-le le soir même, car le navigateur peut effacer sa mémoire.
 - Une question déjà posée ne revient qu'une fois toutes les autres épuisées (mémoire propre à l'appareil).
+
+**La voix du présentateur** : la télé lit à voix haute les règles, les questions avec leurs propositions, et les réponses. Le chrono attend la fin de la phrase, et la musique baisse pendant qu'elle parle. C'est la voix française de l'appareil (`js/voix.js`), donc rien à télécharger ; si l'appareil n'en a pas, le réglage n'apparaît pas. Le premier téléphone choisit « Règles et questions », « Règles et scores » ou « Sans voix », et peut la couper pendant une pause.
 
 ## Les questions
 
@@ -187,3 +190,7 @@ Pour remonter les musiques d'attente : `python3 tools/fonds.py <dossier des morc
 - Polices Bagel Fat One et Bricolage Grotesque : SIL Open Font License.
 - Extraits musicaux : Deezer et iTunes, © leurs ayants droit.
 - Paroles de Chantez la suite : LRCLIB, lues au moment de jouer, © leurs ayants droit.
+
+## Bande-annonce et image de partage
+
+L'accueil propose la bande-annonce (`video/bande-annonce.mp4`), qui ne se télécharge que si on la lance. Quand on envoie le lien du site, l'aperçu utilise `img/partage.jpg` (1200 × 630).

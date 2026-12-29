@@ -18,7 +18,7 @@ const BOUCLES = { 'musique-accueil': 64 * 60 / 122, 'musique-reflexion': 64 * 60
   // les vrais morceaux partent de leur début, puis tournent sur un passage : [où il commence, combien il dure]
   'fond-hall': [21.6874, 104.9925], 'fond-bossa': [13.2354, 109.7220], 'fond-piano': [21.9196, 64.0093], 'fond-swing': [22.7556, 100.3894], 'fond-ascenseur': [25.4491, 93.6586], 'fond-guitare': [8.4521, 105.3836], 'fond-veranda': [25.2169, 103.7838], 'fond-lounge': [8.7307, 88.6154], 'fond-reve': [9.1951, 104.7288], 'fond-noel': [12.7245, 99.5556], 'doux-pensif': [19.9692, 69.6193], 'doux-enquete': [21.7339, 63.6320] }, GARDE = .06;
 const FONDS = { 'musique-accueil': .34, 'musique-reflexion': .5, 'musique-rafale': .36, 'musique-suspense': .55, 'musique-finale': .5 }; for (const n in ATTENTES) FONDS[n] ||= .32; for (const n of DOUCES) FONDS[n] = .36;
-let ctx, maitre, table, effets, musiques, oreille, fond, leger = false, volume = 0.9, muet = false; const tampons = {}, enCours = {};
+let ctx, maitre, table, effets, musiques, sousTitre, oreille, fond, leger = false, volume = 0.9, muet = false; const tampons = {}, enCours = {};
 export const lecteur = new Audio(); lecteur.preload = 'auto';
 // Une demi-seconde de silence : iPhone et iPad ne savent pas lire un fichier plus court.
 const SILENCE = 'data:audio/wav;base64,' + btoa('RIFF\xC4\x0F\0\0WAVEfmt \x10\0\0\0\x01\0\x01\0\x40\x1F\0\0\x40\x1F\0\0\x01\0\x08\0data\xA0\x0F\0\0' + '\x80'.repeat(4000));
@@ -31,7 +31,7 @@ export function debloquer() {
     // La table de mixage : les effets et la musique ont chacun leur piste, puis un compresseur évite que tout s'additionne trop fort.
     const pas = v => { const g = ctx.createGain(); g.gain.value = v; return g; };
     maitre = pas(muet ? 0 : volume); table = ctx.createDynamicsCompressor(); table.threshold.value = -14; table.knee.value = 12; table.ratio.value = 3; table.attack.value = .006; table.release.value = .22;
-    effets = pas(.74); musiques = pas(1); oreille = ctx.createAnalyser(); oreille.fftSize = 512; oreille.smoothingTimeConstant = .72; effets.connect(table); musiques.connect(table); table.connect(oreille); table.connect(maitre).connect(ctx.destination);
+    effets = pas(.74); musiques = pas(1); sousTitre = pas(1); oreille = ctx.createAnalyser(); oreille.fftSize = 512; oreille.smoothingTimeConstant = .72; effets.connect(table); musiques.connect(sousTitre).connect(table); table.connect(oreille); table.connect(maitre).connect(ctx.destination);
     const suite = async l => { for (const n of l) await charger(n); }; suite(prevus); if (!leger) { suite(ESSENTIELS.slice(0, 11)); suite(ESSENTIELS.slice(11)).then(() => suite(BRUITAGES)); }
   }
   if (!beni && (!lecteur.src || lecteur.src === SILENCE)) { const geste = navigator.userActivation?.isActive; lecteur.src = SILENCE; lecteur.play().then(() => { beni = true; refus = false; }, e => { if (e.name === 'NotAllowedError') beni = false; }); if (geste) { beni = true; refus = false; } }
@@ -87,7 +87,12 @@ export function choc() {
 }
 export function arreter(nom) { const x = enCours[nom]; delete enCours[nom]; if (x && x.s) { const d = nom === 'tictac' ? .05 : .28; x.g.gain.cancelScheduledValues(ctx.currentTime); x.g.gain.setTargetAtTime(0, ctx.currentTime, d); x.s.stop(ctx.currentTime + d * 6); } }
 export function musique(nom, gain = FONDS[nom]) { if (fond === nom) return; if (fond) arreter(fond); fond = nom; if (nom) jouer(nom, { boucle: true, gain }); }
-export function reglerVolume(v, m) { volume = v; muet = m; if (maitre) maitre.gain.setTargetAtTime(m ? 0 : v, ctx.currentTime, .03); lecteur.volume = m ? 0 : v; lecteur.muted = m; }
+export function reglerVolume(v, m) { volume = v; muet = m; if (maitre) maitre.gain.setTargetAtTime(m ? 0 : v, ctx.currentTime, .03); lecteur.volume = (m ? 0 : v) * (discret ? .3 : 1); lecteur.muted = m; }
+/** Le volume du jeu, de 0 à 1 : la voix du présentateur le suit. */
+export const niveau = () => muet ? 0 : volume;
+/* Quand la télé parle, la musique passe derrière. */
+let discret = false; export const baissable = () => { const v = lecteur.volume; lecteur.volume = .5; const oui = lecteur.volume === .5; lecteur.volume = v; return oui; }; // iPhone et iPad ne laissent pas régler le volume d'un extrait
+export function sousVoix(oui) { if (discret === oui) return; discret = oui; if (ctx) sousTitre.gain.setTargetAtTime(oui ? .28 : 1, ctx.currentTime, oui ? .08 : .4); lecteur.volume = niveau() * (oui ? .3 : 1); }
 /* Un extrait peut s'arrêter tout seul à une seconde précise : c'est l'appareil qui joue le son qui coupe, sans attendre le réseau. */
 let butee = 0, auBout = null; export const surButee = f => { auBout = f; };
 setInterval(() => { if (butee && !lecteur.paused && lecteur.currentTime >= butee - .02) { butee = 0; lecteur.pause(); auBout?.(lecteur.src); } }, 30);
