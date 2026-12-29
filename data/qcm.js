@@ -749,7 +749,7 @@ maison3|Quelle pièce coupe l'eau quand la chasse est pleine ?|Le flotteur|Le si
 etr1|Comment dit-on « merci » en espagnol ?|Gracias|Grazie|Danke|Obrigado|« Grazie », c'est de l'italien, « danke » de l'allemand, « obrigado » du portugais.
 etr1|Que veut dire « wunderbar » en allemand ?|Merveilleux|Un bar ouvert|Bonjour|Une saucisse|Mot à mot, c'est « plein de merveille ». Rien à voir avec un comptoir.
 etr1|Comment dit-on « chat » en anglais ?|Cat|Dog|Cow|Duck|Attention, « chat » en anglais, ça veut dire bavarder.
-etr1|Dans quelle langue dit-on « Ciao » ?|L'italien|L'espagnol|Le grec|Le roumain|Ça vient d'un mot vénitien qui voulait dire « je suis votre esclave ». Très poli.
+etr1|Dans quelle langue dit-on « Ciao » ?|L'italien|L'espagnol|Le grec|Le finnois|Ça vient d'un mot vénitien qui voulait dire « je suis votre esclave ». Très poli.
 etr2|Comment dit-on « bière » en espagnol ?|Cerveza|Birra|Bier|Pivo|« Pivo » marche dans presque tous les pays slaves. À retenir pour les vacances.
 etr2|Comment dit-on « bibliothèque » en anglais ?|Library|Bookstore|Bookshelf|Lecture|C'est un faux ami : la librairie se dit « bookshop » ou « bookstore ».
 etr2|Que veut dire « actually » en anglais ?|En fait|Actuellement|Activement|Enfin|C'est le grand piège des Français. « Actuellement » se dit « currently ».

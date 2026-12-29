@@ -21,9 +21,12 @@ export const ecrivable = s => [...net(s)].every(c => c === ' ' || LETTRES[c]);
 const avance = c => c === ' ' ? .27 : LETTRES[c][0] / 1000;
 export const largeur = s => [...net(s)].reduce((n, c) => n + avance(c), 0);
 function geoLettre(c, prof, fin) {
-  const k = c + prof + fin; if (!geos.has(k)) { const b = fin ? .012 : .022, g = new T.ExtrudeGeometry(forme(c), { depth: prof, bevelEnabled: true, bevelThickness: b * 1.4, bevelSize: b, bevelOffset: -b * .6, bevelSegments: fin ? 2 : 4, curveSegments: fin ? 6 : 10 }); g.translate(-avance(c) / 2, -.35, 0); geos.set(k, g); } // centre de la lettre : son milieu, à mi-hauteur de capitale
+  const k = c + '|' + prof + (fin ? 'f' : ''); if (!geos.has(k)) { const b = fin ? .012 : .022, g = new T.ExtrudeGeometry(forme(c), { depth: prof, bevelEnabled: true, bevelThickness: b * 1.4, bevelSize: b, bevelOffset: -b * .6, bevelSegments: fin ? 2 : 3, curveSegments: fin ? 6 : 8 }); g.translate(-avance(c) / 2, -.35, 0); geos.set(k, g); } // centre de la lettre : son milieu, à mi-hauteur de capitale
   return geos.get(k);
 }
+/** Les lettres se fabriquent d'avance, une par image, pour qu'un titre ou une réponse arrive sans à-coup. Rend faux quand tout est prêt. */
+const attente = []; for (const [prof, fin] of [[.34, 0], [.17, 0], [.1, 1], [.14, 1]]) for (const c of prof === .14 ? 'Épreuvs0123456789' : 'esaitnrulodcpméèàêçîôûvqfbghjxyzkwLEASITNRUODCPMVQFBGHJXYZKWÉ’!?0123456789.,') if (LETTRES[c]) attente.push([c, prof, fin]);
+export const preparerLettre = () => { const a = attente.shift(); if (a) geoLettre(...a); return !!a; };
 /** Un mot en relief, centré sur 0. Rend un groupe dont chaque enfant est une lettre (position de repos dans userData.x). o : { taille, prof, face, cote, fin } */
 export function mot(texte, o) {
   const g = new T.Group(), l = largeur(texte), t = o.taille; let x = -l / 2, i = 0;
