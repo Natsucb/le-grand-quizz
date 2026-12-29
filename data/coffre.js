@@ -1,4 +1,4 @@
-// Le Coffre : famille|énigme|chiffre de la réponse|explication. Un coffre prend une énigme dans chaque famille : suite, calcul, mots, savoir.
+// Le Coffre : famille|énigme|chiffre de la réponse|explication. Un coffre prend quatre familles différentes, avec au plus une énigme de suite ou de calcul, une fois sur deux.
 export default `
 suite|? – 10 – 20 – 40 – 80|5|Chaque nombre est le double de celui d’avant.
 suite|1 – 1 – 2 – 3 – 5 – ?|8|On additionne les deux nombres d’avant.
@@ -156,4 +156,225 @@ savoir|Combien de membres comptait le groupe ABBA ?|4|Deux couples, puis deux di
 savoir|Combien de sabots a un cheval ?|4|Un par patte. Il marche sur l'ongle d'un seul doigt.
 savoir|Combien d'actes compte « Le Bourgeois gentilhomme » de Molière ?|5|Et des danses entre chaque.
 savoir|Combien d'yeux a un cyclope ?|1|Au milieu du front. Pas de deuxième chance.
+trou|Complétez : « Le … Élément », le film de Luc Besson.|5|Le Cinquième Élément, avec Bruce Willis et Milla Jovovich.
+trou|Complétez : « Les … Fantastiques », les super-héros.|4|La Chose, la Torche, Mr Fantastique et la Femme invisible.
+trou|Complétez : « Les … Samouraïs », le film de Kurosawa.|7|Hollywood en a fait un western : Les Sept Mercenaires.
+trou|Complétez : « … Hommes et un couffin ».|3|Trois célibataires et un bébé devant la porte.
+trou|Complétez : « … Mariages et un enterrement ».|4|Avec Hugh Grant, toujours en retard.
+trou|Complétez : « … Mile », le film avec Eminem.|8|8 Mile est une route de Détroit.
+trou|Complétez : « Le … Sens », avec Bruce Willis et l’enfant qui voit des morts.|6|Sixième Sens. Chut, on ne raconte pas la fin.
+trou|Complétez : « Les … Salopards », le western de Tarantino.|8|Huit personnes coincées dans un chalet, et pas très gentilles.
+trou|Complétez : « Alien, le …e passager ».|8|Ils étaient sept à bord.
+trou|Complétez : « Le Club des … », les livres d’Enid Blyton.|5|Quatre enfants et le chien Dagobert.
+trou|Complétez : « Jamais … sans trois ».|2|Ce qui arrive deux fois arrivera une troisième.
+trou|Complétez : « Couper les cheveux en … ».|4|Se compliquer la vie pour un détail.
+trou|Complétez : « Tourner … fois sa langue dans sa bouche ».|7|Avant de parler, paraît-il.
+trou|Complétez : « Faire d’une pierre … coups ».|2|Un seul geste, deux résultats.
+trou|Complétez : « Haut comme … pommes ».|3|Tout petit, donc.
+trou|Complétez : « Être assis entre … chaises ».|2|Ne pas savoir où se mettre.
+trou|Complétez : « Dire à quelqu’un ses … vérités ».|4|Lui dire tout ce qu’on pense de lui.
+trou|Complétez : « Un tiens vaut mieux que … tu l’auras ».|2|C’est la morale d’une fable de La Fontaine, Le Petit Poisson et le Pêcheur.
+trou|Complétez : « Se mettre sur son trente-et-… ».|1|Sortir ses plus beaux habits.
+trou|Complétez : « Les … Cents Coups », le film de François Truffaut.|4|Faire les quatre cents coups, c’est enchaîner les bêtises.
+trou|Complétez : « Les bottes de … lieues ».|7|Celles que le Petit Poucet vole à l’ogre.
+trou|Complétez : « Être au …e ciel ».|7|Au septième ciel, tout va bien.
+trou|Complétez : « Nous partîmes … cents, mais par un prompt renfort… »|5|C’est dans Le Cid : ils arrivent à trois mille.
+trou|Complétez : « Se ressembler comme … gouttes d’eau ».|2|Impossible de les distinguer.
+trou|Complétez : « Les … Mercenaires », le western de 1960.|7|C’est la version américaine des Sept Samouraïs.
+ecran|Combien d’amis forment la bande de la série Friends ?|6|Rachel, Monica, Phoebe, Ross, Chandler et Joey.
+ecran|Combien de Tortues Ninja ?|4|Leonardo, Michelangelo, Donatello et Raphael.
+ecran|Combien de Teletubbies ?|4|Tinky Winky, Dipsy, Laa-Laa et Po.
+ecran|Combien de Totally Spies ?|3|Sam, Clover et Alex.
+ecran|Combien de Dalton poursuivent Lucky Luke ?|4|Joe, William, Jack et Averell.
+ecran|Combien de neveux vivent chez Donald ?|3|Riri, Fifi et Loulou.
+ecran|Combien de maisons à l’école de Poudlard ?|4|Gryffondor, Serpentard, Serdaigle et Poufsouffle.
+ecran|Combien de joueurs dans une équipe de Quidditch ?|7|Trois poursuiveurs, deux batteurs, un gardien et un attrapeur.
+ecran|Combien de frères a Ron Weasley ?|5|Bill, Charlie, Percy, Fred et George. Et une sœur, Ginny.
+ecran|Combien d’enfants ont Homer et Marge Simpson ?|3|Bart, Lisa et Maggie.
+ecran|Combien d’yeux a Bob, le monstre vert de Monstres et Cie ?|1|Un seul, mais très grand.
+ecran|Combien de pierres faut-il à Thanos pour compléter son gant ?|6|Espace, Esprit, Réalité, Pouvoir, Temps et Âme.
+ecran|Combien de vœux accorde le génie d’Aladdin ?|3|Et interdiction d’en demander d’autres avec.
+ecran|Combien de saisons compte la série Game of Thrones ?|8|La dernière date de 2019.
+ecran|Combien de saisons compte la série Breaking Bad ?|5|De 2008 à 2013.
+ecran|Combien de films dans la saga Retour vers le futur ?|3|1985, 1989 et 1990.
+ecran|Combien de sœurs sont sorcières au début de la série Charmed ?|3|Prue, Piper et Phoebe.
+ecran|Combien de Drôles de dames travaillent pour Charlie, dans la série ?|3|On entend Charlie, mais on ne voit jamais son visage.
+ecran|Combien de Power Rangers au tout début de la première série ?|5|Rouge, bleu, jaune, rose et noir. Le vert arrive après.
+ecran|Combien de volumes pour le film Kill Bill ?|2|Sortis en 2003 et 2004.
+ecran|Dans Le Seigneur des Anneaux, combien d’anneaux reçoivent les rois des Elfes ?|3|Sept vont aux Nains et neuf aux Hommes.
+ecran|Combien de Pokémon au maximum dans l’équipe d’un dresseur ?|6|Les autres attendent dans le PC.
+ecran|Combien de héros forment les Avengers dans le tout premier film ?|6|Iron Man, Captain America, Thor, Hulk, Black Widow et Œil-de-faucon.
+conte|Combien de petits cochons construisent leur maison ?|3|En paille, en bois et en briques.
+conte|Combien d’ours vivent dans la maison où entre Boucle d’or ?|3|Et le bol du petit ours est juste à la bonne température.
+conte|Combien de demi-sœurs a Cendrillon ?|2|Chez Disney, elles s’appellent Anastasie et Javotte.
+conte|Combien de bonnes fées élèvent la Belle au bois dormant, chez Disney ?|3|Flora, Pâquerette et Pimprenelle.
+conte|Avec d’Artagnan, combien sont les Trois Mousquetaires ?|4|Athos, Porthos, Aramis, et lui.
+conte|Combien d’enfants dans la famille du Petit Poucet, en le comptant ?|7|Sept garçons, tous abandonnés dans la forêt.
+conte|Combien de chèvres monsieur Seguin a-t-il perdues avant Blanquette ?|6|Toutes mangées par le loup. Blanquette est la septième.
+conte|Combien de chevreaux le loup veut-il manger, dans le conte des frères Grimm ?|7|« Le Loup et les Sept Chevreaux ».
+conte|Combien de pantoufles de verre Cendrillon perd-elle dans l’escalier ?|1|Elle garde l’autre, et ça lui sera bien utile.
+conte|Dans la comptine « 1, 2, 3, nous irons au bois », à quel chiffre commence-t-on à cueillir des cerises ?|4|« 4, 5, 6, cueillir des cerises ».
+musique|Combien de Beatles ?|4|John, Paul, George et Ringo.
+musique|Combien de Spice Girls, au complet ?|5|Victoria, Mel B, Mel C, Emma et Geri.
+musique|Combien de musiciens derrière les casques de Daft Punk ?|2|Thomas Bangalter et Guy-Manuel de Homem-Christo.
+musique|Combien de membres dans le groupe de K-pop BTS ?|7|Ils ont tous fait leur service militaire.
+musique|Combien de chanteuses dans Blackpink ?|4|Jennie, Rosé, Lisa et Jisoo.
+musique|Combien de musiciens dans le groupe Queen, avec Freddie Mercury ?|4|Avec Brian May, Roger Taylor et John Deacon.
+musique|Combien de cordes a une guitare classique ?|6|Mi, la, ré, sol, si, mi.
+musique|Combien de cordes a un ukulélé ?|4|Une petite guitare avec deux cordes de moins.
+musique|Combien de notes de musique, de do à si ?|7|Do, ré, mi, fa, sol, la, si.
+musique|Combien de lignes sur une portée de musique ?|5|Et quatre espaces entre elles.
+musique|Une ronde dure aussi longtemps que combien de noires ?|4|Deux blanches, ou quatre noires.
+musique|Combien de pistons a une trompette ?|3|Avec trois doigts, on joue toutes les notes.
+musique|Combien de temps dans une mesure de valse ?|3|Un, deux, trois, un, deux, trois…
+musique|Complétez : « The Jackson … », le groupe des frères de Michael.|5|Michael avait 11 ans quand « I Want You Back » est numéro un.
+musique|Complétez : « Maroon … », le groupe de « Moves Like Jagger ».|5|Le groupe n’a jamais voulu dire d’où vient son nom.
+musique|Complétez : « U… », le groupe de Bono.|2|C’est aussi le nom d’un avion espion.
+musique|Combien de saisons Vivaldi a-t-il mises en musique ?|4|Quatre concertos pour violon.
+musique|Combien de filles dans L5, le groupe sorti d’une émission de télé ?|5|Le nom du groupe aidait un peu.
+musique|Combien de garçons dans le groupe 2 Be 3 ?|3|Filip, Adel et Frank.
+musique|Combien de pédales a un piano à queue, le plus souvent ?|3|La plus utilisée est celle de droite.
+sport|Combien de points vaut un panier marqué de très loin, au basket ?|3|Il faut tirer derrière la grande ligne.
+sport|Combien de points vaut un lancer franc réussi, au basket ?|1|Personne n’a le droit de gêner le tireur.
+sport|Combien de points rapporte la transformation d’un essai, au rugby ?|2|L’essai en rapporte déjà cinq.
+sport|Combien de tournois forment le Grand Chelem, au tennis ?|4|Melbourne, Roland-Garros, Wimbledon et New York.
+sport|Combien de cartons jaunes faut-il pour être expulsé d’un match de foot ?|2|Le deuxième devient rouge.
+sport|Combien de sports dans un triathlon ?|3|Natation, vélo et course à pied.
+sport|Combien d’épreuves dans un heptathlon ?|7|Hepta veut dire sept en grec.
+sport|Combien de joueurs d’une équipe de hockey sur glace jouent en même temps, avec le gardien ?|6|Ils se remplacent sans arrêt, sans stopper le jeu.
+sport|Combien de joueurs d’une équipe de water-polo sont dans l’eau, avec le gardien ?|7|Et personne n’a le droit de toucher le fond, sauf le gardien.
+sport|Combien de marches sur un podium classique ?|3|Or, argent, bronze.
+sport|Au tennis, combien de sets un homme doit-il gagner pour remporter un match à Roland-Garros ?|3|Les femmes doivent en gagner deux.
+sport|À la pétanque, en un contre un, combien de boules a chaque joueur ?|3|En équipe de trois, c’est deux chacun.
+sport|Combien de nageurs se relaient dans un 4 × 100 mètres ?|4|Quatre fois un, ça fait quatre.
+sport|Au baseball, combien de balles manquées faut-il pour être éliminé ?|3|« Three strikes, you’re out! »
+sport|Combien de périodes dans un match de hockey sur glace ?|3|Trois fois vingt minutes.
+sport|Quel numéro porte le plus souvent un gardien de but titulaire, au foot ?|1|Le 10 est pour le meneur de jeu.
+sport|Au rugby, combien de points vaut une pénalité réussie ?|3|Comme un drop.
+jeu|Combien de faces a un dé classique ?|6|C’est un cube.
+jeu|Sur un dé, combien font deux faces opposées additionnées ?|7|6 et 1, 5 et 2, 4 et 3.
+jeu|Combien de gares au Monopoly ?|4|Montparnasse, de Lyon, du Nord et Saint-Lazare, dans la version française.
+jeu|Combien de cartes reçoit chaque joueur au début d’une partie de Uno ?|7|Et quand il en reste une, il faut le crier.
+jeu|Combien de couleurs dans un jeu de Uno ?|4|Rouge, jaune, vert et bleu.
+jeu|Combien de couleurs de camemberts au Trivial Pursuit ?|6|Bleu, rose, jaune, marron, vert et orange, dans l’édition d’origine.
+jeu|Complétez le nom du jeu : « Puissance … ».|4|Quatre jetons alignés, et c’est gagné.
+jeu|Combien de personnes dans chaque famille, au jeu des 7 familles ?|6|Grand-père, grand-mère, père, mère, fils et fille.
+jeu|Combien de lettres a-t-on sur son chevalet, au Scrabble ?|7|Les poser toutes d’un coup rapporte 50 points de plus.
+jeu|Combien de pions a chaque joueur au début d’une partie d’échecs ?|8|Toute une rangée.
+jeu|Combien de dés lance-t-on au Yahtzee ?|5|Cinq dés pareils, c’est le Yahtzee.
+jeu|Combien de cartes a chaque joueur, à la belote ?|8|32 cartes pour quatre joueurs.
+jeu|Combien de suspects au Cluedo d’origine ?|6|Moutarde, Rose, Violet, Olive, Leblanc et Pervenche.
+jeu|Combien de petits carrés forment chaque pièce de Tetris ?|4|Tetra veut dire quatre en grec.
+jeu|Combien de cases occupe le porte-avions, à la bataille navale ?|5|C’est le plus gros bateau du jeu.
+jeu|Combien de cartes a chaque joueur en main, au poker Texas Hold’em ?|2|Les cinq autres sont sur la table, pour tout le monde.
+jeu|Combien de lignes a une grille de sudoku ?|9|Neuf lignes, neuf colonnes et neuf carrés.
+jeu|Au début du tout premier jeu Pokémon, combien de Pokémon vous propose-t-on pour en choisir un ?|3|Bulbizarre, Salamèche et Carapuce.
+animal|Combien d’ailes a une abeille ?|4|Deux grandes et deux petites, accrochées ensemble.
+animal|Combien d’ailes a une mouche ?|2|C’est même à ça qu’on la reconnaît.
+animal|Combien d’ailes a un papillon ?|4|Deux devant, deux derrière.
+animal|Combien de bosses a un chameau ?|2|Une de plus que le dromadaire.
+animal|Combien de bras a une étoile de mer, le plus souvent ?|5|Et si elle en perd un, il repousse.
+animal|Combien de cornes a un tricératops ?|3|Tri, comme trois.
+animal|Combien de cornes a une licorne ?|1|Et elle brille, évidemment.
+animal|Combien de poches a l’estomac d’une vache ?|4|La panse, le bonnet, le feuillet et la caillette.
+animal|Combien de doigts a une autruche à chaque pied ?|2|La plupart des oiseaux en ont trois ou quatre.
+animal|Combien de feuilles a un trèfle porte-bonheur ?|4|Il y en a un sur plusieurs milliers.
+animal|Combien de pattes a un serpent ?|0|Mais le python garde deux petites griffes, souvenir de ses ancêtres.
+animal|Combien de points a la coccinelle la plus courante de nos jardins ?|7|Le nombre de points ne donne pas son âge.
+animal|Combien de cornes a un rhinocéros d’Afrique ?|2|Celui d’Inde n’en a qu’une.
+animal|Combien d’antennes a un escargot, grandes et petites ?|4|Ses yeux sont au bout des deux grandes.
+animal|Combien de doigts a un tyrannosaure à chaque main ?|2|Au bout de deux bras ridicules.
+animal|Combien de griffes a un chat à chaque patte avant ?|5|Quatre seulement à l’arrière.
+corps|Combien de sens avons-nous, d’après la liste classique ?|5|La vue, l’ouïe, l’odorat, le goût et le toucher.
+corps|Combien de doigts à chaque main ?|5|Vérifiez, on attend.
+corps|Combien de canines a un adulte ?|4|Deux en haut, deux en bas.
+corps|Combien d’incisives a un adulte ?|8|Quatre en haut, quatre en bas.
+corps|Combien de cavités dans un cœur humain ?|4|Deux oreillettes et deux ventricules.
+corps|Combien de dents de sagesse, quand elles poussent toutes ?|4|Certaines personnes n’en ont jamais.
+corps|Combien de reins a presque tout le monde ?|2|On peut très bien vivre avec un seul.
+corps|Combien de mois dure une grossesse, à peu près ?|9|Pour une éléphante, c’est presque deux ans.
+corps|Combien d’osselets dans chaque oreille ?|3|Le marteau, l’enclume et l’étrier.
+corps|Combien de groupes sanguins, sans compter les plus et les moins ?|4|A, B, AB et O.
+corps|Combien de phalanges a le pouce ?|2|Les autres doigts en ont trois.
+monde|Combien de pays touchent le Portugal ?|1|L’Espagne, et c’est tout.
+monde|Combien de côtés a un hexagone, le surnom de la France ?|6|Trois côtés donnent sur la mer.
+monde|Combien de pointes sur la couronne de la statue de la Liberté ?|7|On dit souvent que c’est pour les sept continents.
+monde|Combien de départements en Bretagne ?|4|Finistère, Morbihan, Côtes-d’Armor et Ille-et-Vilaine.
+monde|Combien de départements en Corse ?|2|2A et 2B.
+monde|Combien de grandes pyramides à Gizeh ?|3|Khéops, Khéphren et Mykérinos.
+monde|Combien de côtés a le Pentagone, à Washington ?|5|Penta veut dire cinq en grec.
+monde|Combien de nations forment le Royaume-Uni ?|4|Angleterre, Écosse, pays de Galles et Irlande du Nord.
+monde|Sur combien de collines Rome a-t-elle été bâtie ?|7|C’est ce que dit la légende.
+monde|Combien de pays dans le Benelux ?|3|Belgique, Pays-Bas (Nederland) et Luxembourg.
+monde|Combien de présidents sculptés sur le mont Rushmore ?|4|Washington, Jefferson, Roosevelt et Lincoln.
+monde|Combien de lettres dans le panneau HOLLYWOOD ?|9|Avant 1949, il y en avait treize : HOLLYWOODLAND.
+monde|Combien de Grands Lacs en Amérique du Nord ?|5|Supérieur, Michigan, Huron, Érié et Ontario.
+monde|Combien de feuilles sur le drapeau du Canada ?|1|Une feuille d’érable.
+monde|Combien de points cardinaux ?|4|Nord, sud, est, ouest.
+monde|Combien de grands quartiers, les « boroughs », à New York ?|5|Manhattan, Brooklyn, Queens, le Bronx et Staten Island.
+monde|Combien de couleurs sur le drapeau italien ?|3|Vert, blanc, rouge.
+monde|Combien de fuseaux horaires officiels en Chine ?|1|Tout le pays vit à l’heure de Pékin.
+histoire|Combien de femmes a épousées Henri VIII d’Angleterre ?|6|Il en a fait exécuter deux.
+histoire|Sous quelle République vit la France aujourd’hui ?|5|La Cinquième, depuis 1958.
+histoire|Combien de Rois mages ?|3|Melchior, Gaspard et Balthazar.
+histoire|Combien de péchés capitaux ?|7|Et la gourmandise en fait partie.
+histoire|Combien de Merveilles du monde antique ?|7|Une seule est encore debout : la pyramide de Khéops.
+histoire|Combien d’hommes ont marché sur la Lune pendant la mission Apollo 11 ?|2|Armstrong et Aldrin. Collins, lui, est resté en orbite.
+histoire|Combien d’évangiles dans le Nouveau Testament ?|4|Matthieu, Marc, Luc et Jean.
+histoire|Combien de piliers dans l’islam ?|5|Le ramadan est l’un d’eux.
+histoire|Combien de bougies sur une couronne de l’Avent ?|4|Une par dimanche avant Noël.
+histoire|Combien de branches a le chandelier de Hanouka ?|9|Une par soir de fête, et une pour allumer les autres.
+histoire|Combien de guerres mondiales au XXe siècle ?|2|1914-1918 et 1939-1945.
+date|Le mur de Berlin est tombé en 198…|9|Le 9 novembre 1989.
+date|On a marché sur la Lune en 196…|9|Le 21 juillet 1969, à l’heure française.
+date|La Révolution française commence en 178…|9|Avec la prise de la Bastille, le 14 juillet.
+date|L’armistice de la Première Guerre mondiale est signé le 11 novembre 191…|8|À 5 heures et quart du matin, dans un wagon.
+date|Le Débarquement en Normandie a eu lieu en 194…|4|Le 6 juin 1944.
+date|On paie en euros, en pièces et en billets, depuis janvier 200…|2|Un euro valait 6,55957 francs.
+date|Le Titanic a coulé en 191…|2|Dans la nuit du 14 au 15 avril.
+date|Les Bleus de Zidane gagnent la Coupe du monde en 199…|8|3-0 contre le Brésil.
+date|La tour Eiffel est inaugurée en 188…|9|Elle devait être démontée au bout de vingt ans.
+date|Johnny Hallyday nous a quittés en 201…|7|Le 5 décembre 2017.
+date|Le premier iPhone est sorti en 200…|7|En France, il arrive en novembre.
+date|Notre-Dame de Paris a brûlé en 201…|9|Elle a rouvert en décembre 2024.
+date|Le premier confinement a commencé en mars 202…|0|Avec une attestation pour aller acheter son pain.
+date|Lady Diana est morte en 199…|7|Le 31 août, à Paris.
+date|François Mitterrand est élu président pour la première fois en 198…|1|Le 10 mai.
+date|Christophe Colomb arrive en Amérique en 149…|2|Il se croyait près des Indes.
+date|La bataille de Marignan, c’est en 151…|5|La date que tout le monde retient.
+date|Michael Jackson est mort en 200…|9|Le 25 juin 2009.
+date|La catastrophe de Tchernobyl a eu lieu en 198…|6|Le 26 avril.
+date|La grande canicule qui a marqué la France, c’est l’été 200…|3|En août 2003.
+date|Facebook est né en 200…|4|Dans une chambre d’étudiant, à Harvard.
+date|Les Jeux olympiques d’été sont revenus à Paris en 202…|4|Cent ans après ceux de 1924.
+vie|Quel chiffre commence tous les numéros de téléphone français à dix chiffres ?|0|Remplacé par +33 depuis l’étranger.
+vie|Le numéro d’urgence européen, c’est le 11…|2|Il marche dans toute l’Union européenne.
+vie|Pour appeler les pompiers, on fait le 1…|8|Et le 15 pour le SAMU.
+vie|Pour appeler la police, on fait le 1…|7|En cas d’urgence seulement.
+vie|Pour appeler le SAMU, on fait le 1…|5|Le numéro existe depuis la fin des années 70.
+vie|Combien de roues a un tricycle ?|3|C’est écrit dedans.
+vie|Combien de couleurs a un feu de circulation ?|3|Rouge, orange, vert.
+vie|Combien de pièces différentes en euros ?|8|De 1 centime à 2 euros.
+vie|Combien de chiffres dans un code postal français ?|5|Les deux premiers sont ceux du département, presque toujours.
+vie|Combien de chiffres dans le code d’une carte bancaire ?|4|Ne le dites pas à voix haute.
+vie|Combien de points sur un permis de conduire tout neuf ?|6|Un permis complet en a douze.
+vie|Combien d’étoiles au maximum au guide Michelin ?|3|À l’origine, c’était un guide pour vendre des pneus.
+vie|Combien d’ingrédients principaux dans un quatre-quarts ?|4|Farine, sucre, beurre et œufs, à poids égal.
+vie|Combien de mois dans un trimestre ?|3|Il y a quatre trimestres dans l’année.
+vie|Combien de jours dans une semaine ?|7|Dont cinq bien trop longs.
+vie|Combien de quarts d’heure dans une heure ?|4|Le quart d’heure de retard ne compte pas.
+vie|Combien de saisons dans une année ?|4|Parfois toutes le même jour, en Bretagne.
+marque|Combien d’anneaux dans le logo d’Audi ?|4|Un par marque réunie en 1932.
+marque|Combien de bandes dans le logo d’Adidas ?|3|La marque aux trois bandes.
+marque|Combien de branches a l’étoile de Mercedes ?|3|Pour la terre, l’eau et l’air.
+marque|Combien de chevrons dans le logo de Citroën ?|2|Ils rappellent les dents d’un engrenage.
+marque|Combien de barres dans un paquet de Twix classique ?|2|Une pour partager. Ou pas.
+marque|Combien de barres dans un Kit Kat classique ?|4|On les casse une par une.
+marque|Quel est le numéro du parfum le plus célèbre de Chanel ?|5|Marilyn Monroe disait dormir avec.
+marque|Complétez le nom de la limonade : « … Up ».|7|Elle date de 1929.
+marque|D’après leur nom anglais, à partir de quelle heure mange-t-on les After Eight ?|8|After eight : après huit heures.
+marque|Combien de carrés de couleur dans l’ancien logo de Windows ?|4|Rouge, vert, bleu et jaune.
+marque|Combien de losanges dans le logo de Mitsubishi ?|3|Mitsu veut dire trois en japonais.
+marque|Combien d’étoiles dans le logo de Subaru ?|6|C’est la constellation des Pléiades.
+marque|Combien de lettres dans le logo Google ?|6|De quatre couleurs différentes.
 `;

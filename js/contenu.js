@@ -2,7 +2,7 @@
 import qcm from '../data/qcm.js'; import vf from '../data/vf.js'; import nioui from '../data/nioui.js'; import buzz from '../data/buzz.js'; import duel from '../data/duel.js';
 import intrus from '../data/intrus.js'; import nombre from '../data/nombre.js'; import indices from '../data/indices.js'; import emoji from '../data/emoji.js';
 import ordre from '../data/ordre.js'; import repliques from '../data/repliques.js'; import encheres from '../data/encheres.js'; import interdit from '../data/interdit.js';
-import mime from '../data/mime.js'; import gribouille from '../data/gribouille.js'; import fredonne from '../data/fredonne.js'; import pari from '../data/pari.js';
+import mime from '../data/mime.js'; import fredonne from '../data/fredonne.js'; import pari from '../data/pari.js';
 import bac from '../data/bac.js'; import marathon from '../data/marathon.js'; import rafale from '../data/rafale.js'; import echelle from '../data/echelle.js';
 import voyelles from '../data/voyelles.js'; import anagrammes from '../data/anagrammes.js'; import commun from '../data/commun.js'; import phrase from '../data/phrase.js'; import traduit from '../data/traduit.js'; import plusmoins from '../data/plusmoins.js';
 import drapeaux from '../data/drapeaux.js'; import pays from '../data/pays.js'; import serieux from '../data/serieux.js'; import musique from '../data/musique.js'; import ecran from '../data/ecran.js'; import images from '../data/images.js'; import logos from '../data/logos.js'; import prix from '../data/prix.js'; import lieux from '../data/lieux.js'; import curseur from '../data/curseur.js'; import coffre from '../data/coffre.js'; import jumeaux from '../data/jumeaux.js'; import paroles from '../data/paroles.js'; import * as AGES from '../data/ages.js';
@@ -18,13 +18,16 @@ export const FAMILLES = {
 };
 export const STYLES = Object.assign({}, ...Object.values(FAMILLES));
 const famille = Object.fromEntries(Object.entries(FAMILLES).flatMap(([f, o]) => Object.keys(o).map(k => [k, f])));
-export const ECRANS = { Film: 'Films', 'Série': 'Séries', Disney: 'Disney', Anime: 'Animes', 'Dessin animé': 'Dessins animés', 'Jeu vidéo': 'Jeux vidéo' };
+export const ECRANS = { Film: 'Films', 'Série': 'Séries', Disney: 'Disney', Animation: 'Films d’animation', 'Dessin animé': 'Dessins animés (à épisodes)', Anime: 'Animes', 'Jeu vidéo': 'Jeux vidéo' };
 // Fréquence de chaque style dans les blind tests : les plus écoutés reviennent souvent, les autres sont des surprises. Noël ressort en décembre.
 const POIDS = {
   '50': 2, '60': 5, '70': 8, '80': 11, '90': 10, '2000': 11, '2010': 10, '2020': 7, fr1: 8, fr: 14, rock: 6, electro: 5, rapfr: 5, soul: 4, rapus: 3, ete: 3,
   latino: 1.5, afro: 1.5, antilles: 1.5, europe: 1.5, classique: 1.5, orient: 1.2, folk: 1, jazz: .7, kpop: .7, japon: .2, noel: new Date().getMonth() === 11 ? 5 : .3,
-  Film: 34, 'Série': 23, Disney: 17, 'Dessin animé': 13, 'Jeu vidéo': 7, Anime: 5
+  Film: 34, 'Série': 23, Disney: 17, Animation: 7, 'Dessin animé': 7, 'Jeu vidéo': 7, Anime: 5
 };
+/** Un film d'animation se regarde d'une traite, un dessin animé a des épisodes : le jeu dit toujours lequel des deux on cherche. */
+const DESSINES = new Set(`Le Roi lion~Shrek~Shrek 2~Le Monde de Nemo~Ratatouille~Là-haut~Wall-E~Les Indestructibles~Monstres et Cie~Vaiana~Vaiana 2~Vice-versa~Vice-versa 2~Zootopie~Zootopie 2~Madagascar~Moi, moche et méchant~Moi, moche et méchant 2~Kung Fu Panda~Dragons~Aladdin~Lilo et Stitch~Encanto~Super Mario Bros. le film~Super Mario Bros., le film~Super Mario Galaxy, le film~Cars~Cars 2~Coco~Coraline~La Reine des neiges~La Reine des neiges 2~Raiponce~L'Âge de glace~La Belle et la Bête~Toy Story~Hercule~Mulan~La Petite Sirène~Tarzan~Bambi~Rebelle~Élémentaire~KPop Demon Hunters~Comme des bêtes~Kirikou et la Sorcière~Chicken Run~Les Trolls~Trolls~Trolls 2 : Tournée mondiale~Trolls 3~Hôtel Transylvanie~Blanche-Neige et les Sept Nains~Blanche-Neige~Peter Pan~Le Livre de la jungle~Pocahontas~Les Aristochats~L'Étrange Noël de monsieur Jack~La Princesse et la Grenouille~Pinocchio~Robin des Bois~Mufasa : Le Roi lion~Le Roi lion 2~Cendrillon~La Belle au bois dormant~Wish : Asha et la bonne étoile~Frère des ours~Les Mondes de Ralph~Le Bossu de Notre-Dame~La Belle et le Clochard~Soul~Alerte rouge~Les Nouveaux Héros~Planes~La Planète au trésor~Winnie l'ourson~Raya et le dernier dragon~Atlantide, l'empire perdu~Dumbo~Alice au pays des merveilles~Anastasia~Spider-Man: New Generation~Spider-Man: Across the Spider-Verse~Lego, le film~Le Prince d'Égypte~Spirit, l'étalon des plaines~Astérix et Cléopâtre~Les Triplettes de Belleville~Un monstre à Paris~Ernest et Célestine~Tous en scène~Tous en scène 2~Rio~Happy Feet~Le Chat potté 2 : La Dernière Quête~Les Bad Guys~Le Robot sauvage~Le Grinch~Megamind~Les Croods~Les Simpson, le film~Les Noces funèbres~Le Pôle Express~Les 101 Dalmatiens~1001 Pattes~Les Minions~Mon voisin Totoro`.split('~'));
+export const dessine = nom => DESSINES.has(nom);
 /** Tire une clé au hasard selon les poids donnés ([clé, poids]). */
 const auPoids = l => { let t = Math.random() * l.reduce((n, x) => n + x[1], 0); for (const [k, p] of l) if ((t -= p) < 0) return k; return l[l.length - 1]?.[0]; };
 
@@ -47,12 +50,12 @@ export const BANQUES = {
   intrus: L(intrus).map(([th, q, a, b, c, d, anec]) => ({ th, q, c: [a, b, c, d], anec })),
   nombre: L(nombre).map(([th, q, n, unite, anec]) => ({ th, q, n: +n, unite, anec })),
   indices: L(indices).map(([th, r, ...ind]) => ({ th, q: r, r, ind })),
-  emoji: L(emoji).map(([th, q, r, type, anec]) => ({ th, q, r, type, anec })),
+  emoji: L(emoji).map(([th, q, r, type, anec]) => ({ th, q, r, type: type === 'Film' && dessine(r) ? 'Film d’animation' : type, anec })),
   ordre: L(ordre).map(([th, consigne, a, b, c, d, anec]) => ({ th, q: consigne + a, consigne, l: [a, b, c, d], anec })),
   repliques: L(repliques).map(([th, q, r, anec]) => ({ th, q, r, anec })),
   encheres: L(encheres).map(([th, q, l]) => ({ th, q, plus: l.startsWith('+'), l: l.replace(/^\+/, '').split(';') })),
   interdit: L(interdit).map(([mot, i]) => ({ mot, non: i.split(';') })),
-  mime: mots(mime), gribouille: mots(gribouille), fredonne: mots(fredonne),
+  mime: mots(mime), fredonne: mots(fredonne),
   nioui: L(nioui).map(([q]) => ({ q })),
   pari: L(pari).map(([th, titre, q, a, b, c, d, anec]) => ({ th, titre, q, c: [a, b, c, d], anec })),
   marathon: groupes(marathon).map(g => ({ q: g.tete[0], l: g.lignes })),
@@ -69,12 +72,12 @@ export const BANQUES = {
   lieu: L(lieux).map(([c, nom, lat, lon, anec]) => ({ th: 'geo', c, nom, q: ouEst(nom), lat: +lat, lon: +lon, anec })),
   // sans : la version où le nom a été effacé, à montrer tant que la réponse n'est pas tombée. o : l'endroit d'où part le zoom, en % de l'image.
   logos: L(logos).map(([r, ok, f, sans, fond, o, anec]) => ({ th: 'marque', q: `Logo : ${r}`, r, note: ok ? `On accepte aussi : ${ok.split(';').join(', ')}.` : '', img: `img/logos/${f}.svg`, sans: sans ? `img/logos/${f}-sans.svg` : '', fond: fond || '#fff', o: o.split(',').map(Number), anec })),
-  curseur: L(curseur).map(([g, d, ide]) => ({ q: `${g} / ${d}`, g, d, ide })),
+  curseur: L(curseur).map(([t, g, d]) => ({ q: `${t} : ${g} / ${d}`, t, g, d })),
   coffre: L(coffre).map(([fam, q, r, e]) => ({ fam, q, r, e })),
   prix: L(prix).map(([q, n, anec, img, cadre, cr, fam]) => ({ th: 'argent', fam, q, n: +n, anec, img, cadre: cadre.split(',').map(Number), cr })),
-  images: L(images).map(([type, r, ok, img, cadre, cr]) => ({ th: { Film: 'cine', 'Série': 'serie', Anime: 'anime', 'Dessin animé': 'disney', 'Jeu vidéo': 'jv', 'Célébrité': 'hist', Lieu: 'geo', Tableau: 'art', Animal: 'nat', Plat: 'food' }[type], type, q: `${type} : ${r}`, r, note: ok ? `On accepte aussi : ${ok.split(';').join(', ')}.` : '', img, cadre: cadre.split(',').map(Number), cr })),
+  images: L(images).map(([type, r, ok, img, cadre, cr]) => ({ th: { Film: 'cine', 'Série': 'serie', Anime: 'anime', 'Dessin animé': 'disney', 'Jeu vidéo': 'jv', 'Célébrité': 'hist', Lieu: 'geo', Tableau: 'art', Animal: 'nat', Plat: 'food' }[type], type: type === 'Dessin animé' && dessine(r) ? 'Film d’animation' : type, q: `${type} : ${r}`, r, note: ok ? `On accepte aussi : ${ok.split(';').join(', ')}.` : '', img, cadre: cadre.split(',').map(Number), cr })),
   btm: musique.map(m => ({ ...m, q: m.w + m.a, th: m.s })),
-  bte: ecran.map(m => ({ ...m, q: m.o + m.w, th: m.s })),
+  bte: ecran.map(m => ({ ...m, q: m.o + m.w, th: m.s === 'Dessin animé' && dessine(m.o) ? 'Animation' : m.s })),
   paroles: paroles.map(m => ({ ...m, q: m.w + m.a, th: m.s }))
 };
 /** Les blind tests d'un seul genre : ils piochent dans la banque du Blind Test Écran, avec la même mémoire. Les animes doublés en français comptent aussi comme des animes. */
@@ -82,6 +85,9 @@ const DOUBLES = new Set(['Olive et Tom', 'Nicky Larson', 'Les Chevaliers du Zodi
 export const GENRES = { btfilm: x => x.s === 'Film', btserie: x => x.s === 'Série', btanime: x => x.s === 'Anime' || x.s === 'Dessin animé' && DOUBLES.has(x.o), btdisney: x => x.s === 'Disney' };
 /** Les films et les séries de Disney Channel, rangés avec Disney et Pixar. */
 export const CHANNEL = new Set(['High School Musical', 'High School Musical 2', 'High School Musical 3', 'Camp Rock', 'Camp Rock 2', 'Hannah Montana', 'Hannah Montana, le film', 'Descendants', 'Descendants 2', 'Descendants 3', 'Descendants : L\'Ascension de Red', 'Violetta', 'Soy Luna', 'Phinéas et Ferb', 'Kim Possible', 'La Bande à Picsou', 'Gravity Falls', 'Phénomène Raven', 'Les Sorciers de Waverly Place', 'Shake It Up', 'Austin et Ally', 'Liv et Maddie', 'Bonne chance Charlie', 'Sonny', 'Jonas', 'Jessie', 'Lizzie McGuire, le film', 'Teen Beach Movie', 'Lemonade Mouth', 'Les Cheetah Girls', 'Zombies', 'Starstruck']);
+const SERIES_DISNEY = new Set(['Hannah Montana', 'Violetta', 'Soy Luna', 'Phénomène Raven', 'Les Sorciers de Waverly Place', 'Shake It Up', 'Austin et Ally', 'Liv et Maddie', 'Bonne chance Charlie', 'Sonny', 'Jonas', 'Jessie']), DESSINS_DISNEY = new Set(['Phinéas et Ferb', 'Kim Possible', 'La Bande à Picsou', 'Gravity Falls']);
+/** Ce qu'on cherche derrière une musique d'écran : un film, un film d'animation, un dessin animé à épisodes, une série… */
+export const quoiChercher = (x, k) => k === 'btanime' ? 'Quel anime ?' : k === 'btserie' ? 'Quelle série ?' : CHANNEL.has(x.o) ? `Disney Channel : ${DESSINS_DISNEY.has(x.o) ? 'quel dessin animé' : SERIES_DISNEY.has(x.o) ? 'quelle série' : 'quel film'} ?` : x.s === 'Disney' ? dessine(x.o) ? 'Quel film d’animation Disney ?' : 'Quel film Disney ?' : dessine(x.o) ? 'Quel film d’animation ?' : x.o === 'Les Simpson' ? 'Quel dessin animé ?' : x.o === 'Arcane' ? 'Quelle série d’animation ?' : { Film: 'Quel film ?', 'Série': 'Quelle série ?', Anime: 'Quel anime ?', 'Dessin animé': 'Quel dessin animé ?', 'Jeu vidéo': 'Quel jeu vidéo ?' }[x.s];
 export const BAC = bac;
 export const total = Object.values(BANQUES).reduce((n, b) => n + b.reduce((k, x) => k + (Array.isArray(x.items) ? x.items.length : Array.isArray(x.l) && Array.isArray(x.l[0]) ? x.l.length : 1), 0), 0);
 

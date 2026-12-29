@@ -2,7 +2,7 @@
 import * as T from '../vendor/three.mjs'; import PAYS from '../data/pays.js'; import { creerMascotte, vinyle } from './mascottes3d.js'; import { lireTenue } from './mascottes.js'; import { MUR } from './studio-salle.js';
 import { mot, mat, plaque, ecrivable, serre, rebond, doux, approche, hasard, toile, jeter, icone, retourner } from './studio-relief.js'; import { icoTheme } from './ui.js'; import { objetEpreuve } from './formes3d.js';
 export const ZP = MUR.z + 1.05; // le plan où se posent les textes et la face avant des plaques
-const BLOCS = '.etiq,.lettres>span,.tuile,.puces span,.indices li,.reponse,.res li,.grille b,.grille div>span,.ordre-l li,.ech li>span,.mode,.regles li,.etapes li,.gains li,.suivante,.tv-invite,.photo>div,.platine>img,.note,.devoile .sous';
+const BLOCS = '.etiq,.lettres>span,.p-bac .l-bac,.p-bac li,.tuile,.puces span,.indices li,.reponse,.res li,.grille b,.grille div>span,.ordre-l li,.ech li>span,.mode,.regles li,.etapes li,.gains li,.suivante,.tv-invite,.photo>div,.platine>img,.note,.devoile .sous';
 const MOTS = '.dit,.geant,.tv-podium h1,.intro h1,.reponse strong,.tv-attente';
 const FOND = '#1A1150';
 export function creerScene(monde, salle, calme, refaire) {
@@ -12,7 +12,7 @@ export function creerScene(monde, salle, calme, refaire) {
   const boite = n => { let x = 0, y = 0, o = n; while (o && o !== el) { x += o.offsetLeft; y += o.offsetTop; o = o.offsetParent; } return versMonde({ x, y, l: n.offsetWidth, h: n.offsetHeight }); };
   /** Prépare la page : chaque lettre, chaque émoji, chaque mot a besoin de sa propre boîte. */
   function decouper() {
-    el.querySelectorAll('.lettres').forEach(n => { n.innerHTML = n.textContent.trim().split(/\s+/).map(m => `<i>${[...m].map(c => `<span>${c}</span>`).join('')}</i>`).join(' '); n.querySelectorAll('i').forEach(i => i.replaceWith(...i.childNodes, Object.assign(document.createElement('u')))); });
+    el.querySelectorAll('.lettres').forEach(n => { n.innerHTML = (n.querySelector('span') ? [n.textContent.replace(/\s+/g, '')] : n.textContent.trim().split(/\s+/)).map(m => `<i>${[...m].map(c => `<span>${c}</span>`).join('')}</i>`).join(' '); n.querySelectorAll('i').forEach(i => i.replaceWith(...i.childNodes, Object.assign(document.createElement('u')))); });
     el.querySelectorAll('.emo').forEach(n => { const s = globalThis.Intl?.Segmenter ? [...new Intl.Segmenter('fr').segment(n.textContent)].map(x => x.segment) : [...n.textContent]; n.textContent = ''; s.filter(x => x.trim()).forEach(x => { const i = document.createElement('span'); i.textContent = x; n.append(i, ' '); }); });
     el.querySelectorAll(MOTS).forEach(n => { const t = n.textContent.trim().replace(/[ \u202f]([?!:;»])/g, '\u00a0$1').replace(/« /g, '«\u00a0'); if (n.matches('.geant')) n.classList.toggle('texte', t.length > 5 && /[a-z]{2}/i.test(t)); if (!t || !ecrivable(t.replace(/\s+/g, ' '))) return; n.classList.add('relief'); n.innerHTML = t.split(/[ \n]+/).map(m => `<span>${m.replace(/&/g, '&amp;')}</span>`).join(' '); });
   }
@@ -20,17 +20,17 @@ export function creerScene(monde, salle, calme, refaire) {
   function poser(cle, n, b, faire, o = {}) {
     let x = objets.get(cle); if (!x) { x = { g: new T.Group(), t: -(o.retard || 0), n, entre: o.entre || 'surgit', dom: o.dom }; x.anim = faire(x.g, b, x); ancres.add(x.g); objets.set(cle, x); if (o.dom) { n.classList.add('entre'); n.style.setProperty('--d', (o.retard || 0) + .16 + 's'); } }
     else if (x.l !== b.l || x.h !== b.h) { const v = x.g.children.slice(); v.forEach(c => jeter(c)); x.anim = faire(x.g, b, x); } else if (o.dom && x.t < .5) { n.classList.add('entre'); n.style.setProperty('--d', Math.max(0, -x.t + .16) + 's'); }
-    x.n = n; x.tour = tour; x.but = b; x.l = b.l; x.h = b.h; x.z = o.z ?? ZP; if (x.t <= 0 || !x.pose) { x.g.position.set(b.x, b.y, x.z); x.pose = true; } return x;
+    x.lent = o.lent; x.n = n; x.tour = tour; x.but = b; x.l = b.l; x.h = b.h; x.z = o.z ?? ZP; if (x.t <= 0 || !x.pose) { x.g.position.set(b.x, b.y, x.z); x.pose = true; } return x;
   }
   /** ecran : l'élément de page collé sur le mur ; sc : la scène reçue ; equipes. */
   function composer(ecran, l, h, V) {
     el = ecran; L = l; H = h; tour++; if (el) {
         // rien à montrer que des mots : l'emblème du thème ou de l'épreuve tient la scène
-      const S = V?.phase === 'jeu' ? V.sc : null, nu = S && !el.querySelector('.visuel,.emo,.lettres,.platine,.grille,.ech,.res,.tuiles,.retour,.indices,.puces,.ordre-l,.kar,.duel-tv,.chronos,.pile,.axe,.coffre') && !/^[^a-z]*$|^.{0,5}$/i.test(el.querySelector('.geant')?.textContent.trim() ?? 'mots ici'); if (nu && !el.querySelector('.embleme')) el.insertAdjacentHTML('afterbegin', '<i class="embleme"></i>');
+      const S = V?.phase === 'jeu' ? V.sc : null, nu = S && !el.querySelector('.visuel,.emo,.lettres,.platine,.grille,.ech,.res,.tuiles,.retour,.indices,.puces,.ordre-l,.kar,.duel-tv,.chronos,.pile,.axe,.coffre,.p-bac') && !/^[^a-z]*$|^.{0,5}$/i.test(el.querySelector('.geant')?.textContent.trim() ?? 'mots ici'); if (nu && !el.querySelector('.embleme')) el.insertAdjacentHTML('afterbegin', '<i class="embleme"></i>');
       decouper(); let r = 0; const vus = {}, cle = s => (vus[s] = (vus[s] || 0) + 1, s + '#' + vus[s]), base = V ? V.phase + (V.ep?.no || '') : '';
       for (const n of el.querySelectorAll(BLOCS)) {
         if (!n.offsetWidth) continue; const st = getComputedStyle(n); if (st.visibility === 'hidden') continue; const c = st.getPropertyValue('--b').trim() || FOND, ray = parseFloat(st.getPropertyValue('--rb')) || .3, ep = parseFloat(st.getPropertyValue('--pb')) || .3, b = boite(n), petit = n.matches('.ech span,.grille span');
-        poser(base + cle((n.className || n.tagName).replace(/\b(entre|neuf|neuve|attend|ici|relief)\b/g, '').replace(/\s+/g, ' ').trim() + n.textContent.trim().slice(0, 40) + (n.src || '')), n, b, g => { const m = new T.Mesh(plaque(b.l, b.h, Math.min(b.h, b.l) * ray, ep), teinteM(c, n.matches('.pris') ? .02 : .16)); m.position.z = -.025; m.receiveShadow = true; g.add(m); }, { dom: true, retard: Math.min(1.1, r * (petit ? .018 : .07)), entre: n.matches('.grille span,.lettres span,.tuile') ? 'bascule' : 'surgit' }); r++;
+        poser(base + cle((n.className || n.tagName).replace(/\b(entre|neuf|neuve|attend|ici|relief)\b/g, '').replace(/\s+/g, ' ').trim() + n.textContent.trim().slice(0, 40) + (n.src || '')), n, b, g => { const m = new T.Mesh(plaque(b.l, b.h, Math.min(b.h, b.l) * ray, ep), teinteM(c, n.matches('.pris') ? .02 : .16)); m.position.z = -.025; m.receiveShadow = true; g.add(m); }, { dom: true, retard: Math.min(1.1, r * (petit ? .018 : .07)), entre: n.matches('.grille span,.lettres span,.tuile') ? 'bascule' : 'surgit', lent: n.matches('.lettres span') }); r++;
       }
       let w = 0; for (const n of el.querySelectorAll('.relief>span')) {
         const t = n.textContent, p = getComputedStyle(n), f = parseFloat(p.fontSize), b = boite(n), taille = f / L * MUR.l; if (!t.trim()) continue; const gros = !n.closest('.tv-attente'), base2 = b.y + b.h / 2 - (.5 * n.offsetHeight + .436 * f) / L * MUR.l; // la ligne d'écriture
@@ -39,9 +39,9 @@ export function creerScene(monde, salle, calme, refaire) {
       const em = el.querySelector('.embleme'); if (em) { const k = S.th ? icoTheme(S.th) : V.ep.k; poser(base + 'embleme' + k, em, boite(em), (g, b) => { const o = new T.Group(), m = S.th ? icone(k, OR, OR) : objetEpreuve(k, () => icone(k, OR, OR)); o.add(m); m.scale.setScalar(b.h * (S.th ? 1 : 1.15)); g.add(o); return (t, x) => { o.rotation.y = Math.sin(t * .8) * .55 + (1 - doux(serre(x.t * .9))) * 5; o.position.y = Math.sin(t * 1.2) * .1; }; }, { z: ZP + .5 }); }
       const pl = el.querySelector('.platine'); if (pl && S?.disque) { const x = poser(base + 'platine', pl, boite(pl), vinyl, { z: ZP - .1 }); x.on = S.disque.on; x.sorti = pl.classList.contains('devoilee'); }
       const co = el.querySelector('.platine>img'); if (co && !co.dataset.vu) { co.dataset.vu = 1; co.addEventListener('error', () => refaire?.()); }
-      const dr = el.querySelector('.drapeau img'); if (dr) { const f = () => { if (!dr.isConnected || !dr.offsetWidth) return; poser(base + dr.src, dr, boite(dr), (g, b) => drapeau(g, b, dr), { z: ZP + .35 }); }; dr.complete && dr.naturalWidth ? f() : dr.addEventListener('load', f, { once: true }); }
+      const dr = el.querySelector('.drapeau img'); if (dr) { const f = () => { if (!dr.isConnected || !dr.offsetWidth) return; dr.classList.add('relief'); poser(base + dr.src, dr, boite(dr), (g, b) => drapeau(g, b, dr), { z: ZP + .35 }); }; dr.complete && dr.naturalWidth ? f() : dr.addEventListener('load', f, { once: true }); }
       const pa = el.querySelector('.pays'); if (pa) poser(base + S?.img?.pays, pa, boite(pa), (g, b) => pays(g, b, S.img.pays), { z: ZP + .3 });
-      el.querySelectorAll('.emo>span').forEach((n, i) => poser(base + 'emo' + i + n.textContent, n, boite(n), (g, b) => emoji(g, b, n, i), { z: ZP + .3, retard: i * .22 }));
+      el.querySelectorAll('.emo>span').forEach((n, i) => (n.classList.add('relief'), poser(base + 'emo' + i + n.textContent, n, boite(n), (g, b) => emoji(g, b, n, i), { z: ZP + .3, retard: i * .22 })));
       const ec = el.querySelector('.ech ol'); if (ec && S?.ech) { const x = poser(base + 'echelle', ec, boite(ec), echelle, { z: ZP - .15, entre: 'fixe' }); x.etat = S.ech; x.eq = V.eq.find(e => e.id === S.ech.eq); x.marches = [...ec.children].map(li => boite(li.firstElementChild).y).reverse(); }
     }
     for (const [k, x] of objets) if (x.tour !== tour) { x.sort = x.sort || .001; if (k && !x.renomme) { objets.delete(k); objets.set(Symbol(), x); x.renomme = 1; } }
@@ -49,7 +49,7 @@ export function creerScene(monde, salle, calme, refaire) {
   function animer(temps, dt, fort) {
     ancres.visible = fort > .01; for (const [k, x] of objets) {
       if (x.sort) { x.sort += dt * 4.5; const s = 1 - doux(serre(x.sort)); x.g.scale.setScalar(Math.max(.001, s)); if (x.sort >= 1) { jeter(x.g); objets.delete(k); } continue; }
-      x.t += dt; const e = calme() ? 1 : rebond(serre(x.t * 2.1)); x.g.visible = x.t > 0; x.g.position.x = approche(x.g.position.x, x.but.x, dt, 9); x.g.position.y = approche(x.g.position.y, x.but.y, dt, 9); x.g.position.z = x.z;
+      x.t += dt; const e = calme() ? 1 : rebond(serre(x.t * 2.1)); x.g.visible = x.t > 0; x.g.position.x = approche(x.g.position.x, x.but.x, dt, x.lent ? 4 : 9); x.g.position.y = approche(x.g.position.y, x.but.y, dt, x.lent ? 4 : 9); x.g.position.z = x.z;
       if (x.entre === 'surgit') { x.g.scale.setScalar(Math.max(.001, e)); x.g.position.z = x.z + (1 - serre(x.t * 2.1)) * 2; } else if (x.entre === 'bascule') { x.g.rotation.x = (1 - e) * -1.9; x.g.scale.setScalar(serre(x.t * 6)); }
       x.anim?.(temps, x, dt);
     }
@@ -68,19 +68,19 @@ export function creerScene(monde, salle, calme, refaire) {
   /* un vrai drapeau de tissu, sur sa hampe */
   function drapeau(g, b, img) {
     const tx = toile(1024, Math.round(1024 * b.h / b.l), (x, l, h) => x.drawImage(img, 0, 0, l, h)); const m = new T.ShaderMaterial({ side: T.DoubleSide, uniforms: { map: { value: tx.t }, t: { value: 0 }, d: { value: new T.Vector2(b.l, b.h) }, k: { value: 0 } }, vertexShader: 'varying vec2 vUv;varying vec3 vP;uniform float t,k;uniform vec2 d;void main(){vUv=uv;vec3 p=position;float x=uv.x;float w=sin(x*7.5-t*2.6+uv.y*1.2)*.17+sin(x*13.-t*3.7)*.05;p.z+=w*smoothstep(0.,.35,x)*d.x*.17;p.y+=sin(x*5.-t*1.9)*.02*x*d.y;p.x=-d.x*.5+(p.x+d.x*.5)*mix(.04,1.,k);vec4 m=modelViewMatrix*vec4(p,1.);vP=m.xyz;gl_Position=projectionMatrix*m;}', fragmentShader: 'varying vec2 vUv;varying vec3 vP;uniform sampler2D map;void main(){vec4 c=texture2D(map,vUv);if(c.a<.4)discard;vec3 n=normalize(cross(dFdx(vP),dFdy(vP)));float l=.60+.46*max(0.,dot(n,normalize(vec3(-.55,.45,.8))));float s=pow(max(0.,dot(n,normalize(vec3(-.5,.35,1.)))),22.)*.13;gl_FragColor=vec4(c.rgb*l+s,1.);\n#include <colorspace_fragment>\n}' }); m.userData.jetable = 1;
-    const geo = new T.PlaneGeometry(b.l, b.h, 70, 30); geo.userData.jetable = 1; g.add(new T.Mesh(geo, m)); const or = vinyle('#FFC61A', .22, .7), h = new T.Mesh(new T.CylinderGeometry(.09, .09, b.h + .55, 16), or), p = new T.Mesh(new T.SphereGeometry(.2, 20, 14), or); h.position.set(-b.l / 2 - .08, .125, 0); p.position.set(-b.l / 2 - .08, b.h / 2 + .5, 0); g.add(h, p); img.classList.add('relief');
+    const geo = new T.PlaneGeometry(b.l, b.h, 70, 30); geo.userData.jetable = 1; g.add(new T.Mesh(geo, m)); const or = vinyle('#FFC61A', .22, .7), h = new T.Mesh(new T.CylinderGeometry(.09, .09, b.h + .55, 16), or), p = new T.Mesh(new T.SphereGeometry(.2, 20, 14), or); h.position.set(-b.l / 2 - .08, .125, 0); p.position.set(-b.l / 2 - .08, b.h / 2 + .5, 0); g.add(h, p);
     return (t, x) => { m.uniforms.t.value = t; m.uniforms.k.value = doux(serre(x.t * 1.1 - .2)); };
   }
   /* la silhouette du pays, découpée dans la masse */
   function pays(g, b, c) {
     const d = PAYS[c]?.[1]; if (!d) return; const f = new T.SVGLoader().parse(`<svg xmlns="http://www.w3.org/2000/svg"><path d="${d}"/></svg>`).paths.flatMap(p => T.SVGLoader.createShapes(p)); const e = b.h / 300, geo = new T.ExtrudeGeometry(f, { depth: 20, bevelEnabled: true, bevelSize: 1, bevelThickness: 2.4, bevelSegments: 2, curveSegments: 4 }); geo.translate(-150, -150, -10); geo.scale(e, -e, e); geo.userData.jetable = 1; retourner(geo);
-    const m = new T.Mesh(geo, [mat('#fff', { emissive: '#fff', emissiveIntensity: .28 }), vinyle('#FFC61A', .3, .3)]); g.add(m); return (t, x) => { const k = 1 - doux(serre(x.t * .8)); m.rotation.y = Math.sin(t * .8) * .3 + k * 4; m.rotation.x = Math.sin(t * .55) * .07; };
+    const m = new T.Mesh(geo, [mat('#fff', { emissive: '#fff', emissiveIntensity: .28 }), vinyle('#FFC61A', .3, .3)]); g.add(m); m.rotation.set(-.05, .1, 0); // la forme reste immobile : on la compare mieux
   }
   /* les émojis, en gros autocollants épais */
   function emoji(g, b, n, i) {
     const s = 256, nu = toile(s, s, x => { x.font = `${s * .74}px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif`; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText(n.textContent, s / 2, s / 2 + s * .045); }), fond = c => toile(s, s, x => { for (let k = 0; k < 28; k++) x.drawImage(nu.t.image, Math.cos(k / 28 * 6.2832) * 11, Math.sin(k / 28 * 6.2832) * 11); x.globalCompositeOperation = 'source-in'; x.fillStyle = c; x.fillRect(0, 0, s, s); }), geo = new T.PlaneGeometry(b.h * 1.12, b.h * 1.12); geo.userData.jetable = 1;
-    const M = (t, o) => { const m = new T.MeshBasicMaterial({ map: t.t, transparent: true, alphaTest: .35, side: T.DoubleSide, ...o }); m.userData.jetable = 1; return m; }, tr = M(fond('#C9BFF2'), { transparent: false }), av = M(fond('#FFFFFF'), { transparent: false }), k = new T.Group(); for (let j = 0; j < 9; j++) { const q = new T.Mesh(geo, j < 8 ? tr : av); q.position.z = j * .04; k.add(q); } const f = new T.Mesh(geo, M(nu, { alphaTest: .02 })); f.position.z = .34; k.add(f); g.add(k); n.classList.add('relief');
-    return t => { k.rotation.set(Math.sin(t * .9 + i * 1.4) * .1, Math.sin(t * .75 + i * 1.1) * .38, Math.sin(t * .6 + i * 2) * .05); k.position.y = Math.sin(t * 1.2 + i * 1.2) * .12; };
+    const M = (t, o) => { const m = new T.MeshBasicMaterial({ map: t.t, transparent: true, alphaTest: .35, side: T.DoubleSide, ...o }); m.userData.jetable = 1; return m; }, tr = M(fond('#C9BFF2'), { transparent: false }), av = M(fond('#FFFFFF'), { transparent: false }), k = new T.Group(); for (let j = 0; j < 9; j++) { const q = new T.Mesh(geo, j < 8 ? tr : av); q.position.z = j * .04; k.add(q); } const f = new T.Mesh(geo, M(nu, { alphaTest: .02 })); f.position.z = .34; k.add(f); g.add(k);
+    k.rotation.set(-.04, i % 2 ? -.12 : .12, 0); // ils ne bougent plus : on les lit mieux, et ils restent là quand la réponse tombe
   }
   /* l'échelle, et la mascotte de l'équipe qui la monte */
   function echelle(g, b) {
