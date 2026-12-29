@@ -11,7 +11,9 @@ const lire = b => {
   for (const p of t.pieces) { const [v, nn, a, ...g] = p.d, i = g.pop(); p.pos = new Int16Array(b, o + v, p.nv * 3); p.nor = new Int8Array(b, o + nn, p.nv * 3); p.ao = new Uint8Array(b, o + a, p.nv); p.co = g.map(x => new Uint8Array(b, o + x, p.nv)); p.idx = new Uint16Array(b, o + i, p.nt * 3); p.ech = 1e-4 * (t.ech || 1); }
   return t;
 };
-export const charger = k => fichiers[k] ||= fetch(new URL(`../modeles/${k}.bin?${TIRAGE}`, import.meta.url)).then(r => { if (!r.ok) throw Error(k); return r.arrayBuffer(); }).then(b => lus[k] = lire(b)).catch(e => { delete fichiers[k]; console.warn(k, e.message); throw e; });
+/* Bras nus sous un menton rond : un peu plus bas et plus écartés, sinon ils ont l'air de sortir du visage. */
+const EPAULES = { sirene: { b: [.31, .65, .02], br: .5 }, clochette: { b: [.31, .65, .02], br: .5 } };
+export const charger = k => fichiers[k] ||= fetch(new URL(`../modeles/${k}.bin?${TIRAGE}`, import.meta.url)).then(r => { if (!r.ok) throw Error(k); return r.arrayBuffer(); }).then(b => lus[k] = Object.assign(lire(b), EPAULES[k])).catch(e => { delete fichiers[k]; console.warn(k, e.message); throw e; });
 
 export const lire3d = k => lus[k];
 
@@ -57,15 +59,18 @@ function regard(c, bille, neon) {
   })();
 }
 const ECL = () => mats.eclat ||= new T.MeshBasicMaterial({ color: '#fff' });
+const sombre = c => { const { r, g, b } = new T.Color(c); return r * .3 + g * .59 + b * .11 < .045; };
 function geoOeil() {
   if (OEIL) return; OEIL = new T.SphereGeometry(1, 28, 20); const p = OEIL.attributes.position, u = OEIL.attributes.uv; for (let i = 0; i < p.count; i++) u.setXY(i, p.getX(i) * .5 + .5, p.getY(i) * .5 + .5);
   PAUP = new T.SphereGeometry(1, 28, 12, 0, 6.2832, 0, Math.PI / 2); const e = (x, y, r) => { const g = new T.SphereGeometry(1, 14, 10); g.scale(r, r, .05); const z = Math.sqrt(Math.max(0, 1 - x * x - y * y)), q = new T.Quaternion().setFromUnitVectors(new T.Vector3(0, 0, 1), new T.Vector3(x, y, z)); g.applyQuaternion(q); g.translate(x * 1.01, y * 1.01, z * 1.01); return g; }; ECLAT = T.mergeGeometries([e(-.23, .3, .21), e(.26, -.24, .1), e(-.04, .47, .055)]);
-  CIL = new T.TubeGeometry(new T.CatmullRomCurve3(Array.from({ length: 13 }, (_, i) => { const a = (i / 6 - 1) * 1.15; return new T.Vector3(Math.sin(a) * 1.04, -.02 - .05 * Math.cos(a), Math.cos(a) * 1.04); })), 20, .06, 6);
+  CIL = new T.TubeGeometry(new T.CatmullRomCurve3(Array.from({ length: 13 }, (_, i) => { const a = (i / 6 - 1) * 1.15; return new T.Vector3(Math.sin(a) * 1.04, .03 - .2 * Math.cos(a), Math.cos(a) * 1.04); })), 20, .078, 6);
 }
 
 // ---------- le squelette
 /* Un seul squelette par personnage : pied, torse, tête, bras (épaule et coude), oreilles, queue, cape, ailes, antennes… Chaque point de la sculpture suit un ou deux os, selon sa hauteur et le nom de sa pièce. Tout ce qui a la même matière est dessiné d'un coup. */
 const TETE = /^(cheveux|barbe|moustache|bouc|rabats|visieres|casquette|visage|nez|pipe|crocs)$/, BUSTE = /^(cape|doublure|col|pelerine|manteau|torse|robe|costume|habit|chemise|gilet|revers|veste|epaules|fourreau|garde|poignee|disques|corsage|buste|tenue|marteau|manche|anneau|bretelles|combi|perles|collier|pompons)$/, pente = (x, a, b) => { const u = serre((x - a) / (b - a || 1)); return u * u * (3 - 2 * u); };
+/* Ceux dont la tête et le ventre ne font qu'un : la tête seule tourne peu, tout le corps accompagne, sinon les couches se traversent. */
+const RAIDE = { avocat: .1, panda: .35, requin: .3, ananas: .3, fromage: .15, grenouille: .5 };
 const plans = new Map(), O3 = new T.Vector3();
 /** Prépare les os et les volumes d'une sculpture, une fois pour toutes. sans : les éléments remplacés par un accessoire (l, c, d). */
 function plan(k, S, ton, pal, sans) {
@@ -100,7 +105,7 @@ function plan(k, S, ton, pal, sans) {
   const vol = Object.entries(tas).map(([c, l]) => { let n = 0; l.forEach(e => { n += e.p.nv; }); const SI = new Uint8Array(n * 4), SW = new Float32Array(n * 4), w = new Array(6), r = new T.Vector3(); let v = 0, e = 0, reste = 0; const g = assembler(l.map(e => e.p), pal, (q, m, p) => { while (!reste) { reste = l[e].p.nv; e++; } reste--; const o = l[e - 1]; if (o.s < 0) { q.x *= -1; m.x *= -1; } r.copy(q); if (o.x) { q.x += o.x[0]; q.y += o.x[1]; q.z += o.x[2]; } w.fill(0); o.w(q, p, w, r); for (let i = 0; i < 3; i++) { SI[v * 4 + i] = w[i * 2]; SW[v * 4 + i] = w[i * 2 + 1]; } v++; });
     let k0 = 0; const I = g.index.array; for (const o of l) { if (o.s < 0) for (let i = 0; i < o.p.nt * 3; i += 3) { const a = I[k0 + i]; I[k0 + i] = I[k0 + i + 1]; I[k0 + i + 1] = a; } k0 += o.p.nt * 3; }
     g.setAttribute('skinIndex', new T.BufferAttribute(SI, 4)); g.setAttribute('skinWeight', new T.BufferAttribute(SW, 4)); return { h: c[0] === 'h', m: c.split('|')[1], g }; });
-  const x = { os, vol, TO, TE, ep, coudes, or: [...or], cap, mob, yc, souple: serre(.3 / large, .3, 1) }; plans.set(cle, x); return x;
+  const x = { os, vol, TO, TE, ep, coudes, or: [...or], cap, mob, yc, souple: RAIDE[k] || serre(.3 / large, .3, 1) }; plans.set(cle, x); return x;
 }
 /** Un ressort : ce qui suit arrive un peu après, dépasse un peu, puis se pose. */
 const ressort = (k, c) => ({ x: 0, v: 0, k, c }), tirer = (r, but, dt) => { r.v += ((but - r.x) * r.k - r.v * r.c) * dt; r.x += r.v * dt; return r.x; };
@@ -137,7 +142,7 @@ export function creerMascotte(k, deco = {}) {
     for (const n in hu) { const h = new T.Group(), piv = hu[n].find(p => p.p)?.p; tete.add(h); if (piv) { h.position.set(...piv); const w = new T.Group(); w.position.set(-piv[0], -piv[1], -piv[2]); h.add(w); monter(id + n, hu[n], pal, w).forEach(o => { o.castShadow = false; }); if (n === 'parle') voix = h; } else monter(id + n, hu[n], pal, h).forEach(o => { o.castShadow = false; }); parts[n] = h; }
     const [rx, ry, rz] = S.of; for (const [x, y, z, nx, ny, nz, r] of S.y) for (const s of x ? [1, -1] : [1]) {
       const o = new T.Group(), n = new T.Vector3(s * nx, ny, nz); o.position.set(s * x, y, z).addScaledVector(n, r * rz * .12); o.quaternion.setFromUnitVectors(new T.Vector3(0, 0, 1), n); o.scale.set(rx * r, ry * r, rz * r);
-      const b = new T.Mesh(OEIL, regard(S.iris, S.bille || 0, S.neon || 0)), e = new T.Mesh(ECLAT, ECL()), p = new T.Mesh(PAUP, vinyle(pal[S.pau[0]] || S.pau[0], .5)), c = new T.Mesh(CIL, vinyle(S.neon ? '#8DF2FF' : NOIR, .3)); p.scale.setScalar(1.07); p.castShadow = p.receiveShadow = true; b.receiveShadow = true; e.visible = !S.neon; p.visible = !S.neon; p.add(c); c.visible = false; o.add(b, e, p); tete.add(o); yeux.push({ o, b, p, c, e, s: x ? s : 0, y: ry * r });
+      const b = new T.Mesh(OEIL, regard(S.iris, S.bille || 0, S.neon || 0)), e = new T.Mesh(ECLAT, ECL()), p = new T.Mesh(PAUP, vinyle(pal[S.pau[0]] || S.pau[0], .5)), c = new T.Mesh(CIL, vinyle(S.neon ? '#8DF2FF' : sombre(pal[S.pau[0]] || S.pau[0]) ? '#D9D3F5' : NOIR, .3)); p.scale.setScalar(1.07); p.castShadow = p.receiveShadow = true; b.receiveShadow = true; e.visible = !S.neon; p.visible = !S.neon; p.add(c); c.visible = false; const f = new T.Mesh(OEIL, p.material); f.scale.setScalar(1.045); f.receiveShadow = true; f.visible = false; o.add(b, e, p, f); tete.add(o); yeux.push({ o, b, p, c, e, f, s: x ? s : 0, y: ry * r, z: rz * r });
     }
     larme = new T.Mesh(OEIL, vinyle('#7FD6FF', .08)); poseeEn(larme, S.lr); larme.position.z += .02; ly = S.lr[1]; tete.add(larme);
     cour = coiffer(S, 'roi'); cour.visible = false; tete.add(cour);
@@ -148,7 +153,7 @@ export function creerMascotte(k, deco = {}) {
   const M3 = { g, corps, get la() { return !!S; }, pret(f) { S ? f() : suite.push(f); },
     humeur(h) {
       if (h === hum) return; hum = h; depuis = 0; rien = null; attente = 1.5 + al() * 4; if (!S) return; for (const n in parts) parts[n].visible = VUS[h].includes(n); larme.visible = h === 'triste';
-      const arcs = h === 'joie' && parts.rieur; yeux.forEach(y => { y.o.visible = !arcs; y.c.visible = h === 'dodo'; });
+      const arcs = h === 'joie' && parts.rieur; yeux.forEach(y => { y.o.visible = !arcs; });
     },
     jeter() { vif = false; g.traverse(o => { if (o.geometry?.userData.jetable) o.geometry.dispose(); if (o.isSkinnedMesh) o.skeleton.dispose(); }); }, couronner(oui) { roi = oui; if (!S) return; cour.visible = oui; if (chap) chap.visible = !oui; dorigine.forEach(o => { o.visible = !oui && !chap; }); }, yeux: () => yeux.map(() => 1 - cligne), sauter() { saut = 1; },
     /** o : { regard : tourner la tête vers quelqu'un, danse : ce qu'on entend (0 à 1), stress : le temps presse, geste : la pose d'une emote (js/emotes.js), photo : tenir la pose, sans hasard } */
@@ -161,7 +166,7 @@ export function creerMascotte(k, deco = {}) {
         if (!q && !(ner > .3) && !(Math.abs(reg) > .1) && dan < .3) { if (rien) { rien.t += dt / rien.g[0]; if (rien.t >= 1) { rien = null; attente = 2.5 + al() * 5; } else rien.g[1](rien.t, p, rien.c); } else if ((attente -= dt) < 0) { let i; do i = Math.floor(al() * RIENS.length); while (i === dernier); dernier = i; rien = { g: RIENS[i], t: 0, c: al() < .5 ? -1 : 1 }; } } else rien = null;
         if (ner > .01) { const w = S1(u * 1.9); p.ty += ner * .4 * Math.sign(w) * Math.min(1, Math.abs(w) * 3); p.b[0] += ner * .35; p.b[1] += ner * .35; p.e[0] += ner * (1.5 + .1 * S1(u * 21)); p.e[1] += ner * (1.5 - .1 * S1(u * 21)); p.cz += ner * .02 * S1(u * 17); p.s -= ner * .035; p.tx += ner * .06; }
       } else if (hum === 'parle') { const a = S1(u * 6.1) * S1(u * 1.7); p.tx += -.04 + .1 * a; p.ty += .2 * S1(u * 1.15); p.tz += .11 * S1(u * 1.9); p.cy += .1 * S1(u * 1.15 - .5); p.cx += .05 + .04 * a; p.b[1] = .42 + .22 * S1(u * 2.9); p.e[1] = 1.05 + .55 * S1(u * 5.1); p.b[0] = .16 + .16 * S1(u * 2.1 + 1); p.e[0] = .8 + .45 * S1(u * 4.3 + 2); }
-      else if (hum === 'triste') { const r = (u % 2.9) / 2.9, sn = r < .16 ? S1(r / .16 * PI * 2) : 0; p.tx += .34 - .08 * sn; p.ty += .1 * S1(u * .7); p.tz += .08 * S1(u * .5); p.cx += .13; p.s += -.035 + .03 * Math.abs(sn); p.e = [.12, .12]; if (depuis > 3 && u % 9 < 1.6) p.ty += .2 * S1(u * 9); }
+      else if (hum === 'triste') { const r = (u % 2.9) / 2.9, sn = r < .16 ? S1(r / .16 * PI * 2) : 0; p.tx += .25 - .08 * sn; p.ty += .1 * S1(u * .7); p.tz += .08 * S1(u * .5); p.cx += .13; p.s += -.035 + .03 * Math.abs(sn); p.e = [.12, .12]; if (depuis > 3 && u % 9 < 1.6) p.ty += .2 * S1(u * 9); }
       else if (hum === 'dodo') { const r = (u % 6) / 6, chute = r < .9 ? dou(r * 1.25) : 1 - dou((r - .9) * 10); p.tx += .1 + .36 * chute; p.tz += .16 + .05 * so; p.cx += .06 * chute; p.cz += .02; p.e = [.25, .25]; }
       else if (hum === 'joie') { // élan, saut, réception ; un tour sur soi de temps en temps
         const f = depuis * 1.22, n = Math.floor(f), r = f - n, air = serre((r - .2) / .5), h = q ? 0 : 1, bas = r < .2 ? cloche(r / .2 * .5) : r > .7 ? cloche((r - .7) / .3) * .75 : 0; p.y += h * 4 * air * (1 - air) * .33; p.s += h * (-.15 * bas + .09 * cloche(air)); p.cx += h * .12 * bas; p.tx += h * (.12 * bas - .2 * cloche(air)); p.tz += .14 * S1(f * PI); p.cz += h * .08 * S1(f * PI); p.b = [.72 + .3 * cloche(air) - .25 * bas, .72 + .3 * cloche(air) - .25 * bas]; const po = n % 3 === 1; p.e = [po ? .9 * bas + .2 : .2, po ? .9 * bas + .2 : .2]; p.ez = [.5 * S1(f * 6.28), .5 * S1(f * 6.28 + 1)]; if (n % 5 === 3 && h) p.tour = 2 * PI * dou(air); }
@@ -170,7 +175,7 @@ export function creerMascotte(k, deco = {}) {
       // la tête part la première, le corps suit
       p.ty += reg * .8; p.cy += reg * .42; if (hum === 'triste') { p.ty *= .5; p.cy = 0; }
       if (q) { const f = q.force; geste.position.set(q.x, q.y + (q.c ? S.b[1] : 0), q.z); assise.position.y = q.c ? -S.b[1] : 0; geste.rotation.set(q.rx, q.ry, q.rz); geste.scale.set(2 - q.sy, q.sy, 2 - q.sy); p.b[0] += (q.bg - p.b[0]) * f; p.b[1] += (q.bd - p.b[1]) * f; p.e[0] += (q.cg - p.e[0]) * f; p.e[1] += (q.cd - p.e[1]) * f; p.ez[0] += (q.zg - p.ez[0]) * f; p.ez[1] += (q.zd - p.ez[1]) * f; p.cz += q.cz; p.tx += q.tx; p.ty += q.ty; p.tz += q.tz; p.cx += q.cx; } else if (geste.scale.y !== 1 || geste.position.y || geste.rotation.y || geste.rotation.z || geste.rotation.x || geste.position.x) { geste.position.set(0, 0, 0); assise.position.y = 0; geste.rotation.set(0, 0, 0); geste.scale.set(1, 1, 1); }
-      const m = X.souple, y = Math.max(-.02, tirer(R.y, p.y, dt)), s = tirer(R.s, p.s, dt), E = S.lv - S.br; corps.position.y = y; corps.scale.set(1 - s * .6, 1 + s, 1 - s * .6); corps.rotation.y = p.tour;
+      const m = X.souple, y = Math.max(-.02, tirer(R.y, p.y, dt)), s = tirer(R.s, p.s, dt), E = S.lv - S.br; corps.position.y = y; corps.scale.set(1 - s * .6, 1 + s, 1 - s * .6); corps.rotation.y = p.tour + (1 - m) * R.ty.x * .55; corps.rotation.z = -(1 - m) * R.tz.x * .3;
       TO.rotation.set(tirer(R.cx, p.cx, dt), tirer(R.cy, p.cy, dt), tirer(R.cz, p.cz, dt)); TE.rotation.set(tirer(R.tx, p.tx, dt) * m, serre(tirer(R.ty, p.ty, dt), -.85, .85) * m, tirer(R.tz, p.tz, dt) * m);
       for (const i of [0, 1]) { const b = os[X.ep[i]], c = os[X.coudes[i]], c2 = i ? 1 : -1, r = tirer(R['b' + i], p.b[i], dt), e = tirer(R['e' + i], p.e[i], dt); b.rotation.set(-.1 - .1 * serre(r) , 0, c2 * Math.min(S.lv + .3, S.br + r * E)); c.rotation.set(-e * .92, 0, c2 * (tirer(R['z' + i], p.ez[i], dt) + e * .22)); }
       // ce qui est souple traîne derrière : oreilles, queue, cape
@@ -182,9 +187,9 @@ export function creerMascotte(k, deco = {}) {
       // le regard : de petits coups d'œil, et les yeux arrivent avant la tête
       if ((suivant -= dt) < 0) { suivant = .7 + al() * 2.4; viser = hum === 'calme' && al() < .65 ? [(al() - .5) * .5, (al() - .5) * .2] : [0, 0]; } if ((prochain -= dt) < 0) prochain = al() < .18 ? .24 : 1.8 + al() * 3.4;
       const ferme = hum === 'dodo' || P.dort ? 1 : prochain < .13 ? 1 : hum === 'triste' ? .2 : hum === 'parle' || ner > .5 ? 0 : S.pau[1]; cligne += (ferme - cligne) * Math.min(1, dt * 34); const lx = serre(viser[0] + P.rx + (P.ty - R.ty.x) * .7 + reg * .3, -.36, .36), lz = hum === 'triste' ? .2 : viser[1] + serre((P.tx - R.tx.x) * .5, -.15, .15);
-      yeux.forEach(y => { y.p.rotation.set(-.98 + cligne * 1.75, 0, hum === 'triste' ? y.s * -.32 : 0); if (!S.neon) { y.b.rotation.y += (lx - y.b.rotation.y) * Math.min(1, dt * 18); y.b.rotation.x += (lz - y.b.rotation.x) * Math.min(1, dt * 18); } else y.o.scale.y = y.y * Math.max(.08, 1 - cligne * .92); });
+      const clos = cligne > .86, plat = serre(cligne - .35) * .85; yeux.forEach(y => { y.p.rotation.set(-.98 + cligne * 1.36, 0, hum === 'triste' ? y.s * -.32 : 0); if (!S.neon) { y.b.visible = y.e.visible = !clos; y.c.visible = y.f.visible = clos; y.o.scale.z = y.z * (1 - plat); /* fermé : la paupière s'aplatit, sinon on dirait une bille */ y.b.rotation.y += (lx - y.b.rotation.y) * Math.min(1, dt * 18); y.b.rotation.x += (lz - y.b.rotation.x) * Math.min(1, dt * 18); } else y.o.scale.y = y.y * Math.max(.08, 1 - cligne * .92); });
       const cri = .55 + .45 * S1(u * 13) * S1(u * 5.3); if (voix && hum === 'parle') { voix.scale.y = .45 + .7 * cri; voix.scale.x = 1.06 - .12 * cri; } for (const [n, a] of X.mob) if (n === 'mache') { const r = os[a].rotation; r.x += ((hum === 'parle' ? .12 + .5 * cri : OUV[hum] * (S.ouv || .55)) - r.x) * Math.min(1, dt * 20); }
-      if (larme.visible) { const q = (u * .6) % 1; larme.position.y = ly - q * .28; larme.position.z = S.lr[2] + .02 + q * .03; const e = .036 * (1 - q * .7); larme.scale.set(e, e * 1.35, e); } if (cour.visible) cour.children[0].rotation.y = u * .6;
+      if (larme.visible) { const q = (u * .6) % 1; larme.position.y = ly - q * .17; larme.position.z = S.lr[2] + .02 + q * .03; const e = .036 * (1 - q * .7); larme.scale.set(e, e * 1.35, e); } if (cour.visible) cour.children[0].rotation.y = u * .6;
     } };
   if (noms.every(n => lus[n])) construire(); else { const u = Promise.allSettled(noms.map(charger)); u.then(() => { if (vif && lus[k] && lus.roi) construire(); }); }
   M3.humeur('calme'); return M3;
