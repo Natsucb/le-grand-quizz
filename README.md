@@ -46,6 +46,17 @@ Les équipes choisissent elles-mêmes leurs thèmes. « Pause » est sur chaque 
 
 **Quelqu'un est parti ?** Le code reste affiché en haut de la télé et sur chaque téléphone (bouton QR code). Sur le même téléphone, l'accueil propose « Revenir dans la partie ». Avec un autre téléphone, on scanne le code et on reprend la place de l'équipe, avec ses points. Si plus personne n'est là, la partie se met en pause.
 
+## L'Île aux Couronnes, le jeu de plateau
+
+Deux façons de jouer, à choisir avant de lancer la partie, avec ou sans maître du jeu : le plateau télé (les épreuves s'enchaînent) ou **L'Île aux Couronnes**, un jeu de plateau en 5, 8 ou 12 tours.
+
+- À son tour, chaque équipe lance le dé depuis son téléphone et avance sur l'île. Au carrefour, elle choisit entre le bord de mer et le raccourci du volcan.
+- Les cases : pièces, pièges, surprises, questions, duels et boutique (deux dés, dé pipé, bouclier, aimant, échange, fusée).
+- Quand tout le monde a joué, l'équipe en bas du classement choisit une épreuve parmi trois, tirées du programme de la soirée. Son classement rapporte des pièces à tout le monde.
+- 20 pièces achètent la couronne, qui change alors de place. Les derniers tours comptent double, et deux primes tombent à la fin. Le plus de couronnes gagne ; en cas d'égalité, on compte les pièces.
+
+Les règles sont dans `js/ile.js`, la carte dessinée, le bandeau de la télé et les boutons dans `js/ile-vues.js`, l'île en 3D dans `js/studio-ile.js`. Le chemin, les cases et le relief viennent de `tools/blender/ile_carte.py`, qui écrit `js/ile-carte.js` ; les objets, de `tools/blender/ile.py`. Une télé sans 3D montre la carte dessinée.
+
 ## Le mode apéro
 
 Dans les réglages, avec ou sans maître du jeu (`js/apero.js`). L'équipe qui gagne une épreuve distribue des gorgées depuis son téléphone, la dernière en boit. Trois niveaux, shots en option, un petit évènement toutes les trois épreuves, une pause eau toutes les demi-heures et jamais plus de cinq gorgées par équipe à la fois. L'ardoise de la soirée s'affiche à la fin.
@@ -176,6 +187,8 @@ Le plateau, les décors et les objets des épreuves sont modelés dans [Blender]
 python3 tools/blender/plateau.py          # pupitres, socles, colonnes, cadre de l'écran, projecteurs
 python3 tools/blender/decors.py           # enceintes, clap, rideaux, globe, grande roue…
 python3 tools/blender/epreuves.py         # l'objet de chaque épreuve : volume pour la télé et image pour les téléphones
+python3 tools/blender/ile_carte.py        # L'Île aux Couronnes : le chemin, les cases, le décor (js/ile-carte.js)
+python3 tools/blender/ile.py              # l'île et ses objets
 python3 tools/blender/buzzer.py           # le gros buzzer des téléphones
 ```
 

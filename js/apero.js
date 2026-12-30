@@ -40,16 +40,20 @@ export function creerApero(c) {
       else if (Date.now() - a.eau > EAU) { a.eau = Date.now(); t.ev = ['Pause eau', 'Un verre d’eau pour tout le monde avant de continuer.']; t.eau = 1; }
       else if (a.no % 3 === 0) {
         let r = EVENEMENTS.map((x, i) => i).filter(i => !a.vus.includes(i) && !(c.voile() && ['tete', 'queue'].includes(EVENEMENTS[i][2]))); if (!r.length) { a.vus = []; r = [0, 1]; } const i = r[Math.floor(Math.random() * r.length)], [n, x, q] = EVENEMENTS[i]; a.vus.push(i); t.ev = [n, x];
-        const s = g.eq.map(e => e.s); if (q === 'tous') g.eq.forEach(e => recu(e.id, 1)); if (q === 'tete') g.eq.filter(e => e.s === Math.max(...s)).forEach(e => recu(e.id, 1)); if (q === 'queue') g.eq.filter(e => e.s === Math.min(...s)).forEach(e => { const y = t.don[e.id] ||= { n: 0, s: 0 }; y.n++; });
+        const val = e => c.valeur ? c.valeur(e) : e.s, s = g.eq.map(val); if (q === 'tous') g.eq.forEach(e => recu(e.id, 1)); if (q === 'tete') g.eq.filter(e => val(e) === Math.max(...s)).forEach(e => recu(e.id, 1)); if (q === 'queue') g.eq.filter(e => val(e) === Math.min(...s)).forEach(e => { const y = t.don[e.id] ||= { n: 0, s: 0 }; y.n++; });
       }
     }
   }
   /** Un duel vient de finir : l'équipe battue boit. */
   function duel() { if (!on()) return; const g = G(); A().t = { don: {}, recu: {}, ev: null }; const p = g.eq.filter(e => [g.defi?.de, g.defi?.a].includes(e.id) && e.s < (e.av ?? e.s)); p.forEach(e => recu(e.id, 2)); if (p.length) A().t.ev = ['Duel perdu', 'Deux gorgées pour l’équipe battue.']; }
   const reste = () => { const t = G().ap?.t; return !on() || !t ? 0 : Object.values(t.don).reduce((n, d) => n + d.n + d.s, 0); };
+  /** On distribue après une épreuve : au classement, ou sur l'île quand les pièces tombent. */
+  const heure = () => G().phase === 'scores' || G().phase === 'ile' && G().ile.et === 'gains';
+  /** Une gorgée au fil du jeu de plateau. Sans quantité, seulement si le niveau choisi le prévoit. */
+  function trinquer(id, n) { if (!on() || !eq(id) || !n && !dose().b) return 0; verse(id, n || 1); c.dire(id, n || 1, 0); return 1; }
   /** Une équipe en désigne une autre. forme : 's' pour un shot. */
   function donner(de, a, forme) {
-    const d = on() && G().phase === 'scores' && G().ap?.t?.don[de]; if (!d || de === a || !eq(a)) return false; const s = forme === 's'; if (!(s ? d.s : d.n)) return false;
+    const d = on() && heure() && G().ap?.t?.don[de]; if (!d || de === a || !eq(a)) return false; const s = forme === 's'; if (!(s ? d.s : d.n)) return false;
     if (!recu(a, s ? 0 : 1, s ? 1 : 0)) return 'plein'; s ? d.s-- : d.n--; c.H.sfx('tchin'); return true;
   }
   /** Une mauvaise réponse au buzzer. */
@@ -58,10 +62,10 @@ export function creerApero(c) {
   function servir(id, n, s = 0) { if (!on() || !eq(id)) return; verse(id, n, s); if (n > 0 || s > 0) { c.dire(id, n, s); c.H.sfx('tchin'); } }
   /** Ce que les écrans affichent. */
   function vue(e, prin) {
-    if (!on() || G().phase === 'salon') return; const a = A(), t = ['scores', 'suspense'].includes(G().phase) ? a.t : null, v = { e: Object.fromEntries(G().eq.map(x => [x.id, a.e[x.id] || [0, 0]])) };
-    if (t && G().phase === 'scores') { v.recu = t.recu; v.don = t.don; v.ev = t.ev; if (t.eau) v.eau = 1; if (e && prin && t.don[e.id]) v.moi = { ...t.don[e.id], plein: G().eq.filter(x => (t.recu[x.id]?.[0] || 0) >= TOUR).map(x => x.id) }; } return v;
+    if (!on() || G().phase === 'salon') return; const a = A(), t = heure() ? a.t : null, v = { e: Object.fromEntries(G().eq.map(x => [x.id, a.e[x.id] || [0, 0]])) };
+    if (t) { v.recu = t.recu; v.don = t.don; v.ev = t.ev; if (t.eau) v.eau = 1; if (e && prin && t.don[e.id]) v.moi = { ...t.don[e.id], plein: G().eq.filter(x => (t.recu[x.id]?.[0] || 0) >= TOUR).map(x => x.id) }; } return v;
   }
-  return { on, tour, duel, reste, donner, rate, servir, vue, neuf() { G().ap = null; }, fermer() { if (G().ap) G().ap.t = null; } };
+  return { on, tour, duel, reste, trinquer, donner, rate, servir, vue, neuf() { G().ap = null; }, fermer() { if (G().ap) G().ap.t = null; } };
 }
 
 /* ---------- Ce qu'on voit ---------- */
@@ -72,12 +76,12 @@ const enCours = v => Object.entries(v.don || {}).filter(([, d]) => d.n + d.s > 0
 export function aperoTv(V) {
   const v = V.ap; if (!v) return ''; const nom = i => V.eq.find(e => e.id === i)?.n || '';
   if (V.phase === 'final') { const l = V.eq.filter(e => v.e[e.id][0] || v.e[e.id][1]).sort((a, b) => v.e[b.id][0] + 3 * v.e[b.id][1] - v.e[a.id][0] - 3 * v.e[a.id][1]); return !l.length ? '' : `<h2>${ico('gorgee')}L’ardoise</h2><ul>${l.map(e => `<li style="${teinte(e.c)}"><b>${h(e.n)}</b><span>${combien(v.e[e.id])}</span></li>`).join('')}</ul><p class="ap-fin">Ce soir, on dort sur place ou on se fait ramener.</p>`; }
-  if (V.phase !== 'scores') return ''; const d = enCours(v);
+  if (V.phase !== 'scores' && V.il?.et !== 'gains') return ''; const d = enCours(v);
   return `<h2>${ico('gorgee')}Santé !</h2>${event(v)}${d.map(([i, x]) => `<p class="ap-don" style="${teinte(V.eq.find(e => e.id === i)?.c)}"><b>${h(nom(i))}</b> ${/^les /i.test(nom(i)) ? 'distribuent' : 'distribue'} ${combien([x.n, x.s])}</p>`).join('')}<ul>${V.eq.filter(e => v.recu?.[e.id]).map(e => `<li style="${teinte(e.c)}"><b>${h(e.n)}</b><span>${combien(v.recu[e.id])}</span></li>`).join('')}</ul>`;
 }
 /** Le téléphone d'une équipe : ce qu'elle boit, ou à qui elle offre. */
 export function aperoTel(V, e) {
-  const v = V.ap; if (!v || !['scores', 'final'].includes(V.phase)) return ''; if (V.phase === 'final') { const x = combien(v.e[e.id]); return x ? `<section class="apero"><p>${ico('gorgee')} Votre ardoise : <b>${x}</b></p><p>Ce soir, on dort sur place ou on se fait ramener.</p></section>` : ''; }
+  const v = V.ap; if (!v || !['scores', 'final'].includes(V.phase) && V.il?.et !== 'gains') return ''; if (V.phase === 'final') { const x = combien(v.e[e.id]); return x ? `<section class="apero"><p>${ico('gorgee')} Votre ardoise : <b>${x}</b></p><p>Ce soir, on dort sur place ou on se fait ramener.</p></section>` : ''; }
   const r = v.recu?.[e.id], m = v.moi, autres = V.eq.filter(x => x.id !== e.id), attend = enCours(v).filter(([i]) => i !== e.id);
   return `<section class="apero">${m && m.n + m.s ? `<h2>${m.s && !m.n ? 'Un shot à offrir' : `${combien([m.n, 0])} à distribuer`}</h2><div class="ap-qui">${autres.map(x => `<button data-offre="${x.id}" ${m.n ? '' : 'data-shot'} style="${teinte(x.c)}" ${m.n && m.plein.includes(x.id) ? 'disabled' : ''}>${ico(m.n ? 'gorgee' : 'shot')}<b>${h(x.n)}</b><small>${v.recu?.[x.id] ? combien(v.recu[x.id]) : 'rien pour l’instant'}</small></button>`).join('')}</div>` : ''}
     ${r ? `<p class="ap-boit">${ico(r[1] ? 'shot' : 'gorgee')}<span>Pour vous : <b>${combien(r)}</b></span></p>` : m && m.n + m.s ? '' : attend.length ? `<p class="ap-boit">${ico('gorgee')}<span>${h(liste(attend.map(([i]) => V.eq.find(x => x.id === i)?.n)))} ${attend.length > 1 || /^les /i.test(V.eq.find(x => x.id === attend[0][0])?.n) ? 'distribuent' : 'distribue'}…</span></p>` : `<p class="ap-boit">${ico('ok')}<span>Rien à boire cette fois</span></p>`}${event(v)}</section>`;

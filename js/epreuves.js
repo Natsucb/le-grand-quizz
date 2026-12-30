@@ -114,7 +114,7 @@ const SANS = 5; // après cinq manches de suite sans gagnant, le duel s'arrête
 export const GAIN_DUEL = 4, VOL = 3, REPOS_DEFI = 30 * 60000; // le défi lancé par une équipe entre deux épreuves : ce qu'elle peut voler, et le temps d'attente avant le suivant
 /** Les jeux qu'une équipe peut choisir pour son défi. */
 export const jeuxDefi = tele => TIRAGE.filter(k => tele || !EPREUVES[k].ecran).map(k => [k, EPREUVES[k].nom, COURT[k]]);
-const les = n => /^les /i.test(n), petit = n => n.replace(/^(Les?|La) /, x => x.toLowerCase());
+const unite = R => R.defi.u || 'point', les = n => /^les /i.test(n), petit = n => n.replace(/^(Les?|La) /, x => x.toLowerCase());
 const face = {
   /** Qui affronte qui : à chaque tour, toutes les équipes passent le même nombre de fois (deux fois si elles sont en nombre impair). */
   affiches(ids, n) {
@@ -139,8 +139,8 @@ const face = {
     if (R.etape === 'duo') s.dit = !t ? 'Chaque équipe envoie son champion' : moi ? 'Choisissez votre champion' : `${a} contre ${b}`;
     if (R.etape === 'duo' && R.defi) s.dit = t === R.defi.de ? `Vous défiez ${petit(b)} !` : t === R.defi.a ? `${a} vous ${les(a) ? 'défient' : 'défie'} !` : `${a} ${les(a) ? 'défient' : 'défie'} ${petit(b)} !`;
     if (R.etape === 'roue' && t) s.dit = moi ? 'Champion, prenez le téléphone !' : `${a} contre ${b}`;
-    if (R.etape === 'fin') { s.res = R.res; if (!R.res.length) s.dit = !R.defi ? 'Aucune manche gagnée, pas de point' : !R.face.qui ? 'Personne n’a trouvé, aucun point ne bouge' : R.face.qui === R.defi.a ? `Défi raté ! ${b} ${les(b) ? 'gardent leurs' : 'garde ses'} points` : `Défi réussi, mais ${petit(b)} n’${les(b) ? 'avaient' : 'avait'} aucun point à voler`; }
-    if (t) s.in = { k: 'attente', t: R.etape === 'duo' && moi ? `${t === R.defi?.a && R.defi.p ? `C’est ${R.defi.p} qui joue pour vous.` : 'Une seule personne joue pour l’équipe.'} Les autres ne soufflent pas.${R.defi ? ` ${t === R.defi.a ? 'Répondez avant eux pour garder vos points' : `Répondez avant eux pour voler ${VOL} points`} !` : ''}` : '' };
+    if (R.etape === 'fin') { s.res = R.res; if (!R.res.length) s.dit = !R.defi ? 'Aucune manche gagnée, pas de point' : !R.face.qui ? 'Personne n’a trouvé, rien ne bouge' : R.face.qui === R.defi.a ? `Défi raté ! ${b} ${les(b) ? 'gardent leurs' : 'garde ses'} ${unite(R)}s` : `Défi réussi, mais ${petit(b)} n’${les(b) ? 'avaient' : 'avait'} rien à voler`; }
+    if (t) s.in = { k: 'attente', t: R.etape === 'duo' && moi ? `${t === R.defi?.a && R.defi.p ? `C’est ${R.defi.p} qui joue pour vous.` : 'Une seule personne joue pour l’équipe.'} Les autres ne soufflent pas.${R.defi ? ` ${t === R.defi.a ? 'Répondez avant eux pour garder vos ' + unite(R) + 's' : `Répondez avant eux pour voler ${pl(R.defi.mise || VOL, unite(R))}`} !` : ''}` : '' };
     return s;
   },
   mj(R) {
@@ -148,7 +148,7 @@ const face = {
     if (R.etape === 'duo' && R.defi) o.btns = [B('renoncer', 'Annuler ce duel', '', 'undo'), B('tirer', 'Lancer la question', 'go', 'play')];
     else if (R.etape === 'duo') o.btns = [B('tirer', 'Tirer l’épreuve au sort', 'go', 'des')];
     if (R.etape === 'roue') o.btns = [B('retirer', 'Une autre épreuve', '', 'des'), B('lancer', 'Première manche', 'go', 'play')];
-    if (R.etape === 'fin') o.btns = [R.paires[R.face.n + 1] ? B('suivant', 'Duel suivant', 'go', 'next') : R.defi ? B('suivant', 'Retour au classement', 'go', 'next') : B('suivant', 'Fin de l’épreuve', 'go', 'trophy')];
+    if (R.etape === 'fin') o.btns = [R.paires[R.face.n + 1] ? B('suivant', 'Duel suivant', 'go', 'next') : R.defi ? B('suivant', R.defi.u ? 'Retour sur l’île' : 'Retour au classement', 'go', 'next') : B('suivant', 'Fin de l’épreuve', 'go', 'trophy')];
     return o;
   },
   /** L'épreuve et ses trois questions : on ne montre à la roulette que ce qui peut vraiment se jouer. */
@@ -166,7 +166,7 @@ const face = {
       if (R.items[R.i + 1]) { R.i++; return buzzer.prep(R, H); }
     }
     const [a, b] = R.duel, d = (F.mg[a] || 0) - (F.mg[b] || 0) || (F.der === a ? 1 : F.der === b ? -1 : 0); face.vide(R, 'fin'); F.qui = d ? d > 0 ? a : b : null;
-    if (R.defi) { const x = Math.min(VOL, Math.max(0, H.team(b)?.s || 0)); if (F.qui === a && x) { H.gagne(a, x, `Vole ${pl(x, 'point')}`); H.gagne(b, -x, 'Se fait voler'); } H.sfx(F.qui === a ? 'tadam' : F.qui ? 'bravo' : 'revele'); return; }
+    if (R.defi) { const x = Math.min(R.defi.mise || VOL, Math.max(0, H.team(b)?.s || 0)); if (F.qui === a && x) { H.gagne(a, x, `Vole ${pl(x, unite(R))}`); H.gagne(b, -x, 'Se fait voler'); } H.sfx(F.qui === a ? 'tadam' : F.qui ? 'bravo' : 'revele'); return; }
     if (d) H.gagne(F.qui, GAIN_DUEL, 'Remporte le duel'); H.sfx(d ? 'tadam' : 'revele');
   },
   act(R, H, a, v) {

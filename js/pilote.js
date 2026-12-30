@@ -131,6 +131,7 @@ export function creerPilote(c) {
   function plan(G) {
     const R = G.R;
     if (G.phase === 'intro') return [Math.min(30, 6 + lu(REGLES[G.prog[G.ri].k].join(''))), false, () => gestes.demarrer(), 1];
+    if (G.phase === 'ile') { const n = () => c.ile.passer(), et = G.ile.et; return et === 'arrivee' ? [12, false, n, 1] : et === 'gains' ? c.apero.reste() ? [26, false, n] : [8.5, false, n, 1] : null; } // le reste avance tout seul
     if (G.phase === 'scores' && c.apero.reste()) return [26, false, c.suite]; // le temps de distribuer les gorgées
     if (G.phase === 'scores') return [G.defis !== false && G.eq.length > 1 && G.prog[G.ri + 1] ? 15 : 10, false, c.suite, 1]; // le temps de penser à lancer un duel
     if (G.phase === 'suspense') { if (G.roule) return null; const d = c.devoiles(); return !d.fini ? [d.l.length ? 5 : 4, false, gestes.devoiler] : d.egal ? [7, false, gestes.departager] : [5, false, gestes.couronner]; }
@@ -175,10 +176,11 @@ export function creerPilote(c) {
   /** Ce que la télé lit dans cette situation : { l : les phrases, ch : où commencent les propositions, attente, vite, tient : le chrono attend la fin }. Elle ne lit que ce que la télé montre. */
   function aDire(G) {
     const R = G.R, tout = reglageVoix() === 'tout', pts = n => pl(n, 'point');
-    if (G.phase === 'intro') { const k = G.prog[G.ri].k; return { l: [`${G.ri && G.ri === G.prog.length - 1 ? 'Dernière épreuve' : `Épreuve ${G.ri + 1}`} : ${point(EPREUVES[k].nom)}`, ...REGLES[k]], attente: 3400, tient: 4 }; }
+    if (G.phase === 'intro') { const k = G.prog[G.ri].k; return { l: [`${G.ile ? '' : G.ri && G.ri === G.prog.length - 1 ? 'Dernière épreuve : ' : `Épreuve ${G.ri + 1} : `}${point(EPREUVES[k].nom)}`, ...REGLES[k]], attente: 3400, tient: 4 }; }
+    if (G.phase === 'ile') { const d = c.ile.aDire(); return d && (tout || ['arrivee', 'tour', 'bonus'].includes(G.ile.et)) ? { attente: 500, ...d } : null; }
     if (G.phase === 'scores') { const s = G.prog[G.ri + 1], e = c.tete(), l = c.voile() ? ['Les scores sont cachés jusqu’à la fin.'] : e.length && e[0].s > 0 ? [`${verbe(liste(e.map(x => x.n)), e.length > 1 ? 'sont' : 'est', 'sont')} en tête, avec ${pts(e[0].s)}.`] : []; const x = G.ap?.t?.ev && c.apero.on() ? [`${point(G.ap.t.ev[0])} ${G.ap.t.ev[1]}`] : []; l.push(...x); return { l: s ? [...l, `${G.ri + 2 === G.prog.length ? 'Dernière' : 'Prochaine'} épreuve : ${point(EPREUVES[s.k].nom)}`] : l, attente: 2800 }; }
     if (G.phase === 'suspense') { if (G.roule) return null; const d = c.devoiles(), r = d.l.length && Math.min(...d.l.map(e => e.rang)), e = d.l.filter(x => x.rang === r); return d.egal ? { l: ['Égalité en tête ! Une dernière question pour les départager.'], attente: 2000, tient: 2 } : e.length ? { l: [`${r}e place : ${liste(e.map(x => x.n))}, avec ${pts(e[0].s)}.`], attente: 900, tient: 1.5 } : null; }
-    if (G.phase === 'final') { const e = c.tete(); return { l: [`${e.length > 1 ? `Égalité entre ${liste(e.map(x => x.n))}` : `Victoire ${deEq(e[0]?.n || '')}`}, avec ${pts(e[0]?.s || 0)} ! Bravo à tous.`], attente: 4300 }; }
+    if (G.phase === 'final') { const e = c.tete(); return { l: [`${e.length > 1 ? `Égalité entre ${liste(e.map(x => x.n))}` : `Victoire ${deEq(e[0]?.n || '')}`}, avec ${G.ile ? `${pl(e[0]?.co || 0, 'couronne')} et ${pl(e[0]?.po || 0, 'pièce')}` : pts(e[0]?.s || 0)} ! Bravo à tous.`], attente: 4300 }; }
     if (G.phase !== 'jeu' || !R || R.att || !tout) return null;
     const m = moteur(R), et = R.etape, t = c.scene(), x = R.items?.[R.i], qui = x && typeof x === 'string' ? nom(x) : '', tour = qui ? `Au tour ${deEq(qui)}.` : '', cases = l => ({ ch: l.length });
     if (et === 'reveal') {
@@ -217,14 +219,14 @@ export function creerPilote(c) {
   }
   /** Fait parler la télé si la situation est nouvelle. Renvoie ce qu'elle lit, si le chrono doit l'attendre. */
   function presenter(G) {
-    const R = G.R, ici = [G.phase, G.ri, G.dev || 0, G.roule ? 1 : 0, R ? no(R) + (R.att ? 'a' : '') : ''].join('/'); if (ici === derniere) return P.dit && voix.parle() ? P.dit : null; derniere = ici;
-    const d = reglageVoix() ? aDire(G) : null, l = d?.l.map(x => x || '').filter(Boolean).join('|') || '', cle = `${G.ri}.${R?.i}.${R?.etape}.${R?.rem || 0}|${l}`; if (!l || cle === lues) { voix.taire(); return null; } lues = cle;
+    const R = G.R, ici = [G.phase, G.phase === 'ile' ? G.ile.no : G.ri, G.dev || 0, G.roule ? 1 : 0, R ? no(R) + (R.att ? 'a' : '') : ''].join('/'); if (ici === derniere) return P.dit && voix.parle() ? P.dit : null; derniere = ici;
+    const d = reglageVoix() ? aDire(G) : null, l = d?.l.map(x => x || '').filter(Boolean).join('|') || '', cle = `${G.phase === 'ile' ? 'i' + G.ile.no : G.ri}.${R?.i}.${R?.etape}.${R?.rem || 0}|${l}`; if (!l || cle === lues) { voix.taire(); return null; } lues = cle;
     if (d.ch !== undefined) { d.avant = (d.attente || 0) + d.l.slice(0, d.ch).filter(Boolean).reduce((n, x) => n + voix.temps(x), 0); d.pas = d.l.slice(d.ch).map(x => voix.temps(x)); }
     return voix.dire(d.l.filter(Boolean), d) ? d : null;
   }
 
   /* ---------- Le déroulé ---------- */
-  const cle = G => [G.phase, G.ri, G.dev || 0, G.duel ? 1 : 0, G.roule ? 1 : 0, G.phase === 'scores' && c.apero.reste() ? 1 : 0, G.R ? [no(G.R), G.R.son ? 1 : 0, G.R.att ? 1 : 0, G.R.tard === no(G.R) ? 1 : 0].join('.') : ''].join('/');
+  const cle = G => [G.phase, G.phase === 'ile' ? `${G.ile.no}${c.apero.reste() ? 'a' : ''}` : G.ri, G.dev || 0, G.duel ? 1 : 0, G.roule ? 1 : 0, G.phase === 'scores' && c.apero.reste() ? 1 : 0, G.R ? [no(G.R), G.R.son ? 1 : 0, G.R.att ? 1 : 0, G.R.tard === no(G.R) ? 1 : 0].join('.') : ''].join('/');
   /** À chaque changement : si la situation est nouvelle, on prévoit la suite. */
   function suivre() {
     const G = c.G(); if (G.pause) return; const k = cle(G); if (k === P.cle) return; const p = plan(G), dit = presenter(G); P = { cle: k, prets: new Set(), dit }; const R = G.R;
@@ -241,10 +243,10 @@ export function creerPilote(c) {
   const attendre = ms => { if (P.f) { P.fin = Math.max(P.fin, Date.now() + ms); P.dur = Math.max(P.dur, ms); } };
   const abreger = () => { if (P.f) P.fin = P.voix = 0; };
   function pause(v) {
-    const G = c.G(), R = G.R; if (!!G.pause === v || !['intro', 'jeu', 'scores', 'suspense'].includes(G.phase) || R?.att || G.roule) return;
+    const G = c.G(), R = G.R; if (!!G.pause === v || !['intro', 'jeu', 'scores', 'suspense', 'ile'].includes(G.phase) || R?.att || G.roule) return;
     if (v && R?.k === 'pile' && R.etape === 'jeu') agir('refaire', ''); // on ne met pas en pause un chrono caché : la manche recommencera
     if (v) { G.pause = { t: Date.now(), fond: G.fond, son: !!R?.son, ch: R?.chrono || null }; if (R) { R.chrono = null; if (R.son) H.extrait('stop'); figer(R, 1); } H.stopTic(); H.fond(null); voix.taire(); H.sfx('tap'); return; }
-    const p = G.pause, d = Date.now() - p.t; G.pause = null; if (P.fin) P.fin += d;
+    const p = G.pause, d = Date.now() - p.t; G.pause = null; if (P.fin) P.fin += d; c.ile.decaler(d);
     if (R) { if (p.ch) R.chrono = { fin: p.ch.fin + d, dur: p.ch.dur }; if (R.dev) R.dev.l = R.dev.l.map(t => t > p.t ? t + d : t); if (R.t0) R.t0 += d; if (R.etape === 'ouvert') { repartir(R); R.ouvertA = Date.now(); } if (p.son) H.extrait('jouer'); }
     if (p.fond) H.fond(p.fond); H.sfx('tap'); if (P.voix && reglageVoix()) voix.dire(P.dit.l.filter(Boolean), { ...P.dit, attente: 500 }); // la phrase coupée par la pause reprend au début
   }
@@ -256,7 +258,7 @@ export function creerPilote(c) {
       if (m.k === 'suite') { if (!e) { if (P.vite && !G.pause) abreger(); } else if (P.vite && !G.pause && m.n === P.cle) { P.prets.add(e.id); const l = H.eq().filter(x => c.enLigne(x)), n = l.filter(x => P.prets.has(x.id)).length; if (n >= l.length) abreger(); else if (n > l.length / 2) hater(6000); } }
       else if (m.k === 'nul') { if (e && !G.pause && m.n === (R && no(R))) voter(e); }
       else if (m.k === 'pause') pause(true); else if (m.k === 'reprise') pause(false); else if (!patron) return true;
-      else if (['formule', 'dose', 'pub', 'rythme', 'mus'].includes(m.k) && G.phase === 'salon') { if (m.k !== 'formule' || H.formules[m.v]) gestes[m.k](m.v); }
+      else if (['formule', 'dose', 'pub', 'rythme', 'mus', 'mode', 'tours'].includes(m.k) && G.phase === 'salon') { if (m.k !== 'formule' || H.formules[m.v]) gestes[m.k](m.v); }
       else if (m.k === 'voix' && (G.phase === 'salon' || G.pause || m.force) && voix.MODES_VOIX.some(x => x[0] === m.v)) { G.voix = m.v; if (G.phase === 'salon') { if (m.v) voix.dire([m.v === 'tout' ? 'Bonsoir ! Je lirai les règles, les questions et les réponses.' : 'Bonsoir ! Je lirai les règles et les scores.']); else voix.taire(); } }
       else if (m.k === 'partir' && G.phase === 'salon' && G.eq.length > 1) gestes.partir();
       else if (m.k === 'passer' && G.pause) { const d = !!G.duel; pause(false); if (!d && ['jeu', 'intro'].includes(G.phase)) gestes.passer(); } else if (m.k === 'finir' && G.pause) { pause(false); gestes.finir(); }
@@ -271,21 +273,21 @@ export function creerPilote(c) {
   }
   /** Les gestes de la régie : tout ce que ferait un maître du jeu, sauf voir les réponses. */
   function regie(g, v) {
-    const G = c.G(), salon = G.phase === 'salon', dans = ['jeu', 'intro'].includes(G.phase), i = parseInt(v, 10), reste = Number.isInteger(i) && i > G.ri && !!G.prog[i], un = () => v === '1';
+    const G = c.G(), salon = G.phase === 'salon', dans = ['jeu', 'intro'].includes(G.phase), l = G.pool || G.prog, ri = G.pool ? -1 : G.ri, i = parseInt(v, 10), reste = Number.isInteger(i) && i > ri && !!l[i], un = () => v === '1';
     if (['dose', 'pub', 'rythme', 'mus', 'deco', 'theme', 'oublier', 'chut', 'son', 'apero', 'shots', 'servir'].includes(g)) return gestes[g](v);
     if (['defis', 'emotes', 'suspense'].includes(g)) return gestes[g](un() ? '1' : '0');
     if (g === 'vol') return gestes.vol(+v); if (g === 'bruit') return H.sfx(v);
     if (g === 'voix') return recu(null, { t: 'auto', k: 'voix', v, force: 1 });
-    if (g === 'formule') return salon && H.formules[v] && gestes.formule(v); if (g === 'vider') { if (salon) { G.prog = []; G.formule = ''; } return; }
+    if (g === 'mode' || g === 'tours') return salon && gestes[g](v); if (g === 'formule') return salon && H.formules[v] && gestes.formule(v); if (g === 'vider') { if (salon) { G.prog = []; G.formule = ''; } return; }
     if (g === 'ajouter') return EPREUVES[v] && gestes.ajouter(v); if (g === 'n' || g === 'oter') return reste && gestes[g](v);
-    if (g === 'monte') return reste && i - 1 > G.ri && gestes.monte(i); if (g === 'desc') return reste && G.prog[i + 1] && gestes.monte(i + 1);
+    if (g === 'monte') return reste && i - 1 > ri && gestes.monte(i); if (g === 'desc') return reste && l[i + 1] && gestes.monte(i + 1);
     if (g === 'pt') return !salon && H.team(v.split(':')[0]) && gestes.pt(v); if (g === 'annuler') return gestes.annuler();
     if (g === 'main') { if (H.team(v)) { G.chef = v; c.dire(`${nom(v)} : la régie est sur ${/^les /i.test(nom(v)) ? 'leur' : 'son'} téléphone`); } return; }
     if (g === 'suppr') { if (H.team(v) && (salon || G.eq.length > 2)) { gestes.suppr(v, null, true); P.cle = ''; } return; }
     if (g === 'partir') return salon && G.eq.length > 1 && G.prog.length && gestes.partir(); if (g === 'rejouer') return G.phase === 'final' && gestes.rejouer();
     if (g === 'pause') return pause(true); if (g === 'reprise') return pause(false);
     if (G.pause) pause(false);
-    if (g === 'avance') return avancer(); if (g === 'punir') return G.phase === 'jeu' && H.team(v) && gestes.punir(v);
+    if (g === 'avance') return G.phase === 'ile' ? c.ile.passer() : avancer(); if (g === 'punir') return G.phase === 'jeu' && H.team(v) && gestes.punir(v);
     if (g === 'nulle') { if (G.phase === 'jeu') { gestes.nulle(); gestes.retirer(v || 'Autre raison'); } return; }
     if (g === 'passer') return dans && !G.duel && gestes.passer(); if (g === 'finir') return !salon && G.phase !== 'final' && gestes.finir();
   }
@@ -295,9 +297,9 @@ export function creerPilote(c) {
   function vue(v, e, prin, tv) {
     const G = c.G(), R = G.R, a = v.auto = { chef: chef()?.n || '', chefId: chef()?.id }; if (e && prin && chef() === e) a.moi = 1;
     if (G.pause) a.pause = 1; if (G.pause && a.moi) a.partis = G.eq.length > 2 ? G.eq.filter(x => !c.enLigne(x)).map(x => ({ id: x.id, n: x.n })) : [];
-    if (a.moi || tv) { a.r = { prog: G.prog.map(p => [p.k, p.n]), ri: G.phase === 'salon' ? -1 : G.ri, s: Object.fromEntries(G.eq.map(x => [x.id, c.voile() ? null : x.s])), vol: G.vol, muet: G.muet ? 1 : 0, defis: G.defis === false ? 0 : 1, emotes: G.emotes === false ? 0 : 1, suspense: G.suspense === false ? 0 : 1, exclus: G.exclus, deco: c.fete(), apero: G.apero || '', shots: G.shots ? 1 : 0, ard: G.ap?.e || {}, q: c.courante() ? 1 : 0 }; }
+    if (a.moi || tv) { a.r = { prog: (G.pool || G.prog).map(p => [p.k, p.n]), ri: G.phase === 'salon' || G.pool ? -1 : G.ri, s: Object.fromEntries(G.eq.map(x => [x.id, c.voile() ? null : G.phase === 'ile' ? G.ile.po[x.id] : x.s])), vol: G.vol, muet: G.muet ? 1 : 0, defis: G.defis === false ? 0 : 1, emotes: G.emotes === false ? 0 : 1, suspense: G.suspense === false ? 0 : 1, exclus: G.exclus, deco: c.fete(), apero: G.apero || '', shots: G.shots ? 1 : 0, ard: G.ap?.e || {}, q: c.courante() ? 1 : 0 }; }
     if (G.phase === 'jeu' && !G.pause && passable(R)) { const l = votants(R), p = P.vote?.k === no(R) ? l.filter(x => P.vote.l.has(x.id)).map(x => x.id) : []; a.nul = { t: passable(R)[1], n: no(R), l: p, sur: l.length, ...(e && l.includes(e) && !p.includes(e.id) && { moi: 1 }) }; }
-    if (G.phase === 'salon' || a.r) { a.f = G.formule; a.dose = G.dose || 'moyen'; a.pub = G.pub || 'tous'; a.rythme = G.rythme || 1; a.mus = c.musique(); a.dur = H.duree(); } if (voix.existe() && (G.phase === 'salon' || G.pause || a.r)) a.voix = [G.voix ?? 'tout', voix.MODES_VOIX];
+    if (G.phase === 'salon' || a.r) { a.f = G.formule; a.jeu = G.jeu || ''; a.tours = G.tours || 8; a.dose = G.dose || 'moyen'; a.pub = G.pub || 'tous'; a.rythme = G.rythme || 1; a.mus = c.musique(); a.dur = H.duree(); } if (voix.existe() && (G.phase === 'salon' || G.pause || a.r)) a.voix = [G.voix ?? 'tout', voix.MODES_VOIX];
     if (v.ep && REGLES[v.ep.k]) v.ep.regle = REGLES[v.ep.k];
     if (P.f && !P.voix && P.cache && P.dur > 3000 && !G.pause) a.fil = { fin: P.fin, dur: P.dur }; if (P.vite && P.f && !G.pause) { a.n = P.cle; a.prets = [...P.prets]; }
     if (!R || G.phase !== 'jeu') return; const l = demandes(R), d = e && l.find(x => x.eq === e.id), oral = l.find(x => x.juge), doigt = l.find(x => x.tape);
