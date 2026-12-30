@@ -847,7 +847,7 @@ const encheres = {
 
 const bac = {
   init(R, H, n) { const l = melange([...BAC.lettres]), c = melange(BAC.categories); R.items = Array.from({ length: n }, (_, i) => ({ l: l[i % l.length], c: c[i % c.length] })); bac.prep(R); },
-  prep(R) { R.res = []; R.rep = {}; R.val = {}; R.etape = 'lettre'; },
+  prep(R) { R.res = []; R.rep = {}; R.val = {}; R.cont = R.vu = null; R.etape = 'lettre'; },
   points: (R, id) => (R.val[id] || []).reduce((n, p) => n + p, 0),
   /** Tous les téléphones d'une équipe remplissent la même feuille : v est ce qu'elle contient en ce moment. */
   scene(R, t, H) {
@@ -861,8 +861,8 @@ const bac = {
     if (t && !s.in) s.in = { k: 'attente', t: et === 'corrige' ? 'Tout est sur la télé. Une réponse vous paraît fausse ? Dites-le !' : '' }; return s;
   },
   /** Première correction, faite par le jeu : 2 points si l'équipe est la seule à avoir ce mot, 1 si une autre l'a aussi, 0 si la case est vide ou commence par une autre lettre. Le maître du jeu a le dernier mot. */
-  noter(R, H) {
-    const x = R.items[R.i], mot = (e, j) => R.rep[e.id]?.v?.[j] || '', bon = (e, j) => nettoie(mot(e, j)).replace(/^(l['’]|d['’]|(le|la|les|un|une|des|du) )/, '').startsWith(x.l.toLowerCase());
+  noter(R, H, refus = () => false) {
+    const x = R.items[R.i], mot = (e, j) => R.rep[e.id]?.v?.[j] || '', bon = (e, j) => !refus(`${e.id}:${j}`) && nettoie(mot(e, j)).replace(/^(l['’]|d['’]|(le|la|les|un|une|des|du) )/, '').startsWith(x.l.toLowerCase());
     H.eq().forEach(e => { R.val[e.id] = x.c.map((_, j) => !bon(e, j) ? 0 : H.eq().some(q => q !== e && bon(q, j) && (egal(mot(e, j), [mot(q, j)]) || egal(mot(q, j), [mot(e, j)]))) ? 1 : 2); });
   },
   mj(R, H) {
@@ -889,7 +889,7 @@ const bac = {
   },
   temps(R, H) { bac.act(R, H, 'stop'); }
 };
-const toutesFinies = (R, H) => H.eq().filter(e => e.cid).every(e => R.rep[e.id]?.fini) && !sansTel(H).length;
+const toutesFinies = (R, H) => H.eq().filter(e => e.cid && (!H.auto() || H.enLigne(e))).every(e => R.rep[e.id]?.fini) && !sansTel(H).length;
 
 const marathon = {
   init(R, H) { R.items = tours(H, 1); marathon.prep(R, H); },

@@ -40,7 +40,15 @@ Il y a trois façons de répondre, rappelées au début de chaque épreuve :
 - **buzzer puis écrire** quelques lettres et choisir dans les suggestions (blind tests, photos, emojis, répliques). Les petites fautes de frappe sont acceptées ;
 - **répondre à voix haute** : le téléphone d'une autre équipe affiche la bonne réponse et deux boutons, « Juste » et « Faux ».
 
-Les équipes choisissent elles-mêmes leurs thèmes. « Pause » est sur chaque téléphone et sur la télé. Si la page de la télé se recharge, touchez « Reprendre la partie ». Le Petit Bac reste réservé aux parties avec un maître du jeu, car quelqu'un doit vérifier les copies.
+Les équipes choisissent elles-mêmes leurs thèmes. « Pause » est sur chaque téléphone et sur la télé. Si la page de la télé se recharge, touchez « Reprendre la partie ». Au Petit Bac, les équipes contestent elles-mêmes les mots des autres.
+
+**La régie** (`js/regie.js`) est sur le téléphone de la première équipe inscrite (bouton couronne) et sur la télé : avancer, passer une question ou une épreuve, corriger les points, changer le programme et les réglages, lancer un bruitage. Elle ne montre jamais une réponse. Si ce téléphone s'éteint, l'équipe suivante prend le relais.
+
+**Quelqu'un est parti ?** Le code reste affiché en haut de la télé et sur chaque téléphone (bouton QR code). Sur le même téléphone, l'accueil propose « Revenir dans la partie ». Avec un autre téléphone, on scanne le code et on reprend la place de l'équipe, avec ses points. Si plus personne n'est là, la partie se met en pause.
+
+## Le mode apéro
+
+Dans les réglages, avec ou sans maître du jeu (`js/apero.js`). L'équipe qui gagne une épreuve distribue des gorgées depuis son téléphone, la dernière en boit. Trois niveaux, shots en option, un petit évènement toutes les trois épreuves, une pause eau toutes les demi-heures et jamais plus de cinq gorgées par équipe à la fois. L'ardoise de la soirée s'affiche à la fin.
 
 ### Les familles d'épreuves
 

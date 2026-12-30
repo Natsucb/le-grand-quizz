@@ -1,6 +1,6 @@
 // Le son du plateau (Web Audio) + le lecteur d'extraits pour les blind tests. Les fichiers viennent de tools/sons.py, tools/jingles.py et tools/buzzers.py.
 import { BUZZERS, SURPRISES, tirerSurprise } from './buzzers.js';
-const ESSENTIELS = ['tap', 'connexion', 'juste', 'faux', 'points', 'revele', 'temps', 'tictac', 'bip', 'depart', 'roulement', 'fanfare', 'bravo', 'applaudissements', 'oooh', 'hourra', 'trombone', 'jingle', 'souffle', 'western', 'musique-reflexion', 'musique-rafale', 'musique-suspense', 'musique-finale'];
+const ESSENTIELS = ['tap', 'connexion', 'juste', 'faux', 'points', 'revele', 'temps', 'tictac', 'bip', 'depart', 'roulement', 'fanfare', 'bravo', 'applaudissements', 'oooh', 'hourra', 'trombone', 'jingle', 'souffle', 'western', 'tchin', 'des', 'hop', 'musique-reflexion', 'musique-rafale', 'musique-suspense', 'musique-finale'];
 /* La boîte à bruitages du maître du jeu : nom, pictogramme, durée en secondes. */
 export const BOITE = {
   'Le public': { applaudissements: ['Applaudir', '👏', 5.9], hourra: ['Hourra', '🙌', 4.9], rires: ['Rires', '😂', 4.9], oooh: ['Oooh', '😮', 3.6], choc: ['Le choc', '😱', 2.4], huees: ['Huées', '👎', 4.0], rythme: ['En rythme', '🤝', 6.7], confetti: ['Confettis', '🎉', 2.1] },

@@ -194,7 +194,20 @@ def finale(): # la fête des vainqueurs : le générique en plus grand
 def jingle(): # l'ouverture du plateau : le générique lance la soirée
     y, d = partition('_jg', 122, [(TROMPETTE, 104, 'F5:.75 r:.25 F5:.5 A5:1 C6:1 r:.5 A5:.5 C6:.5 D6:.5 C6:2.5 D6:.75 r:.25 D6:.5 C6:1 Bb5:1 r:.5 G5:.5 Bb5:.5 C6:.5 D6:1.5 E6:1 F5+A5+C6+F6:5'), (CUIVRES, 96, 'F4+A4+C5:.75 r:.75 F4+A4+C5:1 r:1.5 F4+A4+C5:.5 r:.5 F4+A4+C5+F5:3 F4+Bb4+D5:.75 r:.75 F4+Bb4+D5:1 r:1.5 E4+G4+C5:.5 r:.5 E4+G4+C5+E5:3 F4+A4+C5+F5:5'), (CORDES, 86, 'C5+F5:8 D5+F5:4 C5+E5:4 A4+C5+F5+A5:5'), (BASSE, 110, 'F2:.5 F3:.5 ' * 8 + 'Bb1:.5 Bb2:.5 ' * 4 + 'C2:.5 C3:.5 ' * 4 + 'F2:5'), (GLOCK, 66, 'F6:1 F6:.5 A6:1 C7:1 r:4.5 D7:1 D7:.5 C7:1 Bb6:1 r:4.5 C7+F7:4'), (TIMBALE, 100, 'F2:1 r:13 C2:.25 C2:.25 C2:.25 C2:.25 C2:.5 C2:.5 F2:4')], dict(k='X... X... X... X... X... X... X... X... X...', c='.... X... .... X... .... X... .... X...', s='.... x..o .o.. x... .... x... xxxx XXXX X...', o='..x. ..x. ..x. ..x. ..x. ..x.', h='x.xx x.xx x.xx x.xx x.xx x.xx', C='X... .... .... .... x... .... .... .... X...'))
     r = norm(prise('riser-1s-soft')); t = 1.05; y = pose(r * db(-9), norm(y), t, 0); y = pose(y, norm(prise('boom-hit-medium')), t, -9); f = t + 16 * 30 / 122; y = pose(y, norm(prise('boom-hit-soft')), f, -7); y = pose(y, claps(4) * np.interp(np.arange(4 * SR) / SR, [0, .4, 1.6, 4], [0, 1, .9, 0])[:, None], f, -8); y = pose(y, norm(ouais(2, 71)), f + .1, -11); y = pose(y, norm(prise('shimmer-long-bright')), f, -14); return master(reverbe(y, .25, 1.6), -14)
-SONS = {f.__name__: f for f in (applaudissements, hourra, oooh, choc, huees, rires, rythme, juste, faux, points, revele, temps, tictac, roulement, bip, depart, tap, connexion, souffle, bravo, trombone, badoumtss, criquets, fanfare, boing, pouet, scratch, bebe, ronfle, coq, mouton, chat, canard, loup, coeur, tadam, gong, marteau, magie, compte, caisse, sifflet, confetti, violon, slow, western, corrida, cirque, jingle)}
+# ---------- le mode apéro et le jeu de plateau
+def verre(f, dur=1.3, g=1.): # un verre à pied : quelques modes inharmoniques qui s'éteignent
+    t = np.arange(int(dur * SR)) / SR; y = sum(a * np.sin(2 * np.pi * f * k * t + k) * np.exp(-d * t) for k, a, d in ((1, 1, 4.2), (1.004, .5, 4.6), (2.32, .55, 6.5), (4.25, .3, 10), (6.63, .16, 15), (9.38, .08, 24)))
+    c = bruit(.012, int(f))[:, 0] * np.exp(-np.arange(int(.012 * SR)) / SR * 420); y[:len(c)] += c * 1.6; return y * g
+def tchin(): # deux verres qui trinquent
+    y = zero(1.6); y = pose(y, verre(1480), 0, -3, -.35); y = pose(y, verre(1865), .012, -5, .35); y = pose(y, verre(1495, .9), .085, -13, -.2); return master(reverbe(y, .16, 1.1), -20, fen=.12)
+def des(): # le dé roule et s'arrête
+    r = np.random.default_rng(4); y = zero(1.15); t = 0.; pas = .045
+    while t < .95:
+        d = .05; n = np.arange(int(d * SR)) / SR; f = r.uniform(620, 980); x = (np.sin(2 * np.pi * f * n) * .7 + np.sin(2 * np.pi * f * 2.7 * n) * .35 + bruit(d, int(t * 1e4) + 1)[:, 0][:len(n)] * .7) * np.exp(-n * 95); y = pose(y, x, t, -1 - 9 * t, r.uniform(-.5, .5)); t += pas * r.uniform(.75, 1.25); pas *= 1.16
+    return master(reverbe(y, .1, .5), -20, fen=.12)
+def hop(): # le pion saute d'une case
+    n = np.arange(int(.13 * SR)) / SR; f = np.interp(n, [0, .05, .13], [420, 700, 780]); x = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-n * 26) + .25 * np.sin(4 * np.pi * np.cumsum(f) / SR) * np.exp(-n * 40); return master(fondu(pose(zero(.2), x, 0, 0), .002, .05), -23, fen=.05)
+SONS = {f.__name__: f for f in (tchin, des, hop, applaudissements, hourra, oooh, choc, huees, rires, rythme, juste, faux, points, revele, temps, tictac, roulement, bip, depart, tap, connexion, souffle, bravo, trombone, badoumtss, criquets, fanfare, boing, pouet, scratch, bebe, ronfle, coq, mouton, chat, canard, loup, coeur, tadam, gong, marteau, magie, compte, caisse, sifflet, confetti, violon, slow, western, corrida, cirque, jingle)}
 SONS['buzz-vache'] = meuh; BOUCLES = {'musique-accueil': accueil, 'musique-reflexion': reflexion, 'musique-rafale': rafale, 'musique-suspense': suspense, 'musique-finale': finale, 'tictac': tictac}
 def fabrique(n):
     b = n in BOUCLES; x = (BOUCLES if b else SONS)[n]()
