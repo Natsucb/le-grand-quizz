@@ -48,14 +48,18 @@ Les équipes choisissent elles-mêmes leurs thèmes. « Pause » est sur chaque 
 
 ## L'Île aux Couronnes, le jeu de plateau
 
-Deux façons de jouer, à choisir avant de lancer la partie, avec ou sans maître du jeu : le plateau télé (les épreuves s'enchaînent) ou **L'Île aux Couronnes**, un jeu de plateau en 5, 8 ou 12 tours.
+Deux façons de jouer, à choisir avant de lancer la partie, avec ou sans maître du jeu : le plateau télé (les épreuves s'enchaînent) ou **L'Île aux Couronnes**, un jeu de plateau en 5, 8 ou 12 tours. Tout s'y passe sur l'île, épreuves et podium compris.
 
-- À son tour, chaque équipe lance le dé depuis son téléphone et avance sur l'île. Au carrefour, elle choisit entre le bord de mer et le raccourci du volcan.
-- Les cases : pièces, pièges, surprises, questions, duels et boutique (deux dés, dé pipé, bouclier, aimant, échange, fusée).
-- Quand tout le monde a joué, l'équipe en bas du classement choisit une épreuve parmi trois, tirées du programme de la soirée. Son classement rapporte des pièces à tout le monde.
-- 20 pièces achètent la couronne, qui change alors de place. Les derniers tours comptent double, et deux primes tombent à la fin. Le plus de couronnes gagne ; en cas d'égalité, on compte les pièces.
+- **Le tour** : un dé de 1 à 10 dit qui commence. Chaque équipe lance ensuite le dé depuis son téléphone et avance sur les 91 cases. Aux cinq carrefours, elle choisit sa route ; son téléphone lui dit à combien de cases est la couronne.
+- **Cinq régions** : le port, le lagon, la fête foraine, le volcan et la jungle. Les traverser toutes rapporte 15 pièces.
+- **Le but** : 20 pièces achètent une couronne, qui réapparaît ailleurs. Le plus de couronnes gagne ; en cas d'égalité, on compte les pièces.
+- **Les cases** : pièces, pièges, événements, questions, duels, roue de la chance, coffres. Et des lieux où l'on s'arrête en passant : le marché (douze objets, jusqu'à trois dans le sac), le capitaine Aileron qui vole pour vous, la navette, la tirelire, la marmite.
+- **L'île bouge** : la marée recouvre les pontons du lagon, le volcan gronde puis recouvre son chemin de lave.
+- **Les compagnons** : de temps en temps, un personnage débarque. La première équipe qui le croise lance une épreuve ; qui la gagne l'emmène trois tours, avec son pouvoir.
+- **L'épreuve** : à la fin du tour, l'équipe en bas du classement en choisit une parmi trois, tirées du programme de la soirée. Elle se joue chacun pour soi, en deux camps, ou seul contre tous, et rapporte des pièces à tout le monde.
+- **La dernière ligne droite** : tout compte double, et une roue change la fin de partie. Des primes tombent ensuite, puis c'est le podium.
 
-Les règles sont dans `js/ile.js`, la carte dessinée, le bandeau de la télé et les boutons dans `js/ile-vues.js`, l'île en 3D dans `js/studio-ile.js`. Le chemin, les cases et le relief viennent de `tools/blender/ile_carte.py`, qui écrit `js/ile-carte.js` ; les objets, de `tools/blender/ile.py`. Une télé sans 3D montre la carte dessinée.
+Les règles sont dans `js/ile.js`, ce qu'on lit sur la télé, les téléphones et la tablette dans `js/ile-vues.js` et `css/ile.css`. L'île en 3D est dans `js/studio-ile.js` (le sol, la mer et le ciel dans `js/ile-nature.js`, les pas des pions dans `js/ile-pions.js`). Pendant une épreuve, `js/studio.js` dessine les pupitres et l'écran par-dessus l'arène. Une télé sans 3D montre la carte vue de haut (`js/ile-carte2d.js`), une photo de l'île faite par `tools/ile_photo.js`. Le chemin, les cases et le relief viennent de `tools/blender/ile_carte.py` ; les objets, de `tools/blender/ile.py`.
 
 ## Le mode apéro
 
@@ -188,7 +192,8 @@ python3 tools/blender/plateau.py          # pupitres, socles, colonnes, cadre de
 python3 tools/blender/decors.py           # enceintes, clap, rideaux, globe, grande roue…
 python3 tools/blender/epreuves.py         # l'objet de chaque épreuve : volume pour la télé et image pour les téléphones
 python3 tools/blender/ile_carte.py        # L'Île aux Couronnes : le chemin, les cases, le décor (js/ile-carte.js)
-python3 tools/blender/ile.py              # l'île et ses objets
+python3 tools/blender/ile.py              # les objets et les habitants de l'île
+node tools/ile_photo.js ADRESSE vue        # la photo de la carte, à refaire quand l'île change (« objets » pour les petites images)
 python3 tools/blender/buzzer.py           # le gros buzzer des téléphones
 ```
 

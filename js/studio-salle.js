@@ -41,7 +41,7 @@ export function creerSalle(scene) {
   const ciel = ajoute(new T.SphereGeometry(75, 24, 16), new T.ShaderMaterial({ side: T.BackSide, depthWrite: false, uniforms: { ...coul }, vertexShader: 'varying vec3 v;void main(){v=normalize(position);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}', fragmentShader: `varying vec3 v;uniform vec3 ca,cb;void main(){float h=v.y;vec3 c=mix(vec3(.008,.005,.028),ca*.55+cb*.06,smoothstep(.75,.0,abs(h-.08)));c*=.35+.65*smoothstep(.6,-1.,v.z);gl_FragColor=vec4(c,1.);${FIN}}` })); ciel.renderOrder = -5;
   // le mur
   const mur = { t, son, onde, ondeC, ...coul, m0: { value: 0 }, m1: { value: 0 }, fondu: { value: 1 }, calme: { value: 1 }, dim: { value: new T.Vector2(MUR.l, MUR.h) } };
-  ajoute(new T.PlaneGeometry(MUR.l, MUR.h), new T.ShaderMaterial({ uniforms: mur, vertexShader: UV, fragmentShader: MURAL }), 0, MUR.y, MUR.z);
+  ajoute(new T.PlaneGeometry(MUR.l, MUR.h), new T.ShaderMaterial({ uniforms: mur, vertexShader: UV, fragmentShader: MURAL }), 0, MUR.y, MUR.z, scene); // à part : il sert aussi sur l'île, quand la salle est cachée
   const cadreM = new T.MeshStandardMaterial({ color: '#0E0828', roughness: .3, metalness: .6 });
   { const c = forme('p-ecran'), e = forme('p-estrade'); c.position.set(0, MUR.y, MUR.z); e.position.set(0, 0, MUR.z); monde.add(c, e); }
   ajoute(new T.BoxGeometry(MUR.l + 1, 3.1, 1.4), cadreM, 0, 1.55, MUR.z - .3);

@@ -55,7 +55,7 @@ const RANGS = Object.keys(ACCESSOIRES);
 export function lireTenue(s) { const [t, ...r] = String(s || '').split('.'), o = {}; if (+t > 0 && +t < 4) o.t = +t | 0; RANGS.forEach((c, i) => { if (Object.hasOwn(ACCESSOIRES[c].l, r[i] || '')) o[c] = r[i]; }); return o; }
 export const ecrireTenue = o => { const s = [o.t || 0, ...RANGS.map(c => o[c] || '')].join('.'); return s === '0.....' ? '' : s; };
 // changé tout seul par tools/version.py quand une sculpture ou une image de mascotte change
-export const TIRAGE = 'b936cf31';
+export const TIRAGE = '5b829e8b';
 export const tenueNette = s => ecrireTenue(lireTenue(s));
 export function tenueAuHasard() { const au = l => l[Math.floor(Math.random() * l.length)], o = { t: Math.floor(Math.random() * 4) }; for (const c of RANGS) if (Math.random() < { h: .8, l: .5, c: .5, m: .45, d: .4 }[c]) o[c] = au(Object.keys(ACCESSOIRES[c].l)); return o; }
 

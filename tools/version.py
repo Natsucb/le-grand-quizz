@@ -12,5 +12,5 @@ v = lambda f: f + '?v=' + hashlib.sha1(open(f, 'rb').read()).hexdigest()[:8]
 s = open('index.html', encoding='utf8').read()
 carte = '<script type="importmap">' + json.dumps({'imports': {'./' + f: './' + v(f) for f in F}}, separators=(',', ':')) + '</script>'
 s = re.sub(r'<script type="importmap">.*?</script>', lambda m: carte, s)
-for f in ('css/style.css', 'css/tele.css', 'js/app.js'): s = re.sub(re.escape(f) + r'(\?v=\w+)?"', v(f) + '"', s)
+for f in ('css/style.css', 'css/ile.css', 'css/tele.css', 'js/app.js'): s = re.sub(re.escape(f) + r'(\?v=\w+)?"', v(f) + '"', s)
 open('index.html', 'w', encoding='utf8').write(s); print(len(F) + 3, 'fichiers')

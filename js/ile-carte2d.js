@@ -1,0 +1,40 @@
+// L'Île aux Couronnes, la carte vue de haut : une photo de l'île en 3D (img/ile-vue.webp, faite par tools/ile_photo.js), et par-dessus les pions, les couronnes, le dé, la marée et la lave.
+// Sert à la télé sans 3D, au maître du jeu et aux téléphones.
+import { CASES, PLACES, HAUTE, LAVE } from './ile-carte.js'; import { suivrePions } from './ile-pions.js'; import { ico, teinte } from './ui.js'; import { mascotte } from './mascottes.js';
+/** D'où la photo est prise : place, point visé, ouverture, proportions. */
+export const VUE = { p: [0, 108, 50], l: [0, 0, 2.4], fov: 36, a: 1.5 };
+const moins = (a, b) => a.map((x, i) => x - b[i]), dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2], croix = (a, b) => [a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0]], unite = a => { const n = Math.hypot(...a); return a.map(x => x / n); };
+const F = unite(moins(VUE.l, VUE.p)), D = unite(croix(F, [0, 1, 0])), U = croix(D, F), K = Math.tan(VUE.fov * Math.PI / 360);
+/** Un point de l'île sur la photo, en pourcentage de sa largeur et de sa hauteur. */
+export const surPhoto = (x, y, z) => { const v = moins([x, y, z], VUE.p), d = dot(v, F) * K; return [50 + 50 * dot(v, D) / d / VUE.a, 50 - 50 * dot(v, U) / d]; };
+const chemin = l => 'M' + l.map(i => surPhoto(...CASES[i]).map(n => n.toFixed(2)).join(' ')).join('L'), pres = new Set(['de', 'combien', 'cible', 'roule', 'bouge', 'route', 'case', 'boutique', 'capitaine', 'navette', 'coffres', 'couronne', 'question', 'reponse', 'defi', 'roue', 'tourne']), serre = (x, a, b) => Math.min(b, Math.max(a, x));
+/** La carte, à poser où l'on veut (.el). Elle vit hors du texte de la page, pour que les pions ne sursautent pas quand l'écran est redessiné. zoom : de près, elle suit l'équipe qui joue. plein : elle remplit son cadre. */
+export function creerCarte({ des = true, zoom = 1, plein = false, bouton = true } = {}) {
+  const el = document.createElement('div'); el.className = 'ile-carte' + (plein ? ' plein' : '');
+  el.innerHTML = `<div class="ic-c"><img src="img/ile-vue.webp" alt="" draggable="false"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path class="ic-eau" d="${chemin([...HAUTE])}" hidden/><path class="ic-lave" d="${chemin([...LAVE])}" hidden/></svg><div class="ic-l"></div></div><div class="ic-des" hidden></div>${zoom > 1 && bouton ? `<button type="button" class="ic-z" aria-label="Voir toute l’île">${ico('dezoomer')}</button>` : ''}`;
+  const C = el.firstChild, lieu = el.querySelector('.ic-l'), de = el.querySelector('.ic-des'), eau = el.querySelector('.ic-eau'), lave = el.querySelector('.ic-lave'), E = {}, objets = {}, suivre = suivrePions(); let il = null, heure = Date.now, marche = false, no = -1, vu = '', loin = zoom <= 1, cam = null, der = 0, L = 0, H = 0;
+  el.querySelector('.ic-z')?.addEventListener('click', () => { loin = !loin; el.classList.toggle('loin', loin); el.querySelector('.ic-z').innerHTML = ico(loin ? 'zoomer' : 'dezoomer'); });
+  const mettre = (e, x, y, z) => { const [a, b] = surPhoto(x, y, z); e.style.left = a.toFixed(2) + '%'; e.style.top = b.toFixed(2) + '%'; return [a, b]; };
+  new ResizeObserver(() => { L = el.clientWidth; H = el.clientHeight; cam = null; }).observe(el);
+  /** Où regarder : une équipe, un endroit dont on parle, ou toute l'île. */
+  function cadrer(o, dt) {
+    if (!L) return; const l = plein ? Math.max(L, H * VUE.a) : L, h = l / VUE.a, tout = bouton && plein ? L / l : 1, m = il.msg, vise = m?.vise !== undefined && (il.et === 'annonce' || il.et === 'case' && (!m.gagne || heure() - il.deb > 2900)) ? CASES[m.vise] : null, p = vise ? { x: vise[0], y: vise[1], z: vise[2] } : pres.has(il.et) ? o[il.q] : null, b = loin || !p ? [50, 50, tout] : [...surPhoto(p.x, p.y, p.z), il.et === 'route' ? zoom * .75 : zoom];
+    if (!cam) cam = b; else { const k = 1 - Math.exp(-dt * 3.2); cam = cam.map((c, i) => c + (b[i] - c) * k); } const [x, y, z] = cam, borne = (v, m) => m > 0 ? m / 2 : serre(v, m, 0), tx = borne(L / 2 - x / 100 * l * z, L - l * z), ty = borne(H * (plein && !bouton ? .44 : .5) - y / 100 * h * z, H - h * z); C.style.width = l + 'px'; C.style.height = h + 'px'; C.style.transform = `translate(${tx.toFixed(1)}px,${ty.toFixed(1)}px) scale(${z.toFixed(3)})`; C.style.setProperty('--z', (1 / z ** .62).toFixed(3));
+  }
+  function tic() {
+    if (!el.isConnected || !il) { marche = false; cam = null; return; } requestAnimationFrame(tic); const t = heure(), o = suivre(il, t), n0 = performance.now(), dt = Math.min(.1, (n0 - der) / 1000); der = n0;
+    for (const id in o) { const p = o[id], e = E[id]; if (!e) continue; const s = `${p.x.toFixed(2)}|${p.y.toFixed(2)}|${p.z.toFixed(2)}|${p.k.toFixed(2)}|${p.reste}|${il.et}`; if (e.s === s) continue; e.s = s; mettre(e.li, p.x, p.y, p.z); e.li.style.zIndex = Math.round((p.z + 50) * 10) + (p.vole ? 900 : 0); e.li.style.setProperty('--k', p.k.toFixed(2)); const r = p.va && il.et === 'bouge' ? p.reste : 0; e.r.textContent = r || ''; e.r.hidden = !r; }
+    if (des) { const on = ['de', 'roule', 'combien'].includes(il.et), n = il.et === 'roule' ? il.de.length : il.nd || 1, fini = il.et === 'roule' && t - il.deb > 950, k = !on ? '' : fini ? il.de.join() : `${n}.${il.et === 'roule' ? Math.floor(t / 85) : 0}`; if (k !== vu) { vu = k; de.hidden = !on; if (on) { de.className = 'ic-des ' + (fini ? 'fini' : il.et === 'roule' ? 'roule' : 'attend'); de.innerHTML = Array.from({ length: n }, (_, i) => `<b>${fini ? il.de[i] : il.et === 'roule' ? 1 + Math.floor(Math.random() * 10) : '?'}</b>`).join(''); } } }
+    cadrer(o, dt);
+  }
+  /** Les pièces gagnées ou perdues, au-dessus des pions. */
+  const monter = (id, n) => { const e = E[id]; if (!e || !n) return; const b = document.createElement('b'); b.className = 'ic-g ' + (n < 0 ? 'moins' : ''); b.innerHTML = `${n > 0 ? '+' : '−'}${Math.abs(n)}`; e.li.append(b); setTimeout(() => b.remove(), 2200); };
+  /** Ce qui est posé sur l'île : les couronnes, un compagnon qui attend, les oursins. */
+  function poser(l) { for (const k in objets) if (!l.some(x => x.k === k)) { objets[k].remove(); delete objets[k]; } l.forEach(({ k, cl, c, p, st = '' }) => { let e = objets[k]; if (!e) { e = objets[k] = document.createElement('div'); e.className = 'ic-o ' + cl; e.innerHTML = c; lieu.append(e); } if (e.p !== p.join()) { e.p = p.join(); e.style.cssText = st; mettre(e, ...p); e.style.zIndex = Math.round((p[2] + 50) * 10) - 5; } }); }
+  return { el, montrer(v, eq, h0) {
+    il = v; if (h0) heure = h0; const ids = il.ordre; for (const id in E) if (!ids.includes(id)) { E[id].li.remove(); delete E[id]; } eau.toggleAttribute('hidden', !il.haute); lave.toggleAttribute('hidden', !il.lave);
+    poser([...il.cour.map(p => ({ k: 'c' + p, cl: 'ic-cour', c: '<img src="img/ile-couronne.webp" alt="">', p: PLACES[p] || CASES[p].slice(0, 3) })), ...(il.venu ? [{ k: 'v' + il.venu.k, cl: 'ic-ami', c: mascotte(il.venu.k), p: CASES[il.venu.p].slice(0, 3) }] : []), ...Object.entries(il.ours || {}).map(([p, id]) => ({ k: 'o' + p, cl: 'ic-ours', c: ico('oursin'), p: CASES[p].slice(0, 3), st: teinte(eq.find(e => e.id === id)?.c) + ';' }))]);
+    eq.forEach(e => { if (!ids.includes(e.id)) return; let x = E[e.id]; if (!x) { const li = document.createElement('div'); li.className = 'ic-p'; li.innerHTML = '<span class="tete"></span><b class="ic-r" hidden></b>'; lieu.append(li); x = E[e.id] = { li, q: li.firstChild, r: li.lastChild }; } const s = e.m + (e.a || ''), t = teinte(e.c); if (x.m !== s) { x.m = s; x.q.innerHTML = mascotte(e); } if (x.c !== t) { x.c = t; const { left, top, zIndex } = x.li.style; x.li.style.cssText = t; Object.assign(x.li.style, { left, top, zIndex }); x.s = ''; } x.li.classList.toggle('tour', il.q === e.id); });
+    if (no !== il.no) { const avant = no; no = il.no; if (avant >= 0 && il.msg?.d && ['case', 'reponse', 'annonce'].includes(il.et)) for (const id in il.msg.d) monter(id, il.msg.d[id]); if (avant >= 0 && il.gl && il.et === 'bouge') il.gl.forEach(([k, id, n]) => setTimeout(() => monter(id, n), 150 + k * 400)); } if (!marche) { marche = true; der = performance.now(); requestAnimationFrame(tic); }
+  } };
+}
