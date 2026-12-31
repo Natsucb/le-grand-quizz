@@ -114,7 +114,7 @@ const morceau = R => R && (R.items[R.i]?.m || EPREUVES[R.k].m.extrait?.(R));
 let pannes = 0, sansPhoto = '', panneRi = -1;
 const essaiPanne = () => { if (panneRi !== G.ri) { panneRi = G.ri; pannes = 0; } return ++pannes < 6; };
 /** Sans maître du jeu, une photo qui ne se charge pas est remplacée d'elle-même. */
-function pannePhoto() { const R = G?.R, n = R && [G.ri, R.i, R.rem || 0].join('.'); if (!pilote || G.phase !== 'jeu' || !R.items?.[R.i]?.img || R.etape !== 'ouvert' || n === sansPhoto) return; sansPhoto = n; souci(G, `Photo introuvable : ${R.items[R.i].rep}`); if (essaiPanne() && remplacer(R, H)) { R.rem = (R.rem || 0) + 1; maj(); } }
+function pannePhoto() { const R = G?.R, n = R && [G.ri, R.i, R.rem || 0].join('.'); if (cedee || G.phase !== 'jeu' || !R?.items?.[R.i]?.img || R.etape !== 'ouvert' || n === sansPhoto) return; sansPhoto = n; souci(G, `Photo introuvable : ${R.items[R.i].rep}`); if (essaiPanne() && remplacer(R, H)) { R.rem = (R.rem || 0) + 1; if (!pilote) melIci('Photo introuvable : en voici une autre.'); maj(); } }
 function panneExtrait() { if (!morceau(G.R)) return; G.R.son = false; { const m = morceau(G.R); souci(G, `Extrait introuvable : ${m.w} — ${m.a}`); } if (moteur().panne) { mel('Cette chanson ne se charge pas : l’équipe en choisit une autre.'); moteur().panne(G.R, H); return maj(); } if (pilote) { if (['ouvert', 'question'].includes(G.R.etape) && essaiPanne() && remplacer(G.R, H)) G.R.rem = (G.R.rem || 0) + 1; else pilote.abreger(); return maj(); } mel('Extrait introuvable : vérifiez la connexion, ou passez au suivant.'); maj(); }
 son.lecteur.addEventListener('error', () => { if (!pilote && extraitUrl && son.lecteur.src === extraitUrl) secours(); });
 const auBout = url => { if (G?.R?.son && url === extraitUrl && moteur().butee) { moteur().butee(G.R, H); maj(); } }; son.surButee(auBout);
@@ -540,6 +540,7 @@ function ecouterMj() {
   app.addEventListener('submit', ev => { ev.preventDefault(); const f = ev.target; if (f.dataset.f === 'eq') { const n = f.n.value.trim(); if (!n) return; f.n.value = ''; const c = Object.keys(COULEURS).find(c => !G.eq.some(e => e.c === c)); const b = buzzerAuHasard(G.eq.map(e => e.b)); G.eq.push({ id: id(), n, c, b, m: mascotteLibre(), s: 0, cid: null }); sonner('buzz-' + b); maj(); } });
   app.addEventListener('input', ev => { if (ev.target.dataset.vol !== undefined) { G.vol = +ev.target.value; son.reglerVolume(G.vol, G.muet); auxTvs({ t: 'vol', v: G.muet ? 0 : G.vol }); sauver(); } if (ev.target.dataset.num) { moteur().act(G.R, H, 'num', `${ev.target.dataset.num}:${ev.target.value}`); sauver(); } });
   addEventListener('keydown', ev => { if (ev.key === 'Escape' && panneau) { panneau = null; maj(); } });
+  document.addEventListener('sans-photo', pannePhoto);
 }
 /** Sans maître du jeu : la télé est sur cette page, reliée directement à la partie. */
 function ouvrirIci() {
