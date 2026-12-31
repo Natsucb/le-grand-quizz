@@ -433,6 +433,44 @@ def clochette(m):
     t, tout = humain(m, robe, jambes='d', bottes='a', iris='#3F9FD8', manche='p', gant=None, bx=.24, by_=.72, leve=2.1, repos=.4, levre='#E0457A', cils='i', bl=.11)
     chevelure(m, su(.05, ell((0, 1.17, -.06), (.48, .43, .42)), ver([[-.3, 1.36, .22, .1], [-.08, 1.42, .33, .11], [.14, 1.38, .36, .09], [.3, 1.26, .32, .05]])), (ell((.02, 1.0, .32), (.41, .39, .34)),)); m.piece('chignon', lambda P: ell((0, 1.72, -.06), (.2, .18, .19))(P) - .01 * np.sin(np.arctan2(P[:, 0], P[:, 1] - 1.72) * 3 + np.hypot(P[:, 0], P[:, 1] - 1.72) * 40), 'h', 'v', 900, .013, cache='h'); m.piece('ruban', tore((0, 1.59, -.06), .13, .035), 'c', 'b', 400, .011, cache='h')
     et = lambda x, y, z, r: bouge(galette([[np.cos(a) * q, np.sin(a) * q] for a, q in zip(np.arange(8) * np.pi / 4 + np.pi / 2, [r, r * .35] * 4)], .03, r=.008, courbe=False), (x, y, z)); m.piece('etincelles', un(et(.62, .3, .1, .08), et(-.66, .42, .05, .06), et(.74, 1.36, -.05, .07), et(-.7, 1.42, .0, .08)), 'a', 'l', 500, .008, ombre=False); reperes(m, t, tout, .4, .76); m.infos['t'][0:3] = [0, 1.46, -.03]; m.infos['vol'] = 1
+@sculpture
+def axolotl(m):
+    tete, k = bete(1.12, (.62, .44, .44), .34, .12, .2); q = ver([[0, .4, -.28, .2], [.06, .36, -.52, .15], [.2, .42, -.72, .09], [.34, .54, -.8, .03]]); cr = inter(.03, ver([[0, .62, -.3, .12], [.06, .58, -.55, .17], [.2, .62, -.76, .13], [.36, .72, -.84, .04]]), lambda P: np.abs(P[:, 0] - .1 - .3 * pas(-.4, -.85, P[:, 2])) - .035)
+    m.piece('corps', su(.06, k, q), 'c', tris=5200, h=.0135, couches=[('d', lambda P: np.maximum.reduce([1 - pas(r * .7, r, np.linalg.norm(P - A(x, y, z), axis=1)) for x, y, z, r in ((.2, 1.54, .1, .05), (.33, 1.47, .16, .035), (-.26, 1.53, .06, .045), (-.12, 1.56, .14, .03), (-.4, 1.42, .16, .03))]) * .55)]); m.piece('nageoire', cr, 'a', tris=600, h=.012)
+    for s_ in (1, -1):
+        for i, (y, a, l) in enumerate(((1.36, 42, .4), (1.18, 12, .44), (1.0, -16, .36))):
+            c, n = np.cos(np.radians(a)), np.sin(np.radians(a)); t = [ver([[0, 0, 0, .062], [s_ * l * .5 * c, l * .5 * n + .03, -.03, .05], [s_ * l * c, l * n + .1, -.05, .022]])]
+            for j in range(5):
+                u = .28 + j * .16; b = A(s_ * l * u * c, l * u * n + .05 * u, -.03); t += [fut(b, b + A(s_ * .045 - sg * n * s_ * .1, sg * .105 * c + .03, .02), .032, .018) for sg in (1, -1)]
+            m.piece('branchies', un(*t), 'a', tris=820, h=.0115, os='tige', pivot=(s_ * .53, y, -.02), couches=[('f', lambda P, l=l: pas(l * .45, l * 1.0, np.abs(P[:, 0])) * .8)])
+    plaque(m, 'ventre', k, colonne(ov(0, .42, .2, .26)), 'e', .01, 600); m.piece('pieds', mir(su(.03, pied(.18, .06, .12, .08, .17), *[boule(.2 + d, .05, .25 - abs(d) * .3, .042) for d in (-.075, 0, .075)])), 'c', tris=800)
+    visage(m, tete, tete, 1.16, .33, .12, 1.0, .17, iris='#3A2140', dents=False, joues=(.42, 1.01, .1), forme=(.9, 1.0, .6), avant=.5); bras(m, .3, .68, .05, .22, .08, .065, .85, leve=2.35); reperes(m, tete, k, .4, .74)
+@sculpture
+def capybara(m):
+    tete = su(.1, boite((0, 1.25, -.06), (.4, .32, .39), .21), boite((0, 1.1, .22), (.32, .26, .36), .15)); corps = tour([[0, .98], [.26, .92], [.46, .66], [.52, .4], [.44, .14], [0, .05]], .92); k = su(.12, tete, corps); po = lambda P: (k(P) - .007 * np.abs(np.sin(P[:, 0] * 46 + 3 * np.sin(P[:, 1] * 9))) * np.abs(np.sin(P[:, 1] * 17 + P[:, 0] * 5))) * .92
+    m.piece('corps', po, 'c', 'd', 5600, .0135, couches=[('d', lambda P: pas(1.42, 1.58, P[:, 1]) * .55 + pas(.45, .1, P[:, 1]) * .3), ('q', lambda P: pas(.4, .55, P[:, 2]) * pas(.92, 1.0, P[:, 1]) * pas(1.3, 1.14, P[:, 1]) * .75)])
+    m.piece('oreilles', mir(ell((.33, 1.56, -.16), (.075, .085, .05), rot(z=-35, y=30))), 'd', tris=400, os='corps'); m.piece('dedans', mir(ell((.335, 1.56, -.125), (.045, .055, .03), rot(z=-35, y=30))), 'j', tris=200, h=.01, ombre=False)
+    zt = sol(0, 1.24, tete); m.piece('truffe', ecusson(tete, colonne(ov(0, 1.255, .2, .075)), .012), 'n', 'b', 500, .009); m.piece('narines', mir(ell((.085, 1.255, zt + .012), (.036, .024, .016), rot(z=-24))), NOIR, tris=140, h=.007, ombre=False)
+    plaque(m, 'ventre', k, colonne(ov(0, .42, .28, .28)), 'e', .01, 700); m.piece('pieds', mir(su(.025, pied(.22, .08, .15, .08, .18), *[boule(.24 + d, .055, .28 - abs(d) * .3, .045) for d in (-.08, 0, .08)])), 'q', tris=900)
+    visage(m, k, tete, 1.4, .285, .088, 1.05, .12, iris='#3B2413', paup='c', repos=.42, joues=(.3, 1.02, .07), avant=.45, sourcils='q'); bras(m, .42, .68, .06, .2, .1, .08, .9, leve=2.3)
+    m.piece('yuzu', lambda P: ell((0, 1.68, -.08), (.155, .135, .155))(P) - .004 * bruit(P, 30, 2), '#FFA62B', 'v', 700, .012, cache='h'); m.piece('yuzu', ell((.05, 1.83, -.03), (.075, .016, .035), rot(z=24, y=20)), '#3FA047', tris=140, h=.01, cache='h'); m.piece('yuzu', fut((0, 1.79, -.04), (0, 1.835, -.04), .014), '#7A4A24', tris=80, h=.01, cache='h'); reperes(m, boite((0, 1.25, -.06), (.4, .32, .39), .21), k, .31, .8, 0)
+@sculpture
+def pigeon(m):
+    tete = ell((0, 1.26, .03), (.37, .37, .36)); corps = su(.1, ell((0, .56, 0), (.46, .43, .42)), ver([[0, .5, -.3, .2], [0, .42, -.56, .13], [0, .4, -.78, .07]])); k = su(.13, tete, corps, fut((0, 1.05, .03), (0, .74, .02), .27, .33))
+    irise = lambda P: pas(.68, .78, P[:, 1] + .05 * np.sin(np.arctan2(P[:, 0], P[:, 2]) * 9)) * pas(1.06, .98, P[:, 1]); m.piece('corps', k, 'c', tris=5400, h=.0135, couches=[('f', irise), ('g', lambda P: irise(P) * pas(.92, .8, P[:, 1]) * .95), ('d', lambda P: pas(-.45, -.62, P[:, 2]))]); plaque(m, 'ventre', k, colonne(ov(0, .42, .27, .24)), 'e', .01, 700)
+    bec(m, 1.13, .43, .1, .062, .27, 'n', tombe=12, sourit=.2); m.piece('cire', mir(ell((.04, 1.185, .43), (.05, .034, .055))), BLANC, 'v', 260, .009); m.piece('pattes', mir(su(.025, fut((.17, .16, .02), (.17, .05, .05), .045), *[fut((.17, .045, .06), (x, .035, z), .046, .034) for x, z in ((.08, .27), (.19, .31), (.29, .25), (.18, -.1))])), 'a', tris=900, h=.0115)
+    visage(m, tete, tete, 1.34, .2, .135, 1.0, .1, iris='#F07A1E', bouche=False, joues=None, forme=(1, 1, .6)); al = su(.04, ell((0, -.18, 0), (.13, .24, .07)), *[fut((x, -.3, 0), (x * 1.4, -.46 + abs(x) * .4, .01), .05, .032) for x in (-.07, 0, .07)])
+    m.piece('bras', al, 'c', tris=1000, os='bras', couches=[('d', lambda P: np.maximum(1 - pas(.018, .032, np.abs(P[:, 1] + .2)), 1 - pas(.018, .032, np.abs(P[:, 1] + .31))))]); m.infos.update(b=[.41, .78, .04], lv=2.3, br=.4, mn=[0, -.42, .04]); reperes(m, tete, k, .27, .9, .03)
+@sculpture
+def frites(m):
+    def bac(P): y = P[:, 1]; l = .4 + .17 * np.clip((y - .1) / .95, 0, 1); e = .27 + .1 * np.clip((y - .1) / .95, 0, 1); ha = 1.12 - .1 * np.cos(np.clip(P[:, 0] / l, -1, 1) * np.pi / 2) * (P[:, 2] > 0) + .12 * (P[:, 2] < 0); q = np.stack([np.abs(P[:, 0]) - l + .09, np.abs(P[:, 2]) - e + .09], 1); return np.maximum(np.linalg.norm(np.maximum(q, 0), axis=1) + np.minimum(q.max(1), 0) - .09, np.maximum(y - ha, .1 - y)) * .8
+    b = bac
+    m.piece('raies', un(*[inter(.004, gonfle(b, .007), lambda P, x=x: np.abs(P[:, 0] / (.4 + .17 * np.clip((P[:, 1] - .1) / .95, 0, 1)) - x) * .45 - .05, lambda P: P[:, 1] - .36 - .05 * np.cos(P[:, 0] * 6), lambda P: .12 - P[:, 1]) for x in (-.78, -.39, 0, .39, .78)]), 'e', tris=1500, h=.0115, ombre=False); m.piece('cornet', b, 'c', tris=3200, h=.0135, couches=[('d', lambda P: pas(.96, 1.05, P[:, 1]) * (P[:, 2] < .2) * .6)]); g = np.random.default_rng(7); L1, L2 = [], []
+    for i, x in enumerate(np.linspace(-.43, .43, 8)):
+        for j, z in enumerate((-.2, -.02, .15)):
+            h = 1.36 + .2 * np.cos(x * 2.6) + g.uniform(-.1, .13) - .06 * j; (L1 if (i + j) % 2 else L2).append(boite((x * 1.08, (h + .8) / 2, z), (.034, (h - .8) / 2, .034), .014, rot(z=-x * 24 + g.uniform(-5, 5), x=-z * 30 + g.uniform(-4, 4))))
+    m.piece('frites', un(*L1), 'a', tris=2200, h=.0125, couches=[('f', lambda P: pas(1.36, 1.6, P[:, 1]) * .5)]); m.piece('frites', un(*L2), 'g', tris=2200, h=.0125, couches=[('f', lambda P: pas(1.36, 1.6, P[:, 1]) * .5)])
+    m.piece('pieds', mir(un(pied(.2, .07, .14, .08, .18), fut((.2, .2, 0), (.2, .07, .02), .07))), 'd', tris=800); f = b; visage(m, f, f, .78, .19, .14, .55, .12, iris='#5A3216', levre='d', joues=(.35, .62, .1)); bras(m, .52, .7, .03, .24, .08, .068, coul='a', leve=2.4); reperes(m, b, b, .3, .4, 0, dos=.75); m.infos['t'] = [0, 1.5, 0, .36, 1.6, 0]
 if __name__ == '__main__':
     import time, warnings; warnings.filterwarnings('ignore')
     for n in sys.argv[1:] or FAIRE: t = time.time(); m = Modele(n); FAIRE[n](m); m.ecrire(ICI); print('   ', round(time.time() - t, 1), 's')

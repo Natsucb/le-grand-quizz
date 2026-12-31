@@ -1,7 +1,7 @@
 // Jouer sans maître du jeu : la télé garde la partie et fait elle-même tous ses gestes.
 // À chaque situation, le pilote sait qui doit faire quoi sur son téléphone (demandes) et ce qui se passe si personne ne bouge (plan).
 // Trois façons de répondre : toucher une proposition, écrire (avec des suggestions), ou parler. Quand on parle, une autre équipe voit la réponse et juge.
-import { EPREUVES, figer, repartir, aidesDe, demandeAide } from './epreuves.js';
+import { decorTele } from './saison.js'; import { EPREUVES, figer, repartir, aidesDe, demandeAide } from './epreuves.js';
 import { egal, memeMusique } from './accepter.js';
 import { pl, deEq, liste } from './ui.js';
 import * as voix from './voix.js'; import { baissable } from './audio.js';
@@ -274,7 +274,7 @@ export function creerPilote(c) {
   /** Les gestes de la régie : tout ce que ferait un maître du jeu, sauf voir les réponses. */
   function regie(g, v) {
     const G = c.G(), salon = G.phase === 'salon', dans = ['jeu', 'intro'].includes(G.phase), l = G.pool || G.prog, ri = G.pool ? -1 : G.ri, i = parseInt(v, 10), reste = Number.isInteger(i) && i > ri && !!l[i], un = () => v === '1';
-    if (['dose', 'pub', 'rythme', 'mus', 'deco', 'theme', 'oublier', 'chut', 'son', 'apero', 'shots', 'servir'].includes(g)) return gestes[g](v);
+    if (['dose', 'pub', 'rythme', 'mus', 'deco', 'decor', 'theme', 'oublier', 'chut', 'son', 'apero', 'shots', 'servir'].includes(g)) return gestes[g](v);
     if (['defis', 'emotes', 'suspense'].includes(g)) return gestes[g](un() ? '1' : '0');
     if (g === 'vol') return gestes.vol(+v); if (g === 'bruit') return H.sfx(v);
     if (g === 'voix') return recu(null, { t: 'auto', k: 'voix', v, force: 1 });
@@ -297,7 +297,7 @@ export function creerPilote(c) {
   function vue(v, e, prin, tv) {
     const G = c.G(), R = G.R, a = v.auto = { chef: chef()?.n || '', chefId: chef()?.id }; if (e && prin && chef() === e) a.moi = 1;
     if (G.pause) a.pause = 1; if (G.pause && a.moi) a.partis = G.eq.length > 2 ? G.eq.filter(x => !c.enLigne(x)).map(x => ({ id: x.id, n: x.n })) : [];
-    if (a.moi || tv) { a.r = { prog: (G.pool || G.prog).map(p => [p.k, p.n]), ri: G.phase === 'salon' || G.pool ? -1 : G.ri, s: Object.fromEntries(G.eq.map(x => [x.id, c.voile() ? null : G.phase === 'ile' ? G.ile.po[x.id] : x.s])), vol: G.vol, muet: G.muet ? 1 : 0, defis: G.defis === false ? 0 : 1, emotes: G.emotes === false ? 0 : 1, suspense: G.suspense === false ? 0 : 1, exclus: G.exclus, deco: c.fete(), apero: G.apero || '', shots: G.shots ? 1 : 0, ard: G.ap?.e || {}, q: c.courante() ? 1 : 0 }; }
+    if (a.moi || tv) { a.r = { prog: (G.pool || G.prog).map(p => [p.k, p.n]), ri: G.phase === 'salon' || G.pool ? -1 : G.ri, s: Object.fromEntries(G.eq.map(x => [x.id, c.voile() ? null : G.phase === 'ile' ? G.ile.po[x.id] : x.s])), vol: G.vol, muet: G.muet ? 1 : 0, defis: G.defis === false ? 0 : 1, emotes: G.emotes === false ? 0 : 1, suspense: G.suspense === false ? 0 : 1, exclus: G.exclus, deco: c.fete(), decor: decorTele(), apero: G.apero || '', shots: G.shots ? 1 : 0, ard: G.ap?.e || {}, q: c.courante() ? 1 : 0 }; }
     if (G.phase === 'jeu' && !G.pause && passable(R)) { const l = votants(R), p = P.vote?.k === no(R) ? l.filter(x => P.vote.l.has(x.id)).map(x => x.id) : []; a.nul = { t: passable(R)[1], n: no(R), l: p, sur: l.length, ...(e && l.includes(e) && !p.includes(e.id) && { moi: 1 }) }; }
     if (G.phase === 'salon' || a.r) { a.f = G.formule; a.jeu = G.jeu || ''; a.tours = G.tours || 8; a.dose = G.dose || 'moyen'; a.pub = G.pub || 'tous'; a.rythme = G.rythme || 1; a.mus = c.musique(); a.dur = H.duree(); } if (voix.existe() && (G.phase === 'salon' || G.pause || a.r)) a.voix = [G.voix ?? 'tout', voix.MODES_VOIX];
     if (v.ep && REGLES[v.ep.k]) v.ep.regle = REGLES[v.ep.k];

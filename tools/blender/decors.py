@@ -1,21 +1,21 @@
 """Modèle les grands objets posés de chaque côté du plateau : python3 tools/blender/decors.py [nom…]. Écrit modeles/d-<nom>.bin, animés par OBJETS dans js/studio-salle.js."""
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from atelier import *
-OR, NUIT, IVOIRE, AMP, ROUGE, BLEU, VERT, ROSE = '#FFBE2E', '#1D1450', '#F3F0FF', '#FFE9B0', '#E5342B', '#2F6BFF', '#0FA36F', '#FF5FA8'
+OR, NUIT, IVOIRE, AMP, ROUGE, BLEU, VERT, ROSE = '#EDB04A', '#3A1B2E', '#FFF0D2', '#FFE9B0', '#E5342B', '#2F6BFF', '#0FA36F', '#FF5FA8'
 COULEURS = [ROUGE, '#2447F9', '#FFC61A', '#0A8A5F', '#FF7BB5', '#7A3CF0', '#FF8A1F', '#22C3DD']
 def dans(g, f, d=(0, 0, 0), t=(0, 0, 0), e=1):
     n = len(P); f(); l = P[n:]; deplacer(l, d, t, e)
     if g is not None:
         for o in l: o['g'] = g
     return l
-def cone_hp(r, coul='#3B2E86'):   # un haut-parleur : saladier, suspension, cache-noyau
-    tour([(r, .02), (r * .97, .05), (r * .9, .07), (r * .84, .04), (r * .78, -.02), (r * .32, -.3 * r)], coul, 'laque', n=40); tour([(r * .93, .03), (r * .99, .075), (r * .86, .1), (r * .8, .04)], '#120C30', 'mat', n=40, anneau=True); bille((r * .34, r * .2, r * .34), ROSE, 'brillant', n=22, d=(0, -.2 * r, 0))
+def cone_hp(r, coul='#5A2F45'):   # un haut-parleur : saladier, suspension, cache-noyau
+    tour([(r, .02), (r * .97, .05), (r * .9, .07), (r * .84, .04), (r * .78, -.02), (r * .32, -.3 * r)], coul, 'laque', n=40); tour([(r * .93, .03), (r * .99, .075), (r * .86, .1), (r * .8, .04)], '#1A0C14', 'mat', n=40, anneau=True); bille((r * .34, r * .2, r * .34), ROSE, 'brillant', n=22, d=(0, -.2 * r, 0))
 def enceintes():
     piv = {}
     for i, (h, y, a, hp) in enumerate(((3.1, 1.55, -4, ((0, -.34, 1.0), (0, 1.0, .38))), (2.9, 4.6, 4, ((0, -.3, .94), (0, .98, .34))), (1.9, 7.05, -4, ((-.72, 0, .56), (.72, 0, .56))))):
         def corps(h=h, hp=hp, i=i):
             trous = lambda: [cylindre(r * .96, .9, NUIT, 'mat', b=.001, n=40, d=(x, yy, .95), t=(90, 0, 0)) for x, yy, r in hp]
-            creuser(boite(3, h, 2, '#241A5C', 'laque', b=.16, seg=4), *trous()); creuser(boite(2.7, h - .3, .1, '#150E3A', 'mat', b=.05, d=(0, 0, .99)), *trous())
+            creuser(boite(3, h, 2, '#D9432F', 'laque', b=.16, seg=4), *trous()); creuser(boite(2.7, h - .3, .1, '#2B1522', 'mat', b=.05, d=(0, 0, .99)), *trous())
             cadre(2.7, h - .3, .12, [(-.02 + .035 * math.cos(q), .035 * math.sin(q)) for q in [2 * pi * j / 8 for j in range(8)]], OR, 'or', d=(0, 0, 1.03))
             for sx in (-1, 1):
                 for sy in (-1, 1): bille((.07, .07, .04), OR, 'or', n=10, d=(sx * 1.24, sy * (h / 2 - .28), 1.05))
@@ -28,27 +28,27 @@ def note():
     bille((.5, .36, .28), IVOIRE, 'brillant', n=26, t=(0, 0, 18)); tube([(.44, .08, 0), (.44, 1.95, 0)], .075, IVOIRE, 'brillant'); loft([[(x + .44, y, z) for x, z in arrondi(w, .14, .05, 3)] for x, y, w in ((0, 1.95, .14), (0, 1.7, .14))], IVOIRE, 'brillant')
     tube(courbe([(.44, 1.9, 0), (.72, 1.6, 0), (1.02, 1.32, 0), (.98, .92, 0)], 16), [.12 - .09 * i / 16 for i in range(17)], IVOIRE, 'brillant', m=10); ecrire('d-note', portee=.4)
 def clap():   # la charnière à (-2,05 ; 6,05)
-    boite(4.3, 3.2, .42, '#1B1540', 'laque', b=.12, d=(0, 4.1, 0)); cadre(4.0, 2.9, .06, [(.03 * math.cos(q), .03 * math.sin(q)) for q in [2 * pi * j / 8 for j in range(8)]], OR, 'or', d=(0, 4.1, .22))
+    boite(4.3, 3.2, .42, '#2B1522', 'laque', b=.12, d=(0, 4.1, 0)); cadre(4.0, 2.9, .06, [(.03 * math.cos(q), .03 * math.sin(q)) for q in [2 * pi * j / 8 for j in range(8)]], OR, 'or', d=(0, 4.1, .22))
     for y in (4.72, 3.86): boite(3.8, .055, .04, IVOIRE, 'mat', b=.01, d=(0, y, .22))
     for x in (-.62, .68): boite(.055, .84, .04, IVOIRE, 'mat', b=.01, d=(x, 3.43, .22))
     texte('ACTION', .5, .12, '#FFC61A', 'laque', d=(0, 5.12, .25)); texte('LE GRAND QUIZZ', .28, .08, IVOIRE, 'mat', d=(0, 4.29, .24)); texte('3', .5, .08, IVOIRE, 'mat', police='brico', d=(-1.3, 3.4, .24)); texte('4', .5, .08, IVOIRE, 'mat', police='brico', d=(.02, 3.4, .24)); texte('1', .5, .08, IVOIRE, 'mat', police='brico', d=(1.32, 3.4, .24))
     def barre(o):
-        boite(4.3, .58, .46, '#1B1540', 'laque', b=.07, d=(2.05, 0, 0))
+        boite(4.3, .58, .46, '#2B1522', 'laque', b=.07, d=(2.05, 0, 0))
         for i in range(4): x = .48 + i * 1.04; k = .3 * o; plaque([(x - k, -.25), (x + .5 - k, -.25), (x + .5 + k, .25), (x + k, .25)], .5, IVOIRE, 'laque', biseau=.02)
     dans('', lambda: barre(1), (-2.05, 5.98, 0)); dans('barre', lambda: barre(-1), (-2.05, 6.36, 0), (0, 0, 0)); [deplacer([o], (0, .28, 0)) for o in P if o['g'] == 'barre']
     cylindre(.2, .56, OR, 'or', d=(-1.98, 6.25, 0), t=(90, 0, 0))
     for x in (-1.25, 1.25): tour([(.0, 0), (.42, 0), (.44, .06), (.3, .14), (.12, .2), (.1, 2.5), (0, 2.5)], OR, 'or', n=22, d=(x, 0, 0))
     ecrire('d-clap', sol=0, pivots={'barre': (-2.05, 6.25, 0)})
 def camera():
-    boite(3.0, 2.05, 1.5, '#2A1F6B', 'laque', b=.2, seg=4, d=(0, 4.6, 0)); boite(2.3, 1.3, .08, '#17103F', 'mat', b=.1, d=(0, 4.6, .75)); cadre(2.3, 1.3, .1, [(.035 * math.cos(q), .035 * math.sin(q)) for q in [2 * pi * j / 8 for j in range(8)]], OR, 'or', d=(0, 4.6, .79)); bille(.13, '#FF3B2A', 'lum', n=14, d=(1.18, 5.3, .74)); plaque(etoile(.42, .2, doux=.05), .12, OR, 'or', d=(0, 4.62, .82))
-    for x, r, l in ((-1.75, .62, .5), (-2.15, .72, .5), (-2.62, .86, .5)): cylindre(r, l, '#1B1246', 'laque', b=.08, d=(x, 4.6, 0), t=(0, 0, 90)); anneau(r + .01, .045, OR, 'or', d=(x - l / 2 + .06, 4.6, 0), t=(0, 0, 90))
+    boite(3.0, 2.05, 1.5, '#2C8F8A', 'laque', b=.2, seg=4, d=(0, 4.6, 0)); boite(2.3, 1.3, .08, '#2B1522', 'mat', b=.1, d=(0, 4.6, .75)); cadre(2.3, 1.3, .1, [(.035 * math.cos(q), .035 * math.sin(q)) for q in [2 * pi * j / 8 for j in range(8)]], OR, 'or', d=(0, 4.6, .79)); bille(.13, '#FF3B2A', 'lum', n=14, d=(1.18, 5.3, .74)); plaque(etoile(.42, .2, doux=.05), .12, OR, 'or', d=(0, 4.62, .82))
+    for x, r, l in ((-1.75, .62, .5), (-2.15, .72, .5), (-2.62, .86, .5)): cylindre(r, l, '#2B1522', 'laque', b=.08, d=(x, 4.6, 0), t=(0, 0, 90)); anneau(r + .01, .045, OR, 'or', d=(x - l / 2 + .06, 4.6, 0), t=(0, 0, 90))
     bille((.1, .64, .64), '#59BFFF', 'brillant', d=(-2.86, 4.6, 0))
-    boite(.5, .5, .6, '#1B1246', 'laque', b=.1, d=(1.7, 4.95, 0))
+    boite(.5, .5, .6, '#2B1522', 'laque', b=.1, d=(1.7, 4.95, 0))
     def bob():
-        cylindre(1.02, .16, OR, 'or', b=.05, n=48, t=(90, 0, 0), d=(0, 0, .16)); cylindre(1.02, .16, OR, 'or', b=.05, n=48, t=(90, 0, 0), d=(0, 0, -.16)); cylindre(.86, .2, '#1B1246', 'laque', b=.02, n=40, t=(90, 0, 0)); cylindre(.18, .5, IVOIRE, 'laque', b=.04, n=20, t=(90, 0, 0))
-        for i in range(5): a = i * 2 * pi / 5; cylindre(.25, .52, '#150E3A', 'mat', b=.02, n=20, t=(90, 0, 0), d=(math.sin(a) * .6, math.cos(a) * .6, 0))
+        cylindre(1.02, .16, OR, 'or', b=.05, n=48, t=(90, 0, 0), d=(0, 0, .16)); cylindre(1.02, .16, OR, 'or', b=.05, n=48, t=(90, 0, 0), d=(0, 0, -.16)); cylindre(.86, .2, '#2B1522', 'laque', b=.02, n=40, t=(90, 0, 0)); cylindre(.18, .5, IVOIRE, 'laque', b=.04, n=20, t=(90, 0, 0))
+        for i in range(5): a = i * 2 * pi / 5; cylindre(.25, .52, '#2B1522', 'mat', b=.02, n=20, t=(90, 0, 0), d=(math.sin(a) * .6, math.cos(a) * .6, 0))
     dans('r0', bob, (-.78, 6.62, 0)); dans('r1', bob, (1.0, 6.45, 0), e=.86)
-    for i in range(3): a = i * 2.094 + .5; p = (math.sin(a) * 1.5, math.cos(a) * 1.5); tube([(p[0] * .2, 3.6, p[1] * .2), (p[0], .12, p[1])], .11, '#8D86C4', 'metal'); tube([(p[0] * .2, 3.6, p[1] * .2), (p[0] * .6, 1.8, p[1] * .6)], .16, NUIT, 'laque'); bille((.2, .1, .2), NUIT, 'laque', d=(p[0], .1, p[1]))
+    for i in range(3): a = i * 2.094 + .5; p = (math.sin(a) * 1.5, math.cos(a) * 1.5); tube([(p[0] * .2, 3.6, p[1] * .2), (p[0], .12, p[1])], .11, '#A08A78', 'metal'); tube([(p[0] * .2, 3.6, p[1] * .2), (p[0] * .6, 1.8, p[1] * .6)], .16, NUIT, 'laque'); bille((.2, .1, .2), NUIT, 'laque', d=(p[0], .1, p[1]))
     cylindre(.5, .35, OR, 'or', d=(0, 3.45, 0)); ecrire('d-camera', sol=0, pivots={'r0': (-.78, 6.62, 0), 'r1': (1.0, 6.45, 0)})
 def rideau():   # le côté gauche ; le jeu retourne l'autre. Haut à 15,5, le bas au sol, noué au tiers
     secs = []; M = 128

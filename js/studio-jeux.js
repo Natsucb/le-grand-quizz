@@ -4,7 +4,7 @@ import { mot, mat, plaque, ecrivable, serre, rebond, doux, approche, hasard, toi
 export const ZP = MUR.z + 1.05; // le plan où se posent les textes et la face avant des plaques
 const BLOCS = '.etiq,.lettres>span,.p-bac .l-bac,.p-bac li,.tuile,.puces span,.indices li,.reponse,.res li,.grille b,.grille div>span,.ordre-l li,.ech li>span,.mode,.regles li,.etapes li,.gains li,.suivante,.tv-invite,.photo>div,.platine>img,.note,.devoile .sous';
 const MOTS = '.dit,.geant,.tv-podium h1,.intro h1,.reponse strong,.tv-attente';
-const FOND = '#1A1150';
+const FOND = '#FFF0D2';
 export function creerScene(monde, salle, calme, refaire) {
   const ancres = new T.Group(); monde.add(ancres); const objets = new Map(), mats = new Map(); let el = null, L = 1, H = 1, tour = 0;
   const teinteM = (c, e = .16) => { const k = c + e; if (!mats.has(k)) mats.set(k, mat(c, { emissive: c, emissiveIntensity: e, roughness: .3 })); return mats.get(k); };

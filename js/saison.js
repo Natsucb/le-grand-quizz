@@ -9,6 +9,11 @@ export const fete = () => choix() ?? jour();
 export const noel = () => fete() === 'noel', enSaison = () => ['noel', 'an'].includes(jour());
 export function choisirFete(v) { if (!(v in FETES)) return; try { localStorage.setItem('lgq-fete', JSON.stringify({ v, j: jour() })); } catch {} habiller(); }
 export const feteSuivante = () => { const l = Object.keys(FETES); return l[(l.indexOf(fete()) + 1) % l.length]; };
+// Le décor de la télé, au choix du maître du jeu, et retenu d'une partie à l'autre. « ?decor=neon » dans l'adresse l'impose.
+export const DECORS = { rubans: 'Rubans', neon: 'Néon' };
+export const decorTele = () => { const u = new URLSearchParams(location.search).get('decor'); if (u in DECORS) return u; try { const v = localStorage.getItem('lgq-decor'); if (v in DECORS) return v; } catch {} return 'rubans'; };
+export const choisirDecor = v => { if (!(v in DECORS)) return; try { localStorage.setItem('lgq-decor', v); } catch {} peindre(); };
+export const peindre = (v = decorTele()) => document.documentElement.classList.toggle('peint', v === 'rubans');
 /* Sur les pages : une classe pour les couleurs, et quelques flocons ou confettis derrière tout le reste. */
 export function habiller(f = fete()) {
   const C = document.documentElement.classList; C.toggle('noel', f === 'noel'); C.toggle('an', f === 'an'); const Y = String(annee()); document.documentElement.style.setProperty('--an1', `'${Y.slice(0, 2)}'`); document.documentElement.style.setProperty('--an2', `'${Y.slice(2)}'`); let n = document.querySelector('.neige'); if (n && n.dataset.f === f) return; n?.remove(); if (!f) return;

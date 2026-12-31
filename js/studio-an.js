@@ -30,10 +30,7 @@ function boule(u, r) {
 export function creerAn(monde, u, MUR) {
   const g = new T.Group(), lampes = [], lampe = (v, i, r = .1) => lampes.push([v.clone(), i, r]), an = String(annee()), bouquets = [], boules = [];
   for (const s of [-1, 1]) { const o = creerBouquet(s, s < 0 ? an.slice(0, 2) : an.slice(2)); o.g.position.set(s * 10.95, 0, -7.35); o.g.scale.setScalar(.92); g.add(o.g); bouquets.push([o.b, s]); }
-  const acier = new T.MeshStandardMaterial({ color: '#8C93B8', roughness: .3, metalness: .8 });
-  for (const s of [-1, 1]) { const b = boule(u, 1.15); b.position.set(s * 13.1, 11.1, -8.2); g.add(b); boules.push(b); pose(new T.CylinderGeometry(.03, .03, 5, 6), acier, s * 13.1, 14.7, -8.2, g); pose(new T.CylinderGeometry(.2, .26, .24, 14), acier, s * 13.1, 12.28, -8.2, g); }
-  const haut = MUR.y + MUR.h / 2 + .6, L2 = MUR.l / 2 + .55, frange = congere([-1, -.5, 0, .5, 1].map(k => [k * L2, haut, MUR.z + .3]), .2, 420, 2, 0), a = frange.attributes.position; for (let i = 0; i < a.count; i++) a.setY(i, a.getY(i) + (hasard(i) - .5) * .13); frange.computeVertexNormals(); guirlandePupitre(); pose(frange, BOAM, 0, 0, 0, g);
-  const tendre = tendeur(g, lampe, '#3A2A10'); for (const s of [-1, 1]) { tendre([s * 10.7, 13.7, -8.4], [s * 20, 14.6, -10], 1.7, 17, .13); tendre([s * 10.8, 10.4, -8.9], [s * 21, 11.4, -13], 1.6, 17, .12); }
+  const tendre = tendeur(g, lampe, '#3A2A10');
   for (const s of [-1, 1]) for (let i = 0; i < 9; i++) { const p = a => [s * Math.sin(a) * 18.8, 1.12, -Math.cos(a) * 18.8]; tendre(p(.38 + i * .165), p(.38 + (i + 1) * .165), .34, 7, .08); }
   lampions(g, u, lampes, OR);
   /* ---------- Les confettis ---------- */
