@@ -988,6 +988,8 @@ const chant = {
 
 /** La catégorie « Blind tests » du catalogue. */
 export const BLINDS = ['btm', 'bte', 'btfilm', 'btserie', 'btanime', 'btdisney', 'juke', 'paroles'];
+/** « 1 question », « 3 questions » : l'unité d'une épreuve, accordée. */
+export const enMots = (k, n) => { const [m, ...r] = EPREUVES[k].u.split(' '), seul = m === 'rébus' ? m : m.replace(/[sx]$/, ''); return [n < 2 || m === 'rébus' ? seul : /[sx]$/.test(m) ? m : m + 's', ...r].join(' '); };
 /** Une épreuve au hasard, absente du programme tant qu'il en reste. Les huit blind tests comptent moitié moins, sinon ils sortiraient trop souvent. */
 export const auHasard = (prises, ok = () => true) => { const l = Object.keys(EPREUVES).filter(ok), libres = l.filter(k => !prises.includes(k)), c = (libres.length ? libres : l).flatMap(k => BLINDS.includes(k) ? [k] : [k, k]); return c[Math.floor(Math.random() * c.length)]; };
 /** Modes de réponse, affichés dans le programme, le catalogue et l'annonce de chaque épreuve : [icône, nom, explication]. */

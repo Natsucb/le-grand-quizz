@@ -697,3 +697,6 @@ button.tete[data-emote]{position:relative;overflow:visible;padding:0;border:0;ba
 .peint .tv:not(.d3) .fsc{display:none}
 .peint .axe figcaption b{background:#FFF0D2;color:#2B1522}
 .hasard{margin-bottom:20px;min-height:66px;gap:.7em}.hasard .ico{font-size:32px}.hasard span{display:grid;gap:3px;text-align:left;font:800 1.15em/1.1 var(--titre)}.hasard small{font:600 .72em/1.25 var(--texte)}
+.suite ol button span{flex:1;display:flex;gap:10px;align-items:center;justify-content:space-between}.suite ol button small{font-weight:600;font-size:.84em;white-space:nowrap}.suite-b{display:flex;flex-wrap:wrap;gap:10px}.suite .suite-b{margin-bottom:14px}.volet .suite-b .b{flex:1 1 210px}.prog .neuve{background:rgb(var(--encre-c)/.07);border-radius:16px;padding-inline:10px;border-color:transparent}
+.combien-n{display:inline-flex;align-items:center;gap:6px;padding:6px;border-radius:18px;background:var(--carte);color:var(--encre)}.combien-n button{width:46px;height:46px;border-radius:13px;background:var(--brume);color:var(--encre);font-size:25px;font-weight:700;line-height:1}.combien-n b{min-width:7.5em;text-align:center;font-size:20px;font-variant-numeric:tabular-nums}.combien-n small{font-size:.86em;font-weight:600}
+.pas button:disabled{opacity:.3}
