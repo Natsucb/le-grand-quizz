@@ -48,6 +48,8 @@ export function ouvrirEquipe(code) {
     if (V.phase === 'final' && avant && avant.phase !== 'final' && e && classement(V.eq).find(x => x.id === e.id).rang === 1) confettis();
     if (avant?.sc?.in?.k === 'bac') { if (s?.in?.k !== 'bac') vider(); else if (fusionner(avant.sc.in, s.in) && !!avant.chrono === !!V.chrono && principalAbsent() === absent) { const t = app.querySelector('.minuteur'); if (t && V.chrono) { t.dataset.fin = V.chrono.fin; t.dataset.dur = V.chrono.dur; } sig = ''; return; } }
     absent = principalAbsent(); const n = JSON.stringify([V.auto && { ...V.auto, fil: 0, r: 0 }, V.phase, V.cle, V.par, V.sc, V.moi, V.prin, V.qui, principalAbsent(), V.ep, V.il, V.il && V.ap, V.voile, V.sus, V.defi, V.nd, V.phase === 'jeu' || V.phase === 'intro' ? [e?.n, e?.c] : V.eq]);
+    // Où est-ce ? : une équipe a validé. Seul le bandeau change, pour ne pas couper le zoom de ceux qui cherchent encore.
+    if (avant?.par?.k === 'point' && V.par?.k === 'vite' && s?.in?.k === 'lieu' && !s.in.fait && avant.cle === V.cle) { const b = app.querySelector('.parole'); if (b) { b.outerHTML = bandeauParole(V.par, V.eq, V.moi); vibre([60, 40, 60]); sig = n; } }
     if (n !== sig) { if (!avant || avant.cle !== V.cle) { buzze = 0; if (s?.in?.k !== 'bac') brouillon = {}; } if (!edition || V.phase !== 'salon') rendre(); sig = n; }
     else { const x = app.querySelector('.eq-score'); if (x && e && !V.il && e.co === undefined) x.textContent = e.s ?? '?'; const t = app.querySelector('.minuteur'); if (!!t !== !!V.chrono) rendre(); else if (t) { t.dataset.fin = V.chrono.fin; t.dataset.dur = V.chrono.dur; } }
   }
@@ -98,7 +100,7 @@ export function ouvrirEquipe(code) {
       case 'lieu': return carteTactile(i, e, brouillon);
       case 'pret': return `<button class="b go enorme" data-j="partir">${ico('timer')}<span>Lancer les 60 secondes</span></button>`;
       case 'carte': return `<div class="carte ${i.k}"><small>${i.nb} ${i.nb > 1 ? 'trouvés' : 'trouvé'}</small><strong>${h(i.carte.mot)}</strong>${i.carte.non ? `<ul>${i.carte.non.map(x => `<li>${h(x)}</li>`).join('')}</ul>` : ''}</div><div class="duo"><button class="b" data-j="passe" data-n="${i.c}">${ico('skip')}<span>Passer</span></button><button class="b ok" data-j="trouve" data-n="${i.c}">${ico('ok')}<span>Trouvé !</span></button></div>`;
-      case 'bac': { const f = feuille(i); return `<form data-f="bac" class="bac"><div class="lettre">${i.l}</div>${i.c.map((c, n) => `<label>${h(c)}<input name="b${n}" maxlength="40" value="${h(f.v[n])}" ${i.fait ? 'disabled' : ''} placeholder="${i.l}…" autocomplete="off" autocorrect="off" spellcheck="false" autocapitalize="words" enterkeyhint="${n < i.c.length - 1 ? 'next' : 'done'}"></label>`).join('')}${i.fait ? `<p class="patience">Copie rendue !</p><button type="button" class="b" data-rouvre>${ico('edit')}<span>Changer une réponse</span></button>` : `<button class="b go enorme">${ico('ok')}<span>On a terminé !</span></button><p class="patience">${e.t > 1 ? 'Toute l’équipe écrit sur la même feuille. ' : ''}Tout ce qui est écrit compte, même sans valider.</p>`}</form>`; }
+      case 'bac': { const f = feuille(i); return `<form data-f="bac" class="bac"><div class="lettre">${i.l}</div>${i.c.map((c, n) => `<label>${h(c)}<input name="b${n}" maxlength="40" value="${h(f.v[n])}" ${i.fait ? 'disabled' : ''} placeholder="${i.l}…" autocomplete="off" autocorrect="off" spellcheck="false" autocapitalize="words" enterkeyhint="${n < i.c.length - 1 ? 'next' : 'done'}"></label>`).join('')}${i.fait ? `<p class="patience">${i.prem ? 'Copie rendue en premier : +1 point !' : 'Copie rendue !'}</p><button type="button" class="b" data-rouvre>${ico('edit')}<span>Changer une réponse</span></button>` : `<button class="b go enorme">${ico('ok')}<span>On a terminé !</span></button><p class="patience">${e.t > 1 ? 'Toute l’équipe écrit sur la même feuille. ' : ''}Tout ce qui est écrit compte, même sans valider. La première copie complète gagne 1 point de plus.</p>`}</form>`; }
     } return '';
   }
   /* Le Petit Bac : tous les téléphones de l'équipe remplissent la même feuille. Ce qui vient d'être tapé ici passe avant ce qu'envoie le maître du jeu, le temps que ça lui arrive. */
@@ -106,7 +108,7 @@ export function ouvrirEquipe(code) {
   /** Les mots écrits par les autres arrivent sans redessiner la page : on ne perd ni le clavier ni l'endroit où on écrit. Renvoie faux s'il faut quand même tout redessiner. */
   function fusionner(av, i) {
     const f = feuille(i), form = app.querySelector('form.bac'); i.v.forEach((x, j) => { if (f.v[j] === x) f.t[j] = 0; else if (!(Date.now() - (f.t[j] || 0) < 1500)) { f.v[j] = x; const c = form?.elements['b' + j]; if (c && c.value !== x) c.value = x; } });
-    return !!form && av.l === i.l && !!av.fait === !!i.fait;
+    return !!form && av.l === i.l && !!av.fait === !!i.fait && !!av.prem === !!i.prem;
   }
   const ecrits = {}; const dicter = j => { clearTimeout(ecrits[j]); delete ecrits[j]; const f = brouillon.bac; if (f) jeu({ k: 'bac', l: f.l, j: +j, x: f.v[j] }); }, vider = () => Object.keys(ecrits).forEach(dicter);
   const enNombre = t => parseFloat(String(t || '').replace(/[\s\u202f\u00a0]/g, '').replace(',', '.'));

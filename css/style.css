@@ -704,3 +704,4 @@ button.tete[data-emote]{position:relative;overflow:visible;padding:0;border:0;ba
 .mise{margin-left:auto;flex:none;display:inline-flex;align-items:center;gap:.5em;font-style:normal;font-weight:700;font-size:.8em;white-space:nowrap}.mise i{font:400 1.15em/1 var(--titre);background:var(--encre);color:#FFD54A;border-radius:99px;padding:.22em .55em .3em}.tuile>.ico+.mise{margin-left:.4em}
 .trou em{font-style:normal;opacity:.8}.secret .donne{font-style:normal;opacity:.55}.chansons .b.go .mise{font-size:.92em}.chansons .b.go>span:first-child{min-width:0}
 .tv:not(.d3)[data-sc=rose] .info,.tv:not(.d3) [data-sc=rose] .info{color:#fff;text-shadow:0 .3vh 1.2vh rgb(0 0 0/.55)}
+.bonus{display:inline-block;padding:.1em .5em .16em;border-radius:99px;background:var(--jaune);color:var(--encre);font-weight:800}.p-bac th .bonus{display:table;margin-top:.3em;font-size:.72em;white-space:nowrap}.appuis .bonus{margin-left:.4em}

@@ -65,7 +65,7 @@ const sonner = (nom) => { if (nom === 'buzz-surprise') nom = 'buzz-' + tirerSurp
 const H = {
   eq: () => G.eq, team: i => G.eq.find(e => e.id === i), enLigne, sfx: sonner, tele: () => clients('tv').length > 0,
   fond(n) { G.fond = n; if (surTv()) auxTvs({ t: 'fond', n }); else son.musique(n); },
-  chrono(s) { if (s !== 60 && s !== 45) s = Math.round(s * (G.rythme || 1)); G.R.chrono = { fin: Date.now() + s * 1000, dur: s * 1000 }; }, reste: () => G.R.chrono ? G.R.chrono.fin - Date.now() : 0,
+  chrono(s, net) { if (!net && s !== 60 && s !== 45) s = Math.round(s * (G.rythme || 1)); G.R.chrono = { fin: Date.now() + s * 1000, dur: s * 1000 }; }, reste: () => G.R.chrono ? G.R.chrono.fin - Date.now() : 0,
   stop() { G.R.chrono = null; tic(false); },
   themes: (n, deja, min) => { viser(G.pub); return tirerThemes(n, deja, G.exclus, min); }, duTheme: (...a) => { viser(G.pub); return tirerDuTheme(...a); }, styles: (n, deja) => { viser(G.pub); return tirerStyles(n, deja, G.exclus); }, duStyle: (...a) => { viser(G.pub); return tirerDuStyle(...a); },
   niveaux: n => progression(n, G.dose), rythme: () => G.rythme || 1,

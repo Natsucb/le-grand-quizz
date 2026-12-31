@@ -314,7 +314,7 @@ const COIN = { monde: 'Quelque part dans le monde', europe: 'Quelque part en Eur
 const globe = {
   init(R, H, n) { R.items = H.tirer(R.k, n).map(globe.fiche); globe.prep(R, H); },
   fiche: x => ({ src: x.q, q: x.q, nom: x.nom, c: x.c, ou: [x.lat, x.lon], anec: x.anec }),
-  prep(R, H) { R.rep = {}; R.essai = {}; R.res = []; R.pour = null; R.etape = 'ouvert'; H.chrono(40); H.fond('musique-reflexion'); },
+  prep(R, H) { R.rep = {}; R.essai = {}; R.res = []; R.pour = null; R.vite = 0; R.etape = 'ouvert'; H.chrono(40); H.fond('musique-reflexion'); },
   scene(R, t, H) {
     const x = R.items[R.i], rev = R.etape === 'reveal', s = { lab: rev ? x.nom : COIN[x.c], q: rev ? '' : x.q, map: { c: x.c, pts: [] } }, mis = { ...R.essai, ...R.rep };
     if (rev) { const [a, b] = versCarte(x.c, ...x.ou); s.map = { c: x.c, pts: R.res.map(r => ({ id: r.id, x: mis[r.id].x, y: mis[r.id].y })), but: [a, b], nom: x.nom }; s.rep = x.nom; s.res = R.res; }
@@ -343,7 +343,8 @@ const globe = {
   },
   msg(R, H, t, m) {
     if (m.k !== 'lieu' || R.etape !== 'ouvert' || R.rep[t] || ![m.x, m.y].every(v => v >= 0 && v <= 1)) return; const p = { x: +m.x.toFixed(4), y: +m.y.toFixed(4) };
-    if (!m.fini) { R.essai[t] = p; return; } R.rep[t] = p; H.sfx('tap'); if (toutes(R, H)) globe.act(R, H, 'reveler');
+    if (!m.fini) { R.essai[t] = p; return; } R.rep[t] = p; H.sfx('tap'); if (toutes(R, H)) return globe.act(R, H, 'reveler');
+    if (!R.vite) { R.vite = 1; if (H.reste() > 30000) H.chrono(30, true); } // la première équipe qui valide presse les autres : trente vraies secondes, quel que soit le rythme de la soirée
   },
   temps(R, H) { globe.act(R, H, 'reveler'); }
 };
@@ -847,16 +848,18 @@ const encheres = {
 
 const bac = {
   init(R, H, n) { const l = melange([...BAC.lettres]), c = melange(BAC.categories); R.items = Array.from({ length: n }, (_, i) => ({ l: l[i % l.length], c: c[i % c.length] })); bac.prep(R); },
-  prep(R) { R.res = []; R.rep = {}; R.val = {}; R.cont = R.vu = null; R.etape = 'lettre'; },
-  points: (R, id) => (R.val[id] || []).reduce((n, p) => n + p, 0),
+  prep(R) { R.res = []; R.rep = {}; R.val = {}; R.cont = R.vu = R.prem = null; R.etape = 'lettre'; },
+  points: (R, id) => (R.val[id] || []).reduce((n, p) => n + p, 0) + (R.prem === id ? 1 : 0),
+  /** La première équipe à avoir rendu une copie complète (rang : l'ordre d'arrivée). Une copie reprise perd sa place. */
+  premiere: (R, H) => H.eq().filter(e => R.rep[e.id]?.fini && R.rep[e.id].v.every(m => m.trim())).sort((a, b) => R.rep[a.id].rang - R.rep[b.id].rang)[0]?.id || null,
   /** Tous les téléphones d'une équipe remplissent la même feuille : v est ce qu'elle contient en ce moment. */
   scene(R, t, H) {
     const x = R.items[R.i], et = R.etape, s = { bac: { l: et === 'lettre' ? '?' : x.l, c: x.c } };
     if (et === 'lettre' && t) s.dit = 'Les catégories arrivent, puis la lettre';
-    if (et === 'jeu' && t) s.in = { k: 'bac', l: x.l, c: x.c, v: x.c.map((_, j) => R.rep[t]?.v?.[j] || ''), fait: !!R.rep[t]?.fini };
-    if (et === 'jeu' && !t) s.bac.ok = H.eq().filter(e => R.rep[e.id]?.fini).map(e => e.id);
+    if (et === 'jeu' && t) s.in = { k: 'bac', l: x.l, c: x.c, v: x.c.map((_, j) => R.rep[t]?.v?.[j] || ''), fait: !!R.rep[t]?.fini, prem: bac.premiere(R, H) === t ? 1 : 0 };
+    if (et === 'jeu' && !t) { s.bac.ok = H.eq().filter(e => R.rep[e.id]?.fini).sort((a, b) => R.rep[a.id].rang - R.rep[b.id].rang).map(e => e.id); s.bac.prem = bac.premiere(R, H); }
     if (et === 'ramasse') s.dit = t ? 'Vos réponses sont envoyées' : 'On ramasse les copies !';
-    if (et === 'corrige' || et === 'reveal') { s.bac.eq = H.eq().map(e => ({ id: e.id, v: x.c.map((_, j) => R.rep[e.id]?.v?.[j] || (e.cid ? '' : 'Sur papier')), p: R.val[e.id] || [], n: bac.points(R, e.id) })); if (t) s.dit = et === 'corrige' ? 'On corrige ensemble' : `${pl(bac.points(R, t), 'point')} pour vous`; }
+    if (et === 'corrige' || et === 'reveal') { s.bac.eq = H.eq().map(e => ({ id: e.id, v: x.c.map((_, j) => R.rep[e.id]?.v?.[j] || (e.cid ? '' : 'Sur papier')), p: R.val[e.id] || [], n: bac.points(R, e.id), prem: R.prem === e.id ? 1 : 0 })); if (t) s.dit = et === 'corrige' ? 'On corrige ensemble' : `${pl(bac.points(R, t), 'point')} pour vous`; }
     if (et === 'reveal') { s.res = R.res; s.bac.fini = 1; }
     if (t && !s.in) s.in = { k: 'attente', t: et === 'corrige' ? 'Tout est sur la télé. Une réponse vous paraît fausse ? Dites-le !' : '' }; return s;
   },
@@ -869,23 +872,24 @@ const bac = {
     const x = R.items[R.i], o = { btns: [], plus: '' };
     if (R.etape === 'lettre') { o.sec = `Lettre ${x.l}`; o.btns = [B('partir', 'Tirer la lettre', 'go', 'timer')]; if (sansTel(H).length) o.plus = '<p class="mj-aide">Les équipes sans téléphone écrivent sur papier.</p>'; }
     if (R.etape === 'jeu') { o.plus = suiviRep(R, H); o.btns = [B('stop', 'Ramasser les copies', 'go', 'ok')]; }
-    if (R.etape === 'corrige') { o.plus = `<div class="copies"><table><tr><th></th>${x.c.map(c => `<th>${h(c)}</th>`).join('')}<th>Total</th></tr>${H.eq().map(e => `<tr><th>${h(e.n)}</th>${x.c.map((_, j) => `<td><button data-a="val" data-v="${e.id}:${j}" class="v${R.val[e.id]?.[j] || 0}"><span>${h(R.rep[e.id]?.v?.[j] || (e.cid ? '—' : 'papier'))}</span><b>${R.val[e.id]?.[j] || 0}</b></button></td>`).join('')}<th>${bac.points(R, e.id)}</th></tr>`).join('')}</table></div>`; o.btns = [B('reveler', 'Compter les points', 'go', 'ok')]; }
+    if (R.etape === 'corrige') { o.plus = `<div class="copies"><table><tr><th></th>${x.c.map(c => `<th>${h(c)}</th>`).join('')}<th>Total</th></tr>${H.eq().map(e => `<tr><th>${h(e.n)}</th>${x.c.map((_, j) => `<td><button data-a="val" data-v="${e.id}:${j}" class="v${R.val[e.id]?.[j] || 0}"><span>${h(R.rep[e.id]?.v?.[j] || (e.cid ? '—' : 'papier'))}</span><b>${R.val[e.id]?.[j] || 0}</b></button></td>`).join('')}<th>${bac.points(R, e.id)}</th></tr>`).join('')}</table></div><div class="mj-ligne"><span>Première copie complète, +1 point</span>${H.eq().map(e => H.puceEq(e, 'prem', e.id, R.prem === e.id ? '+1' : '')).join('')}</div>`; o.btns = [B('reveler', 'Compter les points', 'go', 'ok')]; }
     if (R.etape === 'reveal') o.btns = [suite(R)];
     return o;
   },
   act(R, H, a, v) {
     const x = R.items[R.i];
     if (a === 'partir') { R.etape = 'jeu'; H.sfx('revele'); H.chrono(75); H.fond('musique-rafale'); }
-    if (a === 'stop' && R.etape === 'jeu') { H.stop(); H.fond(null); H.sfx('temps'); R.etape = 'ramasse'; H.apres(1500, () => { if (!H.vivant(R) || R.etape !== 'ramasse') return; R.etape = 'corrige'; bac.noter(R, H); }); } // une seconde et demie, pour que les derniers mots tapés aient le temps d'arriver
+    if (a === 'stop' && R.etape === 'jeu') { H.stop(); H.fond(null); H.sfx('temps'); R.prem = bac.premiere(R, H); R.etape = 'ramasse'; H.apres(1500, () => { if (!H.vivant(R) || R.etape !== 'ramasse') return; R.etape = 'corrige'; bac.noter(R, H); }); } // une seconde et demie, pour que les derniers mots tapés aient le temps d'arriver
     if (a === 'val' && R.etape === 'corrige') { const [id, j] = v.split(':'), l = R.val[id] ||= x.c.map(() => 0); l[j] = l[j] ? l[j] - 1 : 2; H.sfx('tap'); } // 2, puis 1, puis 0, puis de nouveau 2
-    if (a === 'reveler') { R.etape = 'reveal'; H.eq().forEach(e => { const l = R.val[e.id] || [], u = l.filter(p => p === 2).length, d = l.filter(p => p === 1).length; H.gagne(e.id, bac.points(R, e.id), [u && pl(u, 'réponse unique', 'réponses uniques'), d && `${d} en double`].filter(Boolean).join(', ') || 'Aucune réponse valable'); }); H.sfx('juste'); }
+    if (a === 'prem' && R.etape === 'corrige') { R.prem = R.prem === v ? null : v; H.sfx('tap'); } // pour une équipe qui écrit sur papier, ou pour retirer le bonus
+    if (a === 'reveler') { R.etape = 'reveal'; H.eq().forEach(e => { const l = R.val[e.id] || [], u = l.filter(p => p === 2).length, d = l.filter(p => p === 1).length; H.gagne(e.id, bac.points(R, e.id), [u && pl(u, 'réponse unique', 'réponses uniques'), d && `${d} en double`, R.prem === e.id && 'première copie rendue'].filter(Boolean).join(', ') || 'Aucune réponse valable'); }); H.sfx('juste'); }
     if (a === 'suivant') avancer(R, H, bac.prep);
   },
   /** Un téléphone de l'équipe a tapé dans la case j (l : la lettre qu'il avait sous les yeux), ou a rendu ou repris la copie. */
   msg(R, H, t, m) {
     if (m.k !== 'bac' || !['jeu', 'ramasse'].includes(R.etape) || m.l !== R.items[R.i].l) return; const c = R.rep[t] ||= { v: R.items[R.i].c.map(() => ''), fini: false };
     if (Number.isInteger(m.j) && m.j >= 0 && m.j < c.v.length) c.v[m.j] = String(m.x || '').slice(0, 40); if (m.rouvre && R.etape === 'jeu') c.fini = false;
-    if (m.fini && !c.fini && R.etape === 'jeu') { c.fini = true; H.sfx('connexion'); if (toutesFinies(R, H)) bac.act(R, H, 'stop'); else if (H.reste() > 20000) H.chrono(20); }
+    if (m.fini && !c.fini && R.etape === 'jeu') { c.fini = true; c.rang = R.rang = (R.rang || 0) + 1; H.sfx('connexion'); if (toutesFinies(R, H)) bac.act(R, H, 'stop'); else if (H.reste() > 20000) H.chrono(20); }
   },
   temps(R, H) { bac.act(R, H, 'stop'); }
 };
@@ -1072,7 +1076,7 @@ export function parole(R) {
   if (['reveal', 'fin', 'offres', 'lettre'].includes(t)) return null;
   if (EPREUVES[R.k].tour) return t === 'lecture' ? { k: 'mj' } : { k: 'eq', id: R.cible || R.items[R.i] };
   if (m === encheres && t === 'jeu') return { k: 'eq', id: R.eq };
-  return { k: m === globe ? 'point' : t === 'lire' || t === 'corrige' ? 'mj' : 'ecrit' };
+  return { k: m === globe ? (R.vite ? 'vite' : 'point') : t === 'lire' || t === 'corrige' ? 'mj' : 'ecrit' };
 }
 /** Une équipe a parlé sans avoir la main : au buzzer, elle est aussi hors jeu pour cette question. */
 export function carton(R, H, id) {
@@ -1158,7 +1162,7 @@ export const EPREUVES = {
   images: { ...E('Arrêt sur image', buzzer, 'turquoise', 'Un film, une star, un lieu… une image s’affiche sur la télé, à vous de la reconnaître', ['Une image s’affiche sur la télé : un film, une série, un anime, un jeu vidéo, un lieu, un tableau, un animal, un plat ou une célébrité.', 'Ne buzzez que si vous savez : l’image disparaît dès qu’une équipe buzze. Une bonne réponse rapporte 2 points.', 'Si l’équipe se trompe, l’image revient pour les autres, qui peuvent buzzer à leur tour.'], 8, 'images', .5), ecran: true },
   logos: { ...E('Quelle marque ?', buzzer, 'orange', 'Un logo vu de tout près, puis de plus en plus loin : plus vous buzzez tôt, plus vous gagnez', ['La télé montre un petit bout de logo, en très gros. Puis l’image recule petit à petit, jusqu’à montrer le logo entier.', 'Buzzez dès que vous reconnaissez la marque. Au début, elle vaut 5 points, et elle en perd un toutes les trois ou quatre secondes.', 'Quand une équipe buzze, l’image se fige. Si elle se trompe, elle ne joue plus sur ce logo, et ça repart pour les autres.'], 8, 'images', .8), ecran: true },
   flou: { ...E('L’Image cachée', buzzer, 'violet', 'Une photo toute floue devient nette petit à petit, plus vous buzzez tôt, plus vous gagnez', ['Une image très floue s’affiche sur la télé et devient nette petit à petit. C’est un film, une série, un jeu vidéo, un lieu, un tableau, un animal, un plat ou une célébrité.', 'Buzzez dès que vous la reconnaissez. Au début, elle vaut 5 points, et elle en perd un toutes les trois ou quatre secondes.', 'Quand une équipe buzze, l’image se fige. Si elle se trompe, elle ne joue plus sur cette image, et ça repart pour les autres.'], 6, 'images', .8), ecran: true },
-  lieu: E('Où est-ce ?', globe, 'vert', 'Un lieu à placer sur la carte, l’équipe la plus proche gagne', ['On vous donne le nom d’un lieu. À vous de le placer sur une carte du monde, d’Europe ou de France.', 'Touchez la carte sur votre téléphone : elle grossit, et vous pouvez corriger votre point. Validez quand vous êtes d’accord.', 'L’équipe la plus proche gagne 3 points, la deuxième 1 point. Si vous tombez pile dessus, vous gagnez 5 points.'], 5, 'lieux', 1.2),
+  lieu: E('Où est-ce ?', globe, 'vert', 'Un lieu à placer sur la carte, l’équipe la plus proche gagne', ['On vous donne le nom d’un lieu. À vous de le placer sur une carte du monde, d’Europe ou de France.', 'Touchez la carte sur votre téléphone : elle grossit, et vous pouvez corriger votre point. Validez quand vous êtes d’accord.', 'Dès qu’une équipe valide, il reste 30 secondes aux autres. L’équipe la plus proche gagne 3 points, la deuxième 1 point. Si vous tombez pile dessus, vous gagnez 5 points.'], 5, 'lieux', 1.2),
   serieux: E('Sérieusement ?!', oral, 'rose', 'Des histoires incroyables, et pourtant vraies', ['On pose à chaque équipe une question sur une histoire vraie, mais difficile à croire. Il y a quatre réponses possibles.', 'Personne n’est censé savoir : discutez, éliminez, tentez. Une bonne réponse rapporte 2 points.', 'Si vous vous trompez, les autres équipes peuvent buzzer pour prendre 1 point. On vous raconte ensuite toute l’histoire.'], 2, 'histoires', .9, true),
   prix: { ...E('C’est combien ?', prix, 'jaune', 'Un objet s’affiche, l’équipe la plus proche du vrai prix gagne la manche', ['La télé montre un objet : un paquet de pain de mie, un mascara, une console, une voiture, une folie vendue aux enchères… Il faut deviner son prix en euros.', 'On cherche le prix demandé par la marque elle-même, l’année indiquée. Si c’est le prix d’un magasin, son nom est écrit à côté.', 'Mettez-vous d’accord à voix basse et tapez votre prix sur le téléphone. Vous avez 40 secondes, et personne ne voit ce que vous écrivez.', 'Le vrai prix s’affiche ensuite. L’équipe la plus proche gagne la manche et 3 points, ou 5 points si elle tombe pile dessus, à 1 % près ou à 5 centimes près.'], 6, 'objets', 1.05), ecran: true },
   nombre: E('Au Pif', saisie, 'turquoise', 'La réponse est un nombre, approchez-vous le plus possible', ['La réponse à chaque question est un nombre. Mettez-vous d’accord et tapez votre estimation sur le téléphone, sans la dire tout haut.', 'L’équipe la plus proche gagne 3 points, la deuxième 1 point.', 'Si vous tombez exactement sur le bon nombre, vous gagnez 5 points.'], 6, 'questions', .9),
@@ -1181,7 +1185,7 @@ export const EPREUVES = {
   phrase: E('Finis ma phrase', buzzer, 'jaune', 'Des proverbes, des slogans et des citations à terminer', ['On lit le début d’un proverbe, d’un slogan ou d’une phrase connue. À vous de donner la suite.', 'Buzzez pour répondre. Un petit mot de travers, ce n’est pas grave.', 'Une bonne réponse rapporte 2 points. Si vous vous trompez, les autres équipes peuvent buzzer.'], 8, 'phrases', .4),
   traduit: E('Traduit de travers', buzzer, 'rose', 'Des titres anglais traduits mot à mot en français', ['On a traduit mot à mot un titre anglais de chanson, de film, de série ou de jeu vidéo. « Cercle de feu », par exemple, c’est « Ring of Fire ».', 'Buzzez et donnez le vrai titre. Son nom français compte aussi, s’il en a un.', 'Une bonne réponse rapporte 2 points. Si vous vous trompez, les autres équipes peuvent buzzer.'], 8, 'titres', .4),
   plusmoins: E('Le Match', oral, 'bleu', 'Deux candidats : lequel est le plus grand, le plus vieux… ?', ['On compare deux choses et on demande à votre équipe laquelle est la plus grande, la plus ancienne ou la plus rapide.', 'Parlez-en entre vous, puis répondez à voix haute.', 'Si vous avez raison, vous gagnez 2 points. Si vous avez tort, vous ne perdez rien.'], 2, 'matchs', .5, true),
-  bac: E('Petit Bac Express', bac, 'rose', 'Une lettre, cinq catégories, comme à l’école', ['On tire une lettre. Trouvez un mot qui commence par cette lettre dans chacune des cinq catégories, et tapez-les sur le téléphone.', 'Tous les téléphones de l’équipe remplissent la même feuille : ce que l’un écrit, les autres le voient et peuvent le corriger. Dès qu’une équipe a terminé, il reste 20 secondes aux autres.', 'On corrige ensemble sur la télé. Une réponse que personne d’autre n’a donnée rapporte 2 points. Si deux équipes ont la même, c’est 1 point chacune.'], 2, 'lettres', 3),
+  bac: E('Petit Bac Express', bac, 'rose', 'Une lettre, cinq catégories, comme à l’école', ['On tire une lettre. Trouvez un mot qui commence par cette lettre dans chacune des cinq catégories, et tapez-les sur le téléphone.', 'Tous les téléphones de l’équipe remplissent la même feuille : ce que l’un écrit, les autres le voient et peuvent le corriger. Dès qu’une équipe a terminé, il reste 20 secondes aux autres.', 'On corrige ensemble sur la télé. Une réponse que personne d’autre n’a donnée rapporte 2 points. Si deux équipes ont la même, c’est 1 point chacune. Et 1 point bonus pour la première équipe qui rend une copie complète.'], 2, 'lettres', 3),
   cash: E('Cash, carré ou duo', oral, 'turquoise', 'Moins vous demandez d’aide, plus vous gagnez de points', ['On vous lit une question sans les réponses. Elle est difficile, alors dites ensuite si vous la prenez en cash, en carré ou en duo.', 'En cash, vous répondez sans aide pour 4 points. En carré, on vous lit quatre réponses et ça vaut 2 points. En duo, il n’en reste que deux et ça vaut 1 point.', 'Si vous vous trompez en cash ou en carré, les autres équipes peuvent buzzer pour prendre 1 point.'], 2, 'questions', 1, true),
   carte: E('À la carte', themes, 'rose', 'Vous choisissez un thème, on vous pose trois questions dessus', ['On vous propose trois thèmes. Choisissez celui que vous préférez.', 'On vous pose trois questions sur ce thème, de plus en plus dures. La première vaut 1 point, la deuxième 2 et la troisième 3.', 'Vous pouvez en discuter entre vous. Une erreur ne coûte rien, on passe à la question suivante.'], 1, 'thèmes', 1.8, true),
   quitte: E('Quitte ou double', themes, 'violet', 'À chaque bonne réponse, vous pouvez doubler ou vous arrêter', ['Choisissez un thème parmi trois. La première question vaut 1 point.', 'Après chaque bonne réponse, vous avez le choix : prendre vos points et vous arrêter, ou tenter une question plus difficile pour doubler. Vous pouvez monter à 2, 4, puis 8 points.', 'Si vous vous trompez, vous repartez avec zéro pour cette épreuve. Les points des autres épreuves ne bougent pas.'], 1, 'thèmes', 2, true),

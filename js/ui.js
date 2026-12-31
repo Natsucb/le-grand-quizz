@@ -114,10 +114,10 @@ const defiler = () => {
 /** b : { l : la lettre, c : les cinq catégories, ok : les équipes qui ont rendu leur copie, eq : à la correction, les réponses v, leurs points p et le total n de chaque équipe }. */
 function petitBac(b, role, eq = []) {
   const tel = role === 'equipe' || role === 'buzzer';
-  if (!b.eq) return `<div class="p-bac"><b class="l-bac ${b.l === '?' ? 'attend-l' : ''}">${b.l}</b><ol>${b.c.map(c => `<li>${h(c)}</li>`).join('')}</ol></div>${b.ok?.length ? `<ul class="appuis">${b.ok.map(i => eq.find(e => e.id === i)).filter(Boolean).map(e => `<li style="${teinte(e.c)}" class="on">${h(e.n)}${ico('ok')}</li>`).join('')}</ul>` : ''}`;
+  if (!b.eq) return `<div class="p-bac"><b class="l-bac ${b.l === '?' ? 'attend-l' : ''}">${b.l}</b><ol>${b.c.map(c => `<li>${h(c)}</li>`).join('')}</ol></div>${b.ok?.length ? `<ul class="appuis">${b.ok.map(i => eq.find(e => e.id === i)).filter(Boolean).map(e => `<li style="${teinte(e.c)}" class="on">${h(e.n)}${b.prem === e.id ? '<b class="bonus">+1</b>' : ico('ok')}</li>`).join('')}</ul>` : ''}`;
   if (role === 'mj') return `<div class="p-bac"><b class="l-bac">${b.l}</b></div>`;
   const cas = (q, j) => `<td class="v${q.p[j] || 0}"><span>${h(q.v[j] || '—')}</span><b>${q.p[j] || 0}</b></td>`, max = Math.max(...b.eq.map(q => q.n));
-  return tel ? '' : `<div class="p-bac copie n${b.eq.length}"><table><tr><th class="l-bac">${b.l}</th>${b.c.map(c => `<th>${h(c)}</th>`).join('')}<th>Total</th></tr>${b.eq.map(q => { const e = eq.find(x => x.id === q.id); return e ? `<tr style="${teinte(e.c)}" class="${b.fini && q.n === max && max ? 'gagne' : ''}"><th>${h(e.n)}</th>${b.c.map((_, j) => cas(q, j)).join('')}<th class="tot">${q.n}</th></tr>` : ''; }).join('')}</table></div>`;
+  return tel ? '' : `<div class="p-bac copie n${b.eq.length}"><table><tr><th class="l-bac">${b.l}</th>${b.c.map(c => `<th>${h(c)}</th>`).join('')}<th>Total</th></tr>${b.eq.map(q => { const e = eq.find(x => x.id === q.id); return e ? `<tr style="${teinte(e.c)}" class="${b.fini && q.n === max && max ? 'gagne' : ''}"><th>${h(e.n)}${q.prem ? '<small class="bonus">+1 bonus</small>' : ''}</th>${b.c.map((_, j) => cas(q, j)).join('')}<th class="tot">${q.n}</th></tr>` : ''; }).join('')}</table></div>`;
 }
 /* ---------- Le Curseur ---------- */
 /** a : { g, d : les deux bouts, pts : les curseurs des équipes (x en % de la ligne), but : { x, z : les zones [demi-largeur, points], txt } }. */
@@ -188,7 +188,7 @@ function mappe(m, eq = [], role) {
   return `<figure class="visuel photo mappe" style="--r:${r.toFixed(3)}"><div ${role === 'mj' && !m.but ? 'data-poser' : ''}><img src="img/cartes/${m.c}.svg" alt="${CARTES[m.c].nom}" style="width:${100 * z}%;height:${100 * z}%;left:${-100 * x0 * z}%;top:${-100 * y0 * z}%">${m.pts.map((p, i) => { const e = eq.find(q => q.id === p.id); return e ? `<i class="pin ${t ? 'tombe' : ''}" style="${teinte(e.c)};${pose(p.x, p.y)};--t:${(m.pts.length - i) * 160 - t}ms"></i>` : ''; }).join('')}${m.but ? `<i class="but ${t ? 'tombe' : ''}" style="${pose(...m.but)};--t:${m.pts.length * 160 + 500 - t}ms"></i>` : ''}</div></figure>`;
 }
 export const badgeMode = m => `<span class="mode">${ico(m[0])}${m[1]}</span>`;
-const PAROLE = { ecrit: ['tel', 'En silence, on écrit'], point: ['lieu', 'Placez votre point, en silence'], buzz: ['buzz', 'On buzze avant de parler'], mj: ['mj', 'La parole est au maître du jeu'], att: ['eye', 'Et la bonne réponse est…'], stop: ['timer', 'On compte en silence'], code: ['tel', 'Cherchez ensemble, à voix basse'], lire: ['eye', 'Lisez bien, on ne répond pas encore'] };
+const PAROLE = { ecrit: ['tel', 'En silence, on écrit'], point: ['lieu', 'Placez votre point, en silence'], vite: ['timer', 'Une équipe a validé, faites vite !'], buzz: ['buzz', 'On buzze avant de parler'], mj: ['mj', 'La parole est au maître du jeu'], att: ['eye', 'Et la bonne réponse est…'], stop: ['timer', 'On compte en silence'], code: ['tel', 'Cherchez ensemble, à voix basse'], lire: ['eye', 'Lisez bien, on ne répond pas encore'] };
 /** Bandeau « qui a la parole ? » ; moi : l'équipe qui regarde (rien pour la TV). */
 export function bandeauParole(p, eq, moi) {
   if (!p) return ''; const e = p.id && eq.find(x => x.id === p.id); if (p.id && !e) return '';

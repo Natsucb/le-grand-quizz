@@ -40,7 +40,7 @@ Il y a trois façons de répondre, rappelées au début de chaque épreuve :
 - **buzzer puis écrire** quelques lettres et choisir dans les suggestions (blind tests, photos, emojis, répliques). Les petites fautes de frappe sont acceptées ;
 - **répondre à voix haute** : le téléphone d'une autre équipe affiche la bonne réponse et deux boutons, « Juste » et « Faux ».
 
-Les équipes choisissent elles-mêmes leurs thèmes. « Pause » est sur chaque téléphone et sur la télé. Si la page de la télé se recharge, touchez « Reprendre la partie ». Au Petit Bac, les équipes contestent elles-mêmes les mots des autres.
+Les équipes choisissent elles-mêmes leurs thèmes. « Pause » est sur chaque téléphone et sur la télé. Si la page de la télé se recharge, touchez « Reprendre la partie ». Au Petit Bac, les équipes contestent elles-mêmes les mots des autres, et la première copie complète rapporte 1 point bonus.
 
 **La régie** (`js/regie.js`) est sur le téléphone de la première équipe inscrite (bouton couronne) et sur la télé : avancer, passer une question ou une épreuve, corriger les points, changer le programme et les réglages, lancer un bruitage. Elle ne montre jamais une réponse. Si ce téléphone s'éteint, l'équipe suivante prend le relais.
 
@@ -80,7 +80,7 @@ Dans les réglages, avec ou sans maître du jeu (`js/apero.js`). L'équipe qui g
 - **Le Coffre** : quatre petites énigmes (une suite, un calcul, un jeu de lettres, une question) donnent un code à quatre chiffres. La première équipe qui l'ouvre gagne 5 points. Un mauvais code bloque le clavier 8 secondes. Si personne ne trouve, un chiffre est donné, puis un deuxième, et le coffre vaut 1 point de moins à chaque fois. Les 140 énigmes sont dans `data/coffre.js`.
 - **C'est combien ?** : un objet s'affiche sur la TV, chaque équipe tape son prix en euros sur son téléphone, en secret. Le vrai prix tombe, et la plus proche gagne la manche (3 points, ou 5 à 1 % près). Il faut une TV.
 - **Au buzzer** : blind tests, répliques, emojis, etc.
-- **Un point sur la carte** : dans Où est-ce ?, chaque équipe place un lieu sur la carte de son téléphone. La plus proche gagne.
+- **Un point sur la carte** : dans Où est-ce ?, chaque équipe place un lieu sur la carte de son téléphone. La plus proche gagne. Dès qu’une équipe valide, il reste 30 secondes aux autres.
 - **Réponse écrite** (facultatif) : Au Pif, C'est combien ?, Petit Bac, et l'offre secrète de Qui dit mieux ? sont les seules épreuves où l'on écrit sur le téléphone.
 
 Une ligne « À faire » indique au maître du jeu quoi lire et quoi attendre à chaque étape. Le bouton « Comment jouer » résume tout.
