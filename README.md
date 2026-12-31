@@ -3,7 +3,7 @@
 Un jeu télé à la maison : avec ou sans maître du jeu, des équipes, 54 épreuves, un buzzer sur chaque téléphone, un jingle par épreuve.
 On joue tous dans la même pièce ; le site sert de support.
 
-**Jouer : https://natsucb.github.io/le-grand-quizz/**
+**Jouer : https://legrandquizz.com/**
 
 ## Lancer une partie
 
