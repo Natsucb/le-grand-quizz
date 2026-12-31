@@ -1,14 +1,14 @@
 // Décor « Néon » (le premier plateau, au choix du maître du jeu). La télé en 3D : un vrai plateau, avec sa salle, son public, ses lumières, ses pupitres et ses mascottes. Chargé seulement sur la télé, et seulement si elle en est capable ; sinon js/plateau.js garde la version dessinée.
 import * as T from '../vendor/three.mjs'; import { COULEURS, LENTEUR, classement, humeur, humeurPr } from './ui.js'; import { familleDe } from './decors.js'; import { creerMascotte, vinyle } from './mascottes3d.js'; import { lireTenue } from './mascottes.js'; import { EMOTES, pose, bulle } from './emotes.js';
-import { chargerFormes, forme, matiereNeuve, objetEpreuve } from './formes3d.js'; import { creerSalle, MUR, AMBIANCES, MOBILIER } from './neon-salle.js'; import { neigePupitre } from './studio-noel.js'; import { guirlandePupitre } from './neon-an.js'; import { fete } from './saison.js'; import { creerScene, ZP } from './neon-jeux.js'; import { decorReflete } from './neon-lumiere.js'; import { ico } from './icones.js'; import { creerIle3d } from './studio-ile.js'; import { energie } from './audio.js'; import { trop3d } from './plateau.js'; import { mot, titre, preparerLettre, mat, serre, approche, rebond, doux, hasard, toile, jeter, icone } from './studio-relief.js';
+import { chargerFormes, forme, matiereNeuve, objetEpreuve } from './formes3d.js'; import { creerSalle, MUR, AMBIANCES, MOBILIER } from './neon-salle.js'; import { neigePupitre } from './studio-noel.js'; import { guirlandePupitre } from './neon-an.js'; import { fete } from './saison.js'; import { creerScene, ZP } from './neon-jeux.js'; import { decorReflete } from './neon-lumiere.js'; import { ico } from './icones.js'; import { creerAllure } from './allure.js'; import { creerIle3d } from './studio-ile.js'; import { energie } from './audio.js'; import { trop3d } from './plateau.js'; import { mot, titre, preparerLettre, mat, serre, approche, rebond, doux, hasard, toile, jeter, icone } from './studio-relief.js';
 const params = new URLSearchParams(location.search), immobile = () => matchMedia('(prefers-reduced-motion:reduce)').matches;
 /* Les niveaux de détail. Quand l'écran peine, on enlève des effets (halos, ombres, reflets, une partie du public), jamais de la netteté : px ne passe pas sous 1. pas : une image dessinée sur deux, régulière. */
 const NIVEAUX = [{ px: 1, foule: .6, pas: 2 }, { px: 1, foule: .8 }, { px: 1, foule: 1, refl: .22, ombre: 1 }, { px: 1.25, foule: 1, refl: .3, ombre: 1, halo: 4 }, { px: 1.5, foule: 1, refl: .5, ombre: 1, halo: 2 }, { px: 2, foule: 1, refl: .5, ombre: 1, halo: 2 }], MAX = NIVEAUX.length - 1;
 const memoire = v => { try { if (v === undefined) return parseInt(localStorage.getItem('lgq-niveau')); localStorage.setItem('lgq-niveau', v); } catch {} };
 /** Le niveau à ne pas dépasser sur cet appareil, retenu trois jours. */
 const plafondVu = v => { try { if (v !== undefined) return localStorage.setItem('lgq-plafond', v + '|' + Date.now()); const [n, d] = (localStorage.getItem('lgq-plafond') || '').split('|'); return n && Date.now() - d < 2592e5 ? Math.max(0, +n) : MAX; } catch { return MAX; } };
-/** tropLent : appelé si l'écran n'arrive pas à suivre ; la télé reprend alors son décor dessiné. */
-export async function creerStudio({ tropLent, heure, ilePrete }) {
+/** arret(cause) : la 3D s'arrête. « lent » : l'écran n'arrive pas à suivre, on garde le décor dessiné. « perdu » (l'appareil a repris sa mémoire graphique) ou « erreur » : la télé la relance. */
+export async function creerStudio({ arret, heure, ilePrete }) {
   await Promise.all([...['40px Bagel', '800 40px Brico', '700 40px Brico'].map(f => document.fonts.load(f, 'Aé1').catch(() => {})), chargerFormes(['n-pupitre', 'n-dome', 'n-socle', 'n-colonne', ...MOBILIER])]);
   const toileEl = document.createElement('canvas'); toileEl.className = 'studio'; const R = new T.WebGLRenderer({ canvas: toileEl, antialias: true, powerPreference: 'high-performance' }); R.debug.checkShaderErrors = false; R.toneMapping = T.NeutralToneMapping; R.toneMappingExposure = 1.02; R.shadowMap.type = T.PCFShadowMap; R.setClearColor('#04020C');
   const S = new T.Scene(), cam = new T.PerspectiveCamera(36, 16 / 9, .5, 160); { const p = new T.PMREMGenerator(R); S.environment = p.fromScene(decorReflete(), .03).texture; S.environmentIntensity = .44; p.dispose(); }
@@ -173,25 +173,9 @@ export async function creerStudio({ tropLent, heure, ilePrete }) {
         for ( int i = 0; i < 4; i ++ ) { vec3 c = texture2D( tDiffuse, vUv + d * vec2( i < 2 ? -1. : 1., i % 2 == 0 ? -1. : 1. ) ).rgb; float s = c.r + c.g + c.b; if ( ! ( s < 1e4 ) ) c = vec3( 0. ); c = clamp( c, 0., 4. ); float k = 1. / ( 1. + luminance( c ) * 2. ); texel.rgb += c * k; w += k; } texel = vec4( texel.rgb / w, 1. );`); f.needsUpdate = true;
     } compo.addPass(halo); halo.setSize(larg * px * 2 / hr, hautE * px * 2 / hr); compo.addPass(new T.OutputPass()); }
   }
-  /* La qualité suit ce que l'écran sait faire, mesuré par tranches de 2 secondes : des images sautées qui durent enlèvent des effets ; un écran à l'aise en regagne, mais jamais en pleine question. */
   const LEGER = /intel|uhd|iris|radeon\(tm\) graphics|vega \d|adreno|mali|powervr/i.test(carte()) && !/\barc\b/i.test(carte()), HAUT = () => (devicePixelRatio || 1) < 1.25 ? 3 : MAX; // au-delà du niveau 3, on ne gagne qu'en finesse : inutile sur un écran ordinaire
-  regler(force ? Math.min(MAX, +force) : Math.min(3, plafondVu(), Math.max(1, memoire() || (LEGER ? 2 : 3)))); const bruts = [], rendus = [], echecs = {}, tenu = {}; let ecran = 1 / 60, mesure = 0, tranche = 0, repos = 2, lents = 0, aise = 0, tard = 0, plafond = plafondVu();
-  /** Une image dessinée sur combien ? Au-delà de 100 Hz, dessiner à chaque rafraîchissement ferait chauffer pour rien : on vise 60 à 90 images par seconde, régulières. */
-  const cadence = () => Math.max(1, Math.floor(1 / (60 * ecran) + .15)) * (ecran > 1 / 45 ? 1 : NIVEAUX[niv].pas || 1);
-  function changer(n) { regler(n); memoire(n); repos = 1; lents = aise = tard = 0; }
-  /** brut : le temps depuis le dernier rafraîchissement ; rendu : depuis la dernière image dessinée (0 si celle-ci est passée) ; calme : on n'est pas en train de jouer. */
-  function juger(brut, rendu, calme) {
-    if (force || document.hidden || brut > .5) return; bruts.push(brut); if (rendu) rendus.push(rendu); mesure += brut; if (mesure < 2) return;
-    const T = Math.min(1 / 50, ecran), seuil = (cadence() + .6) * T, n = rendus.length || 1, f = rendus.filter(d => d > seuil).length / n, m = rendus.reduce((x, d) => x + d, 0) / n; bruts.sort((x, y) => x - y); ecran = Math.max(1 / 250, bruts[bruts.length / 5 | 0]); bruts.length = rendus.length = 0; mesure = 0; tranche++;
-    if (repos > 0) return void repos--; // les premières secondes et juste après un changement, tout se met en place
-    const grave = m > 1 / 26;
-    if (niv > 0 && f > .1) {
-      aise = 0; lents += grave ? 2 : 1; if (lents < 2) return; echecs[niv] = (echecs[niv] || 0) + 1; if (echecs[niv] > 1 || !(tenu[niv] > 4)) plafondVu(plafond = niv - 1); // trop lourd ici, et pas seulement un mauvais moment : on n'y revient plus avant quelques jours
-      return changer(Math.max(0, niv - (grave ? 2 : 1)));
-    }
-    lents = 0; tenu[niv] = (tenu[niv] || 0) + 1; if (niv === 0 && m > 1 / 28) { if (++tard > 3) { trop3d(); tropLent(); } return; } tard = 0;
-    if (f < .015) aise++; else aise = 0; if (calme && aise >= (Object.keys(echecs).length ? 15 : 4) && niv < Math.min(HAUT(), plafond)) changer(niv + 1);
-  }
+  const depart = force ? Math.min(MAX, +force) : Math.min(3, plafondVu(), Math.max(1, memoire() || (LEGER ? 2 : 3))); regler(depart);
+  const allure = creerAllure({ niveaux: NIVEAUX, depart, force, plafond: plafondVu, haut: HAUT, regler: n => { regler(n); memoire(n); }, trop: c => arreter(c) });
   let chrono = null, vivant = true, musique = 0, presse = false;
   /* Ce qu'on entend fait vivre le plateau. Pendant un extrait de blind test (illisible pour la page), un balancement régulier le remplace. */
   function ecouter(dt) { const e = energie(), n = e.extrait ? .42 + .2 * Math.sin(temps * 3.1) + .1 * Math.sin(temps * 1.35) : e.n || e.b ? e.n * .5 + e.b * .5 : .1 + .06 * Math.sin(temps * 1.1); musique = approche(musique, immobile() ? 0 : serre(n), dt, n > musique ? 7 : 3); }
@@ -211,9 +195,17 @@ export async function creerStudio({ tropLent, heure, ilePrete }) {
     if (niv > 3 || ++nImage & 1) R.shadowMap.needsUpdate = true; if (salle.sol.force.value) salle.refleter(R, cam); compo ? compo.render() : R.render(S, cam);
   }
   let passe = 0, retenu = 0;
-  const boucle = n => { if (!vivant) return; const dt = (n - der) / 1000; der = n; retenu += dt; const calme = !V || surIle && ['choix', 'gains', 'tour'].includes(V.il?.et) || V.phase === 'salon' || V.phase === 'scores'; if (++passe % cadence()) { juger(dt, 0, calme); return requestAnimationFrame(boucle); } const d = retenu; retenu = 0; try { image(Math.min(.06, Math.max(.001, d))); } catch (e) { console.warn('Décor 3D arrêté', e); return tropLent(); } if (vivant) { if (!T3 && !surIle) preparerLettre(); juger(dt, d, calme); requestAnimationFrame(boucle); } };
-  const taille = () => { regler(niv); composer(); }; addEventListener('resize', taille); toileEl.addEventListener('webglcontextlost', e => { e.preventDefault(); if (vivant) tropLent(); });
-  function detruire() { if (!vivant) return; vivant = false; if (surIle) ile.cacher(); noirIle.remove(); removeEventListener('resize', taille); toileEl.remove(); document.body.classList.remove('d3', 'titre-3d', 'gros-plan'); if (page) page.style.cssText = ''; R.dispose(); }
+  /** Plus rien à dessiner ici. Mémoire graphique perdue alors que la télé était allumée : on repartira un cran plus léger. */
+  const arreter = cause => { if (!vivant) return; if (cause === 'lent') trop3d(); else if (cause === 'perdu' && !document.hidden && !force) memoire(Math.max(1, niv - 1)); arret(cause); };
+  let rates = 0;
+  const boucle = n => {
+    if (!vivant) return; const dt = (n - der) / 1000; der = n; retenu += dt; if (allure.sonder(dt)) return requestAnimationFrame(boucle);
+    const attente = !V || V.phase === 'salon', calme = attente || surIle && ['choix', 'gains', 'tour'].includes(V.il?.et) || V.phase === 'scores'; if (++passe % allure.cadence()) { allure.juger(dt, 0, calme, attente); return requestAnimationFrame(boucle); }
+    const d = retenu; retenu = 0; try { image(Math.min(.06, Math.max(.001, d))); rates = 0; } catch (e) { console.warn('Décor 3D : image ratée', e); if (++rates > 30) return arreter('erreur'); } // une image ratée ne se voit pas ; une demi-seconde d'images ratées, si
+    if (vivant) { if (!T3 && !surIle) preparerLettre(); allure.juger(dt, d, calme, attente); requestAnimationFrame(boucle); }
+  };
+  const taille = () => { regler(niv); composer(); }; addEventListener('resize', taille); toileEl.addEventListener('webglcontextlost', e => { e.preventDefault(); arreter('perdu'); });
+  function detruire() { if (!vivant) return; vivant = false; if (surIle) ile.cacher(); noirIle.remove(); removeEventListener('resize', taille); toileEl.remove(); document.body.classList.remove('d3', 'titre-3d', 'gros-plan'); if (page) page.style.cssText = ''; R.dispose(); R.forceContextLoss?.(); }
   document.body.prepend(toileEl); document.body.classList.add('d3'); salle.colorer('nuit', true); salle.changer('studio');
   if (params.has('pas')) { R.info.autoReset = false; window.__studio = { image, scene: () => surIle ? ile.S : S, ile: () => surIle, get temps() { return temps; }, info: () => { const i = { ...R.info.render }; R.info.reset(); return i; } }; } else requestAnimationFrame(n => { der = n; requestAnimationFrame(boucle); });
   return {
