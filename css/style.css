@@ -644,3 +644,19 @@ button.tete[data-emote]{position:relative;overflow:visible;padding:0;border:0;ba
 .a-apero .tv-podium:not(.mural){padding-left:29vw}.a-apero .tv-podium.final:not(.mural){padding-left:28vw}
 .verre-tv{position:fixed;left:1.6vw;top:12vh;z-index:28;display:flex;gap:.6em;align-items:center;padding:1.3vh 1.3vw;border-radius:1.8vh;background:var(--eq);color:var(--eqt);box-shadow:0 0 0 .3vh #fff,0 1vh 3vh rgb(0 0 0/.4);font:700 2.6vh/1.15 var(--texte);animation:ap-monte .35s cubic-bezier(.2,1.3,.4,1)}.verre-tv b{display:block;font-weight:800;font-size:1.1em}.verre-tv .ico{width:5vh;height:5vh}@keyframes ap-monte{from{transform:translateX(-120%)}}
 @media(prefers-reduced-motion:reduce){.apero-tv .ap-don,.verre-tv{animation:none}}
+/* Minuit, le 31 décembre */
+.minuit.proche{position:fixed;right:1.3vw;top:1.4vh;z-index:26;display:flex;gap:.5em;align-items:center;padding:.45em .85em .55em;border-radius:1.6vh;background:#FFC61A;color:#16103A;font:700 max(14px,2.6vh)/1 var(--texte);box-shadow:0 .5vh 1.6vh rgb(13 8 48/.35);pointer-events:none}.minuit.proche b{font-weight:800;font-variant-numeric:tabular-nums}.minuit.presque{font-size:max(16px,3.3vh)}body:not(.d3) .code-tv:has(~.minuit.proche){display:none}body.d3 .minuit.proche{right:auto;left:1.2vw;top:9.4vh}
+.minuit.plein{position:fixed;inset:0;z-index:65;display:grid;align-content:center;justify-items:center;gap:min(2.6vh,3vw);padding:4vh 5vw;text-align:center;overflow:hidden;color:#FFF3D0;background:radial-gradient(70% 60% at 50% 42%,#3A2A86,#1A1046 62%,#0D0830);animation:mi-vient .5s ease-out}.minuit.voeux{animation:none}
+.minuit.plein p{font:800 min(8vh,7.4vw)/1.1 var(--titre)}.minuit.plein strong{font:800 min(46vh,56vw)/1 var(--texte);letter-spacing:-.03em;font-variant-numeric:tabular-nums;color:#FFC94F;text-shadow:0 .035em 0 #9A6200;animation:mi-tombe .55s cubic-bezier(.2,1.1,.4,1)}
+.minuit.voeux p{font-size:min(13vh,13vw);color:#fff}.minuit.voeux strong{font-size:min(34vh,34vw)}.minuit.plein .mi-petit{font:700 min(4.4vh,5.4vw)/1.2 var(--texte);color:#FFF3D0}
+.mi-troupe{display:flex;justify-content:center;gap:1vw}.mi-troupe span{animation:mi-saute 1.3s calc(var(--i)*-.27s) ease-in-out infinite alternate}.mi-troupe img{height:min(17vh,26vw);width:auto;display:block}.minuit .b{margin-top:1vh}
+.confettis{z-index:66}@keyframes mi-vient{from{opacity:0}}@keyframes mi-tombe{from{transform:scale(1.22);opacity:.35}}@keyframes mi-saute{to{transform:translateY(-1.6vh)}}
+@media(prefers-reduced-motion:reduce){.minuit.plein,.minuit.plein strong,.mi-troupe span{animation:none}}
+/* Voyelles volées : une longue expression et sa réponse tiennent ensemble à l'écran */
+.tv:not(.d3) .tv-scene.rev:has(.lettres){gap:1.6vh}.tv:not(.d3) .tv-scene.rev .lettres{font-size:min(9vh,5vw);line-height:1.15}.tv:not(.d3) .tv-scene.rev:has(.lettres) .reponse{padding:1.6vh 5vmin 2.2vh}.tv:not(.d3) .tv-scene.rev:has(.lettres) .reponse strong{font-size:clamp(34px,min(9.5vh,64vw/(var(--m,8)*.6)),110px);line-height:1.05}
+/* Podium final : un long nom d'équipe rétrécit au lieu de pousser les autres marches hors de l'écran */
+.marches li{grid-template-columns:minmax(0,1fr);container-type:inline-size}.marches li>div{box-sizing:border-box}.marches b{font-size:min(1em,88cqw/(var(--m,8)*.62))}
+@media(max-width:600px){.mj .final h1{font-size:clamp(28px,9.4vw,46px)}}
+/* Maître du jeu sur téléphone : les huit boutons du haut tiennent toujours, même sur un petit écran */
+@media(max-width:560px){.mj-barre .outils{gap:4px;width:100%}.mj-barre .outil{flex:1 1 0;min-width:0;width:auto;max-width:52px;font-size:19px}}
+@media(max-width:700px){.copies th:first-child{position:sticky;left:0;z-index:1;background:#fff;box-shadow:6px 0 0 #fff}}

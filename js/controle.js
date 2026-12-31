@@ -1,5 +1,5 @@
 // « Tout est prêt ? » : vérifie avant la soirée ce qui peut tomber en panne. Chaque essai passe par le même chemin que le jeu.
-import { ico, h, pl, teinte, liste } from './ui.js'; import { creerClient } from './net.js'; import { BANQUES, melange } from './contenu.js'; import * as son from './audio.js';
+import { ico, h, pl, teinte, liste, ailleurs } from './ui.js'; import { creerClient } from './net.js'; import { BANQUES, melange } from './contenu.js'; import * as son from './audio.js';
 
 let etats = {}, tour = 0, oreille = null; // oreille : null (pas essayé), 'joue', 'oui', 'non'
 export const buzzers = new Set(); // téléphones dont on a déjà entendu le buzzer
@@ -15,7 +15,7 @@ const lisible = async url => {
   return delai(5000, ok => fetch(url, { mode: 'no-cors', signal: stop.signal }).then(() => ok(true), () => ok(false))).finally(() => stop.abort());
 };
 const extrait = async m => { const s = await son.sources(m), essais = {}; for (let u = s.immediat || await s.suivant(essais); u; u = await s.suivant(essais)) if (await lisible(u)) return true; return false; };
-const image = x => { const essai = u => delai(8000, ok => { const i = new Image(); i.referrerPolicy = 'no-referrer'; i.onload = () => ok(true); i.onerror = () => ok(false); i.src = u; }); return essai(x.img).then(v => v || (/upload\.wiki.*\/thumb\//.test(x.img) ? essai(x.img.replace('upload.wiki', 'thumb.wiki')) : false)); };
+const image = x => { const essai = u => delai(8000, ok => { const i = new Image(); i.referrerPolicy = 'no-referrer'; i.onload = () => ok(true); i.onerror = () => ok(false); i.src = u; }); return [x.img, ...ailleurs(x.img)].reduce((p, u) => p.then(v => v || essai(u)), Promise.resolve(false)); };
 const compter = l => Promise.all(l.map(p => p.catch(() => false))).then(r => r.filter(Boolean).length);
 
 /** Lance les essais automatiques ; suite() redessine l'écran à chaque résultat. */

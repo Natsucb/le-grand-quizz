@@ -139,7 +139,6 @@ food|Quel cocktail ne contient pas de rhum ?|Le Bloody Mary|Le mojito|La piña c
 food|Laquelle n'est pas une sorte de riz ?|Le boulgour|Le basmati|L'arborio|Le thaï|Il vient du blé.
 jv|Quel personnage n'est pas de Nintendo ?|Sonic|Link|Kirby|Yoshi|C'est la mascotte de Sega. Il est bleu pour aller avec le logo de la marque.
 jv|Quel jeu n'est pas un jeu de tir ?|« Les Sims »|« Call of Duty »|« Counter-Strike »|« Halo »|On y fait surtout le ménage, et on retire l'échelle de la piscine. Tout le monde l'a fait.
-jv|Lequel n'est pas un Pokémon ?|Agumon|Salamèche|Carapuce|Bulbizarre|C'est un Digimon. À ne pas confondre dans une cour de récré.
 anime|Qui n'est pas dans « One Piece » ?|Gohan|Nami|Sanji|Chopper|Il est dans « Dragon Ball ».
 disney|Laquelle n'est pas une princesse Disney ?|Fiona|Ariel|Belle|Mulan|Elle vient de « Shrek », des studios DreamWorks.
 disney|Quel film n'est pas de Disney ?|« Shrek »|« Dumbo »|« Mulan »|« Bambi »|Il est de DreamWorks. Le film se moque de Disney d'un bout à l'autre.
@@ -201,7 +200,6 @@ snack|Laquelle n'est pas une barre chocolatée ?|Dragibus|Lion|Snickers|Nuts|Ce 
 toutou|Laquelle n'est pas une race de chat ?|Le carlin|Le persan|Le birman|Le bengal|C'est un petit chien au nez tout écrasé.
 dino|Lequel n'est pas un dinosaure ?|Le mammouth|Le diplodocus|L'iguanodon|L'allosaure|C'est un mammifère, il est venu bien plus tard.
 record|Laquelle n'a jamais été la plus haute tour du monde ?|La tour Montparnasse|La tour Eiffel|L'Empire State Building|Les Petronas, en Malaisie|
-noelt|Lequel n'est pas un renne du Père Noël ?|Flocon|Danseur|Tornade|Cupidon|Les autres : Furie, Fringant, Comète, Tonnerre et Éclair.
 college|Lequel n'est pas un verbe du troisième groupe ?|Finir|Prendre|Voir|Courir|Il fait « nous finissons », il est donc du deuxième.
 jo|Laquelle n'a jamais accueilli les Jeux d'été ?|Madrid|Barcelone|Rome|Munich|Elle a été candidate plusieurs fois, sans succès.
 basket|Laquelle n'est pas une équipe de NBA ?|Les Cowboys|Les Nets|Les Suns|Le Jazz|Ils jouent au football américain, à Dallas.
@@ -249,11 +247,8 @@ swars|Lequel n'est pas une planète de « Star Wars » ?|Pandora|Tatooine|Hoth|N
 heros|Lequel n'est pas un Avenger ?|Batman|Thor|Hulk|Hawkeye|Il est chez DC, la concurrence.
 foot|Lequel n'a jamais joué au PSG ?|Zinédine Zidane|Neymar|Ronaldinho|David Beckham
 celeb|Qui n'est pas un ou une Kardashian ?|Gigi|Kim|Khloé|Kourtney|C'est Gigi Hadid, mannequin.
-polar|Lequel n'est pas un détective ?|Moriarty|Hercule Poirot|Columbo|Sherlock Holmes|C'est l'ennemi de Holmes, professeur de maths le jour.
-voyage|Laquelle n'est pas une ville d'Italie ?|Séville|Milan|Naples|Turin
 amour|Lequel n'est pas un couple célèbre ?|Laurel et Hardy|Roméo et Juliette|Tristan et Iseut|Bonnie et Clyde|Un duo, oui. Un couple, non.
 tele|Laquelle n'est pas une chaîne de télé ?|RTL2|Arte|W9|M6|C'est une radio.
-myst|Lequel ne porte pas malheur, d'après la superstition ?|Le trèfle à quatre feuilles|Le chat noir|Le miroir cassé|Le vendredi 13
 geo|Quel pays n'est pas en Amérique du Sud ?|Le Costa Rica|Le Pérou|Le Chili|L'Uruguay|Il est en Amérique centrale. Et il n'a plus d'armée depuis 1948.
 geo|Quel fleuve ne coule pas en Europe ?|L'Orénoque|Le Danube|Le Rhin|La Tamise|Il coule au Venezuela.
 hist|Qui n'a pas été empereur ?|Louis XIV|Napoléon Ier|Charlemagne|Auguste|Roi seulement, si l'on ose dire.
@@ -270,7 +265,6 @@ food|Lequel n'est pas un plat végétarien ?|Le cassoulet|La ratatouille|Le grat
 disney|Lequel n'est pas un animal ?|Lumière|Baloo|Dumbo|Simba|C'est un chandelier. Très bien élevé.
 marque|Quelle marque n'est pas japonaise ?|Samsung|Toyota|Sony|Nintendo|Elle est coréenne.
 lang|Lequel n'est pas un signe de ponctuation ?|L'accent aigu|La virgule|Le point-virgule|Les deux-points|Le point-virgule, lui, est en danger ; protégeons-le.
-jv|Quel jeu n'est pas de Nintendo ?|« Crash Bandicoot »|« Zelda »|« Animal Crossing »|« Metroid »|Il était même la mascotte de la PlayStation, en face.
 polar|Quel objet n'est pas une arme du Cluedo ?|La tronçonneuse|Le chandelier|La clé anglaise|La corde|Le chandelier suffisait.
 mer|Lequel ne vit pas dans la mer ?|Le têtard|L'oursin|La méduse|L'hippocampe|Il grandit dans l'eau douce, puis il devient grenouille.
 `;

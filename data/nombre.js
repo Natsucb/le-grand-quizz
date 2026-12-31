@@ -229,10 +229,7 @@ boulot|En quelle année les Français ont-ils eu leurs premiers congés payés ?
 boulot|Quelle est la durée légale du travail par semaine en France ?|35|heures|C'était 39 heures avant 2000, et 40 en 1936.
 philo|Quel âge avait Pascal quand il a commencé à inventer sa machine à calculer ?|19|ans|C'était pour aider son père, qui comptait les impôts à Rouen.
 mer|Combien de jours a duré la victoire de Charlie Dalin au Vendée Globe 2024-2025, sans compter les heures ?|64|jours|64 jours et 19 heures. Le record d'avant était de 74 jours.
-web|En quelle année Facebook a-t-il été créé ?|2004||Au début, il fallait être étudiant à Harvard pour s'inscrire.
 treal|En quelle année « Secret Story » a-t-elle commencé en France ?|2007||
-snack|Combien de grammes de sucre y a-t-il dans une canette de Coca-Cola ?|35|grammes|Presque six morceaux.
-toutou|Quel âge avait le chat le plus vieux du monde à sa mort ?|38|ans|Creme Puff, au Texas. Son maître lui donnait du bacon, des œufs et un peu de vin rouge.
 dino|Combien de mètres mesurait un grand T. rex, du nez à la queue ?|12|mètres|Pour huit ou neuf tonnes.
 record|Combien de mètres mesure la baguette record, cuite à Suresnes en 2024 ?|140|mètres|Elle a repris le record aux Italiens. Les morceaux ont été distribués avec du Nutella.
 noelt|En quelle année Mariah Carey a-t-elle sorti « All I Want for Christmas Is You » ?|1994||Le titre a mis 25 ans à devenir numéro un aux États-Unis.
@@ -253,7 +250,6 @@ meteo|Quel est le record de chaleur en France, à Vérargues, en juin 2019 ?|46|
 jardin|Combien de kilos pesait la plus grosse citrouille du monde en 2023 ?|1247|kilos|Le poids d'une petite voiture. Elle venait des États-Unis, et elle avait même un prénom : Michael Jordan.
 pain|Combien de baguettes la France produit-elle par an, environ, en milliards ?|6|milliards|Presque 200 par seconde.
 antik|En quelle année Jules César a-t-il été assassiné, avant notre ère ?|44|avant J.-C.|Le 15 mars, de vingt-trois coups de couteau, en plein Sénat.
-cheva|En quelle année Jeanne d'Arc a-t-elle été brûlée à Rouen ?|1431||Elle avait 19 ans. L'Église l'a rejugée et innocentée vingt-cinq ans plus tard.
 pirate|En quelle année est sorti le premier « Pirates des Caraïbes » ?|2003||Disney s'inquiétait beaucoup : Johnny Depp jouait bizarrement et avait des dents en or.
 espion|En quelle année est sorti « James Bond 007 contre Dr No », le premier film ?|1962||Sean Connery portait déjà une moumoute.
 scene|En quelle année Molière est-il mort, juste après une représentation ?|1673||Le 17 février, quelques heures après avoir joué « Le Malade imaginaire ».

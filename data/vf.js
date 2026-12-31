@@ -276,7 +276,6 @@ etr|Le chinois s'écrit avec un alphabet de 200 lettres.|F|Ce sont des caractèr
 boulot|En France, la loi interdit en principe de déjeuner à son poste de travail.|V|Le Code du travail le dit toujours. Il y a des exceptions, surtout dans les petites entreprises.
 boulot|Le goûteur de nourriture pour chiens est un vrai métier.|V|Certains fabricants font tester les croquettes à des humains. En général, ils recrachent.
 boulot|Le travail du dimanche est interdit à tout le monde en France.|F|Les hôpitaux, les restaurants, les boulangeries, les musées… Plusieurs millions de gens travaillent le dimanche.
-philo|Nous n'utilisons que 10 % de notre cerveau.|F|On utilise presque toutes les zones, même en dormant. Ce mythe a quand même donné un film à Luc Besson, « Lucy ».
 philo|Socrate n'a jamais écrit de livre.|V|On le connaît surtout grâce à son élève Platon.
 philo|Freud avait souvent un chien avec lui pendant ses séances.|V|Un chow-chow nommé Jofi. Quand elle se levait, la séance était finie.
 mer|Le porte-avions Charles-de-Gaulle est propulsé à l'énergie nucléaire.|V|C'est le seul au monde, en dehors de ceux des États-Unis.
@@ -289,7 +288,6 @@ treal|« Koh-Lanta » est une idée française.|F|L'original vient de Suède, en
 treal|Dans « Loft Story », les candidats dormaient dans une vraie maison de banlieue.|F|C'était un décor construit à La Plaine Saint-Denis, avec 26 caméras.
 snack|La barbe à papa a été inventée avec l'aide d'un dentiste.|V|William Morrison, en 1897. Il s'assurait peut-être des clients.
 snack|On ne peut pas acheter de Kinder Surprise classique aux États-Unis.|V|La loi interdit de cacher un objet dans un aliment. On y vend une version en deux moitiés séparées.
-snack|Le chocolat blanc contient de la poudre de cacao.|F|Seulement du beurre de cacao, du lait et du sucre.
 toutou|Les chats ne sentent pas le goût du sucre.|V|Il leur manque un gène. Lions et tigres sont dans le même cas.
 toutou|Les chiens voient en noir et blanc.|F|Ils voient le bleu et le jaune. C'est le rouge qu'ils distinguent mal.
 toutou|Un chat a été maire d'un village d'Alaska.|V|Stubbs, à Talkeetna, pendant vingt ans. C'était un titre pour rire.
@@ -297,14 +295,11 @@ dino|Le T. rex a vécu plus près de nous que du stégosaure.|V|Le stégosaure a
 dino|Les hommes préhistoriques chassaient les dinosaures.|F|Il y a plus de 60 millions d'années entre les deux.
 dino|Si on ne bouge pas, le T. rex ne nous voit pas.|F|C'est inventé pour le film. Il avait une vue excellente, et un très bon nez.
 record|La tour Eiffel a été la plus haute construction du monde.|V|De 1889 à 1930, jusqu'au Chrysler Building de New York.
-record|Le plus grand désert du monde est le Sahara.|F|C'est l'Antarctique : il n'y tombe presque rien. Le Sahara est le plus grand désert chaud.
 record|L'Everest grandit encore un peu chaque année.|V|De quelques millimètres.
 noelt|En 1914, des soldats ennemis ont fêté Noël ensemble dans les tranchées.|V|Ils ont chanté, échangé du tabac, et parfois joué au ballon.
 noelt|« Jingle Bells » parle du Père Noël.|F|Pas une seule fois. C'est l'histoire d'une course de traîneaux.
 noelt|Noël a été interdit en Angleterre.|V|Au XVIIe siècle, par des protestants très stricts. Il y a eu des émeutes.
-college|1 est un nombre premier.|F|Il faut exactement deux diviseurs. Lui n'en a qu'un.
 college|On écrit « des chacals ».|V|Comme les bals, les carnavals, les festivals et les régals.
-college|Le sang est bleu tant qu'il est dans les veines.|F|Il est toujours rouge. C'est la peau qui trompe l'œil.
 jo|Il y a eu une épreuve olympique de tir sur des pigeons vivants.|V|À Paris, en 1900. Environ 300 oiseaux y sont passés.
 jo|Les médailles d'or sont en or massif.|F|C'est de l'argent recouvert de six grammes d'or.
 jo|Le drapeau de chaque pays contient au moins une des couleurs des anneaux, blanc du fond compris.|V|C'était l'idée de Coubertin, avec les drapeaux de l'époque.
@@ -424,7 +419,6 @@ dino|Il y a eu des dinosaures en France.|V|On a retrouvé des milliers d'œufs p
 record|Le plus grand bateau de croisière du monde est plus long que la tour Eiffel n'est haute.|V|L'« Icon of the Seas » fait 365 mètres.
 record|Le guépard peut courir vite pendant une heure.|F|Trente secondes, à peine. Après, il doit se reposer.
 noelt|En Australie, on fête parfois Noël à la plage.|V|C'est l'été là-bas. Le Père Noël arrive de temps en temps en surf.
-noelt|Le sapin de Noël vient de Provence.|F|Il vient d'Alsace et d'Allemagne. La Provence a donné les santons.
 college|Après « après que », on met l'indicatif.|V|« Après qu'il est parti ». Personne ne le fait, même pas les journalistes.
 college|Victor Hugo a écrit « Les Trois Mousquetaires ».|F|C'est Alexandre Dumas.
 jo|Les Jeux olympiques n'ont jamais été annulés.|F|1916, 1940 et 1944, à cause des guerres. Ceux de 2020 ont juste été décalés.
@@ -443,7 +437,6 @@ geo|La Turquie est à la fois en Europe et en Asie.|V|À Istanbul, on change de 
 sci|Le son se déplace plus vite dans l'eau que dans l'air.|V|Plus de quatre fois plus vite. Les baleines s'entendent à des centaines de kilomètres.
 nat|Les hippocampes mâles portent les bébés.|V|La femelle dépose ses œufs dans sa poche, et il se débrouille.
 cine|Dans « Titanic », c'est James Cameron qui a fait le dessin de Rose.|V|Les mains qu'on voit sont les siennes. Il est gaucher, alors on a retourné l'image.
-serie|Dans « Friends », les acteurs principaux ont négocié ensemble leurs salaires.|V|Jusqu'à un million de dollars par épisode pour chacun.
 serie|« Game of Thrones » a été tournée en grande partie en Espagne, Croatie et Irlande du Nord.|V
 serie|Dans « Les Simpson », Bart a 10 ans depuis plus de trente ans.|V|Lui, la rentrée en sixième, il n'est pas pressé.
 zik|Beethoven a fini sa vie complètement sourd.|V|À la première de la Neuvième, on a dû le retourner pour qu'il voie le public applaudir.
@@ -454,10 +447,8 @@ lit|Le premier « Harry Potter » est sorti avant l'an 2000.|V|En 1997.
 lit|Jules Verne a fait le tour du monde en quatre-vingts jours.|F|Il a surtout voyagé dans son bureau d'Amiens. Une journaliste, Nellie Bly, l'a fait en 72 jours.
 lit|Le mot « kleenex » se trouve dans le dictionnaire français.|V
 sport|Au bowling, un strike, c'est quand on fait tomber toutes les quilles d'un coup.|V
-sport|Le golf a été joué sur la Lune.|V|Par Alan Shepard, en 1971. Il a tapé deux balles, qui y sont toujours.
 food|La carotte rend aimable.|F|On le dit aux enfants. Aucun effet constaté.
 food|Les bananes sont légèrement radioactives.|V|À cause du potassium. Il faudrait en manger des millions d'un coup pour s'inquiéter.
-jv|Tetris a été inventé en Union soviétique.|V|Par Alexeï Pajitnov, en 1984. Il a mis des années à toucher de l'argent avec.
 jv|La PlayStation est née d'une dispute avec Nintendo.|V|Les deux marques devaient faire une console ensemble. Nintendo a changé d'avis, et Sony s'est vengé.
 jv|Mario est le nom d'un vrai propriétaire d'entrepôt.|V|Mario Segale, qui louait un hangar à Nintendo aux États-Unis.
 anime|« One Piece » compte plus de 1 000 épisodes.|V|Il faudrait plus de quinze jours sans dormir pour tout voir.
@@ -470,15 +461,12 @@ lang|« Oiseau » est le plus court mot qui contient les cinq voyelles a, e, i, 
 myth|Le jeudi porte le nom d'un dieu romain.|V|Jupiter. En anglais, « Thursday », c'est le jour de Thor.
 myth|Mercure est le dieu romain des voyageurs et des voleurs.|V|Et des commerçants aussi. Les Romains ne faisaient pas de différence.
 myth|Aphrodite est la déesse de la guerre.|F|De l'amour. La guerre, c'est Arès et Athéna.
-tech|Le premier SMS disait « Joyeux Noël ».|V|Envoyé en décembre 1992, en Angleterre. Le téléphone qui l'a reçu ne pouvait pas répondre.
 tech|Un ordinateur de la mission Apollo était moins puissant qu'un téléphone d'aujourd'hui.|V|De très, très loin.
 region|La Corse a été italienne avant d'être française.|V|Génoise, plus exactement. La France l'a récupérée en 1768, un an avant la naissance de Napoléon.
 corps|Un bâillement est contagieux, même quand on lit le mot.|V|Vous venez peut-être de bâiller.
 espace|Dans l'espace, on grandit de quelques centimètres.|V|La colonne se détend. Au retour, on reperd tout, avec le mal de dos en prime.
-marque|Nintendo fabriquait des cartes à jouer avant les jeux vidéo.|V|Depuis 1889. Elle en vend encore au Japon.
 marque|Le logo de Toblerone a longtemps caché un ours.|V|Dans le dessin de la montagne. C'était l'emblème de Berne, la ville du chocolat.
 nostal|La cassette audio se rembobinait avec un crayon.|V|Le six pans allait pile dans le trou.
-nostal|Le Minitel n'a été arrêté qu'en 2012.|V|Des agriculteurs s'en servaient encore tous les jours.
 quot|En France, on peut enterrer son poisson rouge dans son jardin.|V|Et même un chien, à condition qu'il pèse moins de 40 kilos.
 quot|Il faut toujours rincer les pots de yaourt avant de les jeter au tri.|F|Il suffit de bien les vider.
 monde|En Islande, beaucoup de gens n'ont pas de vrai nom de famille.|V|On ajoute « -son » ou « -dóttir » au prénom du père ou de la mère. L'annuaire est classé par prénoms.
@@ -511,6 +499,5 @@ tele|Fort Boyard a servi de prison.|V|Après la Commune, notamment. Il était tr
 tele|Le journal de 20 heures existe en France depuis 1949.|V|Au début, il n'y avait même pas de présentateur à l'écran.
 rire|Rire fait travailler les abdos.|V|Ça ne remplace pas la salle, hélas.
 rire|Les rats rient quand on les chatouille.|V|Mais dans des sons trop aigus pour nos oreilles.
-rire|Charlie Chaplin a perdu un concours de sosies de lui-même.|F|L'histoire a été publiée partout, mais personne n'en a trouvé la preuve.
 myst|Au Japon, le chiffre 4 porte malheur.|V|Il se prononce comme le mot « mort ». Beaucoup d'immeubles n'ont pas de 4e étage.
 `;

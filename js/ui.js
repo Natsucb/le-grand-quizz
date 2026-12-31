@@ -63,7 +63,7 @@ export function scene(s, role, eq) {
   else if (s.img?.logo) { const [x, y] = s.img.o; o += `<figure class="visuel photo logo-m" style="--r:1.3"><div style="background:${h(s.img.fond)}"><div class="recul" ${s.flou ? dataFlou(s.flou) : ''} style="--ox:${x}%;--oy:${y}%"><img src="${h(s.img.url)}" alt="Logo à deviner" decoding="sync" onerror="this.dispatchEvent(new Event('sans-photo',{bubbles:true}))"></div></div></figure>`; }
   else if (s.img?.url) { // cadre : la partie utile de l'image (gauche, haut, largeur, hauteur), puis sa forme (largeur / hauteur)
     const [x, y, l, t, r] = s.img.cadre, p = (a, b) => (100 * a / b).toFixed(2) + '%';
-    o += `<figure class="visuel photo ${s.img.clair ? 'clair' : ''}" style="--r:${r}"><div ${s.flou ? `class="flou" ${dataFlou(s.flou)}` : ''}><img src="${h(s.img.url)}" alt="Image à deviner" referrerpolicy="no-referrer" decoding="sync" style="width:${p(1, l)};height:${p(1, t)};left:-${p(x, l)};top:-${p(y, t)}" onerror="if(this.src.includes('upload.wiki')&&this.src.includes('/thumb/'))this.src=this.src.replace('upload.wiki','thumb.wiki');else{this.parentNode.classList.add('panne');this.dispatchEvent(new Event('sans-photo',{bubbles:true}))}"></div><figcaption>${h(s.img.cr || '')}</figcaption></figure>`;
+    o += `<figure class="visuel photo ${s.img.clair ? 'clair' : ''}" style="--r:${r}"><div ${s.flou ? `class="flou" ${dataFlou(s.flou)}` : ''}><img src="${h(s.img.url)}" alt="Image à deviner" referrerpolicy="no-referrer" decoding="sync" style="width:${p(1, l)};height:${p(1, t)};left:-${p(x, l)};top:-${p(y, t)}" onerror="lgqPhoto(this)"></div><figcaption>${h(s.img.cr || '')}</figcaption></figure>`;
   }
   else if (s.img) o += s.img.dr ? `<div class="visuel drapeau"><img src="img/drapeaux/${h(s.img.dr)}.svg" alt="Drapeau à deviner"></div>` : `<div class="visuel pays"><svg viewBox="0 0 300 300" role="img" aria-label="Silhouette de pays à deviner"><path d="${PAYS[s.img.pays]?.[1] || ''}"/></svg></div>`;
   if (s.map) o += mappe(s.map, eq, role);
@@ -145,6 +145,15 @@ function diapo(d, role) {
   const { l, cadre: [x, y, w, t, r], cr } = d.vues, p = (a, b) => (100 * a / b).toFixed(2) + '%', e = encours('vues' + role, l[0], 1e9);
   return `<figure class="visuel photo vues n${l.length}" style="--r:${r}" data-cov="${h(d.cov || '')}"><div>${l.map((u, i) => `<img src="${h(u)}" alt="" referrerpolicy="no-referrer" decoding="async" style="width:${p(1, w)};height:${p(1, t)};left:-${p(x, w)};top:-${p(y, t)};--t:${i * 4000 - e}ms">`).join('')}</div><figcaption>${h(cr)}</figcaption></figure>`;
 }
+/** Wikimédia refuse parfois une photo (trop de demandes) : les autres adresses de la même image, à essayer dans l'ordre. */
+export function ailleurs(u) {
+  if (!u.includes('//upload.wiki')) return []; if (u.includes('/thumb/')) return [u.replace('upload.wiki', 'thumb.wiki'), u];
+  const m = u.match(/^(.*\/wikipedia\/\w+)(\/\w\/\w\w\/)([^/]+)$/); return m ? [...[960, 500].map(n => `${m[1]}/thumb${m[2]}${m[3]}/${n}px-${m[3]}`), u] : [u];
+}
+if (typeof window !== 'undefined') window.lgqPhoto = i => {
+  const l = i.lgq ||= ailleurs(i.getAttribute('src')), u = l.shift(); if (u) { if (l.length) i.src = u; else setTimeout(() => { if (i.isConnected) i.src = u + (u.includes('?') ? '&' : '?') + 'r'; }, 1500); return; }
+  i.parentNode?.classList.add('panne'); i.dispatchEvent(new Event('sans-photo', { bubbles: true }));
+};
 const sansVue = i => { const f = i.closest?.('.vues'); if (!f) return; i.remove(); if (f.querySelector('img')) return; if (!f.dataset.cov) return f.remove(); f.className = 'visuel photo'; f.style.setProperty('--r', 1); f.firstChild.innerHTML = `<img src="${h(f.dataset.cov)}" alt="" style="width:100%;height:100%">`; f.dataset.cov = ''; f.lastChild.textContent = ''; };
 // une vidéo retirée de YouTube ne donne pas d'erreur, mais une petite image grise de 120 pixels
 if (typeof document !== 'undefined') { document.addEventListener('error', ev => sansVue(ev.target), true); document.addEventListener('load', ev => { if (ev.target.naturalWidth && ev.target.naturalWidth <= 120) sansVue(ev.target); }, true); }
@@ -222,7 +231,7 @@ export const leScore = (e, long) => e.co !== undefined ? `<span class="il-b">${i
 /** L'image de la victoire : les mascottes sur le podium, à prendre en photo. */
 export function victoire(eq) {
   const l = classement(eq), haut = l.filter(e => e.rang <= 3).slice(0, 5), reste = l.slice(haut.length), p = []; haut.forEach((e, i) => i % 2 ? p.unshift(e) : p.push(e));
-  return `<div class="victoire"><ol class="marches">${p.map(e => `<li class="m${e.rang}" style="${teinte(e.c)}">${mascotte(e, e.rang === 1 ? 'joie' : 'calme', e.rang === 1)}<div><strong>${e.rang}</strong><b>${h(e.n)}</b><small>${leScore(e, 1)}</small></div></li>`).join('')}</ol>${reste.length ? `<ol class="reste" start="${haut.length + 1}">${reste.map(e => `<li style="${teinte(e.c)}">${mascotte(e)}<span>${e.rang}e <b>${h(e.n)}</b></span><strong>${leScore(e)}</strong></li>`).join('')}</ol>` : ''}</div>`;
+  return `<div class="victoire"><ol class="marches">${p.map(e => `<li class="m${e.rang}" style="${teinte(e.c)}">${mascotte(e, e.rang === 1 ? 'joie' : 'calme', e.rang === 1)}<div><strong>${e.rang}</strong><b style="--m:${Math.max(...e.n.split(/[\s-]+/).map(x => x.length), 5)}">${h(e.n)}</b><small>${leScore(e, 1)}</small></div></li>`).join('')}</ol>${reste.length ? `<ol class="reste" start="${haut.length + 1}">${reste.map(e => `<li style="${teinte(e.c)}">${mascotte(e)}<span>${e.rang}e <b>${h(e.n)}</b></span><strong>${leScore(e)}</strong></li>`).join('')}</ol>` : ''}</div>`;
 }
 /** Les scores dévoilés un par un, du dernier au premier. s : { l : équipes dévoilées, r : équipes encore en course, egal, roule } */
 export function devoilement(s, lieu, moi) {

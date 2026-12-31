@@ -1,5 +1,5 @@
 // Écran du maître du jeu : il détient l'état de la partie et l'envoie aux autres écrans.
-import { fete, FETES, choisirFete, feteSuivante } from './saison.js'; import { h, ico, ico3, logo, decor, COULEURS, teinte, pl, pts, scene, recap, chronos, resultats, badgeMode, minuteur, battre, podium, classement, confettis, garderEveille, mel as melIci, liste, typo, devoilement, victoire, aEq, deEq } from './ui.js';
+import { fete, FETES, choisirFete, feteSuivante, annee } from './saison.js'; import { creerMinuit, minuitProche, DECOMPTE, VOEUX } from './minuit.js'; import { h, ico, ico3, logo, decor, COULEURS, teinte, pl, pts, scene, recap, chronos, resultats, badgeMode, minuteur, battre, podium, classement, confettis, garderEveille, mel as melIci, liste, typo, devoilement, victoire, aEq, deEq } from './ui.js';
 import { REPOS_DEFI, jeuxDefi, EPREUVES, BLINDS, FORMULES, duree, parole, publique, aFaire, reprise, regleReprise, carton, courante, remplacer, MODES, mode, enEquipe, demandeAide } from './epreuves.js';
 import { preparer as paroles } from './paroles.js'; import { GENRES, THEMES, STYLES, FAMILLES, ECRANS, tirer, tirerChansons, tirerThemes, tirerDuTheme, tirerStyles, tirerDuStyle, total, nbVues, oublierVues, signalees, signaler, remettre, suivreVues, reprendreVues, DOSES, PUBLICS, PUBLIC_DIT, viser, progression } from './contenu.js';
 import { mascotte, MASCOTTES, LISTE_MASCOTTES, tenueNette } from './mascottes.js'; import { EMOTES, REPOS, agiter, bulle } from './emotes.js'; import { BUZZERS, buzzerAuHasard, ouvrirSons, prendreSon, sonotheque, tirerSurprise } from './buzzers.js'; import { vestiaire, essayer, vitrine, ouvrirVestiaire } from './vestiaire.js'; import { controler, tableau, ecouter, buzzers } from './controle.js'; import { creerHote } from './net.js'; import { creerPilote, jouable } from './pilote.js'; import { creerApero, NIVEAUX, direNiveau, aperoMj, ardoise } from './apero.js'; import * as voix from './voix.js'; import { creerIle, DUREES } from './ile.js'; import { creerCarte, ileMj, choixJeu } from './ile-vues.js'; import { ouvrirTv } from './client.js'; import { compteRendu, journalNeuf, debutEpreuve, finEpreuve, souci, suivreQuestion, suivreReponse } from './bilan.js'; import * as son from './audio.js'; import qrcode from '../vendor/qrcode.mjs';
@@ -132,6 +132,7 @@ function vue(cid) {
   const e = equipeDe(cid), R = G.R, ep = R && EPREUVES[R.k], cache = voile();
   const v = { t: 'vue', ...(G.beurre && { beurre: 1 }), mdt: G.mdt || 0, seq: G.seq = Math.max((G.seq || 0) + 1, Date.now()), phase: G.phase, code: G.code, moi: e ? e.id : null, prin: !!e && e.cid === cid, eq: G.eq.map(x => ({ id: x.id, n: x.n, c: x.c, m: x.m, a: x.a, s: cache ? null : G.phase === 'ile' ? G.ile.po[x.id] || 0 : x.s, ...(x.co !== undefined && { co: x.co, po: x.po }), b: x.b, on: !!enLigne(x), t: nbTels(x), ...(G.phase === 'scores' && !cache && { av: x.av ?? x.s }) })), fond: surTv() ? G.fond : null };
   if (roles[cid] === 'tv' && presentateur()) v.pr = presentateur(); if (G.emotes === false) v.emo = 0; if (fete()) v.fe = fete();
+  if (minuitA) v.mi = [minuitA, anneeMi()];
   if (roles[cid] === 'tv') { v.vol = G.muet ? 0 : G.vol; v.ici = !!G.sonIci; }
   if (cache) v.voile = 1; if (G.phase === 'suspense') v.sus = devoiles();
   if (G.phase === 'intro' || G.phase === 'jeu') { const p = encours(), x = EPREUVES[p.k]; v.ep = { k: G.duel ? 'buzz' : p.k, nom: G.beurre && G.phase === 'jeu' ? 'Essai pour du beurre' : x.nom, coul: x.coul, regle: x.regle, mode: MODES[mode(p.k)], no: G.ile ? Math.max(1, G.ile.t) : G.ri + 1, sur: G.ile ? G.ile.n : G.prog.length, ...(G.ile && { ile: 1 }) }; }
@@ -333,10 +334,32 @@ function releves() {
 let ticOn = false; function tic(v) { if (v === ticOn) return; ticOn = v; battreTic(v); }
 const battreTic = v => surTv() ? auxTvs({ t: 'tic', v }) : v ? son.jouer('tictac', { boucle: true, gain: .8 }) : son.arreter('tictac');
 function battement() {
-  if (cedee) return; reveil();
+  if (cedee) return; reveil(); suivreMinuit();
   if (pilote) { vus[TELE] = Date.now(); if (releves()) maj(); if (pilote.battre()) maj(); } else battre(Date.now()); if (ile.battre()) maj(); const R = G.R;
   if (G.phase === 'jeu' && R && R.chrono) { const r = R.chrono.fin - Date.now(); tic(r > 0 && r <= 5000 && !R.chrono.cache); if (r <= 0 && !pilote?.tient()) { R.chrono = null; tic(false); moteur().temps(R, H); maj(); } }
   const s = G.eq.map(e => +!!enLigne(e) + ':' + (e.tels || []).filter(t => present(t.c)).length).join() + clients('tv').length; if (s !== signature) { const abs = x => (x.match(/0:/g) || []).length; if (signature && abs(s) > abs(signature)) souci(G, 'Un téléphone d’équipe s’est déconnecté'); signature = s; rendre(); pousser(); }
+}
+
+/* ---------- minuit, le 31 décembre ---------- */
+// Tout le monde décompte ensemble, à l'heure de cet appareil. Pendant ce temps-là la partie attend : musique coupée, chrono suspendu. essaiMi : un essai lancé depuis les réglages.
+let minuitA = 0, essaiMi = 0, secMi = null, figeMi = null; const anneeMi = () => essaiMi ? annee() : new Date(minuitA).getFullYear();
+const ecranMi = creerMinuit({ lieu: 'mj', heure: () => Date.now(), eqs: () => G.eq, fermer() { if (essaiMi) essaiMi = 0; else G.minuit = false; suivreMinuit(); } });
+function suivreMinuit() {
+  const n = Date.now(); if (essaiMi && n > essaiMi + VOEUX) essaiMi = 0; const t = essaiMi || (G.minuit === false ? 0 : minuitProche(n));
+  if (t !== minuitA) { if (figeMi) defigerMi(); minuitA = t; secMi = null; if (t && !essaiMi && !pilote && t - n > 60000) melIci('Minuit approche : la télé fera le décompte toute seule.'); if (!pilote) ecranMi.maj(t, t && anneeMi()); maj(); }
+  if (!t) return; const s = Math.ceil((t - n) / 1000) || 0; if (s === secMi) return; secMi = s;
+  if (s === 60 && !pilote) melIci('Minuit dans une minute : finissez tranquillement cette question.');
+  if (s <= DECOMPTE / 1000 && !figeMi) figerMi(t, n);
+  if (s > 0 && s <= DECOMPTE / 1000) sonner('bip'); if (s === 0) { sonner('fanfare'); sonner('hourra'); } if (s === -5) sonner('applaudissements');
+}
+function figerMi(t, n) {
+  const R = G.R; figeMi = { t, R, fond: G.fond, p: 0 }; patience = Math.max(patience, t + VOEUX);
+  if (pilote) { if (!G.pause) { pilote.pause(true); figeMi.p = !!G.pause; } return maj(); }
+  if (R?.son) { H.extrait('stop'); R.son = false; } H.fond(null); if (R?.chrono && R.k !== 'pile') { figeMi.c = R.chrono; R.chrono.fin += t + VOEUX - n; } maj();
+}
+function defigerMi() {
+  const f = figeMi, trop = f.t + VOEUX - Date.now(); figeMi = null; patience = Math.min(patience, Date.now()); if (pilote) { if (f.p && G.pause) pilote.pause(false); return; }
+  if (f.R && G.R === f.R) { if (f.c && G.R.chrono === f.c && trop > 0) f.c.fin -= trop; if (f.fond) H.fond(f.fond); }
 }
 
 /* ---------- rendu ---------- */
@@ -426,6 +449,7 @@ function volet() {
     <h3>Duels entre équipes</h3><div class="formules"><button data-g="defis" data-v="1" class="${G.defis !== false ? 'on' : ''}" aria-pressed="${G.defis !== false}">Un toutes les 30 minutes</button><button data-g="defis" data-v="0" class="${G.defis === false ? 'on' : ''}" aria-pressed="${G.defis === false}">Jamais</button></div><p class="mj-aide">Entre deux épreuves, une équipe peut en défier une autre depuis son téléphone principal : un jeu au choix, une question, 3 points à voler.</p>
     <h3>Emotes</h3><div class="formules"><button data-g="emotes" data-v="1" class="${G.emotes !== false ? 'on' : ''}" aria-pressed="${G.emotes !== false}">Les équipes font bouger leur mascotte</button><button data-g="emotes" data-v="0" class="${G.emotes === false ? 'on' : ''}" aria-pressed="${G.emotes === false}">Jamais</button></div><p class="mj-aide">Sur son téléphone, une équipe touche sa mascotte, en haut, pour la faire danser, rire ou bouder sur la télé.</p>
     <h3>Présentateur</h3>${choixPres()}<h3>Décor</h3>${choixFete()}<p class="mj-aide">En décembre, le plateau se décore tout seul : Noël, puis le Nouvel An à partir du 29. Vous pouvez changer quand vous voulez.</p>
+    ${fete() === 'an' ? `<h3>Minuit, le 31 décembre</h3><div class="formules"><button data-g="minuit" data-v="1" class="${G.minuit !== false ? 'on' : ''}" aria-pressed="${G.minuit !== false}">Décompte sur tous les écrans</button><button data-g="minuit" data-v="0" class="${G.minuit === false ? 'on' : ''}" aria-pressed="${G.minuit === false}">Pas de décompte</button></div><p class="mj-aide">La télé affiche l’heure dix minutes avant, puis tout le monde compte de 10 à 0. La partie attend et reprend toute seule.</p><button class="b petit" data-g="essaiminuit">${ico('play')}<span>Essayer maintenant</span></button>` : ''}
     <h3>Mode apéro</h3>${choixApero()}${G.apero ? '' : '<p class="mj-aide">Après chaque épreuve, l’équipe gagnante distribue des gorgées depuis son téléphone. Avec ou sans alcool.</p>'}
     <h3>Joueurs</h3>${choixPublic()}
     <h3>Questions</h3>${choixQuestions()}<p class="mj-aide">${G.toutes ? 'Toutes les questions s’affichent sur la télé, puis la réponse quand vous la donnez. Vous pouvez quand même les lire à voix haute.' : 'La télé montre seulement les questions qui ont des propositions. Les autres, c’est vous qui les lisez.'} Vous pouvez aussi changer pendant la partie, avec le bouton « Questions » en haut à droite. Les mots à mimer ou à faire deviner restent toujours cachés.</p>
@@ -466,7 +490,8 @@ const gestes = {
   carton() { panneau = 'carton'; }, punir(v) { panneau = null; const R = G.R; if (!R || !H.team(v)) return; if (!G.duel && !G.beurre) { H.team(v).s--; G.hist.push([v, -1]); } sonner('faux'); R.carton = v; H.apres(4000, () => { if (R.carton === v) R.carton = null; }); carton(R, H, v); },
   bruit(v, b) { sonner(v); b.classList.remove('joue'); void b.offsetWidth; b.classList.add('joue'); }, partir() { apero.neuf(); G.essayee = null; G.ri = -1; panneau = null; G.duel = null; G.defi = G.vise = null; G.dev = 0; G.eq.forEach(e => { e.s = 0; delete e.defi; delete e.co; delete e.po; }); G.hist = []; G.soir = []; G.nulles = []; G.jo = journalNeuf(); if (G.jeu === 'ile') { G.pool = G.prog; G.prog = []; ile.neuf(); patience = Date.now() + 8200; } else { G.ile = null; lancer(0); } }, demarrer() { demarrer(); }, beurre() { demarrer(true); },
   passer() { panneau = null; if (G.R) { H.extrait('stop'); if (!G.beurre) finEpreuve(G, true); } H.fin(); }, aller(v) { v = +v; if (v > G.ri + 1) { const [p] = G.prog.splice(v, 1); G.prog.splice(G.ri + 1, 0, p); } lancer(G.ri + 1); },
-  finir() { panneau = null; if (G.R) { H.extrait('stop'); if (!G.duel && !G.defi && !G.beurre) finEpreuve(G, true); } if (G.ile && ['ile', 'intro', 'jeu'].includes(G.phase) && !G.duel) { H.fond(null); tic(false); G.R = G.defi = null; G.beurre = 0; apero.fermer(); return ile.finir(); } terminer(); },
+  minuit(v) { G.minuit = v === '1'; }, essaiminuit() { if (minuitA && minuitA - Date.now() < 30000) return; panneau = null; essaiMi = Date.now() + DECOMPTE + 600; },
+  finir() { if (!pilote && (G.phase === 'scores' ? G.prog.length - 1 - G.ri > 0 : ['intro', 'jeu', 'ile'].includes(G.phase)) && !sur('f', 'La partie n’est pas finie. Touchez encore pour voir le podium.')) return; panneau = null; if (G.R) { H.extrait('stop'); if (!G.duel && !G.defi && !G.beurre) finEpreuve(G, true); } if (G.ile && ['ile', 'intro', 'jeu'].includes(G.phase) && !G.duel) { H.fond(null); tic(false); G.R = G.defi = null; G.beurre = 0; apero.fermer(); return ile.finir(); } terminer(); },
   rejouer() { if (G.pool) G.prog = G.pool; delete G.pool; G.ile = null; G.eq.forEach(e => { delete e.co; delete e.po; }); G.phase = 'salon'; G.R = null; G.beurre = 0; G.duel = G.defi = G.vise = null; G.dev = 0; G.eq.forEach(e => { e.s = 0; delete e.defi; }); G.ri = -1; },
   quitter() { if (!sur('q', 'Touchez encore pour abandonner la partie')) return; if (G.R) H.extrait('stop'); H.fond(null); tic(false); localStorage.removeItem(CLE); location.href = location.pathname; },
   pt(v) { const [i, d] = v.split(':'); if (G.phase === 'ile') { ile.corriger(i, +d); G.hist.push([i, +d, 1]); return sonner('tap'); } H.team(i).s += +d; if (G.jo) G.jo.main++; G.hist.push([i, +d]); if (G.hist.length > 60) G.hist.shift(); sonner('tap'); },

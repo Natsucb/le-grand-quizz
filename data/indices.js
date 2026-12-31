@@ -227,7 +227,6 @@ meteo|Le vent|On me mesure avec un anémomètre|Je porte plein de noms selon les
 jardin|Le nain de jardin|Je suis né en Allemagne|On m'a volé pour me libérer|Amélie Poulain en a fait voyager un|Je porte un bonnet pointu|Je passe ma vie debout sur la pelouse
 jardin|La rose|On fait de la confiture avec moi|Je suis l'emblème du parti socialiste|Le Petit Prince m'a mise sous un globe|J'ai des piquants sur la tige|On m'offre rouge à la Saint-Valentin
 pain|La mozzarella|Mon nom vient d'un verbe italien qui veut dire « couper »|On peut me faire au lait de bufflonne|Je baigne dans l'eau|Je suis avec la tomate et le basilic|Je file sur la pizza
-pain|Le croissant|Une légende me relie au siège de Vienne par les Turcs|J'ai 27 couches, ou plus|Courbé ou droit, ça dit si je suis au beurre ou non|Je laisse des miettes dans la voiture|On me trempe dans le café le dimanche
 antik|Toutânkhamon|Je suis devenu roi à 9 ans|Ma tombe a été trouvée par Howard Carter|On a parlé d'une malédiction autour de moi|Mon masque est en or|Je suis le plus célèbre des jeunes pharaons
 antik|Spartacus|Je suis né en Thrace, dans les Balkans|J'ai étudié dans une école pas comme les autres, à Capoue|Kirk Douglas m'a joué au cinéma|Des milliers d'esclaves m'ont suivi|J'étais gladiateur et je me suis révolté contre Rome
 cheva|Robin des Bois|J'ai été un renard chez Disney|Je porte des collants|J'aime Marianne|Le shérif de Nottingham me cherche|Je vole les riches pour donner aux pauvres
@@ -253,7 +252,6 @@ nom|Kevin|Je viens d'Irlande|J'ai explosé vers 1991|Costner m'a rendu célèbre
 danse|Le tango|Le pape François aimait me danser, jeune|On me danse joue contre joue|J'ai besoin d'un bandonéon|On me danse souvent avec une rose entre les dents|Je viens d'Argentine
 danse|La Macarena|Je parle d'une fille pas très fidèle|Mes chanteurs sont deux Espagnols|J'ai été le tube de l'année 1996|On me danse en ligne, au camping|On tend les bras, on touche les épaules, la tête, les hanches
 argent|Le Bitcoin|Mon créateur est inconnu|Je suis né en 2009|Mon nombre est limité à 21 millions|On me garde dans un portefeuille, mais pas dans la poche|Je suis la plus connue des monnaies virtuelles
-maths|Le zéro|Je suis arrivé en Europe par les Arabes, depuis l'Inde|Les Romains ne m'avaient pas|On ne peut pas diviser par moi|Je ne sers à rien devant, mais beaucoup derrière|Je suis entre moins un et un
 moto|Le casque de moto|Je suis obligatoire en France depuis 1973|Je tiens chaud l'été|Je décoiffe tout le monde|J'ai une visière|Je protège la tête des motards
 relig|Le pape|Je suis élu par des cardinaux enfermés à clé|Une fumée blanche annonce mon arrivée|Je change de prénom en arrivant|Je roule dans une voiture vitrée|J'habite au Vatican
 pol|Marianne|J'ai eu le visage de Brigitte Bardot|Je suis sur les timbres|J'ai un bonnet rouge|Je suis en plâtre dans toutes les mairies|Je représente la République française

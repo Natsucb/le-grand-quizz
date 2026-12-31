@@ -159,15 +159,12 @@ boire|Quel alcool est en général le plus fort ?|Le whisky|Le porto|Au moins 40
 maison|Qu'est-ce qui utilise le plus d'eau ?|Un bain|Une douche de cinq minutes|Environ 150 litres contre une soixantaine. Sauf si l'on chante trois chansons sous la douche.
 etr|Quel alphabet a le plus de lettres ?|L'alphabet russe|L'alphabet français|33 contre 26.
 philo|Qui est né en premier ?|Platon|Aristote|Aristote a été son élève pendant une vingtaine d'années.
-mer|Quel océan est le plus grand ?|L'Atlantique|L'océan Indien|Environ 106 millions de km² contre 70. Le Pacifique les bat largement tous les deux.
 web|Qu'est-ce qui est arrivé en premier ?|Wikipédia|Facebook|2001 contre 2004.
 treal|Quelle émission est arrivée en premier ?|« Loft Story »|« Star Academy »|Avril contre octobre, la même année : 2001.
 snack|Qu'est-ce qui est apparu en premier ?|Le Coca-Cola|Le Nutella|1886 contre 1964.
 toutou|Qui entend les sons les plus aigus ?|Le chat|Le chien|C'est utile pour repérer les petits cris des souris.
 dino|Lequel était le plus lourd ?|Le brachiosaure|Le tyrannosaure|Au moins trente tonnes, contre huit ou neuf.
-record|Laquelle est la plus haute ?|La tour Eiffel|La statue de la Liberté|330 mètres contre 93 avec le socle.
 noelt|Quelle chanson est sortie en premier ?|« Last Christmas »|« All I Want for Christmas Is You »|1984 contre 1994.
-college|Quelle fraction est la plus grande ?|Trois quarts|Deux tiers|0,75 contre 0,67 environ.
 jo|Quelle ville a accueilli les Jeux d'été en premier ?|Barcelone|Sydney|1992 contre 2000.
 basket|Qui a gagné le plus de titres NBA ?|Michael Jordan|LeBron James|Six contre quatre.
 rugby|Qu'est-ce qui rapporte le plus de points ?|Un essai|Une pénalité|Cinq contre trois.
