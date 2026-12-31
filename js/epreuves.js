@@ -1,6 +1,6 @@
 // Les épreuves. Chaque moteur décrit : init, scène publique, commandes du maître du jeu, actions, messages des équipes.
 import { BANQUES, GENRES, CHANNEL, BAC, THEMES, STYLES, melange, tirer, quoiChercher, marquerVue, marquerLigne, estNulle, ligneEchelle, lignesMarathon, categorie, nomStyle } from './contenu.js';
-import { vuesDe } from './oeuvres.js'; import ANECDOTES from '../data/anecdotes.js'; import { cacher } from './paroles.js'; import { egal } from './accepter.js';
+import { vuesDe } from './oeuvres.js'; import ANECDOTES from '../data/anecdotes.js'; import { cacher, doser } from './paroles.js'; import { egal } from './accepter.js';
 import { h, ico, typo, pl, liste, deEq, ecoule, enJeu, axe } from './ui.js'; import { CARTES as PLANS, versCarte, versGlobe, distance, enKm } from './cartes.js';
 
 const nettoie = s => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
@@ -919,7 +919,9 @@ const marathon = {
 };
 
 /* ---------- Chantez la suite : une chanson au choix parmi cinq, puis la musique se coupe ---------- */
-const PRIX = 3, CHOIX = 5, ECOUTE = 9; // ECOUTE : la durée d'un extrait, en secondes, avant de choisir
+const CHOIX = 5, ECOUTE = 9; // ECOUTE : la durée d'un extrait, en secondes, avant de choisir
+const aTrouver = x => x.n || x.ly.mots.length, donnes = x => x.ly.mots.slice(0, -aTrouver(x)), caches = x => x.ly.mots.slice(-aTrouver(x)); // un mot à trouver, un point
+const ligneMj = x => (donnes(x).length ? `<i class="donne">${h(donnes(x).join(' '))}</i> ` : '') + h(caches(x).join(' '));
 const chant = {
   init(R, H, n) { R.items = tours(H, n); R.vus = []; chant.prep(R, H); },
   prep(R, H) { Object.assign(R, { res: [], etape: 'charge', l: [], dev: null, x: null, ok: null, son: false, ec: null }); chant.chercher(R, H); },
@@ -931,7 +933,7 @@ const chant = {
   /** Les paroles viennent d'internet : à chaque place, si une chanson ne répond pas, on essaie la suivante. */
   chercher(R, H) {
     const j = R.jeton = Math.random(), l = H.chansons(R.vus).slice(0, CHOIX), la = () => H.vivant(R) && R.jeton === j && R.etape === 'charge'; let reste = l.length;
-    const partir = () => { if (!la()) return; if (R.l.length < 2) { R.etape = 'panne'; return; } R.vus.push(...R.l.map(x => x.q)); R.etape = 'theme'; R.dev = { l: R.l.map((_, i) => Date.now() + 700 + i * 1100) }; H.sfx('revele'); };
+    const partir = () => { if (!la()) return; if (R.l.length < 2) { R.etape = 'panne'; return; } R.vus.push(...R.l.map(x => x.q)); doser(R.l); R.etape = 'theme'; R.dev = { l: R.l.map((_, i) => Date.now() + 700 + i * 1100) }; H.sfx('revele'); };
     l.forEach(async place => { for (const x of place) { const p = await H.paroles(x); if (!la()) return; if (p) { R.l.push({ ...x, ly: p }); break; } } if (!--reste) { partir(); H.maj(); } });
     H.apres(10000, partir); // au bout de dix secondes, on joue avec ce qui est arrivé
   },
@@ -946,9 +948,9 @@ const chant = {
     const e = R.items[R.i], n = H.team(e)?.n || '', x = R.x, s = { tour: e, lab: x ? `${x.w}, ${x.a}` : `Au tour ${deEq(n)}` };
     if (R.etape === 'charge') s.dit = 'Les chansons arrivent…';
     if (R.etape === 'panne') { s.dit = 'Les paroles ne répondent pas'; s.info = 'Vérifiez la connexion internet'; }
-    if (R.etape === 'theme') { s.dit = 'Quelle chanson choisissez-vous ?'; s.ch = R.l.map(y => `${y.w} — ${y.a}`); s.rang = true; s.dev = R.dev?.l; s.ec = R.son ? R.ec : null; }
-    if (R.etape === 'annonce') { s.lab = `Pour ${n}`; s.big = x.w; s.info = x.a; }
-    if (['chante', 'trou', 'reveal'].includes(R.etape)) { const fini = R.etape === 'reveal'; s.kar = { l: x.ly.l, t0: R.t0, on: R.etape === 'chante', mots: fini ? x.ly.mots : cacher(x.ly.mots.join(' ')), ok: fini ? R.ok : null }; if (R.etape === 'trou') s.info = `${pl(x.ly.mots.length, 'mot')} à retrouver`; if (fini) s.res = R.res; }
+    if (R.etape === 'theme') { s.dit = 'Quelle chanson choisissez-vous ?'; s.ch = R.l.map(y => `${y.w} — ${y.a}`); s.mise = R.l.map(aTrouver); s.rang = true; s.dev = R.dev?.l; s.ec = R.son ? R.ec : null; }
+    if (R.etape === 'annonce') { s.lab = `Pour ${n}`; s.big = x.w; s.info = `${x.a} : ${pl(aTrouver(x), 'mot')} à trouver, ${pl(aTrouver(x), 'point')} à gagner`; }
+    if (['chante', 'trou', 'reveal'].includes(R.etape)) { const fini = R.etape === 'reveal'; s.kar = { l: x.ly.l, t0: R.t0, on: R.etape === 'chante', mots: fini ? x.ly.mots : [...donnes(x), ...cacher(caches(x).join(' '))], d: donnes(x).length, ok: fini ? R.ok : null }; if (R.etape === 'trou') s.info = `${pl(aTrouver(x), 'mot')} à trouver, ${pl(aTrouver(x), 'point')} à gagner`; if (fini) s.res = R.res; }
     if (t && R.etape !== 'reveal') { // les téléphones disent quoi faire, jamais les paroles
       const m = t === e; if (R.etape === 'chante') s.dit = 'Tout le monde chante !'; if (R.etape === 'annonce') { s.dit = m ? 'C’est parti !' : `Au tour ${deEq(n)}`; delete s.big; }
       s.in = { k: 'attente', t: R.etape === 'theme' ? (m ? 'Dites votre choix au maître du jeu' : 'Les chansons sont sur la télé') : R.etape === 'trou' ? (m ? 'Concertez-vous, puis chantez la suite à voix haute' : 'Vous connaissez la suite ? Gardez-la pour vous !') : R.etape === 'chante' ? 'Les paroles sont sur la télé' : '' };
@@ -959,10 +961,10 @@ const chant = {
     const o = { btns: [], plus: '' }, x = R.x, L = (a, b) => `<div class="mj-ligne"><button data-a="${a}" class="b petit">${b}</button></div>`;
     if (R.etape === 'charge') o.plus = L('autres', 'Réessayer');
     if (R.etape === 'panne') o.btns = [B('finir', 'Passer cette épreuve', '', 'skip'), B('autres', 'Réessayer', 'go', 'undo')];
-    if (R.etape === 'theme') { o.lire = `${H.team(R.items[R.i])?.n || ''}, quelle chanson choisissez-vous ?`; o.plus = `<ul class="chansons">${R.l.map((y, i) => { const on = R.son && R.ec === i; return `<li><button data-a="ecouter" data-v="${i}" class="b ${on ? 'on' : ''}" aria-pressed="${on}">${ico(on ? 'pause' : 'play')}<span>${on ? 'Stop' : 'Extrait'}</span></button><button data-a="chanson" data-v="${i}" class="b go"><span><b>${h(y.w)}</b><small>${h(y.a)}</small></span></button></li>`; }).join('')}</ul><div class="mj-ligne"><button data-a="autres" class="b">${ico('undo')}<span>Aucune ne leur va : 5 autres chansons</span></button></div>`; }
-    if (['annonce', 'chante'].includes(R.etape)) { o.sec = h(x.ly.mots.join(' ')); o.petit = true; o.plus = L('recommencer', 'Reprendre au début'); }
-    if (R.etape === 'trou') { o.sec = h(x.ly.mots.join(' ')); o.note = 'Il faut tous les mots, dans l’ordre. Une petite différence qui s’entend à peine, ça passe.'; o.btns = [B('faux', 'Raté', 'no', 'no'), B('juste', `Juste +${PRIX}`, 'ok', 'ok')]; o.plus = L('reecouter', 'Repasser les dernières secondes'); }
-    if (R.etape === 'reveal') { o.sec = h(x.ly.mots.join(' ')); o.btns = [suiteTour(R, H)]; }
+    if (R.etape === 'theme') { o.lire = `${H.team(R.items[R.i])?.n || ''}, quelle chanson choisissez-vous ?`; o.plus = `<ul class="chansons">${R.l.map((y, i) => { const on = R.son && R.ec === i; return `<li><button data-a="ecouter" data-v="${i}" class="b ${on ? 'on' : ''}" aria-pressed="${on}">${ico(on ? 'pause' : 'play')}<span>${on ? 'Stop' : 'Extrait'}</span></button><button data-a="chanson" data-v="${i}" class="b go"><span><b>${h(y.w)}</b><small>${h(y.a)}</small></span><em class="mise">${aTrouver(y)} mots<i>+${aTrouver(y)}</i></em></button></li>`; }).join('')}</ul><div class="mj-ligne"><button data-a="autres" class="b">${ico('undo')}<span>Aucune ne leur va : 5 autres chansons</span></button></div>`; }
+    if (['annonce', 'chante'].includes(R.etape)) { o.sec = ligneMj(x); o.petit = true; o.plus = L('recommencer', 'Reprendre au début'); }
+    if (R.etape === 'trou') { o.sec = ligneMj(x); o.note = `${donnes(x).length ? 'Le début est écrit sur la télé. ' : ''}Il faut les ${aTrouver(x)} mots qui manquent, dans l’ordre. Une petite différence qui s’entend à peine, ça passe.`; o.btns = [B('faux', 'Raté', 'no', 'no'), B('juste', `Juste +${aTrouver(x)}`, 'ok', 'ok')]; o.plus = L('reecouter', 'Repasser les dernières secondes'); }
+    if (R.etape === 'reveal') { o.sec = ligneMj(x); o.btns = [suiteTour(R, H)]; }
     return o;
   },
   act(R, H, a, v) {
@@ -978,7 +980,7 @@ const chant = {
     if (a === 'reecouter' && R.etape === 'trou') return chant.jouer(R, H, Math.max(0, R.x.ly.cut - 9));
     if (a === 'couper') return chant.couper(R, H);
     if ((a === 'juste' || a === 'faux') && R.etape === 'trou') { // tout le monde entend la vraie suite, avec les mots qui se remplissent
-      const ok = a === 'juste', j = R.jeton = Math.random(), { cut, fin } = R.x.ly; H.stop(); H.sfx(a); H.gagne(R.items[R.i], ok ? PRIX : 0, ok ? 'Paroles retrouvées' : 'Raté'); R.ok = ok; R.etape = 'reveal';
+      const ok = a === 'juste', j = R.jeton = Math.random(), { cut, fin } = R.x.ly; H.stop(); H.sfx(a); H.gagne(R.items[R.i], ok ? aTrouver(R.x) : 0, ok ? 'Paroles retrouvées' : 'Raté'); R.ok = ok; R.etape = 'reveal';
       H.apres(1300, () => { if (!H.vivant(R) || R.jeton !== j || R.etape !== 'reveal') return; R.son = true; H.extrait('jouer', null, { de: Math.max(0, cut - .2), fin }); });
     }
     if (a === 'suivant') { R.jeton = 0; R.son = false; H.extrait('stop'); avancerTour(R, H, chant.prep); }
@@ -1186,7 +1188,7 @@ export const EPREUVES = {
   cadeau: E('Cadeau empoisonné', themes, 'rouge', 'Donnez à une autre équipe le thème qu’elle va détester', ['On vous propose trois thèmes. Choisissez-en un et donnez-le à l’équipe de votre choix, de préférence celle que ça embête le plus.', 'L’équipe qui le reçoit doit répondre à une question dessus.', 'Si elle trouve, elle gagne 2 points. Si elle se trompe, c’est vous qui les gagnez.'], 1, 'cadeaux', 1, true),
   expert: E('L’Expert', themes, 'jaune', 'Une personne répond seule, sur le thème choisi par son équipe', ['Votre équipe choisit un thème parmi trois, puis la personne qui s’y connaît le mieux.', 'Cette personne répond seule pendant 45 secondes. Les autres n’ont pas le droit de souffler.', 'Chaque bonne réponse rapporte 1 point. Si elle ne sait pas, elle dit « je passe ».'], 1, 'thèmes', 1.8, true),
   juke: E('Le Juke-box', themes, 'violet', 'Vous choisissez un style de musique, on vous passe trois extraits', ['On vous propose trois styles de musique. Choisissez celui que vous connaissez le mieux.', 'On vous passe trois extraits, rien que pour vous. Pas besoin de buzzer.', 'Pour chaque extrait, le titre ou l’artiste rapporte 1 point. Si vous donnez les deux, vous gagnez 3 points.'], 1, 'styles', 2.2, true),
-  paroles: { ...E('Chantez la suite', chant, 'rose', 'La musique se coupe : à vous de retrouver la suite des paroles', ['Cinq chansons s’affichent sur la télé, et le maître du jeu peut en faire écouter un petit bout. À votre tour, choisissez celle que vous connaissez le mieux.', 'La chanson passe avec ses paroles à l’écran, puis la musique se coupe. Chantez la suite : chaque tiret est une lettre, et on vous dit combien il y a de mots.', 'Si vous avez tous les mots, vous gagnez 3 points, quelle que soit la chanson. Si vous vous trompez, personne ne peut reprendre la main.'], 1, 'chanson', 1.8, true), ecran: true },
+  paroles: { ...E('Chantez la suite', chant, 'rose', 'La musique se coupe : à vous de retrouver la suite des paroles', ['Cinq chansons s’affichent sur la télé, et le maître du jeu peut en faire écouter un petit bout. Chacune indique combien de mots il faudra trouver, de 3 à 8. À votre tour, choisissez la vôtre.', 'La chanson passe avec ses paroles à l’écran, puis la musique se coupe. Chantez la suite : le début de la phrase peut être donné, et chaque tiret est une lettre.', 'Si vous avez tous les mots, vous gagnez 1 point par mot trouvé : 3 mots, 3 points ; 8 mots, 8 points. Si vous vous trompez, personne ne peut reprendre la main.'], 1, 'chanson', 1.8, true), ecran: true },
   grille: E('La Grille', grille, 'bleu', 'Vous choisissez un thème et une difficulté de 1 à 4 dans la grille', ['La grille a cinq thèmes, avec des questions à 1, 2, 3 et 4 points. Plus une question vaut de points, plus elle est difficile.', 'À votre tour, touchez une case sur votre téléphone, par exemple « Cinéma pour 3 ». Chaque case ne sert qu’une fois.', 'Si vous vous trompez, vous ne perdez rien, mais les autres équipes peuvent buzzer pour gagner la moitié des points.'], 2, 'cases', 1, true),
   pile: E('Pile à temps', pile, 'rouge', 'Le chrono se cache, appuyez pile au bon moment', ['On vous donne un temps à atteindre, par exemple 9 secondes. Après un décompte, le chrono démarre à l’écran.', 'Au bout de deux secondes et demie, il se cache. Continuez à compter dans votre tête, sans montre et sans téléphone, puis appuyez quand vous pensez que c’est l’heure. On n’appuie qu’une fois.', 'L’équipe la plus proche gagne 3 points. À un dixième de seconde près, elle en gagne 5.'], 4, 'manches', .7),
   curseur: E('Le Curseur', curseur, 'turquoise', 'Du pire au meilleur film : un seul exemple pour faire deviner où est la cible', ['Un thème s’affiche, par exemple « Un film », avec une ligne qui va du pire au meilleur. Une personne de l’équipe voit en secret où se trouve la cible.', 'Elle cite un seul exemple à voix haute, à la hauteur de la cible. Si la cible est tout près du « meilleur », elle cite un film qu’elle adore. Si elle est au milieu, un film moyen. Pas de chiffre, pas de « à gauche » ni de « au milieu ».', 'Son équipe discute et place le curseur là où elle mettrait ce film. En plein dans la cible, c’est 4 points. Un peu à côté, 3 ou 2 points.'], 1, 'tours', 1.7, true),

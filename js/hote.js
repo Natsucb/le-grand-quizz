@@ -157,7 +157,7 @@ function tele(R, s) {
   if (R.k === 'ordre') { const l = s.liste; s = { ...s, ch: l || s.puces.map(x => x[0]), rang: !!l, bon: l ? 'tous' : null }; } // mélangés, puis dans le bon ordre et numérotés
   if (aChoix(R, s)) { // le bandeau du haut dit déjà à qui c'est le tour : l'étiquette ne garde que le thème
     const pour = `Pour ${H.team(R.items[R.i])?.n || ''}`, lab = s.lab.startsWith(pour) ? s.lab.slice(pour.length).replace(/^ : /, '') : s.lab;
-    Object.assign(t, { lab, th: s.th, q: s.q, ch: s.ch, rang: s.rang, img: s.img, bon: R.etape === 'reveal' ? s.bon : null, dev: R.k === 'paroles' ? s.dev : defile(R, s) }); if (R.k === 'paroles') Object.assign(t, { dit: s.dit, lab: '', ec: s.ec }); else delete t.dit; }
+    Object.assign(t, { lab, th: s.th, q: s.q, ch: s.ch, rang: s.rang, img: s.img, bon: R.etape === 'reveal' ? s.bon : null, dev: R.k === 'paroles' ? s.dev : defile(R, s) }); if (R.k === 'paroles') Object.assign(t, { dit: s.dit, lab: '', ec: s.ec, mise: s.mise }); else delete t.dit; }
   else if (s.kar || R.k === 'paroles') { Object.assign(t, { kar: s.kar, lab: s.lab, dit: s.dit, info: s.info }); }
   else if (s.map) { t.map = fini ? s.map : { c: s.map.c, pts: [] }; t.lab = R.items[R.i].nom; } // le nom du lieu, pour que tout le monde puisse le lire
   else if (s.img || s.emo || s.mot) { Object.assign(t, { img: s.img, emo: s.emo, mot: s.mot, range: s.range, pre: s.pre }); if (!s.tour) t.lab = s.lab; if (R.etape === 'aide') t.dit = demandeAide(R.k); else if (R.aide === 'cash') delete t.dit; if (fini && s.rep) { t.rep = s.rep; delete t.dit; } }
