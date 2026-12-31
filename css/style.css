@@ -696,3 +696,4 @@ button.tete[data-emote]{position:relative;overflow:visible;padding:0;border:0;ba
 .peint .liste-eq button:not(.neuve){box-shadow:0 0 0 3px #FFF0D2,0 9px 0 rgb(43 21 34/.25)}
 .peint .tv:not(.d3) .fsc{display:none}
 .peint .axe figcaption b{background:#FFF0D2;color:#2B1522}
+.hasard{margin-bottom:20px;min-height:66px;gap:.7em}.hasard .ico{font-size:32px}.hasard span{display:grid;gap:3px;text-align:left;font:800 1.15em/1.1 var(--titre)}.hasard small{font:600 .72em/1.25 var(--texte)}
