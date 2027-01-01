@@ -70,7 +70,6 @@ fr|2010|fr|Beau malheur|Emmanuel Moire|2124685207
 fr|2020|fr|Evidemment|Kendji Girac|1144321542
 2010|2010|en|Moves Like Jagger|Maroon 5 et Christina Aguilera|1005377982
 rapfr|2020|fr|Tee|Lomepal|1888293837
-2010|2010|en|Let Her Go|Passenger|1744567567
 fr|2020|fr|A Little More|Angèle|3279049731
 2010|2010|en|Can't Feel My Face|The Weeknd|106506516
 fr|2020|fr|Celui qui part|Joseph Kamel|2463390575
@@ -100,7 +99,6 @@ rapfr|2010|fr|Bazardée|KeBlack|136127850
 2010|2010|en|Natural|Imagine Dragons|579892872
 fr|2010|fr|Andalouse|Kendji Girac|98356864
 2000|2000|en|Secrets|OneRepublic|3498057591
-2010|2010|en|Call Me Maybe|Carly Rae Jepsen|16670786
 rapfr|2020|fr|L'odeur de l'essence|Orelsan|1544258372
 rapfr|2020|fr|La kiffance|Naps|1253711502
 2010|2010|en|Baby|Justin Bieber|5606967
@@ -458,7 +456,6 @@ rapfr|2010|fr|Khapta|Heuss l'Enfoiré|621314462
 2010|2010|en|Hey Mama|David Guetta|4462523622
 2010|2010|en|Happier|Marshmello et Bastille|2441318935
 2010|2010|en|Lover|Taylor Swift|737967302
-2010|2010|en|Hello|Adele|1174604652
 2020|2020|en|The Business|Tiësto|1087667882
 fr|2020|fr|La fête|Amir|1072855582
 folk|2020|en|A Bar Song (Tipsy)|Shaboozey|2729273551
@@ -471,7 +468,6 @@ rapfr|2020|fr|Petit génie|Jungeli|2527530731
 2010|2010|en|Side to Side|Ariana Grande|124995668
 fr|2020|fr|De l'or|Vitaa et Slimane|1094348652
 rapfr|2010|fr|Moulaga|Heuss l'Enfoiré et Jul|828076942
-fr|2010|fr|Vieillir avec toi|Florent Pagny|1761569067
 2020|2020|en|I Love You, I'm Sorry|Gracie Abrams|2853373112
 2020|2020|en|West Coast|OneRepublic|1659998412
 rapfr|2010|fr|Je suis chez moi|Black M|128950996
@@ -564,20 +560,17 @@ fr|2020|fr|I love you|Dadju et Tayc|2570360062
 2010|2010|en|Memories|Maroon 5|1400843202
 fr|2010|fr|On se fout de nous|Shy'm|62706300
 fr|2010|fr|Fondamental|Calogero|429944922
-fr|2020|fr|Yolo|GIMS|1386064272
 fr|2010|fr|S.O.S|Indila|74427070
 2010|2010|en|Clarity|Zedd|60904700
 fr|2010|fr|États d'amour|Amir|397111802
 fr|2000|fr|Où je vais|Amel Bent|4945420
 fr|2020|fr|Les filles, les meufs|Marguerite|3315533611
 2010|2010|en|Problem|Ariana Grande|2948131651
-2010|2010|en|When We Were Young|Adele|1174605082
 fr|2020|fr|Doudou|Aya Nakamura|1137703332
 fr|2020|fr|Beau|Joseph Kamel|2463390605
 fr|2010|fr|5 minutes avec toi|Amir|581235452
 fr|2010|fr|Chasseur d'étoiles|Soprano|797348622
 rapus|2010|en|See You Again|Wiz Khalifa et Charlie Puth|95813354
-2010|2010|en|One More Night|Maroon 5|84124183
 2010|2010|en|Sign of the Times|Harry Styles|360301951
 rapfr|2010|fr|DA|PNL|132123602
 fr|2010|fr|Je me dis que toi aussi|Boulevard des Airs|514925472
@@ -735,7 +728,6 @@ electro|2010|en|Mr. Saxobeat|Alexandra Stan|1077700822
 2010|2010|en|Diamonds|Rihanna|60978718
 fr|2020|fr|Le reste|Clara Luciani|1366461792
 2010|2010|en|Ex's & Oh's|Elle King|94753848
-2010|2010|en|Stolen Dance|Milky Chance|1762958607
 2020|2020|en|Mother|Meghan Trainor|2175720777
 rapfr|2010|fr|Mafiosa|Lartiste|450365092
 2010|2010|en|Don't|Ed Sheeran|79875050
@@ -816,7 +808,6 @@ fr|2010|fr|Coups et blessures|BB Brunes|797455232
 2010|2010|en|Stay|Zedd et Alessia Cara|142808100
 fr|2010|fr|Carmen|Stromae|4039470451
 2020|2020|en|yes, and?|Ariana Grande|2614318122
-2010|2010|en|Cold Water|Major Lazer et Justin Bieber|129011638
 2010|2010|en|rockstar|Post Malone|491446942
 2020|2020|en|Espresso|Sabrina Carpenter|2743578151
 fr|2020|fr|Si bien du mal|Hervé|1116519382
@@ -856,7 +847,6 @@ rapfr|2020|fr|Piano|Werenoi|3340153351
 rapfr|2010|fr|La pluie|Orelsan|414838212
 2010|2010|en|Latch|Disclosure et Sam Smith|75526535
 2020|2020|en|Close to You|Gracie Abrams|2853373202
-2010|2010|en|Cheerleader (Felix Jaehn Remix)|OMI|96529792
 2010|2010|en|Flashlight|Jessie J|105708778
 rock|2000|en|Uprising|Muse|4195713
 2010|2010|en|When I Was Your Man|Bruno Mars|62724019
@@ -866,7 +856,6 @@ rock|2000|en|Uprising|Muse|4195713
 2020|2020|en|In Your Arms|ILLENIUM|729603042
 2020|2020|en|bellyache|Billie Eilish|142752898
 2010|2010|en|bury a friend|Billie Eilish|655095992
-2010|2010|en|Someone Like You|Adele|1174603092
 2010|2010|en|Skyfall|Adele|82715364
 rapfr|2010|fr|J'me tire|GIMS|72717406
 2010|2010|en|PILLOWTALK|ZAYN|118204446
@@ -879,7 +868,6 @@ fr|2010|fr|XY|Vitaa et Slimane|1094348722
 fr|2020|fr|Près des étoiles|Soprano|1480707692
 2010|2010|en|Superheroes|The Script|83936981
 2020|2020|en|Shivers|Ed Sheeran|1529509452
-2020|2020|en|Too Sweet|Hozier|2710032012
 fr|2010|fr|Tourner dans le vide|Indila|74427068
 2010|2010|en|Die for You|The Weeknd|136889432
 fr|2010|fr|Le lac|Julien Doré|132479808
@@ -963,7 +951,6 @@ fr|2020|fr|Soleil soleil|Pomme|851870062
 2020|2020|en|Pink Pony Club|Chappell Roan|2454854845
 2010|2010|en|Best Song Ever|One Direction|72544948
 2010|2010|en|Formation|Beyoncé|669486732
-fr|2010|fr|Les planètes|M. Pokora|642013302
 2020|2020|en|Oh My God|Adele|1557137132
 fr|2020|fr|La pluie|Louane|2857327472
 2020|2020|en|II MOST WANTED|Beyoncé et Miley Cyrus|2726208481
@@ -1395,7 +1382,6 @@ fr|2000|fr|Je fais de toi mon essentiel|Emmanuel Moire (Le Roi Soleil)|778351
 fr|2000|fr|Un monde parfait|Ilona Mitrecey|1906328537
 90|90|en|Mr. Vain|Culture Beat|17347911
 80|80|en|The Final Countdown|Europe|858371
-fr|80|fr|Voyage voyage|Desireless|290383
 fr|80|fr|Casser la voix|Patrick Bruel|600876
 rock|90|en|Paranoid|Black Sabbath|74062292
 soul|90|en|Celebration|Kool & The Gang|95873824
@@ -1531,7 +1517,6 @@ rock|90|en|I Was Made for Lovin' You|KISS|2267042
 fr|80|fr|Marcia Baïla|Les Rita Mitsouko|355774881
 soul|90|en|I'm So Excited|The Pointer Sisters|346967941
 80|80|en|Careless Whisper|George Michael|14525086
-fr|90|fr|Le temps des cathédrales|Bruno Pelletier|226740
 80|80|en|Beat It|Michael Jackson|4763165
 80|80|en|Just Can't Get Enough|Depeche Mode|68513610
 fr|80|fr|Comme un avion sans ailes|Charlélie Couture|4708297
@@ -1756,7 +1741,6 @@ rapus|90|en|The Next Episode|Dr. Dre et Snoop Dogg|128743595
 rock|90|en|Every You Every Me|Placebo|1895560297
 soul|90|en|I Say a Little Prayer|Aretha Franklin|2133626
 rock|90|en|The Passenger|Iggy Pop|3121463
-fr|90|fr|Belle|Garou, Daniel Lavoie et Patrick Fiori|226758
 90|90|en|Bitter Sweet Symphony|The Verve|398570642
 fr|80|fr|Place des grands hommes|Patrick Bruel|600886
 90|90|en|Ironic|Alanis Morissette|789250

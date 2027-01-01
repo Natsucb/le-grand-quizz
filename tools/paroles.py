@@ -3,7 +3,7 @@
     python3 tools/paroles.py <dossier du modèle>
 
 Les chansons sont dans tools/titres_paroles.txt : style|décennie|langue (fr ou en)|titre|artiste|identifiant Deezer. Pour chacune, si elle n'est pas
-encore réglée : écoute l'extrait Deezer, cherche les paroles minutées chez LRCLIB, cale les deux, choisit une ligne de 4 à 9 mots, la plus tard possible
+encore réglée (celles qui ont un « id » sont calées sur l'extrait d'Apple, car Deezer ne les ouvre pas en France) : écoute l'extrait Deezer, cherche les paroles minutées chez LRCLIB, cale les deux, choisit une ligne de 4 à 9 mots, la plus tard possible
 pour laisser chanter plus longtemps (jamais avant 15 secondes), et vérifie qu'on ne l'entend pas avant la coupure.
 Il faut ffmpeg, numpy et sherpa-onnx, avec le modèle sherpa-onnx-whisper-turbo (github.com/k2-fsa/sherpa-onnx, « asr-models »)."""
 import json,os,re,statistics as st,subprocess,sys,time,unicodedata,urllib.parse,urllib.request,numpy as np,sherpa_onnx
@@ -97,7 +97,7 @@ def fuite(a,cut,s):
     b=W(s); c=int(cut*16000); x=W(ecoute(a[max(0,c-10*16000):c])[0]); return max([k for k in range(1,min(5,len(b))+1) if x[-k:]==b[:k]] or [0])
 def suite(a,cut,fin,s):
     b=W(s); y=W(ecoute(a[int(cut*16000):int((fin+.4)*16000)])[0])[:len(b)+3]; return SM(None,y,b,autojunk=False).ratio()
-entete,L=banque(FIC); deja={x['d'] for x in L}
+entete,L=banque(FIC); deja={x.get('d') for x in L}
 for l in open(os.path.join(ICI,'tools/titres_paroles.txt'),encoding='utf8'):
     if l.count('|')!=5: continue
     x=dict(zip('szgwad',l.strip().split('|'))); d=x['d']=int(x['d']); R=MOT[x['g']]
