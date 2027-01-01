@@ -257,8 +257,8 @@ export function ouvrirTv(code, ici) {
     if (m.t === 'glisse') { const i = app.querySelector('.axe:not(.vu) .aig'); if (i) i.style.left = m.x + '%'; return; }
     if (m.t === 'gorgee') return verser(m);
     if (m.t === 'coucou') return plateau.coucou(m.id); if (m.t === 'son') return son.pret() ? son.jouer(m.n) : 0; if (m.t === 'fond') return son.musique(m.n);
-    if (m.t === 'extrait') { if (m.cmd === 'charger' && !son.pret()) return; url = m.url; const p = son.extrait(m.cmd, m.url, m.o); p && p.catch && p.catch(e => { if (e.name === 'NotAllowedError') { url = null; son.bloque(); ecouter(); } else if (e.name !== 'AbortError') net.envoyer({ t: 'panne' }); }); return; }
-    if (m.t !== 'vue' || perimee(m, V)) return; const av = V; V = m; minuit.maj(...(m.mi || [])); fetes(); if (V.sc?.recap) V.sc.page = feuille(); if (V.vol !== undefined) son.reglerVolume(V.vol, !V.vol); if (V.phase !== 'intro') { son.finJingle(); leverTitre(null); } son.preparer(V.pre); son.prevoir(V.eq.map(e => e.b)); if (V.phase === 'final' && av && av.phase !== 'final') confettis(); rappeler(); trinquer(); try { plateau.montrer(V, av, visuel()); } catch (e) { if (!studio) throw e; console.warn('Décor 3D arrêté', e); arret('erreur'); }
+    if (m.t === 'extrait') { if (m.cmd === 'charger' && !son.pret()) return; url = m.url; const p = son.extrait(m.cmd, m.url, m.o); p && p.catch && p.catch(e => { if (e.name === 'NotAllowedError') { url = null; son.bloque(); ecouter(); } else if (e.name !== 'AbortError') net.envoyer({ t: 'panne', url: m.url }); }); return; }
+    if (m.t !== 'vue' || perimee(m, V)) return; const av = V; V = m; minuit.maj(...(m.mi || [])); fetes(); remettre(av); if (V.sc?.recap) V.sc.page = feuille(); if (V.vol !== undefined) son.reglerVolume(V.vol, !V.vol); if (V.phase !== 'intro') { son.finJingle(); leverTitre(null); } son.preparer(V.pre); son.prevoir(V.eq.map(e => e.b)); if (V.phase === 'final' && av && av.phase !== 'final') confettis(); rappeler(); trinquer(); try { plateau.montrer(V, av, visuel()); } catch (e) { if (!studio) throw e; console.warn('Décor 3D arrêté', e); arret('erreur'); }
     const n = JSON.stringify({ ...V, seq: 0, chrono: 0, vol: 0, fond: 0, eq: V.eq.map(e => ({ ...e, s: V.phase === 'jeu' ? 0 : e.s })) }); if (n !== sig) { sig = n; rendre(); } else { const t = app.querySelector('.minuteur'); if (!!t !== !!V.chrono) rendre(); else if (t) t.dataset.fin = V.chrono.fin; } regie();
   } });
   // La télé dit au maître du jeu si elle a le droit de jouer du son. Sinon, elle demande qu'on touche l'écran.
@@ -317,10 +317,12 @@ export function ouvrirTv(code, ici) {
   let carte = null; // la carte dessinée de l'île, quand la 3D n'est pas là
   /* Lettres en vrac : à la réponse, chaque lettre glisse de sa place dans le désordre à sa place dans le mot. */
   const lettres = () => { const vu = {}, o = {}; app.querySelectorAll('.lettres>span').forEach(e => { const c = e.textContent, k = c + (vu[c] = (vu[c] || 0) + 1); o[k] = { e, x: e.offsetLeft, y: e.offsetTop }; }); return o; };
+  /** Une équipe avait buzzé et les lettres étaient cachées : elles reviennent d'abord dans le désordre, puis se rangent. */
+  function remettre(av) { const v = V, x = v.sc; if (!x?.range || !av?.sc?.img?.cache) return; const vrai = x.mot; x.mot = x.range; setTimeout(() => { if (V !== v) return; x.mot = vrai; rendre(); }, 1100); }
   const GLISSE = Array.from({ length: 13 }, (_, i) => Math.exp(-i * .45));
   function ranger(av) { if (!V?.sc?.range || !Object.keys(av).length || matchMedia('(prefers-reduced-motion:reduce)').matches) return; const ap = lettres(); for (const k in ap) if (av[k]) ap[k].e.animate(GLISSE.map(f => ({ transform: `translate(${(av[k].x - ap[k].x) * f}px,${(av[k].y - ap[k].y) * f}px)` })), 1350); }
-  son.lecteur.addEventListener('error', () => { if (url && son.lecteur.src === url) net.envoyer({ t: 'panne' }); });
+  son.lecteur.addEventListener('error', () => { if (url && son.lecteur.src === url) net.envoyer({ t: 'panne', url }); });
   son.surButee(u => { if (url && u === url) net.envoyer({ t: 'butee', url }); });
   son.lecteur.addEventListener('ended', () => { if (url && son.lecteur.src === url) net.envoyer({ t: 'fini', url }); });
-  setInterval(() => { battre(net.heureHote()); derouler(); }, 200); setInterval(() => { ecouter(); secourir(net, V); }, 1000); rendre();
+  setInterval(() => { if (battre(net.heureHote())) coller(); derouler(); }, 200); setInterval(() => { ecouter(); secourir(net, V); }, 1000); rendre();
 }

@@ -72,7 +72,7 @@ const H = {
   ouvrir() { G.R.qui = ''; G.R.ouvertA = Date.now(); buzzEnCours = null; },
   gagne(i, p, txt) { const e = H.team(i); if (!e) return; if (!G.beurre) e.s += p; G.R.res.push({ id: i, p, txt }); G.R.gains[i] = (G.R.gains[i] || 0) + p; if (p && !G.beurre) G.hist.push([i, p]); },
   tirer(b, n, marquer = true, deja = [], plan = null) { viser(G.pub); const ex = GENRES[b] ? [] : b === 'btm' || b === 'bte' || b === 'paroles' ? G.exclus.filter(x => STYLES[x] || ECRANS[x]) : G.exclus; let l = tirer(b, n + deja.length, ex, marquer && b !== 'echelle', plan && deja.length ? Array(n + deja.length).fill(plan[0]) : plan); if (deja.length) l = l.filter(x => !deja.includes(x.q || x.mot)).slice(0, n); return l; },
-  extrait: (cmd, m, o) => jouerExtrait(cmd, m, o), chansons: deja => viser(G.pub) || tirerChansons(G.exclus.filter(x => STYLES[x] || x === 'Disney'), deja), paroles, maj: () => maj(), vivant: R => !cedee && G.R === R, auto: () => !!pilote,
+  extrait: (cmd, m, o) => jouerExtrait(cmd, m, o), chansons: deja => viser(G.pub) || tirerChansons(G.exclus.filter(x => STYLES[x] || x === 'Disney'), deja), paroles, ecoutable: son.ecoutable, maj: () => maj(), vivant: R => !cedee && G.R === R, auto: () => !!pilote,
   apres: (ms, f) => setTimeout(() => { f(); maj(); }, ms),
   puceEq: (e, a, v, txt) => `<${a ? `button data-a="${a}" data-v="${v}"` : 'span'} class="puce-eq" style="${teinte(e.c)}">${h(e.n)}${txt !== '' ? ` <b>${txt}</b>` : ''}</${a ? 'button' : 'span'}>`,
   stopTic() { tic(false); }, formules: FORMULES, duree: () => duréeTxt(minutes()),
@@ -97,7 +97,7 @@ let extraitUrl = null, source = null, chargement = null, reglage = null, depuis 
 async function jouerExtrait(cmd, m, o) {
   if (cmd === 'charger') reglage = null; if (o) { reglage = o; depuis = Date.now() - (o.de || 0) * 1000; }
   if (cmd === 'charger') {
-    essai = {}; extraitUrl = null; source = null; const moi = chargement = (async () => { const src = await son.sources(m), url = src.immediat || await src.suivant(essai); if (chargement !== moi && chargement) return; source = src; extraitUrl = url; if (url) diffuser('charger'); })();
+    essai = {}; extraitUrl = null; source = null; const moi = chargement = (async () => { const src = await son.sources(m), url = src.immediat || await src.suivant(essai); if (chargement !== moi && chargement) return; source = src; extraitUrl = url; if (url) return diffuser('charger'); const R = G?.R; if (R?.etape === 'ouvert' && R.items?.[R.i]?.m === m && !cedee) panneExtrait(); /* introuvable : une autre prend sa place avant qu'on appuie */ })();
     return moi.catch(() => {});
   }
   if (cmd === 'stop') { diffuser('stop'); return; }
@@ -109,13 +109,13 @@ async function jouerExtrait(cmd, m, o) {
 }
 function diffuser(cmd, o) { if (surTv()) { auxTvs({ t: 'extrait', cmd, url: extraitUrl, o }); return; } const p = son.extrait(cmd, extraitUrl, o); p && p.catch && p.catch(e => { if (e.name !== 'AbortError' && e.name !== 'NotAllowedError') secours(); }); }
 let enSecours = false;
-async function secours() { if (enSecours || !source) return; if (G.R && EPREUVES[G.R.k].m.butee) return panneExtrait(); /* un autre extrait ne serait pas calé sur les paroles */ enSecours = true; const u = await source.suivant(essai); enSecours = false; if (u) { extraitUrl = u; if (G.R?.son) diffuser('jouer'); else diffuser('charger'); } else panneExtrait(); }
+async function secours() { if (enSecours || !source) return; enSecours = true; const u = await source.suivant(essai); enSecours = false; if (u) { extraitUrl = u; if (G.R?.son && moteur().reprise?.(G.R, H)) maj(); else if (G.R?.son) diffuser('jouer', reglage); else diffuser('charger'); } else panneExtrait(); }
 const morceau = R => R && (R.items[R.i]?.m || EPREUVES[R.k].m.extrait?.(R));
 let pannes = 0, sansPhoto = '', panneRi = -1;
 const essaiPanne = () => { if (panneRi !== G.ri) { panneRi = G.ri; pannes = 0; } return ++pannes < 6; };
 /** Sans maître du jeu, une photo qui ne se charge pas est remplacée d'elle-même. */
 function pannePhoto() { const R = G?.R, n = R && [G.ri, R.i, R.rem || 0].join('.'); if (cedee || G.phase !== 'jeu' || !R?.items?.[R.i]?.img || R.etape !== 'ouvert' || n === sansPhoto) return; sansPhoto = n; souci(G, `Photo introuvable : ${R.items[R.i].rep}`); if (essaiPanne() && remplacer(R, H)) { R.rem = (R.rem || 0) + 1; if (!pilote) melIci('Photo introuvable : en voici une autre.'); maj(); } }
-function panneExtrait() { if (!morceau(G.R)) return; G.R.son = false; { const m = morceau(G.R); souci(G, `Extrait introuvable : ${m.w} — ${m.a}`); } if (moteur().panne) { mel('Cette chanson ne se charge pas : l’équipe en choisit une autre.'); moteur().panne(G.R, H); return maj(); } if (pilote) { if (['ouvert', 'question'].includes(G.R.etape) && essaiPanne() && remplacer(G.R, H)) G.R.rem = (G.R.rem || 0) + 1; else pilote.abreger(); return maj(); } mel('Extrait introuvable : vérifiez la connexion, ou passez au suivant.'); maj(); }
+function panneExtrait() { if (!morceau(G.R)) return; G.R.son = false; { const m = morceau(G.R); souci(G, `Extrait introuvable : ${m.w} — ${m.a}`); } if (moteur().panne) { mel('Cette chanson ne se charge pas : une autre la remplace, l’équipe choisit de nouveau.'); moteur().panne(G.R, H); return maj(); } if (pilote) { if (['ouvert', 'question'].includes(G.R.etape) && essaiPanne() && remplacer(G.R, H)) G.R.rem = (G.R.rem || 0) + 1; else pilote.abreger(); return maj(); } if (G.R.etape === 'ouvert' && essaiPanne() && remplacer(G.R, H)) { G.R.rem = (G.R.rem || 0) + 1; mel('Extrait introuvable : en voici un autre.'); } else mel('Extrait introuvable : vérifiez la connexion, ou passez au suivant.'); maj(); }
 son.lecteur.addEventListener('error', () => { if (!pilote && extraitUrl && son.lecteur.src === extraitUrl) secours(); });
 const auBout = url => { if (G?.R?.son && url === extraitUrl && moteur().butee) { moteur().butee(G.R, H); maj(); } }; son.surButee(auBout);
 son.lecteur.addEventListener('ended', () => { if (G?.R?.son && son.lecteur.src === extraitUrl) { G.R.son = false; maj(); } });
@@ -160,7 +160,7 @@ function tele(R, s) {
     Object.assign(t, { lab, th: s.th, q: s.q, ch: s.ch, rang: s.rang, img: s.img, bon: R.etape === 'reveal' ? s.bon : null, dev: R.k === 'paroles' ? s.dev : defile(R, s) }); if (R.k === 'paroles') Object.assign(t, { dit: s.dit, lab: '', ec: s.ec, mise: s.mise }); else delete t.dit; }
   else if (s.kar || R.k === 'paroles') { Object.assign(t, { kar: s.kar, lab: s.lab, dit: s.dit, info: s.info }); }
   else if (s.map) { t.map = fini ? s.map : { c: s.map.c, pts: [] }; t.lab = R.items[R.i].nom; } // le nom du lieu, pour que tout le monde puisse le lire
-  else if (s.img || s.emo || s.mot) { Object.assign(t, { img: s.img, emo: s.emo, mot: s.mot, range: s.range, pre: s.pre }); if (!s.tour) t.lab = s.lab; if (R.etape === 'aide') t.dit = demandeAide(R.k); else if (R.aide === 'cash') delete t.dit; if (fini && s.rep) { t.rep = s.rep; delete t.dit; } }
+  else if (s.img || s.emo || s.mot) { Object.assign(t, { img: s.img, emo: s.emo, mot: s.mot, pose: s.pose, range: s.range, pre: s.pre }); if (!s.tour) t.lab = s.lab; if (R.etape === 'aide') t.dit = demandeAide(R.k); else if (R.aide === 'cash') delete t.dit; if (fini && s.rep) { t.rep = s.rep; delete t.dit; } }
   else if (!t.dit && !t.lab && !t.big && !t.gril && !t.info && !t.disque) t.dit = fini ? 'Écoutez la réponse' : 'Écoutez bien le maître du jeu';
   if (fini && s.cart) { t.cart = s.cart; delete t.dit; } // la réponse est donnée : le titre et l'artiste s'écrivent à côté de la pochette
   if (R.k === 'prix' && fini) Object.assign(t, { rep: s.rep, vrai: 1 }); // le vrai prix tombe sur la télé, à côté de ce que chaque équipe a tapé
@@ -243,7 +243,7 @@ function recevoir(cid, m) {
   if (m.t === 'oreille') { const avant = oreilles[cid], neuve = m.ok && !oreilles[cid]; oreilles[cid] = !!m.ok; if (roles[cid] === 'tv') { if (!m.ok && avant !== false && surTv()) souci(G, 'La télé attendait qu’on touche son écran pour jouer le son'); aiguiller(neuve); if (avant !== oreilles[cid]) rendre(); } return; }
   if (m.t === 'fini') { if (surTv() && G.R?.son && m.url === extraitUrl) { G.R.son = false; maj(); } return; }
   if (m.t === 'butee') { if (surTv()) auBout(m.url); return; }
-  if (m.t === 'panne') { if (surTv()) secours(); return; }
+  if (m.t === 'panne') { if (surTv() && (!m.url || m.url === extraitUrl)) secours(); return; } // une panne déjà réglée ne compte pas deux fois
   if (pilote && cid === TELE && m.t === 'auto' && m.k === 'deco') { choisirFete(feteSuivante()); return maj(); }
   if (pilote && cid === TELE && m.t === 'auto') { pilote.recu(null, m, true); return maj(); }
   if (!e) return;
@@ -429,7 +429,7 @@ let carte = null;
 const amontrer = s => s.img || s.map || s.emo || s.mot || s.gril || s.recap || s.cof;
 function grandEcran() {
   const R = G.R; if (!R) return ''; const s = EPREUVES[R.k].m.scene(R, null, H), g = R.etape === 'main' && H.team(R.main); if (!amontrer(s)) { panneau = null; return ''; }
-  return `<div class="montre" data-g="fermer" role="dialog" aria-modal="true" aria-label="Écran à montrer aux équipes"><div>${g ? `<div class="main-a" style="${teinte(g.c)}">${ico('buzz')}<span>${h(g.n)}</span></div>` : ''}${scene({ lab: s.map ? R.items[R.i].nom : s.lab, th: s.th, img: s.img, map: s.map, flou: s.flou, emo: s.emo, mot: s.mot, gril: s.gril, recap: s.recap, cof: s.cof }, 'montre', G.eq)}${s.map ? resultats(s.res, G.eq) : ''}</div><p>Touchez l’écran pour revenir</p></div>`;
+  return `<div class="montre" data-g="fermer" role="dialog" aria-modal="true" aria-label="Écran à montrer aux équipes"><div>${g ? `<div class="main-a" style="${teinte(g.c)}">${ico('buzz')}<span>${h(g.n)}</span></div>` : ''}${scene({ lab: s.map ? R.items[R.i].nom : s.lab, th: s.th, img: s.img, map: s.map, flou: s.flou, emo: s.emo, mot: s.mot, pose: s.pose, gril: s.gril, recap: s.recap, cof: s.cof }, 'montre', G.eq)}${s.map ? resultats(s.res, G.eq) : ''}</div><p>Touchez l’écran pour revenir</p></div>`;
 }
 function volet() {
   if (panneau === 'montrer') return grandEcran();

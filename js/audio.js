@@ -104,11 +104,25 @@ export function extrait(cmd, url, o) {
 }
 
 /* Les extraits de 30 s viennent des catalogues publics d'Apple (iTunes) et de Deezer. */
-function jsonp(url, param) { return new Promise((ok, non) => { const n = 'lgqcb' + Math.random().toString(36).slice(2), s = document.createElement('script'); const fin = f => { clearTimeout(t); delete window[n]; s.remove(); f(); }; const t = setTimeout(() => fin(non), 7000); window[n] = d => fin(() => ok(d)); s.onerror = () => fin(non); s.src = `${url}&${param}=${n}`; document.head.append(s); }); }
+function jsonp(url, param, patience = 7000) { return new Promise((ok, non) => { const n = 'lgqcb' + Math.random().toString(36).slice(2), s = document.createElement('script'); const fin = f => { clearTimeout(t); delete window[n]; s.remove(); f(); }; const t = setTimeout(() => fin(non), patience); window[n] = d => fin(() => ok(d)); s.onerror = () => fin(non); s.src = `${url}&${param}=${n}`; document.head.append(s); }); }
 const norme = s => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+/* m.d : l'extrait de Deezer ; m.id : celui du catalogue français d'Apple, pour les titres que Deezer n'ouvre pas en France. L'adresse d'un extrait Deezer ne vaut qu'un quart d'heure : on la garde huit minutes. Service très demandé ou réseau qui hoquette : on insiste un peu avant de renoncer. */
+const adresses = new Map();
+async function adresse(m, neuve) {
+  const d = m.d || 'a' + m.id, v = adresses.get(d); if (v && !neuve && Date.now() - v.t < 480000) return v.u;
+  for (let e = 0; e < 3; e++) {
+    let r = null; try { r = await jsonp(m.d ? `https://api.deezer.com/track/${m.d}?output=jsonp` : `https://itunes.apple.com/lookup?id=${m.id}&country=fr`, 'callback', 4000); } catch {}
+    if (r?.results) r = { preview: r.results[0]?.previewUrl }; else if (r && !r.preview && !m.cut) r.preview = r.alternative?.preview; // Deezer propose parfois la même chanson dans une autre édition : bon pour un blind test, pas pour des paroles calées
+    if (r?.preview) { adresses.set(d, { u: r.preview, t: Date.now() }); return r.preview; } if (r && r.error?.code !== 4) return null; // la chanson existe mais son extrait n'est pas ouvert ici
+    await new Promise(f => setTimeout(f, 600 * (e + 1)));
+  }
+  return null;
+}
+/** Vrai si l'extrait répond, ici et maintenant. Sert à ne proposer que des chansons qui marchent. */
+export const ecoutable = async m => !!await adresse(m);
 export async function sources(m) {
   const out = []; if (m.p) out.push(m.p);
-  const deezer = async () => { if (!m.d) return; try { const r = await jsonp(`https://api.deezer.com/track/${m.d}?output=jsonp`, 'callback'); if (r && r.preview) out.push(r.preview); } catch {} };
-  const itunes = async () => { if (m.cut) return; /* une chanson à compléter est calée sur l'extrait de Deezer, et lui seul */ try { const r = await jsonp(m.id ? `https://itunes.apple.com/lookup?id=${m.id}&country=fr` : `https://itunes.apple.com/search?term=${encodeURIComponent(m.t || m.w + ' ' + m.a)}&entity=song&country=fr&limit=8`, 'callback'); const l = (r.results || []).filter(x => x.previewUrl); const a = norme(m.a).split(' ')[0]; const x = m.id ? l[0] : l.find(x => norme(x.artistName).includes(a)) || (m.t ? l[0] : null); if (x) out.push(x.previewUrl); } catch {} };
-  return { immediat: out[0], async suivant(essayes) { if (!essayes.dz) { essayes.dz = 1; const n = out.length; await deezer(); if (out.length > n) return out[out.length - 1]; } if (!essayes.it) { essayes.it = 1; const n = out.length; await itunes(); if (out.length > n) return out[out.length - 1]; } return null; } };
+  const deezer = async neuve => { if (!m.d && !m.cut) return; const u = await adresse(m, neuve); if (u) out.push(u); };
+  const itunes = async () => { if (m.cut) return; /* une chanson à compléter est calée sur un extrait précis, et lui seul */ try { const r = await jsonp(m.id ? `https://itunes.apple.com/lookup?id=${m.id}&country=fr` : `https://itunes.apple.com/search?term=${encodeURIComponent(m.t || m.w + ' ' + m.a)}&entity=song&country=fr&limit=8`, 'callback'); const l = (r.results || []).filter(x => x.previewUrl); const a = norme(m.a).split(' ')[0]; const x = m.id ? l[0] : l.find(x => norme(x.artistName).includes(a)) || (m.t ? l[0] : null); if (x) out.push(x.previewUrl); } catch {} };
+  return { immediat: out[0], async suivant(essayes) { if (!essayes.dz) { essayes.dz = 1; const n = out.length; await deezer(); if (out.length > n) return out[out.length - 1]; } if (m.cut && !essayes.dz2) { essayes.dz2 = 1; const n = out.length; await deezer(true); if (out.length > n) return out[out.length - 1]; } if (!essayes.it) { essayes.it = 1; const n = out.length; await itunes(); if (out.length > n) return out[out.length - 1]; } return null; } };
 }

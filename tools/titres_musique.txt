@@ -645,7 +645,7 @@ noel|It's Beginning to Look a Lot Like Christmas|Michael Bublé|||2010
 2010|Thinking Out Loud|Ed Sheeran|79875064
 2010|Photograph|Ed Sheeran|79875054
 2010|Hello|Adele|1174604652
-2010|Moves Like Jagger|Maroon 5 et Christina Aguilera|83389202
+2010|Moves Like Jagger|Maroon 5 et Christina Aguilera|1005377982
 2010|Sugar|Maroon 5|100052800
 2010|Sorry|Justin Bieber|112662366
 2010|Love Yourself|Justin Bieber|112662368
@@ -653,7 +653,7 @@ noel|It's Beginning to Look a Lot Like Christmas|Michael Bublé|||2010
 2010|All of Me|John Legend|70079770
 2010|Let Her Go|Passenger|1744567567
 2010|Believer|Imagine Dragons|528330441
-2010|Demons|Imagine Dragons|58071451
+2010|Demons|Imagine Dragons|1896624717
 2010|Pompeii|Bastille|63034985
 2010|A Sky Full of Stars|Coldplay|78129603
 2010|Paradise|Coldplay|14299589
@@ -675,7 +675,7 @@ noel|It's Beginning to Look a Lot Like Christmas|Michael Bublé|||2010
 2010|Someone You Loved|Lewis Capaldi|582143242
 2010|Señorita|Shawn Mendes et Camila Cabello|698905582|ete
 2010|Prayer in C|Lilly Wood & The Prick|7155162
-2010|Lost on You|LP|3785938712
+2010|Lost on You|LP|4351274052
 2010|Hey Brother|Avicii|70266758
 2010|Don't Start Now|Dua Lipa|793163542
 2020|Bad Habits|Ed Sheeran|1409072752
@@ -1114,7 +1114,7 @@ fr|SOS d'un terrien en détresse|Grégory Lemarchal|1143619|2000
 80|Eye in the Sky|The Alan Parsons Project|328213571
 80|Self Control|Laura Branigan|4288159
 80|Nothing's Gonna Stop Us Now|Starship|602137932
-80|Always on My Mind|Pet Shop Boys|15707218
+80|Always on My Mind|Pet Shop Boys|2210634437
 80|West End Girls|Pet Shop Boys|462775272
 80|It's a Sin|Pet Shop Boys|1912802487
 80|Gold|Spandau Ballet|3130318

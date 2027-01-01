@@ -1,6 +1,6 @@
 // Les épreuves. Chaque moteur décrit : init, scène publique, commandes du maître du jeu, actions, messages des équipes.
 import { BANQUES, GENRES, CHANNEL, BAC, THEMES, STYLES, melange, tirer, quoiChercher, marquerVue, marquerLigne, estNulle, ligneEchelle, lignesMarathon, categorie, nomStyle } from './contenu.js';
-import { vuesDe } from './oeuvres.js'; import ANECDOTES from '../data/anecdotes.js'; import { cacher, doser } from './paroles.js'; import { egal } from './accepter.js';
+import { vuesDe } from './oeuvres.js'; import ANECDOTES from '../data/anecdotes.js'; import { cacher, doser, longueurs } from './paroles.js'; import { egal } from './accepter.js';
 import { h, ico, typo, pl, liste, deEq, ecoule, enJeu, axe } from './ui.js'; import { CARTES as PLANS, versCarte, versGlobe, distance, enKm } from './cartes.js';
 
 const nettoie = s => (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim();
@@ -23,8 +23,10 @@ const secouer = s => { const a = [...majus(s)]; let m; do m = melange(a); while 
 const DEBUT = { flou: 900, logos: 900 };
 /** Une petite musique douce pendant que l'image se dévoile. Elle se tait dès qu'une équipe a la parole. */
 const bercer = (R, H) => { if (DEBUT[R.k] || R.k === 'images') H.fond(R.etape === 'ouvert' ? R.i % 2 ? 'doux-enquete' : 'doux-pensif' : null); };
-export const figer = (R, pile) => { if (R.flou?.t) R.flou = { a: Math.max(0, ecoule(R.flou, Date.now()) - (pile ? 0 : 400)), t: 0, d: R.flou.d }; }; // l'image a bougé un peu pendant que le buzz voyageait : on revient à ce que l'équipe a vu
-export const repartir = R => { if (R.flou && !R.flou.t) R.flou.t = Date.now(); };
+export const figer = (R, pile) => { if (R.flou?.t) R.flou = { a: Math.max(0, ecoule(R.flou, Date.now()) - (pile ? 0 : 400)), t: 0, d: R.flou.d }; if (R.pose?.t) R.pose = { ...R.pose, a: ecoule(R.pose, Date.now()), t: 0 }; }; // l'image a bougé un peu pendant que le buzz voyageait : on revient à ce que l'équipe a vu
+export const repartir = R => { if (R.flou && !R.flou.t) R.flou.t = Date.now(); if (R.pose && !R.pose.t) R.pose.t = Date.now(); };
+/** Ce qui se cache dès qu'une équipe buzze, pour que personne ne gagne du temps de lecture : [la forme du cache, ce qu'il dit, la suite]. */
+const CACHES = { images: [0, 'Image cachée', 'Elle revient après la réponse'], voyelles: [2.3, 'Lettres cachées', 'Elles reviennent après la réponse'], anagrammes: [2.3, 'Lettres cachées', 'Elles reviennent après la réponse'], emoji: [2.3, 'Emojis cachés', 'Ils reviennent après la réponse'] };
 const buzzer = {
   init(R, H, n) {
     const k = R.k;
@@ -52,12 +54,13 @@ const buzzer = {
     f.src = x.q; return f;
   },
   renfort: H => buzzer.fiche('buzz', H.tirer('buzz', 1, true, [], [2])[0]), // départage : une question à la fois, jusqu'à ce qu'une équipe trouve
-  prep(R, H) { R.res = []; if (R.face) R.face.qui = null; R.hors = R.duel ? H.eq().map(e => e.id).filter(i => !R.duel.includes(i)) : []; R.main = null; R.nb = 1; R.etape = 'ouvert'; R.son = false; const x = R.items[R.i]; if (DEBUT[R.k]) R.flou = { a: 0, t: Date.now() + DEBUT[R.k] + (R.i ? 0 : 1300), d: Math.round(7500 * (1 + H.rythme())) }; if (x.m) H.extrait('charger', x.m); bercer(R, H); H.ouvrir(); },
+  prep(R, H) { R.res = []; if (R.face) R.face.qui = null; R.hors = R.duel ? H.eq().map(e => e.id).filter(i => !R.duel.includes(i)) : []; R.main = null; R.nb = 1; R.etape = 'ouvert'; R.son = false; const x = R.items[R.i]; if (DEBUT[R.k]) R.flou = { a: 0, t: Date.now() + DEBUT[R.k] + (R.i ? 0 : 1300), d: Math.round(7500 * (1 + H.rythme())) }; R.pose = R.k === 'voyelles' ? { a: 0, t: Date.now() + 600 + (R.i ? 0 : 1300), pas: Math.round(Math.min(1200, 14000 / x.mot.replace(/ /g, '').length)) } : null; if (x.m) H.extrait('charger', x.m); bercer(R, H); H.ouvrir(); },
   scene(R, t, H) {
     const x = R.items[R.i], rev = R.etape === 'reveal', s = { lab: x.lab, th: x.th, niv: x.niv, q: x.q, emo: x.emo, ch: x.ch, mot: x.mot, puces: x.puces, gros: !!x.puces };
     if (x.img) { s.img = { ...x.img, cr: rev ? x.img.cr : '' }; s.pre = R.items[R.i + 1]?.img.url; }
     if (x.img?.logo) { s.img = { ...x.img, url: !rev && x.img.sans || x.img.url, sans: undefined }; const y = R.items[R.i + 1]?.img; s.pre = [x.img.url, y && (y.sans || y.url)]; }
-    if (R.k === 'images' && R.etape === 'main') s.img = { cache: 1, r: x.img.cadre[4] }; // une équipe a buzzé : plus personne ne voit la photo avant sa réponse
+    if (CACHES[R.k] && R.etape === 'main') { const [f, l, d] = CACHES[R.k]; s.img = { cache: 1, r: f || x.img.cadre[4], l, d }; delete s.mot; delete s.emo; } // une équipe a buzzé : plus personne ne voit la photo, les lettres ou les emojis avant sa réponse
+    if (R.pose && s.mot && !rev) s.pose = R.pose; // les lettres arrivent une par une
     if (R.flou && !rev) s.flou = R.flou;
     if (x.ind) s.ind = x.ind.slice(0, R.nb);
     if (x.ind && !rev) s.info = `${pl(6 - R.nb, 'point')} en jeu`;
@@ -129,7 +132,7 @@ const face = {
     while (R.paires[R.face.n] && !R.paires[R.face.n].every(i => H.team(i))) R.face.n++; if (!R.paires[R.face.n]) return H.fin(); // une équipe est partie
     if (R.face.n) H.sfx('western'); R.duel = R.paires[R.face.n]; Object.assign(R.face, { jeu: null, l: null, mg: Object.fromEntries(R.duel.map(i => [i, 0])), prets: [], qui: null, der: null, blanc: 0 }); face.vide(R, 'duo');
   },
-  vide(R, etape) { Object.assign(R, { k: 'face', etape, items: [{}, {}, {}], i: 0, res: [], hors: [], main: null, son: false }); delete R.flou; },
+  vide(R, etape) { Object.assign(R, { k: 'face', etape, items: [{}, {}, {}], i: 0, res: [], hors: [], main: null, son: false }); delete R.flou; delete R.pose; },
   fini: R => !!R.defi || R.face.blanc >= SANS || Object.values(R.face.mg).some(v => v > 1),
   /** Ce que donnera la manche affichée, avant même de toucher « suivant ». */
   acheve: R => face.fini(R) || !R.face.qui && R.face.blanc + 1 >= SANS,
@@ -934,11 +937,12 @@ const chant = {
     if (R.son || R.ec != null) { const meme = R.ec === i; H.extrait('stop'); R.son = false; R.ec = null; if (meme) return; }
     const x = R.l[i]; if (!x) return; R.ec = i; R.son = true; if (R.dev) R.dev.l = R.dev.l.map(() => 0); H.extrait('charger', x); H.extrait('jouer', null, { de: 0, fin: Math.max(4, Math.min(ECOUTE, x.ly.cut - 1)) });
   },
-  /** Les paroles viennent d'internet : à chaque place, si une chanson ne répond pas, on essaie la suivante. */
+  /** Les paroles et les extraits viennent d'internet : à chaque place, si une chanson ne répond pas (ou si son extrait n'est pas ouvert dans le pays), on essaie la suivante. */
   chercher(R, H) {
     const j = R.jeton = Math.random(), l = H.chansons(R.vus).slice(0, CHOIX), la = () => H.vivant(R) && R.jeton === j && R.etape === 'charge'; let reste = l.length;
     const partir = () => { if (!la()) return; if (R.l.length < 2) { R.etape = 'panne'; return; } R.vus.push(...R.l.map(x => x.q)); doser(R.l); R.etape = 'theme'; R.dev = { l: R.l.map((_, i) => Date.now() + 700 + i * 1100) }; H.sfx('revele'); };
-    l.forEach(async place => { for (const x of place) { const p = await H.paroles(x); if (!la()) return; if (p) { R.l.push({ ...x, ly: p }); break; } } if (!--reste) { partir(); H.maj(); } });
+    const encore = H.chansons([...R.vus, ...l.flat().map(x => x.q)]); // trois autres titres par place, au cas où beaucoup manqueraient
+    l.forEach(async (place, k) => { for (const x of [...place, ...encore[k] || []]) { if (R.l.some(z => z.q === x.q)) continue; const [p, son] = await Promise.all([H.paroles(x), H.ecoutable(x)]); if (!la()) return; if (p && son) { R.l.push({ ...x, ly: p }); break; } } if (!--reste) { partir(); H.maj(); } });
     H.apres(10000, partir); // au bout de dix secondes, on joue avec ce qui est arrivé
   },
   extrait: R => R.etape === 'theme' ? R.l[R.ec] || null : R.x && ['annonce', 'chante', 'trou', 'reveal'].includes(R.etape) ? R.x : null,
@@ -946,12 +950,15 @@ const chant = {
   /** La musique vient de s'arrêter, juste avant la ligne à retrouver. */
   couper(R, H) { if (R.etape !== 'chante') return; H.extrait('stop'); R.son = false; R.jeton = 0; R.etape = 'trou'; H.chrono(30); },
   butee(R, H) { if (R.etape === 'chante') chant.couper(R, H); else { R.son = false; R.ec = null; } },
-  /** Un extrait qui ne se charge pas : l'équipe choisit une autre chanson. */
-  panne(R, H) { const y = R.x || R.l[R.ec]; R.l = R.l.filter(x => x !== y && x.q !== y?.q); R.x = null; R.ec = null; R.son = false; R.jeton = 0; H.stop(); if (R.l.length) { R.etape = 'theme'; R.dev = null; } else chant.prep(R, H); },
+  /** L'extrait s'est chargé au second essai : on repart du début, avec les paroles calées. */
+  reprise(R, H) { if (R.etape !== 'chante') return false; chant.jouer(R, H); return true; },
+  /** Un extrait qui ne se charge pas : une autre chanson prend sa place et l'équipe choisit de nouveau. */
+  panne(R, H) { const y = R.x || R.l[R.ec]; R.l = R.l.filter(x => x !== y && x.q !== y?.q); R.x = null; R.ec = null; R.son = false; R.jeton = 0; H.stop(); if (!R.l.length) return chant.prep(R, H); R.etape = 'theme'; R.dev = null; const i = R.i;
+    (async () => { for (const x of H.chansons(R.vus).flat().slice(0, 8)) { const [p, son] = await Promise.all([H.paroles(x), H.ecoutable(x)]); if (!H.vivant(R) || R.etape !== 'theme' || R.i !== i) return; if (!p || !son || R.l.some(z => z.q === x.q)) continue; const z = { ...x, ly: p }; z.n = longueurs(p, x.w).reduce((a, c) => Math.abs(c - (y?.n || 5)) < Math.abs(a - (y?.n || 5)) ? c : a); R.l.push(z); R.vus.push(x.q); return H.maj(); } })(); },
   scene(R, t, H) {
     const e = R.items[R.i], n = H.team(e)?.n || '', x = R.x, s = { tour: e, lab: x ? `${x.w}, ${x.a}` : `Au tour ${deEq(n)}` };
     if (R.etape === 'charge') s.dit = 'Les chansons arrivent…';
-    if (R.etape === 'panne') { s.dit = 'Les paroles ne répondent pas'; s.info = 'Vérifiez la connexion internet'; }
+    if (R.etape === 'panne') { s.dit = 'Les chansons ne répondent pas'; s.info = 'Vérifiez la connexion internet'; }
     if (R.etape === 'theme') { s.dit = 'Quelle chanson choisissez-vous ?'; s.ch = R.l.map(y => `${y.w} — ${y.a}`); s.mise = R.l.map(aTrouver); s.rang = true; s.dev = R.dev?.l; s.ec = R.son ? R.ec : null; }
     if (R.etape === 'annonce') { s.lab = `Pour ${n}`; s.big = x.w; s.info = `${x.a} : ${pl(aTrouver(x), 'mot')} à trouver, ${pl(aTrouver(x), 'point')} à gagner`; }
     if (['chante', 'trou', 'reveal'].includes(R.etape)) { const fini = R.etape === 'reveal'; s.kar = { l: x.ly.l, t0: R.t0, on: R.etape === 'chante', mots: fini ? x.ly.mots : [...donnes(x), ...cacher(caches(x).join(' '))], d: donnes(x).length, ok: fini ? R.ok : null }; if (R.etape === 'trou') s.info = `${pl(aTrouver(x), 'mot')} à trouver, ${pl(aTrouver(x), 'point')} à gagner`; if (fini) s.res = R.res; }
@@ -1167,7 +1174,7 @@ export const EPREUVES = {
   prix: { ...E('C’est combien ?', prix, 'jaune', 'Un objet s’affiche, l’équipe la plus proche du vrai prix gagne la manche', ['La télé montre un objet : un paquet de pain de mie, un mascara, une console, une voiture, une folie vendue aux enchères… Il faut deviner son prix en euros.', 'On cherche le prix demandé par la marque elle-même, l’année indiquée. Si c’est le prix d’un magasin, son nom est écrit à côté.', 'Mettez-vous d’accord à voix basse et tapez votre prix sur le téléphone. Vous avez 40 secondes, et personne ne voit ce que vous écrivez.', 'Le vrai prix s’affiche ensuite. L’équipe la plus proche gagne la manche et 3 points, ou 5 points si elle tombe pile dessus, à 1 % près ou à 5 centimes près.'], 6, 'objets', 1.05), ecran: true },
   nombre: E('Au Pif', saisie, 'turquoise', 'La réponse est un nombre, approchez-vous le plus possible', ['La réponse à chaque question est un nombre. Mettez-vous d’accord et tapez votre estimation sur le téléphone, sans la dire tout haut.', 'L’équipe la plus proche gagne 3 points, la deuxième 1 point.', 'Si vous tombez exactement sur le bon nombre, vous gagnez 5 points.'], 6, 'questions', .9),
   indices: E('Qui suis-je ?', buzzer, 'bleu', 'Cinq indices pour trouver un personnage, un lieu ou un objet', ['Il faut trouver qui ou quoi se cache derrière cinq indices. Le premier est difficile, le dernier est facile.', 'Avec un seul indice, la bonne réponse vaut 5 points. Elle perd 1 point à chaque indice de plus.', 'Vous avez un essai par indice. Si vous vous trompez, attendez l’indice suivant et vous pourrez de nouveau buzzer.'], 5, 'énigmes', 1.3),
-  emoji: E('Emojis en vrac', buzzer, 'jaune', 'Un film, une chanson ou une expression écrits en emojis', ['On vous montre une suite d’emojis. Ils représentent un film, une série, une chanson, un livre ou une expression.', 'Buzzez dès que vous avez trouvé. Une bonne réponse rapporte 2 points.', 'Si vous vous trompez, les autres équipes peuvent buzzer.'], 8, 'rébus', .5),
+  emoji: E('Emojis en vrac', buzzer, 'jaune', 'Un film, une chanson ou une expression écrits en emojis', ['On vous montre une suite d’emojis. Ils représentent un film, une série, une chanson, un livre ou une expression.', 'Buzzez dès que vous avez trouvé : les emojis se cachent pendant que vous répondez. Une bonne réponse rapporte 2 points.', 'Si vous vous trompez, ils reviennent et les autres équipes peuvent buzzer.'], 8, 'rébus', .5),
   ordre: E('Remets de l’ordre', oral, 'vert', 'Quatre éléments à remettre dans le bon ordre', ['On lit quatre éléments à votre équipe, avec la façon de les classer : du plus ancien au plus récent, par exemple.', 'Mettez-vous d’accord et donnez votre ordre à voix haute. Vous pouvez demander qu’on relise la liste.', 'Si tout est dans l’ordre, vous gagnez 3 points. Avec deux éléments à la bonne place, vous gagnez 1 point.'], 1, 'séries', 1.3, true),
   intrus: E('L’Intrus', oral, 'rose', 'Quatre propositions, une seule est l’intrus', ['On pose une question à votre équipe, avec quatre propositions. Par exemple « Quelle ville n’est pas une capitale ? Rome, Madrid, Milan, Berlin » : l’intrus est Milan.', 'C’est la question qui décide. Un mot différent des autres pour une autre raison ne compte pas.', 'Dites laquelle est l’intrus. Si c’est la bonne, vous gagnez 2 points.', 'Si vous vous trompez, les autres équipes peuvent buzzer pour prendre 1 point.'], 2, 'questions', .8, true),
   encheres: E('Qui dit mieux ?', encheres, 'orange', 'Combien de réponses pouvez-vous citer en 45 secondes ?', ['On annonce un sujet, par exemple « des fruits ». Chaque équipe tape en secret combien elle pense pouvoir en citer.', 'L’équipe qui annonce le plus grand nombre a 45 secondes pour y arriver, à voix haute. En cas d’égalité, c’est la première à avoir répondu qui joue.', 'Si elle y arrive, elle gagne autant de points que le nombre annoncé, avec un maximum de 10. Sinon, chaque autre équipe gagne 2 points.'], 3, 'enchères', 2),
@@ -1179,8 +1186,8 @@ export const EPREUVES = {
   rafale: E('La Rafale', rafale, 'orange', 'Le plus de bonnes réponses possible en une minute', ['Une équipe joue à la fois. Pendant une minute, on lui pose des questions très courtes.', 'Tout le monde dans l’équipe peut répondre. Si vous ne savez pas, dites « je passe » et on enchaîne.', 'Chaque bonne réponse rapporte 1 point. Une erreur ne coûte rien.', 'À la fin du passage, on revoit toutes les questions avec leurs réponses.'], 1, 'tours', 1.6, true),
   drapeaux: E('Drapeaux', oral, 'bleu', 'À quel pays appartient ce drapeau ?', ['On montre un drapeau à votre équipe. Dites d’abord si vous le prenez en cash ou en carré.', 'En cash, vous donnez le pays sans aide, pour 4 points. En carré, on vous propose quatre pays et ça vaut 2 points.', 'Si vous vous trompez, les autres équipes peuvent buzzer pour prendre 1 point.'], 2, 'drapeaux', .6, true),
   pays: E('Silhouettes', oral, 'turquoise', 'Reconnaissez un pays à sa forme', ['On montre la forme d’un pays à votre équipe. Dites d’abord si vous la prenez en cash ou en carré.', 'En cash, vous donnez le pays sans aide, pour 4 points. En carré, on vous propose quatre pays et ça vaut 2 points.', 'Si vous vous trompez, les autres équipes peuvent buzzer pour prendre 1 point.'], 2, 'silhouettes', .6, true),
-  voyelles: E('Voyelles volées', buzzer, 'orange', 'Retrouvez un nom dont on a enlevé les voyelles', ['On vous montre un nom ou un titre dont on a enlevé toutes les voyelles. TTNC, par exemple, c’est Titanic.', 'Buzzez dès que vous l’avez reconnu. Une bonne réponse rapporte 2 points.', 'Si vous vous trompez, les autres équipes peuvent buzzer.'], 8, 'mots', .4),
-  anagrammes: E('Lettres en vrac', buzzer, 'vert', 'Retrouvez un mot dont les lettres sont mélangées', ['On vous montre un mot dont les lettres ont été mélangées, et on vous dit de quoi il s’agit : un animal, un pays…', 'Buzzez dès que vous avez retrouvé le mot. Une bonne réponse rapporte 2 points.', 'Si vous vous trompez, les autres équipes peuvent buzzer.'], 6, 'mots', .5),
+  voyelles: E('Voyelles volées', buzzer, 'orange', 'Retrouvez un nom dont on a enlevé les voyelles', ['On vous montre un nom ou un titre dont on a enlevé toutes les voyelles. TTNC, par exemple, c’est Titanic. Les lettres arrivent une par une.', 'Buzzez dès que vous l’avez reconnu, même avant la fin : les lettres se cachent pendant que vous répondez. Une bonne réponse rapporte 2 points.', 'Si vous vous trompez, elles reviennent et les autres équipes peuvent buzzer.'], 8, 'mots', .4),
+  anagrammes: E('Lettres en vrac', buzzer, 'vert', 'Retrouvez un mot dont les lettres sont mélangées', ['On vous montre un mot dont les lettres ont été mélangées, et on vous dit de quoi il s’agit : un animal, un pays…', 'Buzzez dès que vous avez retrouvé le mot : les lettres se cachent pendant que vous répondez. Une bonne réponse rapporte 2 points.', 'Si vous vous trompez, elles reviennent et les autres équipes peuvent buzzer.'], 6, 'mots', .5),
   commun: E('Point commun', buzzer, 'violet', 'Quatre mots : qu’est-ce qui les relie ?', ['On lit quatre mots qui ont quelque chose en commun. Par exemple « Paris, Rome, Madrid, Berlin » : ce sont des capitales, et « des villes » compte aussi.', 'Buzzez et dites ce qui les relie. Une bonne réponse rapporte 2 points.', 'Votre réponse est vraie pour les quatre ? Elle compte, même si ce n’est pas celle qu’on attendait. Il faut juste être plus précis que « des mots », « des gens » ou « des choses ».'], 6, 'séries', .5),
   phrase: E('Finis ma phrase', buzzer, 'jaune', 'Des proverbes, des slogans et des citations à terminer', ['On lit le début d’un proverbe, d’un slogan ou d’une phrase connue. À vous de donner la suite.', 'Buzzez pour répondre. Un petit mot de travers, ce n’est pas grave.', 'Une bonne réponse rapporte 2 points. Si vous vous trompez, les autres équipes peuvent buzzer.'], 8, 'phrases', .4),
   traduit: E('Traduit de travers', buzzer, 'rose', 'Des titres anglais traduits mot à mot en français', ['On a traduit mot à mot un titre anglais de chanson, de film, de série ou de jeu vidéo. « Cercle de feu », par exemple, c’est « Ring of Fire ».', 'Buzzez et donnez le vrai titre. Son nom français compte aussi, s’il en a un.', 'Une bonne réponse rapporte 2 points. Si vous vous trompez, les autres équipes peuvent buzzer.'], 8, 'titres', .4),

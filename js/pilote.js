@@ -153,6 +153,7 @@ export function creerPilote(c) {
       const f = () => agir('reveler', ''), repris = R.hors.length > (R.duel ? H.eq().length - R.duel.length : 0);
       if (x.m) return musique(34, repris ? 12 : 8, f); if (x.ind) return R.nb < 5 ? [11, true, () => agir('indice', '')] : [15, true, f];
       if (R.flou) return [Math.max(6, (R.flou.d - R.flou.a - (R.flou.t ? Date.now() - R.flou.t : 0)) / 1000 / lent() + 9), false, f];
+      if (R.pose) { const reste = ([...x.mot].filter(c => c !== ' ').length * R.pose.pas - R.pose.a - (R.pose.t ? Date.now() - R.pose.t : 0)) / 1000; return [Math.max(repris ? 13 : 8, Math.max(0, reste) / lent() + 12), true, f]; }
       return [repris ? 13 : R.k === 'duel' ? (x.neuf ? 16 : 11) : 22 + lu(x.q), true, f];
     }
     if (m === M.themes) {
@@ -360,7 +361,7 @@ export const REGLES = Object.fromEntries(Object.entries({
   prix: ['Un objet s’affiche. À vous de deviner son prix en euros, celui de la marque ou du magasin indiqué.', 'Tapez votre prix sur votre téléphone sans le dire tout haut. Vous avez 40 secondes.', 'L’équipe la plus proche gagne la manche et 3 points. À 1 % ou à 5 centimes près, c’est 5 points.'],
   nombre: ['La réponse est un nombre. Tapez votre estimation sur le téléphone, sans la dire tout haut.', 'La plus proche gagne 3 points, la deuxième 1 point. Le nombre exact rapporte 5 points.'],
   indices: ['Cinq indices arrivent l’un après l’autre. Avec un seul indice, la réponse vaut 5 points, puis elle perd 1 point à chaque nouvel indice.', BUZ, 'Chaque équipe a un essai par indice. Si vous vous trompez, vous pourrez rebuzzer à l’indice suivant.'],
-  emoji: ['Des emojis représentent un film, une série, une chanson, un livre ou une expression.', BUZ, 'Une bonne réponse rapporte 2 points. ' + AUTRES],
+  emoji: ['Des emojis représentent un film, une série, une chanson, un livre ou une expression.', BUZ + ' Les emojis disparaissent tant que vous avez la parole.', 'Une bonne réponse rapporte 2 points. ' + AUTRES],
   ordre: ['Quatre éléments à remettre dans l’ordre, du plus ancien au plus récent par exemple.', 'Touchez-les dans l’ordre sur votre téléphone, puis validez.', 'Tout juste, c’est 3 points. Avec deux éléments bien placés, c’est 1 point.'],
   intrus: ['Quatre propositions, une seule est l’intrus. C’est la question qui décide.', 'Touchez l’intrus sur votre téléphone. Il rapporte 2 points.', T],
   encheres: ['Un sujet s’affiche. Tapez en secret combien de réponses vous pouvez citer en 45 secondes.', 'L’équipe qui annonce le plus joue à voix haute. Une autre équipe coche les bonnes réponses sur son téléphone.', 'Pari tenu : autant de points que le nombre annoncé, 10 au maximum. Pari raté : 2 points pour chaque autre équipe.'],
@@ -372,8 +373,8 @@ export const REGLES = Object.fromEntries(Object.entries({
   rafale: ['Une équipe joue à la fois. Pendant une minute, les questions défilent sur la télé.', V, 'Chaque bonne réponse rapporte 1 point. Dites « je passe » si vous ne savez pas.'],
   drapeaux: ['Un drapeau s’affiche pour votre équipe. Choisissez cash ou carré sur votre téléphone.', 'En cash, dites le pays à voix haute pour 4 points, et une autre équipe juge. En carré, vous choisissez parmi quatre pays pour 2 points.', 'Après une erreur en carré, les autres équipes peuvent buzzer pour 1 point.'],
   pays: ['La forme d’un pays s’affiche pour votre équipe. Choisissez cash ou carré sur votre téléphone.', 'En cash, dites le pays à voix haute pour 4 points, et une autre équipe juge. En carré, vous choisissez parmi quatre pays pour 2 points.', 'Après une erreur en carré, les autres équipes peuvent buzzer pour 1 point.'],
-  voyelles: ['Un nom s’affiche sans ses voyelles. TTNC, par exemple, c’est Titanic.', 'Buzzez dès que vous l’avez reconnu, puis écrivez-le. Une petite faute ne compte pas.', 'Une bonne réponse rapporte 2 points. ' + AUTRES],
-  anagrammes: ['Les lettres d’un mot sont mélangées, et on vous dit de quoi il s’agit.', 'Buzzez dès que vous l’avez retrouvé, puis écrivez-le.', 'Une bonne réponse rapporte 2 points. ' + AUTRES],
+  voyelles: ['Un nom arrive lettre par lettre, sans ses voyelles. TTNC, par exemple, c’est Titanic.', 'Buzzez dès que vous l’avez reconnu, puis écrivez-le. Les lettres se cachent pendant ce temps, et une petite faute ne compte pas.', 'Une bonne réponse rapporte 2 points. ' + AUTRES],
+  anagrammes: ['Les lettres d’un mot sont mélangées, et on vous dit de quoi il s’agit.', 'Buzzez dès que vous l’avez retrouvé, puis écrivez-le. Les lettres se cachent pendant ce temps.', 'Une bonne réponse rapporte 2 points. ' + AUTRES],
   commun: ['Quatre mots ont quelque chose en commun. Buzzez dès que vous avez trouvé quoi.', V + ' Une réponse vraie pour les quatre mots compte aussi.', UN],
   phrase: ['Le début d’un proverbe, d’un slogan ou d’une phrase connue s’affiche. Buzzez pour donner la suite.', V, UN],
   traduit: ['Un titre anglais traduit mot à mot en français. « Cercle de feu », par exemple, c’est « Ring of Fire ».', BUZ, 'Une bonne réponse rapporte 2 points. ' + AUTRES],

@@ -150,7 +150,7 @@ Un identifiant de morceau Deezer en fin de ligne impose la bonne version (4e cha
 
 Dans le Blind Test Musique, 65 % des titres sont sortis depuis 2000 (réglage `PART_RECENTE` dans `js/contenu.js`), le reste vient de toutes les époques d'avant. Dans le Blind Test Disney, et dans les Disney du Blind Test Écran, un titre sur cinq vient de Disney Channel (réglage `PART_CHANNEL`).
 
-Aucune musique n'est stockée ici : le site lit les extraits de 30 secondes proposés par Deezer, et à défaut par iTunes.
+Aucune musique n'est stockée ici : le site lit les extraits de 30 secondes proposés par Deezer, et à défaut par iTunes. Avant de proposer une chanson, il vérifie que son extrait est bien ouvert dans le pays où l'on joue.
 
 ### Images des œuvres
 

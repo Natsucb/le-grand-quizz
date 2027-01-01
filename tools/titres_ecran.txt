@@ -268,7 +268,7 @@ Série|La Famille Addams|The Addams Family Theme|Vic Mizzy|Addams Family theme V
 Série|L'Île aux enfants|L'Île aux enfants|Casimir|L'île aux enfants Casimir|18002284
 Film|Philadelphia|Streets of Philadelphia|Bruce Springsteen|Streets of Philadelphia (Single Edit) Bruce Springsteen|552942362
 Film|Quatre Mariages et un enterrement|Love Is All Around|Wet Wet Wet|Love Is All Around Wet Wet Wet|2963317
-Film|Robin des Bois, prince des voleurs|(Everything I Do) I Do It For You|Bryan Adams|(Everything I Do) I Do It For You (Classic Version) Bryan Adams|1761667977
+Film|Robin des Bois, prince des voleurs|(Everything I Do) I Do It For You|Bryan Adams|(Everything I Do) I Do It For You (Classic Version) Bryan Adams|457273802
 Film|La Fièvre du samedi soir|More Than A Woman|Bee Gees|More Than A Woman Bee Gees|427219192
 Film|Officier et Gentleman|Up Where We Belong|Joe Cocker et Jennifer Warnes|Up Where We Belong Joe Cocker|906585
 Film|Neuf semaines et demie|You Can Leave Your Hat On|Joe Cocker|You Can Leave Your Hat On Joe Cocker|85754574
@@ -617,13 +617,13 @@ Disney|Rebelle|Vers le ciel|Maéva Méline|Vers le ciel Maéva Méline|386426061
 Disney|Wish : Asha et la bonne étoile|Je fais le vœu|Océane Demontis|Je fais le vœu Océane Demontis|2548151262
 Disney|Frère des ours|On My Way (Je m'en vais)|Phil Collins|On My Way (Je m'en vais) Phil Collins|1762561427
 Disney|Il était une fois|That's How You Know|Amy Adams|That's How You Know Amy Adams|5323413
-Disney|Zootopie 2|Zoo|Shakira|Zoo Shakira|3589406821
+Disney|Zootopie 2|Zoo|Shakira|Zoo Shakira|3720526422
 Disney|Les Mondes de Ralph|When Can I See You Again?|Owl City|When Can I See You Again? Owl City|61289638
 Disney|Le Monde de Nemo|Beyond the Sea|Robbie Williams|Beyond the Sea Robbie Williams|3099838
 Disney|High School Musical|We're All in This Together|High School Musical Cast|We're All in This Together High School Musical Cast|4242714
 Disney|High School Musical 2|What Time Is It|Zac Efron et la troupe|What Time Is It Zac Efron et la troupe|3058861
 Disney|High School Musical 2|You Are the Music in Me|Zac Efron et Vanessa Hudgens|You Are the Music in Me Zac Efron et Vanessa Hudgens|3058864
-Disney|Descendants|Rotten to the Core|Dove Cameron|Rotten to the Core Dove Cameron|103804602
+Disney|Descendants|Rotten to the Core|Dove Cameron|Rotten to the Core Dove Cameron|3038081411
 Dessin animé|Code Lyokô|Un monde sans danger|Justine Sainte|Un monde sans danger Justine Sainte|617551662
 Dessin animé|Foot 2 rue|Foot 2 rue|Kool Shen|Foot 2 rue Kool Shen|5652261
 Disney|Phinéas et Ferb|Générique|Marty|Générique Marty|434555252

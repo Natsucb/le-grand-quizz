@@ -689,7 +689,7 @@ button.tete[data-emote]{position:relative;overflow:visible;padding:0;border:0;ba
 /* boutons blancs du maître du jeu : crème */
 .peint{--creme:#FFF6E6}.peint .b:not(.go,.ok,.no,:disabled){--f:#FFF6E6}.peint .pm button{background:#FFF0D2;color:#2B1522}
 .peint .rail li{box-shadow:0 5px 0 color-mix(in oklab,var(--eq) 70%,#2B1522)}.peint .rail li.actif{box-shadow:0 0 0 4px #FFF0D2}
-.peint .tv:not(.d3) .tv-scene>.etiq{background:#FFF0D2;color:#2B1522}
+.peint .tv:not(.d3) .tv-scene,.peint .mj-jeu .mj-scene{color:#fff}.peint .tv:not(.d3) .tv-scene>.etiq{background:#FFF0D2;color:#2B1522}
 .peint .eq-tete .t-btn:not(.or){background:#2B1522;color:#FFF0D2}
 .peint .axe .ligne{background:linear-gradient(90deg,#D9432F 0 20%,#F0802F 20% 40%,#F2B632 40% 60%,#6DB579 60% 80%,#178A5C 80%)}
 .peint .volet .b:not(.go,.ok,.no,:disabled),.peint .bloc .b:not(.go,.ok,.no,:disabled){--f:#fff;--o:#D9C4A2;box-shadow:0 5px 0 var(--o),inset 0 0 0 2px #EADBBF}

@@ -66,9 +66,9 @@ fr|2010|fr|Ces petits riens|Stacey Kent|1084614192
 fr|2010|fr|Bob Marley|Dadju|429975012
 2010|2010|en|Rockabye|Clean Bandit|134527024
 fr|2010|fr|Pas besoin de toi|Joyce Jonathan|14339865
-fr|2010|fr|Beau malheur|Emmanuel Moire|66342633
+fr|2010|fr|Beau malheur|Emmanuel Moire|2124685207
 fr|2020|fr|Evidemment|Kendji Girac|1144321542
-2010|2010|en|Moves Like Jagger|Maroon 5 et Christina Aguilera|83389202
+2010|2010|en|Moves Like Jagger|Maroon 5 et Christina Aguilera|1005377982
 rapfr|2020|fr|Tee|Lomepal|1888293837
 2010|2010|en|Let Her Go|Passenger|1744567567
 fr|2020|fr|A Little More|Angèle|3279049731
@@ -108,10 +108,10 @@ rapfr|2020|fr|La kiffance|Naps|1253711502
 2010|2010|en|Teenage Dream|Katy Perry|17135108
 2020|2020|en|LUNCH|Billie Eilish|2801558032
 2010|2010|en|The Middle|Zedd et Maren Morris|451254022
-2010|2010|en|Count On Me|Bruno Mars|7216942
+2010|2010|en|Count On Me|Bruno Mars|3567616731
 2010|2010|en|everything i wanted|Billie Eilish|803010392
 2020|2020|en|12 to 12|sombr|3471224101
-2010|2010|en|Rolling in the Deep|Adele|1174602992
+2010|2010|en|Rolling in the Deep|Adele|3644654092
 2010|2010|en|Somewhere Only We Know|Lily Allen|72516638
 2010|2010|en|Be the One|Dua Lipa|109843102
 2020|2020|en|Mystical Magical|Benson Boone|3333720471
@@ -136,7 +136,7 @@ fr|2010|fr|Toujours debout|Renaud|624631052
 fr|2020|fr|Hypé|Aya Nakamura|2632070632
 fr|2010|fr|Sur la lune|Bigflo & Oli|714021902
 fr|2020|fr|J'étais pas là|Bigflo & Oli|1794017727
-2010|2010|en|Radioactive|Imagine Dragons|407110862
+2010|2010|en|Radioactive|Imagine Dragons|1000961592
 fr|2010|fr|Amour plastique|Videoclub|698042932
 2010|2010|en|All About That Bass|Meghan Trainor|113420702
 2020|2020|en|Unholy|Sam Smith et Kim Petras|1905751117
@@ -144,7 +144,7 @@ fr|2010|fr|Amour plastique|Videoclub|698042932
 electro|2010|en|Levels|Avicii|14383880
 2020|2020|en|Therefore I Am|Billie Eilish|1449740582
 2010|2010|en|In the Name of Love|Martin Garrix|129313094
-2010|2010|en|We Are Never Ever Getting Back Together|Taylor Swift|871672032
+2010|2010|en|We Are Never Ever Getting Back Together|Taylor Swift|871688572
 2020|2020|en|Stick Season|Noah Kahan|2310201655
 2010|2010|en|Sucker|Jonas Brothers|692002952
 fr|2020|fr|Démons|Angèle|1573406562
@@ -183,7 +183,7 @@ fr|2020|fr|Sacré Bordel|Bigflo & Oli|1794017857
 fr|2010|fr|Mon Everest|Soprano et Marina Kaye|576857872
 2010|2010|en|Scars to Your Beautiful|Alessia Cara|120739016
 2010|2010|en|Ciao Adios|Anne-Marie|141826655
-2000|2000|en|Party in the U.S.A.|Miley Cyrus|24957851
+2000|2000|en|Party in the U.S.A.|Miley Cyrus|451670682
 2010|2010|en|Ain't My Fault|Zara Larsson|144389066
 rapfr|2020|fr|Pilote|PLK et Hamza|1036867162
 2020|2020|en|Sacrifice|The Weeknd|1614228192
@@ -260,7 +260,7 @@ fr|2010|fr|Place de la République|Cœur de pirate|65760305
 2020|2020|en|JOLENE|Beyoncé|2726208421
 2010|2010|en|SOS|Avicii|660953132
 2010|2010|en|Fireball|Pitbull|81768004
-2010|2010|en|Burn|Ellie Goulding|69811048
+2010|2010|en|Burn|Ellie Goulding|1948296997
 fr|2010|fr|Tombé sous le charme|Christophe Maé|67535294
 fr|2020|fr|Mauvais garçon|Helena|3098100311
 rapfr|2010|fr|Zombie|GIMS|72717423
@@ -325,11 +325,11 @@ rapfr|2010|fr|Désaccordé|Vald|4336138922
 2020|2020|en|RUNAWAY|OneRepublic|2292149325
 rapfr|2010|fr|Notes pour trop tard|Orelsan|414838232
 2020|2020|en|WILDFLOWER|Billie Eilish|2801558062
-2010|2010|en|Marry You|Bruno Mars|7216939
+2010|2010|en|Marry You|Bruno Mars|3567616701
 rapfr|2010|fr|DKR|Booba|133165774
 2010|2010|en|Stole the Show|Kygo|96818170
 2020|2020|en|Taste|Sabrina Carpenter|2949737371
-2010|2010|en|It Ain't Me|Kygo et Selena Gomez|1762906517
+2010|2010|en|It Ain't Me|Kygo et Selena Gomez|409166182
 2010|2010|en|Locked Away|R. City et Adam Levine|102671422
 2020|2020|en|Pink Skies|Zach Bryan|2814830342
 rapus|2010|en|HUMBLE.|Kendrick Lamar|350171311
@@ -337,7 +337,7 @@ rapus|2010|en|HUMBLE.|Kendrick Lamar|350171311
 2020|2020|en|Prada|cassö, RAYE et D-Block Europe|2403785095
 rapfr|2010|fr|Dans ma ville, on traîne|Orelsan|414838202
 fr|2020|fr|Un jour je marierai un ange|Pierre de Maere|1586442032
-2010|2010|en|Lost on You|LP|3785938712
+2010|2010|en|Lost on You|LP|4351274052
 2020|2020|en|Just Keep Watching|Tate McRae|3387508461
 2020|2020|en|Sailor Song|Gigi Perez|3012786851
 fr|2010|fr|Bienvenue chez moi|Bigflo & Oli|714021842
@@ -363,7 +363,7 @@ fr|2020|fr|Le temps|Tayc|1252158952
 2010|2010|en|Shape of You|Ed Sheeran|139470659
 rapfr|2020|fr|Air Force blanche|GIMS et Jul|3413706011
 rapfr|2020|fr|Suavemente|Soolking|1662709912
-electro|2010|en|Stereo Love|Edward Maya|15543069
+electro|2010|en|Stereo Love|Edward Maya|3318681881
 2010|2010|en|One Thing|One Direction|16667913
 2020|2020|en|Dial Drunk|Noah Kahan|2368216925
 2010|2010|en|On the Floor|Jennifer Lopez et Pitbull|10496671
@@ -431,8 +431,8 @@ fr|2020|fr|Dépassé|Nuit Incolore|2036448917
 fr|2020|fr|Retiens les rêves|Grand Corps Malade|2493537921
 fr|2010|fr|Le Graal|Kyo|76108761
 rapfr|2010|fr|On verra|Nekfeu|101764813
-2010|2010|en|Truth Hurts|Lizzo|407250732
-2010|2010|en|Party Rock Anthem|LMFAO|12660659
+2010|2010|en|Truth Hurts|Lizzo|857206482
+2010|2010|en|Party Rock Anthem|LMFAO|4482695952
 2010|2010|en|FourFiveSeconds|Rihanna, Kanye West et Paul McCartney|95965912
 fr|2010|fr|Caméléon|GIMS|475838912
 2010|2010|en|Believer|Imagine Dragons|528330441
@@ -553,7 +553,7 @@ rapfr|2010|fr|Balader|Sexion d'Assaut|71844512
 2010|2010|en|Before You Go|Lewis Capaldi|807205422
 rapfr|2020|fr|Seul avec du monde autour|Orelsan|1544258352
 fr|2010|fr|Ego|Willy William|1532967882
-2010|2010|en|Just the Way You Are|Bruno Mars|7216935
+2010|2010|en|Just the Way You Are|Bruno Mars|3567616661
 2010|2010|en|Domino|Jessie J|13693688
 fr|2020|fr|C'est la vie|Mika|2425671805
 rapfr|2020|fr|À peu près|Lomepal|1888293787
@@ -570,7 +570,7 @@ fr|2010|fr|S.O.S|Indila|74427070
 fr|2010|fr|États d'amour|Amir|397111802
 fr|2000|fr|Où je vais|Amel Bent|4945420
 fr|2020|fr|Les filles, les meufs|Marguerite|3315533611
-2010|2010|en|Problem|Ariana Grande|83837258
+2010|2010|en|Problem|Ariana Grande|2948131651
 2010|2010|en|When We Were Young|Adele|1174605082
 fr|2020|fr|Doudou|Aya Nakamura|1137703332
 fr|2020|fr|Beau|Joseph Kamel|2463390605
@@ -695,7 +695,7 @@ rapfr|2010|fr|1000°C|Lomepal|583177702
 fr|2010|fr|Les gens|Christophe Maé|781460662
 2020|2020|en|Butter|BTS|1576169062
 rapfr|2010|fr|Paradis|Orelsan|414838222
-2010|2010|en|Somebody That I Used to Know|Gotye et Kimbra|119615552
+2010|2010|en|Somebody That I Used to Know|Gotye et Kimbra|1179329002
 2020|2020|en|Rasputin|Majestic et Boney M.|1242670642
 fr|2010|fr|Versus|Vitaa et Slimane|715881652
 2020|2020|en|positions|Ariana Grande|1126047002
@@ -767,7 +767,7 @@ fr|2010|fr|Game Over|Vitaa|72544835
 2020|2020|en|Kings & Queens|Ava Max|899198132
 2020|2020|en|Levitating|Dua Lipa|1124841682
 2010|2010|en|Dancing On My Own|Calum Scott|468232772
-fr|2010|fr|Elle me dit|Mika|60716248
+fr|2010|fr|Elle me dit|Mika|465663872
 2020|2020|en|Illusion|Dua Lipa|2744502371
 fr|2020|fr|Tristesse|Zaho de Sagazan|2206500567
 2020|2020|en|undressed|sombr|3278008371
@@ -824,7 +824,7 @@ rapfr|2020|fr|Gasolina|Tiakola|1759430977
 2010|2010|en|Wrecking Ball|Miley Cyrus|71137166
 electro|2010|en|Nightcall|Kavinsky|62496771
 rapfr|2020|fr|Cartier Santos|SDM|3015707071
-2010|2010|en|Demons|Imagine Dragons|58071451
+2010|2010|en|Demons|Imagine Dragons|1896624717
 fr|2020|fr|1, 2, 3|Amel Bent et Hatik|1121925562
 fr|2010|fr|Clown|Soprano|576822222
 fr|2020|fr|Donne-moi ton cœur|Louane|1006856112
@@ -884,7 +884,7 @@ fr|2010|fr|Tourner dans le vide|Indila|74427068
 2010|2010|en|Die for You|The Weeknd|136889432
 fr|2010|fr|Le lac|Julien Doré|132479808
 2020|2020|en|Paint the Town Red|Doja Cat|2387373015
-2010|2010|en|The Lazy Song|Bruno Mars|7216938
+2010|2010|en|The Lazy Song|Bruno Mars|3567616691
 fr|2020|fr|Taxi|Angèle|1573406552
 rapfr|2020|fr|Best Life|Naps|1503613682
 fr|2010|fr|Le passé|Tal|79089484
@@ -1103,7 +1103,7 @@ fr|2000|fr|Jardin d'hiver|Henri Salvador|3129603
 2000|2000|en|Valerie|Amy Winehouse et Mark Ronson|7923756
 2000|2000|en|Fireflies|Owl City|4188437
 2000|2000|en|Young Folks|Peter Bjorn and John|4194903
-2000|2000|en|Stop and Stare|OneRepublic|912352
+2000|2000|en|Stop and Stare|OneRepublic|3498057791
 fr|2000|fr|Ça m'énerve|Helmut Fritz|2862281
 fr|2000|fr|Seul|Garou|871452
 fr|2000|fr|Toutes les femmes de ta vie|L5|2295226
@@ -1117,7 +1117,7 @@ fr|2000|fr|Dis-moi|BB Brunes|714554
 fr|2000|fr|On s'attache|Christophe Maé|790933
 2000|2000|en|Crazy in Love|Beyoncé et JAY-Z|609244
 fr|2000|fr|Y'a une fille qu'habite chez moi|Bénabar|631697
-2000|2000|en|Big Girl (You Are Beautiful)|Mika|1760909247
+2000|2000|en|Big Girl (You Are Beautiful)|Mika|1110620982
 2000|2000|en|I'm with You|Avril Lavigne|15587475
 2000|2000|en|You Rock My World|Michael Jackson|14874832
 2000|2000|en|When You're Gone|Avril Lavigne|13705100
@@ -1184,7 +1184,7 @@ fr|2000|fr|Face à la mer|Calogero et Passi|132629130
 2000|2000|en|I'm Yours|Jason Mraz|2686140
 fr|2000|fr|Elle panique|Olivia Ruiz|1355390452
 2000|2000|en|Crawling|Linkin Park|676171
-2000|2000|en|Love Today|Mika|1760909197
+2000|2000|en|Love Today|Mika|553196032
 2000|2000|en|Gold Digger|Kanye West|1184309
 ete|2000|fr|Les sardines|Patrick Sébastien|2445471485
 90|90|en|Bailamos|Enrique Iglesias|2279352
@@ -1267,7 +1267,7 @@ fr|2000|fr|Désolé pour hier soir|Tryo|142796992
 2000|2000|en|Mad World|Gary Jules|9581200
 2000|2000|en|Umbrella|Rihanna|925106
 2000|2000|en|Don't Stop the Music|Rihanna|925108
-fr|2000|fr|Comme des enfants|Cœur de pirate|65802338
+fr|2000|fr|Comme des enfants|Cœur de pirate|65802574
 2000|2000|en|Bad Day|Daniel Powter|6685848
 fr|2000|fr|Rue des étoiles|Grégoire|14338042
 2000|2000|en|Hips Don't Lie|Shakira et Wyclef Jean|3389132901
@@ -1358,7 +1358,7 @@ fr|2000|fr|Donne-moi le temps|Jenifer|880679
 2000|2000|en|Welcome to the Black Parade|My Chemical Romance|676573
 2000|2000|en|Happy Ending|Mika|457278122
 2000|2000|en|It's My Life|Bon Jovi|577487252
-2000|2000|en|Buttons|The Pussycat Dolls|24151541
+2000|2000|en|Buttons|The Pussycat Dolls|3996037761
 2000|2000|en|Family Affair|Mary J. Blige|1161679
 2000|2000|en|Murder on the Dancefloor|Sophie Ellis-Bextor|4181750
 2000|2000|en|My Humps|The Black Eyed Peas|7375560
@@ -1368,7 +1368,7 @@ fr|2000|fr|Quelqu'un m'a dit|Carla Bruni|78749541
 2000|2000|en|Underneath Your Clothes|Shakira|15210161
 rapfr|2000|fr|Jeune demoiselle|Diam's|3437122
 fr|2000|fr|SOS d'un terrien en détresse|Grégory Lemarchal|1143619
-2000|2000|en|You Belong With Me|Taylor Swift|871665102
+2000|2000|en|You Belong With Me|Taylor Swift|602091522
 fr|2000|fr|Manhattan-Kaboul|Renaud et Axelle Red|624630922
 2000|2000|en|Run|Snow Patrol|1138321
 2000|2000|en|It's OK|Atomic Kitten|3240469
@@ -1395,7 +1395,7 @@ fr|2000|fr|Je fais de toi mon essentiel|Emmanuel Moire (Le Roi Soleil)|778351
 fr|2000|fr|Un monde parfait|Ilona Mitrecey|1906328537
 90|90|en|Mr. Vain|Culture Beat|17347911
 80|80|en|The Final Countdown|Europe|858371
-fr|80|fr|Voyage voyage|Desireless|4298172
+fr|80|fr|Voyage voyage|Desireless|290383
 fr|80|fr|Casser la voix|Patrick Bruel|600876
 rock|90|en|Paranoid|Black Sabbath|74062292
 soul|90|en|Celebration|Kool & The Gang|95873824
@@ -1520,7 +1520,7 @@ fr|80|fr|Je ne suis pas un héros|Daniel Balavoine|886322
 fr|90|fr|Le pouvoir des fleurs|Laurent Voulzy|1082083
 80|80|en|Let's Dance|David Bowie|565656032
 fr|80|fr|Le coup de soleil|Richard Cocciante|3897156851
-electro|90|en|Satisfaction|Benny Benassi|82723672
+electro|90|en|Satisfaction|Benny Benassi|3412442321
 folk|90|en|Ring of Fire|Johnny Cash|856630
 fr|80|fr|Encore un matin|Jean-Jacques Goldman|730187082
 fr|80|fr|Quelques mots d'amour|Michel Berger|46280471
@@ -1734,9 +1734,9 @@ fr|80|fr|Ella, elle l'a|France Gall|46251471
 electro|90|en|Tsunami|DVBBS|463375512
 ete|90|fr|Dur dur d'être bébé !|Jordy|3068705921
 rock|90|en|Sultans of Swing|Dire Straits|85047166
-80|80|en|Always on My Mind|Pet Shop Boys|15707218
+80|80|en|Always on My Mind|Pet Shop Boys|2210634437
 80|80|en|I Wanna Dance with Somebody (Who Loves Me)|Whitney Houston|75981528
-electro|90|en|Children|Robert Miles|13190016
+electro|90|en|Children|Robert Miles|3638333732
 electro|90|en|D.A.N.C.E.|Justice|10284909
 fr|90|fr|On ne change pas|Céline Dion|627432
 80|80|en|Under Pressure|Queen et David Bowie|4091932171
@@ -1791,7 +1791,7 @@ rock|90|en|Sweet Home Alabama|Lynyrd Skynyrd|24949681
 fr|80|fr|Ouragan|Stéphanie de Monaco|745829972
 fr|80|fr|Quand la musique est bonne|Jean-Jacques Goldman|7120489
 rock|90|en|Killing in the Name|Rage Against the Machine|62082829
-fr|80|fr|Couleur menthe à l'eau|Eddy Mitchell|984522962
+fr|80|fr|Couleur menthe à l'eau|Eddy Mitchell|2485968241
 soul|90|en|Superstition|Stevie Wonder|596034702
 fr|90|fr|Je t'aime|Lara Fabian|80921604
 rapus|90|en|Candy Shop|50 Cent|145429544
@@ -2053,7 +2053,7 @@ fr1|70|fr|Et si tu n'existais pas|Joe Dassin|561686
 fr1|70|fr|Pas de boogie woogie|Eddy Mitchell|2269602
 fr1|60|fr|Les copains d'abord|Georges Brassens|2420855
 fr1|60|fr|L'école est finie|Sheila|795210
-70|70|en|Hot Stuff|Donna Summer|4171085682
+70|70|en|Hot Stuff|Donna Summer|4453655551
 70|70|en|Your Song|Elton John|880181
 fr1|50|fr|Douce France|Charles Trenet|413669852
 70|70|en|Le Freak|Chic|72060062

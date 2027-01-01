@@ -59,7 +59,7 @@ export function scene(s, role, eq) {
   let o = s.fatal && !s.q ? chronos(s.fatal, role) : s.face && (s.face.grand || role !== 'tv' && role !== 'montre') ? s.face.grand ? affiche(s.face, role) : tableauDuel(s.face, 1) : '';
   if (s.pile) o += chronoCache(s.pile, role, eq);
   if (s.lab) o += `<p class="etiq" style="--n:${s.lab.length}">${pastilleTh(s.th)}<span>${typo(s.lab)}</span>${s.niv ? `<span class="niv" role="img" aria-label="Question ${NIVEAUX[s.niv]}">${[1, 2, 3].map(i => `<i class="${i <= s.niv ? 'on' : ''}"></i>`).join('')}</span>` : ''}</p>`;
-  if (s.img?.cache) o += `<figure class="visuel photo cachee" style="--r:${s.img.r}"><div><span>${ico('chut')}<b>Image cachée</b><small>Elle revient après la réponse</small></span></div><figcaption></figcaption></figure>`;
+  if (s.img?.cache) o += `<figure class="visuel photo cachee" style="--r:${s.img.r}"><div><span>${ico('chut')}<b>${h(s.img.l)}</b><small>${h(s.img.d)}</small></span></div><figcaption></figcaption></figure>`;
   else if (s.img?.logo) { const [x, y] = s.img.o; o += `<figure class="visuel photo logo-m" style="--r:1.3"><div style="background:${h(s.img.fond)}"><div class="recul" ${s.flou ? dataFlou(s.flou) : ''} style="--ox:${x}%;--oy:${y}%"><img src="${h(s.img.url)}" alt="Logo à deviner" decoding="sync" onerror="this.dispatchEvent(new Event('sans-photo',{bubbles:true}))"></div></div></figure>`; }
   else if (s.img?.url) { // cadre : la partie utile de l'image (gauche, haut, largeur, hauteur), puis sa forme (largeur / hauteur)
     const [x, y, l, t, r] = s.img.cadre, p = (a, b) => (100 * a / b).toFixed(2) + '%';
@@ -73,7 +73,8 @@ export function scene(s, role, eq) {
   else if (s.disque) o += `<div class="disque ${s.disque.on ? 'tourne' : ''} ${s.disque.cov ? 'pochette' : ''}">${s.disque.cov ? `<img src="${h(s.disque.cov)}" alt="" onerror="this.remove()">` : ''}<i></i></div>`;
   if (s.emo) o += `<div class="emo">${h(s.emo)}</div>`;
   if (s.kar && role !== 'equipe') o += parolesEcran(s.kar, role);
-  if (s.mot) o += `<div class="lettres">${/^\S( \S)+$/u.test(s.mot) ? s.mot.split(' ').map(c => `<span>${h(c)}</span>`).join(' ') : h(s.mot)}</div>`;
+  if (s.mot && s.pose) o += `<div class="lettres" data-pose="${s.pose.a},${s.pose.t},${s.pose.pas}">${[...s.mot].map(c => c === ' ' ? c : `<b style="visibility:hidden">${h(c)}</b>`).join('')}</div>`;
+  else if (s.mot) o += `<div class="lettres">${/^\S( \S)+$/u.test(s.mot) ? s.mot.split(' ').map(c => `<span>${h(c)}</span>`).join(' ') : h(s.mot)}</div>`;
   if (s.bac) o += petitBac(s.bac, role, eq);
   if (s.big) o += `<div class="geant">${h(s.big)}</div>${s.info ? `<p class="info">${h(s.info)}</p>` : ''}`;
   if (s.dit) o += `<h2 class="question dit">${h(s.dit)}</h2>`;
@@ -180,6 +181,8 @@ const flouA = (f, t) => { const p = Math.min(1, ecoule(f, t) / f.d); return .075
 const PRES = 6.4, recul = (f, t) => PRES ** (1 - Math.min(1, ecoule(f, t) / f.d));
 const dataFlou = f => `data-flou="${f.a},${f.t || 0},${f.d}"`;
 const defloute = t => document.querySelectorAll('[data-flou]').forEach(e => { const [a, d0, d] = e.dataset.flou.split(',').map(Number), f = { a, t: d0, d }; if (e.tagName === 'P') { const x = `${pl(enJeu(f, t), 'point')} en jeu`; if (e.textContent !== x) e.textContent = x; } else if (e.className === 'recul') { const z = recul(f, t); e.style.setProperty('--z', z.toFixed(3)); e.style.setProperty('--k', ((1 - 1 / z) / (1 - 1 / PRES)).toFixed(4)); } else e.style.setProperty('--n', flouA(f, t).toFixed(4)); });
+/** Voyelles volées : les lettres se posent une par une, de gauche à droite. Renvoie vrai si une lettre vient d'arriver. */
+export const poserLettres = t => { let neuf = false; document.querySelectorAll('[data-pose]').forEach(e => { const [a, d0, pas] = e.dataset.pose.split(',').map(Number), n = d0 && t < d0 && !a ? 0 : Math.floor(ecoule({ a, t: d0 }, t) / pas) + 1; e.querySelectorAll('b,span').forEach((l, i) => { const v = i < n ? '' : 'hidden'; if (l.style.visibility !== v) { l.style.visibility = v; neuf = true; if (!v && e.dataset.vu && l.tagName === 'B') l.animate?.([{ transform: 'translateY(-.35em) scale(.6)', opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 260, easing: 'cubic-bezier(.2,1.4,.4,1)' }); } }); e.dataset.vu = 1; }); return neuf; };
 /* ---------- La carte d'« Où est-ce ? » ---------- */
 /** m : { c : la carte, pts : les points des équipes, but : le bon endroit, nom }. Quand la réponse tombe, on se rapproche pour bien voir les écarts. */
 function mappe(m, eq = [], role) {
@@ -201,9 +204,10 @@ export const resultats = (res, eq) => !res || !res.length ? '' : `<ul class="res
 export const minuteur = t => t && !t.cache ? `<div class="minuteur" data-fin="${t.fin}" data-dur="${t.dur}"><svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="44"/><circle class="arc" cx="50" cy="50" r="44" pathLength="100"/></svg><b></b></div>` : '';
 export function battre(maintenant) {
   ecart = maintenant - Date.now(); if (!image) defiler();
-  defloute(maintenant);
+  const neuf = poserLettres(maintenant); defloute(maintenant);
   { const v = document.querySelector('[data-vif]'), c = v && document.querySelector('.minuteur'); if (c) { const r = Math.max(0, +c.dataset.fin - maintenant), s = Math.ceil(r / 1000), li = v.parentNode; if (v.textContent !== '' + s) v.textContent = s; li.style.setProperty('--p', Math.min(100, r / 600).toFixed(1) + '%'); li.classList.toggle('presse', s <= 10); } }
   document.querySelectorAll('[data-fin]').forEach(e => { const r = Math.max(0, +e.dataset.fin - maintenant), s = Math.ceil(r / 1000); const b = e.querySelector('b'); if (b.textContent !== '' + s) b.textContent = s; e.querySelector('.arc').style.strokeDashoffset = 100 - 100 * r / +e.dataset.dur; e.classList.toggle('urgent', s <= 5); });
+  return neuf;
 }
 export const classement = (eq) => [...eq].sort((a, b) => b.s - a.s).map((e, i, l) => ({ ...e, rang: l.findIndex(x => x.s === e.s) + 1 }));
 // Une animation ne se joue qu'une fois par situation. Si l'écran est redessiné entre-temps, elle reprend où elle en était : --t est le temps déjà écoulé.
